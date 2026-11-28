@@ -68,14 +68,13 @@
     "marketing": {
       "status": "ok",
       "tarefa": "Black Friday segue no ar até 30/11 (Cyber Monday coberto pela mesma campanha). Natal entra em 01/12. Sem cupons novos do dono. Banners regerados."
+    },
+    "seg_testador": {
+      "status": "ok",
+      "tarefa": "Testando legenda × hashtags; sem vencedor ainda, gargalo é a retenção nos 2 primeiros segundos"
     }
   },
   "historico": [
-    {
-      "data": "2026-11-21",
-      "agente": "seo",
-      "texto": "Títulos e descrições dos posts novos."
-    },
     {
       "data": "2026-11-21",
       "agente": "vendas",
@@ -370,6 +369,11 @@
       "data": "2026-11-28",
       "agente": "seg_narrador",
       "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-11-28",
+      "agente": "seg_testador",
+      "texto": "Testando legenda × hashtags; sem vencedor ainda, gargalo é a retenção nos 2 primeiros segundos"
     }
   ]
 }

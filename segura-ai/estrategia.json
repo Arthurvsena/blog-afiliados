@@ -1,7 +1,7 @@
 {
  "_como_funciona": "Mantido pelo agente seg_testador (skill segura-testes). fase 'testando': cada variável é testada em rodízio; quando uma opção vence com dados suficientes, ela vai para 'vencedores' e passa a ser usada sempre. fase 'firmado': tudo usa os vencedores; se as visualizações médias caírem 30% ou mais em relação à média de referência por 4 vídeos seguidos, volta para 'testando'. O roteirista, a produção e o publicador leem este arquivo.",
  "fase": "testando",
- "atualizado": "2026-11-27",
+ "atualizado": "2026-11-28",
  "minimo_views_por_opcao": 300,
  "minimo_videos_por_opcao": 3,
  "media_referencia_views": null,
