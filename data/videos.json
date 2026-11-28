@@ -318,6 +318,20 @@
       "segundos": 47.5,
       "publica_em": "2026-11-27 12:00",
       "status": "programado"
+    },
+    {
+      "data": "2026-11-28",
+      "tipo": "short",
+      "quadro": "historias",
+      "numero": 4,
+      "slug": "2026-11-28-historias-tech-4-dreamcast",
+      "post": "",
+      "titulo": "História do Dreamcast: o console da Sega que durou 3 anos #shorts",
+      "url": "https://youtu.be/X5TU9iBdRm0",
+      "voz": "gemini:Orus",
+      "segundos": 76.7,
+      "publica_em": "2026-11-28 16:30",
+      "status": "programado"
     }
   ]
 }
