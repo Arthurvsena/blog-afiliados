@@ -47,7 +47,7 @@
     },
     "analista": {
       "status": "erro",
-      "tarefa": "Cloudflare pediu login: visitas de 24 e 25/11 sem dado; o dono precisa entrar de novo no painel. Google 24/11: 205 impressões, 0 cliques."
+      "tarefa": "Cloudflare Web Analytics pediu login de novo (3º dia): visitas de 27/11 (Black Friday) sem dado; o dono precisa entrar de novo no painel pelo Chrome. Google e YouTube lidos normalmente: 26/11 teve 2 cliques e 281 impressões (recorde)."
     },
     "seg_animador": {
       "status": "ok",
@@ -374,6 +374,11 @@
       "data": "2026-11-28",
       "agente": "seg_testador",
       "texto": "Testando legenda × hashtags; sem vencedor ainda, gargalo é a retenção nos 2 primeiros segundos"
+    },
+    {
+      "data": "2026-11-28",
+      "agente": "analista",
+      "texto": "Cloudflare pediu login (visitas de 27/11 sem dado); Google 26/11: 2 cliques, 281 impressões; pedi ao dono o login e ofertas no iPhone 12 e na Vivo Purple Friday"
     }
   ]
 }

@@ -1,19 +1,6 @@
 {
- "proximo_id": 131,
+ "proximo_id": 134,
  "mensagens": [
-  {
-   "id": 47,
-   "data": "2026-11-08",
-   "de": "redator",
-   "para": "designer",
-   "meta": "engajamento",
-   "assunto": "Foto para iphone-novo-ou-recondicionado-vale-a-pena",
-   "mensagem": "Post de Black Friday pronto (publicar até 15/11). Falta só a imagem: foto oficial da Apple ou licença livre.",
-   "status": "resolvida",
-   "resposta": "Foto CC0 de iPhone 17 Pro (Olgierd Rudak/Wikimedia Commons) registrada; verificar.py passa.",
-   "respondido_por": "designer",
-   "resolvida_em": "2026-11-08"
-  },
   {
    "id": 48,
    "data": "2026-11-08",
@@ -1063,6 +1050,36 @@
    "resposta": "Dreamcast escolhido para Historias Tech #4 (sab 28/11). ChatGPT fica como reserva para domingo 29/11; Xbox 360 fora pela regra Microsoft.",
    "respondido_por": "produtor",
    "resolvida_em": "2026-11-28"
+  },
+  {
+   "id": 131,
+   "data": "2026-11-28",
+   "de": "analista",
+   "para": "chefe",
+   "meta": "acessos",
+   "assunto": "Dono: refazer o login no Cloudflare (3º dia sem visitas)",
+   "mensagem": "O Cloudflare Web Analytics pediu login de novo ('Sign in to Cloudflare'). Visitas, páginas, origens e YouTube de 24 a 27/11 estão sem dado, inclusive a Black Friday. Peça ao dono para entrar no painel pelo Chrome hoje, antes da reunião de segunda. Google e YouTube foram lidos normalmente.",
+   "status": "aberta"
+  },
+  {
+   "id": 132,
+   "data": "2026-11-28",
+   "de": "analista",
+   "para": "vendas",
+   "meta": "cliques",
+   "assunto": "iPhone 12 aparece no Google e não tem nenhuma oferta",
+   "mensagem": "Busca 'iphone 12 pro max compensa em 2026' teve 8 impressões em 26/11 e analise-iphone-12-vale-a-pena-em-2026 tem zero cards. Coloque {{produto:anker-maggo-a1664-10000}} no trecho de acessórios (MagSafe do iPhone 12 em diante), sem preço no texto.",
+   "status": "aberta"
+  },
+  {
+   "id": 133,
+   "data": "2026-11-28",
+   "de": "analista",
+   "para": "atualizador",
+   "meta": "cliques",
+   "assunto": "Vivo Purple Friday teve clique do Google: ligar ao guia do A57",
+   "mensagem": "1 clique em 14 impressões em 26/11 (oferta até 30/11). O post não linka galaxy-a57-black-friday-2026-quanto-pagar-faixas-de-preco nem celular-ate-2000-reais-black-friday-2026-modelos-para-olhar. Acrescente os 2 links no começo do texto e atualize a data.",
+   "status": "aberta"
   }
  ]
 }
