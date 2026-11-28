@@ -62,8 +62,8 @@
       "tarefa": "Escrevi 7 roteiros novos do Segura Aí 3D"
     },
     "seg_publicador": {
-      "status": "erro",
-      "tarefa": "Chrome indisponível"
+      "status": "ok",
+      "tarefa": "Publiquei: 4 vídeos agendados de 29/11 a 01/12 (gás, fio no chão, cabo da panela, extintor)"
     },
     "marketing": {
       "status": "ok",
@@ -75,16 +75,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-21",
-      "agente": "vendas",
-      "texto": "Chamadas leves de compra em GTA 6 e Epic."
-    },
-    {
-      "data": "2026-11-21",
-      "agente": "designer",
-      "texto": "Fotos reais nos posts novos e no guia do mouse Logitech."
-    },
     {
       "data": "2026-11-21",
       "agente": "viral",
@@ -379,6 +369,11 @@
       "data": "2026-11-28",
       "agente": "analista",
       "texto": "Cloudflare pediu login (visitas de 27/11 sem dado); Google 26/11: 2 cliques, 281 impressões; pedi ao dono o login e ofertas no iPhone 12 e na Vivo Purple Friday"
+    },
+    {
+      "data": "2026-11-28",
+      "agente": "seg_publicador",
+      "texto": "Publiquei: 4 vídeos agendados de 29/11 a 01/12 (gás, fio no chão, cabo da panela, extintor)"
     }
   ]
 }

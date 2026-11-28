@@ -63,47 +63,55 @@
   },
   {
    "slug": "botijao-vazamento",
-   "status": "produzido",
+   "status": "publicado",
    "produzido": "2026-11-27",
    "release": "segura-2026-11-27",
    "voz": "gemini:Orus",
    "teste": {
     "legenda": "curta",
-    "hashtags": "poucas"
-   }
+    "hashtags": "poucas",
+    "horario": "19:15"
+   },
+   "publicado": "2026-11-29 19:15 (agendado no TikTok)"
   },
   {
    "slug": "fio-no-chao",
-   "status": "produzido",
+   "status": "publicado",
    "produzido": "2026-11-27",
    "release": "segura-2026-11-27",
    "voz": "gemini:Fenrir",
    "teste": {
     "legenda": "pergunta",
-    "hashtags": "nicho"
-   }
+    "hashtags": "nicho",
+    "horario": "12:15"
+   },
+   "publicado": "2026-11-30 12:15 (agendado no TikTok)"
   },
   {
    "slug": "cabo-da-panela",
-   "status": "produzido",
+   "status": "publicado",
    "produzido": "2026-11-28",
    "release": "segura-2026-11-28",
    "voz": "gemini:Orus",
    "teste": {
     "legenda": "completa",
-    "hashtags": "amplas"
-   }
+    "hashtags": "amplas",
+    "horario": "19:15"
+   },
+   "publicado": "2026-11-30 19:15 (agendado no TikTok)"
   },
   {
    "slug": "extintor-certo",
-   "status": "produzido",
+   "status": "publicado",
    "produzido": "2026-11-28",
    "release": "segura-2026-11-28",
    "voz": "gemini:Fenrir",
    "teste": {
     "legenda": "curta",
-    "hashtags": "casa"
-   }
+    "hashtags": "casa",
+    "horario": "12:15"
+   },
+   "publicado": "2026-12-01 12:15 (agendado no TikTok)"
   },
   {
    "slug": "escada-domestica",
