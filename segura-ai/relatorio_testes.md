@@ -1,6 +1,6 @@
 # Segura Aí 3D: relatório de testes
 
-*Agente Lab (seg_testador). Leitura de 28/11/2026, 15:55 (Brasília), no TikTok Studio da conta @seguraai3d.*
+*Agente Lab (seg_testador). Leitura de 28/11/2026, 20:50 (Brasília), no TikTok Studio da conta @seguraai3d (leitura anterior: 15:55).*
 
 **Fase:** testando. **Em teste agora:** legenda × hashtags (gancho, duração e horário seguem em rodízio).
 **Vencedores:** nenhum ainda.
@@ -10,11 +10,16 @@
 | Vídeo | Publicado | Horas | Views | Curtidas | Coment. | Compart. | Salvos | Tempo médio | Completo | Legenda | Hashtags | Horário |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Trocar lâmpada | 23/11 19:15 | 117 | 1 | 1 | 0 | 0 | 0 | 88 s | 100% | (antes do teste) | (antes do teste) | 19:15 |
-| Panela pegando fogo | 27/11 19:15 | 21 | 119 | 20 | 0 | 0 | 2 | 16 s | 1,3% | completa | original | 19:15 |
-| Chuveiro elétrico | 28/11 12:15 | 4 | 20 | 1 | 0 | 0 | 0 | 16 s | 5,6% | curta | nicho | 12:15 |
+| Panela pegando fogo | 27/11 19:15 | 25 | 119 | 20 | 0 | 0 | 2 | 16 s | 1,3% | completa | original | 19:15 |
+| Chuveiro elétrico | 28/11 12:15 | 8 | 64 | 2 | 0 | 0 | 0 | 16 s | 5,6% | curta | nicho | 12:15 |
 
-Agendados (ainda sem dados): Benjamim (28/11 19:15, legenda pergunta, hashtags amplas) e Escorregar no
-banheiro (29/11 12:15, legenda completa, hashtags casa).
+| Benjamim | 28/11 19:15 | 1 | 28 | 2 | 0 | – | – | – | – | pergunta | amplas | 19:15 |
+
+Chuveiro e Benjamim ainda têm menos de 24 h (só a contagem da lista). A panela **parou em 119 views**
+entre 21 h e 25 h: o "Para você" deixou de empurrar, sinal típico de retenção baixa (parada em 0:02).
+
+Agendados (ainda sem dados): Escorregar no banheiro (29/11 12:15), Botijão (29/11 19:15), Fio no chão
+(30/11 12:15), Cabo da panela (30/11 19:15) e Extintor certo (01/12 12:15).
 
 ## Comparação por opção
 
@@ -24,11 +29,13 @@ Os números abaixo são só sinais, não conclusão.
 | Variável | Opção | Vídeos | Views somadas | Completo médio | Engajamento |
 |---|---|---|---|---|---|
 | legenda | completa | 1 | 119 | 1,3% | 18,5% |
-| legenda | curta | 1 (parcial) | 20 | 5,6% | 5,0% |
+| legenda | curta | 1 (parcial) | 64 | 5,6% | 3,1% |
 | hashtags | original | 1 | 119 | 1,3% | 18,5% |
-| hashtags | nicho | 1 (parcial) | 20 | 5,6% | 5,0% |
+| hashtags | nicho | 1 (parcial) | 64 | 5,6% | 3,1% |
 | horário | 19:15 | 1 | 119 | 1,3% | 18,5% |
-| horário | 12:15 | 1 (parcial) | 20 | 5,6% | 5,0% |
+| horário | 12:15 | 1 (parcial) | 64 | 5,6% | 3,1% |
+| legenda | pergunta | 1 (parcial) | 28 | – | 7,1% |
+| hashtags | amplas | 1 (parcial) | 28 | – | 7,1% |
 
 ## Distribuição da conta
 
