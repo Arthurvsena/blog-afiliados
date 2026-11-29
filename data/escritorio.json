@@ -62,8 +62,8 @@
       "tarefa": "O lote de roteiros não saiu (veja o log do Actions)"
     },
     "seg_publicador": {
-      "status": "ok",
-      "tarefa": "Publiquei: 4 vídeos agendados de 29/11 a 01/12 (gás, fio no chão, cabo da panela, extintor)"
+      "status": "erro",
+      "tarefa": "Chrome indisponível"
     },
     "marketing": {
       "status": "ok",
@@ -75,11 +75,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-22",
-      "agente": "seo",
-      "texto": "Revisão de 6 posts e links internos."
-    },
     {
       "data": "2026-11-22",
       "agente": "vendas",
@@ -374,6 +369,11 @@
       "data": "2026-11-29",
       "agente": "seg_roteirista",
       "texto": "O lote de roteiros não saiu (veja o log do Actions)"
+    },
+    {
+      "data": "2026-11-29",
+      "agente": "seg_publicador",
+      "texto": "Chrome indisponível"
     }
   ]
 }
