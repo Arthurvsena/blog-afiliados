@@ -51,7 +51,7 @@
     },
     "seg_animador": {
       "status": "ok",
-      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: cabo-da-panela extintor-certo "
+      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: escada-domestica tomada-crianca "
     },
     "seg_narrador": {
       "status": "ok",
@@ -75,6 +75,36 @@
     }
   },
   "historico": [
+    {
+      "data": "2026-11-22",
+      "agente": "redator",
+      "texto": "6 posts novos."
+    },
+    {
+      "data": "2026-11-22",
+      "agente": "seo",
+      "texto": "Revisão de 6 posts e links internos."
+    },
+    {
+      "data": "2026-11-22",
+      "agente": "vendas",
+      "texto": "Chamadas de compra no comparativo de teclado."
+    },
+    {
+      "data": "2026-11-22",
+      "agente": "designer",
+      "texto": "Capas e diagramação de 6 posts."
+    },
+    {
+      "data": "2026-11-22",
+      "agente": "viral",
+      "texto": "Textos de rede de 6 posts."
+    },
+    {
+      "data": "2026-11-23",
+      "agente": "analista",
+      "texto": "Leitura diária: 4 visitas em 22/11 (todas diretas); semana 44 visitas, 4 do Google; canal 4.395 views e +2 inscritos."
+    },
     {
       "data": "2026-11-23",
       "agente": "seg_animador",
@@ -337,43 +367,13 @@
     },
     {
       "data": "2026-11-29",
-      "agente": "chefe",
-      "texto": "Coordenei a rotina: 2 notícias, 1 tutorial, 1 análise, 2 guias de compra e 3 posts atualizados."
+      "agente": "seg_animador",
+      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: escada-domestica tomada-crianca "
     },
     {
       "data": "2026-11-29",
-      "agente": "pesquisador",
-      "texto": "Achei 5 pautas de notícia da Black Friday, Epic, Fortnite, Google Play e IA; 2 foram escritas hoje."
-    },
-    {
-      "data": "2026-11-29",
-      "agente": "redator",
-      "texto": "Escrevi as notícias das operadoras e da Epic, o tutorial de IA para fotos, a análise do Switch desbloqueado e as listas de headset e tomadas."
-    },
-    {
-      "data": "2026-11-29",
-      "agente": "seo",
-      "texto": "Revisei os 6 posts do dia e liguei as tomadas e os headsets por links internos."
-    },
-    {
-      "data": "2026-11-29",
-      "agente": "vendas",
-      "texto": "Conferi as chamadas de compra dos 6 posts e coloquei o Anker MagGo no post do iPhone 12."
-    },
-    {
-      "data": "2026-11-29",
-      "agente": "designer",
-      "texto": "Coloquei capa em 5 posts e montei tabelas e vereditos nos posts de hoje."
-    },
-    {
-      "data": "2026-11-29",
-      "agente": "viral",
-      "texto": "Dei notas às pautas e escrevi os textos de rede dos 6 posts novos."
-    },
-    {
-      "data": "2026-11-29",
-      "agente": "atualizador",
-      "texto": "Atualizei o review do power bank Ugreen e liguei a notícia da Vivo aos guias do A57."
+      "agente": "seg_narrador",
+      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
     }
   ]
 }

@@ -115,11 +115,25 @@
   },
   {
    "slug": "escada-domestica",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-11-29",
+   "release": "segura-2026-11-29",
+   "voz": "gemini:Orus",
+   "teste": {
+    "legenda": "pergunta",
+    "hashtags": "poucas"
+   }
   },
   {
    "slug": "tomada-crianca",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-11-29",
+   "release": "segura-2026-11-29",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "legenda": "completa",
+    "hashtags": "nicho"
+   }
   },
   {
    "slug": "tomada-molhada",
