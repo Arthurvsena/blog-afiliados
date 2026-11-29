@@ -241,11 +241,17 @@
   },
   {
    "slug": "saulo-na-estrada-de-damasco",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-11-29",
+   "release": "biblia-2026-11-29",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "paulo-e-silas-na-prisao",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-11-29",
+   "release": "biblia-2026-11-29",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "a-ovelha-perdida",
