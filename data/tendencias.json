@@ -1,8 +1,8 @@
 {
-  "atualizado": "2026-11-28",
+  "atualizado": "2026-11-29",
   "tendencias": [
     {
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "imagens_oficiais": [],
       "post_relacionado": "",
       "status": "nova",
@@ -14,9 +14,103 @@
       "tipo": "short",
       "quadro": "historias",
       "formato": "curiosidade",
-      "nota": 4.5,
+      "nota": 4,
+      "assunto": "Histórias Tech: Doom (10/12/1993), o jogo distribuído de graça por FTP à meia-noite que lotou a rede da universidade e fez a id Software lucrar US$ 100 mil por dia",
+      "por_que_em_alta": "Aniversário de 33 anos em 10/12. Wikipedia/Doom Wiki e Neowin confirmam upload à meia-noite de 10/12/1993 no FTP da Univ. de Wisconsin-Madison; IBTimes cita ~US$ 100 mil/dia com shareware de US$ 9. Evergreen de games, publicar 06 a 10/12.",
+      "evidencias": [
+        "https://www.neowin.net/news/a-quick-look-back-at-the-creation-of-doom-on-its-30th-anniversary/",
+        "https://ibtimes.com/doom-turns-20-we-take-look-games-history-1505336",
+        "https://www.britannica.com/topic/Doom"
+      ],
+      "angulo": "Gancho: 'Um jogo foi liberado de graça à meia-noite e derrubou a rede de uma universidade'. Auge: shareware, a id vende por correio. Virada: multiplayer e a cultura de mods mudam o PC. Lição: dar de graça pode ser o melhor marketing. Fecha com pergunta: qual foi seu primeiro Doom? Gráfico nosso e fotos Wikimedia livres.",
+      "fontes": [
+        {
+          "nome": "Neowin",
+          "url": "https://www.neowin.net/news/a-quick-look-back-at-the-creation-of-doom-on-its-30th-anniversary/"
+        },
+        {
+          "nome": "Britannica",
+          "url": "https://www.britannica.com/topic/Doom"
+        }
+      ],
+      "verificar_antes": "Só vimos resumo de busca. Abrir as fontes inteiras; US$ 100 mil/dia vem de uma fonte (IBTimes): precisa de 2ª. Não dizer que a rede 'caiu' sem fonte (rumor conhecido de proibição em universidades: conferir)."
+    },
+    {
+      "data": "2026-11-29",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "nova",
+      "origem": "brasil",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "tipo": "short",
+      "quadro": "historias",
+      "formato": "curiosidade",
+      "nota": 3.5,
+      "assunto": "Histórias Tech: PlayStation, 32 anos (3/12/1994): o console que nasceu de um contrato desfeito com a Nintendo",
+      "por_que_em_alta": "Forbes Brasil data o lançamento em 3/12/1994 no Japão (matéria dos 30 anos). Data quase redonda; ligação com Nintendo 64 (30 anos) e PS5 100 milhões já cobertos no canal. Ainda sem vídeo PlayStation nas Histórias.",
+      "evidencias": [
+        "https://forbes.com.br/forbes-tech/2024/12/30-anos-de-playstation-relembre-a-trajetoria-de-um-icone-dos-games/"
+      ],
+      "angulo": "Gancho: 'A Sony só fez o PlayStation porque a Nintendo a deixou na mão'. Auge: 1994 no Japão, venda no Ocidente 1995. Virada: CD vs cartucho. Lição: parceiro rejeitado pode virar concorrente. Verificar a versão da Nintendo/SNES CD em 2 fontes.",
+      "fontes": [
+        {
+          "nome": "Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-tech/2024/12/30-anos-de-playstation-relembre-a-trajetoria-de-um-icone-dos-games/"
+        },
+        {
+          "nome": "Sony (a conferir)",
+          "url": "https://www.sony.com/"
+        }
+      ],
+      "verificar_antes": "Fonte única lida em resumo; a história do contrato com a Nintendo precisa de 2 fontes. Data do Brasil não verificada. Publicar perto de 03/12."
+    },
+    {
+      "data": "2026-11-29",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "nova",
+      "origem": "brasil",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "tipo": "short",
+      "quadro": "60s",
+      "formato": "alerta",
+      "nota": 3,
+      "assunto": "60s: Cyber Monday (30/11): como conferir se a promoção é real em 1 minuto",
+      "por_que_em_alta": "Cyber Monday amanhã; busca de hoje só achou guias de anos anteriores (Olhar Digital, Canaltech, Tecnoblog), nenhum de 2026 confirmado. Reserva se não houver notícia melhor.",
+      "evidencias": [
+        "https://olhardigital.com.br/2025/12/01/reviews/chegou-a-cyber-monday-tem-smartphone-ar-condicionado-e-notebook-em-oferta/"
+      ],
+      "angulo": "Gancho com número do Procon (17 dicas) já usado em 24/11: mudar para o ângulo 'como conferir histórico de preço'. Sem citar loja.",
+      "fontes": [
+        {
+          "nome": "Procon-MPMG (a conferir)",
+          "url": "https://www.mpmg.mp.br/"
+        }
+      ],
+      "verificar_antes": "Evidência fraca e do ano passado; só se houver dado novo de 2026. Evitar repetir o vídeo de 24/11."
+    },
+    {
+      "data": "2026-11-28",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "em_video",
+      "origem": "brasil",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "tipo": "short",
+      "quadro": "historias",
+      "formato": "curiosidade",
+      "nota": 5,
       "assunto": "Histórias Tech: ChatGPT, 4 anos (30/11/2022): o 'projeto de pesquisa grátis' que chegou a 1 milhão de usuários em 5 dias e virou a virada da IA",
-      "por_que_em_alta": "Aniversário na segunda (30/11, 4 anos). Canaltech (curiosidades do aniversário), History.com, Hardware.com.br (1 milhão em 5 dias, comparativo com outros serviços), TecMundo (3 anos) e Olhar Digital cobrem. IA é o assunto de tecnologia mais amplo do canal; ainda nenhuma Histórias Tech sobre IA. Candidato ao domingo 29/11 (ou 'Nexus em 60s' de 30/11).",
+      "por_que_em_alta": "Aniversário na segunda (30/11, 4 anos). Canaltech (curiosidades do aniversário), History.com, Hardware.com.br (1 milhão em 5 dias, comparativo com outros serviços), TecMundo (3 anos) e Olhar Digital cobrem. IA é o assunto de tecnologia mais amplo do canal; ainda nenhuma Histórias Tech sobre IA. Candidato ao domingo 29/11 (ou 'Nexus em 60s' de 30/11). [29/11] Aniversário amanhã (30/11); busca de hoje não achou cobertura dos 4 anos ainda (só dos 3 anos: Olhar Digital, TecMundo, Hardware.com.br, Semafor), então há espaço. Escolha do dia para Histórias Tech nº 5 (Dreamcast foi o nº 4, ontem).",
       "evidencias": [
         "https://www.history.com/this-day-in-history/november-30/chatgpt-released-openai",
         "https://canaltech.com.br/inteligencia-artificial/aniversario-chatgpt-curiosidades-sobre-o-chatbot-da-openai/",
@@ -1281,108 +1375,6 @@
       ],
       "criterios_gringo": "1 parcial; 2 parcial; 3 sim; 4 parcial. Fraca: reserva.",
       "nota": 2
-    },
-    {
-      "data": "2026-11-19",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "nova",
-      "tipo": "tutorial",
-      "quadro": "tutorial",
-      "origem": "brasil",
-      "assunto": "Como ativar a verificação em duas etapas na conta PlayStation e Xbox (antes que roubem sua conta)",
-      "por_que_em_alta": "Canaltech (18/11) recomenda 2FA como defesa nos golpes da semana do GTA 6; jogo exige conta online e muita gente cria conta nova para o lançamento. Sem termo no vidIQ ainda: nota menor; pedir ao vidIQ de domingo 'como ativar verificação em duas etapas'.",
-      "evidencias": [
-        "https://canaltech.com.br/seguranca/3-golpes-mais-perigosos-na-semana-de-lancamento-de-gta-6-saiba-como-se-proteger/"
-      ],
-      "formato": "tutorial",
-      "palavra_chave": "como ativar verificação em duas etapas playstation",
-      "angulo": "Resultado primeiro: em 4 minutos a conta com o seu GTA 6 fica protegida. Passos com gravação das páginas oficiais de conta da Sony e da Microsoft, o que fazer se perder o celular do código, e o aviso de golpe de falso suporte.",
-      "verificar_antes": "Conferir cada passo nas páginas oficiais (PlayStation Suporte, Microsoft Conta) e o menu em português. Sem termo no vidIQ: dizer.",
-      "fontes": [
-        {
-          "nome": "PlayStation Suporte (a conferir)",
-          "url": "https://www.playstation.com/pt-br/support/"
-        },
-        {
-          "nome": "Microsoft Conta (a conferir)",
-          "url": "https://account.microsoft.com/security"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/seguranca/3-golpes-mais-perigosos-na-semana-de-lancamento-de-gta-6-saiba-como-se-proteger/"
-        }
-      ],
-      "nota": 3
-    },
-    {
-      "data": "2026-11-18",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "em_video",
-      "quadro": "60s",
-      "tipo": "short",
-      "origem": "brasil",
-      "assunto": "Sony solta atualização 14.23 do PS5 na véspera do GTA 6 para travar o jailbreak",
-      "por_que_em_alta": "Canaltech (17/11, Diego Corumba): versão 14.23 com 'ajustes de segurança'; a 14.22 teria sido desbloqueada em menos de 24 h pelo usuário Gezine; disputa de ~2 meses; GTA 6 sai quinta (19/11). Home de games do Canaltech hoje.",
-      "evidencias": [
-        "https://canaltech.com.br/games/para-conter-pirataria-de-gta-6-sony-libera-atualizacao-de-seguranca-urgente-para-o-ps5/"
-      ],
-      "angulo": "Gancho: a Sony lançou uma atualização urgente do PS5 um dia antes do GTA 6. O que mudou (só 'ajustes de segurança'), a corrida com hackers, e o que fazer (atualizar, nada de console desbloqueado: risco de banimento e golpe). Comentário Nexus: o jogo mais esperado da década já tem patch de véspera. Sem tutorial de jailbreak.",
-      "formato": "alerta",
-      "verificar_antes": "Abrir a página oficial de software do sistema do PS5 (suporte PlayStation) e confirmar 14.23 e a data. A ligação com GTA 6 é interpretação do Canaltech: dizer 'segundo o Canaltech'. Não incentivar jailbreak.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/games/para-conter-pirataria-de-gta-6-sony-libera-atualizacao-de-seguranca-urgente-para-o-ps5/"
-        },
-        {
-          "nome": "PlayStation Suporte (a conferir)",
-          "url": "https://www.playstation.com/pt-br/support/"
-        }
-      ],
-      "nota": 5
-    },
-    {
-      "data": "2026-11-18",
-      "imagens_oficiais": [],
-      "post_relacionado": "black-friday-2026-eletronicos-como-nao-cair-em-preco-falso",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "em_video",
-      "quadro": "60s",
-      "tipo": "short",
-      "origem": "gringo",
-      "assunto": "Samsung avalia subir até 19% o preço dos Galaxy A em 2027 por causa da memória cara (rumor)",
-      "por_que_em_alta": "Canaltech (18/11): relato do SEDaily e Sammy Fans; alta de US$ 30 a US$ 60 em A07, A17 e A57 a partir de 01/01/2027; A17 5G +18,6%, A57 +9,1%; memória foi de 20% a 54% do custo de celular básico. Não confirmado pela Samsung. Os Galaxy A são os mais vendidos no Brasil. Fecha a série RAMageddon.",
-      "evidencias": [
-        "https://canaltech.com.br/smartphone/samsung-pode-aumentar-precos-dos-celulares-galaxy-a-em-ate-19-em-2027/"
-      ],
-      "angulo": "Gancho: o celular Samsung mais barato pode ficar até 19% mais caro em janeiro. Barras por modelo, o porquê (IA comprando memória), ressalva de rumor, e a pergunta da Black Friday: comprar agora? Valores em reais só como estimativa.",
-      "formato": "explicador",
-      "verificar_antes": "Rumor de jornal coreano, sem confirmação. Buscar SEDaily/Sammy Fans e 2ª fonte; conversão em R$ com cotação e data. Se o Lá Fora RAMageddon sair antes, usar como bloco dele.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/smartphone/samsung-pode-aumentar-precos-dos-celulares-galaxy-a-em-ate-19-em-2027/"
-        },
-        {
-          "nome": "Sammy Fans (a localizar)",
-          "url": "https://sammyfans.com/"
-        }
-      ],
-      "nota": 4,
-      "criterios_gringo": "1 parcial (SEDaily + Sammy Fans, Canaltech); 2 sim; 3 parcial; 4 sim (Black Friday e guias de celular). 3 de 4."
     }
   ]
 }

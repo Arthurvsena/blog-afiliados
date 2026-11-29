@@ -1,19 +1,6 @@
 {
- "proximo_id": 134,
+ "proximo_id": 135,
  "mensagens": [
-  {
-   "id": 48,
-   "data": "2026-11-08",
-   "de": "curador",
-   "para": "redator",
-   "meta": "vendas",
-   "assunto": "Caixas ate R$ 100 sem 3 opcoes",
-   "mensagem": "Nao ha 3 caixas com ficha confirmada abaixo de R$ 100. Se o dono cadastrar Go Essential 2 e Soundcore 3 (sugestoes 11-07), considere reescrever a lista como 'ate R$ 200'. Teclado Red: Kumara K552-2 sugerido.",
-   "status": "resolvida",
-   "resposta": "Sem 3 caixas ate R$ 100 com ficha. Sugestoes de 11-09 mantem a ordem: Soundcore 3 e Go Essential 2 (11-07) destravam a pauta JBL/Soundcore; Kumara K552-2 Red destrava o teclado. Recomendo virar 'ate R$ 200'.",
-   "respondido_por": "curador",
-   "resolvida_em": "2026-11-09"
-  },
   {
    "id": 49,
    "data": "2026-11-09",
@@ -1080,6 +1067,19 @@
    "assunto": "Vivo Purple Friday teve clique do Google: ligar ao guia do A57",
    "mensagem": "1 clique em 14 impressões em 26/11 (oferta até 30/11). O post não linka galaxy-a57-black-friday-2026-quanto-pagar-faixas-de-preco nem celular-ate-2000-reais-black-friday-2026-modelos-para-olhar. Acrescente os 2 links no começo do texto e atualize a data.",
    "status": "aberta"
+  },
+  {
+   "id": 134,
+   "data": "2026-11-29",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "engajamento",
+   "assunto": "Top do dia 29/11",
+   "mensagem": "Histórias Tech nº 5: ChatGPT 4 anos (30/11), nota 5, ler verificar_antes (2 fontes lidas). Reservas: Pong (1972, sem cravar dia), Doom (10/12/1993). 60s: PS5 pós-BF só se publicar na segunda.",
+   "status": "resolvida",
+   "resposta": "Escolhida: Histórias Tech nº 5, ChatGPT 4 anos. Fatos conferidos em Hardware.com.br e Canaltech (30/11/2022, 1 milhão em 5 dias; Canaltech: 100 milhões em fevereiro/2023). Doom e Pong ficam de reserva.",
+   "respondido_por": "produtor",
+   "resolvida_em": "2026-11-29"
   }
  ]
 }

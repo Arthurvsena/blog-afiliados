@@ -1,0 +1,128 @@
+{
+ "tipo": "short",
+ "quadro": "historias",
+ "numero": 5,
+ "slug": "2026-11-29-historias-tech-5-chatgpt",
+ "post": "",
+ "titulo": "ChatGPT, 4 anos: 1 milhão de usuários em 5 dias #shorts",
+ "titulos_opcoes": [
+  "ChatGPT, 4 anos: 1 milhão de usuários em 5 dias #shorts",
+  "História do ChatGPT: o teste que virou a virada da IA #shorts",
+  "Como o ChatGPT nasceu | Histórias Tech #5 #shorts"
+ ],
+ "palavra_chave": "chatgpt 4 anos",
+ "resumo": "O ChatGPT faz 4 anos em 30 de novembro de 2026: lançado em 30/11/2022 como prévia de pesquisa gratuita, chegou a 1 milhão de usuários em cinco dias. Histórias Tech #5.",
+ "hashtags": [
+  "ChatGPT",
+  "OpenAI",
+  "HistóriasTech",
+  "InteligênciaArtificial"
+ ],
+ "selo": "Histórias Tech #5",
+ "fontes": [
+  {
+   "nome": "OpenAI: Introducing ChatGPT (30/11/2022)",
+   "url": "https://openai.com/index/chatgpt/"
+  },
+  {
+   "nome": "Canaltech: aniversário do ChatGPT, curiosidades sobre o chatbot da OpenAI",
+   "url": "https://canaltech.com.br/inteligencia-artificial/aniversario-chatgpt-curiosidades-sobre-o-chatbot-da-openai/"
+  },
+  {
+   "nome": "Hardware.com.br: ChatGPT em apenas 5 dias chega a 1 milhão de usuários",
+   "url": "https://www.hardware.com.br/noticias/chatgpt-apenas-5-dias-1-milhao-de-usuarios-veja-comparativo-outros-servicos-internet/amp/"
+  },
+  {
+   "nome": "History.com: ChatGPT released (30/11/2022)",
+   "url": "https://www.history.com/this-day-in-history/november-30/chatgpt-released-openai"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Em cinco dias, um site de teste chegou a um milhão de usuários.",
+   "tela": "5 dias. 1 milhão de usuários.",
+   "imagens": [
+    "tela:https://openai.com/index/chatgpt/"
+   ]
+  },
+  {
+   "tipo": "data",
+   "fala": "Era 30 de novembro de 2022. A OpenAI abria ao público o ChatGPT, uma conversa em texto com uma inteligência artificial.",
+   "destaque": "30 NOV 2022",
+   "rotulo": "a OpenAI lança o ChatGPT",
+   "imagens": [
+    "tela:https://openai.com/index/chatgpt/"
+   ],
+   "fonte": "OpenAI, Canaltech e History.com"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Era uma prévia de pesquisa, e o uso era gratuito. O modelo vinha da série GPT-3.5.",
+   "imagens": [
+    "tela:https://openai.com/index/chatgpt/"
+   ],
+   "fonte": "OpenAI, 30/11/2022"
+  },
+  {
+   "tipo": "numero",
+   "fala": "Cinco dias depois, a ferramenta já tinha um milhão de usuários.",
+   "destaque": "1 milhão",
+   "rotulo": "de usuários em 5 dias",
+   "fonte": "Canaltech e Hardware.com.br"
+  },
+  {
+   "tipo": "barras",
+   "fala": "E não parou. Em fevereiro de 2023, passou dos {100 milhões|cem milhões}, cerca de dois meses depois. O banco UBS fez uma estimativa parecida, para janeiro.",
+   "itens": [
+    {
+     "rotulo": "Em 5 dias",
+     "valor": 1,
+     "unidade": "milhão"
+    },
+    {
+     "rotulo": "Em cerca de 2 meses",
+     "valor": 100,
+     "unidade": "milhões"
+    }
+   ],
+   "imagens": [
+    "tela:https://www.history.com/this-day-in-history/november-30/chatgpt-released-openai"
+   ],
+   "fonte": "Canaltech e History.com (UBS)"
+  },
+  {
+   "tipo": "fato",
+   "fala": "A corrida só acelerou. Em março de 2023 chegou o GPT-4, primeiro para quem assinava o ChatGPT Plus.",
+   "imagens": [
+    "estoque:artificial intelligence chatbot"
+   ],
+   "fonte": "Canaltech"
+  },
+  {
+   "tipo": "citacao",
+   "fala": "O próprio Sam Altman, o chefe da OpenAI, avisou na época que a ferramenta era limitada.",
+   "tela": "É um erro confiar nele para qualquer coisa importante agora.",
+   "autor": "Sam Altman, CEO da OpenAI, segundo o Hardware.com.br",
+   "imagens": [
+    "tela:https://openai.com/chatgpt/overview/"
+   ],
+   "fonte": "Hardware.com.br, 19/01/2023"
+  },
+  {
+   "tipo": "fato",
+   "fala": "A lição: uma caixa de texto simples, aberta a todo mundo, bastou para mudar o rumo de uma indústria.",
+   "imagens": [
+    "estoque:typing on laptop"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "Qual foi a primeira coisa que você perguntou ao ChatGPT? Conta aqui nos comentários.",
+   "tela": "Sua primeira pergunta ao ChatGPT?",
+   "imagens": [
+    "tela:https://openai.com/index/chatgpt/"
+   ]
+  }
+ ]
+}
