@@ -2,6 +2,72 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-11-29 · Tomada inteligente compatível Alexa: 3 modelos para escolher
+Link: https://nexustechai.com.br/posts/melhores-tomadas-inteligentes-alexa/
+- WhatsApp: Tomada inteligente para a Alexa: 10 A, 16 A ou 20 A? Veja qual serve para abajur, ventilador ou carga maior: https://nexustechai.com.br/posts/melhores-tomadas-inteligentes-alexa/
+- X: Tomada inteligente compatível com Alexa: Positivo 16 A, Tapo P110 (10 A) e Novadigital 20 A de embutir, todas nota 4,9 no cadastro. O que decide a compra é a corrente, não o "liga e desliga": https://nexustechai.com.br/posts/melhores-tomadas-inteligentes-alexa/
+- Instagram (legenda): Tomada inteligente: a corrente decide a compra.
+  Positivo 16 A, Tapo P110 de 10 A e Novadigital 20 A de embutir.
+  Cada uma serve para um uso, e ar-condicionado exige ler o manual.
+  Comparativo no link da bio.
+  #casainteligente #alexa #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Tomada inteligente: não compre sem ver isto." [2-8 s] Tapo P110 aguenta 10 A, boa para abajur e roteador. [8-14 s] Positivo tem 16 A, mais folga. Novadigital é de 20 A e vai na parede. [14-18 s] Ar-condicionado: só se o manual aceitar. [18-20 s] "Comparativo no link da bio."
+
+## 2026-11-29 · Headset gamer PC: 4 opções até R$ 200 e o detalhe do plugue
+Link: https://nexustechai.com.br/posts/melhores-headsets-gamer-pc-ate-200/
+- WhatsApp: Vai comprar headset gamer para PC? Olhe o plugue antes. 4 modelos e qual vem com adaptador: https://nexustechai.com.br/posts/melhores-headsets-gamer-pc-ate-200/
+- X: Headset gamer para PC: os 4 modelos (Havit, Redragon, JBL e HyperX) usam P3 de 3,5 mm. Se seu PC tem entrada única, o Havit H2002d vem com adaptador. Comparativo: https://nexustechai.com.br/posts/melhores-headsets-gamer-pc-ate-200/
+- Instagram (legenda): Headset gamer para PC: o plugue decide a compra.
+  Havit, Redragon, JBL e HyperX, todos P3 de 3,5 mm.
+  Só o Havit H2002d traz adaptador para entrada única, pela ficha.
+  Comparativo no link da bio.
+  #headsetgamer #setupgamer #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Antes de comprar headset para PC, olhe isto." [2-8 s] Os 4 modelos usam plugue P3 de 3,5 mm. [8-14 s] Se o PC tem entrada única, precisa de adaptador. [14-18 s] O Havit H2002d vem com um, pela ficha. [18-20 s] "Comparativo no link da bio."
+
+## 2026-11-29 · Nintendo Switch desbloqueado: riscos, garantia e ban
+Link: https://nexustechai.com.br/posts/nintendo-switch-desbloqueado-riscos-garantia-ban/
+- WhatsApp: Vai comprar Switch "desbloqueado" barato? O contrato da Nintendo diz que ele pode ficar inutilizável após uma atualização: https://nexustechai.com.br/posts/nintendo-switch-desbloqueado-riscos-garantia-ban/
+- X: Switch desbloqueado sai mais barato, mas o contrato da Nintendo diz que o console pode ficar permanentemente inutilizável após uma atualização, e modificação fica fora da garantia. Os riscos: https://nexustechai.com.br/posts/nintendo-switch-desbloqueado-riscos-garantia-ban/
+- Instagram (legenda): Switch desbloqueado barato pode sair caro.
+  O contrato da Nintendo diz que o console pode ficar inutilizável após uma atualização.
+  Modificação não autorizada fica fora da garantia.
+  Riscos e sinais de anúncio ruim no link da bio.
+  #nintendoswitch #games #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Switch desbloqueado barato? Leia isto antes." [2-8 s] O contrato da Nintendo diz que pode ficar inutilizável após uma atualização. [8-14 s] Modificação não autorizada fica fora da garantia. [14-18 s] Desconfie de anúncio com "jogos instalados" e sem nota fiscal. [18-20 s] "Riscos completos no link da bio."
+
+## 2026-11-29 · IA grátis para fotos: como editar e melhorar no celular
+Link: https://nexustechai.com.br/posts/ia-gratis-para-fotos-como-editar-celular/
+- WhatsApp: Dá para tirar gente do fundo da foto com IA grátis no celular. 3 opções e o limite de cada uma: https://nexustechai.com.br/posts/ia-gratis-para-fotos-como-editar-celular/
+- X: IA grátis para editar foto no celular: Gemini, Google Fotos e Snapseed. Nenhum é ilimitado e o botão do Google Fotos pode nem aparecer na sua conta. Passo a passo: https://nexustechai.com.br/posts/ia-gratis-para-fotos-como-editar-celular/
+- Instagram (legenda): Tirar gente do fundo da foto sem pagar app.
+  Gemini, Google Fotos e Snapseed fazem de graça, cada um com um limite.
+  O botão de IA do Google Fotos pode não aparecer na sua conta.
+  Passo a passo no link da bio.
+  #ia #editardefotos #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Editar foto com IA de graça, sem app pago." [2-8 s] Gemini: envie a foto e escreva o pedido. [8-14 s] Google Fotos: botão Ajude-me a editar, se aparecer na sua conta. [14-18 s] Snapseed: apaga objetos pequenos. [18-20 s] "Passo a passo no link da bio."
+
+## 2026-11-29 · Epic Games jogos grátis esta semana: Firestone e Bread and Fred
+Link: https://nexustechai.com.br/posts/epic-games-firestone-bread-and-fred-gratis-26-novembro-3-dezembro/
+- WhatsApp: Bread and Fred (R$ 39,99 na loja) e Firestone estão grátis na Epic até 3/12, 13h de Brasília: https://nexustechai.com.br/posts/epic-games-firestone-bread-and-fred-gratis-26-novembro-3-dezembro/
+- X: Epic Games: Bread and Fred (R$ 39,99 na loja) e Firestone saem de graça até 3/12, 13h de Brasília. Fica na biblioteca para sempre. Como resgatar: https://nexustechai.com.br/posts/epic-games-firestone-bread-and-fred-gratis-26-novembro-3-dezembro/
+- Instagram (legenda): Dois jogos grátis na Epic até 3/12.
+  Bread and Fred custa R$ 39,99 na loja brasileira.
+  Resgatou, é seu para sempre.
+  Passo a passo no link da bio.
+  #epicgames #jogosgratis #games
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Jogo de R$ 39,99 de graça na Epic." [2-8 s] Bread and Fred e Firestone estão grátis. [8-14 s] Prazo: 3 de dezembro, 13h de Brasília. [14-18 s] Resgatou, fica na biblioteca. [18-20 s] "Passo a passo no link da bio."
+
+## 2026-11-29 · Black Friday das operadoras: planos com até 47% off e prazos
+Link: https://nexustechai.com.br/posts/black-friday-operadoras-planos-ate-47-tim-claro-vivo-prazos/
+- WhatsApp: Fibra de 1 Giga da TIM por R$ 99,99 (era R$ 189,99). Vivo vai até 30/11, TIM até 1/12: https://nexustechai.com.br/posts/black-friday-operadoras-planos-ate-47-tim-claro-vivo-prazos/
+- X: Black Friday das operadoras: TIM Ultrafibra 1 Gb cai de R$ 189,99 para R$ 99,99 no débito automático (Tecnoblog). Vivo até 30/11, TIM até 1/12. Preço varia por cidade: https://nexustechai.com.br/posts/black-friday-operadoras-planos-ate-47-tim-claro-vivo-prazos/
+- Instagram (legenda): Fibra de 1 Giga por R$ 99,99 na TIM, quase metade do preço de tabela.
+  Vivo e TIM têm prazo curto: 30/11 e 1/12.
+  A Claro não divulgou quando termina.
+  Planos e letra miúda no link da bio.
+  #blackfriday #internet #operadoras
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Fibra de 1 Giga por R$ 99,99?" [2-8 s] TIM Ultrafibra: de R$ 189,99 para R$ 99,99 no débito. [8-14 s] Vivo vai até 30/11, TIM até 1/12. [14-18 s] Claro não informou o prazo e o preço muda por cidade. [18-20 s] "Todos os planos no link da bio."
+
 ## 2026-11-28 · Xbox Game Pass Ultimate 12 meses: vale pagar o ano todo?
 Link: https://nexustechai.com.br/posts/xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao/
 - WhatsApp: Game Pass Ultimate no mensal (R$ 76,90) fecha R$ 922,80 em 12 meses. Cartão de 12 meses só vale se custar menos: https://nexustechai.com.br/posts/xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao/
@@ -386,134 +452,3 @@ Link: https://nexustechai.com.br/posts/ia-gratis-para-criar-imagens-como-fazer/
   Passo a passo no link da bio.
   #ia #inteligenciaartificial #gemini
 - TikTok/Reels (roteiro de 20 s): [0-2 s] "IA grátis para imagem: qual vale?" [2-8 s] Fato 1: Gemini, ChatGPT, Leonardo e Meta AI têm plano grátis. [8-14 s] Fato 2: nenhuma é ilimitada. [14-18 s] Fato 3: o Leonardo dá 150 tokens por dia. [18-20 s] "Passo a passo: link na bio."
-
-## 2026-11-24 · Mouse gamer Redragon: qual modelo vale a pena em 2026
-Link: https://nexustechai.com.br/posts/melhores-mouses-gamer-redragon/
-- WhatsApp: Mouse gamer Redragon: Cobra M711 é o barato com fio, King Pro é o sem fio de 50 g. Guia com 5 modelos: https://nexustechai.com.br/posts/melhores-mouses-gamer-redragon/
-- X: Mouse gamer Redragon: 5 modelos comparados. Cobra M711 para gastar pouco com fio, King Pro sem fio com 50 g, Cobra Pro e Storm Pro com 8 botões. Guia: https://nexustechai.com.br/posts/melhores-mouses-gamer-redragon/
-- Instagram (legenda): Qual mouse gamer Redragon comprar?
-  Cobra M711 para gastar pouco, com fio.
-  King Pro para quem quer leveza: 50 g e sem fio.
-  Cobra Pro e Storm Pro têm 8 botões. Guia na bio.
-  #redragon #mousegamer #setupgamer
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Qual Redragon comprar?" [2-8 s] Fato 1: Cobra M711, barato e com fio. [8-14 s] Fato 2: King Pro, sem fio com 50 g. [14-18 s] Fato 3: Cobra Pro e Storm Pro têm 8 botões sem cabo. [18-20 s] "Guia: link na bio."
-
-## 2026-11-24 · Fone Bluetooth JBL: qual comprar entre Wave Buds e Tune 520BT
-Link: https://nexustechai.com.br/posts/fone-bluetooth-jbl-qual-comprar/
-- WhatsApp: Fone JBL: Wave Buds 2 tem cancelamento de ruído, Tune 520BT promete até 57 h de bateria. Qual combina com você: https://nexustechai.com.br/posts/fone-bluetooth-jbl-qual-comprar/
-- X: Fone Bluetooth JBL: Wave Buds 2 é o único com cancelamento de ruído; o Tune 520BT promete até 57 h de bateria. Qual serve para você: https://nexustechai.com.br/posts/fone-bluetooth-jbl-qual-comprar/
-- Instagram (legenda): Fone JBL: cancelamento de ruído ou bateria?
-  O Wave Buds 2 tem ANC e IP54.
-  O Tune 520BT promete até 57 h.
-  O guia diz para quem cada um não serve. Link na bio.
-  #jbl #fonebluetooth #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Qual fone JBL comprar?" [2-8 s] Fato 1: Wave Buds 2 tem cancelamento de ruído e IP54. [8-14 s] Fato 2: Tune 520BT promete até 57 h. [14-18 s] Fato 3: o Quantum 100M2 tem cabo, é para jogo. [18-20 s] "Guia: link na bio."
-
-## 2026-11-24 · Galaxy novo barato na Black Friday? Samsung dá 18x sem juros
-Link: https://nexustechai.com.br/posts/samsung-black-friday-2026-ofertas-parcelamento-18x-quais-celulares/
-- WhatsApp: A Black Week da Samsung vai até domingo (29/11) com 18x sem juros, mas a Samsung não divulgou preço nem quais Galaxy entram. Regras: https://nexustechai.com.br/posts/samsung-black-friday-2026-ofertas-parcelamento-18x-quais-celulares/
-- X: Samsung Black Week até 29/11: 18x sem juros em até 2 cartões, troca com desconto maior e frete grátis em categorias. Só que o comunicado não traz preço nem lista de Galaxy. Compare o total, não a parcela: https://nexustechai.com.br/posts/samsung-black-friday-2026-ofertas-parcelamento-18x-quais-celulares/
-- Instagram (legenda): 18x sem juros não significa Galaxy barato.
-  A Black Week da Samsung vai até 29/11, com 2 cartões e troca com desconto maior.
-  Mas a empresa não divulgou preço nem modelos.
-  Anote o preço de hoje e compare o valor total. Link na bio.
-  #blackfriday #samsung #galaxy
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "18x sem juros na Samsung engana?" [2-8 s] Fato 1: a Black Week vai só até 29/11, com parcelamento em até 18x e 2 cartões. [8-14 s] Fato 2: a Samsung não divulgou preço nem quais Galaxy entram. [14-18 s] Fato 3: anote o preço de hoje e compare o total à vista com o parcelado. [18-20 s] "Regras completas: link na bio."
-
-## 2026-11-23 · Câmera wifi: como funciona e como escolher a certa
-Link: https://nexustechai.com.br/posts/camera-wifi-como-funciona-como-escolher/
-- WhatsApp: Antes de comprar câmera Wi-Fi, leve o celular até o ponto onde ela vai ficar e veja se o sinal chega. Guia com o que checar: https://nexustechai.com.br/posts/camera-wifi-como-funciona-como-escolher/
-- X: Câmera Wi-Fi não é sem energia: só tira o cabo de rede. Antes de comprar, cheque sinal no local, rede 2,4 GHz, tomada e onde gravar (microSD, nuvem ou gravador). Guia: https://nexustechai.com.br/posts/camera-wifi-como-funciona-como-escolher/
-- Instagram (legenda): A maioria dos problemas de câmera Wi-Fi vem da instalação, não do aparelho.
-  Sinal que não chega, falta de lugar para gravar e senha de fábrica são os três erros mais comuns.
-  Teste o Wi-Fi no ponto exato antes de furar a parede.
-  O guia traz o checklist de compra. Link na bio.
-  #camerawifi #casainteligente #seguranca
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Antes de comprar câmera Wi-Fi, faça este teste." [2-8 s] Fato 1: leve o celular até o ponto de instalação e veja se o sinal chega; muro e garagem costumam ser zona morta. [8-14 s] Fato 2: muitas câmeras usam só Wi-Fi 2,4 GHz, e ainda precisam de tomada. [14-18 s] Fato 3: defina onde gravar (microSD, nuvem ou gravador) e troque a senha de fábrica. [18-20 s] "Checklist completo: link na bio."
-
-## 2026-11-23 · Fone TWS como usar: ligar, parear e carregar sem erro
-Link: https://nexustechai.com.br/posts/fone-tws-como-usar-ligar-parear/
-- WhatsApp: Comprou fone TWS e não sabe por onde começar? São 4 passos: carregar, ligar, parear e guardar no estojo. Guia para Android e iPhone: https://nexustechai.com.br/posts/fone-tws-como-usar-ligar-parear/
-- X: Fone TWS novo "não liga"? Quase sempre é bateria. A ordem certa são 4 passos: carregar o estojo, tirar os fones, parear uma vez no Bluetooth e guardar. Guia para Android e iPhone: https://nexustechai.com.br/posts/fone-tws-como-usar-ligar-parear/
-- Instagram (legenda): Fone TWS novo que não liga ou não conecta quase nunca está com defeito.
-  Em geral é bateria vazia ou ordem errada.
-  Carregue o estojo, tire os fones, pareie uma vez e guarde para carregar.
-  O guia mostra o passo a passo no Android e no iPhone. Link na bio.
-  #fonetws #bluetooth #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu fone TWS novo não liga? Calma, não é defeito." [2-8 s] Fato 1: fone sem bateria é a causa mais comum, então carregue o estojo primeiro. [8-14 s] Fato 2: tire os fones do estojo para ligar e pareie no Bluetooth do celular, Android ou iPhone. [14-18 s] Fato 3: depois do primeiro pareamento, abrir o estojo basta para reconectar. [18-20 s] "Guia completo: link na bio."
-
-## 2026-11-23 · Gemini Google AI Plus vale a pena? O que muda do grátis
-Link: https://nexustechai.com.br/posts/gemini-google-ai-plus-vale-a-pena/
-- WhatsApp: O Google AI Plus custa R$ 24,99 por mês e dá 400 GB e limite 2x, mas a IA é a mesma do plano grátis. Vale a pena? https://nexustechai.com.br/posts/gemini-google-ai-plus-vale-a-pena/
-- X: Google AI Plus no Brasil: R$ 24,99 por mês, 400 GB e limites 2x maiores. O modelo é o mesmo do grátis (Gemini 4 Hydrogen); o Neon só vem no Pro. Para quem compensa: https://nexustechai.com.br/posts/gemini-google-ai-plus-vale-a-pena/
-- Instagram (legenda): Pagar pelo Google AI Plus não te dá uma IA melhor.
-  São R$ 24,99 por mês para ter 400 GB e limites 2x maiores, com o mesmo modelo do plano grátis.
-  Faz sentido se você já enche o Drive e o Gmail e usa o Gemini todo dia.
-  Quem usa pouco fica bem no grátis. Link na bio.
-  #gemini #googleaiplus #inteligenciaartificial
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Pagar R$ 24,99 no Gemini não te dá uma IA melhor." [2-8 s] Fato 1: o Google AI Plus traz 400 GB de armazenamento e limites 2x maiores. [8-14 s] Fato 2: o modelo é o mesmo do plano grátis, o Gemini 4 Hydrogen; o Neon é só no Pro. [14-18 s] Fato 3: compensa para quem já precisa de espaço no Google e bate no limite. [18-20 s] "Análise completa: link na bio."
-
-## 2026-11-23 · Como resgatar jogos gratuitos Epic Games: passo a passo
-Link: https://nexustechai.com.br/posts/como-resgatar-jogos-gratuitos-epic-games/
-- WhatsApp: Jogo grátis da Epic só entra na conta se você clicar em "Obter" e depois em "Fazer pedido". Passo a passo: https://nexustechai.com.br/posts/como-resgatar-jogos-gratuitos-epic-games/
-- X: Jogo grátis da Epic Games só entra na biblioteca depois de dois cliques: "Obter" e "Fazer pedido". Sem o segundo, nada. A vitrine troca toda quinta, por volta do meio-dia (Brasília). Passo a passo: https://nexustechai.com.br/posts/como-resgatar-jogos-gratuitos-epic-games/
-- Instagram (legenda): Muita gente clica em "Obter" e acha que resgatou o jogo grátis da Epic. Não resgatou.
-  Falta confirmar em "Fazer pedido".
-  Depois disso o jogo fica na biblioteca, e você instala quando quiser.
-  Os jogos trocam toda quinta, por volta do meio-dia. Link na bio.
-  #epicgames #jogosgratis #games
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Você pode estar perdendo jogo grátis da Epic sem saber." [2-8 s] Fato 1: clicar em "Obter" não basta, é preciso confirmar em "Fazer pedido". [8-14 s] Fato 2: resgatar e instalar são coisas separadas, o jogo fica na biblioteca. [14-18 s] Fato 3: a vitrine troca toda quinta, por volta do meio-dia. [18-20 s] "Passo a passo: link na bio."
-
-## 2026-11-23 · Google Tasks do Gemini fica grátis em 6 países, mas não no Brasil
-Link: https://nexustechai.com.br/posts/google-tasks-gemini-agente-gratis-seis-paises-brasil-so-pro/
-- WhatsApp: O agente Tasks do Gemini ficou grátis em 6 países, mas o Brasil não entrou. Aqui, só nos planos AI Pro e Ultra: https://nexustechai.com.br/posts/google-tasks-gemini-agente-gratis-seis-paises-brasil-so-pro/
-- X: O Google liberou de graça o agente Tasks do Gemini nos EUA, Canadá, Austrália, Índia, Japão e Coreia do Sul. No Brasil segue só para assinantes do AI Pro e Ultra, sem previsão de mudança: https://nexustechai.com.br/posts/google-tasks-gemini-agente-gratis-seis-paises-brasil-so-pro/
-- Instagram (legenda): O agente de IA do Gemini ficou grátis em 6 países. O Brasil não está na lista.
-  O Tasks toca tarefas em segundo plano e avisa quando termina.
-  Aqui, só para quem assina o Google AI Pro ou Ultra, e o Google não deu previsão.
-  Ligações e compras pelo Google Pay, por ora, só nos EUA. Link na bio.
-  #gemini #google #inteligenciaartificial
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "O Google deu um agente de IA de graça, mas não para o Brasil." [2-8 s] Fato 1: o Tasks, do Gemini, ficou grátis em EUA, Canadá, Austrália, Índia, Japão e Coreia do Sul. [8-14 s] Fato 2: no Brasil, só com o plano AI Pro ou Ultra, sem data para mudar. [14-18 s] Fato 3: ele faz tarefas em segundo plano, mas as compras só funcionam nos EUA por enquanto. [18-20 s] "Detalhes: link na bio."
-
-## 2026-11-23 · Motorola Edge 70 Neo chega à Índia em 24/11; e o Brasil?
-Link: https://nexustechai.com.br/posts/motorola-edge-70-neo-lancamento-24-novembro-india-chega-ao-brasil/
-- WhatsApp: O Motorola Edge 70 Neo estreia amanhã na Índia com bateria de 7.000 mAh e tela de 144 Hz. No Brasil, ainda sem confirmação: https://nexustechai.com.br/posts/motorola-edge-70-neo-lancamento-24-novembro-india-chega-ao-brasil/
-- X: O Motorola Edge 70 Neo será lançado na Índia amanhã (24/11) com 7.000 mAh, tela de 144 Hz e Snapdragon 7s Gen 3. Preço (o Digit estima Rs 30.000 a 35.000, não oficial) e vinda ao Brasil: sem confirmação. https://nexustechai.com.br/posts/motorola-edge-70-neo-lancamento-24-novembro-india-chega-ao-brasil/
-- Instagram (legenda): O Edge 70 Neo estreia amanhã na Índia com 7.000 mAh.
-  A tela é AMOLED de 6,8 polegadas com até 144 Hz.
-  Preço oficial e vinda ao Brasil ainda não foram confirmados.
-  Quem quer Motorola na Black Friday (27/11) deve olhar o que já está à venda. Link na bio.
-  #motorola #edge70neo #celulares
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Motorola vai lançar um celular com 7.000 mAh amanhã." [2-8 s] Fato 1: o Edge 70 Neo estreia na Índia dia 24/11. [8-14 s] Fato 2: tela AMOLED de 6,8 polegadas com até 144 Hz e Snapdragon 7s Gen 3. [14-18 s] Fato 3: vinda ao Brasil e preço oficial não foram confirmados. [18-20 s] "O que já dá para comprar aqui: link na bio."
-
-## 2026-11-23 · GPT-6.2 Astra e Sol: OpenAI baixa o preço do Astra na API
-Link: https://nexustechai.com.br/posts/openai-gpt-6-2-astra-sol-lancamento-preco-chatgpt/
-- WhatsApp: A OpenAI cortou 20% o preço do GPT-6.2 Astra na API (entrada de US$ 10 para US$ 8 por milhão de tokens). No ChatGPT, só assinantes têm os novos modelos: https://nexustechai.com.br/posts/openai-gpt-6-2-astra-sol-lancamento-preco-chatgpt/
-- X: A OpenAI baixou 20% o preço do GPT-6.2 Astra na API: US$ 8 de entrada e US$ 40 de saída por milhão de tokens. O Sol continua a US$ 2. No ChatGPT, só assinantes (Plus, Pro, Enterprise e Edu). Os números de desempenho são da própria empresa: https://nexustechai.com.br/posts/openai-gpt-6-2-astra-sol-lancamento-preco-chatgpt/
-- Instagram (legenda): O GPT-6.2 Astra ficou 20% mais barato na API da OpenAI.
-  O Sol manteve o preço de US$ 2 por milhão de tokens de entrada.
-  No ChatGPT, os dois modelos são só para assinantes, e a estreia dividiu desenvolvedores.
-  Os números de desempenho são da própria OpenAI. Detalhes no link da bio.
-  #openai #chatgpt #inteligenciaartificial
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "A OpenAI baixou o preço do GPT-6.2 Astra." [2-8 s] Fato 1: corte de 20% na API, de US$ 10 para US$ 8 a entrada. [8-14 s] Fato 2: o Sol segue a US$ 2 e, em programação, fica a menos de meio ponto do Astra, segundo a OpenAI. [14-18 s] Fato 3: no ChatGPT, só assinantes têm acesso, e a estreia dividiu usuários. [18-20 s] "Detalhes: link na bio."
-
-## 2026-11-23 · Anatel vai bloquear SMS sem cadastro: prazo é de até 90 dias
-Link: https://nexustechai.com.br/posts/anatel-bloqueio-sms-golpe-codigo-curto-black-friday/
-- WhatsApp: A Anatel vai bloquear SMS de empresas sem cadastro, mas em até 90 dias. Até lá, link por SMS na Black Friday é suspeito. 7 cuidados: https://nexustechai.com.br/posts/anatel-bloqueio-sms-golpe-codigo-curto-black-friday/
-- X: A Anatel decidiu que operadoras terão de bloquear SMS de código curto sem cadastro, mas o prazo é de até 90 dias, segundo a imprensa. A Black Friday é sexta (27/11). 7 cuidados para não cair em SMS falso: https://nexustechai.com.br/posts/anatel-bloqueio-sms-golpe-codigo-curto-black-friday/
-- Instagram (legenda): O bloqueio de SMS falso da Anatel só chega em até 90 dias.
-  A Black Friday é nesta sexta, 27/11.
-  Até lá, quem se protege é você: não clique em link de SMS e nunca passe código de verificação.
-  Os 7 cuidados estão no link da bio.
-  #anatel #golpe #blackfriday
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "A Anatel vai bloquear SMS falso, mas só depois da Black Friday." [2-8 s] Fato 1: operadoras terão de barrar SMS de código curto sem cadastro. [8-14 s] Fato 2: o prazo é de até 90 dias, segundo a imprensa. [14-18 s] Fato 3: até lá, não clique em link de SMS e nunca passe o código recebido. [18-20 s] "Os 7 cuidados: link na bio."
-
-## 2026-11-27 · Campanha Black Friday (marketing)
-Link: https://nexustechai.com.br/ofertas/
-Imagem para postar: content/imagens/banners/black-friday-2026-quadrado.jpg
-- WhatsApp: Black Friday do Mercado Livre vai até domingo (30/11). Separei os achados mais bem avaliados do nosso guia: Echo Dot, JBL Go 4, Galaxy Fit3, mouse G203 e mais. Confira o preço com desconto: https://nexustechai.com.br/ofertas/
-- X: A Black Friday do Mercado Livre vai até 30/11. Juntei numa página só os eletrônicos com nota alta e milhares de avaliações do guia do Nexus Tech: Alexa, caixa JBL, smartband e mouse gamer. https://nexustechai.com.br/ofertas/
-- Instagram (legenda): Black Friday até domingo, 30/11.
-  Os achados mais bem avaliados do nosso guia de compras estão numa página só.
-  Confira o preço atual antes de comprar: link na bio.
-  #blackfriday #mercadolivre #tecnologia #achados

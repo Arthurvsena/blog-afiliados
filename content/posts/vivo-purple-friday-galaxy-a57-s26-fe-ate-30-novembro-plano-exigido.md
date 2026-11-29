@@ -7,7 +7,7 @@ palavras_secundarias: ["celular bom e barato lançamento", "novo galaxy a57"]
 editoria: celulares
 tipo: noticia
 publicado: 2026-11-24 15:00
-atualizado: 2026-11-24
+atualizado: 2026-11-29
 fontes:
   - nome: "Vivo (página da Black Friday / Purple Friday)"
     url: "https://vivo.com.br/black-friday"
@@ -25,6 +25,8 @@ imagem:
   fonte: https://news.samsung.com/br/samsung-apresenta-galaxy-a57-5g-e-galaxy-a37-5g-no-brasil-com-recursos-de-nivel-profissional
 ---
 Quem procura um celular lançamento bom e barato na Vivo encontra o Galaxy A57 5G de 256 GB por R$ 1.999, mas só com a contratação de um plano Vivo Controle. A informação é do Canaltech, de 11/11, e a campanha Purple Friday vai até 30/11, a data da Cyber Monday, segundo a mesma reportagem.
+
+Quer comparar com o preço sem operadora? Veja [quanto pagar no Galaxy A57 na Black Friday](/posts/galaxy-a57-black-friday-2026-quanto-pagar-faixas-de-preco/) e os [celulares até R$ 2.000 para olhar na Black Friday](/posts/celular-ate-2000-reais-black-friday-2026-modelos-para-olhar/).
 
 O Galaxy S26 FE de 256 GB também entrou na campanha, a R$ 2.999. Só que esse preço foi divulgado em 27/10, e eu não consegui confirmar que ele segue valendo hoje.
 

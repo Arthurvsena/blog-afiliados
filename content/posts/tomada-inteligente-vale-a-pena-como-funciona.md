@@ -133,3 +133,7 @@ Se a dúvida é ar-condicionado, leia [tomada inteligente 16A ou 20A: qual usar 
 :::veredito
 Vale para abajur, ventilador pequeno e rotinas simples, desde que a amperagem esteja folgada. Para ar-condicionado e chuveiro, não improvise.
 :::
+
+## Para decidir
+
+Decidiu comprar? Veja [quais tomadas inteligentes compatíveis com Alexa escolher](/posts/melhores-tomadas-inteligentes-alexa/).

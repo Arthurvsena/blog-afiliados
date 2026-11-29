@@ -6,9 +6,9 @@ palavra_chave: "power bank ugreen"
 palavras_secundarias: ["power bank compacto", "power bank carregamento rapido", "power bank tipo c"]
 subnicho: power-banks-carregadores
 tipo: review
-produtos: [ugreen-pb311-10000-20w]
+produtos: [ugreen-pb311-10000-20w, xiaomi-power-bank-10000-22w, anker-nano-a1259-10000]
 publicado: 2026-10-28
-atualizado: 2026-10-28
+atualizado: 2026-11-29
 capa_frase: "10.000 mAh e USB-C rápida no bolso"
 faq:
   - pergunta: "O Ugreen PB311 de 10.000 mAh carrega quantas vezes o celular?"
@@ -125,6 +125,14 @@ Se você se encaixa nesses perfis, {{link:ugreen-pb311-10000-20w|ver o preço do
 - Prefere carregamento por indução ou magnético
 
 ## Alternativas
+
+| Modelo | Ponto forte | Para quem é |
+|---|---|---|
+| Ugreen PB311 (20 W) | USB-C PD compacta | Uso diário com celular e fones |
+| Xiaomi 10.000 mAh (22,5 W) | USB-A e USB-C, homologação Anatel | Quem quer um pouco mais de potência |
+| Anker Nano (30 W) | Cabo USB-C embutido e tela digital | Quem quer mais potência e praticidade |
+
+Se você quer comparar dentro dos 10.000 mAh, há duas opções ativas no catálogo. O {{link:xiaomi-power-bank-10000-22w|Xiaomi de 10.000 mAh e 22,5 W}} tem saídas USB-A e USB-C e homologação da Anatel. O {{link:anker-nano-a1259-10000|Anker Nano de 10.000 mAh e 30 W}} traz cabo USB-C embutido e tela digital, e fica acima do PB311 em potência. Para decidir entre 10.000 e 20.000 mAh, veja [qual escolher](/posts/power-bank-10000-ou-20000-mah-qual-escolher/).
 
 Se 10.000 mAh é pouco, vá para um modelo maior da mesma marca ou de outra. Compare com outros cinco modelos na lista dos [melhores power banks](/posts/melhores-power-banks/). Para entender quanto você realmente precisa, veja nosso [guia de como escolher um power bank](/posts/como-escolher-power-bank/), com a conta de mAh, a potência em watts e as regras para viajar.
 

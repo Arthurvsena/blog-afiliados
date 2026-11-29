@@ -71,6 +71,20 @@ Os dados vêm da Wikipedia, que reúne as especificações do modelo lançado em
 
 O detalhe que importa: foi o primeiro iPhone básico com OLED. Preto de verdade e mais contraste do que no iPhone 11.
 
+:::pros
+- Tela OLED, rara em iPhone dessa faixa
+- Na lista do iOS 27, segundo a Apple Brasil
+- 5G, IP68 e MagSafe
+- Porta de entrada barata no iOS
+:::
+
+:::contras
+- Bateria de 2.815 mAh, já desgastada em muita unidade usada
+- Sem Apple Intelligence (4 GB de RAM)
+- Porta Lightning
+- Suporte de software sem promessa de prazo
+:::
+
 ## Vale a pena comprar o iPhone 12 em 2026? O que ele ainda faz bem
 
 O A14 Bionic dá conta do dia a dia. WhatsApp, redes sociais, vídeo, banco e jogos leves rodam bem, e a Apple diz que o iOS 27 mira também aparelhos mais antigos.
@@ -111,25 +125,15 @@ Não vou cravar valor, porque preço varia por loja, armazenamento e estado. A r
 
 Para entender garantia e recondicionado, leia [iPhone novo ou usado: garantia e recondicionado](/posts/iphone-novo-ou-recondicionado-vale-a-pena/). Depois da compra, veja o [guia de carregadores turbo](/posts/melhores-carregadores-turbo/) e os [power banks para iPhone](/posts/melhores-power-banks-iphone/).
 
+Como o iPhone 12 tem MagSafe, um power bank magnético gruda na traseira e carrega sem cabo. Um exemplo compatível com o iPhone 12 em diante é o {{link:anker-maggo-a1664-10000|Anker MagGo de 10.000 mAh}}, que também ajuda a segurar a bateria já gasta de um aparelho usado.
+
+{{produto:anker-maggo-a1664-10000}}
+
 :::atencao Antes de pagar
 - Peça a saúde da bateria (Ajustes, Bateria). Abaixo de 80%, negocie ou some a troca no preço.
 - Confira o IMEI e se o aparelho não está bloqueado pelo iCloud.
 - Exija nota fiscal e garantia da loja, não só a palavra do vendedor.
 - Evite a versão de 64 GB se você guarda fotos e vídeos.
-:::
-
-:::pros
-- Tela OLED, rara em iPhone dessa faixa
-- Na lista do iOS 27, segundo a Apple Brasil
-- 5G, IP68 e MagSafe
-- Porta de entrada barata no iOS
-:::
-
-:::contras
-- Bateria de 2.815 mAh, já desgastada em muita unidade usada
-- Sem Apple Intelligence (4 GB de RAM)
-- Porta Lightning
-- Suporte de software sem promessa de prazo
 :::
 
 ## Para quem é e para quem não é

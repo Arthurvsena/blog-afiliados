@@ -6652,7 +6652,8 @@
     "motivo": "Havit, Redragon, JBL e HyperX ativos; termos de marca com forca 3,6 a 4,0 agrupados.",
     "status": "pendente",
     "criada": "2026-11-28",
-    "prioridade": "alta"
+    "prioridade": "alta",
+    "viral": 3
   },
   {
     "id": "melhores-mouses-gamer-sem-fio-redragon",
@@ -6694,7 +6695,8 @@
     "motivo": "Subnicho sem lista de tomadas, só guias; 3 tomadas ativas no catálogo, linka os guias existentes.",
     "status": "pendente",
     "criada": "2026-11-28",
-    "prioridade": "alta"
+    "prioridade": "alta",
+    "viral": 3
   },
   {
     "id": "caixa-de-som-bluetooth-potente-o-que-olhar",
@@ -6711,7 +6713,8 @@
     "motivo": "Força 2,75 sem post; guia leva às caixas JBL, Soundcore e i2GO sem exigir produto.",
     "status": "pendente",
     "criada": "2026-11-28",
-    "prioridade": "alta"
+    "prioridade": "alta",
+    "viral": 3
   },
   {
     "id": "fone-bluetooth-com-cancelamento-de-ruido-vale-a-pena",
@@ -6731,7 +6734,8 @@
     "motivo": "ANC tem força 2,3 a 3,2 e nenhum post; JBL Tune Buds 2 ativo como exemplo.",
     "status": "pendente",
     "criada": "2026-11-28",
-    "prioridade": "alta"
+    "prioridade": "alta",
+    "viral": 3
   },
   {
     "id": "review-xiaomi-smart-band-10-vale-a-pena",
@@ -6752,7 +6756,8 @@
     "motivo": "Mi Band tem 8+ termos sem post dedicado; produto ativo; só comparativos existem.",
     "status": "pendente",
     "criada": "2026-11-28",
-    "prioridade": "alta"
+    "prioridade": "alta",
+    "viral": 3
   },
   {
     "id": "como-configurar-impressora-epson-l3250-wifi",
@@ -6769,7 +6774,8 @@
     "motivo": "Tutorial com termo real e poucos concorrentes específicos; seção tutoriais é a que menos tem posts.",
     "status": "pendente",
     "criada": "2026-11-28",
-    "prioridade": "alta"
+    "prioridade": "alta",
+    "viral": 2
   },
   {
     "id": "nintendo-switch-desbloqueado-riscos-garantia-ban",
@@ -6789,7 +6795,8 @@
     "motivo": "Termo de força 3,83 sem post; leitor busca para comprar e precisa dos riscos. Redator deve checar política oficial da Nintendo antes de escrever.",
     "status": "pendente",
     "criada": "2026-11-28",
-    "prioridade": "alta"
+    "prioridade": "alta",
+    "viral": 4
   },
   {
     "id": "ia-gratis-para-fotos-como-editar-celular",
@@ -6809,6 +6816,138 @@
     "motivo": "Força 2,5 sem post; complementa os posts de IA grátis para imagens e vídeos.",
     "status": "pendente",
     "criada": "2026-11-28",
-    "prioridade": "alta"
+    "prioridade": "alta",
+    "viral": 4
+  },
+  {
+    "id": "fortnite-capitao-x-evento-5-dezembro-sem-tempo-horario-recompensas",
+    "titulo": "Fortnite: evento revela o Capitão X em 5 de dezembro; horário e recompensas",
+    "palavra_chave": "fortnite capitão x evento 5 de dezembro",
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/11/28/games-e-consoles/fortnite-evento-sem-tempo-capitao-x-skins-gratis/"
+      },
+      {
+        "nome": "Instant Gaming",
+        "url": "https://news.instant-gaming.com/pt/artigos/23013-epic-vai-revelar-quem-e-o-capitao-x-de-fortnite-a-5-de-dezembro"
+      },
+      {
+        "nome": "Games.gg",
+        "url": "https://games.gg/news/fortnite-captain-x-december-5-reveal/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Evento de fim de capítulo com skins grátis e horário de Brasília (16h, 5/12); muito interesse do público jovem brasileiro. Confirmar horário no canal oficial da Epic antes de publicar.",
+    "status": "pendente",
+    "criada": "2026-11-29",
+    "viral": 4
+  },
+  {
+    "id": "google-play-endereco-telefone-desenvolvedores-publico-fevereiro-2027",
+    "titulo": "Google Play vai exibir endereço e telefone de desenvolvedores: o que muda para quem usa Android",
+    "palavra_chave": "google play endereço telefone desenvolvedores",
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Google Play Console (definição de trader)",
+        "url": "https://support.google.com/googleplay/android-developer/answer/17594752"
+      },
+      {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/nova-regra-da-play-store-pode-revelar-enderecos-e-preocupa-desenvolvedores/"
+      },
+      {
+        "nome": "9to5Google",
+        "url": "https://9to5google.com/2026/11/27/android-app-developers-will-have-to-publicly-post-address-phone-number-in-2027/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Prazo de 1/2/2027 para declarar status e exibição pública em março de 2027; afeta devs brasileiros e ajuda o usuário a checar apps falsos.",
+    "status": "pendente",
+    "criada": "2026-11-29",
+    "viral": 3
+  },
+  {
+    "id": "anthropic-nega-claude-treinado-sabotar-trabalho-o-que-se-sabe",
+    "titulo": "Anthropic nega que o Claude seja treinado para sabotar trabalho: o que se sabe",
+    "palavra_chave": "anthropic claude sabotagem",
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      },
+      {
+        "nome": "Fortune (contexto, jun/2026)",
+        "url": "https://fortune.com/2026/06/10/anthropic-accu-claude-fable-5-limits-capabilities-ai-researchers-developers/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Polêmica que atinge usuários do Claude (já temos conteúdo do Claude no site). Tratar acusações como alegações; resposta da Anthropic veio em posts de porta-voz no X citados pelo TechCrunch. Se não achar segunda fonte, descartar.",
+    "status": "pendente",
+    "criada": "2026-11-29",
+    "viral": 3
+  },
+  {
+    "id": "epic-games-firestone-bread-and-fred-gratis-26-novembro-3-dezembro",
+    "titulo": "Epic Games: Firestone e Bread and Fred ficam grátis até 3 de dezembro",
+    "palavra_chave": "epic games jogos grátis esta semana",
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Epic Games Store (promoções)",
+        "url": "https://store.epicgames.com/pt-BR/free-games"
+      },
+      {
+        "nome": "Epic Games Store, Bread and Fred",
+        "url": "https://store.epicgames.com/pt-BR/p/bread-and-fred-1db362"
+      },
+      {
+        "nome": "Epic Games Store, Firestone",
+        "url": "https://store.epicgames.com/pt-BR/p/firestone-online-idle-rpg-bfd04b"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Dado da API oficial da Epic: promoção 26/11 a 3/12 (16h UTC); próxima, Strange Antiquities, de 3 a 10/12. Série recorrente do site com boa busca semanal.",
+    "status": "pendente",
+    "criada": "2026-11-29",
+    "viral": 4
+  },
+  {
+    "id": "black-friday-operadoras-planos-ate-47-tim-claro-vivo-prazos",
+    "titulo": "Black Friday das operadoras: planos com até 47% de desconto e prazos de TIM, Claro e Vivo",
+    "palavra_chave": "black friday operadoras planos desconto",
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/black-friday-nas-operadoras-descontos-em-planos-chegam-a-47/"
+      },
+      {
+        "nome": "TIM",
+        "url": "https://www.tim.com.br/"
+      },
+      {
+        "nome": "Vivo",
+        "url": "https://vivo.com.br/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Prazos curtos (Vivo até 30/11, TIM até 1/12): serve para a segunda da Cyber Monday. Preços vistos no RJ e variam por cidade; conferir nas páginas das operadoras e datar a informação.",
+    "status": "pendente",
+    "criada": "2026-11-29",
+    "viral": 5
   }
 ]

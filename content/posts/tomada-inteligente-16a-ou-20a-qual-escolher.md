@@ -110,6 +110,8 @@ Depois da compra, o próximo passo é [conectar a tomada inteligente à Alexa](/
 - [ ] O pino combina com a tomada da parede?
 - [ ] Meu Wi-Fi é de 2,4 GHz?
 
+## Para decidir
+
 Quer entender o básico antes? Leia [tomada inteligente: vale a pena e como funciona](/posts/tomada-inteligente-vale-a-pena-como-funciona/). Se a ideia é começar pela luz, veja [lâmpada inteligente ou interruptor inteligente](/posts/lampada-inteligente-ou-interruptor-inteligente-qual-escolher/) ou o [comparativo de lâmpadas inteligentes para Alexa](/posts/melhores-lampadas-inteligentes-alexa/).
 
 ## Qual comprar?
@@ -124,3 +126,7 @@ Na minha leitura, para ar-condicionado a resposta é 16 A ou 20 A, só com aval 
 :::veredito
 Ar-condicionado pede 16 A ou 20 A e aval do fabricante. Para abajur e roteador, 10 A basta.
 :::
+
+## Para decidir
+
+Quer comparar modelos compatíveis com a Alexa lado a lado? Veja as [3 tomadas inteligentes compatíveis com Alexa](/posts/melhores-tomadas-inteligentes-alexa/).
