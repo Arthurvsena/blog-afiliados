@@ -1,65 +1,59 @@
-# Relatório do canal Nexus Tech IA: semana de 16 a 22/11/2026 (Produtor)
+# Relatório do canal Nexus Tech IA: semana de 23 a 29/11/2026 (Produtor)
 
-Fontes: `data/metricas.json` (semana 2026-11-16, `youtube`), `data/youtube.json` (28 dias até 22/11), `data/leitura_canal.json`, `data/visitas.json`, `data/videos.json`, `data/videos/vozes.json` e a pasta `data/videos/roteiros/`. Retenção e CTR por vídeo não foram coletados nesta semana. As views por vídeo são o total desde a publicação, não só da semana. Amostra pequena: os números mostram direção, não prova.
+Fontes: `data/metricas.json` (semana 2026-11-23, `youtube` e `origens`), `data/youtube.json` (28 dias, lido em 28/11), `data/visitas.json`, `data/videos.json`, `data/videos/vozes.json`, `data/relatorio_metricas.md` (Luisa, 30/11) e a pasta `data/videos/roteiros/`. As views por vídeo são o total desde a publicação, não só da semana. Retenção da semana só existe para o Dreamcast (46% nos 2 primeiros dias); o % assistido dos outros vídeos vem de `youtube.json` (28/11). CTR da capa não foi coletado nesta semana. Amostra pequena: os números mostram direção, não prova.
 
 ## 1. Resumo
-| Número | 16 a 22/11 | 2 a 8/11 | Variação |
+| Número | 23 a 29/11 | 16 a 22/11 | Variação |
 |---|---|---|---|
-| Views | 168 | 2.483 | -93% |
-| Horas assistidas | 1,1 | 8,7 | -87% |
-| Inscritos novos | 0 | 1 | -1 |
-| Impressões / CTR | não coletado | 1.549 / 1,4% | n/a |
-| Visitas ao blog vindas do YouTube | 0 | 0 | igual |
+| Views | 1,1 mil (arredondado pelo Studio) | 168 | cerca de 6,5 vezes |
+| Horas assistidas | 3,1 | 1,1 | quase o triplo |
+| Inscritos novos | +1 | 0 | +1 |
+| Visitas ao blog vindas do YouTube | 1 | 0 | a primeira |
 
-A semana de 9 a 15/11 não tem número do YouTube em `metricas.json`. Na janela de 28 dias (`youtube.json`) o canal tem 4.395 views, 51,9% assistido, CTR de capa de 2,0% e +2 inscritos. De 16/11 para 23/11 a janela de 28 dias só subiu 145 views (4.250 para 4.395), o que bate com a semana fraca.
+Na janela de 28 dias (`youtube.json`, 28/11): 5.273 views, 19,0 horas, +3 inscritos, 7.068 impressões, 2,0% de CTR e 49,3% assistido. A janela passou de 4.395 views em 23/11 para 5.273 em 28/11.
 
-**Por que a semana caiu: quase não publicamos.** A grade pede 9 vídeos por semana (`config.yaml > video.grade`). Em `data/videos.json` só há 2 vídeos novos na semana: CNH digital (16/11) e Histórias Tech #3, Tamagotchi (22/11). Os roteiros de 17 a 21/11 foram escritos e 7 deles não aparecem nem em `videos.json` nem na lista do YouTube Studio (`youtube.json`):
-- 17/11: tutorial "Como desbloquear o celular quando esquece a senha" e 60s "PS Store do PS3 e do Vita vai fechar"
-- 18/11: 60s "PS5 atualização 14.23"
-- 19/11: 60s "GTA 6 golpes: 3 armadilhas no lançamento" e Lá Fora "Memória RAM: preço em alta por causa da IA"
-- 20/11: 60s "GTA 6 autosave falha"
-- 21/11: Histórias Tech "Blockbuster x Netflix"
-
-Antes de tirar qualquer conclusão de tema ou voz, é preciso saber onde a publicação (parte B da skill `canal-diario`, no Chrome do dono) parou. Sem vídeo no ar, não há views para medir.
+**Por que a semana subiu: voltamos a publicar.** A grade pede 9 vídeos (`config.yaml > video.grade`); 7 entraram em `videos.json` (contra 2 na semana anterior). Ficaram fora 2 roteiros prontos: o 60s "GTA 6 no PC: site diz 72% e 4 fps" (25/11) e o Histórias Tech #5 "ChatGPT, 4 anos" (29/11). O tutorial do OBS (24/11) está registrado com `voz` e `post` vazios.
 
 ## 2. Vídeos da semana e os que trouxeram gente ao blog
-**Ao blog: nenhum.** `data/visitas.json` não tem nenhuma visita com origem YouTube em todo o período medido, e a semana inteira (44 visitas) também teve 0. Não há "3 vídeos que mais trouxeram gente ao blog" para listar. É a terceira semana seguida com zero, e o motivo é concreto: CNH digital, Vivo Satélite, Histórias Tech #2 e #3 estão em `videos.json` com `post` vazio, ou seja, sem matéria do blog ligada ao vídeo.
+**Ao blog: 1 visita** com origem YouTube na semana (`metricas.json > origens`), a primeira desde que o canal existe. O painel não diz de qual vídeo veio, então não há como listar "os 3 vídeos que mais trouxeram gente". O que dá para dizer: dos Shorts da semana, só 2 tinham post ligado em `videos.json`, os dois apontando para o guia da Black Friday (`black-friday-2026-eletronicos-como-nao-cair-em-preco-falso`): Galaxy A e Procon. Além deles, só o Lá Fora do Xiaomi 18 Pro tinha post. A visita veio na semana em que o canal começou a apontar para o blog, e isso confirma a ação 2 da semana passada.
 
-Views (total desde a publicação, coleta de `metricas.json`, com o % assistido de `youtube.json`):
-| Vídeo | Quadro | Views | % assistido | CTR da capa |
-|---|---|---|---|---|
-| Vivo Satélite: 10 milhões já usaram (13/11) | 60s | 43 | 106,6% | 1,3% (309 impressões) |
-| CNH digital na blitz: print não vale (16/11) | 60s | 35 | 41,0% | 1,9% (156 impressões) |
-| Histórias Tech #2: Xbox (15/11) | historias | 4 | 69,0% | 0% (45 impressões) |
-| Histórias Tech #3: Tamagotchi (22/11) | historias | sem dado | sem dado | sem dado |
+Views por vídeo (total desde a publicação, `metricas.json` de 30/11; % assistido de `youtube.json` de 28/11):
+| Vídeo | Quadro | Voz | Views | % assistido | Post ligado |
+|---|---|---|---|---|---|
+| Black Friday 2026: 17 armadilhas que o Procon listou (24/11) | 60s | Fenrir | 414 | 47,2% | guia da BF |
+| História do Dreamcast (28/11) | historias | Orus | 259 | 46% (2 dias) | não |
+| Galaxy A: preço pode subir até 19% em 2027, rumor (23/11) | 60s | Fenrir | 126 | 44,5% | guia da BF |
+| História do Tamagotchi (22/11, fechou a semana passada) | historias | Orus | 120 | 26,2% | não |
+| WhatsApp agendar mensagem: até 14 dias (26/11) | 60s | Fenrir | 115 | 39,3% | não |
+| Metas de celulares 2027: Xiaomi corta 30 milhões (27/11) | 60s | Fenrir | 83 | 35,3% | não |
+| Xiaomi 18 Pro preço Brasil (26/11) | lafora | Orus | 3 (28/11) | 4,5% | sim |
+| Celular como webcam no OBS (24/11) | tutorial | sem registro | 2 (28/11) | 2,3% | não |
 
-- **Vivo Satélite** é o melhor sinal da semana: 0:32 de vídeo e as pessoas assistem mais de uma vez (106,6%). Abre com um número grande ("10 milhões").
-- **CNH digital** abre com uma regra e perde mais da metade do público (41,0%), o pior 60s da janela.
-- **Xbox** segura (69,0%), mas ninguém clicou na capa: o problema é título e capa, não o vídeo.
+- **Procon** foi o mais visto: 992 impressões na janela de 28 dias, mas só 0,3 hora assistida. Pauta de serviço na semana certa traz gente; o começo não segura (47,2%).
+- **Dreamcast** fez 259 views em 2 dias, mais que o Tamagotchi em uma semana (120). Histórias Tech com console clássico e número no título ("durou 3 anos") puxou mais.
+- **Os 4 60s da semana ficaram abaixo da média do quadro** (57,6%, últimos 10, conta da Luisa): Galaxy A 44,5%, Procon 47,2%, WhatsApp 39,3%, Metas 35,3%.
 
 ## 3. Short x longo (28 dias, `youtube.json`)
 | Formato | Vídeos | Views | Horas | Inscritos | % assistido médio | Impressões |
 |---|---|---|---|---|---|---|
-| Short | 14 | 4.181 | 14,9 | 2 | 59,3% | 1.732 |
-| Longo | 5 | 214 | 2,3 | 1 | 23,1% | 3.265 |
+| Short | 19 | 4.997 | 16,0 | 3 | 53,9% | 3.377 |
+| Longo | 7 | 279 | 2,9 | 1 | 17,9% | 3.685 |
 
-- **O Short é o que funciona**: 95% das views e 87% das horas.
-- **O longo recebe impressões e perde a pessoa no começo**: 3.265 impressões (mais que os Shorts), mas 23,1% assistido. Smartband x smartwatch teve 1.854 impressões e 2,2% de CTR, ou seja, a capa chama e o começo não segura.
-- **Lá Fora, Aqui é o pior quadro**: Chromagraph (10 views, 24,6%) e Xiaomi 18 Pro Max (7 views, 14,5%). Média de 8 views.
-- **Tutorial é o único longo com sinal bom**: "Como ter vários WhatsApp no iOS" teve 4,6% de CTR em 522 impressões e trouxe 1 inscrito com só 71 views.
+- **O Short é o que funciona**: 95% das views e 85% das horas.
+- **O longo recebe mais impressões que o Short e perde a pessoa no começo**: 17,9% assistido em média.
+- **Lá Fora, Aqui é o pior quadro pela 2ª semana**: o Xiaomi 18 Pro saiu na quinta mesmo com o quadro pausado no relatório passado, e fez 3 views e 4,5% assistido. Média do quadro: Chromagraph 10 views, Xiaomi 18 Pro Max 7, Xiaomi 18 Pro 3.
+- **Tutorial segue dividido**: "Vários WhatsApp no iOS" tem 4,7% de CTR em 870 impressões, 120 views e 1 inscrito; o do OBS fez 2 views e 2,3% assistido. O formato funciona quando a dúvida tem busca forte.
 
-## 4. Vozes Fenrir x Orus (decisão da Luisa em `data/videos/vozes.json`)
-Vídeos por voz: Fenrir 8, Orus 6, menos de 10 cada. Nos Shorts, Orus teve 62,5% assistido (3 vídeos) contra 53,2% do Fenrir (6 vídeos), 17% a mais para o Orus. Nos longos, Orus 27,1% (2) contra Fenrir 19,6% (2). Na semana de 9/11 a vantagem era do Fenrir. **Sem 10 vídeos por voz e sem 2 semanas seguidas na mesma direção, fica 50/50.**
-
-Para a medida valer na próxima segunda: Vivo Satélite e Histórias Tech #2 estão com `voz` vazia em `videos.json`, e os Shorts "GTA 6 212 GB" e "Black Friday: 3 sinais de oferta falsa" seguem sem registro. São 4 vídeos que a Luisa não consegue contar por voz.
+## 4. Vozes Fenrir x Orus (decisão da Luisa em `data/videos/vozes.json`, 30/11)
+Vídeos por voz: Fenrir 12 (10 Shorts, 2 longos), Orus 8 (5 Shorts, 3 longos). Shorts: Orus 51,9% assistido (5 vídeos, Dreamcast incluído) contra Fenrir 48,9% (10), 6% a mais para o Orus. Longos: Orus 20,4% (3) contra Fenrir 19,6% (2), 4% a mais. **Diferença menor que 10% e Orus com menos de 10 vídeos: fica 50/50.** É a 2ª semana seguida com Orus na frente nos Shorts, mas a vantagem caiu de 17% para 6%. Atenção: nesta semana todos os 60s saíram com Fenrir e os Histórias Tech com Orus, então a comparação mistura voz e quadro. O tutorial do OBS segue sem `voz` em `videos.json` e não entra na conta.
 
 ## 5. Aprendizados
-1. Número grande na primeira frase segura o 60s (Vivo Satélite 106,6%, PS5 100 milhões 85,7%). Abrir com regra ou dúvida de data derruba (CNH 41,0%, GTA 6 datas 44,6%). É a variável da semana definida pela Luisa.
-2. Histórias Tech retém (Xbox 69,0%), mas depende da capa e do título: Xbox teve 0% de CTR, Orkut teve 1,3% e 348 views.
-3. Views sem link para o blog não viram acesso: 4.395 views em 28 dias e 0 visitas no site.
-4. Sem publicação diária o canal some: a semana com 2 uploads fez 168 views.
+1. **Publicar todo dia traz o canal de volta**: 7 vídeos fizeram 1,1 mil views; 2 vídeos fizeram 168 na semana anterior.
+2. **Número na 1ª frase não bastou**: os 4 60s abriram com número e retiveram em média 41,6%, 16 pontos abaixo da média. O que separa os melhores dos piores é o tema (conta da Luisa): fato confirmado que o espectador sente (Vivo Satélite 106,6%, PS5 100 milhões 85,7%, Anatel 62,2%) contra rumor (Galaxy A) e número de indústria (metas de fábrica, 35,3%).
+3. **Short com post ligado leva gente ao blog**: a primeira visita vinda do YouTube chegou na semana em que 2 Shorts apontaram para o guia da BF.
+4. **Histórias Tech de console clássico puxa views**: Dreamcast 259 em 2 dias, Orkut 350, Tamagotchi 120.
 
-## 6. Três ações para a semana de 23 a 29/11 (Black Friday em 27/11)
-1. **Publicar a grade inteira e registrar tudo** (meta: acessos). Descobrir com o dono por que os vídeos de 17 a 21/11 não foram ao ar (parte B da `canal-diario`) e voltar a 1 vídeo por quadro do dia. Do que ficou parado, ainda valem o tutorial de desbloquear o celular (busca "como..." perene), o Blockbuster x Netflix (história perene) e os golpes do GTA 6, que puxam para a semana da Black Friday. O "PS5 14.23, véspera do GTA 6" venceu e sai da fila. Todo vídeo publicado entra em `videos.json` com `voz` e `post` preenchidos, e quem publicar completa a voz do Vivo Satélite e do Xbox e cadastra os dois Shorts antigos sem registro. Ainda aparece no canal um segundo upload do Smartband (1 view), que deve ficar privado.
-2. **Todo Short leva ao blog e pede para seguir** (meta: acessos e engajamento). A escolha da pauta passa a exigir um post relacionado no blog. Sem post, a pauta só entra se for muito forte. O post vai no comentário fixado e na descrição, e o fim tem uma chamada com motivo concreto ("amanhã tem o próximo"), como a Luisa pediu (mural #104). Nesta semana, os 60s de Black Friday (golpe, preço falso, como conferir oferta) apontam para o guia da Black Friday do blog. Objetivo: a primeira visita com origem YouTube em `visitas.json`.
-3. **Uma variável só, e o Lá Fora pausado** (meta: engajamento). Todos os 60s com 30 a 40 s e um número na primeira frase, comparados com a média de 62,5%. Na quinta (26/11), no lugar do Lá Fora, Aqui, entra um tutorial "como fazer" com termo do `data/vidiq.json`. O roteiro do RAMageddon fica guardado e não sai como Lá Fora nesta semana. Nos longos, a resposta aparece nos primeiros 15 segundos. No Histórias Tech #4, título com ano ou número e capa revisada antes de publicar (o Xbox teve 0% de CTR).
+## 6. Três ações para a semana de 30/11 a 6/12
+1. **Grade inteira no ar e tudo registrado** (meta: acessos). Publicar os 9 vídeos da grade. O Histórias Tech #5 (ChatGPT, 4 anos) já tem roteiro e sai no próximo sábado se não tiver ido ao ar; o GTA 6 no PC (25/11) só entra se a notícia ainda valer. Quem publica completa `voz` e `post` do tutorial do OBS em `videos.json`.
+2. **60s só com fato confirmado que mexe no dia a dia** (meta: engajamento). Variável única da Luisa: preço que já vale, regra, serviço, sem rumor nem número de indústria; 30 a 40 s; comparar com a média de 57,6%. Todo Short leva um post do blog na descrição e no comentário fixado. Com a Black Friday encerrada, o link passa a ser um post perene (tutorial ou lista de energia, que são o que o leitor do blog mais abre segundo a Luisa), não mais o guia da BF. Objetivo: 2 visitas com origem YouTube.
+3. **Lá Fora pausado de verdade, quinta vira tutorial** (meta: acessos). Na quinta (3/12), no lugar do Lá Fora, Aqui, sai um tutorial "como fazer" com termo do `data/vidiq.json` de volume alto e concorrência baixa, com a resposta nos primeiros 15 segundos (o modelo é o "Vários WhatsApp no iOS"). No Histórias Tech, priorizar console ou marca clássica com número no título, como o Dreamcast.

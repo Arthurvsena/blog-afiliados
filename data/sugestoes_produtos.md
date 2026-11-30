@@ -571,3 +571,8 @@ Termos de `data/palavras.json` (Google + Mercado Livre) que estas escolhas atend
   Busca no ML: `Power Bank Xiaomi 10000mAh`
   Linha pronta para o CSV (só falta o link):
   `xiaomi-power-bank-10000,power-banks-carregadores,Power Bank Xiaomi 10.000 mAh,Xiaomi,PRECO,NOTA,AVAL,COLE_O_LINK,,10.000 mAh;Design compacto e leve;Proteção contra sobrecarga,sim`
+
+## 2026-11-30 (curador, Chrome)
+- ✅ Caixa QCY SP2 Mini (`qcy-sp2-mini`, 4,9 com 281): com Xiaomi Compact Speaker 2 e i2GO Essential Sound GO, a pauta de caixas até R$ 100 tem 3 ativas.
+- ✅ Fone QCY T13 ANC (`qcy-t13-anc`, 4,8 com 7.227, anúncio cita modo gamer de baixa latência): reforço para a pauta de TWS gamer.
+- ❌ Redragon Stormrage M718: 4,8 com 57 avaliações no ML. ❌ Intelbras ETW 1001: 5,0 com 7. ❌ Intelbras ETS 1001 Izy: 4,9 com 106. Ficam de fora até passarem de 200.
