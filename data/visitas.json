@@ -1910,6 +1910,186 @@
       "faltou": [
         "Cloudflare Web Analytics pediu login de novo (tela 'Sign in to Cloudflare'); visitas, páginas, origens, celular e youtube não lidos"
       ]
+    },
+    {
+      "dia": "2026-11-28",
+      "visitas": 9,
+      "visualizacoes": 15,
+      "celular_pct": 88.9,
+      "youtube": 0,
+      "paginas": [
+        {
+          "url": "/posts/cabo-usb-c-lightning-qual-comprar-iphone/",
+          "visitas": 5
+        },
+        {
+          "url": "/posts/fone-tws-nao-conecta/",
+          "visitas": 1
+        },
+        {
+          "url": "/",
+          "visitas": 1
+        },
+        {
+          "url": "/posts/carregador-turbo-iphone-usb-c-pd-qual-escolher/",
+          "visitas": 1
+        },
+        {
+          "url": "/posts/carregador-turbo-samsung-qual-comprar/",
+          "visitas": 1
+        }
+      ],
+      "origens": [
+        {
+          "origem": "direto",
+          "visitas": 8
+        },
+        {
+          "origem": "google",
+          "visitas": 1
+        }
+      ],
+      "google": {
+        "dia": "2026-11-28",
+        "cliques": 1,
+        "impressoes": 283,
+        "ctr": 0.4,
+        "posicao": 18.3,
+        "consultas": null,
+        "paginas": [
+          {
+            "url": "/posts/fone-tws-nao-conecta/",
+            "cliques": 1,
+            "impressoes": 7
+          },
+          {
+            "url": "/posts/analise-iphone-14-vale-a-pena-em-2026/",
+            "cliques": 0,
+            "impressoes": 40
+          },
+          {
+            "url": "/posts/xbox-game-pass-ou-ps-plus-qual-assinar/",
+            "cliques": 0,
+            "impressoes": 35
+          },
+          {
+            "url": "/posts/analise-ps4-vale-a-pena-em-2026/",
+            "cliques": 0,
+            "impressoes": 27
+          },
+          {
+            "url": "/posts/analise-iphone-11-vale-a-pena-em-2026/",
+            "cliques": 0,
+            "impressoes": 22
+          }
+        ]
+      },
+      "faltou": [
+        "coletado em 30/11 (dia perdido na rotina anterior); consultas do Google não lidas"
+      ]
+    },
+    {
+      "dia": "2026-11-29",
+      "visitas": 4,
+      "visualizacoes": 6,
+      "celular_pct": 50,
+      "youtube": 0,
+      "paginas": [
+        {
+          "url": "/posts/fone-tws-gamer-baixa-latencia/",
+          "visitas": 1
+        },
+        {
+          "url": "/posts/fone-tws-nao-conecta/",
+          "visitas": 1
+        },
+        {
+          "url": "/",
+          "visitas": 1
+        },
+        {
+          "url": "/posts/melhores-power-banks-20000mah/",
+          "visitas": 1
+        }
+      ],
+      "origens": [
+        {
+          "origem": "direto",
+          "visitas": 3
+        },
+        {
+          "origem": "google",
+          "visitas": 1
+        }
+      ],
+      "google": {
+        "dia": "2026-11-29",
+        "cliques": 1,
+        "impressoes": 349,
+        "ctr": 0.3,
+        "posicao": 16.0,
+        "consultas": [
+          {
+            "termo": "ps plus vs epic games",
+            "cliques": 0,
+            "impressoes": 21
+          },
+          {
+            "termo": "apple tv plus vs xbox game pass",
+            "cliques": 0,
+            "impressoes": 19
+          },
+          {
+            "termo": "xbox game pass ultimate 12 meses",
+            "cliques": 0,
+            "impressoes": 15
+          },
+          {
+            "termo": "code review",
+            "cliques": 0,
+            "impressoes": 12
+          },
+          {
+            "termo": "xbox game pass vs audible",
+            "cliques": 0,
+            "impressoes": 9
+          }
+        ],
+        "paginas": [
+          {
+            "url": "/posts/fone-tws-nao-conecta/",
+            "cliques": 1,
+            "impressoes": 14
+          },
+          {
+            "url": "/posts/xbox-game-pass-ou-ps-plus-qual-assinar/",
+            "cliques": 0,
+            "impressoes": 62
+          },
+          {
+            "url": "/posts/analise-iphone-11-vale-a-pena-em-2026/",
+            "cliques": 0,
+            "impressoes": 29
+          },
+          {
+            "url": "/posts/analise-iphone-14-vale-a-pena-em-2026/",
+            "cliques": 0,
+            "impressoes": 23
+          },
+          {
+            "url": "/posts/fone-tws-so-funciona-um-lado/",
+            "cliques": 0,
+            "impressoes": 20
+          }
+        ],
+        "semana_22_28": {
+          "cliques": 4,
+          "impressoes": 1570,
+          "ctr": 0.3,
+          "posicao": 14.3
+        }
+      },
+      "faltou": []
     }
   ]
 }

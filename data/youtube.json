@@ -1,14 +1,14 @@
 {
-  "atualizado": "2026-11-28",
-  "periodo": "últimos 28 dias (lido em 28/11)",
+  "atualizado": "2026-11-30",
+  "periodo": "últimos 28 dias (lido em 30/11)",
   "canal": {
-    "visualizacoes": 5273,
-    "horas": 19.0,
+    "visualizacoes": 5594,
+    "horas": 20.4,
     "inscritos_saldo": 3,
     "inscritos_total": 1,
-    "impressoes": 7068,
-    "ctr": 2.0,
-    "pct_media": 49.3,
+    "impressoes": 7420,
+    "ctr": 2.1,
+    "pct_media": 48.8,
     "duracao_media": "0:28"
   },
   "videos": [
@@ -35,7 +35,7 @@
       "inscritos": 0,
       "duracao_media": "0:26",
       "pct_media": 57.1,
-      "impressoes": 97,
+      "impressoes": 99,
       "ctr": 1.0
     },
     {
@@ -48,7 +48,7 @@
       "inscritos": 0,
       "duracao_media": "0:33",
       "pct_media": 85.7,
-      "impressoes": 72,
+      "impressoes": 74,
       "ctr": 1.4
     },
     {
@@ -69,12 +69,12 @@
       "tipo": "short",
       "quadro": "60s",
       "duracao": "0:42",
-      "views": 417,
+      "views": 412,
       "horas": 0.3,
       "inscritos": 0,
       "duracao_media": "0:19",
-      "pct_media": 47.2,
-      "impressoes": 992,
+      "pct_media": 46.5,
+      "impressoes": 1021,
       "ctr": 0.6
     },
     {
@@ -100,20 +100,33 @@
       "inscritos": 0,
       "duracao_media": "0:30",
       "pct_media": 49.5,
-      "impressoes": 281,
-      "ctr": 1.1
+      "impressoes": 294,
+      "ctr": 1.0
+    },
+    {
+      "titulo": "História do Dreamcast: o console da Sega que durou 3 anos #shorts",
+      "tipo": "short",
+      "quadro": "historias",
+      "duracao": "1:17",
+      "views": 249,
+      "horas": 1.2,
+      "inscritos": 0,
+      "duracao_media": "0:35",
+      "pct_media": 46.2,
+      "impressoes": 84,
+      "ctr": 4.8
     },
     {
       "titulo": "Smartband ou smartwatch: qual vale para o seu dia a dia?",
       "tipo": "longo",
       "quadro": null,
       "duracao": "3:59",
-      "views": 136,
-      "horas": 1.7,
+      "views": 141,
+      "horas": 1.8,
       "inscritos": 0,
-      "duracao_media": "1:15",
-      "pct_media": 31.6,
-      "impressoes": 1878,
+      "duracao_media": "1:17",
+      "pct_media": 32.5,
+      "impressoes": 1892,
       "ctr": 2.4
     },
     {
@@ -126,47 +139,47 @@
       "inscritos": 1,
       "duracao_media": "0:21",
       "pct_media": 44.5,
-      "impressoes": 92,
-      "ctr": 4.4
+      "impressoes": 97,
+      "ctr": 4.1
     },
     {
       "titulo": "Como ter vários WhatsApp no iOS (passo a passo 2026)",
       "tipo": "longo",
       "quadro": "tutorial",
       "duracao": "4:04",
-      "views": 120,
+      "views": 123,
       "horas": 1.0,
       "inscritos": 1,
-      "duracao_media": "1:01",
-      "pct_media": 25.2,
-      "impressoes": 870,
+      "duracao_media": "1:00",
+      "pct_media": 24.9,
+      "impressoes": 890,
       "ctr": 4.7
-    },
-    {
-      "titulo": "WhatsApp agendar mensagem: até 14 dias #shorts",
-      "tipo": "short",
-      "quadro": "60s",
-      "duracao": "0:37",
-      "views": 113,
-      "horas": 0.1,
-      "inscritos": 0,
-      "duracao_media": "0:14",
-      "pct_media": 39.3,
-      "impressoes": 159,
-      "ctr": 0.6
     },
     {
       "titulo": "História do Tamagotchi: 30 anos do bichinho virtual #shorts",
       "tipo": "short",
       "quadro": "historias",
       "duracao": "1:07",
-      "views": 111,
+      "views": 118,
       "horas": 0.3,
       "inscritos": 0,
-      "duracao_media": "0:17",
-      "pct_media": 26.2,
-      "impressoes": 198,
-      "ctr": 2.5
+      "duracao_media": "0:16",
+      "pct_media": 25.2,
+      "impressoes": 280,
+      "ctr": 2.9
+    },
+    {
+      "titulo": "WhatsApp agendar mensagem: até 14 dias #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:37",
+      "views": 116,
+      "horas": 0.1,
+      "inscritos": 0,
+      "duracao_media": "0:14",
+      "pct_media": 38.5,
+      "impressoes": 190,
+      "ctr": 0.5
     },
     {
       "titulo": "Anatel bloqueio de ligações: regra vale dia 12 #shorts",
@@ -178,8 +191,8 @@
       "inscritos": 0,
       "duracao_media": "0:25",
       "pct_media": 62.2,
-      "impressoes": 113,
-      "ctr": 5.3
+      "impressoes": 117,
+      "ctr": 5.1
     },
     {
       "titulo": "GTA 6 ocupa até 212 GB e dá para baixar antes #shorts",
@@ -193,6 +206,19 @@
       "pct_media": 40.8,
       "impressoes": 32,
       "ctr": 6.3
+    },
+    {
+      "titulo": "Metas de celulares 2027: Xiaomi corta 30 milhões #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:48",
+      "views": 84,
+      "horas": 0.2,
+      "inscritos": 0,
+      "duracao_media": "0:16",
+      "pct_media": 33.6,
+      "impressoes": 80,
+      "ctr": 1.3
     },
     {
       "titulo": "GTA 6 pré-carregamento: 10 ou 12/11? Datas divergem #shorts",
@@ -230,21 +256,8 @@
       "inscritos": 0,
       "duracao_media": "0:16",
       "pct_media": 41.0,
-      "impressoes": 179,
+      "impressoes": 180,
       "ctr": 1.7
-    },
-    {
-      "titulo": "Metas de celulares 2027: Xiaomi corta 30 milhões #shorts",
-      "tipo": "short",
-      "quadro": "60s",
-      "duracao": "0:48",
-      "views": 32,
-      "horas": 0.1,
-      "inscritos": 0,
-      "duracao_media": "0:16",
-      "pct_media": 35.3,
-      "impressoes": 24,
-      "ctr": 0.0
     },
     {
       "titulo": "Black Friday antecipada: 3 regras contra preço falso #shorts",
@@ -256,7 +269,7 @@
       "inscritos": 0,
       "duracao_media": "0:21",
       "pct_media": 56.8,
-      "impressoes": 97,
+      "impressoes": 98,
       "ctr": 3.1
     },
     {
@@ -299,6 +312,19 @@
       "ctr": 1.3
     },
     {
+      "titulo": "Como usar o celular como webcam no OBS (passo a passo 2026)",
+      "tipo": "longo",
+      "quadro": "tutorial",
+      "duracao": "4:39",
+      "views": 7,
+      "horas": 0.0,
+      "inscritos": 0,
+      "duracao_media": "0:36",
+      "pct_media": 13.0,
+      "impressoes": 23,
+      "ctr": 4.4
+    },
+    {
       "titulo": "História do Xbox: o console que dava prejuízo #shorts",
       "tipo": "short",
       "quadro": "historias",
@@ -308,7 +334,7 @@
       "inscritos": 0,
       "duracao_media": "0:42",
       "pct_media": 69.0,
-      "impressoes": 58,
+      "impressoes": 61,
       "ctr": 0.0
     },
     {
@@ -321,20 +347,7 @@
       "inscritos": 0,
       "duracao_media": "0:14",
       "pct_media": 4.5,
-      "impressoes": 5,
-      "ctr": 0.0
-    },
-    {
-      "titulo": "Como usar o celular como webcam no OBS (passo a passo 2026)",
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "duracao": "4:39",
-      "views": 2,
-      "horas": 0.0,
-      "inscritos": 0,
-      "duracao_media": "0:06",
-      "pct_media": 2.3,
-      "impressoes": 19,
+      "impressoes": 6,
       "ctr": 0.0
     },
     {
@@ -415,6 +428,11 @@
     {
       "dia": "2026-11-28",
       "visualizacoes_28d": 5273,
+      "inscritos_saldo_28d": 3
+    },
+    {
+      "dia": "2026-11-30",
+      "visualizacoes_28d": 5594,
       "inscritos_saldo_28d": 3
     }
   ],
