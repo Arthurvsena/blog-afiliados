@@ -255,11 +255,17 @@
   },
   {
    "slug": "a-ovelha-perdida",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-11-30",
+   "release": "biblia-2026-11-30",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "o-semeador",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-11-30",
+   "release": "biblia-2026-11-30",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "a-mulher-samaritana",
