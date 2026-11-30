@@ -332,6 +332,20 @@
       "segundos": 76.7,
       "publica_em": "2026-11-28 16:30",
       "status": "programado"
+    },
+    {
+      "data": "2026-11-30",
+      "tipo": "short",
+      "quadro": "60s",
+      "numero": null,
+      "slug": "2026-11-30-vendas-pc-caem-20-memoria-idc",
+      "post": "black-friday-2026-eletronicos-como-nao-cair-em-preco-falso",
+      "titulo": "Vendas de PC caem 20% em um ano: a culpa é da memória #shorts",
+      "url": "https://youtu.be/cSmrAG-vmho",
+      "voz": "gemini:Orus",
+      "segundos": 44.0,
+      "publica_em": "2026-11-30 18:00",
+      "status": "programado"
     }
   ]
 }
