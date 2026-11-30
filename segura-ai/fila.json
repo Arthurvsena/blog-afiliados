@@ -137,11 +137,25 @@
   },
   {
    "slug": "tomada-molhada",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-11-30",
+   "release": "segura-2026-11-30",
+   "voz": "gemini:Orus",
+   "teste": {
+    "legenda": "curta",
+    "hashtags": "amplas"
+   }
   },
   {
    "slug": "disjuntor-desarmando",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-11-30",
+   "release": "segura-2026-11-30",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "legenda": "pergunta",
+    "hashtags": "casa"
+   }
   },
   {
    "slug": "panela-esquecida",
