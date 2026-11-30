@@ -1,13 +1,13 @@
 {
-  "ultima_execucao": "2026-11-29T07:45",
+  "ultima_execucao": "2026-11-30T07:51",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Coordenei a rotina: 2 notícias, 1 tutorial, 1 análise, 2 guias de compra e 3 posts atualizados."
+      "tarefa": "Coordenei a rotina: 3 notícias, 1 tutorial, 1 análise, 1 guia de compra e 1 post atualizado."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Achei 5 pautas de notícia da Black Friday, Epic, Fortnite, Google Play e IA; 2 foram escritas hoje."
+      "tarefa": "Achei 5 pautas novas (GTA 6, Google Home, Fortnite, Galaxy S26 Ultra, limite do ChatGPT); escrevemos 3 hoje, mais o tutorial de memória da IA."
     },
     "curador": {
       "status": "ocioso",
@@ -15,27 +15,27 @@
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi as notícias das operadoras e da Epic, o tutorial de IA para fotos, a análise do Switch desbloqueado e as listas de headset e tomadas."
+      "tarefa": "Escrevi as notícias de GTA 6, Google Home e Fortnite, o tutorial de memória da IA, a análise do Galaxy A56 e o guia de Alexa com iPhone."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 6 posts do dia e liguei as tomadas e os headsets por links internos."
+      "tarefa": "Revisei título, descrição e links dos 6 posts novos e tirei do GTA 6 e do A56 o que não tinha fonte aberta."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Atualizei o review do power bank Ugreen e liguei a notícia da Vivo aos guias do A57."
+      "tarefa": "Atualizei o post de fone Bluetooth ou com fio com links para os guias recentes."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Coloquei capa em 5 posts e montei tabelas e vereditos nos posts de hoje."
+      "tarefa": "Coloquei foto e componentes nos 6 posts novos; Fortnite e memória da IA ficaram com logo."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Conferi as chamadas de compra dos 6 posts e coloquei o Anker MagGo no post do iPhone 12."
+      "tarefa": "Liguei os posts novos a ofertas do catálogo (Echo Dot, tomadas, carregadores, headsets) sem preço no texto."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei notas às pautas e escrevi os textos de rede dos 6 posts novos."
+      "tarefa": "Dei notas às pautas e escrevi os textos de WhatsApp, X, Instagram e TikTok dos 6 posts em data/redes.md."
     },
     "produtor": {
       "status": "ok",
@@ -67,7 +67,7 @@
     },
     "marketing": {
       "status": "ok",
-      "tarefa": "29/11: Black Friday no topo até 30/11 (Cyber Monday coberto). Natal entra 01/12, banners ok. Sem cupons novos. Página oficial do ML deu 403, data mantida da conferência de 27/11."
+      "tarefa": "30/11: sem cupons novos. Black Friday/Cyber Monday no ar até hoje, Natal entra amanhã (01/12) com 9 produtos de nota 4,8+ e banners regerados. Página oficial do ML deu 403, nada novo inventado."
     },
     "seg_testador": {
       "status": "ok",
@@ -75,41 +75,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-22",
-      "agente": "vendas",
-      "texto": "Chamadas de compra no comparativo de teclado."
-    },
-    {
-      "data": "2026-11-22",
-      "agente": "designer",
-      "texto": "Capas e diagramação de 6 posts."
-    },
-    {
-      "data": "2026-11-22",
-      "agente": "viral",
-      "texto": "Textos de rede de 6 posts."
-    },
-    {
-      "data": "2026-11-23",
-      "agente": "analista",
-      "texto": "Leitura diária: 4 visitas em 22/11 (todas diretas); semana 44 visitas, 4 do Google; canal 4.395 views e +2 inscritos."
-    },
-    {
-      "data": "2026-11-23",
-      "agente": "seg_animador",
-      "texto": "Animei 1 vídeo(s) em 3D do Segura Aí: trocar-lampada "
-    },
-    {
-      "data": "2026-11-23",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
-    },
-    {
-      "data": "2026-11-23",
-      "agente": "seg_roteirista",
-      "texto": "Lote de roteiros do Segura Aí 3D pronto"
-    },
     {
       "data": "2026-11-23",
       "agente": "pesquisador",
@@ -374,6 +339,41 @@
       "data": "2026-11-29",
       "agente": "seg_publicador",
       "texto": "Chrome indisponível"
+    },
+    {
+      "data": "2026-11-30",
+      "agente": "redator",
+      "texto": "Escrevi 6 posts: GTA 6, Google Home, Fortnite, memória da IA, Galaxy A56 e Alexa com iPhone."
+    },
+    {
+      "data": "2026-11-30",
+      "agente": "pesquisador",
+      "texto": "Trouxe 5 pautas de notícia do dia."
+    },
+    {
+      "data": "2026-11-30",
+      "agente": "seo",
+      "texto": "Revisei os 6 posts novos."
+    },
+    {
+      "data": "2026-11-30",
+      "agente": "viral",
+      "texto": "Textos de redes dos 6 posts prontos."
+    },
+    {
+      "data": "2026-11-30",
+      "agente": "vendas",
+      "texto": "Ofertas ligadas nos posts novos."
+    },
+    {
+      "data": "2026-11-30",
+      "agente": "designer",
+      "texto": "Fotos e componentes nos posts novos."
+    },
+    {
+      "data": "2026-11-30",
+      "agente": "atualizador",
+      "texto": "Atualizei o post de fone Bluetooth ou com fio."
     }
   ]
 }

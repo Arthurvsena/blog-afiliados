@@ -2,6 +2,72 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-11-30 · Alexa compatível com iPhone? Sim: como configurar e limites
+Link: https://nexustechai.com.br/posts/alexa-compativel-com-iphone-como-usar/
+- WhatsApp: Alexa funciona no iPhone, mas o app pede iOS 17 ou mais novo. E ela não conversa com a Siri. Passo a passo: https://nexustechai.com.br/posts/alexa-compativel-com-iphone-como-usar/
+- X: A Alexa roda no iPhone, em português, e configura o Echo Dot inteiro pelo app. Pela App Store, precisa de iOS 17 ou mais novo. Não integra com a Siri. https://nexustechai.com.br/posts/alexa-compativel-com-iphone-como-usar/
+- Instagram (legenda): Tem iPhone e quer um Echo em casa? Dá certo.
+  O app Amazon Alexa está na App Store, em português.
+  Exige iOS 17 ou mais novo e não fala com a Siri.
+  Passo a passo no link da bio.
+  #alexa #iphone #casainteligente
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Alexa funciona no iPhone? Funciona." [2-8 s] O app Amazon Alexa está na App Store, em português. [8-14 s] Mas a versão atual pede iOS 17 ou mais novo. [14-18 s] E ela não se integra com a Siri. [18-20 s] "Passo a passo no link da bio."
+
+## 2026-11-30 · Review celular Samsung A56: só vale com desconto de verdade
+Link: https://nexustechai.com.br/posts/samsung-galaxy-a56-vale-a-pena-review/
+- WhatsApp: Galaxy A56 na Black Friday? Lançou a R$ 2.999 e o Canaltech só via sentido perto de R$ 1.800 a R$ 1.900. Veja antes de comprar: https://nexustechai.com.br/posts/samsung-galaxy-a56-vale-a-pena-review/
+- X: Galaxy A56: tela de 120 Hz, IP67 e chip melhor que o do A55, mas câmeras só ok e carregador da caixa mais lento que os 45 W. Só vale com desconto de verdade. https://nexustechai.com.br/posts/samsung-galaxy-a56-vale-a-pena-review/
+- Instagram (legenda): Galaxy A56 está em oferta? Calma antes de comprar.
+  Tela de 120 Hz, IP67 e NFC, mas câmeras só ok.
+  Lançou a R$ 2.999; a faixa que o Canaltech achava justa era R$ 1.800 a R$ 1.900.
+  Análise completa no link da bio.
+  #galaxya56 #samsung #blackfriday
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Galaxy A56 em promoção? Veja isto antes." [2-8 s] Tela de 120 Hz, IP67 e chip melhor que o do A55. [8-14 s] Mas as câmeras são só ok e o carregador da caixa não usa os 45 W. [14-18 s] Lançou a R$ 2.999; só valia perto de R$ 1.800 a R$ 1.900. [18-20 s] "Análise completa no link da bio."
+
+## 2026-11-30 · Fortnite Capitão X: evento 5 de dezembro às 16h e prêmios
+Link: https://nexustechai.com.br/posts/fortnite-capitao-x-evento-5-dezembro-sem-tempo-horario-recompensas/
+- WhatsApp: Fortnite revela o Capitão X sábado (5/12) às 16h de Brasília. Quem entrar ganha traje dourado. Termine a partida antes das 15h20: https://nexustechai.com.br/posts/fortnite-capitao-x-evento-5-dezembro-sem-tempo-horario-recompensas/
+- X: A Epic promete revelar o Capitão X do Fortnite sábado, 5/12, às 16h (Brasília). Participar dá traje dourado aleatório. A partir das 15h20 as outras listas ficam bloqueadas. https://nexustechai.com.br/posts/fortnite-capitao-x-evento-5-dezembro-sem-tempo-horario-recompensas/
+- Instagram (legenda): Sábado às 16h o Fortnite promete mostrar quem é o Capitão X.
+  Quem entrar no evento ganha um traje dourado aleatório.
+  Tem brinde de login das 11h às 17h.
+  Atenção: às 15h20 as outras partidas travam. Link na bio.
+  #fortnite #capitaox #games
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Sábado o Fortnite promete tirar a máscara do Capitão X." [2-8 s] Evento às 16h de Brasília, uma única vez. [8-14 s] Quem entrar ganha traje dourado aleatório, e o login rende brindes. [14-18 s] Às 15h20 as outras partidas travam, então termine a sua antes. [18-20 s] "Horário e prêmios no link da bio."
+
+## 2026-11-30 · Memória ChatGPT: como desativar (e no Gemini e no Claude)
+Link: https://nexustechai.com.br/posts/memoria-chatgpt-como-desativar-gemini-claude/
+- WhatsApp: ChatGPT, Gemini e Claude guardam memórias suas. Desligar o recurso não apaga o que já foi salvo. Passo a passo dos 3: https://nexustechai.com.br/posts/memoria-chatgpt-como-desativar-gemini-claude/
+- X: Desligar a memória do ChatGPT não apaga o que ele já guardou sobre você, e apagar o chat também não garante. Caminho de cada menu no ChatGPT, Gemini e Claude: https://nexustechai.com.br/posts/memoria-chatgpt-como-desativar-gemini-claude/
+- Instagram (legenda): Você desligou a memória do ChatGPT? Ele ainda lembra do que já salvou.
+  Desligar só para de criar memórias novas. As antigas ficam até você excluir.
+  Mostramos o caminho no ChatGPT, no Gemini e no Claude.
+  Passo a passo no link da bio.
+  #chatgpt #privacidade #ia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Desligou a memória do ChatGPT? Ele ainda lembra de você." [2-8 s] Desligar só impede memórias novas. [8-14 s] As antigas ficam até você excluir cada item, e apagar o chat não basta. [14-18 s] Gemini e Claude têm o mesmo botão, em outro menu. [18-20 s] "Passo a passo no link da bio."
+
+## 2026-11-30 · Google Home com Gemini no Brasil: sem data, idioma ou preço
+Link: https://nexustechai.com.br/posts/google-home-gemini-brasil-chave-digital-wallet-novembro/
+- WhatsApp: O Google Home com Gemini vai chegar ao Brasil, mas o Google não disse data, idioma nem preço. Detalhes: https://nexustechai.com.br/posts/google-home-gemini-brasil-chave-digital-wallet-novembro/
+- X: O Google colocou o Brasil entre os 6 novos países do Gemini for Home, mas não informou data, idioma nem se terá assinatura. A chave digital da porta no Wallet é só para Android. https://nexustechai.com.br/posts/google-home-gemini-brasil-chave-digital-wallet-novembro/
+- Instagram (legenda): Gemini na casa inteligente: o Brasil está na lista.
+  Mas o Google não disse data, idioma nem preço.
+  A chave digital da porta no Wallet é só para Android e exige fechadura compatível.
+  Por enquanto, não compre nada por causa disso. Link na bio.
+  #googlehome #gemini #casainteligente
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "O Gemini vai para a sua casa no Brasil, mas tem um porém." [2-8 s] O Google confirmou o Brasil entre 6 novos países. [8-14 s] Só não disse data, idioma nem se vai cobrar assinatura. [14-18 s] A chave digital da porta no Wallet é só para Android. [18-20 s] "Detalhes no link da bio."
+
+## 2026-11-30 · GTA 6 vendas: 53 milhões na 1ª semana é estimativa
+Link: https://nexustechai.com.br/posts/gta-6-53-milhoes-copias-primeira-semana-alinea/
+- WhatsApp: Circula que GTA 6 vendeu 53 milhões em 1 semana. É estimativa da Alinea, não balanço. O oficial da Take-Two é US$ 3,79 bi no varejo do 1º dia: https://nexustechai.com.br/posts/gta-6-53-milhoes-copias-primeira-semana-alinea/
+- X: GTA 6 teria vendido 53 milhões de cópias em 7 dias, mas é estimativa da Alinea Analytics, sem método divulgado. O que a Take-Two confirmou: US$ 3,79 bi em vendas no varejo no 1º dia. https://nexustechai.com.br/posts/gta-6-53-milhoes-copias-primeira-semana-alinea/
+- Instagram (legenda): 53 milhões de GTA 6 em uma semana? Calma, é estimativa.
+  A Alinea Analytics calcula US$ 4,7 bi, mas não mostrou o método.
+  A Take-Two só confirmou US$ 3,79 bi no varejo do 1º dia.
+  Tabela do que é oficial e do que é palpite no link da bio.
+  #gta6 #games #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "GTA 6 vendeu 53 milhões? Não é bem assim." [2-8 s] Esse número é estimativa da consultoria Alinea, sem método aberto. [8-14 s] O que a Take-Two confirmou: US$ 3,79 bilhões no varejo no primeiro dia. [14-18 s] Total oficial da semana, só no balanço. [18-20 s] "Detalhes no link da bio."
+
 ## 2026-11-29 · Tomada inteligente compatível Alexa: 3 modelos para escolher
 Link: https://nexustechai.com.br/posts/melhores-tomadas-inteligentes-alexa/
 - WhatsApp: Tomada inteligente para a Alexa: 10 A, 16 A ou 20 A? Veja qual serve para abajur, ventilador ou carga maior: https://nexustechai.com.br/posts/melhores-tomadas-inteligentes-alexa/

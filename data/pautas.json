@@ -5896,9 +5896,10 @@
     "tipo": "guia",
     "produtos_necessarios": 0,
     "motivo": "Maior força da casa inteligente sem cobertura (3,67); fecha a lacuna dos posts de Alexa e Echo Dot.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-24",
-    "viral": 3
+    "viral": 3,
+    "post": "alexa-compativel-com-iphone-como-usar"
   },
   {
     "id": "ia-gratis-para-criar-imagens-como-fazer",
@@ -6194,7 +6195,7 @@
     "produtos_necessarios": 0,
     "motivo": "Lancada em 13/11; inicialmente so ChatGPT Pro 18+ nos EUA com cartao americano, funciona via dots. Angulo Black Friday: o que da e o que nao da para usar no Brasil. Abrir pagina oficial para confirmar elegibilidade antes de escrever.",
     "prioridade": "hoje",
-    "status": "pendente",
+    "status": "descartada",
     "criada": "2026-11-26",
     "viral": 2
   },
@@ -6367,10 +6368,11 @@
     "tipo": "analise",
     "produtos_necessarios": 0,
     "motivo": "Intermediário Samsung muito buscado na Black Friday; segue o modelo do post do Galaxy A07.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-26",
     "prioridade": "hoje",
-    "viral": 3
+    "viral": 2,
+    "post": "samsung-galaxy-a56-vale-a-pena-review"
   },
   {
     "id": "gemini-google-para-estudantes-ai-plus-12-meses-ate-31-dezembro",
@@ -6650,10 +6652,11 @@
     "tipo": "lista",
     "produtos_necessarios": 4,
     "motivo": "Havit, Redragon, JBL e HyperX ativos; termos de marca com forca 3,6 a 4,0 agrupados.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-28",
     "prioridade": "alta",
-    "viral": 3
+    "viral": 2,
+    "post": "melhores-headsets-gamer-pc-ate-200"
   },
   {
     "id": "melhores-mouses-gamer-sem-fio-redragon",
@@ -6693,10 +6696,11 @@
     "tipo": "lista",
     "produtos_necessarios": 3,
     "motivo": "Subnicho sem lista de tomadas, só guias; 3 tomadas ativas no catálogo, linka os guias existentes.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-28",
     "prioridade": "alta",
-    "viral": 3
+    "viral": 2,
+    "post": "melhores-tomadas-inteligentes-alexa"
   },
   {
     "id": "caixa-de-som-bluetooth-potente-o-que-olhar",
@@ -6714,7 +6718,7 @@
     "status": "pendente",
     "criada": "2026-11-28",
     "prioridade": "alta",
-    "viral": 3
+    "viral": 2
   },
   {
     "id": "fone-bluetooth-com-cancelamento-de-ruido-vale-a-pena",
@@ -6735,7 +6739,7 @@
     "status": "pendente",
     "criada": "2026-11-28",
     "prioridade": "alta",
-    "viral": 3
+    "viral": 2
   },
   {
     "id": "review-xiaomi-smart-band-10-vale-a-pena",
@@ -6793,10 +6797,11 @@
     "tipo": "analise",
     "produtos_necessarios": 0,
     "motivo": "Termo de força 3,83 sem post; leitor busca para comprar e precisa dos riscos. Redator deve checar política oficial da Nintendo antes de escrever.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-28",
     "prioridade": "alta",
-    "viral": 4
+    "viral": 4,
+    "post": "nintendo-switch-desbloqueado-riscos-garantia-ban"
   },
   {
     "id": "ia-gratis-para-fotos-como-editar-celular",
@@ -6814,10 +6819,11 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Força 2,5 sem post; complementa os posts de IA grátis para imagens e vídeos.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-28",
     "prioridade": "alta",
-    "viral": 4
+    "viral": 4,
+    "post": "ia-gratis-para-fotos-como-editar-celular"
   },
   {
     "id": "fortnite-capitao-x-evento-5-dezembro-sem-tempo-horario-recompensas",
@@ -6842,9 +6848,10 @@
     "produtos_necessarios": 0,
     "prioridade": "hoje",
     "motivo": "Evento de fim de capítulo com skins grátis e horário de Brasília (16h, 5/12); muito interesse do público jovem brasileiro. Confirmar horário no canal oficial da Epic antes de publicar.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-29",
-    "viral": 4
+    "viral": 4,
+    "post": "fortnite-capitao-x-evento-5-dezembro-sem-tempo-horario-recompensas"
   },
   {
     "id": "google-play-endereco-telefone-desenvolvedores-publico-fevereiro-2027",
@@ -6919,9 +6926,10 @@
     "produtos_necessarios": 0,
     "prioridade": "hoje",
     "motivo": "Dado da API oficial da Epic: promoção 26/11 a 3/12 (16h UTC); próxima, Strange Antiquities, de 3 a 10/12. Série recorrente do site com boa busca semanal.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-29",
-    "viral": 4
+    "viral": 4,
+    "post": "epic-games-firestone-bread-and-fred-gratis-26-novembro-3-dezembro"
   },
   {
     "id": "black-friday-operadoras-planos-ate-47-tim-claro-vivo-prazos",
@@ -6946,8 +6954,139 @@
     "produtos_necessarios": 0,
     "prioridade": "hoje",
     "motivo": "Prazos curtos (Vivo até 30/11, TIM até 1/12): serve para a segunda da Cyber Monday. Preços vistos no RJ e variam por cidade; conferir nas páginas das operadoras e datar a informação.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-29",
-    "viral": 5
+    "viral": 5,
+    "post": "black-friday-operadoras-planos-ate-47-tim-claro-vivo-prazos"
+  },
+  {
+    "id": "gta-6-53-milhoes-copias-primeira-semana-estimativa-alinea",
+    "titulo": "GTA 6 teria vendido 53 milhões de cópias na 1ª semana: o que é estimativa e o que a Take-Two confirmou",
+    "palavra_chave": "gta 6 vendas",
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Outer Space",
+        "url": "https://www.outerspace.com.br/gta-vi-teria-vendido-53-milhoes-de-copias-na-primeira-semana-estima-alinea-analytics"
+      },
+      {
+        "nome": "Make Tech Easier",
+        "url": "https://maketecheasier.com/alinea-analytics-gta-6-53-million-first-week/"
+      },
+      {
+        "nome": "Tribuna do Planalto",
+        "url": "https://tribunadoplanalto.com.br/gta-6-pode-ter-vendido-53-milhoes-de-copias-na-primeira-semana-estima-consultoria/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "53 milhões é estimativa da Alinea Analytics (US$ 4,7 bi); o único dado oficial da Take-Two é 32,5 milhões e US$ 3,79 bi no varejo até 19/11. Tratar como estimativa, não como comunicado. Não repetir o post de 23/11 (19 milhões, Sensor Tower).",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-11-30",
+    "viral": 4,
+    "post": "gta-6-53-milhoes-copias-primeira-semana-alinea"
+  },
+  {
+    "id": "chatgpt-codex-work-limite-uso-compartilhado-dezembro-plus-pro",
+    "titulo": "ChatGPT, Codex e Work vão dividir o mesmo limite de uso em dezembro: o que muda no Plus e no Pro",
+    "palavra_chave": "chatgpt limite de uso",
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "Central de Ajuda da OpenAI",
+        "url": "https://help.openai.com/pt-br/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
+      },
+      {
+        "nome": "Estadão",
+        "url": "https://www.estadao.com.br/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Oficial: a partir de dezembro, Plus, Pro e Business têm franquia compartilhada (em tokens); modo Instantâneo não consome; dá para comprar créditos. Mexe com assinante brasileiro. Sem data exata do dia; não inventar. Confirmar a URL da matéria do Estadão antes de publicar (usar só a ajuda da OpenAI se não achar).",
+    "prioridade": "hoje",
+    "status": "pendente",
+    "criada": "2026-11-30",
+    "viral": 3
+  },
+  {
+    "id": "google-home-gemini-brasil-chave-digital-wallet-novembro",
+    "titulo": "Google Home: Gemini for Home chega ao Brasil e Wallet ganha chave digital para a porta",
+    "palavra_chave": "google home gemini brasil",
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Blog do Google (Google Home, novembro de 2026)",
+        "url": "https://blog.google/products-and-platforms/devices/google-nest/google-home-updates-november-2026/"
+      },
+      {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/gemini-agora-pode-analisar-imagens-de-cameras-ao-vivo-no-google-home/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Fonte primária (17/11): Gemini for Home chega a 6 países, incluindo o Brasil; chave digital no Wallet é recurso de Android. O Google não diz idioma, data nem assinatura no Brasil, e os recursos premium (áudio nas câmeras) exigem Premium Advanced sem previsão aqui: escrever com essa cautela. Liga com os posts de Alexa/casa inteligente.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-11-30",
+    "viral": 4,
+    "post": "google-home-gemini-brasil-chave-digital-wallet-novembro"
+  },
+  {
+    "id": "galaxy-s26-ultra-one-ui-9-5-retrato-5x-beta-chega-ao-brasil",
+    "titulo": "Galaxy S26 Ultra ganha retrato em 5x com a One UI 9.5 beta: quando chega ao Brasil?",
+    "palavra_chave": "galaxy s26 ultra one ui 9.5",
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/smartphone/galaxy-s26-ultra-ganha-novidade-na-camera-as-vesperas-do-s27-ultra/"
+      },
+      {
+        "nome": "SamMobile (changelog One UI 9.5 beta)",
+        "url": "https://www.sammobile.com/2026/11/18/galaxy-s26-one-ui-9-5-new-features-improvements-changelog/"
+      },
+      {
+        "nome": "Notebookcheck",
+        "url": "https://notebookcheck.net/Samsung-Galaxy-S26-Ultra-gets-new-camera-features-with-One-UI-9-5.1454637.0.html"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Retrato em 5x com a teleobjetiva de 50 MP, só na beta (EUA, UK, Alemanha, Índia, Coreia do Sul, Polônia; Brasil não citado; sem data da estável). Usa termos de Galaxy S26 que já têm busca. Não afirmar 'Zoom Enhancer' nem 24 MP sem fonte confirmada (a SamMobile não cita 5x; o 5x vem do Canaltech e do Notebookcheck).",
+    "prioridade": "hoje",
+    "status": "pendente",
+    "criada": "2026-11-30",
+    "viral": 3
+  },
+  {
+    "id": "chatgpt-gemini-claude-memoria-como-ver-e-desligar",
+    "titulo": "ChatGPT, Gemini e Claude lembram de você: como ver e desligar a memória da IA",
+    "palavra_chave": "memória chatgpt como desativar",
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "Central de Ajuda da OpenAI: Memória no ChatGPT",
+        "url": "https://help.openai.com/pt-br/articles/8590148-memory-in-chatgpt"
+      },
+      {
+        "nome": "Canaltech: Claude relembra chats anteriores",
+        "url": "https://canaltech.com.br/apps/claude-segue-o-chatgpt-e-agora-relembra-chats-anteriores-automaticamente/"
+      },
+      {
+        "nome": "Canaltech: gerenciar memória do ChatGPT",
+        "url": "https://canaltech.com.br/apps/como-gerenciar-sua-memoria-e-historico-de-conversas-no-chatgpt/"
+      }
+    ],
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Gancho de 30/11 (Exame e iMasters tratam da memória das IAs); passo a passo com as páginas oficiais. Privacidade e uso diário: interesse alto. Caminho no Claude: Configurações, Recursos, memória; desligar não apaga as conversas no ChatGPT. Conferir os menus no app antes de escrever; Gemini só com fonte oficial aberta.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-11-30",
+    "viral": 4,
+    "post": "memoria-chatgpt-como-desativar-gemini-claude"
   }
 ]
