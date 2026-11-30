@@ -164,7 +164,21 @@
   {
    "slug": "pano-no-fogao",
    "status": "pronto"
-  }
+  },
+  {"slug": "gas-cheiro-interruptor", "status": "pronto"},
+  {"slug": "incendio-eletrico-agua", "status": "pronto"},
+  {"slug": "fumaca-incendio-agachar", "status": "pronto"},
+  {"slug": "tomada-quente-plug-derretido", "status": "pronto"},
+  {"slug": "botijao-perto-tomada", "status": "pronto"},
+  {"slug": "chuveiro-trocar-resistencia", "status": "pronto"},
+  {"slug": "extintor-onde-colocar", "status": "pronto"},
+  {"slug": "fio-emenda-fita", "status": "pronto"},
+  {"slug": "trocar-tomada-sem-testar", "status": "pronto"},
+  {"slug": "secador-perto-da-pia", "status": "pronto"},
+  {"slug": "gas-antes-de-viajar", "status": "pronto"},
+  {"slug": "meia-no-piso-liso", "status": "pronto"},
+  {"slug": "caixa-no-corredor", "status": "pronto"},
+  {"slug": "chuveiro-fio-terra", "status": "pronto"}
  ],
  "ideias": []
 }
