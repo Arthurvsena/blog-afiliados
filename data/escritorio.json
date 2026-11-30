@@ -71,15 +71,10 @@
     },
     "seg_testador": {
       "status": "ok",
-      "tarefa": "Testando legenda × hashtags; sem vencedor ainda (dados insuficientes)"
+      "tarefa": "Testando: nenhum vencedor; todos param em 115–135 views, teste passa para gancho × duração"
     }
   },
   "historico": [
-    {
-      "data": "2026-11-23",
-      "agente": "analista",
-      "texto": "Leitura diária: 4 visitas em 22/11 (todas diretas); semana 44 visitas, 4 do Google; canal 4.395 views e +2 inscritos."
-    },
     {
       "data": "2026-11-23",
       "agente": "seg_animador",
@@ -374,6 +369,11 @@
       "data": "2026-11-30",
       "agente": "seg_roteirista",
       "texto": "Escrevi 14 roteiros novos do Segura Aí 3D"
+    },
+    {
+      "data": "2026-11-30",
+      "agente": "seg_testador",
+      "texto": "Testando: nenhum vencedor; todos param em 115–135 views, teste passa para gancho × duração"
     }
   ]
 }
