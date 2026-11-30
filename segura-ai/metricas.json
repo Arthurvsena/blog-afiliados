@@ -275,6 +275,46 @@
     "horario": "19:15"
    },
    "leituras": []
+  },
+  "escada-domestica": {
+   "tiktok_id": null,
+   "publicado": "2026-12-01 19:15",
+   "teste": {
+    "legenda": "pergunta",
+    "hashtags": "poucas",
+    "horario": "19:15"
+   },
+   "leituras": []
+  },
+  "tomada-crianca": {
+   "tiktok_id": null,
+   "publicado": "2026-12-02 12:15",
+   "teste": {
+    "legenda": "completa",
+    "hashtags": "nicho",
+    "horario": "12:15"
+   },
+   "leituras": []
+  },
+  "tomada-molhada": {
+   "tiktok_id": null,
+   "publicado": "2026-12-02 19:15",
+   "teste": {
+    "legenda": "curta",
+    "hashtags": "amplas",
+    "horario": "19:15"
+   },
+   "leituras": []
+  },
+  "disjuntor-desarmando": {
+   "tiktok_id": null,
+   "publicado": "2026-12-03 12:15",
+   "teste": {
+    "legenda": "pergunta",
+    "hashtags": "casa",
+    "horario": "12:15"
+   },
+   "leituras": []
   }
  },
  "historico": [

@@ -52,5 +52,29 @@
   "titulo": "Água em fogo de aparelho ligado? O fogo tá ganhando de você",
   "data": "2026-12-01 12:15",
   "tiktok": "agendado no TikTok Studio em 28/11"
+ },
+ {
+  "slug": "escada-domestica",
+  "titulo": "Você sobe na escada do jeito errado? A escada tá ganhando de você",
+  "data": "2026-12-01 19:15",
+  "tiktok": "agendado no TikTok Studio em 30/11"
+ },
+ {
+  "slug": "tomada-crianca",
+  "titulo": "Tomada sem proteção e criança em casa? A tomada tá ganhando de você",
+  "data": "2026-12-02 12:15",
+  "tiktok": "agendado no TikTok Studio em 30/11"
+ },
+ {
+  "slug": "tomada-molhada",
+  "titulo": "Liga o aparelho com a mão molhada? O choque tá ganhando de você",
+  "data": "2026-12-02 19:15",
+  "tiktok": "agendado no TikTok Studio em 30/11"
+ },
+ {
+  "slug": "disjuntor-desarmando",
+  "titulo": "Seu disjuntor vive desarmando e você troca por um maior? O fio tá ganhando",
+  "data": "2026-12-03 12:15",
+  "tiktok": "agendado no TikTok Studio em 30/11"
  }
 ]

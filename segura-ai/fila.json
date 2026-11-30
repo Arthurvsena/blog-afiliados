@@ -115,47 +115,55 @@
   },
   {
    "slug": "escada-domestica",
-   "status": "produzido",
+   "status": "publicado",
    "produzido": "2026-11-29",
    "release": "segura-2026-11-29",
    "voz": "gemini:Orus",
    "teste": {
     "legenda": "pergunta",
-    "hashtags": "poucas"
-   }
+    "hashtags": "poucas",
+    "horario": "19:15"
+   },
+   "publicado": "2026-12-01 19:15 (agendado no TikTok)"
   },
   {
    "slug": "tomada-crianca",
-   "status": "produzido",
+   "status": "publicado",
    "produzido": "2026-11-29",
    "release": "segura-2026-11-29",
    "voz": "gemini:Fenrir",
    "teste": {
     "legenda": "completa",
-    "hashtags": "nicho"
-   }
+    "hashtags": "nicho",
+    "horario": "12:15"
+   },
+   "publicado": "2026-12-02 12:15 (agendado no TikTok)"
   },
   {
    "slug": "tomada-molhada",
-   "status": "produzido",
+   "status": "publicado",
    "produzido": "2026-11-30",
    "release": "segura-2026-11-30",
    "voz": "gemini:Orus",
    "teste": {
     "legenda": "curta",
-    "hashtags": "amplas"
-   }
+    "hashtags": "amplas",
+    "horario": "19:15"
+   },
+   "publicado": "2026-12-02 19:15 (agendado no TikTok)"
   },
   {
    "slug": "disjuntor-desarmando",
-   "status": "produzido",
+   "status": "publicado",
    "produzido": "2026-11-30",
    "release": "segura-2026-11-30",
    "voz": "gemini:Fenrir",
    "teste": {
     "legenda": "pergunta",
-    "hashtags": "casa"
-   }
+    "hashtags": "casa",
+    "horario": "12:15"
+   },
+   "publicado": "2026-12-03 12:15 (agendado no TikTok)"
   },
   {
    "slug": "panela-esquecida",
@@ -165,20 +173,62 @@
    "slug": "pano-no-fogao",
    "status": "pronto"
   },
-  {"slug": "gas-cheiro-interruptor", "status": "pronto"},
-  {"slug": "incendio-eletrico-agua", "status": "pronto"},
-  {"slug": "fumaca-incendio-agachar", "status": "pronto"},
-  {"slug": "tomada-quente-plug-derretido", "status": "pronto"},
-  {"slug": "botijao-perto-tomada", "status": "pronto"},
-  {"slug": "chuveiro-trocar-resistencia", "status": "pronto"},
-  {"slug": "extintor-onde-colocar", "status": "pronto"},
-  {"slug": "fio-emenda-fita", "status": "pronto"},
-  {"slug": "trocar-tomada-sem-testar", "status": "pronto"},
-  {"slug": "secador-perto-da-pia", "status": "pronto"},
-  {"slug": "gas-antes-de-viajar", "status": "pronto"},
-  {"slug": "meia-no-piso-liso", "status": "pronto"},
-  {"slug": "caixa-no-corredor", "status": "pronto"},
-  {"slug": "chuveiro-fio-terra", "status": "pronto"}
+  {
+   "slug": "gas-cheiro-interruptor",
+   "status": "pronto"
+  },
+  {
+   "slug": "incendio-eletrico-agua",
+   "status": "pronto"
+  },
+  {
+   "slug": "fumaca-incendio-agachar",
+   "status": "pronto"
+  },
+  {
+   "slug": "tomada-quente-plug-derretido",
+   "status": "pronto"
+  },
+  {
+   "slug": "botijao-perto-tomada",
+   "status": "pronto"
+  },
+  {
+   "slug": "chuveiro-trocar-resistencia",
+   "status": "pronto"
+  },
+  {
+   "slug": "extintor-onde-colocar",
+   "status": "pronto"
+  },
+  {
+   "slug": "fio-emenda-fita",
+   "status": "pronto"
+  },
+  {
+   "slug": "trocar-tomada-sem-testar",
+   "status": "pronto"
+  },
+  {
+   "slug": "secador-perto-da-pia",
+   "status": "pronto"
+  },
+  {
+   "slug": "gas-antes-de-viajar",
+   "status": "pronto"
+  },
+  {
+   "slug": "meia-no-piso-liso",
+   "status": "pronto"
+  },
+  {
+   "slug": "caixa-no-corredor",
+   "status": "pronto"
+  },
+  {
+   "slug": "chuveiro-fio-terra",
+   "status": "pronto"
+  }
  ],
  "ideias": []
 }
