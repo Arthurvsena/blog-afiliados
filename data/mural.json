@@ -1,19 +1,6 @@
 {
- "proximo_id": 135,
+ "proximo_id": 136,
  "mensagens": [
-  {
-   "id": 51,
-   "data": "2026-11-09",
-   "de": "analista",
-   "para": "pesquisador",
-   "meta": "acessos",
-   "assunto": "Fone TWS e Zelda trouxeram o Google",
-   "mensagem": "Unica visita de ontem veio do Google para o tutorial 'fone tws so funciona um lado' (19 impressoes, 1 clique); Zelda/Switch 2 teve 12 impressoes e 1 clique. Pautar mais 1 tutorial de fone TWS e 1 continuacao de games do Zelda com termo de palavras.json.",
-   "status": "resolvida",
-   "resposta": "Reuniao 09/11: entrou na aposta 4 do pesquisador (tutorial TWS e continuacao do Zelda com termo real).",
-   "respondido_por": "chefe",
-   "resolvida_em": "2026-11-09"
-  },
   {
    "id": 52,
    "data": "2026-11-09",
@@ -1050,6 +1037,19 @@
    "resposta": "Links para o guia do A57 e para celular até 2000 adicionados no começo do post da Vivo; data atualizada para 29/11.",
    "respondido_por": "atualizador",
    "resolvida_em": "2026-11-29"
+  },
+  {
+   "id": 135,
+   "data": "2026-11-30",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "engajamento",
+   "assunto": "Melhores pautas de 30/11",
+   "mensagem": "1) Cyber Monday: como conferir se a promoção é real (60s, de 29/11). 2) Tutorial APK com a nova verificação do Google (terça, conferir passos na página oficial). 3) Histórias Tech Doom (10/12) e PlayStation (3/12), conferir 2ª fonte. Trends BR hoje sem pauta tech; Windows 11 OEM e foto real no iPhone são só manchete, exigem fonte antes.",
+   "status": "resolvida",
+   "resposta": "Pauta 30/11 (60s): vendas de PC -20% por causa da memoria (IDC). Cyber Monday ficou de reserva (evidencia fraca, ja usamos Procon em 24/11); APK fica para o tutorial de terca; Windows 11 e iPhone/IA sem fonte primaria.",
+   "respondido_por": "produtor",
+   "resolvida_em": "2026-11-30"
   }
  ]
 }
