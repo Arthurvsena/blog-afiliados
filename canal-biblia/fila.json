@@ -269,11 +269,17 @@
   },
   {
    "slug": "a-mulher-samaritana",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-01",
+   "release": "biblia-2026-12-01",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "jaco-luta-com-o-anjo",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-01",
+   "release": "biblia-2026-12-01",
+   "voz": "gemini:Orus"
   }
  ],
  "ideias": [
