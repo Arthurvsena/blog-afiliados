@@ -346,6 +346,34 @@
       "segundos": 44.0,
       "publica_em": "2026-11-30 18:00",
       "status": "programado"
+    },
+    {
+      "data": "2026-12-01",
+      "tipo": "short",
+      "quadro": "60s",
+      "numero": null,
+      "slug": "2026-12-01-iphone-18-pro-imagem-referencia-foto-real-ia",
+      "post": "apple-reference-image-iphone-18-pro-foto-real-como-funciona",
+      "titulo": "Imagem de referência iPhone: prova que a foto não é IA #shorts",
+      "url": "https://youtu.be/CB-FNgXFYIA",
+      "voz": "gemini:Fenrir",
+      "segundos": 44.8,
+      "publica_em": "2026-12-01 12:00",
+      "status": "programado"
+    },
+    {
+      "data": "2026-12-01",
+      "tipo": "longo",
+      "quadro": "tutorial",
+      "numero": null,
+      "slug": "2026-12-01-como-desbloquear-celular-esqueceu-senha",
+      "post": "",
+      "titulo": "Como desbloquear o celular quando esquece a senha (2026)",
+      "url": "https://youtu.be/sYK2KjRzVgk",
+      "voz": "",
+      "segundos": 306.2,
+      "publica_em": "2026-12-01 19:00",
+      "status": "programado"
     }
   ]
 }
