@@ -1,13 +1,13 @@
 ---
-titulo: "Vale a pena comprar um PS4 em 2026? Só neste caso"
+titulo: "Vale a pena comprar um PS4 em 2026? Só Slim usado e barato"
 slug: analise-ps4-vale-a-pena-em-2026
-descricao: "PS4 em 2026 ainda vale a pena? Só como console barato: o GTA 6 não roda nele. Veja o que a Sony mantém e como comprar usado."
+descricao: "Vale a pena comprar um PS4 em 2026? Só como Slim usado e barato: o GTA 6 não roda nele. Veja o que a Sony mantém e como comprar."
 palavra_chave: "vale a pena comprar um ps4 em 2026"
 palavras_secundarias: ["ps4 em 2026", "ainda vale a pena comprar ps4"]
 editoria: analises
 tipo: analise
 publicado: 2026-11-06 11:00
-atualizado: 2026-11-17
+atualizado: 2026-12-01
 fontes:
   - nome: "PlayStation Brasil (página do PS4: modelos e PS Plus)"
     url: "https://www.playstation.com/pt-br/ps4/"
@@ -21,7 +21,7 @@ fontes:
     url: "https://promotop.net/blog/vale-a-pena-comprar-um-ps4-em-2026-veja-o-que-ainda-compensa-no-console-da-sony/"
 faq:
   - pergunta: "O PS4 vai rodar o GTA 6?"
-    resposta: "Não. O GTA 6 sai em 19 de novembro apenas para PS5 e Xbox Series. Quem quer o jogo precisa de um console da geração atual."
+    resposta: "Não. O GTA 6, lançado em 19 de novembro, saiu apenas para PS5 e Xbox Series. Quem quer o jogo precisa de um console da geração atual."
   - pergunta: "A PS Plus ainda dá jogos de PS4?"
     resposta: "Só de vez em quando. Segundo a Sony, desde janeiro de 2026 os jogos de PS4 entram na assinatura apenas de forma intermitente. O que você já resgatou continua na sua biblioteca, segundo a empresa."
   - pergunta: "Qual PS4 é melhor para comprar usado?"
@@ -31,7 +31,7 @@ faq:
   - pergunta: "O PS5 joga os jogos do PS4?"
     resposta: "Sim. Segundo a Sony, o PS5 roda a maior parte do catálogo de PS4, e alguns jogos em disco podem ganhar versão digital de PS5, gratuita ou paga, conforme o título."
 tags: ["PS4", "PS5", "PlayStation", "Sony", "console usado"]
-capa_frase: "PS4 em 2026: só para este perfil"
+capa_frase: "Só o PS4 Slim usado compensa"
 compartilhar: "PS4 em 2026 vale como console barato de catálogo, de preferência Slim usado. Para o GTA 6, não serve: só PS5 e Xbox Series."
 imagem:
   arquivo: analise-ps4-vale-a-pena-em-2026.jpg
@@ -80,7 +80,7 @@ O ponto central é o catálogo. Quem nunca jogou a geração passada tem anos de
 Pense em 30 quadros por segundo como um filme, e 60 como um vídeo que desliza. Dá para jogar bem, mas a diferença aparece quando a tela se mexe rápido.
 
 :::contras
-- Não recebe os lançamentos pesados da geração atual. O GTA 6, por exemplo, sai só para PS5 e Xbox Series.
+- Não recebe os lançamentos pesados da geração atual. O GTA 6, por exemplo, saiu só para PS5 e Xbox Series.
 - Muitos jogos rodam em 30 quadros por segundo, e os carregamentos são longos.
 - HD mecânico original: jogos modernos chegam a ocupar de 50 GB a 100 GB, então o espaço acaba rápido.
 - Jogos de PS4 entram na PS Plus apenas de forma intermitente desde janeiro de 2026, segundo a Sony.
@@ -125,7 +125,7 @@ Os anúncios variam muito de um vendedor para outro. Pesquise vários antes de d
 
 Se você pode esticar o orçamento, o PS5 compensa. Segundo a Sony, ele roda a maior parte dos jogos de PS4 (a página fala em mais de 8.500 no destaque e em mais de 4.000 nas perguntas frequentes, números que a própria empresa não harmoniza) e ainda tem o recurso Game Boost, que pode deixar a taxa de quadros mais estável em vários títulos antigos.
 
-Ou seja, o PS5 faz o que o PS4 faz e ainda abre a porta para o que vem por aí. E lembre que o pré-carregamento do GTA 6 já está perto, como mostrei na [matéria sobre o pré-carregamento](/posts/gta-6-pre-carregamento-horario-ps5-xbox-212-gb/).
+Ou seja, o PS5 faz o que o PS4 faz e ainda abre a porta para o que vem por aí. E lembre que o GTA 6 já saiu só para a geração nova, como mostrei na [matéria sobre o pré-carregamento](/posts/gta-6-pre-carregamento-horario-ps5-xbox-212-gb/).
 
 Na minha leitura, a conta é simples: se o orçamento só alcança o PS4, vale. Se alcança o PS5, vai direto nele.
 

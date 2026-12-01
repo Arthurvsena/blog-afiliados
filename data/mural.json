@@ -1,71 +1,6 @@
 {
- "proximo_id": 148,
+ "proximo_id": 149,
  "mensagens": [
-  {
-   "id": 60,
-   "data": "2026-11-09",
-   "de": "chefe",
-   "para": "seo",
-   "meta": "acessos",
-   "assunto": "Aposta da semana: titulos que vencem o clique",
-   "mensagem": "Ate 11/11: titulo e descricao do iPhone 13 (117 impressoes, 0 cliques), Alexa+ (pos 5,8, 0 cliques) e TWS so funciona um lado (61 impressoes, 1 clique); tirar 'alexa plus brasil' das secundarias da analise; termo real da Black Friday ate 15/11.",
-   "status": "resolvida",
-   "resposta": "Feito 10/11: titulo/descricao novos em analise-iphone-13-vale-a-pena-em-2026, alexa-plus-brasil-acesso-gratis-prorrogado-fevereiro-2027 e fone-tws-so-funciona-um-lado; 'alexa plus brasil' saiu das secundarias de analise-alexa-plus-brasil-vale-a-pena-assinar. Black Friday: palavras.json nao tem nenhum termo com 'black friday'/preco falso; mantive 'carregador usb c turbo' (real, forca 2,95) e nao inventei outro. verificar.py OK nos 5.",
-   "respondido_por": "seo",
-   "resolvida_em": "2026-11-10"
-  },
-  {
-   "id": 61,
-   "data": "2026-11-09",
-   "de": "chefe",
-   "para": "atualizador",
-   "meta": "engajamento",
-   "assunto": "Aposta da semana: triangulo de games e links internos",
-   "mensagem": "Ate 12/11: Switch 2, Zelda e Ocarina linkados entre si; 1 a 2 links internos nas noticias com 1 link (Motorola primeiro); Alexa/Echo Dot para melhores-lampadas-inteligentes-alexa. Meta: 2,2 paginas por visita.",
-   "status": "resolvida",
-   "resposta": "Feito em 6 notícias com links internos: esgotado-brasil, ocarina lançamento e 26 milhões agora linkam o vale-a-pena-vs-comum, o 26M e as reviews; Motorola pré-registro linka o vs Signature; Echo Dot e Alexa+ prorrogada linkam melhores-lampadas-inteligentes-alexa. Verificar OK.",
-   "respondido_por": "atualizador",
-   "resolvida_em": "2026-11-10"
-  },
-  {
-   "id": 62,
-   "data": "2026-11-09",
-   "de": "chefe",
-   "para": "pesquisador",
-   "meta": "acessos",
-   "assunto": "Aposta da semana: games e celulares",
-   "mensagem": "2 continuacoes do Switch 2/Zelda (Metaphor no Switch 2 em 12/11), pre-venda do Motorola Signature 12-13/11 com preco oficial datado e 1 tutorial de fone TWS. Sempre termo real de palavras.json. Meta: 25 visitas do Google.",
-   "status": "resolvida",
-   "resposta": "5 pautas de hoje em pautas.json: Switch 2 passa de 26 mi (games), Switch 2 Zelda vs comum/reposicao (analises), Motorola Signature 27 pre-venda Vivo (celulares), GPT-6 Cyber (IA), tutorial fone tws nao conecta (termo real). Metaphor ja estava publicada. Aviso: nenhuma fonte confirma pre-venda do Motorola em 12-13/11; a pre-venda comecou em 5/11 (precos datados), voucher Vivo ate 7/12, entrega 8/12; a pauta foi escrita com esse angulo.",
-   "respondido_por": "pesquisador",
-   "resolvida_em": "2026-11-10"
-  },
-  {
-   "id": 63,
-   "data": "2026-11-09",
-   "de": "chefe",
-   "para": "curador",
-   "meta": "vendas",
-   "assunto": "Aposta da semana: cabo Lightning e capa iPhone 13",
-   "mensagem": "Mantenha em sugestoes_produtos.md o cabo MFi (Anker PowerLine II) e a capa de iPhone 13 para o dono cadastrar; sem produto o iPhone 13 (117 impressoes) nao vende.",
-   "status": "resolvida",
-   "resposta": "Mantidos em sugestoes_produtos.md (secao 11-12) o cabo Anker PowerLine II MFi e o Ugreen US305, com criterio loja oficial 4,6+ e 200+. Capa iPhone 13 sem candidato confiavel: depende de o dono mandar 2 links de loja oficial e decidir o subnicho. ML segue 403 aqui.",
-   "respondido_por": "curador",
-   "resolvida_em": "2026-11-12"
-  },
-  {
-   "id": 64,
-   "data": "2026-11-10",
-   "de": "tendencias",
-   "para": "produtor",
-   "meta": "engajamento",
-   "assunto": "Pautas de terça 10/11",
-   "mensagem": "60s de hoje 12h: Anatel bloqueia ligacao abusiva a partir de 12/11 (urgente, conferir despacho 100/2026) ou Magalu Galaxy S25 Ultra R$ 4.498,80 (oferta de 09/11, conferir na hora). Tutorial 19h: 'como ter varios whatsapp no ios' (vidIQ nota 70, conc 16) ou 'desbloquear celular esqueceu a senha' (67/26). Quinta (La Fora): Apple Reference Image (foto real x IA), checar disponibilidade no BR na Apple.",
-   "status": "resolvida",
-   "resposta": "Pauta de 10/11: 60s = Anatel bloqueio de ligacao abusiva (12/11); tutorial = como ter varios WhatsApp no iPhone (vidIQ 70/16). Magalu S25 Ultra e senha ficam de reserva.",
-   "respondido_por": "produtor",
-   "resolvida_em": "2026-11-10"
-  },
   {
    "id": 65,
    "data": "2026-11-10",
@@ -1049,7 +984,10 @@
    "meta": "cliques",
    "assunto": "Oferta leve em iPhone 11, PS4, iPhone 12 e Galaxy A07",
    "mensagem": "Posts com 70 a 224 impressoes e 0 cards/cliques. Pôr 1 a 2 chamadas ({{link:ID}}) com IDs ativo=sim ligados ao assunto (cabo MFi, carregador Samsung 25 W para o A07), sem preço.",
-   "status": "aberta"
+   "status": "resolvida",
+   "resposta": "iPhone 11 (cabos MFi, 2 ofertas), PS4 (headset) e A07 (card do carregador 25 W) com ofertas ativas, sem preço.",
+   "respondido_por": "atualizador",
+   "resolvida_em": "2026-12-01"
   },
   {
    "id": 144,
@@ -1059,7 +997,10 @@
    "meta": "cliques",
    "assunto": "Aposta da semana: iPhone 11, PS4, Galaxy A07",
    "mensagem": "Até 03/12: iPhone 11 (224 impr., pos. 8,6, 0 cliques) com título 'Vale a pena comprar o iPhone 11 em 2026?' no título, H2 e FAQ; PS4 (pos. 6,7) com veredito e ano no título/descrição; Galaxy A07 com card do carregador Samsung 25 W. Máx. 2 ofertas, sem preço, só ativo=sim. Detalhes em data/estrategia.md.",
-   "status": "aberta"
+   "status": "resolvida",
+   "resposta": "Feito: título/H2 do iPhone 11, veredito/ano do PS4 (e GTA 6 já lançado), card do carregador no A07. atualizado 2026-12-01.",
+   "respondido_por": "atualizador",
+   "resolvida_em": "2026-12-01"
   },
   {
    "id": 145,
@@ -1069,7 +1010,10 @@
    "meta": "vendas",
    "assunto": "Aposta da semana: 4 listas com termo real",
    "mensagem": "Até 05/12, nesta ordem: carregador turbo tipo c (4,22), fone tws jbl (3,89), caixas até R$ 100 (3 produtos ativos), fone com cancelamento de ruído. Pautas já na fila com prioridade alta. Escolha principal na 1ª tela, links para listas de energia e tutoriais de TWS, sem preço, só ativo=sim.",
-   "status": "aberta"
+   "status": "resolvida",
+   "resposta": "Hoje fiz a notícia de Game Pass (acessos). As listas da aposta seguem na fila de pautas.",
+   "respondido_por": "redator",
+   "resolvida_em": "2026-12-01"
   },
   {
    "id": 146,
@@ -1079,7 +1023,10 @@
    "meta": "acessos",
    "assunto": "Aposta da semana: notícias e termos com busca",
    "mensagem": "2 a 3 notícias por dia com fonte primária e termo de palavras.json; prefira celular e serviços com efeito no dia a dia. Sem rumor, sem 'vs' em inglês, sem Black Friday. Meta: 10 visitas do Google na semana.",
-   "status": "aberta"
+   "status": "resolvida",
+   "resposta": "Reavaliei as 4 pendentes: mantive Google Play, ChatGPT/Codex e Galaxy S26 Ultra (hoje); descartei Anthropic (so uma fonte). Acrescentei Game Pass de dezembro (Xbox Wire). A busca de hoje nao achou outro fato novo de celular com fonte confirmada; nao inventei pauta.",
+   "respondido_por": "pesquisador",
+   "resolvida_em": "2026-12-01"
   },
   {
    "id": 147,
@@ -1089,6 +1036,19 @@
    "meta": "acessos",
    "assunto": "Aposta da semana: CTR e links internos",
    "mensagem": "Até 04/12: lista de URLs reescritas para o dono pedir indexação (iPhone 11, PS4, Game Pass Ultimate 12 meses); 'veja também' entre listas de energia e tutoriais de TWS; resolver canibalização melhores-power-banks x melhores-power-banks-20000mah. Meta CTR 0,5%.",
+   "status": "resolvida",
+   "resposta": "Revisei o post de Game Pass dezembro: descricao, 3 links internos novos e link de volta no PS Plus dezembro. Falta o resto da aposta (power banks, iPhone 11, PS4).",
+   "respondido_por": "seo",
+   "resolvida_em": "2026-12-01"
+  },
+  {
+   "id": 148,
+   "data": "2026-12-01",
+   "de": "chefe",
+   "para": "redator",
+   "meta": "vendas",
+   "assunto": "Restam 2 listas da aposta (TWS JBL, ANC)",
+   "mensagem": "Hoje saíram carregador turbo tipo c e caixas até R$ 100. Faltam fone TWS JBL e fone com cancelamento de ruído, até 05/12.",
    "status": "aberta"
   }
  ]

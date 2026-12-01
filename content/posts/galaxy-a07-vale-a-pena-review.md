@@ -3,10 +3,11 @@ titulo: "Review celular Samsung Galaxy A07: 6 anos de suporte, sem NFC"
 slug: galaxy-a07-vale-a-pena-review
 descricao: "Review celular Samsung Galaxy A07: tem 6 anos de atualizações e bateria de 5.000 mAh, mas não tem NFC nem 5G na versão 4G. Veja para quem serve."
 palavra_chave: "review celular samsung galaxy a07"
+produtos: [samsung-ep-ta800-25w]
 editoria: analises
 tipo: analise
 publicado: 2026-11-19 10:00
-atualizado: 2026-11-19
+atualizado: 2026-12-01
 fontes:
   - nome: "Samsung Brasil (página do Galaxy A07)"
     url: "https://shop.samsung.com/br/galaxy-a07/p"
@@ -17,7 +18,7 @@ fontes:
   - nome: "Tecnoblog: Galaxy A07 5G no Brasil"
     url: "https://tecnoblog.net/noticias/samsung-finalmente-lanca-galaxy-a07-5g-no-brasil-veja-recursos-e-preco/"
 tags: ["Samsung", "Galaxy A07", "celular barato", "celular de entrada"]
-capa_frase: "Barato, com 6 anos de suporte"
+capa_frase: "6 anos de suporte, mas sem NFC"
 compartilhar: "Galaxy A07: celular barato com 6 anos de atualização da Samsung, mas sem NFC. Veja se serve para você."
 faq:
   - pergunta: "O Galaxy A07 tem NFC?"
@@ -68,6 +69,8 @@ A Samsung promete até 6 atualizações de sistema e 6 anos de patches de segura
 
 :::dica Carregador para o A07
 A ficha cita carga de 25 W. Se você precisa de um carregador na mesma potência, confira se ele vem na caixa do seu modelo; se não vier, o {{link:samsung-ep-ta800-25w|Carregador Samsung 25 W USB-C}} bate com esse número. Para outros modelos, veja o [guia de carregadores e power banks](/categoria/power-banks-carregadores/).
+
+{{produto:samsung-ep-ta800-25w}}
 :::
 
 ## Pontos fracos

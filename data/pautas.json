@@ -1213,7 +1213,7 @@
   },
   {
     "id": "melhores-caixas-de-som-bluetooth-ate-100",
-    "viral": 2,
+    "viral": 3,
     "titulo": "Melhores caixas de som Bluetooth até R$ 100: o que esperar de som, bateria e resistência",
     "palavra_chave": "melhores caixa de som bluetooth até 100 reais",
     "secundarias": [
@@ -1229,8 +1229,9 @@
     "produtos_necessarios": 3,
     "prioridade": "alta",
     "motivo": "Atende o mural #24: termo real de compra do palavras.json (força 1,67; 'caixa de som bluetooth' sozinho tem 2,58). Nenhuma caixa cadastrada ainda: depende do curador/dono cadastrar 3 caixas (ver data/sugestoes_produtos.md); não escrever antes. Não colocar preço no texto, só a faixa do card. AJUSTE 04/11 (mural #29): esta pauta fica restrita ao teto de R$ 100 e só entra em produção com 3 caixas até R$ 100 cadastradas (hoje só a i2GO 10 W tem ficha); 'caixa de som bluetooth pequena' foi movida para a pauta separada de JBL/Soundcore.",
-    "status": "pendente",
-    "criada": "2026-11-03"
+    "status": "publicada",
+    "criada": "2026-11-03",
+    "post": "melhores-caixas-de-som-bluetooth-ate-100"
   },
   {
     "id": "melhores-caixas-de-som-bluetooth-jbl-soundcore",
@@ -6739,7 +6740,7 @@
     "status": "pendente",
     "criada": "2026-11-28",
     "prioridade": "alta",
-    "viral": 2
+    "viral": 3
   },
   {
     "id": "review-xiaomi-smart-band-10-vale-a-pena",
@@ -6876,9 +6877,10 @@
     "produtos_necessarios": 0,
     "prioridade": "hoje",
     "motivo": "Prazo de 1/2/2027 para declarar status e exibição pública em março de 2027; afeta devs brasileiros e ajuda o usuário a checar apps falsos.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-29",
-    "viral": 3
+    "viral": 3,
+    "post": "google-play-endereco-telefone-desenvolvedores-publico-fevereiro-2027"
   },
   {
     "id": "anthropic-nega-claude-treinado-sabotar-trabalho-o-que-se-sabe",
@@ -6899,9 +6901,10 @@
     "produtos_necessarios": 0,
     "prioridade": "hoje",
     "motivo": "Polêmica que atinge usuários do Claude (já temos conteúdo do Claude no site). Tratar acusações como alegações; resposta da Anthropic veio em posts de porta-voz no X citados pelo TechCrunch. Se não achar segunda fonte, descartar.",
-    "status": "pendente",
+    "status": "descartada",
     "criada": "2026-11-29",
-    "viral": 3
+    "viral": 3,
+    "motivo_descarte": "Sem segunda fonte confirmada (so TechCrunch citando posts no X); polemica de junho/2026 ja velha."
   },
   {
     "id": "epic-games-firestone-bread-and-fred-gratis-26-novembro-3-dezembro",
@@ -7006,9 +7009,10 @@
     "produtos_necessarios": 0,
     "motivo": "Oficial: a partir de dezembro, Plus, Pro e Business têm franquia compartilhada (em tokens); modo Instantâneo não consome; dá para comprar créditos. Mexe com assinante brasileiro. Sem data exata do dia; não inventar. Confirmar a URL da matéria do Estadão antes de publicar (usar só a ajuda da OpenAI se não achar).",
     "prioridade": "hoje",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-30",
-    "viral": 3
+    "viral": 3,
+    "post": "chatgpt-codex-work-limite-uso-compartilhado-dezembro-plus-pro"
   },
   {
     "id": "google-home-gemini-brasil-chave-digital-wallet-novembro",
@@ -7037,7 +7041,7 @@
   {
     "id": "galaxy-s26-ultra-one-ui-9-5-retrato-5x-beta-chega-ao-brasil",
     "titulo": "Galaxy S26 Ultra ganha retrato em 5x com a One UI 9.5 beta: quando chega ao Brasil?",
-    "palavra_chave": "galaxy s26 ultra one ui 9.5",
+    "palavra_chave": "novo galaxy s26 ultra",
     "editoria": "celulares",
     "fontes": [
       {
@@ -7059,7 +7063,10 @@
     "prioridade": "hoje",
     "status": "pendente",
     "criada": "2026-11-30",
-    "viral": 3
+    "viral": 3,
+    "secundarias": [
+      "galaxy s26 ultra one ui 9.5"
+    ]
   },
   {
     "id": "chatgpt-gemini-claude-memoria-como-ver-e-desligar",
@@ -7099,7 +7106,8 @@
     "motivo": "Termo real, força 3,72, sem post. Cluster energia; linkar melhores-carregadores-turbo e carregador-gan-ou-comum-iphone. Conferir produtos Motorola ativos no CSV.",
     "prioridade": "media",
     "status": "pendente",
-    "criada": "2026-12-01"
+    "criada": "2026-12-01",
+    "viral": 3
   },
   {
     "id": "teclado-gamer-branco-qual-comprar",
@@ -7111,7 +7119,8 @@
     "motivo": "Termo real, força 3,78, sem post. Há 5 teclados no CSV; checar quais são brancos antes de escrever.",
     "prioridade": "media",
     "status": "pendente",
-    "criada": "2026-12-01"
+    "criada": "2026-12-01",
+    "viral": 2
   },
   {
     "id": "tomada-inteligente-intelbras-vale-a-pena",
@@ -7123,7 +7132,8 @@
     "motivo": "Termo real, força 3,78, sem post. Há 2 produtos Intelbras no CSV; linkar tomada-inteligente-alexa-como-configurar.",
     "prioridade": "media",
     "status": "pendente",
-    "criada": "2026-12-01"
+    "criada": "2026-12-01",
+    "viral": 2
   },
   {
     "id": "melhores-carregadores-turbo-tipo-c",
@@ -7136,8 +7146,9 @@
     "tipo": "lista",
     "produtos_necessarios": 3,
     "motivo": "Reunião 01/12: termo real (força 4,22) sem post; energia traz 24 das 34 visitas fora da home. Só IDs ativo=sim, sem preço, linkar listas de energia. Checar canibalização com melhores-carregadores-turbo.",
-    "status": "pendente",
-    "criada": "2026-12-01"
+    "status": "publicada",
+    "criada": "2026-12-01",
+    "post": "melhores-carregadores-turbo-tipo-c"
   },
   {
     "id": "melhores-fones-tws-jbl",
@@ -7152,5 +7163,42 @@
     "motivo": "Reunião 01/12: termo real (força 3,89) sem post; JBL ativos no catálogo. Linkar melhores-fones-tws-bluetooth e os tutoriais de TWS (únicos com clique do Google). Sem preço.",
     "status": "pendente",
     "criada": "2026-12-01"
+  },
+  {
+    "id": "xbox-game-pass-dezembro-2026-hela-freestyle-football-2-o-que-entra",
+    "titulo": "Game Pass em dezembro de 2026: Hela e Freestyle Football 2 entram; veja datas",
+    "palavra_chave": "xbox game pass jogos",
+    "secundarias": [
+      "xbox game pass ultimate",
+      "xbox game pass pc"
+    ],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 1.75,
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Xbox Wire em Português (Próxima Semana em Xbox, 30/11 a 4/12)",
+        "url": "https://news.xbox.com/pt-br/2026/11/27/proxima-semana-em-xbox-novos-jogos-de-30-de-novembro-a-4-de-dezembro/"
+      },
+      {
+        "nome": "Xbox Wire (Game Pass novembro 2026, onda 2)",
+        "url": "https://news.xbox.com/pt-br/2026/11/17/xbox-game-pass-novembro-2026-wave-2/"
+      },
+      {
+        "nome": "LevelUp",
+        "url": "https://www.levelup.com/en/news/xbox-game-pass-wants-to-end-2026-on-a-high-note-and-has-already-confirmed-these-5-exciting-games-for-december/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Game Pass tem busca forte e o site nao cobre dezembro. Oficial: Hela: of Mice & Magic (1/12) e Freestyle Football 2 (3/12) no Game Pass; Dumpster Gang (3/12, PC Game Pass) e A Game About Digging a Hole Together (4/12) segundo LevelUp/Xbox Wire. Nao afirmar plano de cada jogo sem conferir; There Are No Ghosts at the Grand sem data.",
+    "status": "publicada",
+    "criada": "2026-12-01",
+    "viral": 4,
+    "post": "xbox-game-pass-dezembro-2026-hela-freestyle-football-2-o-que-entra"
   }
 ]

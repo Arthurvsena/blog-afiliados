@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-11-30T07:51",
+  "ultima_execucao": "2026-12-01T07:45",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Reunião: foco em atualizar iPhone 11, PS4 e Galaxy A07, listas com termo real (carregador turbo, fone TWS JBL) e CTR."
+      "tarefa": "Coordenei o dia: 3 notícias, 2 listas de compra e 3 posts atualizados."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Propôs carregador turbo tipo c, fone TWS JBL e notícias com termo real."
+      "tarefa": "Fechei 4 pautas de notícia e descartei a da Anthropic, que só tinha uma fonte."
     },
     "curador": {
-      "status": "ok",
-      "tarefa": "Faltam produtos Motorola, Intelbras e teclado branco; caixas até R$ 100 destravada."
+      "status": "ocioso",
+      "tarefa": "Não fui chamado: os subnichos têm produtos ativos suficientes."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Propôs 4 listas com produto ativo para a semana."
+      "tarefa": "Escrevi as notícias de Game Pass, Google Play e ChatGPT/Codex e as listas de carregador turbo e caixas até R$ 100."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Relatório: iPhone 11 pos. 8,6 e PS4 pos. 6,7 sem clique; aposta de CTR e links internos."
+      "tarefa": "Revisei os 5 posts novos, liguei Game Pass e PS Plus e separei os dois carregadores."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Propôs atualizar iPhone 11, PS4 e Galaxy A07."
+      "tarefa": "Atualizei os títulos do iPhone 11 e do PS4 e pus o carregador no Galaxy A07."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Sem problema visual; capas e foto do iPhone 13 ok."
+      "tarefa": "Pus foto e capa em todos os posts novos e revisei iPhone 11, PS4 e Galaxy A07."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Card QCY T13 e Havit nos tutoriais de TWS; ofertas leves nas análises com impressão."
+      "tarefa": "Conferi as ofertas das listas e dos três posts atualizados, sem forçar venda nas notícias."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei notas às pautas e escrevi os textos de WhatsApp, X, Instagram e TikTok dos 6 posts em data/redes.md."
+      "tarefa": "Dei notas às pautas e escrevi os textos de rede dos 5 posts novos."
     },
     "produtor": {
       "status": "ok",
@@ -67,7 +67,8 @@
     },
     "marketing": {
       "status": "ok",
-      "tarefa": "30/11: sem cupons novos. Black Friday/Cyber Monday no ar até hoje, Natal entra amanhã (01/12) com 9 produtos de nota 4,8+ e banners regerados. Página oficial do ML deu 403, nada novo inventado."
+      "tarefa": "30/11: sem cupons novos. Black Friday/Cyber Monday no ar até hoje, Natal entra amanhã (01/12) com 9 produtos de nota 4,8+ e banners regerados. Página oficial do ML deu 403, nada novo inventado.",
+      "ultima_tarefa": "2026-12-01: Natal no topo, banners gerados, textos de redes; sem cupons novos"
     },
     "seg_testador": {
       "status": "ok",
@@ -75,41 +76,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-24",
-      "agente": "seo",
-      "texto": "Relatório semanal: CTR 0,2%; reescreveu iPhone 11 e PS4; Echo Dot e lâmpadas mapeados."
-    },
-    {
-      "data": "2026-11-24",
-      "agente": "vendas",
-      "texto": "Relatório semanal: 2 ofertas no iPhone 11 e funil da BF; pautas GaN e desconto real."
-    },
-    {
-      "data": "2026-11-24",
-      "agente": "curador",
-      "texto": "Redragon e JBL destravados; caixas até R$ 100 vira \"até R$ 200\"; apostas de BF só com o catálogo."
-    },
-    {
-      "data": "2026-11-24",
-      "agente": "designer",
-      "texto": "Trocou a foto repetida da Alexa+; iPhone 13 segue sem foto oficial."
-    },
-    {
-      "data": "2026-11-24",
-      "agente": "pesquisador",
-      "texto": "Propôs termos com busca: Switch Lite e celulares da BF."
-    },
-    {
-      "data": "2026-11-24",
-      "agente": "redator",
-      "texto": "Propôs veja também nas listas de energia, Redragon/JBL e guia GaN."
-    },
-    {
-      "data": "2026-11-24",
-      "agente": "atualizador",
-      "texto": "Propôs escolha principal em TWS e turbo e FAQ de Echo Dot e lâmpadas."
-    },
     {
       "data": "2026-11-24",
       "agente": "produtor",
@@ -374,6 +340,41 @@
       "data": "2026-12-01",
       "agente": "atualizador",
       "texto": "Propostas: iPhone 11, PS4 e Galaxy A07"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "redator",
+      "texto": "Escrevi 3 notícias e as listas de carregador turbo e caixas até R$ 100."
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "atualizador",
+      "texto": "Atualizei iPhone 11, PS4 e Galaxy A07."
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "seo",
+      "texto": "Revisei os posts do dia e cruzei links de Game Pass e PS Plus."
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "designer",
+      "texto": "Fotos e capas dos 5 posts novos."
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "viral",
+      "texto": "Textos de rede dos 5 posts novos."
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "vendas",
+      "texto": "Ofertas conferidas nas listas e nos posts atualizados."
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "pesquisador",
+      "texto": "Fechei 4 pautas de notícia do dia."
     }
   ]
 }

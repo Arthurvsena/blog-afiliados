@@ -156,3 +156,5 @@ Tem Galaxy? Veja o [carregador turbo Samsung: 25 W, 45 W ou outro](/posts/carreg
 Quer entender o GaN antes de escolher? Veja [carregador GaN ou comum para iPhone](/posts/carregador-gan-ou-comum-iphone/).
 
 Precisa carregar notebook? Veja [quantos watts o carregador USB-C do notebook precisa ter](/posts/carregador-usb-c-notebook-qual-comprar-watts/).
+
+Quer turbo também na mochila? Veja o [carregador turbo tipo C: 3 de tomada e 2 power banks](/posts/melhores-carregadores-turbo-tipo-c/).

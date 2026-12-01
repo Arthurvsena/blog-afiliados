@@ -2,6 +2,62 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-01 · Melhores caixa de som Bluetooth até 100 reais: 10 W e 17 h
+Link: https://nexustechai.com.br/posts/melhores-caixas-de-som-bluetooth-ate-100/
+- WhatsApp: Caixa Bluetooth até 100 reais: a i2GO tem 10 W, a QCY SP2 diz até 17 h de bateria e a Xiaomi cabe no bolso. Veja qual serve para você: https://nexustechai.com.br/posts/melhores-caixas-de-som-bluetooth-ate-100/
+- X: Caixa de som Bluetooth até 100 reais: 3 opções. i2GO com 10 W declarados, QCY SP2 Mini com até 17 h de bateria (anúncio) e Xiaomi de bolso. Para quem cada uma não serve: https://nexustechai.com.br/posts/melhores-caixas-de-som-bluetooth-ate-100/
+- Instagram (legenda): Qual caixa Bluetooth até 100 reais vale a pena?
+  Volume: i2GO, com 10 W declarados.
+  Bateria: QCY SP2 Mini, até 17 h segundo o anúncio.
+  Bolso: Xiaomi Mi Compact Speaker 2.
+  Comparativo completo no link da bio.
+  #caixadesom #bluetooth #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Caixa Bluetooth até 100 reais: qual escolher?" [2-8 s] Volume: i2GO, 10 W. [8-13 s] Bateria: QCY SP2 Mini, até 17 h. [13-17 s] Bolso: Xiaomi, de 2 W. [17-20 s] "Comparativo no link da bio."
+
+## 2026-12-01 · Carregador turbo tipo C: 5 de 25 W a 45 W, tomada e mochila
+Link: https://nexustechai.com.br/posts/melhores-carregadores-turbo-tipo-c/
+- WhatsApp: Carregador de 45 W não carrega mais rápido um celular de 25 W. Veja 5 opções turbo tipo C, de tomada e de mochila, e quanto você precisa: https://nexustechai.com.br/posts/melhores-carregadores-turbo-tipo-c/
+- X: Carregador turbo tipo C: mais watts não aceleram um celular que não aceita. Separei 5 opções, 3 de tomada (25 W, 30 W e 45 W) e 2 power banks Anker, e para quem serve cada uma. https://nexustechai.com.br/posts/melhores-carregadores-turbo-tipo-c/
+- Instagram (legenda): Mais watts não carregam seu celular mais rápido.
+  O aparelho puxa só o que aguenta.
+  Veja 5 carregadores turbo tipo C: 3 de tomada e 2 power banks.
+  Confira os watts do seu celular antes de comprar.
+  #carregador #tecnologia #celular
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Carregador de 45 W não acelera celular de 25 W." [2-8 s] O aparelho puxa só o que aguenta. [8-15 s] Três opções de tomada, de 25 W a 45 W, e dois power banks Anker. [15-20 s] "Lista completa no link da bio."
+
+## 2026-12-01 · ChatGPT Plus e Pro: limite de uso único com o Codex em dezembro
+Link: https://nexustechai.com.br/posts/chatgpt-codex-work-limite-uso-compartilhado-dezembro-plus-pro/
+- WhatsApp: Plus, Pro e Business do ChatGPT terão um só limite de uso para chat e Codex em dezembro. Modo Instantâneo não conta. Detalhes: https://nexustechai.com.br/posts/chatgpt-codex-work-limite-uso-compartilhado-dezembro-plus-pro/
+- X: ChatGPT Plus, Pro e Business passam a ter um só limite de uso para chat e Codex em dezembro, diz a OpenAI. Conversa no modo Instantâneo fica fora da conta. Tokens por plano e preço dos créditos ainda não saíram. https://nexustechai.com.br/posts/chatgpt-codex-work-limite-uso-compartilhado-dezembro-plus-pro/
+- Instagram (legenda): Seu ChatGPT e o Codex vão dividir o mesmo saldo.
+  Em dezembro, Plus, Pro e Business terão um limite único, segundo a OpenAI.
+  Modo Instantâneo não gasta a franquia.
+  Números por plano e preço dos créditos ainda não foram revelados.
+  #chatgpt #openai #ia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "ChatGPT e Codex vão dividir o mesmo limite." [2-8 s] Em dezembro, Plus, Pro e Business terão um saldo único. [8-14 s] Modo Instantâneo não conta. [14-18 s] A OpenAI ainda não disse quantos tokens cada plano terá. [18-20 s] "Detalhes no link da bio."
+
+## 2026-12-01 · Google Play vai exibir endereço e telefone de desenvolvedores
+Link: https://nexustechai.com.br/posts/google-play-endereco-telefone-desenvolvedores-publico-fevereiro-2027/
+- WhatsApp: Google Play vai mostrar endereço e telefone de quem faz apps a partir de 1º/3/2027. Ajuda a pegar app falso. Veja como checar hoje: https://nexustechai.com.br/posts/google-play-endereco-telefone-desenvolvedores-publico-fevereiro-2027/
+- X: Google Play vai exibir endereço e telefone de desenvolvedores que lucram com apps a partir de 1º/3/2027. Devs têm até 1º/2 para se declarar. Não blinda contra golpe, mas dá um fio para puxar. https://nexustechai.com.br/posts/google-play-endereco-telefone-desenvolvedores-publico-fevereiro-2027/
+- Instagram (legenda): Quem faz o app que você instala?
+  Em 1º/3/2027, o Google Play passa a mostrar endereço e telefone de desenvolvedores comerciais.
+  Devs têm até 1º/2 para se declarar. Passar do prazo pode bloquear atualizações.
+  Como conferir um app hoje, no link da bio.
+  #googleplay #android #seguranca
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Google Play vai mostrar o endereço de quem faz app." [2-8 s] A partir de 1º de março de 2027, desenvolvedores comerciais expõem endereço e telefone. [8-14 s] Devs têm até 1º de fevereiro para se declarar. [14-18 s] Ajuda contra app falso, mas golpista ainda pode mentir. [18-20 s] "Como checar um app, no link da bio."
+
+## 2026-12-01 · Xbox Game Pass jogos de dezembro: Hela e mais 4, com datas
+Link: https://nexustechai.com.br/posts/xbox-game-pass-dezembro-2026-hela-freestyle-football-2-o-que-entra/
+- WhatsApp: Game Pass de dezembro: Hela entra hoje (1/12) e mais 4 jogos chegam até dia 4. Veja qual plano recebe cada um: https://nexustechai.com.br/posts/xbox-game-pass-dezembro-2026-hela-freestyle-football-2-o-que-entra/
+- X: Xbox Game Pass em dezembro: Hela entra hoje (Ultimate e PC, não no Premium). Freestyle Football 2 e Dumpster Gang em 3/12, Digging a Hole em 4/12. Dumpster Gang só chega ao console em março. https://nexustechai.com.br/posts/xbox-game-pass-dezembro-2026-hela-freestyle-football-2-o-que-entra/
+- Instagram (legenda): Game Pass de dezembro já começou.
+  Hela entra hoje no Ultimate e no PC Game Pass.
+  Dia 3: Freestyle Football 2 e Dumpster Gang. Dia 4: Digging a Hole Together.
+  Datas e planos no link da bio.
+  #xboxgamepass #xbox #games
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "5 jogos novos no Game Pass de dezembro." [2-8 s] Hela entra hoje, no Ultimate e no PC Game Pass. [8-14 s] Dia 3 vêm Freestyle Football 2 e Dumpster Gang; dia 4, Digging a Hole Together. [14-18 s] Dumpster Gang só chega ao console em março. [18-20 s] "Datas e planos no link da bio."
+
 ## 2026-11-30 · Alexa compatível com iPhone? Sim: como configurar e limites
 Link: https://nexustechai.com.br/posts/alexa-compativel-com-iphone-como-usar/
 - WhatsApp: Alexa funciona no iPhone, mas o app pede iOS 17 ou mais novo. E ela não conversa com a Siri. Passo a passo: https://nexustechai.com.br/posts/alexa-compativel-com-iphone-como-usar/
@@ -518,3 +574,9 @@ Link: https://nexustechai.com.br/posts/ia-gratis-para-criar-imagens-como-fazer/
   Passo a passo no link da bio.
   #ia #inteligenciaartificial #gemini
 - TikTok/Reels (roteiro de 20 s): [0-2 s] "IA grátis para imagem: qual vale?" [2-8 s] Fato 1: Gemini, ChatGPT, Leonardo e Meta AI têm plano grátis. [8-14 s] Fato 2: nenhuma é ilimitada. [14-18 s] Fato 3: o Leonardo dá 150 tokens por dia. [18-20 s] "Passo a passo: link na bio."
+
+## Campanha Natal (começa 2026-12-01)
+Imagem: content/imagens/banners/natal-2026-quadrado.jpg
+- WhatsApp: Presentes de tecnologia para o Natal, escolhidos pela nota de quem já comprou: caixinha, fone, smartband e Alexa. Veja a seleção: https://nexustechai.com.br/ofertas/
+- Instagram: Procurando presente de tecnologia? Separei os mais bem avaliados do guia. Link na bio: nexustechai.com.br/ofertas/ (publicidade, confira o preço atual)
+- X: Presentes de tecnologia para o Natal, só com produto de nota alta e muitas avaliações: https://nexustechai.com.br/ofertas/

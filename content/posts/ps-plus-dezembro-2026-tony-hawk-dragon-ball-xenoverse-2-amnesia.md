@@ -74,6 +74,8 @@ A Sony lembra que os jogos de novembro (Dead Island 2, Tomb Raider IV-VI Remaste
 
 Ainda na dúvida se o PS Plus compensa? Compare no post [Xbox Game Pass ou PS Plus: qual assinar](/posts/xbox-game-pass-ou-ps-plus-qual-assinar/).
 
+Do outro lado, veja os [jogos do Xbox Game Pass em dezembro](/posts/xbox-game-pass-dezembro-2026-hela-freestyle-football-2-o-que-entra/) antes de decidir qual assinar.
+
 ## O que fica
 
 :::veredito

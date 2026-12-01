@@ -129,6 +129,7 @@ O catálogo mostra a Go Essential 2 como vendida pela JBL e com homologação da
 - **Se você quer a menor e mais fácil de carregar,** vá de {{link:jbl-go-4|JBL Go 4}}.
 - **Se atende chamadas pela caixa e quer uma JBL original,** vá de {{link:jbl-go-essential-2|JBL Go Essential 2}}.
 - **Se vai para praia, piscina ou o dia inteiro,** vá de {{link:anker-soundcore-2|Soundcore 2}}.
+- **Se o orçamento é de até 100 reais,** veja as [melhores caixas de som Bluetooth até 100 reais](/posts/melhores-caixas-de-som-bluetooth-ate-100/).
 
 ## Como escolher: checklist rápido
 

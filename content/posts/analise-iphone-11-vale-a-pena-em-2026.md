@@ -1,13 +1,14 @@
 ---
-titulo: "iPhone 11 compensa em 2026? Só com bateria boa"
+titulo: "Vale a pena comprar o iPhone 11 em 2026? Só com bateria boa"
 slug: analise-iphone-11-vale-a-pena-em-2026
-descricao: "iPhone 11 compensa em 2026? Recebe o iOS 27, mas tem tela LCD e fica sem Apple Intelligence. Veja o que checar antes de comprar usado."
-palavra_chave: "iphone 11 compensa em 2026"
+descricao: "Vale a pena comprar o iPhone 11 em 2026? Recebe o iOS 27, mas tem tela LCD e fica sem Apple Intelligence. Veja o que checar antes de comprar usado."
+palavra_chave: "vale a pena comprar o iphone 11 em 2026"
+produtos: [anker-322-usbc-lightning-1m, ugreen-us171-usbc-lightning-1m]
 palavras_secundarias: ["vale a pena comprar o iphone 11 em 2026", "iphone 11 em 2026", "iphone 11 ainda vale a pena", "iphone 11 recebe ios 27"]
 editoria: analises
 tipo: analise
 publicado: 2026-11-09 10:00
-atualizado: 2026-11-09
+atualizado: 2026-12-01
 fontes:
   - nome: "Apple Brasil (iOS: aparelhos compatíveis com o iOS 27)"
     url: "https://www.apple.com/br/ios/"
@@ -39,7 +40,7 @@ imagem:
   licenca: CC BY 2.0
   fonte: https://commons.wikimedia.org/wiki/File:2019-12-22_IPhone_11_Pro.jpg
 ---
-O iPhone 11 compensa em 2026 para quem quer um iPhone barato e básico, desde que a bateria esteja boa e o aparelho venha com nota fiscal e garantia. Ele recebe o iOS 27, mas fica de fora de todos os recursos de Apple Intelligence.
+Vale a pena comprar o iPhone 11 em 2026? Para quem quer um iPhone barato e básico, desde que a bateria esteja boa e o aparelho venha com nota fiscal e garantia. Ele recebe o iOS 27, mas fica de fora de todos os recursos de Apple Intelligence.
 
 Não tive o aparelho nas mãos. Esta análise parte da página da Apple, da imprensa brasileira e da ficha técnica pública do modelo.
 
@@ -47,7 +48,7 @@ Não tive o aparelho nas mãos. Esta análise parte da página da Apple, da impr
 Bom e barato só como porta de entrada. Com bateria saudável e preço de usado antigo, ele ainda entrega. Pagando perto de um iPhone mais novo, escolha o mais novo.
 :::
 
-## O iPhone 11 recebe o iOS 27? As fontes divergiram
+## Vale a pena comprar o iPhone 11 em 2026? Ele recebe o iOS 27
 
 Sim, recebe. A página de iOS da Apple Brasil tem a seção de aparelhos compatíveis com o iOS 27 e lista o iPhone 11, o 11 Pro e o 11 Pro Max, além do iPhone SE de segunda geração em diante. O Canaltech e o Tecnoblog reportam a mesma lista.
 
@@ -74,7 +75,7 @@ Os dados vêm da Wikipedia, que reúne as especificações de fábrica do modelo
 
 O detalhe que importa: a tela é LCD, não OLED. Pretos menos profundos e menos contraste que num iPhone 12 em diante.
 
-## Vale a pena comprar o iPhone 11 em 2026? O que ele ainda faz bem
+## O que o iPhone 11 ainda faz bem em 2026
 
 O A13 Bionic segue dando conta do dia a dia. WhatsApp, redes sociais, vídeo, banco e jogos leves rodam sem drama, e a Apple diz que o iOS 27 até acelera a abertura de apps em aparelhos mais antigos.
 
