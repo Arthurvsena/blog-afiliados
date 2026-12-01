@@ -1,7 +1,7 @@
 {
  "tipo": "longo",
  "quadro": "tutorial",
- "slug": "2026-11-17-como-desbloquear-celular-esqueceu-senha",
+ "slug": "2026-12-01-como-desbloquear-celular-esqueceu-senha",
  "post": "",
  "titulo": "Como desbloquear o celular quando esquece a senha (2026)",
  "palavra_chave": "como desbloquear o celular quando esquece a senha",
@@ -31,6 +31,10 @@
    "url": "https://support.apple.com/en-us/105090"
   },
   {
+   "nome": "Apple: Redefinição do Código (código antigo por 72 horas)",
+   "url": "https://support.apple.com/en-us/105039"
+  },
+  {
    "nome": "Google: Encontrar, bloquear ou apagar um dispositivo Android perdido (Find Hub)",
    "url": "https://support.google.com/android/answer/6160491"
   },
@@ -39,14 +43,14 @@
    "url": "https://www.android.com/intl/pt_br/articles/como-resetar-android/"
   },
   {
-   "nome": "Samsung Brasil: Métodos de bloqueio no Galaxy (suporte)",
+   "nome": "Samsung Brasil: Suporte, Segurança (Esqueci a senha padrão do meu Smartphone)",
    "url": "https://www.samsung.com/br/support/mobile-devices/metodos-de-bloqueio-no-meu-smartphone-galaxy/"
   }
  ],
  "cenas": [
   {
    "tipo": "gancho",
-   "fala": "Esqueceu a senha do celular? Quase sempre, destravar apaga tudo. Veja o caminho oficial.",
+   "fala": "Esqueceu a senha do celular? Destravar quase sempre apaga tudo. Veja o caminho oficial.",
    "tela": "Esqueceu a senha do celular?",
    "imagens": [
     "tela:https://support.apple.com/pt-br/118430"
@@ -55,7 +59,7 @@
   {
    "tipo": "fato",
    "capitulo": "O resultado",
-   "fala": "Em uns dez minutos você vai saber qual caminho oficial usar no seu iPhone ou no Android. Mas já vou avisar: quase sempre o caminho apaga o aparelho.",
+   "fala": "Em cinco minutos você vai saber qual caminho oficial o seu aparelho aceita e o que se perde nele. Já aviso: quase sempre o caminho apaga o aparelho.",
    "imagens": [
     "tela:https://support.google.com/android/answer/6160491",
     "tela:https://support.apple.com/pt-br/HT204306"
@@ -117,15 +121,15 @@
    "fala": "No iPhone, a Apple manda tentar primeiro a Redefinição do Código. Se você trocou o código há pouco, no iOS 17 ou mais novo, o código antigo ainda funciona por setenta e duas horas.",
    "tela": "Tente o código ANTIGO (até 72 h)",
    "imagens": [
-    "tela:https://support.apple.com/pt-br/118430",
-    "tela:https://support.apple.com/en-us/105039"
+    "tela:https://support.apple.com/en-us/105039",
+    "tela:https://support.apple.com/pt-br/118430"
    ],
    "fonte": "Apple, Suporte"
   },
   {
    "tipo": "passo",
    "capitulo": "iPhone: sem computador",
-   "fala": "Passo um. Na tela de bloqueio, digite um código errado até aparecer iPhone indisponível. Depois, toque em Esqueci o código.",
+   "fala": "Passo um. Na tela de bloqueio, digite um código errado até aparecer iPhone indisponível. Depois, toque em Esqueci o código. Isso pede iOS {15.2|quinze ponto dois} ou mais novo.",
    "tela": "Tela > \"Esqueci o código\"",
    "imagens": [
     "tela:https://support.apple.com/en-us/105090",
@@ -136,13 +140,13 @@
   {
    "tipo": "info",
    "icone": "wifi",
-   "fala": "Se o botão Esqueci o código não aparecer, é porque falta internet no iPhone ou o Buscar não estava ligado. Aí o caminho é o computador, que eu mostro já já.",
+   "fala": "Se o botão Esqueci o código não aparecer, é porque falta internet no iPhone ou o Buscar (Find My) não estava ligado. Aí o caminho é o computador, que eu mostro já já.",
    "tela": "Sem internet ou Buscar: use o computador",
    "fonte": "Apple, Suporte"
   },
   {
    "tipo": "passo",
-   "fala": "Passo dois. Na tela Bloqueio de Segurança, toque em Iniciar redefinição do iPhone. Isso exige internet e o Buscar ligado antes. Em seguida, digite a senha da sua conta Apple.",
+   "fala": "Passo dois. Na tela Bloqueio de Segurança, toque em Iniciar redefinição do iPhone. Isso exige internet e o Buscar (Find My) ligado antes. Em seguida, digite a senha da sua conta Apple.",
    "tela": "Iniciar redefinição > senha Apple",
    "imagens": [
     "tela:https://support.apple.com/en-us/105090",
@@ -215,7 +219,7 @@
   {
    "tipo": "passo",
    "capitulo": "Android do Google",
-   "fala": "Agora o Android. Passo sete. Em outro celular ou computador, entre em android ponto com barra find, com a mesma conta Google do aparelho travado, e escolha o dispositivo.",
+   "fala": "Passo sete. No Find Hub, toque em Configurações e depois em Redefinição de fábrica. A página do Google avisa que isso apaga todos os dados do aparelho de forma permanente, e que cartões SD podem não ser apagados.",
    "tela": "android.com/find > sua conta Google",
    "imagens": [
     "tela:https://www.android.com/find",
@@ -225,19 +229,12 @@
   },
   {
    "tipo": "passo",
-   "fala": "Passo oito. Nas configurações do dispositivo, toque em Redefinição de fábrica. A página do Google avisa que esses passos apagam todos os dados do aparelho de forma permanente, e que cartões de memória podem não ser apagados.",
-   "tela": "Configurações > Redefinição de fábrica",
+   "fala": "Só que isso depende de requisitos. O celular precisa ter bateria, internet e uma conta Google, com o Find Hub ativado. Se faltar algum, o apagamento remoto não funciona.",
+   "tela": "Bateria + internet + conta Google",
    "imagens": [
     "tela:https://support.google.com/android/answer/6160491",
     "tela:https://www.android.com/intl/pt_br/articles/como-resetar-android/"
    ],
-   "fonte": "Google, Central de Ajuda"
-  },
-  {
-   "tipo": "info",
-   "icone": "wifi",
-   "fala": "Só que isso depende de requisitos. O celular precisa estar ligado, com internet, com uma conta Google conectada e com o Encontre Meu Dispositivo ativado. Se faltar algum, o apagamento remoto não funciona.",
-   "tela": "Ligado + internet + conta Google",
    "fonte": "Google, Central de Ajuda"
   },
   {
@@ -250,7 +247,7 @@
   {
    "tipo": "fato",
    "capitulo": "Samsung Galaxy",
-   "fala": "No Samsung Galaxy, o caminho depende do modelo e da região. Em páginas de suporte da Samsung de outros países, há a opção de usar o bloqueio de tela anterior, se ele foi trocado há pouco tempo.",
+   "fala": "No Samsung Galaxy, o caminho depende do modelo e da região, e eu não confirmei um passo a passo único para o Brasil. O que dá para fazer com segurança é seguir a página oficial da Samsung para o seu modelo.",
    "imagens": [
     "tela:https://www.samsung.com/br/support/mobile-devices/metodos-de-bloqueio-no-meu-smartphone-galaxy/",
     "tela:https://www.samsung.com/br/support/"
@@ -259,7 +256,7 @@
   },
   {
    "tipo": "passo",
-   "fala": "Passo nove. Procure, na página de suporte da Samsung do Brasil, o artigo Esqueci a senha padrão do meu smartphone, e siga as instruções que aparecerem para o seu modelo.",
+   "fala": "Passo oito. Procure, na página de suporte da Samsung do Brasil, o artigo Esqueci a senha padrão do meu smartphone, e siga as instruções que aparecerem para o seu modelo.",
    "tela": "Suporte Samsung Brasil: \"Esqueci a senha\"",
    "imagens": [
     "tela:https://www.samsung.com/br/support/mobile-devices/metodos-de-bloqueio-no-meu-smartphone-galaxy/",
@@ -287,7 +284,7 @@
    "tipo": "lista",
    "capitulo": "Se não funcionou",
    "titulo_lista": "SE NÃO FUNCIONOU",
-   "fala": "Se não funcionou, são três saídas. Confira se o celular tem internet e se o Buscar ou o Encontre Meu Dispositivo estavam ligados. Confira se a conta é a mesma do aparelho. E, se nada resolver, procure o suporte oficial.",
+   "fala": "Se não funcionou, são três saídas. Confira se o celular tem internet e se o Buscar (Find My) ou o Find Hub estavam ligados. Confira se a conta é a mesma do aparelho. E, se nada resolver, procure o suporte oficial.",
    "itens": [
     "Internet e localização ligadas",
     "Conta certa do aparelho",
@@ -324,7 +321,7 @@
   {
    "tipo": "lista",
    "titulo_lista": "RESUMO",
-   "fala": "Resumindo. No iPhone, use a tela Esqueci o código, ou o computador. No Android, use o Encontre Meu Dispositivo. No Galaxy, siga o suporte da Samsung. E lembre: quase tudo apaga os dados.",
+   "fala": "Resumindo. No iPhone, use a tela Esqueci o código, ou o computador. No Android, use o Find Hub. No Galaxy, siga o suporte da Samsung. E lembre: quase tudo apaga os dados.",
    "itens": [
     "iPhone: Esqueci o código ou computador",
     "Android: android.com/find",

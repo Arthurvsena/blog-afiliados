@@ -1,0 +1,95 @@
+{
+ "tipo": "short",
+ "quadro": "60s",
+ "slug": "2026-12-01-iphone-18-pro-imagem-referencia-foto-real-ia",
+ "post": "apple-reference-image-iphone-18-pro-foto-real-como-funciona",
+ "palavra_chave": "imagem de referência iphone",
+ "titulo": "Imagem de referência iPhone: prova que a foto não é IA #shorts",
+ "resumo": "A Imagem de Referência do iPhone 18 Pro é um modo da câmera que ajuda a provar que a foto saiu do sensor e não foi gerada ou alterada por IA. Vem desativada: ligue em Ajustes > Câmera > Imagem de Referência. A checagem é feita no app Fotos, com internet.",
+ "hashtags": [
+  "iPhone18Pro",
+  "iOS27",
+  "Apple",
+  "InteligenciaArtificial"
+ ],
+ "selo": "Celulares",
+ "fontes": [
+  {
+   "nome": "Apple Suporte",
+   "url": "https://support.apple.com/pt-br/128064"
+  },
+  {
+   "nome": "MacRumors",
+   "url": "https://macrumors.com/2026/09/15/apple-reference-image-info"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "O iPhone agora consegue provar que a sua foto não é de IA.",
+   "tela": "Foto real, com prova",
+   "imagens": [
+    "content/imagens/apple-reference-image-iphone-18-pro-foto-real-como-funciona.jpg"
+   ]
+  },
+  {
+   "tipo": "manchete",
+   "fala": "É a Imagem de Referência, do iPhone dezoito Pro e Pro Max: um jeito de checar se a foto foi tirada com um iPhone e não foi editada.",
+   "manchete": {
+    "url": "https://macrumors.com/2026/09/15/apple-reference-image-info",
+    "trecho": "a way to verify that a photo was taken with an iPhone and hasn't been edited"
+   },
+   "imagens": [
+    "url:https://www.apple.com/newsroom/images/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/article/Apple-iPhone-18-Pro-2up-260909_inline.jpg.large_2x.jpg|Divulgação/Apple"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "fala": "Vem desligada. Vá em Ajustes, Câmera, Imagem de Referência, e adicione o modo. Depois é só deslizar na Câmera até Referência.",
+   "titulo_lista": "COMO LIGAR",
+   "itens": [
+    "Ajustes > Câmera",
+    "Imagem de Referência",
+    "Adicionar Modo de Referência",
+    "Deslize até Referência"
+   ],
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/128064"
+   ],
+   "fonte": "Apple Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Para conferir, abra a foto no app Fotos e toque no selo Referência. Precisa de internet: a checagem passa pela nuvem privada da Apple.",
+   "imagens": [
+    "content/imagens/apple-reference-image-iphone-18-pro-foto-real-como-funciona.jpg",
+    "tela:https://support.apple.com/pt-br/128064"
+   ],
+   "fonte": "Apple Suporte"
+  },
+  {
+   "tipo": "info",
+   "fala": "Tem custo: o Modo Noite não funciona nesse modo, o arquivo fica maior, e na União Europeia e na China continental a captura é restrita.",
+   "icone": "alerta",
+   "fonte": "Apple Suporte",
+   "imagens": [
+    "url:https://www.apple.com/newsroom/images/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/article/Apple-iPhone-18-Pro-color-lineup-260909_big.jpg.large_2x.jpg|Divulgação/Apple"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "E tem um limite: ela mostra que o iPhone capturou aquela imagem, não que a cena na frente da câmera era real.",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/128064"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "Prova de verdade agora tem selo, mas ainda precisa de bom senso. Como ligar e o que ela não prova: link na bio.",
+   "tela": "Você ligaria esse modo?",
+   "imagens": [
+    "content/imagens/apple-reference-image-iphone-18-pro-foto-real-como-funciona.jpg"
+   ]
+  }
+ ]
+}
