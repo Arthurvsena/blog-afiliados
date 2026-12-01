@@ -3,35 +3,35 @@
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Coordenei a rotina: 3 notícias, 1 tutorial, 1 análise, 1 guia de compra e 1 post atualizado."
+      "tarefa": "Reunião: foco em atualizar iPhone 11, PS4 e Galaxy A07, listas com termo real (carregador turbo, fone TWS JBL) e CTR."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Achei 5 pautas novas (GTA 6, Google Home, Fortnite, Galaxy S26 Ultra, limite do ChatGPT); escrevemos 3 hoje, mais o tutorial de memória da IA."
+      "tarefa": "Propôs carregador turbo tipo c, fone TWS JBL e notícias com termo real."
     },
     "curador": {
       "status": "ok",
-      "tarefa": "Cadastrei 2 produtos com link: caixa QCY SP2 Mini (destrava a lista de caixas até R$ 100, agora com 3) e fone QCY T13 ANC com modo gamer. Reprovados por ter menos de 200 avaliações: Redragon Stormrage M718 (57) e tomadas Intelbras ETW 1001 (7) e ETS 1001 (106)."
+      "tarefa": "Faltam produtos Motorola, Intelbras e teclado branco; caixas até R$ 100 destravada."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi as notícias de GTA 6, Google Home e Fortnite, o tutorial de memória da IA, a análise do Galaxy A56 e o guia de Alexa com iPhone."
+      "tarefa": "Propôs 4 listas com produto ativo para a semana."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei título, descrição e links dos 6 posts novos e tirei do GTA 6 e do A56 o que não tinha fonte aberta."
+      "tarefa": "Relatório: iPhone 11 pos. 8,6 e PS4 pos. 6,7 sem clique; aposta de CTR e links internos."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Atualizei o post de fone Bluetooth ou com fio com links para os guias recentes."
+      "tarefa": "Propôs atualizar iPhone 11, PS4 e Galaxy A07."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Coloquei foto e componentes nos 6 posts novos; Fortnite e memória da IA ficaram com logo."
+      "tarefa": "Sem problema visual; capas e foto do iPhone 13 ok."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Liguei os posts novos a ofertas do catálogo (Echo Dot, tomadas, carregadores, headsets) sem preço no texto."
+      "tarefa": "Card QCY T13 e Havit nos tutoriais de TWS; ofertas leves nas análises com impressão."
     },
     "viral": {
       "status": "ok",
@@ -47,7 +47,7 @@
     },
     "analista": {
       "status": "ok",
-      "tarefa": "Semana 23 a 29/11: 91 visitas (+107%), mas só 13 cliques no ML (14,3%, era 27,3%) e 0 pedidos na Black Friday. Meta: 16 cliques."
+      "tarefa": "Resumiu a semana: 91 visitas, 13 cliques, 0 pedidos, CTR 0,25%."
     },
     "seg_animador": {
       "status": "ok",
@@ -75,51 +75,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-23",
-      "agente": "vendas",
-      "texto": "Revisei as chamadas de compra dos 9 posts; os dois guias ganharam mais chamadas."
-    },
-    {
-      "data": "2026-11-23",
-      "agente": "designer",
-      "texto": "Cuidei de foto, capa e blocos visuais dos 9 posts."
-    },
-    {
-      "data": "2026-11-23",
-      "agente": "viral",
-      "texto": "Escrevi os textos de rede social dos 9 posts de hoje."
-    },
-    {
-      "data": "2026-11-23",
-      "agente": "analista",
-      "texto": "Fechei o relatório da semana: 44 visitas, 12 cliques no ML, 1º pedido; meta de 20 cliques na semana da Black Friday."
-    },
-    {
-      "data": "2026-11-23",
-      "agente": "curador",
-      "texto": "Cadastrei 8 produtos com link: caixa Xiaomi Mi Compact 2 e JBL Tune 520BT (fones-caixas), 3 mouses Redragon sem fio (Cobra Pro, King Pro, Storm Pro), câmeras Tapo C200 e C210 e o Redmi Watch 5 Lite. Tomada Intelbras 20 A reprovada (sem avaliações)."
-    },
-    {
-      "data": "2026-11-23",
-      "agente": "seg_publicador",
-      "texto": "Agendei o vídeo da lâmpada no TikTok para hoje às 19:15"
-    },
-    {
-      "data": "2026-11-23",
-      "agente": "seg_roteirista",
-      "texto": "Escrevi 7 roteiros novos do Segura Aí 3D"
-    },
-    {
-      "data": "2026-11-24",
-      "agente": "chefe",
-      "texto": "Reunião: foco no funil da Black Friday (listas, escolha principal, veja também) e em termos com busca e sem post."
-    },
-    {
-      "data": "2026-11-24",
-      "agente": "analista",
-      "texto": "Resumo da semana 16–22/11: 44 visitas, 12 cliques, 1 pedido; meta de 20 cliques."
-    },
     {
       "data": "2026-11-24",
       "agente": "seo",
@@ -374,6 +329,51 @@
       "data": "2026-11-30",
       "agente": "seg_publicador",
       "texto": "Nenhum vídeo do Segura Aí para agendar (lote de 30/11 ainda sem produção)"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "chefe",
+      "texto": "Reunião: foco em atualizar o que o Google já mostra e listas com termo real"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "analista",
+      "texto": "Resumo da semana 23-29/11: 91 visitas, 13 cliques, 0 pedidos"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "seo",
+      "texto": "Relatório SEO: iPhone 11 e PS4 perto da 1ª página sem clique"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "vendas",
+      "texto": "Relatório de vendas e card nos tutoriais de TWS"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "curador",
+      "texto": "Sugestões atualizadas: Motorola, Intelbras, teclado branco"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "designer",
+      "texto": "Revisão de marca: nada a mudar"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "pesquisador",
+      "texto": "Propostas: carregador turbo tipo c e fone TWS JBL"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "redator",
+      "texto": "Propostas: 4 listas da semana"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "atualizador",
+      "texto": "Propostas: iPhone 11, PS4 e Galaxy A07"
     }
   ]
 }

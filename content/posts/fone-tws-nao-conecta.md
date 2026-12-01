@@ -72,7 +72,11 @@ O reset apaga todos os pareamentos salvos no fone. Depois, você precisa conecta
 
 ## Dica final
 
-Se o fone é velho e falha toda semana, insistir no reset é gastar tempo. Na minha leitura, vale trocar. Para a maioria, o {{link:qcy-t13|QCY T13 (veja o preço atual)}} é uma troca segura pela ficha, com bateria de até 40 h somando o estojo. Compare com outros modelos em [fone TWS Bluetooth: os melhores](/posts/melhores-fones-tws-bluetooth/) ou veja a lista de [fones Bluetooth baratos e bons](/posts/fones-bluetooth-baratos-bons/).
+Se o fone é velho e falha toda semana, insistir no reset é gastar tempo. Na minha leitura, vale trocar. Para a maioria, o {{link:qcy-t13|QCY T13 (veja o preço atual)}} é uma troca segura pela ficha, com bateria de até 40 h somando o estojo.
+
+{{produto:qcy-t13}}
+
+Compare com outros modelos em [fone TWS Bluetooth: os melhores](/posts/melhores-fones-tws-bluetooth/) ou veja a lista de [fones Bluetooth baratos e bons](/posts/fones-bluetooth-baratos-bons/).
 
 Primeira vez com um fone sem fio? Veja [fone TWS como usar: ligar, parear e carregar](/posts/fone-tws-como-usar-ligar-parear/).
 

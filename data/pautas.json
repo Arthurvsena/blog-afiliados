@@ -1227,7 +1227,7 @@
     "subnicho": "fones-caixas-bluetooth",
     "tipo": "lista",
     "produtos_necessarios": 3,
-    "prioridade": "media",
+    "prioridade": "alta",
     "motivo": "Atende o mural #24: termo real de compra do palavras.json (força 1,67; 'caixa de som bluetooth' sozinho tem 2,58). Nenhuma caixa cadastrada ainda: depende do curador/dono cadastrar 3 caixas (ver data/sugestoes_produtos.md); não escrever antes. Não colocar preço no texto, só a faixa do card. AJUSTE 04/11 (mural #29): esta pauta fica restrita ao teto de R$ 100 e só entra em produção com 3 caixas até R$ 100 cadastradas (hoje só a i2GO 10 W tem ficha); 'caixa de som bluetooth pequena' foi movida para a pauta separada de JBL/Soundcore.",
     "status": "pendente",
     "criada": "2026-11-03"
@@ -7088,5 +7088,69 @@
     "criada": "2026-11-30",
     "viral": 4,
     "post": "memoria-chatgpt-como-desativar-gemini-claude"
+  },
+  {
+    "id": "carregador-turbo-motorola-qual-comprar",
+    "titulo": "Carregador turbo Motorola: qual comprar e o que a potência muda",
+    "palavra_chave": "carregador turbo motorola",
+    "subnicho": "power-banks-carregadores",
+    "tipo": "guia",
+    "produtos_necessarios": 2,
+    "motivo": "Termo real, força 3,72, sem post. Cluster energia; linkar melhores-carregadores-turbo e carregador-gan-ou-comum-iphone. Conferir produtos Motorola ativos no CSV.",
+    "prioridade": "media",
+    "status": "pendente",
+    "criada": "2026-12-01"
+  },
+  {
+    "id": "teclado-gamer-branco-qual-comprar",
+    "titulo": "Teclado gamer branco: opções que combinam com setup claro",
+    "palavra_chave": "teclado gamer branco",
+    "subnicho": "acessorios-gamer",
+    "tipo": "lista",
+    "produtos_necessarios": 2,
+    "motivo": "Termo real, força 3,78, sem post. Há 5 teclados no CSV; checar quais são brancos antes de escrever.",
+    "prioridade": "media",
+    "status": "pendente",
+    "criada": "2026-12-01"
+  },
+  {
+    "id": "tomada-inteligente-intelbras-vale-a-pena",
+    "titulo": "Tomada inteligente Intelbras: vale a pena e funciona com Alexa?",
+    "palavra_chave": "tomada inteligente intelbras",
+    "subnicho": "casa-inteligente",
+    "tipo": "review",
+    "produtos_necessarios": 2,
+    "motivo": "Termo real, força 3,78, sem post. Há 2 produtos Intelbras no CSV; linkar tomada-inteligente-alexa-como-configurar.",
+    "prioridade": "media",
+    "status": "pendente",
+    "criada": "2026-12-01"
+  },
+  {
+    "id": "melhores-carregadores-turbo-tipo-c",
+    "viral": 3,
+    "prioridade": "alta",
+    "titulo": "Melhores carregadores turbo USB-C: qual escolher",
+    "palavra_chave": "carregador turbo tipo c",
+    "secundarias": [],
+    "subnicho": "power-banks-carregadores",
+    "tipo": "lista",
+    "produtos_necessarios": 3,
+    "motivo": "Reunião 01/12: termo real (força 4,22) sem post; energia traz 24 das 34 visitas fora da home. Só IDs ativo=sim, sem preço, linkar listas de energia. Checar canibalização com melhores-carregadores-turbo.",
+    "status": "pendente",
+    "criada": "2026-12-01"
+  },
+  {
+    "id": "melhores-fones-tws-jbl",
+    "viral": 3,
+    "prioridade": "alta",
+    "titulo": "Fone TWS JBL: qual modelo vale a pena",
+    "palavra_chave": "fone tws jbl",
+    "secundarias": [],
+    "subnicho": "fones-caixas-bluetooth",
+    "tipo": "lista",
+    "produtos_necessarios": 2,
+    "motivo": "Reunião 01/12: termo real (força 3,89) sem post; JBL ativos no catálogo. Linkar melhores-fones-tws-bluetooth e os tutoriais de TWS (únicos com clique do Google). Sem preço.",
+    "status": "pendente",
+    "criada": "2026-12-01"
   }
 ]

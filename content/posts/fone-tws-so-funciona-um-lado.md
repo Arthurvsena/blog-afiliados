@@ -72,7 +72,7 @@ Se o reset não resolveu e o fone está fora da garantia, trocar é uma saída. 
 
 ## Quando trocar o fone
 
-Se o reset não resolveu e o fone já está velho, trocar costuma sair mais barato que insistir. Para a maioria, o {{link:qcy-t13|QCY T13 (ver o preço)}} é uma troca segura (veja o card acima), e quem quer cancelamento de ruído pode olhar o {{link:jbl-wave-buds-2|JBL Wave Buds 2}}. Antes de comprar outro, compare os modelos que mostramos em [melhores fones TWS Bluetooth](/posts/melhores-fones-tws-bluetooth/) e leia o [guia para escolher fone Bluetooth](/posts/como-escolher-fone-bluetooth/), que explica bateria, ANC e resistência à água sem enrolação.
+Se o reset não resolveu e o fone já está velho, trocar costuma sair mais barato que insistir. Para a maioria, o {{link:qcy-t13|QCY T13 (ver o preço)}} é uma troca segura (veja o card acima), quem quer gastar menos pode olhar o {{link:havit-tw969-lite|Havit TW969 Lite}}, e quem quer cancelamento de ruído pode olhar o {{link:jbl-wave-buds-2|JBL Wave Buds 2}}. Antes de comprar outro, compare os modelos que mostramos em [melhores fones TWS Bluetooth](/posts/melhores-fones-tws-bluetooth/) e leia o [guia para escolher fone Bluetooth](/posts/como-escolher-fone-bluetooth/), que explica bateria, ANC e resistência à água sem enrolação.
 
 Se a dúvida é se vale ficar no sem fio, veja [fone Bluetooth ou com fio](/posts/fone-bluetooth-ou-com-fio/). Para quem quer trocar sem gastar muito, a lista de [fones Bluetooth bons e em conta](/posts/fones-bluetooth-baratos-bons/) ajuda. Se você usa o fone para jogar, compare os modelos com modo jogo em [fone TWS gamer](/posts/fone-tws-gamer-baixa-latencia/).
 

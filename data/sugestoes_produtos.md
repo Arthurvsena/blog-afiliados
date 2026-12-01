@@ -2,6 +2,49 @@
 
 O curador escreve aqui os produtos que vale cadastrar em data/produtos.csv.
 
+## Sugestões de 2026-12-01 (reunião de estratégia; pautas de 12-01 e apostas de venda)
+
+**Aviso:** o ML segue sem leitura aqui, então nota e avaliações do ML não foram conferidas. Critério no cadastro: 4,5+ e 200+ avaliações, loja oficial ou MercadoLíder, Anatel. Nenhuma nota nem link foi inventado. Preços de outras lojas são indicativos e não vão para o texto.
+
+### Situação (74 ativos) contra pautas e apostas
+| Frente | Ativos | Falta |
+|---|---|---|
+| Caixas até R$ 100 (precisa de 3) | Xiaomi Compact Speaker 2, i2GO Essential Sound GO, Lenovo K3 Pro, QCY SP2 Mini (todas abaixo de R$ 100 no CSV) | nada; o preço pode subir após a BF, o texto não promete faixa |
+| Câmeras Wi-Fi com áudio (3) | Tapo C200, C210, C500, Intelbras iM5SC | nada |
+| Xiaomi Smart Band 10 (1) | ativo | nada |
+| Aposta carregador GaN vs comum | Ugreen Nexode 45 W e 30 W, Baseus GaN5 30 W, Samsung 25 W | nada |
+| Aposta Galaxy A07 | Samsung 25 W EP-TA800 (carregador). Sem capa nem película | capa/película só com subnicho decidido pelo dono |
+| Aposta fone TWS | QCY T13, T13 ANC, T17, Havit TW969 Lite, Philips TAT1209, Redmi Buds 6 Play, JBL Wave Buds 2, Tune Buds 2 | nada |
+| **Carregador Motorola (2)** | **0 Motorola ativos** | **2 produtos** |
+| **Tomada Intelbras (2)** | **0 tomadas Intelbras** (só lâmpada EWS 410 e câmera iM5SC; a pauta diz "2 produtos Intelbras" mas nenhum é tomada) | **1 a 2 tomadas** |
+| Teclado gamer branco (2) | Só o Redragon Fizz K617 tem "branco" no nome (cinza e branco) | **1 teclado branco**, ou ajustar a pauta |
+
+### power-banks-carregadores: carregador Motorola (`carregador-turbo-motorola-qual-comprar`)
+- **Carregador Motorola TurboPower Duo 50 W (USB-A + USB-C)** (Motorola), R$ 229,99 no Pix na Pichau (indicativo). Por que: único Motorola de 50 W com ficha em loja. Confirmado na Pichau: uma saída USB-A e uma USB-C PD que somam 50 W e carregam 2 aparelhos. **Já reprovado em 11-05 e 11-27 por 127 avaliações no ML (abaixo de 200).** Só cadastre se aparecer anúncio de loja oficial Motorola com 200+. Cuidado: lojistas copiam ficha de 50 W em anúncio do TurboPower 68 W (GaN, Techload); registre o que o anúncio mostrar e exija número Anatel.
+  Busca no ML: `Carregador Motorola TurboPower Duo 50W USB-C`
+- Também citados, sem ficha lida (não cadastrar): Motorola Turbo Power 30 W USB-C (Pichau), 20 W e 68 W. Sem linha de CSV.
+- Recomendação: sem 2 Motorola, o redator escreve o guia com 1 Motorola (se passar) e compara com os ativos (Samsung 25 W, Ugreen 30 W, Baseus 30 W), ou o dono manda 2 links Motorola de loja oficial.
+
+### casa-inteligente: tomada Intelbras (`tomada-inteligente-intelbras-vale-a-pena`)
+- **Tomada Inteligente Wi-Fi Intelbras ETW 1001 10 A (branca ou preta)** (Intelbras), R$ 129,51 a R$ 143,90 na loja Intelbras (indicativo). Por que: tomada de parede de marca nacional com Alexa, ligada ao tema da pauta. Confirmado na loja Intelbras: 10 A, Wi-Fi 2,4 GHz, Bluetooth 5.1, Alexa, Google Assistente e SmartThings; instala em caixa 4x2 e **exige fio neutro** (avisar no texto). Nota e avaliações do ML desconhecidas; a mesma pauta de 11-27 reprovou ETW 1001 por 7 avaliações, então só vale se o anúncio atual passar de 200.
+  Busca no ML: `Tomada Inteligente Intelbras ETW 1001 Wi-Fi 10A`
+  Linha pronta para o CSV (só falta o link):
+  `intelbras-etw-1001,casa-inteligente,Tomada Inteligente Wi-Fi Intelbras ETW 1001 10 A,Intelbras,PRECO,NOTA,AVAL,COLE_O_LINK,,Corrente de 10 A;Wi-Fi 2,4 GHz e Bluetooth 5.1;Compatível com Alexa e Google Assistente;Instalação em caixa 4x2 com fio neutro,sim`
+- **Interruptor Conector Intelbras EWS 301 (tomada que se encaixa na tomada comum)** (Intelbras), R$ 79,99 no Pix na Pichau (indicativo). Por que: plug-and-play, sem obra, opção para quem mora de aluguel. Confirmado: 10 A máximo, Wi-Fi 2,4 GHz, app Izy Smart (loja Intelbras mostra indisponível). Sem nota do ML. Não confundir com o **EWS 1001 (interruptor de parede)**.
+  Busca no ML: `Interruptor Conector Inteligente Wi-Fi Intelbras EWS 301`
+  Linha pronta para o CSV (só falta o link):
+  `intelbras-ews-301,casa-inteligente,Interruptor Conector Inteligente Wi-Fi Intelbras EWS 301 10 A,Intelbras,PRECO,NOTA,AVAL,COLE_O_LINK,,Corrente máxima de 10 A;Wi-Fi 2,4 GHz;Controle pelo app Izy Smart,sim`
+- Já pendente da seção de 11-16: ETW 1001+ (10 A e 20 A, indisponível na loja Intelbras hoje; app Mibo Smart). Segue valendo, mas sem estoque confirmado.
+
+### acessorios-gamer: teclado gamer branco (`teclado-gamer-branco-qual-comprar`)
+- Sem produto novo. Pesquisa de teclado branco não feita hoje: não há ficha lida. Redragon Fizz K617 é cinza e branco (ativo). Pedido: o cadastrador procure no ML, nas lojas oficiais Redragon e Machenike, 1 a 2 teclados brancos com 200+ avaliações e mande o link; ou o seo troque a pauta para "teclado gamer 60%/compacto".
+
+### Aposta Galaxy A07
+- Sem produto novo: a oferta é o carregador Samsung 25 W (ativo). Capa e película não têm subnicho em `config.yaml`; o dono decide.
+
+### Resumo de 12-01
+Novas: power-banks-carregadores 1 (Motorola Duo 50 W, só se passar de 200 avaliações); casa-inteligente 2 (Intelbras ETW 1001 e EWS 301); acessorios-gamer 0. Destravadas: caixas até R$ 100, câmeras Wi-Fi, Smart Band 10, GaN e TWS. Travadas: Motorola, tomada Intelbras, teclado branco. Nota e avaliações do ML não conferidas.
+
 ## Sugestões de 2026-11-24 (reunião de estratégia; Black Friday em 27/11)
 
 **Situação (58 ativos):** mouses Redragon destravada (Cobra M711, Griffin M607, Cobra Pro, King Pro, Storm Pro; precisa de 2). Fone JBL destravada (Wave Buds 2, Quantum 100M2, Tune 520BT; precisa de 0, lista pede 3+). Caixas até R$ 100 segue travada: 1 ativa abaixo de R$ 100 (Xiaomi Compact Speaker 2, R$ 64,99), precisa de 3. Sem produto novo hoje: não fiz pesquisa nova e o ML segue sem leitura, então nenhuma ficha, nota ou preço novo foi inventado.

@@ -1,34 +1,26 @@
-# Relatório de vendas: semana de 2026-11-24
+# Relatório de vendas: semana de 2026-12-01
 
-## Onde estamos (semana 16 a 22/11, fonte: `data/relatorio_metricas.md`)
-- 44 visitas, 12 cliques no ML (27,3% de taxa de clique, contra 32,4% na semana de 2/11), 1 pedido (8,3% dos cliques). O pedido foi indireto (balança de cozinha fora do catálogo): prova que o clique vira compra, mas não diz qual oferta convenceu.
-- 84% das visitas são diretas e o Google mandou só 4. Quem chega pelo Google quer comprar, e é esse público que falta.
-- Segue sem dado de clique por post ou produto. Sem sub-ID por post, não dá para saber o que vende.
+## Onde estamos (semana 23 a 29/11, fonte: `data/relatorio_metricas.md`)
+- 91 visitas, 13 cliques no ML (14,3%, contra 27,3% na semana anterior), 0 pedidos (a semana da Black Friday não vendeu). Menos de 100 visitas: direção, não prova.
+- As visitas dobraram e os cliques ficaram parados: o público novo é mais raso (88% direto, 10 visitas suspeitas de robô/exterior no post de fone TWS). Google: 1.570 impressões, 4 cliques, CTR 0,25%.
+- Segue sem clique por post ou produto (falta sub-ID).
 
 ## Onde perdemos cliques e vendas
-1. **Páginas com leitura e zero oferta**: análise do iPhone 11 (132 impressões, posição 8,0, 0 ofertas). **Corrigido hoje**: `:::dica` no fim com 2 cabos USB-C para Lightning MFi do catálogo (Anker 322 e Ugreen US171).
-2. **Google sem clique, perto da 1ª página**: Echo Dot (117 impressões, posição 12,8), lâmpadas Alexa (87, posição 14,0, já com 16 chamadas), HyperOS 4 (92). Problema de título e posição, não de oferta (seo).
-3. **Power bank 20000 mAh** (página mais lida da semana, 5 visitas): primeira tela já tem a escolha principal com `{{link}}` e a tabela tem botão em todas as linhas. Nada a mudar na oferta. O `melhores-power-banks` tem 188 impressões e 0 cliques, a maioria de busca em inglês; não adianta mexer na oferta.
-4. **Engajamento 1,0 página por visita**: quem entra numa lista não abre outra. O fechamento das 3 listas de energia precisa de "veja também" (redator).
-5. **Notícias de alto interesse sem oferta**: Echo Dot/Echo Time e PS4 ficam com 1 chamada cada. Manter leve, 1 a 2 por post.
+1. **Post de tutorial mais lido com oferta fraca**: `fone-tws-nao-conecta` (único com clique do Google) só tinha links de texto. **Corrigido hoje**: card do QCY T13 após a "Dica final" (mural #136). `fone-tws-so-funciona-um-lado` (10 visitas) ganhou o Havit TW969 Lite como opção barata no fechamento, ao lado de QCY T13 e JBL Wave Buds 2.
+2. **Cabo Lightning (9 visitas)**: já cumpre o checklist (escolha na 1ª tela, botões na tabela, 2 cards, fechamento "Qual comprar?"). Nada a mudar na oferta; o gargalo é o leitor chegar ao fim.
+3. **Análises com impressão e sem oferta**: iPhone 11 (224 impressões, posição 8,6, só 1 dica de cabo), Galaxy A07 (126, 0 cards), PS4 (121, posição 6,7, 0 cliques), iPhone 12 (70). Dependem de produto compatível ativo (curador) e de título (seo).
+4. **Listas de energia (24 visitas, 10 a 19 chamadas cada)** não convertem em clique: o problema é leitura, não falta de botão. Manter e pôr o "veja também" já pedido; tirar o tom de Black Friday do que sobrar nelas após 30/11.
+5. **Tráfego sem intenção**: buscas em inglês ("xbox game pass vs sling tv") não compram. Não gastar oferta nelas.
 
-## Funil da Black Friday (27/11)
-- Entrada: guia `black-friday-2026-eletronicos-como-nao-cair-em-preco-falso` linka as 6 listas. Em 27/11, atualizar a data do guia, sem preço e sem prometer desconto.
-- Caminho: guia da BF -> lista da categoria -> ficha ou botão. Falta `melhores-fones-tws-bluetooth` e `melhores-carregadores-turbo` abrirem com a escolha principal e linkarem de volta ao guia da BF.
-- Sem urgência falsa, sem "últimas unidades", sem preço no texto.
-
-## O que testar na semana (meta: 20 cliques, melhor semana até hoje: 16)
-- Cliques do iPhone 11 após a oferta de cabo (sem sub-ID, só pela soma semanal).
-- Guias da BF e listas de energia com "veja também" contra o 1,0 página por visita.
-- Taxa de clique de 27% ou mais com mais visitas do Google.
+## O que testar na semana (meta: 16 cliques; melhor semana até hoje: 16)
+- Taxa de clique dos 3 posts de fone TWS/cabo depois dos ajustes (soma semanal, sem sub-ID).
+- Escolha principal em 1 linha logo no começo dos tutoriais com troca de produto, sem pesar na leitura.
+- Aumentar páginas por visita (1,25) com links entre os tutoriais de TWS e a lista `melhores-fones-tws-bluetooth`.
 
 ## 3 apostas de venda da semana
-1. **Funil BF** (vendas + atualizador): guia -> listas, com escolha principal na primeira tela e link de volta nas listas de TWS e carregador turbo.
-2. **Oferta leve onde o Google já mostra o post**: iPhone 11 (feito), Echo Dot e PS4, no máximo 2 chamadas.
-3. **Pauta com produto**: "carregador GaN ou comum para iPhone" (o catálogo tem Ugreen Nexode, Baseus GaN5 e Samsung 25 W) e "como saber se o desconto é real", sem preço.
+1. **Fones TWS (tutorial -> lista)**: os 2 tutoriais de TWS levam o leitor com fone ruim à troca; card/link do QCY T13, Havit TW969 Lite e JBL Wave Buds 2, ligando a `melhores-fones-tws-bluetooth`. Feito hoje; medir.
+2. **Oferta leve nas análises que o Google já mostra**: iPhone 11, PS4, iPhone 12 e Galaxy A07, no máximo 2 chamadas, só com acessório ativo (cabo MFi, carregador Samsung 25 W para o A07). Atualizador aplica; curador sugere o que faltar.
+3. **Pauta com produto ativo**: "carregador GaN ou comum para iPhone" (Ugreen Nexode 45 W, Baseus GaN5, Samsung 25 W) e pauta de TWS com termo de `palavras.json` (redator).
 
 ## Produtos com cliques e zero pedidos por 2 semanas
 Sem dado por produto; nada a repassar ao curador. Pedido ao dono: ativar sub-ID por post no gerador de links do ML.
-
-## Aviso técnico
-Em `scripts/verificar.py` linha 102, o `\s*` cruza linhas: um `:::` de fechamento seguido de texto na linha de baixo conta como bloco aberto. Mural #12, o dono corrige.
