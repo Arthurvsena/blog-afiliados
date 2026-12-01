@@ -47,7 +47,7 @@
     },
     "analista": {
       "status": "ok",
-      "tarefa": "Resumiu a semana: 91 visitas, 13 cliques, 0 pedidos, CTR 0,25%."
+      "tarefa": "Ontem (30/11) foram 8 visitas, todas diretas; Google: 468 impressões e 0 cliques (preliminar)."
     },
     "seg_animador": {
       "status": "ok",
@@ -375,6 +375,11 @@
       "data": "2026-12-01",
       "agente": "pesquisador",
       "texto": "Fechei 4 pautas de notícia do dia."
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "analista",
+      "texto": "Leitura diária: 8 visitas em 30/11, 468 impressões no Google, 0 cliques"
     }
   ]
 }

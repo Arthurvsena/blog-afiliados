@@ -2090,6 +2090,114 @@
         }
       },
       "faltou": []
+    },
+    {
+      "dia": "2026-11-30",
+      "visitas": 8,
+      "visualizacoes": 8,
+      "celular_pct": 38,
+      "youtube": 0,
+      "paginas": [
+        {
+          "url": "/posts/ia-gratis-criar-videos-como-fazer/",
+          "visitas": 2
+        },
+        {
+          "url": "/posts/black-friday-2026-eletronicos-como-nao-cair-em-preco-falso/",
+          "visitas": 2
+        },
+        {
+          "url": "/posts/fone-tws-gamer-baixa-latencia/",
+          "visitas": 1
+        },
+        {
+          "url": "/posts/carregador-usb-c-apple-qual-comprar/",
+          "visitas": 1
+        },
+        {
+          "url": "/",
+          "visitas": 1
+        }
+      ],
+      "origens": [
+        {
+          "origem": "direto",
+          "visitas": 8
+        }
+      ],
+      "paises": [
+        {
+          "pais": "Brasil",
+          "visitas": 7
+        },
+        {
+          "pais": "Noruega",
+          "visitas": 1
+        }
+      ],
+      "google": {
+        "dia": "2026-11-30",
+        "cliques": 0,
+        "impressoes": 468,
+        "ctr": 0.0,
+        "posicao": 12.4,
+        "preliminar": true,
+        "consultas": [
+          {
+            "termo": "xbox game pass ultimate 12 meses",
+            "cliques": 0,
+            "impressoes": 83
+          },
+          {
+            "termo": "iphone 11 vale a pena em 2026",
+            "cliques": 0,
+            "impressoes": 21
+          },
+          {
+            "termo": "ps plus vs epic games",
+            "cliques": 0,
+            "impressoes": 15
+          },
+          {
+            "termo": "iphone 11 compensa em 2026",
+            "cliques": 0,
+            "impressoes": 12
+          },
+          {
+            "termo": "ps plus vs netflix",
+            "cliques": 0,
+            "impressoes": 9
+          }
+        ],
+        "paginas": [
+          {
+            "url": "/posts/analise-iphone-11-vale-a-pena-em-2026/",
+            "cliques": 0,
+            "impressoes": 101
+          },
+          {
+            "url": "/posts/xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao/",
+            "cliques": 0,
+            "impressoes": 89
+          },
+          {
+            "url": "/posts/xbox-game-pass-ou-ps-plus-qual-assinar/",
+            "cliques": 0,
+            "impressoes": 49
+          },
+          {
+            "url": "/posts/analise-iphone-14-vale-a-pena-em-2026/",
+            "cliques": 0,
+            "impressoes": 35
+          },
+          {
+            "url": "/posts/galaxy-a07-vale-a-pena-review/",
+            "cliques": 0,
+            "impressoes": 24
+          }
+        ]
+      },
+      "faltou": []
     }
   ]
 }

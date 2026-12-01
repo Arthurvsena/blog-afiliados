@@ -1,14 +1,14 @@
 {
-  "atualizado": "2026-11-30",
-  "periodo": "últimos 28 dias (lido em 30/11)",
+  "atualizado": "2026-12-01",
+  "periodo": "últimos 28 dias (lido em 01/12)",
   "canal": {
-    "visualizacoes": 5594,
-    "horas": 20.4,
-    "inscritos_saldo": 3,
-    "inscritos_total": 1,
-    "impressoes": 7420,
-    "ctr": 2.1,
-    "pct_media": 48.8,
+    "visualizacoes": 5655,
+    "horas": 20.6,
+    "inscritos_saldo": 2,
+    "inscritos_total": 3,
+    "impressoes": 7528,
+    "ctr": 2.2,
+    "pct_media": 48.4,
     "duracao_media": "0:28"
   },
   "videos": [
@@ -69,13 +69,13 @@
       "tipo": "short",
       "quadro": "60s",
       "duracao": "0:42",
-      "views": 412,
-      "horas": 0.3,
+      "views": 414,
+      "horas": 0.4,
       "inscritos": 0,
       "duracao_media": "0:19",
-      "pct_media": 46.5,
-      "impressoes": 1021,
-      "ctr": 0.6
+      "pct_media": 46.7,
+      "impressoes": 1026,
+      "ctr": 0.7
     },
     {
       "titulo": "iPhone Duo: 234 mil dobras e a tela segue inteira #shorts",
@@ -87,7 +87,7 @@
       "inscritos": 1,
       "duracao_media": "0:29",
       "pct_media": 58.5,
-      "impressoes": 203,
+      "impressoes": 204,
       "ctr": 1.0
     },
     {
@@ -100,7 +100,7 @@
       "inscritos": 0,
       "duracao_media": "0:30",
       "pct_media": 49.5,
-      "impressoes": 294,
+      "impressoes": 299,
       "ctr": 1.0
     },
     {
@@ -108,26 +108,39 @@
       "tipo": "short",
       "quadro": "historias",
       "duracao": "1:17",
-      "views": 249,
-      "horas": 1.2,
+      "views": 262,
+      "horas": 1.3,
       "inscritos": 0,
-      "duracao_media": "0:35",
-      "pct_media": 46.2,
-      "impressoes": 84,
-      "ctr": 4.8
+      "duracao_media": "0:36",
+      "pct_media": 47.0,
+      "impressoes": 99,
+      "ctr": 5.1
     },
     {
       "titulo": "Smartband ou smartwatch: qual vale para o seu dia a dia?",
       "tipo": "longo",
       "quadro": null,
       "duracao": "3:59",
-      "views": 141,
+      "views": 142,
       "horas": 1.8,
       "inscritos": 0,
       "duracao_media": "1:17",
       "pct_media": 32.5,
-      "impressoes": 1892,
+      "impressoes": 1897,
       "ctr": 2.4
+    },
+    {
+      "titulo": "Como ter vários WhatsApp no iOS (passo a passo 2026)",
+      "tipo": "longo",
+      "quadro": "tutorial",
+      "duracao": "4:04",
+      "views": 133,
+      "horas": 1.1,
+      "inscritos": 1,
+      "duracao_media": "0:57",
+      "pct_media": 23.4,
+      "impressoes": 930,
+      "ctr": 5.2
     },
     {
       "titulo": "Galaxy A: preço pode subir até 19% em 2027 (rumor) #shorts",
@@ -139,46 +152,33 @@
       "inscritos": 1,
       "duracao_media": "0:21",
       "pct_media": 44.5,
-      "impressoes": 97,
+      "impressoes": 98,
       "ctr": 4.1
-    },
-    {
-      "titulo": "Como ter vários WhatsApp no iOS (passo a passo 2026)",
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "duracao": "4:04",
-      "views": 123,
-      "horas": 1.0,
-      "inscritos": 1,
-      "duracao_media": "1:00",
-      "pct_media": 24.9,
-      "impressoes": 890,
-      "ctr": 4.7
     },
     {
       "titulo": "História do Tamagotchi: 30 anos do bichinho virtual #shorts",
       "tipo": "short",
       "quadro": "historias",
       "duracao": "1:07",
-      "views": 118,
+      "views": 120,
       "horas": 0.3,
       "inscritos": 0,
       "duracao_media": "0:16",
-      "pct_media": 25.2,
-      "impressoes": 280,
-      "ctr": 2.9
+      "pct_media": 24.9,
+      "impressoes": 301,
+      "ctr": 3.0
     },
     {
       "titulo": "WhatsApp agendar mensagem: até 14 dias #shorts",
       "tipo": "short",
       "quadro": "60s",
       "duracao": "0:37",
-      "views": 116,
+      "views": 115,
       "horas": 0.1,
       "inscritos": 0,
       "duracao_media": "0:14",
       "pct_media": 38.5,
-      "impressoes": 190,
+      "impressoes": 192,
       "ctr": 0.5
     },
     {
@@ -191,7 +191,7 @@
       "inscritos": 0,
       "duracao_media": "0:25",
       "pct_media": 62.2,
-      "impressoes": 117,
+      "impressoes": 118,
       "ctr": 5.1
     },
     {
@@ -212,13 +212,13 @@
       "tipo": "short",
       "quadro": "60s",
       "duracao": "0:48",
-      "views": 84,
+      "views": 86,
       "horas": 0.2,
       "inscritos": 0,
-      "duracao_media": "0:16",
-      "pct_media": 33.6,
-      "impressoes": 80,
-      "ctr": 1.3
+      "duracao_media": "0:15",
+      "pct_media": 33.1,
+      "impressoes": 88,
+      "ctr": 2.3
     },
     {
       "titulo": "GTA 6 pré-carregamento: 10 ou 12/11? Datas divergem #shorts",
@@ -260,6 +260,19 @@
       "ctr": 1.7
     },
     {
+      "titulo": "Vendas de PC caem 20% em um ano: a culpa é da memória #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:45",
+      "views": 29,
+      "horas": 0.0,
+      "inscritos": null,
+      "duracao_media": "0:31",
+      "pct_media": 69.1,
+      "impressoes": 0,
+      "ctr": null
+    },
+    {
       "titulo": "Black Friday antecipada: 3 regras contra preço falso #shorts",
       "tipo": "short",
       "quadro": "60s",
@@ -299,6 +312,19 @@
       "ctr": 0.5
     },
     {
+      "titulo": "Como usar o celular como webcam no OBS (passo a passo 2026)",
+      "tipo": "longo",
+      "quadro": "tutorial",
+      "duracao": "4:39",
+      "views": 9,
+      "horas": 0.1,
+      "inscritos": 0,
+      "duracao_media": "0:47",
+      "pct_media": 17.2,
+      "impressoes": 26,
+      "ctr": 7.7
+    },
+    {
       "titulo": "Xiaomi 18 Pro Max Brasil: 8.500 mAh, chega e por quanto?",
       "tipo": "longo",
       "quadro": "lafora",
@@ -310,19 +336,6 @@
       "pct_media": 14.5,
       "impressoes": 80,
       "ctr": 1.3
-    },
-    {
-      "titulo": "Como usar o celular como webcam no OBS (passo a passo 2026)",
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "duracao": "4:39",
-      "views": 7,
-      "horas": 0.0,
-      "inscritos": 0,
-      "duracao_media": "0:36",
-      "pct_media": 13.0,
-      "impressoes": 23,
-      "ctr": 4.4
     },
     {
       "titulo": "História do Xbox: o console que dava prejuízo #shorts",
@@ -434,9 +447,12 @@
       "dia": "2026-11-30",
       "visualizacoes_28d": 5594,
       "inscritos_saldo_28d": 3
+    },
+    {
+      "dia": "2026-12-01",
+      "visualizacoes_28d": 5655,
+      "inscritos_saldo_28d": 2
     }
   ],
-  "faltou": [
-    "inscritos_total não lido nesta coleta (mantido o último valor)"
-  ]
+  "faltou": []
 }

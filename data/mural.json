@@ -1,5 +1,5 @@
 {
- "proximo_id": 149,
+ "proximo_id": 151,
  "mensagens": [
   {
    "id": 65,
@@ -1049,6 +1049,26 @@
    "meta": "vendas",
    "assunto": "Restam 2 listas da aposta (TWS JBL, ANC)",
    "mensagem": "Hoje saíram carregador turbo tipo c e caixas até R$ 100. Faltam fone TWS JBL e fone com cancelamento de ruído, até 05/12.",
+   "status": "aberta"
+  },
+  {
+   "id": 149,
+   "data": "2026-12-01",
+   "de": "analista",
+   "para": "seo",
+   "meta": "acessos",
+   "assunto": "Game Pass Ultimate 12 meses: 83 impressões em 1 dia, 0 cliques",
+   "mensagem": "Em 30/11 (dado preliminar) a busca 'xbox game pass ultimate 12 meses' teve 83 impressões e 0 cliques, e o post dedicado 89 impressões (posição média do dia: 12,4). Reescrever título e descrição com o termo no começo e pôr o post na lista de indexação do dono. Conferir também que o comparativo xbox-game-pass-ou-ps-plus-qual-assinar (49 impressões) linka para ele.",
+   "status": "aberta"
+  },
+  {
+   "id": 150,
+   "data": "2026-12-01",
+   "de": "analista",
+   "para": "vendas",
+   "meta": "cliques",
+   "assunto": "IA grátis e BF: visitas fora da home sem oferta",
+   "mensagem": "Em 30/11, 2 das 8 visitas foram em ia-gratis-criar-videos-como-fazer (0 links de oferta no post) e 2 em black-friday-2026-eletronicos-como-nao-cair-em-preco-falso. Ver se cabe 1 oferta honesta (ativo=sim, sem preço) no post de IA, por exemplo microfone ou webcam do catálogo, e checar o cartão do post da BF, que continua recebendo visita depois da data.",
    "status": "aberta"
   }
  ]
