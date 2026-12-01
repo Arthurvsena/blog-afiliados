@@ -62,8 +62,8 @@
       "tarefa": "Escrevi 14 roteiros novos do Segura Aí 3D"
     },
     "seg_publicador": {
-      "status": "ok",
-      "tarefa": "Nenhum vídeo do Segura Aí para agendar (lote de 30/11 ainda sem produção)"
+      "status": "erro",
+      "tarefa": "Chrome indisponível"
     },
     "marketing": {
       "status": "ok",
@@ -76,11 +76,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-24",
-      "agente": "curador",
-      "texto": "Redragon e JBL destravados; caixas até R$ 100 vira \"até R$ 200\"; apostas de BF só com o catálogo."
-    },
     {
       "data": "2026-11-24",
       "agente": "designer",
@@ -375,6 +370,11 @@
       "data": "2026-12-01",
       "agente": "seg_narrador",
       "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "seg_publicador",
+      "texto": "Chrome indisponível"
     }
   ]
 }
