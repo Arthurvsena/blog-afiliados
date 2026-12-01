@@ -63,7 +63,7 @@
     },
     "seg_publicador": {
       "status": "ok",
-      "tarefa": "Agendei 4 vídeos: Escada, Tomada e criança, Mão molhada e Disjuntor (01 a 03/12)"
+      "tarefa": "Nenhum vídeo do Segura Aí para agendar (lote de 30/11 ainda sem produção)"
     },
     "marketing": {
       "status": "ok",
@@ -71,20 +71,10 @@
     },
     "seg_testador": {
       "status": "ok",
-      "tarefa": "Testando: nenhum vencedor; todos param em 115–135 views, teste passa para gancho × duração"
+      "tarefa": "Testando: 7 de 7 vídeos param em 115–135 views; nenhum vencedor, próximo teste gancho × duração"
     }
   },
   "historico": [
-    {
-      "data": "2026-11-23",
-      "agente": "redator",
-      "texto": "Escrevi 9 posts: 5 notícias, 1 tutorial, 1 análise e 2 guias de compra."
-    },
-    {
-      "data": "2026-11-23",
-      "agente": "seo",
-      "texto": "Revisei título, descrição e links internos dos 9 posts do dia."
-    },
     {
       "data": "2026-11-23",
       "agente": "vendas",
@@ -374,6 +364,16 @@
       "data": "2026-11-30",
       "agente": "seg_publicador",
       "texto": "Agendei 4 vídeos: Escada, Tomada e criança, Mão molhada e Disjuntor (01 a 03/12)"
+    },
+    {
+      "data": "2026-11-30",
+      "agente": "seg_testador",
+      "texto": "Testando: 7 de 7 vídeos param em 115–135 views; nenhum vencedor, próximo teste gancho × duração"
+    },
+    {
+      "data": "2026-11-30",
+      "agente": "seg_publicador",
+      "texto": "Nenhum vídeo do Segura Aí para agendar (lote de 30/11 ainda sem produção)"
     }
   ]
 }

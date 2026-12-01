@@ -1,8 +1,3 @@
 {
-  "agentes": {
-    "seg_testador": {
-      "desde": "2026-11-30T22:28:58-03:00",
-      "tarefa": "Medindo os vídeos e ajustando os testes"
-    }
-  }
+  "agentes": {}
 }
