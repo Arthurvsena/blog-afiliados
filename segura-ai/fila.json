@@ -167,11 +167,25 @@
   },
   {
    "slug": "panela-esquecida",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-01",
+   "release": "segura-2026-12-01",
+   "voz": "gemini:Orus",
+   "teste": {
+    "legenda": "completa",
+    "hashtags": "poucas"
+   }
   },
   {
    "slug": "pano-no-fogao",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-01",
+   "release": "segura-2026-12-01",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "legenda": "curta",
+    "hashtags": "nicho"
+   }
   },
   {
    "slug": "gas-cheiro-interruptor",

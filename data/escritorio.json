@@ -51,7 +51,7 @@
     },
     "seg_animador": {
       "status": "ok",
-      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: disjuntor-desarmando tomada-molhada "
+      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: panela-esquecida pano-no-fogao "
     },
     "seg_narrador": {
       "status": "ok",
@@ -76,6 +76,31 @@
     }
   },
   "historico": [
+    {
+      "data": "2026-11-24",
+      "agente": "curador",
+      "texto": "Redragon e JBL destravados; caixas até R$ 100 vira \"até R$ 200\"; apostas de BF só com o catálogo."
+    },
+    {
+      "data": "2026-11-24",
+      "agente": "designer",
+      "texto": "Trocou a foto repetida da Alexa+; iPhone 13 segue sem foto oficial."
+    },
+    {
+      "data": "2026-11-24",
+      "agente": "pesquisador",
+      "texto": "Propôs termos com busca: Switch Lite e celulares da BF."
+    },
+    {
+      "data": "2026-11-24",
+      "agente": "redator",
+      "texto": "Propôs veja também nas listas de energia, Redragon/JBL e guia GaN."
+    },
+    {
+      "data": "2026-11-24",
+      "agente": "atualizador",
+      "texto": "Propôs escolha principal em TWS e turbo e FAQ de Echo Dot e lâmpadas."
+    },
     {
       "data": "2026-11-24",
       "agente": "produtor",
@@ -343,43 +368,13 @@
     },
     {
       "data": "2026-12-01",
-      "agente": "redator",
-      "texto": "Escrevi 3 notícias e as listas de carregador turbo e caixas até R$ 100."
+      "agente": "seg_animador",
+      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: panela-esquecida pano-no-fogao "
     },
     {
       "data": "2026-12-01",
-      "agente": "atualizador",
-      "texto": "Atualizei iPhone 11, PS4 e Galaxy A07."
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "seo",
-      "texto": "Revisei os posts do dia e cruzei links de Game Pass e PS Plus."
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "designer",
-      "texto": "Fotos e capas dos 5 posts novos."
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "viral",
-      "texto": "Textos de rede dos 5 posts novos."
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "vendas",
-      "texto": "Ofertas conferidas nas listas e nos posts atualizados."
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "pesquisador",
-      "texto": "Fechei 4 pautas de notícia do dia."
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "analista",
-      "texto": "Leitura diária: 8 visitas em 30/11, 468 impressões no Google, 0 cliques"
+      "agente": "seg_narrador",
+      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
     }
   ]
 }
