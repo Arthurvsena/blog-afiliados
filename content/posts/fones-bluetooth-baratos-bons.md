@@ -8,7 +8,7 @@ subnicho: fones-caixas-bluetooth
 tipo: lista
 produtos: [redmi-buds-6-play, qcy-t13, philips-tat1209, jbl-wave-buds-2]
 publicado: 2026-10-30
-atualizado: 2026-10-30
+atualizado: 2026-12-02
 capa_frase: "Bom e barato sem cair em cilada"
 faq:
   - pergunta: "Qual o melhor fone Bluetooth barato para o dia a dia?"
@@ -142,7 +142,7 @@ Não vou inventar relatos detalhados. O que os números mostram: QCY T13 e JBL W
 - Se pega ônibus, treina ou trabalha em lugar barulhento, vá de {{link:jbl-wave-buds-2|JBL Wave Buds 2}}.
 - Se prefere marca conhecida e uso simples, vá de {{link:philips-tat1209|Philips TAT1209}}.
 
-Quer comparar por marca e formato? Veja o [comparativo de fone TWS Bluetooth](/posts/melhores-fones-tws-bluetooth/). Dúvida entre sem fio e com fio? Veja [fone Bluetooth ou com fio](/posts/fone-bluetooth-ou-com-fio/). Para treinar, pesam a resistência IPX4 do Redmi e o IP54 do JBL; o que procurar num fone esportivo está no [guia de como escolher fone Bluetooth](/posts/como-escolher-fone-bluetooth/). E se você passa o dia fora, veja os [melhores power banks](/posts/melhores-power-banks/) para o celular não acabar antes do fone.
+Quer o cancelamento de ruído de verdade? Leia se o [fone Bluetooth com cancelamento de ruído vale a pena](/posts/fone-bluetooth-com-cancelamento-de-ruido-vale-a-pena/). Dúvida entre os modelos da JBL? Veja [Wave Buds 2 ou Tune Buds 2](/posts/melhores-fones-tws-jbl/). Quer comparar por marca e formato? Veja o [comparativo de fone TWS Bluetooth](/posts/melhores-fones-tws-bluetooth/). Dúvida entre sem fio e com fio? Veja [fone Bluetooth ou com fio](/posts/fone-bluetooth-ou-com-fio/). Para treinar, pesam a resistência IPX4 do Redmi e o IP54 do JBL; o que procurar num fone esportivo está no [guia de como escolher fone Bluetooth](/posts/como-escolher-fone-bluetooth/). E se você passa o dia fora, veja os [melhores power banks](/posts/melhores-power-banks/) para o celular não acabar antes do fone.
 
 :::dica Antes de comprar
 Confira o tamanho das borrachinhas na caixa. Um encaixe bom isola mais ruído do que muito cancelamento de ruído de entrada.
@@ -154,7 +154,7 @@ Confira o tamanho das borrachinhas na caixa. Um encaixe bom isola mais ruído do
 O QCY T13 ENC e o Redmi Buds 6 Play são os mais equilibrados para quem quer bom custo-benefício. Quem pode pagar um pouco mais ganha cancelamento de ruído no JBL Wave Buds 2.
 
 **Fone Bluetooth barato tem cancelamento de ruído?**
-Só o JBL desta lista informa cancelamento de ruído. O ENC do QCY atua nas chamadas.
+Só o JBL desta lista informa cancelamento de ruído. O ENC do QCY atua nas chamadas, filtrando sua voz, e não abafa o som de fora. Para entender o que muda na prática, veja se [vale a pena pagar por cancelamento de ruído](/posts/fone-bluetooth-com-cancelamento-de-ruido-vale-a-pena/).
 
 **Qual aguenta suor e chuva fraca?**
 Redmi (IPX4) e JBL (IP54). Nenhum serve para mergulhar na água.

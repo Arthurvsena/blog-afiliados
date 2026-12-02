@@ -6311,7 +6311,7 @@
     "status": "pendente",
     "criada": "2026-11-26",
     "prioridade": "normal",
-    "viral": 3
+    "viral": 4
   },
   {
     "id": "playstation-portal-vale-a-pena",
@@ -6737,10 +6737,11 @@
     "tipo": "guia",
     "produtos_necessarios": 0,
     "motivo": "ANC tem força 2,3 a 3,2 e nenhum post; JBL Tune Buds 2 ativo como exemplo.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-28",
     "prioridade": "alta",
-    "viral": 3
+    "viral": 3,
+    "post": "fone-bluetooth-com-cancelamento-de-ruido-vale-a-pena"
   },
   {
     "id": "review-xiaomi-smart-band-10-vale-a-pena",
@@ -7061,7 +7062,7 @@
     "produtos_necessarios": 0,
     "motivo": "Retrato em 5x com a teleobjetiva de 50 MP, só na beta (EUA, UK, Alemanha, Índia, Coreia do Sul, Polônia; Brasil não citado; sem data da estável). Usa termos de Galaxy S26 que já têm busca. Não afirmar 'Zoom Enhancer' nem 24 MP sem fonte confirmada (a SamMobile não cita 5x; o 5x vem do Canaltech e do Notebookcheck).",
     "prioridade": "hoje",
-    "status": "pendente",
+    "status": "descartada",
     "criada": "2026-11-30",
     "viral": 3,
     "secundarias": [
@@ -7152,7 +7153,7 @@
   },
   {
     "id": "melhores-fones-tws-jbl",
-    "viral": 3,
+    "viral": 4,
     "prioridade": "alta",
     "titulo": "Fone TWS JBL: qual modelo vale a pena",
     "palavra_chave": "fone tws jbl",
@@ -7161,8 +7162,9 @@
     "tipo": "lista",
     "produtos_necessarios": 2,
     "motivo": "Reunião 01/12: termo real (força 3,89) sem post; JBL ativos no catálogo. Linkar melhores-fones-tws-bluetooth e os tutoriais de TWS (únicos com clique do Google). Sem preço.",
-    "status": "pendente",
-    "criada": "2026-12-01"
+    "status": "publicada",
+    "criada": "2026-12-01",
+    "post": "melhores-fones-tws-jbl"
   },
   {
     "id": "xbox-game-pass-dezembro-2026-hela-freestyle-football-2-o-que-entra",
@@ -7200,5 +7202,143 @@
     "criada": "2026-12-01",
     "viral": 4,
     "post": "xbox-game-pass-dezembro-2026-hela-freestyle-football-2-o-que-entra"
+  },
+  {
+    "id": "motorola-qira-ia-lista-celulares-android-17",
+    "titulo": "Motorola Qira: quais celulares recebem a nova IA e como saber se o seu está na lista",
+    "palavra_chave": "inteligência artificial no celular motorola",
+    "secundarias": [
+      "celular com inteligência artificial motorola",
+      "android atualização motorola"
+    ],
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Motorola Brasil (Qira)",
+        "url": "https://motorolanews.com/br/?p=55446"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/apps/motorola-confirma-21-celulares-que-vao-receber-a-nova-ia-qira-o-seu-esta-na-lista/"
+      },
+      {
+        "nome": "Mobile Time",
+        "url": "https://www.mobiletime.com.br/?p=868323"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Termo real do palavras.json (forca 2.5, sem post). Canaltech de 01/12 lista 21 modelos; a Qira chega com o Android 17, aos poucos, e roda junto do Gemini. Conferir a lista na fonte da Motorola: Canaltech diz que não cita fonte oficial e outra reportagem fala em mais de 50 modelos, então escrever só o que a página oficial confirmar e mandar o leitor checar a página do modelo.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-02",
+    "viral": 5,
+    "post": "motorola-qira-ia-lista-celulares-android-17"
+  },
+  {
+    "id": "steam-next-fest-fevereiro-2027-cancelado-valve-jogos-ia",
+    "titulo": "Steam cancela o Next Fest de fevereiro de 2027: o que a Valve disse e o que muda para as demos",
+    "palavra_chave": "steam next fest",
+    "secundarias": [],
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Steamworks (página do evento de fev/2027)",
+        "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/steam-cancela-festival-indie-apos-enxurrada-de-jogos-com-ia/"
+      },
+      {
+        "nome": "The Verge",
+        "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Página oficial do Steamworks marca o evento (22/02 a 01/03) como cancelado; Canaltech cita a justificativa da Valve (aumento de jogos enviados, mais de 8 mil demos em outubro). Cuidado: a Valve não falou em IA; isso é leitura da imprensa. Próximo evento: junho de 2027. Buscadores ainda mostram o calendário antigo, confirmar a página no dia de escrever.",
+    "prioridade": "hoje",
+    "status": "pendente",
+    "criada": "2026-12-02",
+    "viral": 3
+  },
+  {
+    "id": "meta-muse-charm-tamagotchi-ia-preco-brasil",
+    "titulo": "Meta Muse Charm: o gadget de IA com cara de Tamagotchi custa US$ 299 e não tem data no Brasil",
+    "palavra_chave": "meta muse charm",
+    "secundarias": [],
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "Meta (Muse Charm)",
+        "url": "https://www.meta.com/br/muse-charm/"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/produtos/meta-lanca-tamagotchi-de-ia-com-5g-gratis-e-bateria-de-24-horas/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Pré-venda aberta nos EUA, US$ 299, 5G Verizon com 12 meses grátis, 24 h de bateria; Canaltech diz sem previsão no Brasil. Abrir a página da Meta para conferir preço e specs antes de escrever; plano pago depois dos 12 meses ainda sem preço. Termo ainda sem busca confirmada, ver palavras.json antes.",
+    "prioridade": "hoje",
+    "status": "pendente",
+    "criada": "2026-12-02",
+    "viral": 2
+  },
+  {
+    "id": "dune-awakening-blood-and-ice-expansao-gratis-o-que-traz",
+    "titulo": "Dune: Awakening ganha Blood and Ice de graça: mapa de gelo, 35 horas e quem precisa do jogo base",
+    "palavra_chave": "dune awakening blood and ice",
+    "secundarias": [],
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Funcom (comunicado)",
+        "url": "https://www.gamespress.com/Dune-Awakenings-free-Blood-and-Ice-expansion-launches-December-1"
+      },
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/01/games-e-consoles/dune-awakening-expansao-gratuita-blood-and-ice/"
+      },
+      {
+        "nome": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/mmo/dune-awakening-is-getting-a-free-dlc-that-adds-a-whole-new-map-and-swaps-out-sand-for-snow/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Lançada em 01/12 para PC, PS5 e Xbox, grátis (precisa do jogo base, que está no Game Pass). Mapa Polar Sink. As 35 horas são estimativa da Funcom. O evento Water Crisis vem depois, sem data. Termo sem confirmação em palavras.json, usar o nome oficial.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-02",
+    "viral": 3,
+    "post": "dune-awakening-blood-and-ice-expansao-gratis-o-que-traz"
+  },
+  {
+    "id": "anatel-roaming-obrigatorio-cidades-pequenas-rodovias-como-vai-funcionar",
+    "titulo": "Roaming obrigatório da Anatel: seu celular vai usar a rede de outra operadora em cidade pequena e estrada",
+    "palavra_chave": "anatel roaming",
+    "secundarias": [],
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Teletime",
+        "url": "https://teletime.com.br/04/11/2026/anatel-roaming-rodovias/"
+      },
+      {
+        "nome": "Dol",
+        "url": "https://dol.com.br/noticias/brasil/968186/celular-podera-usar-rede-de-outra-operadora-sem-custo-extra"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Efeito no dia a dia: sem sinal da sua operadora, o celular cai na rede de outra. Conselho da Anatel aprovou em 04/11; vale 30 dias após publicação no DOU, com 90 dias (cidades com menos de 30 mil habitantes), 150 dias (localidades fora da sede) e 210 dias (rodovias) para as operadoras. Data de publicação no DOU não confirmada: tentar o site da Anatel, e escrever 'a partir de' só com data confirmada. Não prometer que já funciona.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-02",
+    "viral": 4,
+    "post": "anatel-roaming-obrigatorio-cidades-pequenas-rodovias-como-vai-funcionar"
   }
 ]

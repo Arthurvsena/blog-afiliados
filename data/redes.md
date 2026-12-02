@@ -2,6 +2,64 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-02 · Fone Bluetooth com cancelamento de ruído: vale a pena?
+Link: https://nexustechai.com.br/posts/fone-bluetooth-com-cancelamento-de-ruido-vale-a-pena/
+- WhatsApp: Fone com cancelamento de ruído abafa ônibus e ar-condicionado, mas não a voz do colega do lado. Antes de pagar mais, veja se vale para você: https://nexustechai.com.br/posts/fone-bluetooth-com-cancelamento-de-ruido-vale-a-pena/
+- X: ANC abafa ruído constante (ônibus, metrô, ar-condicionado), mas voz e barulho irregular passam. Vale pagar mais? Guia com 3 fones TWS do catálogo e como escolher: https://nexustechai.com.br/posts/fone-bluetooth-com-cancelamento-de-ruido-vale-a-pena/
+- Instagram (legenda): Cancelamento de ruído não apaga o mundo.
+  Ele abafa motor e ar-condicionado, mas a voz do colega passa.
+  O encaixe da borracha no ouvido pesa tanto quanto o ANC.
+  Guia com 3 fones TWS no link da bio.
+  #fonebluetooth #anc #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Fone com ANC não some com a voz do colega." [2-8 s] ANC abafa ruído constante: ônibus, metrô, ar-condicionado. [8-13 s] Voz e barulho irregular passam, quem segura é o encaixe. [13-17 s] Vale para quem pega transporte todo dia. [17-20 s] "Guia completo no link da bio."
+
+## 2026-12-02 · Fone TWS JBL: Wave Buds 2 ou Tune Buds 2, qual comprar
+Link: https://nexustechai.com.br/posts/melhores-fones-tws-jbl/
+- WhatsApp: Fone JBL com cancelamento de ruído: o Wave Buds 2 tem IP54 e nota 4,8 em mais de 28 mil avaliações. Comparei com o Tune Buds 2: https://nexustechai.com.br/posts/melhores-fones-tws-jbl/
+- X: Wave Buds 2 ou Tune Buds 2? Os dois JBL têm ANC e nota 4,8, mas só o Wave tem IP54 na ficha e mais de 28 mil avaliações (o Tune tem 1,1 mil). Comparativo: https://nexustechai.com.br/posts/melhores-fones-tws-jbl/
+- Instagram (legenda): Dois fones JBL com ANC, nota 4,8 nos dois.
+  A diferença está na amostra: 28 mil avaliações contra 1,1 mil.
+  O Wave Buds 2 ainda traz IP54 para treino.
+  Comparativo completo no link da bio.
+  #jbl #fonebluetooth #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Dois JBL com ANC, nota 4,8. Qual escolher?" [2-8 s] Wave Buds 2: IP54 e mais de 28 mil avaliações. [8-13 s] Tune Buds 2: ANC e resistente à água, só 1,1 mil avaliações. [13-17 s] Para treino, a ficha favorece o Wave. [17-20 s] "Comparativo no link da bio."
+
+## 2026-12-02 · Dune: Awakening Blood and Ice é grátis: o que traz o DLC
+Link: https://nexustechai.com.br/posts/dune-awakening-blood-and-ice-expansao-gratis-o-que-traz/
+- WhatsApp: Dune: Awakening ganhou um mapa novo de gelo, de graça: o Polar Sink, com cerca de 35 horas segundo a Funcom. Só precisa do jogo base. https://nexustechai.com.br/posts/dune-awakening-blood-and-ice-expansao-gratis-o-que-traz/
+- X: Dune: Awakening Blood and Ice chegou grátis em PC, PS5 e Xbox. Mapa novo no gelo (Polar Sink), cerca de 35 horas de progressão, segundo a Funcom. Precisa do jogo base. https://nexustechai.com.br/posts/dune-awakening-blood-and-ice-expansao-gratis-o-que-traz/
+- Instagram (legenda): Arrakis agora tem neve, e a expansão é grátis.
+  Blood and Ice traz o mapa Polar Sink.
+  Cerca de 35 horas de progressão, segundo a Funcom.
+  Precisa do jogo base (ou Game Pass).
+  Detalhes no link da bio.
+  #duneawakening #games #gamepass
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Dune ganhou um mapa de gelo, de graça." [2-8 s] Blood and Ice traz o Polar Sink, no norte congelado de Arrakis. [8-13 s] Cerca de 35 horas, segundo a Funcom. [13-17 s] Precisa do jogo base ou Game Pass. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-02 · Anatel roaming: celular usará outra rede em cidade pequena
+Link: https://nexustechai.com.br/posts/anatel-roaming-obrigatorio-cidades-pequenas-rodovias-como-vai-funcionar/
+- WhatsApp: A Anatel aprovou: sem sinal da sua operadora na estrada, o celular vai usar a rede de outra, sem custo extra. Ainda não vale: prazos de 90 a 210 dias. https://nexustechai.com.br/posts/anatel-roaming-obrigatorio-cidades-pequenas-rodovias-como-vai-funcionar/
+- X: Anatel aprova roaming obrigatório: em cidades com menos de 30 mil habitantes e rodovias, o celular usa outra operadora sem custo extra. Prazos de 90 a 210 dias, data exata ainda não confirmada. https://nexustechai.com.br/posts/anatel-roaming-obrigatorio-cidades-pequenas-rodovias-como-vai-funcionar/
+- Instagram (legenda): Sem sinal na estrada? A rede de outra operadora vai entrar.
+  Anatel aprovou o roaming obrigatório, sem custo extra.
+  Vale para cidades com menos de 30 mil habitantes e rodovias.
+  Prazos de 90 a 210 dias, ainda sem data oficial.
+  Detalhes no link da bio.
+  #anatel #operadoras #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Sem sinal na estrada? Isso vai mudar." [2-8 s] A Anatel aprovou roaming obrigatório: o celular usa a rede de outra operadora. [8-13 s] Sem custo extra e sem trocar de chip. [13-17 s] Prazos de 90 a 210 dias, ainda sem data exata. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-02 · Inteligência artificial no celular Motorola: 21 modelos na Qira
+Link: https://nexustechai.com.br/posts/motorola-qira-ia-lista-celulares-android-17/
+- WhatsApp: 21 celulares Motorola vão receber a IA Qira com o Android 17 (Edge, Razr e Signature). Moto G ficou de fora. Veja se o seu está na lista: https://nexustechai.com.br/posts/motorola-qira-ia-lista-celulares-android-17/
+- X: A Motorola vai levar a IA Qira a 21 modelos Edge, Razr e Signature com o Android 17, sem data única. Moto G fica de fora, segundo a imprensa. Lista completa e como checar o seu: https://nexustechai.com.br/posts/motorola-qira-ia-lista-celulares-android-17/
+- Instagram (legenda): O seu Motorola está na lista da Qira?
+  21 modelos Edge, Razr e Signature recebem a IA com o Android 17.
+  Moto G ficou de fora por enquanto.
+  Chega aos poucos, sem data única.
+  Lista completa no link da bio.
+  #motorola #inteligenciaartificial #android
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu Motorola vai ganhar IA?" [2-8 s] A Qira chega a 21 modelos Edge, Razr e Signature. [8-13 s] Moto G ficou de fora, por enquanto. [13-17 s] Vem por atualização do Android 17, sem data única. [17-20 s] "Lista completa no link da bio."
+
 ## 2026-12-01 · Melhores caixa de som Bluetooth até 100 reais: 10 W e 17 h
 Link: https://nexustechai.com.br/posts/melhores-caixas-de-som-bluetooth-ate-100/
 - WhatsApp: Caixa Bluetooth até 100 reais: a i2GO tem 10 W, a QCY SP2 diz até 17 h de bateria e a Xiaomi cabe no bolso. Veja qual serve para você: https://nexustechai.com.br/posts/melhores-caixas-de-som-bluetooth-ate-100/

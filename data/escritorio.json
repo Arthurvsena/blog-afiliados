@@ -1,13 +1,13 @@
 {
-  "ultima_execucao": "2026-12-01T07:45",
+  "ultima_execucao": "2026-12-02T07:50",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Coordenei o dia: 3 notícias, 2 listas de compra e 3 posts atualizados."
+      "tarefa": "Coordenei o dia: 3 notícias, 2 guias de compra e 1 post atualizado."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Fechei 4 pautas de notícia e descartei a da Anthropic, que só tinha uma fonte."
+      "tarefa": "Fechei 5 pautas de notícia (Qira, Anatel, Dune, Steam, Meta) e descartei a do S26 Ultra One UI 9.5."
     },
     "curador": {
       "status": "ocioso",
@@ -15,23 +15,23 @@
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi as notícias de Game Pass, Google Play e ChatGPT/Codex e as listas de carregador turbo e caixas até R$ 100."
+      "tarefa": "Escrevi as notícias da Qira da Motorola, do roaming da Anatel e do Dune, e os guias de fone TWS JBL e de fone com ANC."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 5 posts novos, liguei Game Pass e PS Plus e separei os dois carregadores."
+      "tarefa": "Revisei os 5 posts novos, troquei título da Qira e liguei as notícias da Anatel e os fones por links internos."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Atualizei os títulos do iPhone 11 e do PS4 e pus o carregador no Galaxy A07."
+      "tarefa": "Atualizei o guia de fones Bluetooth baratos com links para as listas novas de JBL e ANC."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto e capa em todos os posts novos e revisei iPhone 11, PS4 e Galaxy A07."
+      "tarefa": "Pus foto e capa nos 5 posts novos."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Conferi as ofertas das listas e dos três posts atualizados, sem forçar venda nas notícias."
+      "tarefa": "Conferi as ofertas dos guias de fone, pus o headset JBL no Dune e deixei Qira e Anatel sem venda forçada."
     },
     "viral": {
       "status": "ok",
@@ -67,8 +67,8 @@
     },
     "marketing": {
       "status": "ok",
-      "tarefa": "30/11: sem cupons novos. Black Friday/Cyber Monday no ar até hoje, Natal entra amanhã (01/12) com 9 produtos de nota 4,8+ e banners regerados. Página oficial do ML deu 403, nada novo inventado.",
-      "ultima_tarefa": "2026-12-01: Natal no topo, banners gerados, textos de redes; sem cupons novos"
+      "tarefa": "02/12: sem cupons novos. BF vencida removida; Natal no topo com produtos trocados (JBL, carregadores, ANC) e banners regerados.",
+      "ultima_tarefa": "2026-12-02: Natal ajustado, BF removida, banners gerados; sem cupons"
     },
     "seg_testador": {
       "status": "ok",
@@ -76,36 +76,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-24",
-      "agente": "redator",
-      "texto": "Propôs veja também nas listas de energia, Redragon/JBL e guia GaN."
-    },
-    {
-      "data": "2026-11-24",
-      "agente": "atualizador",
-      "texto": "Propôs escolha principal em TWS e turbo e FAQ de Echo Dot e lâmpadas."
-    },
-    {
-      "data": "2026-11-24",
-      "agente": "produtor",
-      "texto": "Pauta e revisão: Black Friday/Procon (Short) e webcam no OBS (longo)."
-    },
-    {
-      "data": "2026-11-24",
-      "agente": "roteirista",
-      "texto": "Roteiros do Short das 17 armadilhas e do tutorial de webcam no OBS."
-    },
-    {
-      "data": "2026-11-24",
-      "agente": "analista",
-      "texto": "Leitura de 23/11: 16 visitas (+154% sobre a média), TWS em alta; ações para vendas, viral e pesquisador."
-    },
-    {
-      "data": "2026-11-25",
-      "agente": "pesquisador",
-      "texto": "Cinco notícias do dia e a pauta \"fone tws ou ows\"."
-    },
     {
       "data": "2026-11-25",
       "agente": "redator",
@@ -375,6 +345,36 @@
       "data": "2026-12-01",
       "agente": "seg_publicador",
       "texto": "Publiquei: Panela esquecida (03/12 19:15) e Pano no fogão (04/12 12:15)"
+    },
+    {
+      "data": "2026-12-02",
+      "agente": "redator",
+      "texto": "Escrevi 3 notícias e 2 guias de fone (JBL e ANC)."
+    },
+    {
+      "data": "2026-12-02",
+      "agente": "seo",
+      "texto": "Revisei os 5 posts novos e reforcei os links internos."
+    },
+    {
+      "data": "2026-12-02",
+      "agente": "viral",
+      "texto": "Dei notas às pautas e escrevi os textos de rede."
+    },
+    {
+      "data": "2026-12-02",
+      "agente": "vendas",
+      "texto": "Conferi ofertas dos guias e do Dune."
+    },
+    {
+      "data": "2026-12-02",
+      "agente": "designer",
+      "texto": "Pus foto e capa nos 5 posts novos."
+    },
+    {
+      "data": "2026-12-02",
+      "agente": "atualizador",
+      "texto": "Atualizei o guia de fones baratos."
     }
   ]
 }
