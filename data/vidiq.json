@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-29",
+  "atualizado": "2026-12-02",
   "fonte": "vidIQ (keyword research, perguntas em português; outliers de Shorts)",
   "creditos_restantes": 5,
   "como_ler": "volume_mensal = buscas estimadas por mês no YouTube; concorrencia 0-100 (menor = mais fácil aparecer); nota 0-100 (maior = melhor oportunidade). Prefira nota >= 60 e concorrência <= 50.",
@@ -427,6 +427,11 @@
     },
     {
       "dia": "2026-11-29",
+      "consulta": "nenhuma: saldo 5 < 20 (renova em 2026-12-03)",
+      "creditos": 0
+    },
+    {
+      "dia": "2026-12-02",
       "consulta": "nenhuma: saldo 5 < 20 (renova em 2026-12-03)",
       "creditos": 0
     }
