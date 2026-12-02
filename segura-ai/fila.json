@@ -191,11 +191,29 @@
   },
   {
    "slug": "gas-cheiro-interruptor",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-02",
+   "release": "segura-2026-12-02",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "erro_chocante",
+    "duracao": "curto",
+    "legenda": "pergunta",
+    "hashtags": "amplas"
+   }
   },
   {
    "slug": "incendio-eletrico-agua",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-02",
+   "release": "segura-2026-12-02",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "desafio",
+    "duracao": "curto",
+    "legenda": "completa",
+    "hashtags": "casa"
+   }
   },
   {
    "slug": "fumaca-incendio-agachar",

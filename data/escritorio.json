@@ -51,7 +51,7 @@
     },
     "seg_animador": {
       "status": "ok",
-      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: panela-esquecida pano-no-fogao "
+      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: gas-cheiro-interruptor incendio-eletrico-agua "
     },
     "seg_narrador": {
       "status": "ok",
@@ -76,6 +76,26 @@
     }
   },
   "historico": [
+    {
+      "data": "2026-11-24",
+      "agente": "produtor",
+      "texto": "Pauta e revisão: Black Friday/Procon (Short) e webcam no OBS (longo)."
+    },
+    {
+      "data": "2026-11-24",
+      "agente": "roteirista",
+      "texto": "Roteiros do Short das 17 armadilhas e do tutorial de webcam no OBS."
+    },
+    {
+      "data": "2026-11-24",
+      "agente": "analista",
+      "texto": "Leitura de 23/11: 16 visitas (+154% sobre a média), TWS em alta; ações para vendas, viral e pesquisador."
+    },
+    {
+      "data": "2026-11-25",
+      "agente": "pesquisador",
+      "texto": "Cinco notícias do dia e a pauta \"fone tws ou ows\"."
+    },
     {
       "data": "2026-11-25",
       "agente": "redator",
@@ -348,33 +368,13 @@
     },
     {
       "data": "2026-12-02",
-      "agente": "redator",
-      "texto": "Escrevi 3 notícias e 2 guias de fone (JBL e ANC)."
+      "agente": "seg_animador",
+      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: gas-cheiro-interruptor incendio-eletrico-agua "
     },
     {
       "data": "2026-12-02",
-      "agente": "seo",
-      "texto": "Revisei os 5 posts novos e reforcei os links internos."
-    },
-    {
-      "data": "2026-12-02",
-      "agente": "viral",
-      "texto": "Dei notas às pautas e escrevi os textos de rede."
-    },
-    {
-      "data": "2026-12-02",
-      "agente": "vendas",
-      "texto": "Conferi ofertas dos guias e do Dune."
-    },
-    {
-      "data": "2026-12-02",
-      "agente": "designer",
-      "texto": "Pus foto e capa nos 5 posts novos."
-    },
-    {
-      "data": "2026-12-02",
-      "agente": "atualizador",
-      "texto": "Atualizei o guia de fones baratos."
+      "agente": "seg_narrador",
+      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
     }
   ]
 }
