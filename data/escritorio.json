@@ -72,15 +72,10 @@
     },
     "seg_testador": {
       "status": "ok",
-      "tarefa": "Testando: 7 de 7 vídeos param em 115–135 views; nenhum vencedor, próximo teste gancho × duração"
+      "tarefa": "Testando gancho × duração; nenhum vencedor (vídeos param em 116–140 views)"
     }
   },
   "historico": [
-    {
-      "data": "2026-11-24",
-      "agente": "designer",
-      "texto": "Trocou a foto repetida da Alexa+; iPhone 13 segue sem foto oficial."
-    },
     {
       "data": "2026-11-24",
       "agente": "pesquisador",
@@ -375,6 +370,11 @@
       "data": "2026-12-01",
       "agente": "seg_publicador",
       "texto": "Chrome indisponível"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "seg_testador",
+      "texto": "Testando gancho × duração; nenhum vencedor (vídeos param em 116–140 views)"
     }
   ]
 }
