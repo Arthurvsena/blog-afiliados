@@ -1,0 +1,73 @@
+{
+ "tipo": "short",
+ "quadro": "60s",
+ "slug": "2026-12-02-the-game-awards-2026-indicados-gta-6",
+ "post": "the-game-awards-2026-indicados-gta-6-oito-indicacoes",
+ "palavra_chave": "the game awards 2026 indicados",
+ "titulo": "The Game Awards 2026 indicados: GTA 6 tem 8 #shorts",
+ "resumo": "The Game Awards 2026 indicados: o GTA 6 lidera com 8 indicações, e seis jogos disputam Jogo do Ano. A votação do público vai até 9/12 e a cerimônia é em 10/12, em Los Angeles.",
+ "hashtags": ["TheGameAwards", "GTA6", "JogoDoAno", "Games"],
+ "selo": "Games",
+ "fontes": [
+  {"nome": "Gematsu", "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced"},
+  {"nome": "VGC", "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/"},
+  {"nome": "Omelete", "url": "https://www.omelete.com.br/games/the-game-awards-2026-indicados-sao-anunciados-veja-lista-completa"}
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Oito indicações. E o jogo saiu há menos de duas semanas.",
+   "tela": "8 indicações em 2 semanas",
+   "imagens": ["content/imagens/the-game-awards-2026-indicados-gta-6-oito-indicacoes.jpg"]
+  },
+  {
+   "tipo": "numero",
+   "fala": "O GTA 6 lidera o The Game Awards 2026, com {8|oito} indicações, segundo a lista divulgada em {17 de novembro|dezessete de novembro}.",
+   "destaque": "8",
+   "rotulo": "indicações do GTA 6",
+   "imagens": ["url:https://www.rockstargames.com/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg?akim=1&imdensity=1&imwidth=3840|Divulgação/Rockstar Games"],
+   "fonte": "Gematsu, 17/11"
+  },
+  {
+   "tipo": "lista",
+   "fala": "Ele disputa Jogo do Ano com 007 First Light, Control Resonant e Phantom Blade Zero. E também com Resident Evil Requiem e o Zelda Ocarina of Time.",
+   "titulo_lista": "JOGO DO ANO",
+   "itens": ["007 First Light", "Control Resonant", "Phantom Blade Zero", "Resident Evil Requiem", "Zelda Ocarina of Time"],
+   "imagens": ["url:https://assets.nintendo.com/image/upload/f_jpg,q_auto,w_1600/store/software/switch2/70010000130792/2e76ea7cb3eb833a0cbe8c9b016b28b3a7ef95838b66c1eaced1c0db7747dd37|Divulgação/Nintendo"],
+   "fonte": "Gematsu e VGC"
+  },
+  {
+   "tipo": "manchete",
+   "fala": "O detalhe: segundo o VGC, {90%|noventa por cento} do resultado vem do júri. O público pesa só {10%|dez por cento}.",
+   "manchete": {
+    "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/",
+    "trecho": "the winners will again be determined by a blended vote between the voting jury (90%) and public voting (10%)."
+   }
+  },
+  {
+   "tipo": "fato",
+   "fala": "Esse voto é de graça no site oficial. Fecha em {9 de dezembro|nove de dezembro}, às {23h|vinte e três horas} em Brasília.",
+   "imagens": ["tela:https://thegameawards.com"],
+   "fonte": "VGC e Gematsu"
+  },
+  {
+   "tipo": "data",
+   "fala": "A cerimônia é na quinta, {10 de dezembro|dez de dezembro}, no Peacock Theater, em Los Angeles.",
+   "destaque": "10 DEZ",
+   "rotulo": "cerimônia em Los Angeles",
+   "imagens": ["content/imagens/the-game-awards-2026-indicados-gta-6-oito-indicacoes.jpg"],
+   "fonte": "Gematsu e VGC"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Os vencedores só saem na noite. Quem aposta agora está só palpitando.",
+   "imagens": ["url:https://assets.nintendo.com/image/upload/f_jpg,q_auto,w_1600/store/software/switch2/70010000130792/9fb8faf644291a8398e43eadab602842d21c6b80537f71be0462685f52605c51|Divulgação/Nintendo"]
+  },
+  {
+   "tipo": "cta",
+   "fala": "A lista completa está no link da bio. E lembra: oito indicações, e o jogo saiu há menos de duas semanas.",
+   "tela": "Quem leva Jogo do Ano?",
+   "imagens": ["url:https://www.rockstargames.com/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg?akim=1&imdensity=1&imwidth=3840|Divulgação/Rockstar Games"]
+  }
+ ]
+}

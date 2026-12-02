@@ -1,6 +1,111 @@
 {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-02",
   "tendencias": [
+    {
+      "data": "2026-12-02",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "em_video",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "origem": "brasil",
+      "tipo": "short",
+      "quadro": "60s",
+      "formato": "noticia",
+      "nota": 3.5,
+      "assunto": "GTA 6 lidera o The Game Awards 2026 com 8 indicações, inclusive Jogo do Ano; cerimônia em 10/12",
+      "por_que_em_alta": "VGC (17/11), Shacknews, Dot Esports e Epic Games Store listam os indicados; GTA 6 foi lançado em 19/11 e entrou na lista mesmo depois do prazo. Nossas pautas de GTA 6 já deram vídeo; pergunta do público é 'ganha?'. Não é notícia de hoje: o gancho de 02/12 é a contagem para 10/12.",
+      "evidencias": [
+        "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/",
+        "https://store.epicgames.com/news/the-game-awards-2026-nominees",
+        "https://www.shacknews.com/article/151383/gta-6-the-game-awards-2026-nominations"
+      ],
+      "angulo": "Gancho com número: 'O GTA 6 concorre a 8 prêmios no The Game Awards, e saiu 3 semanas antes'. Os 6 indicados a Jogo do Ano, a categoria de desempenho, a regra de votação (90% júri, 10% público, segundo a VGC) e a pergunta: um jogo que acabou de sair já merece? Sem torcida.",
+      "fontes": [
+        {
+          "nome": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/"
+        },
+        {
+          "nome": "Epic Games Store (lista de indicados)",
+          "url": "https://store.epicgames.com/news/the-game-awards-2026-nominees"
+        },
+        {
+          "nome": "The Game Awards (a conferir)",
+          "url": "https://thegameawards.com/"
+        }
+      ],
+      "verificar_antes": "Só resumo de busca. Confirmar no site oficial a data (10/12, quinta), os 6 indicados e o 8 de indicações; a VGC traz ano 2025 por erro no texto. Pode ser guardada para 09-10/12. Imagens: página de imprensa da Rockstar com crédito."
+    },
+    {
+      "data": "2026-12-02",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "nova",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "origem": "gringo",
+      "tipo": "short",
+      "quadro": "60s",
+      "formato": "explicador",
+      "nota": 3,
+      "assunto": "Spotify Wrapped 2026: previsto para hoje ou esta semana; como ver o seu e o que ele conta (sem data oficial confirmada)",
+      "por_que_em_alta": "Padrão histórico: estreia entre 29/11 e 4/12 (2025 foi em 3/12, segundo a Exame). Previsões apontam 2/12/2026, mas o Spotify não confirmou. Dá comentário e compartilhamento; sem termo medido no vidIQ.",
+      "evidencias": [
+        "https://www.techloy.com/spotify-wrapped-2026-release-date/",
+        "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
+      ],
+      "angulo": "Só gravar se o Spotify lançar. Gancho: 'O seu Wrapped chega hoje, mas ele só conta até meados de novembro'. Como achar no app, o que mostra, a privacidade do que compartilhar. Sem expor música de ninguém.",
+      "fontes": [
+        {
+          "nome": "Spotify Newsroom (a conferir)",
+          "url": "https://newsroom.spotify.com/tag/wrapped"
+        },
+        {
+          "nome": "Official Charts",
+          "url": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
+        }
+      ],
+      "verificar_antes": "Fontes são previsão, uma delas escrita com ajuda de IA. Abrir o newsroom: se não houver anúncio, descartar. Janela de dados de 2026 não confirmada. Reserva.",
+      "criterios_gringo": "1 parcial; 2 sim; 3 a verificar; 4 não. Reserva."
+    },
+    {
+      "data": "2026-12-02",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "nova",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "origem": "brasil",
+      "tipo": "longo",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "nota": 3.5,
+      "assunto": "Como remover a conta Google do celular (Android) sem perder o aparelho: passo a passo pela ajuda oficial",
+      "por_que_em_alta": "vidIQ (data/vidiq.json): 'como remover conta google do celular', 24.495 buscas/mês, concorrência 46, nota 61 (crescimento -59,8%: queda de interesse, nota menor). Perene.",
+      "evidencias": [
+        "data/vidiq.json (termo 'como remover conta google do celular')"
+      ],
+      "angulo": "Resultado primeiro: em 3 minutos você tira a conta do aparelho e sabe o que some (e-mails, fotos, contatos sincronizados). Passos com gravação de tela da página oficial de ajuda do Google. Aviso do bloqueio FRP: remover a conta antes de vender; nada de 'bypass' em aparelho que não é seu.",
+      "fontes": [
+        {
+          "nome": "Ajuda do Google (a conferir)",
+          "url": "https://support.google.com/accounts"
+        },
+        {
+          "nome": "Ajuda do Android (a conferir)",
+          "url": "https://support.google.com/android/"
+        }
+      ],
+      "palavra_chave": "como remover conta google do celular",
+      "verificar_antes": "Conferir cada passo na ajuda oficial (menus variam por marca). Não ensinar contornar bloqueio. Não mostrar conta real."
+    },
     {
       "data": "2026-12-01",
       "imagens_oficiais": [],
@@ -1301,104 +1406,6 @@
         }
       ],
       "nota": 4
-    },
-    {
-      "data": "2026-11-20",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "nova",
-      "origem": "brasil",
-      "assunto": "Vulnerabilidade 'Java4Shell' (CVE-2026-114938): nota 9,2 e correção da Oracle de 17/11",
-      "por_que_em_alta": "Canaltech (19/11, Marcelo Fischer), com Tom's Hardware, Calif, Oracle, CERT-EU e Check Point: falha no decodificador Base64 do OpenJDK, execução remota de código; afeta Java 17, 21, 25 e 27 em CPUs com AVX-512 VBMI (Ice Lake, Zen 4); sem ataques confirmados até 18/11. Assunto técnico: público menor.",
-      "evidencias": [
-        "https://canaltech.com.br/seguranca/vulnerabilidade-critica-afeta-milhoes-de-sites-apps-e-servicos-feitos-em-java/"
-      ],
-      "angulo": "Gancho: uma falha nota 9,2 no Java pode afetar milhões de sites e apps. Em linguagem simples: o que é, quem precisa agir (quem administra servidor, não o usuário comum) e o que o usuário faz (nada além de atualizar apps).",
-      "formato": "alerta",
-      "tipo": "short",
-      "quadro": "60s",
-      "verificar_antes": "Conferir CVE, nota e versões no aviso da Oracle e no CERT-EU antes de citar. Não dizer que o usuário comum corre risco direto. Reserva.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/seguranca/vulnerabilidade-critica-afeta-milhoes-de-sites-apps-e-servicos-feitos-em-java/"
-        },
-        {
-          "nome": "Oracle Security Alerts (a conferir)",
-          "url": "https://www.oracle.com/security-alerts/"
-        },
-        {
-          "nome": "CERT-EU (a conferir)",
-          "url": "https://cert.europa.eu/"
-        }
-      ],
-      "nota": 3
-    },
-    {
-      "data": "2026-11-20",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "nova",
-      "origem": "gringo",
-      "assunto": "Projeto 'Protect Our Games Act' nos EUA quer que jogos comprados funcionem para sempre",
-      "por_que_em_alta": "Canaltech (19/11), citando Notebookcheck: deputado Maxwell Frost apresentou o projeto em 18/11 (evento Future of Game Ownership); exige acesso a servidores se o serviço oficial for encerrado. Liga com a pauta do fechamento da PS Store do PS3. Divergência: busca achou um projeto de nome igual na Califórnia (AB 1921, aprovado na Assembleia em maio, só jogos de 2027 em diante); a UE recusou lei em junho.",
-      "evidencias": [
-        "https://canaltech.com.br/games/nova-lei-garante-que-jogos-comprados-funcionem-para-sempre/",
-        "https://engadget.com/2174011/california-lawmakers-are-working-on-a-bill-to-preserve-access-to-online-games"
-      ],
-      "angulo": "Gancho: você comprou o jogo, mas a empresa pode apagar o servidor. O que o projeto prevê, por que ainda não é lei, e o que muda para o brasileiro (nada ainda). Comentário Nexus: dono do jogo é quem tem o servidor.",
-      "formato": "explicador",
-      "tipo": "short",
-      "quadro": "60s",
-      "criterios_gringo": "1 sim (Notebookcheck, Engadget, GamesRadar); 2 parcial; 3 parcial; 4 parcial (PS3). 2 a 3 de 4: reserva.",
-      "verificar_antes": "Matéria diz projeto federal sem número; busca mostra versão da Califórnia: abrir Notebookcheck e o texto no Congresso/legislatura antes de gravar. Título da matéria diz 'nova lei': é só projeto. Reserva.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/games/nova-lei-garante-que-jogos-comprados-funcionem-para-sempre/"
-        },
-        {
-          "nome": "Engadget",
-          "url": "https://engadget.com/2174011/california-lawmakers-are-working-on-a-bill-to-preserve-access-to-online-games"
-        }
-      ],
-      "nota": 3
-    },
-    {
-      "data": "2026-11-20",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "nova",
-      "origem": "brasil",
-      "assunto": "iPhone 18, 18e e Air 2 já em março? Rumor da cadeia de suprimentos contradiz Gurman (2º tri de 2027)",
-      "por_que_em_alta": "Canaltech (19/11, Bruno Bertonzin), com ItHome: iPhone 18, 18e e Air 2 no 1º tri de 2027; Apple não confirmou. Nossa pauta de 14/11 (Gurman: iPhone 18 e 18e só no 2º tri de 2027) diz outra coisa: rumores brigando.",
-      "evidencias": [
-        "https://canaltech.com.br/smartphone/apple-pode-surpreender-com-3-novos-iphones-ja-em-marco-diz-leaker/"
-      ],
-      "angulo": "Gancho: dois rumores sobre o próximo iPhone, duas datas diferentes. Quem disse o quê, quem costuma acertar e o que esperar. Só vale se juntar com a pauta de Gurman e deixar claro que é rumor.",
-      "formato": "explicador",
-      "tipo": "short",
-      "quadro": "60s",
-      "verificar_antes": "Rumor, fonte de segunda mão (ItHome). Reserva; só gravar com 2ª fonte (Gurman/Bloomberg) lida.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/smartphone/apple-pode-surpreender-com-3-novos-iphones-ja-em-marco-diz-leaker/"
-        }
-      ],
-      "nota": 2
     }
   ]
 }
