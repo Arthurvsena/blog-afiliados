@@ -374,6 +374,20 @@
       "segundos": 306.2,
       "publica_em": "2026-12-01 19:00",
       "status": "programado"
+    },
+    {
+      "data": "2026-12-02",
+      "tipo": "short",
+      "quadro": "60s",
+      "numero": null,
+      "slug": "2026-12-02-the-game-awards-2026-indicados-gta-6",
+      "post": "the-game-awards-2026-indicados-gta-6-oito-indicacoes",
+      "titulo": "The Game Awards 2026 indicados: GTA 6 tem 8 #shorts",
+      "url": "https://youtu.be/-eBoWs5KfG8",
+      "voz": "gemini:Orus",
+      "segundos": 44.0,
+      "publica_em": "2026-12-02 12:00",
+      "status": "programado"
     }
   ]
 }
