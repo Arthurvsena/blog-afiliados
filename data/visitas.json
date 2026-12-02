@@ -2138,10 +2138,10 @@
       "google": {
         "dia": "2026-11-30",
         "cliques": 0,
-        "impressoes": 468,
+        "impressoes": 481,
         "ctr": 0.0,
         "posicao": 12.4,
-        "preliminar": true,
+        "preliminar": false,
         "consultas": [
           {
             "termo": "xbox game pass ultimate 12 meses",
@@ -2194,6 +2194,131 @@
             "url": "/posts/galaxy-a07-vale-a-pena-review/",
             "cliques": 0,
             "impressoes": 24
+          }
+        ]
+      },
+      "faltou": []
+    },
+    {
+      "dia": "2026-12-01",
+      "visitas": 10,
+      "visualizacoes": 10,
+      "celular_pct": 50,
+      "youtube": 0,
+      "paginas": [
+        {
+          "url": "/posts/cabo-usb-c-lightning-qual-comprar-iphone/",
+          "visitas": 4
+        },
+        {
+          "url": "/",
+          "visitas": 3
+        },
+        {
+          "url": "/posts/apple-reference-image-iphone-18-pro-foto-real-como-funciona/",
+          "visitas": 2
+        },
+        {
+          "url": "/posts/xiaomi-hyperos-4-liberacao-lista-poco-x8-pro-brasil/",
+          "visitas": 1
+        }
+      ],
+      "origens": [
+        {
+          "origem": "direto",
+          "visitas": 10
+        }
+      ],
+      "paises": [
+        {
+          "pais": "Brasil",
+          "visitas": 9
+        },
+        {
+          "pais": "Estados Unidos",
+          "visitas": 1
+        }
+      ],
+      "robo": {
+        "visitas_brutas": 409,
+        "excluidas": 399,
+        "motivo": "399 visitas da China com navegador/sistema 'Unknown', 1 página por visita, ritmo constante de ~9 a cada 15 min das 13h às 24h; 164 delas em /busca/. Cloudflare não marcou como bot; tiradas do total.",
+        "paginas_robo": [
+          {
+            "url": "/busca/",
+            "visitas": 164
+          }
+        ]
+      },
+      "google": {
+        "dia": "2026-12-01",
+        "cliques": 0,
+        "impressoes": 432,
+        "ctr": 0.0,
+        "posicao": 10.4,
+        "preliminar": true,
+        "consultas": [
+          {
+            "termo": "iphone 11 vale a pena em 2026",
+            "cliques": 0,
+            "impressoes": 48,
+            "posicao": 1.0
+          },
+          {
+            "termo": "xbox game pass ultimate 12 meses",
+            "cliques": 0,
+            "impressoes": 14,
+            "posicao": 12.4
+          },
+          {
+            "termo": "iphone 11 compensa em 2026",
+            "cliques": 0,
+            "impressoes": 10,
+            "posicao": 1.0
+          },
+          {
+            "termo": "ps plus vs epic games",
+            "cliques": 0,
+            "impressoes": 10,
+            "posicao": 5.9
+          },
+          {
+            "termo": "ps plus vs playstation",
+            "cliques": 0,
+            "impressoes": 8,
+            "posicao": 3.9
+          }
+        ],
+        "paginas": [
+          {
+            "url": "/posts/analise-iphone-11-vale-a-pena-em-2026/",
+            "cliques": 0,
+            "impressoes": 136,
+            "posicao": 1.7
+          },
+          {
+            "url": "/posts/analise-iphone-14-vale-a-pena-em-2026/",
+            "cliques": 0,
+            "impressoes": 49,
+            "posicao": 6.6
+          },
+          {
+            "url": "/posts/xbox-game-pass-ou-ps-plus-qual-assinar/",
+            "cliques": 0,
+            "impressoes": 41,
+            "posicao": 6.5
+          },
+          {
+            "url": "/posts/galaxy-a07-vale-a-pena-review/",
+            "cliques": 0,
+            "impressoes": 22,
+            "posicao": 13.1
+          },
+          {
+            "url": "/posts/xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao/",
+            "cliques": 0,
+            "impressoes": 17,
+            "posicao": 13.1
           }
         ]
       },

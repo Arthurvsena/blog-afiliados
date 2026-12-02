@@ -1,15 +1,15 @@
 {
-  "atualizado": "2026-12-01",
-  "periodo": "últimos 28 dias (lido em 01/12)",
+  "atualizado": "2026-12-02",
+  "periodo": "últimos 28 dias (lido em 02/12)",
   "canal": {
-    "visualizacoes": 5655,
-    "horas": 20.6,
+    "visualizacoes": 5634,
+    "horas": 20.9,
     "inscritos_saldo": 2,
-    "inscritos_total": 3,
-    "impressoes": 7528,
-    "ctr": 2.2,
-    "pct_media": 48.4,
-    "duracao_media": "0:28"
+    "inscritos_total": null,
+    "impressoes": 7709,
+    "ctr": 2.3,
+    "pct_media": 48.2,
+    "duracao_media": "0:29"
   },
   "videos": [
     {
@@ -35,7 +35,7 @@
       "inscritos": 0,
       "duracao_media": "0:26",
       "pct_media": 57.1,
-      "impressoes": 99,
+      "impressoes": 101,
       "ctr": 1.0
     },
     {
@@ -48,8 +48,8 @@
       "inscritos": 0,
       "duracao_media": "0:33",
       "pct_media": 85.7,
-      "impressoes": 74,
-      "ctr": 1.4
+      "impressoes": 75,
+      "ctr": 1.3
     },
     {
       "titulo": "Ocarina of Time no Switch 2 saiu: R$ 329,90 #shorts",
@@ -61,8 +61,8 @@
       "inscritos": 0,
       "duracao_media": "0:22",
       "pct_media": 48.1,
-      "impressoes": 187,
-      "ctr": 0.0
+      "impressoes": 188,
+      "ctr": 0
     },
     {
       "titulo": "Black Friday 2026: 17 armadilhas que o Procon listou #shorts",
@@ -74,7 +74,7 @@
       "inscritos": 0,
       "duracao_media": "0:19",
       "pct_media": 46.7,
-      "impressoes": 1026,
+      "impressoes": 1033,
       "ctr": 0.7
     },
     {
@@ -87,7 +87,7 @@
       "inscritos": 1,
       "duracao_media": "0:29",
       "pct_media": 58.5,
-      "impressoes": 204,
+      "impressoes": 205,
       "ctr": 1.0
     },
     {
@@ -100,7 +100,7 @@
       "inscritos": 0,
       "duracao_media": "0:30",
       "pct_media": 49.5,
-      "impressoes": 299,
+      "impressoes": 308,
       "ctr": 1.0
     },
     {
@@ -113,8 +113,21 @@
       "inscritos": 0,
       "duracao_media": "0:36",
       "pct_media": 47.0,
-      "impressoes": 99,
-      "ctr": 5.1
+      "impressoes": 116,
+      "ctr": 4.3
+    },
+    {
+      "titulo": "Como ter vários WhatsApp no iOS (passo a passo 2026)",
+      "tipo": "longo",
+      "quadro": "tutorial",
+      "duracao": "4:04",
+      "views": 144,
+      "horas": 1.4,
+      "inscritos": 1,
+      "duracao_media": "1:05",
+      "pct_media": 26.9,
+      "impressoes": 984,
+      "ctr": 6.1
     },
     {
       "titulo": "Smartband ou smartwatch: qual vale para o seu dia a dia?",
@@ -126,21 +139,8 @@
       "inscritos": 0,
       "duracao_media": "1:17",
       "pct_media": 32.5,
-      "impressoes": 1897,
+      "impressoes": 1901,
       "ctr": 2.4
-    },
-    {
-      "titulo": "Como ter vários WhatsApp no iOS (passo a passo 2026)",
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "duracao": "4:04",
-      "views": 133,
-      "horas": 1.1,
-      "inscritos": 1,
-      "duracao_media": "0:57",
-      "pct_media": 23.4,
-      "impressoes": 930,
-      "ctr": 5.2
     },
     {
       "titulo": "Galaxy A: preço pode subir até 19% em 2027 (rumor) #shorts",
@@ -152,20 +152,20 @@
       "inscritos": 1,
       "duracao_media": "0:21",
       "pct_media": 44.5,
-      "impressoes": 98,
-      "ctr": 4.1
+      "impressoes": 101,
+      "ctr": 4.0
     },
     {
       "titulo": "História do Tamagotchi: 30 anos do bichinho virtual #shorts",
       "tipo": "short",
       "quadro": "historias",
       "duracao": "1:07",
-      "views": 120,
+      "views": 123,
       "horas": 0.3,
       "inscritos": 0,
       "duracao_media": "0:16",
-      "pct_media": 24.9,
-      "impressoes": 301,
+      "pct_media": 24.7,
+      "impressoes": 334,
       "ctr": 3.0
     },
     {
@@ -178,7 +178,7 @@
       "inscritos": 0,
       "duracao_media": "0:14",
       "pct_media": 38.5,
-      "impressoes": 192,
+      "impressoes": 196,
       "ctr": 0.5
     },
     {
@@ -191,34 +191,21 @@
       "inscritos": 0,
       "duracao_media": "0:25",
       "pct_media": 62.2,
-      "impressoes": 118,
-      "ctr": 5.1
-    },
-    {
-      "titulo": "GTA 6 ocupa até 212 GB e dá para baixar antes #shorts",
-      "tipo": "short",
-      "quadro": null,
-      "duracao": "0:38",
-      "views": 93,
-      "horas": 0.1,
-      "inscritos": 0,
-      "duracao_media": "0:15",
-      "pct_media": 40.8,
-      "impressoes": 32,
-      "ctr": 6.3
+      "impressoes": 119,
+      "ctr": 5.0
     },
     {
       "titulo": "Metas de celulares 2027: Xiaomi corta 30 milhões #shorts",
       "tipo": "short",
       "quadro": "60s",
       "duracao": "0:48",
-      "views": 86,
+      "views": 85,
       "horas": 0.2,
       "inscritos": 0,
       "duracao_media": "0:15",
       "pct_media": 33.1,
-      "impressoes": 88,
-      "ctr": 2.3
+      "impressoes": 91,
+      "ctr": 2.2
     },
     {
       "titulo": "GTA 6 pré-carregamento: 10 ou 12/11? Datas divergem #shorts",
@@ -230,8 +217,21 @@
       "inscritos": 0,
       "duracao_media": "0:22",
       "pct_media": 44.6,
-      "impressoes": 17,
-      "ctr": 0.0
+      "impressoes": 18,
+      "ctr": 0
+    },
+    {
+      "titulo": "Imagem de referência iPhone: prova que a foto não é IA #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:45",
+      "views": 51,
+      "horas": 0.1,
+      "inscritos": null,
+      "duracao_media": "0:12",
+      "pct_media": 26.8,
+      "impressoes": 22,
+      "ctr": 0
     },
     {
       "titulo": "Vivo Satélite: 10 milhões já usaram e vem cobrança #shorts",
@@ -243,7 +243,7 @@
       "inscritos": 0,
       "duracao_media": "0:34",
       "pct_media": 106.6,
-      "impressoes": 370,
+      "impressoes": 371,
       "ctr": 1.1
     },
     {
@@ -256,7 +256,7 @@
       "inscritos": 0,
       "duracao_media": "0:16",
       "pct_media": 41.0,
-      "impressoes": 180,
+      "impressoes": 181,
       "ctr": 1.7
     },
     {
@@ -264,13 +264,13 @@
       "tipo": "short",
       "quadro": "60s",
       "duracao": "0:45",
-      "views": 29,
+      "views": 31,
       "horas": 0.0,
-      "inscritos": null,
+      "inscritos": 0,
       "duracao_media": "0:31",
       "pct_media": 69.1,
-      "impressoes": 0,
-      "ctr": null
+      "impressoes": 3,
+      "ctr": 0
     },
     {
       "titulo": "Black Friday antecipada: 3 regras contra preço falso #shorts",
@@ -282,21 +282,21 @@
       "inscritos": 0,
       "duracao_media": "0:21",
       "pct_media": 56.8,
-      "impressoes": 98,
-      "ctr": 3.1
+      "impressoes": 99,
+      "ctr": 3.0
     },
     {
-      "titulo": "Black Friday: 3 sinais de oferta falsa para não cair #shorts",
+      "titulo": "GTA 6 ocupa até 212 GB e dá para baixar antes #shorts",
       "tipo": "short",
       "quadro": null,
-      "duracao": "0:40",
-      "views": 15,
+      "duracao": "0:38",
+      "views": 10,
       "horas": 0.0,
       "inscritos": 0,
-      "duracao_media": "0:19",
-      "pct_media": 48.7,
-      "impressoes": 34,
-      "ctr": 5.9
+      "duracao_media": "0:28",
+      "pct_media": 75.0,
+      "impressoes": 30,
+      "ctr": 6.7
     },
     {
       "titulo": "Chromagraph Camera já está no Brasil: vale R$ 34,90?",
@@ -321,8 +321,8 @@
       "inscritos": 0,
       "duracao_media": "0:47",
       "pct_media": 17.2,
-      "impressoes": 26,
-      "ctr": 7.7
+      "impressoes": 27,
+      "ctr": 7.4
     },
     {
       "titulo": "Xiaomi 18 Pro Max Brasil: 8.500 mAh, chega e por quanto?",
@@ -334,8 +334,34 @@
       "inscritos": 0,
       "duracao_media": "0:50",
       "pct_media": 14.5,
-      "impressoes": 80,
-      "ctr": 1.3
+      "impressoes": 82,
+      "ctr": 1.2
+    },
+    {
+      "titulo": "Black Friday: 3 sinais de oferta falsa para não cair #shorts",
+      "tipo": "short",
+      "quadro": null,
+      "duracao": "0:40",
+      "views": 6,
+      "horas": 0.0,
+      "inscritos": 0,
+      "duracao_media": "0:21",
+      "pct_media": 52.6,
+      "impressoes": 30,
+      "ctr": 3.3
+    },
+    {
+      "titulo": "Xiaomi 18 Pro preço Brasil: €1.399 na Europa e bateria menor",
+      "tipo": "longo",
+      "quadro": "lafora",
+      "duracao": "5:16",
+      "views": 5,
+      "horas": 0.0,
+      "inscritos": 0,
+      "duracao_media": "0:14",
+      "pct_media": 4.5,
+      "impressoes": 10,
+      "ctr": 0
     },
     {
       "titulo": "História do Xbox: o console que dava prejuízo #shorts",
@@ -347,21 +373,21 @@
       "inscritos": 0,
       "duracao_media": "0:42",
       "pct_media": 69.0,
-      "impressoes": 61,
-      "ctr": 0.0
+      "impressoes": 62,
+      "ctr": 0
     },
     {
-      "titulo": "Xiaomi 18 Pro preço Brasil: €1.399 na Europa e bateria menor",
+      "titulo": "Como desbloquear o celular quando esquece a senha (2026)",
       "tipo": "longo",
-      "quadro": "lafora",
-      "duracao": "5:16",
+      "quadro": "tutorial",
+      "duracao": "5:07",
       "views": 3,
       "horas": 0.0,
-      "inscritos": 0,
-      "duracao_media": "0:14",
-      "pct_media": 4.5,
-      "impressoes": 6,
-      "ctr": 0.0
+      "inscritos": null,
+      "duracao_media": "0:41",
+      "pct_media": 13.6,
+      "impressoes": 11,
+      "ctr": 18.2
     },
     {
       "titulo": "Smartband ou smartwatch: qual vale para o seu dia a dia?",
@@ -452,7 +478,14 @@
       "dia": "2026-12-01",
       "visualizacoes_28d": 5655,
       "inscritos_saldo_28d": 2
+    },
+    {
+      "dia": "2026-12-02",
+      "visualizacoes_28d": 5634,
+      "inscritos_saldo_28d": 2
     }
   ],
-  "faltou": []
+  "faltou": [
+    "inscritos_total (não aparece na tabela)"
+  ]
 }

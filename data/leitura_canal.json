@@ -1,34 +1,34 @@
 {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-02",
   "autora": "Luisa",
-  "resumo": "O canal fez 5.655 visualizações em 28 dias (até 01/12), 61 a mais que em 30/11, com 48,4% assistido e CTR de capa de 2,2%. O maior problema segue o mesmo: as views sobem e os inscritos não (o saldo caiu de 3 para 2), e o blog recebeu 0 visitas do YouTube em 28, 29 e 30/11.",
+  "resumo": "O canal tem 5.634 visualizações em 28 dias (até 02/12), com 48,2% assistido e CTR de capa de 2,3%; o número caiu 21 porque dias antigos saíram da janela, não por perda. O maior problema segue o mesmo: views sem inscrito (saldo parado em 2) e 0 visitas do YouTube no blog em 01/12.",
   "funcionando": [
-    "Quadro 60s prende: 12 vídeos com média de 55,4% assistido e 247 views; PS5 100 milhões (0:39) tem 85,7% e Vivo Satélite 106,6%, curtos e com número no título.",
-    "Ângulo Brasil segue o maior: 'Sony quer comprar seu PS5 usado, mas não no Brasil' tem 1.131 views, 63,4% assistido, 4,1% de cliques e 1 inscrito.",
-    "Número e regra no título fazem clicar: 'Anatel bloqueio de ligações' tem 5,1% de cliques e 62,2% assistido; 'Galaxy A: preço pode subir até 19%' tem 4,1% e 1 inscrito com 126 views.",
-    "Tutorial procurado: 'Como ter vários WhatsApp no iOS' tem 4,7% de cliques em 890 impressões e 1 inscrito com 123 views."
+    "Tutorial procurado cresce sozinho: 'Como ter vários WhatsApp no iOS' foi de 133 para 144 views em 1 dia, com 6,1% de cliques em 984 impressões, 26,9% assistido e 1 inscrito.",
+    "Quadro 60s prende: 14 vídeos com média de 54,3% assistido e 218 views; PS5 100 milhões tem 85,7% e Vivo Satélite 106,6%, curtos e com um número só.",
+    "Ângulo Brasil segue o maior: 'Sony quer comprar seu PS5 usado, mas não no Brasil' tem 1.131 views, 63,4% assistido e 1 inscrito.",
+    "Regra com data no título faz clicar: 'Anatel bloqueio de ligações' tem 5,0% de cliques e 62,2% assistido; 'História do Dreamcast' tem 4,3% de cliques."
   ],
   "nao_funcionando": [
-    "Inscrição: 5.655 views para saldo de 2 inscritos (era 3 em 30/11); os 12 vídeos do 60s somam 2.968 views e só 1 inscrito.",
-    "Short da Black Friday (Procon): 1.021 impressões e só 0,6% de cliques, 46,5% assistido. O tema apareceu muito, mas o título com '17 armadilhas' não fez clicar.",
-    "Histórias Tech novo ('História do Xbox'): 69,0% assistido, mas 4 views e 0% de cliques em 61 impressões; o Tamagotchi segue em 25,2% assistido. A média do quadro caiu para 180 views (4 vídeos).",
-    "Lá Fora, Aqui segue sem alcance: 3 vídeos com média de 7 views e 14,5% assistido; o tutorial da webcam no OBS tem 7 views e 13,0%."
+    "Inscrição: 5.634 views para saldo de 2 inscritos; os 14 vídeos do 60s somam 3.052 views e só 1 inscrito.",
+    "Short da Black Friday (Procon): 1.033 impressões e só 0,7% de cliques; o tema apareceu muito, mas o título não fez clicar.",
+    "Histórias Tech: o Xbox prende (69,0% assistido), mas tem 4 views e 0% de cliques em 62 impressões; o Tamagotchi segue em 24,7% assistido.",
+    "Lá Fora, Aqui sem alcance: 3 vídeos com média de 7 views e 14,5% assistido; o tutorial novo 'Como desbloquear o celular' tem 3 views e 13,6% assistido em 11 impressões (cedo para julgar)."
   ],
   "acoes": [
-    "Todo Short termina com chamada para seguir o canal e um motivo concreto ('amanhã tem o próximo') e leva ao post do blog no comentário fixado (mural #109): 0 visitas do YouTube no blog em 28 e 29/11.",
-    "60s entre 30 e 40 segundos com um número só na primeira frase; preferir tema que o espectador sente no bolso (preço, regra, data) a números de indústria.",
-    "Histórias Tech: o Xbox prendeu (69%), então o problema é a capa e o título; testar título com pergunta e número ('dava prejuízo de quanto?') no próximo, mudando só isso.",
-    "Longo: mostrar a resposta nos primeiros 15 segundos e preferir tutorial 'como fazer' ao Lá Fora, Aqui; mudar uma variável por semana."
+    "Todo Short termina com chamada para seguir o canal e um motivo concreto ('amanhã tem o próximo') e leva ao post do blog no comentário fixado: 0 visitas do YouTube no blog em 01/12.",
+    "Longo: repetir a fórmula do WhatsApp no iOS (tutorial 'como fazer' com busca real, resposta nos primeiros 15 segundos) no lugar do Lá Fora, Aqui; mudar uma variável por semana.",
+    "60s entre 30 e 40 segundos com um número só na 1ª frase; preferir tema que o espectador sente no bolso (preço, regra, data) a número de indústria.",
+    "Histórias Tech: o Xbox prendeu, então o problema é capa e título; no próximo, testar título com pergunta e número, mudando só isso."
   ],
   "por_quadro": {
     "60s": {
-      "videos": 12,
-      "media_views": 247,
-      "media_pct": 55.4
+      "videos": 14,
+      "media_views": 218,
+      "media_pct": 54.3
     },
     "historias": {
       "videos": 4,
-      "media_views": 180,
+      "media_views": 185,
       "media_pct": 47.5
     },
     "lafora": {
@@ -37,14 +37,14 @@
       "media_pct": 14.5
     },
     "tutorial": {
-      "videos": 2,
-      "media_views": 65,
-      "media_pct": 18.9
+      "videos": 3,
+      "media_views": 52,
+      "media_pct": 19.2
     },
     "antes_dos_quadros": {
       "videos": 5,
-      "media_views": 351,
-      "media_pct": 48.8,
+      "media_views": 333,
+      "media_pct": 56.4,
       "obs": "sem a 2ª linha do Smartband (1 view), que é registro duplicado"
     }
   }

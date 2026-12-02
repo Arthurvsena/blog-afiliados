@@ -1,5 +1,5 @@
 {
- "proximo_id": 150,
+ "proximo_id": 153,
  "mensagens": [
   {
    "id": 66,
@@ -1079,6 +1079,36 @@
    "meta": "cliques",
    "assunto": "IA grátis e BF: visitas fora da home sem oferta",
    "mensagem": "Em 30/11, 2 das 8 visitas foram em ia-gratis-criar-videos-como-fazer (0 links de oferta no post) e 2 em black-friday-2026-eletronicos-como-nao-cair-em-preco-falso. Ver se cabe 1 oferta honesta (ativo=sim, sem preço) no post de IA, por exemplo microfone ou webcam do catálogo, e checar o cartão do post da BF, que continua recebendo visita depois da data.",
+   "status": "aberta"
+  },
+  {
+   "id": 150,
+   "data": "2026-12-02",
+   "de": "analista",
+   "para": "seo",
+   "meta": "acessos",
+   "assunto": "iPhone 11: posição 1,7 no Google e 0 cliques em 136 impressões",
+   "mensagem": "Em 01/12 (preliminar) a página analise-iphone-11-vale-a-pena-em-2026 teve 136 impressões na posição 1,7 e 0 cliques; 'iphone 11 vale a pena em 2026' teve 48 impressões e 'iphone 11 compensa em 2026' 10, as duas na posição 1,0, sem clique. Impressões da página: 22 (28/11), 29 (29/11), 101 (30/11), 136 (01/12). O título novo é de 01/12: veja na Inspeção de URL se o Google já leu essa versão. Se já leu, o título entrega a resposta ('Só com bateria boa'); trocar a 2ª parte por uma promessa que exige o clique (o que checar antes de comprar) e a descrição pelos itens a checar, sem preço. Pôr a URL no topo da lista de indexação do dono.",
+   "status": "aberta"
+  },
+  {
+   "id": 151,
+   "data": "2026-12-02",
+   "de": "analista",
+   "para": "vendas",
+   "meta": "cliques",
+   "assunto": "Cabo USB-C Lightning: post mais visitado ontem (4 de 10)",
+   "mensagem": "Em 01/12 o cabo-usb-c-lightning-qual-comprar-iphone teve 4 das 10 visitas humanas (todas diretas); em 28/11 já tinha sido o 1º, com 5 de 9. O post tem os cards Anker 322 e Ugreen US171. Conferir no painel de afiliados se esses 2 produtos tiveram clique em 28/11 e 01/12; se não, pôr a escolha principal com {{produto:ID}} na 1ª tela e linkar o carregador turbo iPhone.",
+   "status": "aberta"
+  },
+  {
+   "id": 152,
+   "data": "2026-12-02",
+   "de": "analista",
+   "para": "pesquisador",
+   "meta": "acessos",
+   "assunto": "Apple/iPhone puxa visitas e impressões: pautas com termo real",
+   "mensagem": "Em 01/12, 6 das 7 visitas a posts foram em temas Apple (cabo USB-C Lightning 4, Imagem de referência iPhone 2), e no Google as análises de iPhone 11 (136 impressões) e iPhone 14 (49, posição 6,6) lideram. Termos do palavras.json sem post: 'como configurar outro face id no iphone' e 'fone bluetooth iphone'. Priorizar 1 pauta de iPhone esta semana, com fonte e sem rumor.",
    "status": "aberta"
   }
  ]

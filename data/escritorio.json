@@ -47,7 +47,7 @@
     },
     "analista": {
       "status": "ok",
-      "tarefa": "Ontem (30/11) foram 8 visitas, todas diretas; Google: 468 impressões e 0 cliques (preliminar)."
+      "tarefa": "Ontem (01/12) foram 10 visitas humanas, todas diretas (399 de robô da China tiradas); Google: 432 impressões e 0 cliques (preliminar)."
     },
     "seg_animador": {
       "status": "ok",
@@ -76,11 +76,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-24",
-      "agente": "produtor",
-      "texto": "Pauta e revisão: Black Friday/Procon (Short) e webcam no OBS (longo)."
-    },
     {
       "data": "2026-11-24",
       "agente": "roteirista",
@@ -375,6 +370,11 @@
       "data": "2026-12-02",
       "agente": "seg_narrador",
       "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-12-02",
+      "agente": "analista",
+      "texto": "01/12: 10 visitas humanas, 0 do Google; robô da China (399) tirado; iPhone 11 na posição 1,7 sem clique"
     }
   ]
 }
