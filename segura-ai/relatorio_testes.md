@@ -22,7 +22,7 @@
 
 Os quatro primeiros e o banheiro foram lidos pela contagem da lista (não mudaram; tempo médio e % completo são da
 leitura de 30/11). Extintor (10 h) e Escada (3 h) ainda são contagem da lista. Agendados: Tomada e criança
-(02/12 12:15), Tomada molhada (02/12 19:15), Disjuntor (03/12 12:15) Disjuntor (03/12 12:15) e, nesta rodada, Panela esquecida (03/12 19:15) e Pano no fogão (04/12 12:15).
+(02/12 12:15), Tomada molhada (02/12 19:15), Disjuntor (03/12 12:15) e, nesta rodada, Panela esquecida (03/12 19:15) e Pano no fogão (04/12 12:15).
 
 ## Comparação por opção (vídeos com 24 h ou mais)
 
