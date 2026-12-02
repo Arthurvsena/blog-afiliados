@@ -62,8 +62,8 @@
       "tarefa": "Escrevi 14 roteiros novos do Segura Aí 3D"
     },
     "seg_publicador": {
-      "status": "erro",
-      "tarefa": "Chrome indisponível"
+      "status": "ok",
+      "tarefa": "Publiquei: Panela esquecida (03/12 19:15) e Pano no fogão (04/12 12:15)"
     },
     "marketing": {
       "status": "ok",
@@ -76,11 +76,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-24",
-      "agente": "pesquisador",
-      "texto": "Propôs termos com busca: Switch Lite e celulares da BF."
-    },
     {
       "data": "2026-11-24",
       "agente": "redator",
@@ -375,6 +370,11 @@
       "data": "2026-12-01",
       "agente": "seg_testador",
       "texto": "Testando gancho × duração; nenhum vencedor (vídeos param em 116–140 views)"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "seg_publicador",
+      "texto": "Publiquei: Panela esquecida (03/12 19:15) e Pano no fogão (04/12 12:15)"
     }
   ]
 }

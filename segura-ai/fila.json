@@ -167,24 +167,26 @@
   },
   {
    "slug": "panela-esquecida",
-   "status": "produzido",
+   "status": "publicado",
    "produzido": "2026-12-01",
    "release": "segura-2026-12-01",
    "voz": "gemini:Orus",
    "teste": {
     "legenda": "completa",
-    "hashtags": "poucas"
+    "hashtags": "poucas",
+    "horario": "19:15"
    }
   },
   {
    "slug": "pano-no-fogao",
-   "status": "produzido",
+   "status": "publicado",
    "produzido": "2026-12-01",
    "release": "segura-2026-12-01",
    "voz": "gemini:Fenrir",
    "teste": {
     "legenda": "curta",
-    "hashtags": "nicho"
+    "hashtags": "nicho",
+    "horario": "12:15"
    }
   },
   {
