@@ -1,7 +1,7 @@
 {
  "_como_funciona": "Mantido pelo agente seg_testador (skill segura-testes). fase 'testando': cada variável é testada em rodízio; quando uma opção vence com dados suficientes, ela vai para 'vencedores' e passa a ser usada sempre. fase 'firmado': tudo usa os vencedores; se as visualizações médias caírem 30% ou mais em relação à média de referência por 4 vídeos seguidos, volta para 'testando'. O roteirista, a produção e o publicador leem este arquivo.",
  "fase": "testando",
- "atualizado": "2026-11-30",
+ "atualizado": "2026-12-01",
  "minimo_views_por_opcao": 300,
  "minimo_videos_por_opcao": 3,
  "media_referencia_views": null,
@@ -76,5 +76,5 @@
   "gancho": "erro_chocante",
   "duracao": "curto"
  },
- "nota_teste": "30/11: legenda, hashtags e horário não mudaram nada (todos os vídeos param em 115–135 views e o público sai em 0:01). O teste passa para o que acontece no segundo zero: gancho e duração. Os 14 roteiros do lote de 30/11 já trazem teste de gancho e duração."
+ "nota_teste": "01/12: os 10 vídeos recentes param entre 116 e 140 views e o público sai em 0:01; legenda, hashtags e horário não mudam isso. Segue o teste de gancho × duração, que começa a valer quando o lote de 30/11 for produzido."
 }

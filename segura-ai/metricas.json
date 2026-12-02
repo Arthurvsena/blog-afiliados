@@ -33,6 +33,20 @@
      "novos_seguidores": null,
      "trafego": null,
      "obs": "só a contagem da lista; sem mudança"
+    },
+    {
+     "data": "2026-12-01 22:19",
+     "horas": 195,
+     "views": 1,
+     "curtidas": 1,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista; estável"
     }
    ]
   },
@@ -111,6 +125,20 @@
      "horas": 75,
      "views": 122,
      "obs": "só a contagem da lista; sem mudança"
+    },
+    {
+     "data": "2026-12-01 22:19",
+     "horas": 99,
+     "views": 122,
+     "curtidas": 20,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista; estável"
     }
    ]
   },
@@ -176,6 +204,20 @@
      "horas": 58,
      "views": 117,
      "obs": "só a contagem da lista; 115 -> 117"
+    },
+    {
+     "data": "2026-12-01 22:19",
+     "horas": 82,
+     "views": 118,
+     "curtidas": 2,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista; estável"
     }
    ]
   },
@@ -218,6 +260,20 @@
      "horas": 51,
      "views": 135,
      "obs": "só a contagem da lista; sem mudança"
+    },
+    {
+     "data": "2026-12-01 22:19",
+     "horas": 75,
+     "views": 136,
+     "curtidas": 16,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista; estável"
     }
    ],
    "tiktok_id": "7712921225126874369",
@@ -263,6 +319,20 @@
      "horas": 34,
      "views": 116,
      "obs": "parou em ~116 (115 há 5 h); maioria parou em 0:01"
+    },
+    {
+     "data": "2026-12-01 22:19",
+     "horas": 58,
+     "views": 116,
+     "curtidas": 6,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista; estável"
     }
    ],
    "tiktok_id": "7712921673699167494",
@@ -306,6 +376,22 @@
      "horas": 27,
      "views": 135,
      "obs": "sem mudança desde 17:25 (135); maioria parou em 0:01"
+    },
+    {
+     "data": "2026-12-01 22:19",
+     "horas": 51,
+     "views": 135,
+     "curtidas": 12,
+     "comentarios": 0,
+     "compartilhamentos": 1,
+     "salvamentos": 1,
+     "tempo_medio_s": 16.44,
+     "completo_pct": 4.3,
+     "novos_seguidores": 0,
+     "trafego": {
+      "para_voce": 100.0
+     },
+     "obs": "estável (135 -> 135); maioria parou em 0:01"
     }
    ],
    "tiktok_id": "7713298692144450822",
@@ -345,6 +431,24 @@
      "horas": 10,
      "views": 124,
      "obs": "10 h; só a contagem da lista; já no patamar de ~120"
+    },
+    {
+     "data": "2026-12-01 22:19",
+     "horas": 34,
+     "views": 126,
+     "curtidas": 7,
+     "comentarios": 0,
+     "compartilhamentos": 0,
+     "salvamentos": 0,
+     "tempo_medio_s": 11.95,
+     "completo_pct": 2.1,
+     "novos_seguidores": 0,
+     "trafego": {
+      "para_voce": 96.8,
+      "pesquisa": 2.7,
+      "outro": 0.5
+     },
+     "obs": "maioria parou em 0:01"
     }
    ],
    "tiktok_id": "7713299529243594036",
@@ -377,6 +481,22 @@
      "horas": 3,
      "views": 43,
      "obs": "3 h; só a contagem da lista"
+    },
+    {
+     "data": "2026-12-01 22:19",
+     "horas": 27,
+     "views": 140,
+     "curtidas": 14,
+     "comentarios": 0,
+     "compartilhamentos": 0,
+     "salvamentos": 0,
+     "tempo_medio_s": 15.31,
+     "completo_pct": 2.9,
+     "novos_seguidores": 2,
+     "trafego": {
+      "para_voce": 100.0
+     },
+     "obs": "maioria parou em 0:01"
     }
    ]
   },
@@ -388,7 +508,22 @@
     "hashtags": "poucas",
     "horario": "19:15"
    },
-   "leituras": []
+   "leituras": [
+    {
+     "data": "2026-12-01 22:19",
+     "horas": 3,
+     "views": 122,
+     "curtidas": 8,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "3 h; contagem da lista, já no patamar de 120"
+    }
+   ]
   },
   "tomada-crianca": {
    "tiktok_id": null,
@@ -419,6 +554,31 @@
     "horario": "12:15"
    },
    "leituras": []
+  },
+  "extintor-certo": {
+   "tiktok_id": null,
+   "publicado": "2026-12-01 12:15",
+   "teste": {
+    "legenda": "curta",
+    "hashtags": "casa",
+    "horario": "12:15"
+   },
+   "leituras": [
+    {
+     "data": "2026-12-01 22:19",
+     "horas": 10,
+     "views": 135,
+     "curtidas": 10,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "menos de 24 h; contagem da lista"
+    }
+   ]
   }
  },
  "historico": [
@@ -439,6 +599,10 @@
    "fase": "testando",
    "videos_medidos": 7,
    "observacao": "leitura das 22:35: botijão e escorregar fecharam 24 h em 135 e 116; fio no chão chegou a 124 em 10 h; o teto de 115–135 views se repete em 7 de 7 vídeos; nenhuma opção venceu (19:15 mediana 135 x 12:15 mediana 117, +15%); gancho × duração segue como próximo teste"
+  },
+  {
+   "data": "2026-12-01 22:19",
+   "resumo": "11 vídeos com mais de 100 views param entre 116 e 140; cabo-da-panela 140 (maior), botijão segue com maior % completo (4,3%). Todos saem em 0:01."
   }
  ]
 }
