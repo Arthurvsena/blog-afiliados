@@ -281,20 +281,68 @@
    "release": "biblia-2026-12-01",
    "voz": "gemini:Orus"
   },
-  {"slug": "ana-e-a-oracao-por-um-filho", "status": "pronto"},
-  {"slug": "samuel-ouve-a-voz-de-deus", "status": "pronto"},
-  {"slug": "davi-poupa-saul-na-caverna", "status": "pronto"},
-  {"slug": "salomao-e-as-duas-maes", "status": "pronto"},
-  {"slug": "ester-diante-do-rei", "status": "pronto"},
-  {"slug": "jo-perde-tudo-e-nao-perde-a-fe", "status": "pronto"},
-  {"slug": "naama-e-o-rio-jordao", "status": "pronto"},
-  {"slug": "o-nascimento-de-jesus", "status": "pronto"},
-  {"slug": "os-magos-e-a-estrela", "status": "pronto"},
-  {"slug": "jesus-aos-12-anos-no-templo", "status": "pronto"},
-  {"slug": "a-agua-que-virou-vinho", "status": "pronto"},
-  {"slug": "jesus-acalma-a-tempestade", "status": "pronto"},
-  {"slug": "a-ressurreicao-de-lazaro", "status": "pronto"},
-  {"slug": "zaqueu-sobe-na-arvore", "status": "pronto"}
+  {
+   "slug": "ana-e-a-oracao-por-um-filho",
+   "status": "produzido",
+   "produzido": "2026-12-03",
+   "release": "biblia-2026-12-03",
+   "voz": "gemini:Orus"
+  },
+  {
+   "slug": "samuel-ouve-a-voz-de-deus",
+   "status": "produzido",
+   "produzido": "2026-12-03",
+   "release": "biblia-2026-12-03",
+   "voz": "gemini:Orus"
+  },
+  {
+   "slug": "davi-poupa-saul-na-caverna",
+   "status": "pronto"
+  },
+  {
+   "slug": "salomao-e-as-duas-maes",
+   "status": "pronto"
+  },
+  {
+   "slug": "ester-diante-do-rei",
+   "status": "pronto"
+  },
+  {
+   "slug": "jo-perde-tudo-e-nao-perde-a-fe",
+   "status": "pronto"
+  },
+  {
+   "slug": "naama-e-o-rio-jordao",
+   "status": "pronto"
+  },
+  {
+   "slug": "o-nascimento-de-jesus",
+   "status": "pronto"
+  },
+  {
+   "slug": "os-magos-e-a-estrela",
+   "status": "pronto"
+  },
+  {
+   "slug": "jesus-aos-12-anos-no-templo",
+   "status": "pronto"
+  },
+  {
+   "slug": "a-agua-que-virou-vinho",
+   "status": "pronto"
+  },
+  {
+   "slug": "jesus-acalma-a-tempestade",
+   "status": "pronto"
+  },
+  {
+   "slug": "a-ressurreicao-de-lazaro",
+   "status": "pronto"
+  },
+  {
+   "slug": "zaqueu-sobe-na-arvore",
+   "status": "pronto"
+  }
  ],
  "ideias": []
 }
