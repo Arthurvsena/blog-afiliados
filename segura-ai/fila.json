@@ -217,11 +217,29 @@
   },
   {
    "slug": "fumaca-incendio-agachar",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-03",
+   "release": "segura-2026-12-03",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "numero",
+    "duracao": "curto",
+    "legenda": "curta",
+    "hashtags": "poucas"
+   }
   },
   {
    "slug": "tomada-quente-plug-derretido",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-03",
+   "release": "segura-2026-12-03",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "erro_chocante",
+    "duracao": "medio",
+    "legenda": "pergunta",
+    "hashtags": "nicho"
+   }
   },
   {
    "slug": "botijao-perto-tomada",

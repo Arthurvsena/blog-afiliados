@@ -51,7 +51,7 @@
     },
     "seg_animador": {
       "status": "ok",
-      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: gas-cheiro-interruptor incendio-eletrico-agua "
+      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: fumaca-incendio-agachar tomada-quente-plug-derretido "
     },
     "seg_narrador": {
       "status": "ok",
@@ -76,16 +76,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-24",
-      "agente": "roteirista",
-      "texto": "Roteiros do Short das 17 armadilhas e do tutorial de webcam no OBS."
-    },
-    {
-      "data": "2026-11-24",
-      "agente": "analista",
-      "texto": "Leitura de 23/11: 16 visitas (+154% sobre a média), TWS em alta; ações para vendas, viral e pesquisador."
-    },
     {
       "data": "2026-11-25",
       "agente": "pesquisador",
@@ -375,6 +365,16 @@
       "data": "2026-12-02",
       "agente": "analista",
       "texto": "01/12: 10 visitas humanas, 0 do Google; robô da China (399) tirado; iPhone 11 na posição 1,7 sem clique"
+    },
+    {
+      "data": "2026-12-03",
+      "agente": "seg_animador",
+      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: fumaca-incendio-agachar tomada-quente-plug-derretido "
+    },
+    {
+      "data": "2026-12-03",
+      "agente": "seg_narrador",
+      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
     }
   ]
 }
