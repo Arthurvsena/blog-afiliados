@@ -1,6 +1,116 @@
 {
-  "atualizado": "2026-12-02",
+  "atualizado": "2026-12-03",
   "tendencias": [
+    {
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "em_video",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "data": "2026-12-03",
+      "origem": "gringo",
+      "tipo": "longo",
+      "quadro": "lafora",
+      "formato": "comparativo",
+      "nota": 3,
+      "assunto": "Fujifilm X-T6: a nova câmera de 40 MP do X Summit de Paris (02/12) chega ao Brasil? por quanto?",
+      "por_que_em_alta": "The Verge (02/12, via agregador) e Engadget cobrem o anúncio do X-T6, sucessor do X-T5 depois de 4 anos, com sensor novo de 40,2 MP. PetaPixel e Phototrend confirmaram o X Summit em Paris em 02/12. Sem termo medido no vidIQ e sem item de câmera no Google Trends BR de hoje: nota menor. Único lançamento global novo e oficial que achei nas últimas 24 h.",
+      "evidencias": [
+        "https://petapixel.com/2026/11/18/fujifilm-will-host-an-x-summit-in-paris-on-december-2/",
+        "https://phototrend.fr/2026/11/fujifilm-x-summit-paris-2026/",
+        "https://canaltech.com.br/produtos/fujifilm-x-t6-pode-surpreender-com-sensor-totalmente-novo-de-40-mp/"
+      ],
+      "angulo": "Resultado primeiro: o que muda do X-T5 para o X-T6 (sensor, foco, preço de lançamento) e se vale esperar ou comprar um X-T5/X-T30 III. Preço lá fora convertido com data, Brasil como estimativa (a X-T30 III saiu aqui por R$ 8.990 na loja oficial, segundo o Hardware.com.br). Alternativas do catálogo só se houver câmera ou acessório com ativo=sim.",
+      "fontes": [
+        {
+          "nome": "Fujifilm X (comunicado oficial, a conferir)",
+          "url": "https://www.fujifilm-x.com/global/"
+        },
+        {
+          "nome": "PetaPixel",
+          "url": "https://petapixel.com/2026/11/18/fujifilm-will-host-an-x-summit-in-paris-on-december-2/"
+        },
+        {
+          "nome": "Canaltech",
+          "url": "https://canaltech.com.br/produtos/fujifilm-x-t6-pode-surpreender-com-sensor-totalmente-novo-de-40-mp/"
+        }
+      ],
+      "criterios_gringo": "1 sim (Verge, Engadget, PetaPixel); 2 parcial (preço BR desconhecido); 3 a verificar no YouTube BR; 4 a verificar (guia de câmeras?). 2 a 3 de 4.",
+      "verificar_antes": "NÃO li o comunicado oficial: tudo que sei do anúncio vem de resumo de busca e de um agregador. Abrir fujifilm-x.com e confirmar sensor (40,2 MP), preço US/EUR (vazamentos citavam 2.099, não confirmado), data de venda e se o Brasil é citado. Sem preço oficial, não gravar. Se não houver câmera no catálogo, fechar com 'veredito' sem produto. | 03/12 Produtor: fujifilm-x.com/global/products/cameras/x-t6 confirma 40,2 MP (pixels de fase), IBIS 8,0 stops, 8K/30p 4:2:2 10 bits, 21 simulações (nova FORTE CHROME), 2 slots SD, bateria NP-W255 (770 fotos Economy), 578 g. Página NÃO traz preço nem data de venda; Brasil não citado. Preço só se achar fonte oficial/imprensa (vazamentos 2.099 não valem)."
+    },
+    {
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "em_video",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "data": "2026-12-03",
+      "origem": "gringo",
+      "tipo": "short",
+      "quadro": "60s",
+      "formato": "explicador",
+      "nota": 3,
+      "assunto": "Spotify Wrapped (Retrospectiva) 2026: ainda sem data oficial; só gravar se sair hoje",
+      "por_que_em_alta": "Pelo histórico (2025 saiu em 03/12, segundo a Exame) a estreia cai entre 29/11 e 04/12. Nenhuma fonte desta busca confirma o lançamento de 2026 até agora; O Povo (27/11) e Fast Company Brasil só trazem dicas de preparação. Google Trends BR de hoje não tem 'spotify'. Reserva condicionada.",
+      "evidencias": [
+        "https://www.opovo.com.br/vidaearte/2026/11/27/spotify-wrapped-2026-saiba-como-personalizar-o-seu.html",
+        "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
+      ],
+      "angulo": "Só com anúncio no Newsroom do Spotify. Gancho: 'O Spotify liberou o seu ano em números, e dá para escolher o que mostrar'. Onde achar, o que a Retrospectiva conta e a janela de dados, e privacidade ao compartilhar. Sem exibir música de ninguém.",
+      "fontes": [
+        {
+          "nome": "Spotify Newsroom (a conferir)",
+          "url": "https://newsroom.spotify.com/tag/wrapped"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/vidaearte/2026/11/27/spotify-wrapped-2026-saiba-como-personalizar-o-seu.html"
+        }
+      ],
+      "verificar_antes": "Abrir o Newsroom: sem anúncio, descartar. Janela de dados de 2026 e data de estreia não confirmadas. Sem termo no vidIQ. | 03/12 Produtor: CONFIRMADO no Newsroom, 'Wrapped has arrived' em 02/12/2026 (newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/). Novidades: Sound Status (6 perfis, 18+), Listening Place (25 cenários), Audio Twin (outro país, 18+), Intro Track, Listening Receipts, Wrapped Party. Janela de dados não informada; Brasil não listado explicitamente (diz 'quase todos os mercados')."
+    },
+    {
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "nova",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "data": "2026-12-03",
+      "origem": "brasil",
+      "tipo": "short",
+      "quadro": "60s",
+      "formato": "curiosidade",
+      "nota": 3.5,
+      "assunto": "60s de aniversário: o primeiro SMS da história completa 34 anos hoje (03/12/1992), 'Merry Christmas', digitado num computador",
+      "por_que_em_alta": "Data exata é hoje. Vodafone, History.com e NPR contam o episódio. Não é notícia nova: serve de 60s se nenhuma notícia confirmada de hoje passar na checagem (lição de 30/11: só fato confirmado com efeito no dia a dia). Já existe como pauta Histórias Tech de 28/11.",
+      "evidencias": [
+        "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent",
+        "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message",
+        "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
+      ],
+      "angulo": "Gancho: 'Há 34 anos, alguém digitou Merry Christmas num computador e mandou para um celular, porque o celular não tinha teclado'. Fato confirmado, comentário seco, loop. Dizer 'segundo a Vodafone' e citar a divergência do 'test'.",
+      "fontes": [
+        {
+          "nome": "Vodafone",
+          "url": "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message"
+        },
+        {
+          "nome": "History.com",
+          "url": "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
+        },
+        {
+          "nome": "NPR",
+          "url": "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
+        }
+      ],
+      "verificar_antes": "Abrir as 3 fontes inteiras (só resumo de busca). Se for gravado como 60s, tirar a pauta Histórias de 28/11 da fila para não repetir."
+    },
     {
       "data": "2026-12-02",
       "imagens_oficiais": [],
@@ -43,7 +153,7 @@
       "data": "2026-12-02",
       "imagens_oficiais": [],
       "post_relacionado": "",
-      "status": "nova",
+      "status": "substituida",
       "produto": {
         "id": "",
         "como_encaixa": "Editorial puro."
@@ -70,7 +180,7 @@
           "url": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
         }
       ],
-      "verificar_antes": "Fontes são previsão, uma delas escrita com ajuda de IA. Abrir o newsroom: se não houver anúncio, descartar. Janela de dados de 2026 não confirmada. Reserva.",
+      "verificar_antes": "Fontes são previsão, uma delas escrita com ajuda de IA. Abrir o newsroom: se não houver anúncio, descartar. Janela de dados de 2026 não confirmada. Reserva. | 03/12 Tendências: nova entrada de hoje.",
       "criterios_gringo": "1 parcial; 2 sim; 3 a verificar; 4 não. Reserva."
     },
     {
@@ -258,7 +368,7 @@
           "url": "https://www.gov.br/anatel/pt-br"
         }
       ],
-      "verificar_antes": "Só resumo de busca. Confirmar na Anatel/Amazon se o serviço ao consumidor já começou, preços e número de satélites (140 a 240, divergente). Sem preço confirmado não gravar.",
+      "verificar_antes": "Só resumo de busca. Confirmar na Anatel/Amazon se o serviço ao consumidor já começou, preços e número de satélites (140 a 240, divergente). Sem preço confirmado não gravar. | 03/12 Tendências: o Canaltech comparativo (Starlink R$ 236/mês, equipamento R$ 2.400, Leo com ~100 satélites) é de 03/12/2025, números de 1 ano atrás: não usar sem checar de novo. Início comercial do Leo ao consumidor continua sem confirmação.",
       "criterios_gringo": "1 parcial; 2 sim; 3 parcial; 4 não. 2 a 3 de 4: reserva."
     },
     {
@@ -1284,125 +1394,6 @@
         {
           "nome": "Rockstar Support (a conferir)",
           "url": "https://support.rockstargames.com/"
-        }
-      ],
-      "nota": 4
-    },
-    {
-      "data": "2026-11-20",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "em_video",
-      "origem": "gringo",
-      "assunto": "Xiaomi 18 Pro chega à Europa por €1.399, mas com bateria menor que a da China; e no Brasil?",
-      "por_que_em_alta": "Global em Paris em 17/11: Techloy, Gizchina, 91mobiles, TechNode e Gagadget concordam em €1.399 (18 Pro) e €1.599 (Pro Max 512 GB); vazamentos indicam bateria de 7.000 para 6.000 mAh na versão global (não confirmado). Showmetech (BR) cobre o lançamento; o link sugere Brasil em jan/2027, não confirmado. Já fizemos o Lá Fora da versão chinesa em 12/11: este é o ângulo 'global é diferente'.",
-      "evidencias": [
-        "https://www.techloy.com/xiaomi-18-pro-max-global-launch-price-specs/",
-        "https://technode.com/2026/11/18/xiaomi-takes-its-rear-screen-flagship-phones-overseas-starting-at-e1399/",
-        "https://gagadget.com/en/733586-xiaomi-18-pro-heads-to-europe-on-nov-17-with-smaller-batteries/",
-        "https://www.showmetech.com.br/xiaomi-18-pro-pro-max-lancamento-global-brasil-janeiro-2027/"
-      ],
-      "angulo": "Lá Fora, Aqui: o Xiaomi que bombou na China vira outro celular quando sai de lá (bateria menor, preço de €1.399). Por que importa, tabela China x Europa, o que se sabe do Brasil (sem data oficial: dizer), alternativas do catálogo e veredito. Preço em reais só como estimativa com cotação e data.",
-      "formato": "comparativo",
-      "tipo": "longo",
-      "quadro": "lafora",
-      "palavra_chave": "xiaomi 18 pro preço brasil",
-      "criterios_gringo": "1 sim (5+ fontes em 3 dias); 2 sim (Xiaomi é top 3 no Brasil, importação e lançamento futuro); 3 parcial (Showmetech e Canaltech em texto; checar vídeo em PT no YouTube BR); 4 sim (post/guia de Xiaomi). 3 a 4 de 4.",
-      "verificar_antes": "Sem termo no vidIQ: nota menor e dizer. Confirmar bateria global na página oficial da Xiaomi (Europa); data do Brasil só se Xiaomi Brasil confirmar. Abrir o Showmetech para ler (só o título visto). Não repetir o roteiro de 12/11. Candidato à quinta 26/11.",
-      "fontes": [
-        {
-          "nome": "Techloy",
-          "url": "https://www.techloy.com/xiaomi-18-pro-max-global-launch-price-specs/"
-        },
-        {
-          "nome": "TechNode",
-          "url": "https://technode.com/2026/11/18/xiaomi-takes-its-rear-screen-flagship-phones-overseas-starting-at-e1399/"
-        },
-        {
-          "nome": "Gagadget",
-          "url": "https://gagadget.com/en/733586-xiaomi-18-pro-heads-to-europe-on-nov-17-with-smaller-batteries/"
-        },
-        {
-          "nome": "Xiaomi (a conferir)",
-          "url": "https://www.mi.com/global/"
-        }
-      ],
-      "nota": 4
-    },
-    {
-      "data": "2026-11-20",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "em_video",
-      "origem": "brasil",
-      "assunto": "Como usar o celular como webcam no OBS (Android e iPhone, sem pagar)",
-      "por_que_em_alta": "vidIQ (18/11): 'como usar o celular como webcam no obs' 15 mil buscas/mês, concorrência 29, nota 66; 'como usar o celular como webcam' 46,6 mil, concorrência 50, nota 62; 'como colocar a camera do celular no obs' 11,7 mil, concorrência 21, nota 68. Evergreen, dá para mostrar com gravação de tela do OBS e das páginas oficiais.",
-      "evidencias": [
-        "data/vidiq.json: como usar o celular como webcam no obs (vidIQ: 15 mil buscas/mês, concorrência 29, nota 66)"
-      ],
-      "angulo": "Resultado primeiro: em 5 minutos o celular vira uma webcam melhor que a do notebook. Passos com a página oficial do OBS, Câmera de Continuidade da Apple e a opção de webcam do Android (USB); o que precisa, para quem não serve e os 3 erros comuns (câmera não aparece, imagem espelhada, atraso).",
-      "formato": "tutorial",
-      "tipo": "tutorial",
-      "quadro": "tutorial",
-      "palavra_chave": "como usar o celular como webcam no obs",
-      "verificar_antes": "Conferir cada passo nas páginas oficiais (OBS Project, Apple Continuity Camera, Android/Google). Versões: Android 14+ e iOS 16+ a confirmar. Não indicar app pirata. Candidato à terça 25/11.",
-      "fontes": [
-        {
-          "nome": "OBS Project (a conferir)",
-          "url": "https://obsproject.com/kb"
-        },
-        {
-          "nome": "Apple Suporte (a conferir)",
-          "url": "https://support.apple.com/pt-br"
-        },
-        {
-          "nome": "Ajuda do Android (a conferir)",
-          "url": "https://support.google.com/android"
-        }
-      ],
-      "nota": 4
-    },
-    {
-      "data": "2026-11-20",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "nova",
-      "origem": "brasil",
-      "assunto": "Como desbloquear o celular quando esquece a senha (só pelos caminhos oficiais do fabricante)",
-      "por_que_em_alta": "vidIQ (18/11): 'como desbloquear o celular quando esquece a senha' 15,5 mil buscas/mês, concorrência 26, nota 67 (a melhor relação do arquivo para dúvida de celular).",
-      "evidencias": [
-        "data/vidiq.json: como desbloquear o celular quando esquece a senha (vidIQ: 15,5 mil buscas/mês, concorrência 26, nota 67)"
-      ],
-      "angulo": "Resultado primeiro: como voltar ao celular sem perder tudo (e quando perder é inevitável). Caminhos oficiais: Encontre meu dispositivo (Google), Find My Mobile (Samsung), iCloud/Buscar (Apple); o aviso de que tudo apaga sem backup; e o alerta contra sites e 'técnicos' que prometem desbloqueio.",
-      "formato": "tutorial",
-      "tipo": "tutorial",
-      "quadro": "tutorial",
-      "palavra_chave": "como desbloquear o celular quando esquece a senha",
-      "verificar_antes": "Só páginas oficiais; mostrar que exige a conta do dono do aparelho (não ensinar a burlar bloqueio de celular alheio/roubado). Conferir menus em PT-BR. Segunda opção para terça 02/12.",
-      "fontes": [
-        {
-          "nome": "Google Encontre meu dispositivo (a conferir)",
-          "url": "https://support.google.com/android"
-        },
-        {
-          "nome": "Samsung Suporte (a conferir)",
-          "url": "https://www.samsung.com/br/support/"
-        },
-        {
-          "nome": "Apple Suporte (a conferir)",
-          "url": "https://support.apple.com/pt-br"
         }
       ],
       "nota": 4

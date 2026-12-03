@@ -1,0 +1,314 @@
+{
+ "tipo": "longo",
+ "quadro": "lafora",
+ "slug": "2026-12-03-fujifilm-x-t6-vale-esperar-x-t5-x-t30-iii",
+ "post": "",
+ "palavra_chave": "fujifilm x-t6",
+ "titulo": "Fujifilm X-T6: 8K e foco novo, mas vale esperar?",
+ "titulos_opcoes": [
+  "Fujifilm X-T6: 8K e foco novo, mas vale esperar?",
+  "Fujifilm X-T6 ou X-T5: o que mudou e qual comprar",
+  "Fujifilm X-T6 chegou: preço no Brasil e se vale a espera"
+ ],
+ "resumo": "A Fujifilm X-T6 chegou com sensor de 40,2 MP com foco novo, estabilização de até 8 stops e vídeo em 8K. A X-T5 já grava 6.2K, e a página oficial do X-T6 não traz preço, data nem Brasil. Veja o que mudou e se vale esperar ou comprar a X-T5 ou a X-T30 III.",
+ "hashtags": [
+  "Fujifilm",
+  "XT6",
+  "câmeras",
+  "lançamento"
+ ],
+ "selo": "Lá Fora, Aqui",
+ "capa_texto": "SEM PREÇO AINDA",
+ "capa_texto_b": "8K E FOCO NOVO",
+ "capa_cena": 0,
+ "fontes": [
+  {
+   "nome": "Fujifilm X: página do X-T6 (02/12/2026)",
+   "url": "https://www.fujifilm-x.com/global/products/cameras/x-t6/"
+  },
+  {
+   "nome": "Fujifilm X: página da X-T5",
+   "url": "https://www.fujifilm-x.com/global/products/cameras/x-t5/"
+  },
+  {
+   "nome": "Fujifilm X: página da X-T30 III",
+   "url": "https://www.fujifilm-x.com/global/products/cameras/x-t30-iii/"
+  },
+  {
+   "nome": "Hardware.com.br: X-T30 III no Brasil (06/04/2026)",
+   "url": "https://www.hardware.com.br/noticias/fujifilm-x-t30-iii-lancamento-brasil-preco-especificacoes/amp/"
+  },
+  {
+   "nome": "Imaging Resource: X Summit em Paris, 2 de dezembro",
+   "url": "https://www.imaging-resource.com/news/fujifilm-confirms-december-x-summit-as-x-t6-announcement-speculation-grows/"
+  }
+ ],
+ "produtos": [],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "capitulo": "Chegou o X-T6",
+   "fala": "A Fujifilm lançou o X-T6. Vale esperar por ele?",
+   "tela": "X-T6 chegou: vale esperar?",
+   "imagens": [
+    "url:https://fujifilm-x.b-cdn.net/wp-content/uploads/2026/12/x-t6-slider_01.jpg|Divulgação/Fujifilm",
+    "video:https://fujifilm-x.b-cdn.net/wp-content/uploads/2026/12/Good-face-tracking-2.mp4|Vídeo: Fujifilm|0"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "caixa",
+   "fala": "A pergunta de quem já pensava em comprar uma Fujifilm é essa: espero a nova, ou pego a anterior, ou uma mais barata? Eu juntei o que a própria Fujifilm diz sobre as três."
+  },
+  {
+   "tipo": "data",
+   "destaque": "2 DEZ 2026",
+   "rotulo": "anúncio do X-T6",
+   "fonte": "Fujifilm X, 02/12/2026; Imaging Resource",
+   "fala": "A Fujifilm apresentou o X-T6 em dois de dezembro, no evento X Summit, em Paris. É o modelo que vem depois da X-T5 na linha."
+  },
+  {
+   "tipo": "info",
+   "icone": "check",
+   "fala": "Os links e o post do blog estão na descrição. Agora vamos ao que mudou, sem enfeite."
+  },
+  {
+   "tipo": "numero",
+   "capitulo": "Por que a X-T6 chamou atenção",
+   "destaque": "40,2 MP",
+   "rotulo": "sensor do X-T6, com pixels de fase brancos",
+   "fonte": "Fujifilm X, página do X-T6, 02/12",
+   "fala": "O sensor do X-T6 tem {40,2 megapixels|quarenta vírgula dois megapixels}. A Fujifilm diz que ele tem pixels brancos dedicados ao foco, que dobram, mais ou menos, a sensibilidade do foco em relação à quinta geração."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Fujifilm X, página do X-T6, 02/12",
+   "fala": "Ou seja: a resolução em megapixels é a mesma da X-T5. O que muda é o foco e o processador, que a marca diz ser cerca de uma vez e vinte centésimos mais rápido, uns vinte por cento, no processamento principal.",
+   "imagens": [
+    "url:https://fujifilm-x.b-cdn.net/wp-content/uploads/2026/12/x-t6-40mp-image-quality.jpg|Divulgação/Fujifilm",
+    "url:https://fujifilm-x.b-cdn.net/wp-content/uploads/2026/12/260617_fujifilm1279.png|Divulgação/Fujifilm"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "fonte": "Fujifilm X, página do X-T6, 02/12",
+   "destaque": "8K/30p",
+   "rotulo": "vídeo do X-T6, 4:2:2 10 bits",
+   "fala": "Está na página oficial: o X-T6 grava vídeo em oito K, trinta quadros, com cor quatro dois dois e dez bits.",
+   "imagens": [
+    "tela:https://www.fujifilm-x.com/global/products/cameras/x-t6/"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "camera",
+   "capitulo": "X-T5 contra X-T6",
+   "fala": "Vou comparar com a X-T5 usando só as páginas oficiais das duas. Primeiro, o vídeo."
+  },
+  {
+   "tipo": "comparativo",
+   "fonte": "Fujifilm X, página do X-T5 e Fujifilm X, página do X-T6",
+   "itens": [
+    {
+     "valor": "6.2K/30p",
+     "rotulo": "X-T5"
+    },
+    {
+     "valor": "8K/30p",
+     "rotulo": "X-T6"
+    }
+   ],
+   "fala": "A X-T5 grava em seis ponto dois K, trinta quadros. A X-T6 sobe para oito K, trinta quadros. Os dois com dez bits."
+  },
+  {
+   "tipo": "barras",
+   "fonte": "Fujifilm X, página do X-T5 e Fujifilm X, página do X-T6",
+   "titulo_lista": "ESTABILIZAÇÃO NO CORPO (STOPS)",
+   "itens": [
+    {
+     "rotulo": "X-T5",
+     "valor": 7.0,
+     "unidade": "stops"
+    },
+    {
+     "rotulo": "X-T6",
+     "valor": 8.0,
+     "unidade": "stops"
+    }
+   ],
+   "fala": "A estabilização de cinco eixos passa de sete stops na X-T5 para até oito stops na X-T6. A Fujifilm mede no centro da imagem, em condição de teste."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Fujifilm X, página do X-T6",
+   "fala": "Na prática, a diferença só aparece em foto com velocidade baixa ou vídeo na mão. Eu não testei nenhuma das duas, então fico com os números da fabricante.",
+   "imagens": [
+    "url:https://fujifilm-x.b-cdn.net/wp-content/uploads/2026/12/x-t6-ibis.jpeg|Divulgação/Fujifilm",
+    "tela:https://www.fujifilm-x.com/global/products/cameras/x-t6/"
+   ]
+  },
+  {
+   "tipo": "barras",
+   "fonte": "Fujifilm X, página do X-T5 e Fujifilm X, página do X-T6",
+   "titulo_lista": "BATERIA, FOTOS NO MODO ECONOMY",
+   "itens": [
+    {
+     "rotulo": "X-T5",
+     "valor": 740,
+     "unidade": "fotos"
+    },
+    {
+     "rotulo": "X-T6",
+     "valor": 770,
+     "unidade": "fotos"
+    }
+   ],
+   "fala": "Na bateria, a X-T5 faz cerca de setecentas e quarenta fotos no modo econômico, e a X-T6, até setecentas e setenta. Um ganho pequeno."
+  },
+  {
+   "tipo": "comparativo",
+   "fonte": "Fujifilm X, página do X-T5 e Fujifilm X, página do X-T6",
+   "itens": [
+    {
+     "valor": "557 g",
+     "rotulo": "X-T5, só o corpo"
+    },
+    {
+     "valor": "578 g",
+     "rotulo": "X-T6, com cartão e bateria"
+    }
+   ],
+   "fala": "No peso, uma ressalva: a Fujifilm informa quinhentos e cinquenta e sete gramas para a X-T5, só o corpo, e quinhentos e setenta e oito para a X-T6, com cartão e bateria. Não dá para comparar direto, e a marca diz que o tamanho segue o mesmo."
+  },
+  {
+   "tipo": "lista",
+   "fonte": "Fujifilm X, página do X-T5 e Fujifilm X, página do X-T6",
+   "titulo_lista": "O QUE MUDA DA X-T5 PARA A X-T6",
+   "itens": [
+    "Foco com pixels de fase",
+    "Vídeo de 6.2K para 8K",
+    "Estabilização: 7 para 8 stops",
+    "Filmes: 19 para 21 simulações"
+   ],
+   "fala": "Juntando: foco novo, vídeo em oito K, um stop a mais de estabilização e vinte e uma simulações de filme, contra dezenove da X-T5."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Fujifilm X, página do X-T6",
+   "fala": "Entre as simulações, aparece a Forte Chrome, que a Fujifilm apresenta como novidade. Se o look da foto é o motivo da sua escolha, essa conversa ajuda.",
+   "imagens": [
+    "url:https://fujifilm-x.b-cdn.net/wp-content/uploads/2026/12/f1_FORTE_CHROME-1.png|Divulgação/Fujifilm",
+    "url:https://fujifilm-x.b-cdn.net/wp-content/uploads/2026/12/x-t6-evf-1024x683.jpeg|Divulgação/Fujifilm"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "destaque": "3.000 nits",
+   "rotulo": "brilho máximo do visor do X-T6",
+   "fonte": "Fujifilm X, página do X-T6",
+   "fala": "O visor do X-T6 chega a três mil nits de brilho, e a tela inclinável, a dois mil. A página da X-T5 não informa o brilho, então não vou comparar esse ponto."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Fujifilm X, página do X-T6",
+   "fala": "O que continua: dois slots de cartão SD, tela inclinável em três direções e bateria compatível com a NP-W235.",
+   "imagens": [
+    "url:https://fujifilm-x.b-cdn.net/wp-content/uploads/2026/12/x-t6-tilting-lcd.jpeg|Divulgação/Fujifilm",
+    "url:https://fujifilm-x.b-cdn.net/wp-content/uploads/2026/12/x-t6-battery.jpeg|Divulgação/Fujifilm",
+    "tela:https://www.fujifilm-x.com/global/products/cameras/x-t5/"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "dinheiro",
+   "capitulo": "E no Brasil?",
+   "fala": "Agora a parte que importa para o bolso. E no Brasil?"
+  },
+  {
+   "tipo": "info",
+   "icone": "alerta",
+   "fala": "A página oficial do X-T6 não traz preço, não traz data de venda e não cita o Brasil. Então não existe preço oficial divulgado, e eu não vou usar valores de vazamento."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Fujifilm X, página do X-T6",
+   "fala": "Quem disser quanto a X-T6 vai custar aqui está chutando. O que dá pra fazer é acompanhar o site da Fujifilm Brasil e o do blog.",
+   "imagens": [
+    "tela:https://www.fujifilm-x.com/global/products/cameras/x-t6/",
+    "url:https://fujifilm-x.b-cdn.net/wp-content/uploads/2026/12/X-T6_front_XF16-55_silver.png|Divulgação/Fujifilm"
+   ]
+  },
+  {
+   "tipo": "data",
+   "destaque": "SEM DATA",
+   "rotulo": "venda e preço do X-T6: sem anúncio oficial",
+   "fonte": "Fujifilm X, página do X-T6, 02/12",
+   "fala": "Para o mercado brasileiro, isso quer dizer espera sem prazo. Se você precisa de câmera agora, essa espera pesa."
+  },
+  {
+   "tipo": "info",
+   "icone": "calendario",
+   "capitulo": "Se não esperar: X-T5 e X-T30 III",
+   "fala": "Se não dá pra esperar, o que dá pra olhar? Vou citar duas, da própria Fujifilm."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Fujifilm X, página do X-T5",
+   "fala": "A primeira é a X-T5, a antecessora: quarenta megapixels, estabilização de sete stops e vídeo em seis ponto dois K, segundo a página oficial.",
+   "imagens": [
+    "tela:https://www.fujifilm-x.com/global/products/cameras/x-t5/",
+    "url:https://fujifilm-x.b-cdn.net/wp-content/uploads/2026/12/260617_fujifilm1292_V2.png|Divulgação/Fujifilm"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "camera",
+   "fala": "Ela é para quem quer o mesmo nível de foto do X-T6 e dispensa o vídeo em oito K. Ela não é para quem quer o foco novo. Eu não achei preço brasileiro dela em fonte nesta pesquisa, então confira nas lojas."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Fujifilm X, página da X-T30 III",
+   "fala": "A segunda é a X-T30 III: sensor de vinte e seis megapixels, vídeo em seis ponto dois K e trezentos e setenta e oito gramas, segundo a Fujifilm. A página não mostra estabilização no corpo.",
+   "imagens": [
+    "url:https://fujifilm-x.b-cdn.net/wp-content/uploads/2025/10/xt30iii_Hero-Image_1-4a00a532-1.jpg|Divulgação/Fujifilm",
+    "tela:https://www.fujifilm-x.com/global/products/cameras/x-t30-iii/"
+   ]
+  },
+  {
+   "tipo": "manchete",
+   "fonte": "Hardware.com.br, 06/04/2026",
+   "fala": "O Hardware.com.br contou em seis de abril que ela chegou à loja oficial da Fujifilm no Brasil por oito mil, novecentos e noventa reais, preço sugerido.",
+   "manchete": {
+    "url": "https://www.hardware.com.br/noticias/fujifilm-x-t30-iii-lancamento-brasil-preco-especificacoes/amp/",
+    "trecho": "já está disponível na loja oficial da marca no Brasil com o preço sugerido de R$ 8.990,00"
+   }
+  },
+  {
+   "tipo": "info",
+   "icone": "alerta",
+   "fala": "Esse valor é referência de abril. Preço de câmera muda, então confira na loja antes de decidir. Ela serve para quem quer uma câmera leve, com visual retrô. Não serve para quem precisa de estabilização no corpo."
+  },
+  {
+   "tipo": "lista",
+   "capitulo": "Veredito Nexus",
+   "titulo_lista": "VEREDITO NEXUS",
+   "itens": [
+    "Precisa agora? X-T5 ou X-T30 III",
+    "Foco e 8K? Espere o X-T6",
+    "Sem preço oficial no Brasil",
+    "Confira o valor na loja"
+   ],
+   "fala": "Meu veredito, baseado nas fontes: se você precisa de câmera agora, olhe a X-T5 ou a X-T30 III. Se o foco novo e o vídeo em oito K importam, espere o X-T6, mas saiba que ainda não há preço nem data."
+  },
+  {
+   "tipo": "info",
+   "icone": "check",
+   "fala": "Se o seu uso é foto de rua e viagem, a X-T5 já faz muito. O X-T6 vale a espera só se você filma bastante ou sofre com foco."
+  },
+  {
+   "tipo": "cta",
+   "tela": "X-T6 ou X-T5: qual você escolhe?",
+   "fala": "E você, esperaria pela X-T6 ou compraria a X-T5 agora? Responde nos comentários. Se inscreve no canal pra não perder o próximo Lá Fora, Aqui, e os links e o post completo estão na descrição."
+  }
+ ]
+}

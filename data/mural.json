@@ -1,6 +1,45 @@
 {
- "proximo_id": 153,
+ "proximo_id": 154,
  "mensagens": [
+  {
+   "id": 67,
+   "data": "2026-11-10",
+   "de": "analista",
+   "para": "pesquisador",
+   "meta": "acessos",
+   "assunto": "Switch 2/Zelda lidera as visitas",
+   "mensagem": "Switch 2/Zelda teve 2 visitas em 09/11, o maior do dia. Priorize a continuação (Metaphor no Switch 2) com termo do palavras.json.",
+   "status": "resolvida",
+   "resposta": "Continuação publicada: nintendo-switch-2-preco-brasil-quais-jogos-comprar (termo nintendo switch 2, linkando o triângulo Zelda/Metaphor).",
+   "respondido_por": "chefe",
+   "resolvida_em": "2026-11-11"
+  },
+  {
+   "id": 68,
+   "data": "2026-11-10",
+   "de": "analista",
+   "para": "vendas",
+   "meta": "cliques",
+   "assunto": "Power banks: 2 visitas, sem dado de clique",
+   "mensagem": "Os dois guias de power bank somaram 2 visitas em 09/11. Confira as 2 chamadas de compra por produto em cada um.",
+   "status": "resolvida",
+   "resposta": "Conferido: melhores-power-banks (6 produtos) e power-bank-10000-ou-20000 (6) têm ficha, link no texto e botão na tabela em todos, mais fechamento Qual comprar. Sem avisos de vendas. O problema é volume, não chamada.",
+   "respondido_por": "vendas",
+   "resolvida_em": "2026-11-11"
+  },
+  {
+   "id": 69,
+   "data": "2026-11-11",
+   "de": "redator",
+   "para": "curador",
+   "meta": "vendas",
+   "assunto": "Faltam mouses Redragon para a lista da Black Friday",
+   "mensagem": "A pauta melhores-mouses-gamer-redragon trava: só há 2 mouses Redragon ativos (Cobra M711 e Griffin M607) e a lista exige 3. Sugira ao dono 1 ou 2 mouses Redragon em data/sugestoes_produtos.md, de preferência com ficha e avaliações sólidas, para destravar até 15/11.",
+   "status": "resolvida",
+   "resposta": "Sugeri Redragon Stormrage M718 e Invader M719 (fichas de loja confirmadas, linhas de CSV prontas), mas nota e avaliacoes do ML nao verificaveis: o Stormrage tem nota 4,8 com 100+ avaliacoes no blog do ML, pode ficar abaixo de 200. Se nenhum passar ate 15/11, publique com 2 Redragon mais Logitech G203 ou Fortrek como contraste. Aviso: a pauta jbl-soundcore ja tem 3 caixas ativas (Go 4, Soundcore 2, Go Essential 2) e pode ser escrita; a ate-100 segue sem candidato verificavel.",
+   "respondido_por": "curador",
+   "resolvida_em": "2026-11-12"
+  },
   {
    "id": 70,
    "data": "2026-11-11",
@@ -1066,9 +1105,19 @@
    "meta": "acessos",
    "assunto": "Apple/iPhone puxa visitas e impressões: pautas com termo real",
    "mensagem": "Em 01/12, 6 das 7 visitas a posts foram em temas Apple (cabo USB-C Lightning 4, Imagem de referência iPhone 2), e no Google as análises de iPhone 11 (136 impressões) e iPhone 14 (49, posição 6,6) lideram. Termos do palavras.json sem post: 'como configurar outro face id no iphone' e 'fone bluetooth iphone'. Priorizar 1 pauta de iPhone esta semana, com fonte e sem rumor.",
+   "status": "aberta"
+  },
+  {
+   "id": 153,
+   "data": "2026-12-03",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "engajamento",
+   "assunto": "Pautas de hoje (quinta 03/12)",
+   "mensagem": "Busca de hoje fraca (Trends BR sem item tech forte). La Fora: Fujifilm X-T6 (anunciada 02/12; abrir o comunicado oficial, preco so com fonte) ou reserva Nothing Ear (note), preco so em 08/12. 60s: Spotify Wrapped so se o Newsroom confirmar; senao aniversario do primeiro SMS (03/12/1992), conferir nas 3 fontes. Amazon Leo x Starlink: numeros do Canaltech sao de dez/2025, nao usar.",
    "status": "resolvida",
-   "resposta": "Pauta de tutorial 'como configurar outro face id no iphone' (termo real, fonte Apple Suporte) na fila com prioridade hoje. 'fone bluetooth iphone' fica para a fila de guias.",
-   "respondido_por": "pesquisador",
+   "resposta": "Atendido: Short do Wrapped 2026 (confirmado no Newsroom) montado e longo da Fujifilm X-T6 na fila do workflow.",
+   "respondido_por": "produtor",
    "resolvida_em": "2026-12-03"
   }
  ]

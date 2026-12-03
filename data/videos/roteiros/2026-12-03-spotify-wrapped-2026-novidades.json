@@ -1,0 +1,101 @@
+{
+  "tipo": "short",
+  "quadro": "60s",
+  "slug": "2026-12-03-spotify-wrapped-2026-novidades",
+  "post": "",
+  "titulo": "Spotify Wrapped 2026: te pareia com um desconhecido #shorts",
+  "resumo": "O Spotify Wrapped 2026 traz o Sound Status, que te encaixa em 1 de 6 perfis de ouvinte, e o Audio Twin, que pareia você com alguém de outro país. Está disponível em quase todos os mercados, com o app atualizado; o Brasil não é citado na página oficial.",
+  "hashtags": [
+    "SpotifyWrapped",
+    "Spotify",
+    "Wrapped2026",
+    "Tecnologia"
+  ],
+  "fontes": [
+    {
+      "nome": "Spotify Newsroom: 2026 Wrapped",
+      "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/"
+    },
+    {
+      "nome": "Spotify Newsroom: Wrapped Explained (18+, Audio Twin, 25 lugares)",
+      "url": "https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/"
+    },
+    {
+      "nome": "Fox 29: Spotify Wrapped 2026, o que sabemos (20/11/2026)",
+      "url": "https://www.fox29.com/news/spotify-wrapped-2026-what-we-know"
+    }
+  ],
+  "palavra_chave": "spotify wrapped 2026",
+  "selo": "Tecnologia",
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "O Spotify agora te encaixa em um de seis perfis. E te pareia com um desconhecido.",
+      "tela": "Spotify te pareia com um desconhecido",
+      "imagens": [
+        "url:https://storage.googleapis.com/pr-newsroom-wp/1/2026/wrapped/2p6wy7n9/2.Beat-G-1920x733.jpg|Spotify"
+      ]
+    },
+    {
+      "tipo": "fato",
+      "fala": "O Wrapped 2026 saiu em quase todos os mercados, com o app atualizado. O Brasil não é citado na página oficial.",
+      "imagens": [
+        "url:https://storage.googleapis.com/pr-newsroom-wp/1/2026/12/04-LISTENING-AGE.gif|Spotify",
+        "tela:https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/"
+      ],
+      "fonte": "Spotify Newsroom, 02/12"
+    },
+    {
+      "tipo": "manchete",
+      "fala": "A Fox 29 já falava do Wrapped em vinte de novembro, sem data oficial.",
+      "fonte": "Fox 29, 20/11",
+      "manchete": {
+        "url": "https://www.fox29.com/news/spotify-wrapped-2026-what-we-know",
+        "trecho": "Spotify Wrapped 2026"
+      }
+    },
+    {
+      "tipo": "numero",
+      "fala": "O Sound Status resume como você ouve em {1 de 6|um de seis} perfis. Só para maiores de {18 anos|dezoito anos}.",
+      "destaque": "1 de 6",
+      "rotulo": "perfis de ouvinte (18+)",
+      "fonte": "Spotify Newsroom, 02/12"
+    },
+    {
+      "tipo": "fato",
+      "fala": "Já o Audio Twin pareia você, de forma anônima, com alguém de outro país que tem gosto parecido.",
+      "imagens": [
+        "tela:https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+        "url:https://storage.googleapis.com/pr-newsroom-wp/1/2026/wrapped/2p6wy7n9/2.Beat-G-1920x733.jpg|Spotify"
+      ],
+      "fonte": "Spotify Newsroom, 02/12"
+    },
+    {
+      "tipo": "info",
+      "fala": "O Listening Place liga o que você mais ouve a um de {25|vinte e cinco} lugares filmados pela equipe do Spotify.",
+      "icone": "camera",
+      "fonte": "Spotify Newsroom, 02/12"
+    },
+    {
+      "tipo": "info",
+      "fala": "Tem também a Intro Track, a primeira música que você ouviu em {2026|dois mil e vinte e seis}, e os Listening Receipts, que mostram como você ouviu.",
+      "fonte": "Spotify Newsroom, 02/12",
+      "icone": "calendario"
+    },
+    {
+      "tipo": "fato",
+      "fala": "Um desconhecido de outro país sabe seu gosto musical. Seu vizinho ainda não sabe nem seu nome.",
+      "imagens": [
+        "url:https://storage.googleapis.com/pr-newsroom-wp/1/2026/wrapped/2p6wy7n9/2.Beat-G-1920x733.jpg|Spotify"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "fala": "Veja o que mais mudou no link da bio. Porque, sim:",
+      "tela": "Qual é o seu perfil?",
+      "imagens": [
+        "url:https://storage.googleapis.com/pr-newsroom-wp/1/2026/12/graph.png|Spotify"
+      ]
+    }
+  ]
+}
