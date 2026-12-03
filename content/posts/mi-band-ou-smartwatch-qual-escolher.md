@@ -181,3 +181,5 @@ Quer só a pulseira? Veja as [melhores smartbands custo-benefício](/posts/melho
 :::veredito
 Mi Band é a escolha certa para a maioria: bateria de semanas e o essencial por pouco. Pague por um smartwatch só se for usar chamadas ou GPS de verdade.
 :::
+
+**Veja também** a [análise da Mi Band 10: vale a pena?](/posts/xiaomi-smart-band-10-vale-a-pena/).

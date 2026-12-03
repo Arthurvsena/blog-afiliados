@@ -2,6 +2,61 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-03 · Caixa de som Bluetooth potente: 10 W RMS, IPX7 e bateria
+Link: https://nexustechai.com.br/posts/caixa-de-som-bluetooth-potente-o-que-olhar/
+- WhatsApp: Watts na caixa Bluetooth enganam: só vale RMS. E IPX7 não é para deixar na piscina. O que olhar na ficha: https://nexustechai.com.br/posts/caixa-de-som-bluetooth-potente-o-que-olhar/
+- X: Caixa Bluetooth potente: confira se o watt é RMS (PMPO é pico e engana), se tem classe IP (IPX7 = imersão temporária) e a bateria, que é teto, não promessa: https://nexustechai.com.br/posts/caixa-de-som-bluetooth-potente-o-que-olhar/
+- Instagram (legenda): Watt grande na embalagem não quer dizer caixa potente.
+  RMS é a potência contínua; PMPO é pico e engana.
+  IPX7 aguenta respingo e mergulho acidental, não piscina o dia todo.
+  A bateria do anúncio é o teto, com volume alto ela cai.
+  #caixadesom #bluetooth #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Esse número na caixa de som é mentira." [2-8 s] PMPO é pico de um instante; o que vale é o RMS. [8-14 s] IPX7 aguenta respingo e mergulho acidental, não piscina. [14-17 s] Bateria do anúncio é o teto, com volume alto cai. [17-20 s] "Guia completo no link da bio."
+
+## 2026-12-03 · Mi Band 10 vale a pena? Até 3 semanas de bateria, sem GPS
+Link: https://nexustechai.com.br/posts/xiaomi-smart-band-10-vale-a-pena/
+- WhatsApp: Mi Band 10: tela AMOLED, até 21 dias de bateria (condição ideal, diz a Xiaomi) e 5 ATM. A ficha não lista GPS. Vale a pena? https://nexustechai.com.br/posts/xiaomi-smart-band-10-vale-a-pena/
+- X: Mi Band 10: AMOLED de 1,72 pol., até 21 dias de bateria, 5 ATM e compatível com iPhone. A página da Xiaomi Brasil não lista GPS. Veja para quem serve: https://nexustechai.com.br/posts/xiaomi-smart-band-10-vale-a-pena/
+- Instagram (legenda): Mi Band 10 vale a pena?
+  Tela AMOLED de 1,72 pol. e até 21 dias de bateria, segundo a Xiaomi.
+  Resiste a 5 ATM e funciona com Android e iPhone.
+  Ponto fraco: a ficha brasileira não lista GPS.
+  #miband10 #xiaomi #smartband
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Mi Band 10 vale a pena?" [2-8 s] AMOLED de 1,72 pol. e até 21 dias de bateria, no cenário ideal. [8-14 s] 5 ATM e funciona com iPhone, mas a ficha não lista GPS. [14-17 s] Serve para o dia a dia, não para corrida sem celular. [17-20 s] "Análise completa no link da bio."
+
+## 2026-12-03 · GTA 6 Steam: receita cai 2,7% em novembro, diz Alinea
+Link: https://nexustechai.com.br/posts/gta-6-steam-receita-novembro-queda-alinea/
+- WhatsApp: A Steam teria faturado 2,7% menos em novembro (US$ 1,59 bi), e a Alinea culpa o GTA 6 nos consoles. É estimativa, a Valve não divulga receita: https://nexustechai.com.br/posts/gta-6-steam-receita-novembro-queda-alinea/
+- X: Segundo a Alinea, a receita da Steam caiu 2,7% em novembro (US$ 1,59 bi vs US$ 1,63 bi). Motivo apontado: GTA 6 só nos consoles. É estimativa, não dado da Valve: https://nexustechai.com.br/posts/gta-6-steam-receita-novembro-queda-alinea/
+- Instagram (legenda): O GTA 6 pode ter tirado dinheiro da Steam.
+  A Alinea estima US$ 1,59 bi em novembro, 2,7% abaixo de 2025.
+  O analista chama de "soluço passageiro": o ano segue perto do recorde.
+  Atenção: a Valve não divulga receita, é estimativa.
+  #gta6 #steam #games
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "O GTA 6 derrubou a Steam?" [2-8 s] Segundo a Alinea, a receita de novembro caiu 2,7%, para US$ 1,59 bi. [8-14 s] A culpa seria do jogo só nos consoles; o ano segue perto do recorde. [14-17 s] Mas é estimativa: a Valve não divulga. [17-20 s] "Matéria completa no link da bio."
+
+## 2026-12-03 · Como configurar outro Face ID no iPhone em 5 passos
+Link: https://nexustechai.com.br/posts/como-configurar-outro-face-id-no-iphone-aparencia-alternativa/
+- WhatsApp: Deixou a barba ou passou a usar óculos e o Face ID não te reconhece? Ajustes > Face ID e Código > Configurar um Visual Alternativo. Leva 2 minutos: https://nexustechai.com.br/posts/como-configurar-outro-face-id-no-iphone-aparencia-alternativa/
+- X: O Face ID falha com barba nova ou óculos? Ajustes > Face ID e Código > Configurar um Visual Alternativo. 5 passos, 2 minutos, sem redefinir nada: https://nexustechai.com.br/posts/como-configurar-outro-face-id-no-iphone-aparencia-alternativa/
+- Instagram (legenda): Seu iPhone parou de te reconhecer?
+  Barba, óculos ou outro corte de cabelo confundem o Face ID.
+  Ajustes > Face ID e Código > Configurar um Visual Alternativo.
+  Faça o cadastro já com o visual novo e teste bloqueando a tela.
+  #iphone #faceid #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu Face ID não te reconhece mais?" [2-8 s] Abra Ajustes, Face ID e Código. [8-14 s] Toque em Configurar um Visual Alternativo e siga a moldura, já com a barba ou os óculos. [14-17 s] Teste bloqueando e desbloqueando. [17-20 s] "Passo a passo no link da bio."
+
+## 2026-12-03 · Gemini Google gratuito ganha Tasks no Brasil, diz Canaltech
+Link: https://nexustechai.com.br/posts/gemini-tasks-gratis-brasil-10-agendamentos-como-usar/
+- WhatsApp: Segundo o Canaltech, o agente Tasks do Gemini ficou grátis no Brasil: 10 agendamentos, 1 execução por dia. O Google ainda não confirmou. Passo a passo: https://nexustechai.com.br/posts/gemini-tasks-gratis-brasil-10-agendamentos-como-usar/
+- X: Segundo o Canaltech, o Tasks do Gemini saiu do plano pago no Brasil: até 10 agendamentos ativos, 1 execução por dia cada. Só um veículo relata, sem comunicado do Google. Como testar: https://nexustechai.com.br/posts/gemini-tasks-gratis-brasil-10-agendamentos-como-usar/
+- Instagram (legenda): O agente do Gemini pode ter ficado grátis no Brasil.
+  Segundo o Canaltech: 10 agendamentos ativos, 1 execução por dia.
+  Serve para resumo de e-mails e rotinas. Horário exato e alerta na hora seguem no plano pago.
+  O Google ainda não confirmou, então teste e veja se aparece na sua conta.
+  #gemini #inteligenciaartificial #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "O agente do Gemini pode ter ficado grátis no Brasil." [2-8 s] Segundo o Canaltech, são 10 agendamentos ativos, 1 execução por dia. [8-14 s] Serve para resumo de e-mails e rotinas; horário exato continua no plano pago. [14-17 s] O Google ainda não confirmou. [17-20 s] "Passo a passo no link da bio."
+
 ## 2026-12-02 · Fone Bluetooth com cancelamento de ruído: vale a pena?
 Link: https://nexustechai.com.br/posts/fone-bluetooth-com-cancelamento-de-ruido-vale-a-pena/
 - WhatsApp: Fone com cancelamento de ruído abafa ônibus e ar-condicionado, mas não a voz do colega do lado. Antes de pagar mais, veja se vale para você: https://nexustechai.com.br/posts/fone-bluetooth-com-cancelamento-de-ruido-vale-a-pena/
@@ -391,250 +446,3 @@ Link: https://nexustechai.com.br/posts/gemini-google-para-estudantes-ai-plus-12-
   #gemini #estudantes #inteligenciaartificial
 - TikTok/Reels (roteiro de 20 s): [0-2 s] "Universitário ganha Gemini grátis por 1 ano." [2-8 s] Fato 1: plano AI Plus, 12 meses, 400 GB de nuvem. [8-14 s] Fato 2: resgate só até 31/12, com verificação de estudante. [14-18 s] Fato 3: depois cobra R$ 24,99 por mês, cancele antes. [18-20 s] "Passo a passo no link da bio."
 
-## 2026-11-27 · PS Plus dezembro 2026: Tony Hawk 3+4 e Dragon Ball
-Link: https://nexustechai.com.br/posts/ps-plus-dezembro-2026-tony-hawk-dragon-ball-xenoverse-2-amnesia/
-- WhatsApp: Jogos do PS Plus de dezembro: Tony Hawk 3+4, Dragon Ball Xenoverse 2 e Amnesia. Resgate de 1º/12 a 4/1. Atenção: o Amnesia é só para PS4: https://nexustechai.com.br/posts/ps-plus-dezembro-2026-tony-hawk-dragon-ball-xenoverse-2-amnesia/
-- X: PS Plus de dezembro: Tony Hawk's Pro Skater 3+4 e Dragon Ball Xenoverse 2 (PS5 e PS4) e Amnesia: The Bunker (só PS4). Resgate de 1º de dezembro a 4 de janeiro. https://nexustechai.com.br/posts/ps-plus-dezembro-2026-tony-hawk-dragon-ball-xenoverse-2-amnesia/
-- Instagram (legenda): Os jogos do PS Plus de dezembro já saíram.
-  Tony Hawk 3+4, Dragon Ball Xenoverse 2 e Amnesia: The Bunker.
-  Resgate de 1º de dezembro a 4 de janeiro. O Amnesia é só para PS4.
-  Detalhes no link da bio.
-  #psplus #playstation #games
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Jogos do PS Plus de dezembro saíram." [2-8 s] Fato 1: Tony Hawk 3+4 e Dragon Ball Xenoverse 2, para PS5 e PS4. [8-14 s] Fato 2: Amnesia: The Bunker, só PS4. [14-18 s] Fato 3: resgate de 1º/12 a 4/1. [18-20 s] "Link na bio."
-
-## 2026-11-26 · Mi Band vs Huawei Band: bateria de até 3 semanas ou 14 dias?
-Link: https://nexustechai.com.br/posts/mi-band-ou-huawei-band-qual-comprar/
-- WhatsApp: Mi Band 10 ou Huawei Band 11? A Xiaomi promete até 3 semanas de bateria, a Huawei até 14 dias. As duas têm nota 4,9 no ML e aguentam 50 m de água: https://nexustechai.com.br/posts/mi-band-ou-huawei-band-qual-comprar/
-- X: Mi Band 10 x Huawei Band 11: até 3 semanas de bateria contra até 14 dias (segundo os anúncios). Nota 4,9 nas duas no Mercado Livre, ambas com resistência a 50 m. Quem leva: https://nexustechai.com.br/posts/mi-band-ou-huawei-band-qual-comprar/
-- Instagram (legenda): Mi Band ou Huawei Band, qual comprar?
-  Bateria: até 3 semanas contra até 14 dias.
-  As duas têm nota 4,9 e resistem a 50 m de água.
-  Comparativo completo no link da bio.
-  #miband #huaweiband #smartband
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Mi Band ou Huawei Band?" [2-8 s] Fato 1: Mi Band 10, até 3 semanas de bateria e tela de 1,72". [8-14 s] Fato 2: Huawei Band 11, até 14 dias e tela de 1,62". [14-18 s] Fato 3: as duas com nota 4,9 e 50 m de água. [18-20 s] "Qual leva? Link na bio."
-
-## 2026-11-26 · Melhor fone TWS até 200 reais: 4 modelos, qual vale mais
-Link: https://nexustechai.com.br/posts/melhores-fones-tws-ate-200-reais/
-- WhatsApp: Vai comprar fone na Black Friday? O QCY T13 tem nota 4,8 em quase 36 mil avaliações e até 40 h de bateria com o estojo. Comparei 4 até R$ 200: https://nexustechai.com.br/posts/melhores-fones-tws-ate-200-reais/
-- X: Fone TWS até R$ 200: o QCY T13 tem até 40 h de bateria com o estojo e nota 4,8 em quase 36 mil avaliações. Para jogo, o Havit TW969 Lite informa 60 ms de latência. Os 4 comparados: https://nexustechai.com.br/posts/melhores-fones-tws-ate-200-reais/
-- Instagram (legenda): Fone sem fio até R$ 200, qual escolher?
-  O mais bem avaliado da lista tem nota 4,8 em quase 36 mil avaliações.
-  Bateria, microfone e modo jogo dos 4 comparados.
-  Lista completa no link da bio.
-  #fonebluetooth #blackfriday #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Fone até 200 reais: qual comprar?" [2-8 s] Fato 1: QCY T13, até 40 h de bateria com o estojo. [8-14 s] Fato 2: nota 4,8 em quase 36 mil avaliações. [14-18 s] Fato 3: para jogo, Havit TW969 Lite, 60 ms segundo o fabricante. [18-20 s] "Comparativo completo no link da bio."
-
-## 2026-11-26 · PlayStation Portal vale a pena? Só funciona com um PS5
-Link: https://nexustechai.com.br/posts/playstation-portal-vale-a-pena/
-- WhatsApp: Antes de comprar o PlayStation Portal na Black Friday: ele não roda jogo sozinho. Sem PS5 ligado e Wi-Fi estável, não joga nada. Para quem vale e para quem não: https://nexustechai.com.br/posts/playstation-portal-vale-a-pena/
-- X: O PlayStation Portal não é um portátil: é uma tela com controle que transmite o jogo do seu PS5. Sem o console ligado e Wi-Fi estável, não joga nada. Ficha, limites e para quem vale: https://nexustechai.com.br/posts/playstation-portal-vale-a-pena/
-- Instagram (legenda): O PlayStation Portal não é um Switch da Sony.
-  Ele só mostra o jogo que roda no seu PS5, pelo Wi-Fi.
-  Sem console ligado e rede estável, não joga nada.
-  Para quem vale (e para quem não) no link da bio.
-  #playstation #ps5 #blackfriday
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "O PlayStation Portal NÃO é um portátil." [2-8 s] Fato 1: ele só transmite o jogo do seu PS5. [8-14 s] Fato 2: PS5 ligado ou em repouso e Wi-Fi estável, a Sony pede 5 Mbps no mínimo. [14-18 s] Fato 3: sem PS5, ele não roda nada. [18-20 s] "Vale ou não? Link na bio."
-
-## 2026-11-26 · Como configurar repetidor de wifi: 3 métodos e onde colocar
-Link: https://nexustechai.com.br/posts/como-configurar-repetidor-wifi-passo-a-passo/
-- WhatsApp: Repetidor de wifi: configure perto do roteador e só depois mude de lugar. É o erro que mais deixa o sinal fraco. Passo a passo (WPS, navegador e app): https://nexustechai.com.br/posts/como-configurar-repetidor-wifi-passo-a-passo/
-- X: Repetidor de wifi não funciona longe do roteador: ele só amplia o sinal que recebe. Configure perto, depois mude para o meio do caminho. 3 métodos (WPS, navegador, app) e o que fazer se não conectar: https://nexustechai.com.br/posts/como-configurar-repetidor-wifi-passo-a-passo/
-- Instagram (legenda): Comprou repetidor e o sinal continua ruim?
-  O erro comum é configurar já no cantinho sem sinal.
-  Ligue perto do roteador, conecte e só então mude de lugar.
-  Passo a passo no link da bio.
-  #wifi #roteador #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu repetidor de wifi está no lugar errado." [2-8 s] Fato 1: configure perto do roteador, por WPS, navegador ou app. [8-14 s] Fato 2: depois coloque no meio do caminho, onde o sinal ainda chega. [14-18 s] Fato 3: longe demais, ele não cria sinal. [18-20 s] "Passo a passo no link da bio."
-
-## 2026-11-26 · WhatsApp novidades: agendar mensagens até 2 semanas, só no beta
-Link: https://nexustechai.com.br/posts/whatsapp-agendar-mensagens-beta-android-ios-quem-tem-limites/
-- WhatsApp: O WhatsApp já agenda mensagens de 10 min a 2 semanas, mas só no beta (Android e iPhone). Quem usa a versão normal ainda não tem: https://nexustechai.com.br/posts/whatsapp-agendar-mensagens-beta-android-ios-quem-tem-limites/
-- X: WhatsApp testa agendar mensagens: de 10 minutos a 2 semanas de antecedência, sem o app aberto. Por ora só no beta do Android e do iPhone, sem data para a versão estável nem para o Brasil: https://nexustechai.com.br/posts/whatsapp-agendar-mensagens-beta-android-ios-quem-tem-limites/
-- Instagram (legenda): O WhatsApp vai deixar você agendar mensagens.
-  De 10 minutos até 2 semanas, e o envio sai sem o app aberto.
-  Mas por enquanto só testadores do beta têm, sem data para todos.
-  Limites e como funciona no link da bio.
-  #whatsapp #android #iphone
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "O WhatsApp agora agenda mensagem." [2-8 s] Fato 1: dá para marcar de 10 minutos a 2 semanas à frente. [8-14 s] Fato 2: em grupo, só recebe quem já estava lá. [14-18 s] Fato 3: por enquanto só no beta, sem data para o Brasil. [18-20 s] "Detalhes no link da bio."
-
-## 2026-11-26 · Xiaomi Brasil comprar: selo de 60 dias não compara lojas
-Link: https://nexustechai.com.br/posts/xiaomi-brasil-comprar-black-friday-mercado-livre-selo-60-dias/
-- WhatsApp: Antes de comprar Xiaomi/Poco na Black Friday: o selo do Mercado Livre é "menor preço em 60 dias" do próprio anúncio, não contra outras lojas. O que checar: https://nexustechai.com.br/posts/xiaomi-brasil-comprar-black-friday-mercado-livre-selo-60-dias/
-- X: O selo "Black Friday" do Mercado Livre promete menor preço dos últimos 60 dias, mas só do próprio anúncio. Não garante que está mais barato que em outras lojas. Checklist para Xiaomi e Poco: https://nexustechai.com.br/posts/xiaomi-brasil-comprar-black-friday-mercado-livre-selo-60-dias/
-- Instagram (legenda): Selo de Black Friday é sinônimo de preço bom? Não.
-  No Mercado Livre ele compara o anúncio com ele mesmo nos últimos 60 dias.
-  Outro vendedor pode cobrar menos pelo mesmo Xiaomi ou Poco.
-  Checklist no link da bio.
-  #xiaomi #blackfriday #mercadolivre
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Selo de Black Friday não quer dizer preço bom." [2-8 s] Fato 1: o selo do Mercado Livre é o menor preço em 60 dias. [8-14 s] Fato 2: ele compara o anúncio com ele mesmo, não com outras lojas. [14-18 s] Fato 3: confira o vendedor e a versão exata do celular. [18-20 s] "Checklist no link da bio."
-
-## 2026-11-26 · Novo iPhone barato: 15 por R$ 3.479 e 17 até R$ 5.100
-Link: https://nexustechai.com.br/posts/iphone-15-16-17-black-friday-2026-quanto-pagar-amazon-prime/
-- WhatsApp: Black Friday é sexta: iPhone 15 a R$ 3.479 na Amazon (cupom só Prime) e iPhone 17 de 256 GB só vale até R$ 5.100. Confira antes de pagar: https://nexustechai.com.br/posts/iphone-15-16-17-black-friday-2026-quanto-pagar-amazon-prime/
-- X: Black Friday 2026: o iPhone 17 de 256 GB merece atenção até R$ 5.100 (Canaltech). O iPhone 15 de 128 GB saiu a R$ 3.479 no Pix na Amazon, com cupom só para Prime (Tecnoblog). Preço muda rápido: https://nexustechai.com.br/posts/iphone-15-16-17-black-friday-2026-quanto-pagar-amazon-prime/
-- Instagram (legenda): Quanto pagar no iPhone na Black Friday?
-  iPhone 17 de 256 GB: só vale a partir de R$ 5.100.
-  iPhone 15 de 128 GB: R$ 3.479 na Amazon, cupom só para Prime.
-  Acima disso, espere. Detalhes no link da bio.
-  #iphone #blackfriday #ofertas
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "iPhone na Black Friday: até quanto pagar?" [2-8 s] Fato 1: iPhone 17 de 256 GB merece atenção até R$ 5.100, diz o Canaltech. [8-14 s] Fato 2: iPhone 15 saiu a R$ 3.479 na Amazon, cupom só Prime. [14-18 s] Fato 3: preço muda várias vezes por semana, confira antes. [18-20 s] "Veja tudo no link da bio."
-
-## 2026-11-25 · Claude AI vale a pena? O que muda no plano Pro pago
-Link: https://nexustechai.com.br/posts/claude-ai-vale-a-pena-pagar-review/
-- WhatsApp: Claude Pro custa US$ 20/mês (US$ 17 no anual). Só vale se você já bate no limite do grátis. Veja o que muda: https://nexustechai.com.br/posts/claude-ai-vale-a-pena-pagar-review/
-- X: Claude Pro: US$ 20/mês (US$ 17 no plano anual, sem impostos, segundo a página oficial em 25/11). Libera Opus, Claude Code e Research. Para quem usa pouco, o grátis basta. Análise: https://nexustechai.com.br/posts/claude-ai-vale-a-pena-pagar-review/
-- Instagram (legenda): Vale pagar US$ 20 por mês no Claude?
-  O Pro libera Opus, Claude Code e Research, mas o limite continua existindo.
-  Se você usa de vez em quando, o grátis resolve.
-  Análise completa no link da bio.
-  #claude #inteligenciaartificial #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Claude Pro: US$ 20 por mês, vale?" [2-8 s] Fato 1: o Pro libera Opus, Claude Code e Research. [8-14 s] Fato 2: o limite continua, só que maior; anual sai US$ 17 por mês. [14-18 s] Fato 3: quem usa pouco fica no grátis. [18-20 s] "Análise completa no link da bio."
-
-## 2026-11-25 · Inteligência artificial: como usar no celular em 4 passos
-Link: https://nexustechai.com.br/posts/inteligencia-artificial-como-usar-no-celular/
-- WhatsApp: IA no celular sem complicar: o botão liga/desliga abre o Gemini, o + manda foto e o Live conversa por voz. Passo a passo: https://nexustechai.com.br/posts/inteligencia-artificial-como-usar-no-celular/
-- X: Como usar IA no celular em 4 passos: abrir o Gemini pelo botão liga/desliga, perguntar por texto ou voz, mandar foto e conversar no Live. Grátis para começar, com limites. https://nexustechai.com.br/posts/inteligencia-artificial-como-usar-no-celular/
-- Instagram (legenda): Seu celular já tem IA e talvez você não use.
-  Botão liga/desliga abre o Gemini na maioria dos Androids.
-  O + manda foto e o Live conversa por voz.
-  Passo a passo no link da bio.
-  #ia #gemini #android
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu celular tem IA e você nem abriu." [2-8 s] Fato 1: botão liga/desliga abre o Gemini. [8-14 s] Fato 2: o + manda foto para a IA explicar. [14-18 s] Fato 3: o Live conversa por voz. [18-20 s] "Passo a passo no link da bio."
-
-## 2026-11-25 · Huawei Mate X8 chega à China com tela quase sem vinco; Brasil não
-Link: https://nexustechai.com.br/posts/huawei-mate-x8-lancamento-china-brasil/
-- WhatsApp: A Huawei lançou o Mate X8 na China: dobrável de 8,2" com vinco quase sumido (segundo a Huawei), uns R$ 9.984 em conversão. Brasil: nada confirmado. https://nexustechai.com.br/posts/huawei-mate-x8-lancamento-china-brasil/
-- X: Huawei Mate X8 lançado na China em 24/11: tela interna de 8,2", Kirin 9050 Pro, bateria de 6.200 mAh (Canaltech) e vinco que a marca diz quase sumir. Cerca de R$ 9.984 em conversão. Brasil sem confirmação: https://nexustechai.com.br/posts/huawei-mate-x8-lancamento-china-brasil/
-- Instagram (legenda): Novo dobrável da Huawei com vinco quase invisível, segundo a marca.
-  O Mate X8 saiu na China em 24/11, com tela de 8,2" e bateria de 6.200 mAh.
-  Preço: cerca de R$ 9.984 em conversão, não é preço oficial.
-  Brasil: nada confirmado. Link na bio.
-  #huawei #dobravel #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Esse dobrável quase não tem vinco, mas não chega aqui." [2-8 s] Fato 1: Huawei Mate X8 lançado na China, tela de 8,2". [8-14 s] Fato 2: a marca diz que o vinco quase some; bateria de 6.200 mAh. [14-18 s] Fato 3: cerca de R$ 9.984 em conversão, Brasil sem confirmação. [18-20 s] "Detalhes no link da bio."
-
-## 2026-11-25 · Xbox Helix teria multiplayer grátis e Steam, mas é rumor
-Link: https://nexustechai.com.br/posts/xbox-helix-multiplayer-gratis-steam-rumor/
-- WhatsApp: RUMOR: o Windows Central diz (fontes anônimas) que o Xbox Helix foi planejado com multiplayer grátis e Steam, mas o plano teria mudado. A Microsoft não confirmou: https://nexustechai.com.br/posts/xbox-helix-multiplayer-gratis-steam-rumor/
-- X: Rumor, sem confirmação: segundo o Windows Central (fontes anônimas), o Xbox Helix teria sido planejado com online grátis e Steam, e o plano teria sido abandonado. A Microsoft não confirmou nada: https://nexustechai.com.br/posts/xbox-helix-multiplayer-gratis-steam-rumor/
-- Instagram (legenda): Rumor: o Xbox Helix teria sido pensado com multiplayer grátis e Steam.
-  A fonte é o Windows Central, com informantes anônimos.
-  O mesmo relato diz que o plano mudou. A Microsoft não confirmou nada.
-  Link na bio.
-  #xbox #xboxhelix #games
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Rumor: Xbox Helix sem pagar para jogar online?" [2-8 s] Fato 1: o Windows Central diz que era o plano, com fontes anônimas. [8-14 s] Fato 2: o mesmo relato diz que o plano mudou. [14-18 s] Fato 3: a Microsoft não confirmou nada. [18-20 s] "Detalhes no link da bio."
-
-## 2026-11-25 · Gemini alerta de preço Black Friday: como configurar
-Link: https://nexustechai.com.br/posts/gemini-agendado-alerta-preco-black-friday-como-configurar/
-- WhatsApp: O Gemini pode vigiar o preço de um produto na Black Friday (sexta, 27/11) e avisar quando chegar ao valor que você definiu. Só no Google AI Pro ou superior, e a Amazon bloqueia: https://nexustechai.com.br/posts/gemini-agendado-alerta-preco-black-friday-como-configurar/
-- X: O Gemini tem alerta de preço para a Black Friday (27/11): você diz o produto e o valor, ele avisa. Exige Google AI Pro ou superior e, segundo o Canaltech, a Amazon bloqueia o navegador dele. Passo a passo: https://nexustechai.com.br/posts/gemini-agendado-alerta-preco-black-friday-como-configurar/
-- Instagram (legenda): Dá para usar o Gemini como despertador de preço na Black Friday.
-  Você define o produto e o valor, e ele avisa quando bater.
-  Só para assinantes do Google AI Pro ou superior. Amazon bloqueia.
-  Passo a passo no link da bio.
-  #blackfriday #gemini #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Deixe o Gemini vigiar o preço para você." [2-8 s] Fato 1: na área Agendado, você diz o produto e o preço. [8-14 s] Fato 2: exige Google AI Pro ou superior. [14-18 s] Fato 3: a Amazon bloqueia, então lá não funciona. [18-20 s] "Passo a passo no link da bio."
-
-## 2026-11-25 · Fone TWS ou OWS: qual a diferença e qual escolher
-Link: https://nexustechai.com.br/posts/fone-tws-ou-ows-qual-escolher/
-- WhatsApp: TWS veda o ouvido e isola o barulho; OWS fica aberto e deixa você ouvir a rua. Qual serve para você: https://nexustechai.com.br/posts/fone-tws-ou-ows-qual-escolher/
-- X: Fone TWS ou OWS? TWS veda e isola o barulho, com graves mais fortes. OWS fica aberto: você ouve o ambiente, mas perde isolamento. Para corrida, OWS; para ônibus e metrô, TWS: https://nexustechai.com.br/posts/fone-tws-ou-ows-qual-escolher/
-- Instagram (legenda): TWS ou OWS: qual fone escolher?
-  TWS veda o ouvido, isola o barulho e tem grave forte.
-  OWS fica aberto e deixa você ouvir o que acontece ao redor.
-  Guia completo no link da bio.
-  #fonebluetooth #tws #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Fone que veda ou fone aberto?" [2-8 s] Fato 1: TWS veda e isola o barulho. [8-14 s] Fato 2: OWS fica aberto e deixa ouvir a rua. [14-18 s] Fato 3: OWS para corrida, TWS para transporte. [18-20 s] "Guia no link da bio."
-
-## 2026-11-25 · Carregador USB-C iPhone: GaN ou comum? Qual compensa
-Link: https://nexustechai.com.br/posts/carregador-gan-ou-comum-iphone/
-- WhatsApp: GaN não carrega o iPhone mais rápido: quem manda são os watts e o USB-PD. O GaN deixa o carregador menor. Veja quando compensa: https://nexustechai.com.br/posts/carregador-gan-ou-comum-iphone/
-- X: Carregador GaN para iPhone? Segundo a Apple, o iPhone 15 em diante pede 18 W ou mais; a linha 17 pede 40 W ou mais. O GaN muda o tamanho, não a velocidade. Guia: https://nexustechai.com.br/posts/carregador-gan-ou-comum-iphone/
-- Instagram (legenda): GaN deixa o iPhone carregar mais rápido? Não.
-  O que manda são os watts e o USB-PD.
-  O GaN deixa o carregador menor e esquenta menos.
-  Guia no link da bio.
-  #iphone #carregador #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Carregador GaN não é turbo." [2-8 s] Fato 1: quem manda são os watts. [8-14 s] Fato 2: a Apple pede 18 W ou mais no iPhone 15 em diante, 40 W ou mais na linha 17. [14-18 s] Fato 3: o GaN deixa o carregador menor. [18-20 s] "Guia no link da bio."
-
-## 2026-11-25 · WhatsApp figurinhas com som: veja se já chegou
-Link: https://nexustechai.com.br/posts/whatsapp-figurinhas-com-som-como-funciona-android-iphone/
-- WhatsApp: Figurinha com som no WhatsApp já aparece para alguns brasileiros. Procure o ícone de alto-falante sobre a figurinha. A Meta não anunciou, a liberação é gradual: https://nexustechai.com.br/posts/whatsapp-figurinhas-com-som-como-funciona-android-iphone/
-- X: Figurinhas com som do WhatsApp começaram a aparecer para brasileiros em 24/11 (Canaltech). Liberação gradual, sem anúncio da Meta. Procure o ícone de alto-falante. No iPhone, só receber por enquanto: https://nexustechai.com.br/posts/whatsapp-figurinhas-com-som-como-funciona-android-iphone/
-- Instagram (legenda): A figurinha do WhatsApp agora pode tocar um som.
-  Começou a aparecer para brasileiros em 24/11, aos poucos e sem anúncio da Meta.
-  Procure o ícone de alto-falante sobre a figurinha.
-  Criar a sua parece ser só no Android, por enquanto. Link na bio.
-  #whatsapp #figurinhas #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Sua figurinha do WhatsApp agora pode falar." [2-8 s] Fato 1: começou a chegar ao Brasil em 24/11, aos poucos. [8-14 s] Fato 2: procure o ícone de alto-falante na figurinha. [14-18 s] Fato 3: no iPhone, por ora só dá para receber. [18-20 s] "Detalhes no link da bio."
-
-## 2026-11-25 · Fone TWS só funciona um lado? 5 passos que resolvem
-Link: https://nexustechai.com.br/posts/fone-tws-so-funciona-um-lado/
-- WhatsApp: Fone Bluetooth tocando só de um lado? Antes de achar que estragou: carregue os dois, apague o fone da lista do celular e resete os dois juntos. https://nexustechai.com.br/posts/fone-tws-so-funciona-um-lado/
-- X: Fone TWS só funciona um lado? Quase sempre os dois perderam a sincronia. Carregue os dois, esqueça o fone no celular e resete os dois juntos (resetar só um não resolve). Passo a passo: https://nexustechai.com.br/posts/fone-tws-so-funciona-um-lado/
-- Instagram (legenda): Fone sem fio mudo de um lado?
-  Em geral não é defeito: os dois fones perderam a sincronia.
-  Carregue os dois, apague o fone da lista Bluetooth e resete os dois juntos.
-  Passo a passo no link da bio.
-  #fonebluetooth #tecnologia #dicas
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Fone só toca de um lado? Não jogue fora." Fato 1: carregue os dois fones. Fato 2: esqueça o fone no celular. Fato 3: resete os dois juntos, resetar um só não adianta. Chamada: passo a passo no link da bio.
-
-## 2026-11-24 · Celular lançamento bom e barato: A57 na Vivo exige plano
-Link: https://nexustechai.com.br/posts/vivo-purple-friday-galaxy-a57-s26-fe-ate-30-novembro-plano-exigido/
-- WhatsApp: Galaxy A57 por R$ 1.999 na Vivo, mas só com plano Controle. Campanha até 30/11. Leia as regras antes de fechar: https://nexustechai.com.br/posts/vivo-purple-friday-galaxy-a57-s26-fe-ate-30-novembro-plano-exigido/
-- X: Galaxy A57 5G de 256 GB por R$ 1.999 na Vivo, só contratando plano Controle (Canaltech, 11/11). Campanha até 30/11. O S26 FE a R$ 2.999 foi preço de outubro, sem confirmação de que segue. Regras: https://nexustechai.com.br/posts/vivo-purple-friday-galaxy-a57-s26-fe-ate-30-novembro-plano-exigido/
-- Instagram (legenda): O Galaxy A57 por R$ 1.999 tem pegadinha.
-  Na Vivo, o preço só vale com plano Vivo Controle.
-  A campanha vai até 30/11. O S26 FE a R$ 2.999 era de outubro e não confirmei se continua.
-  Compare com o preço sem plano. Link na bio.
-  #galaxya57 #blackfriday #vivo
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "A57 por R$ 1.999 tem pegadinha." [2-8 s] Fato 1: o preço da Vivo vale só com plano Controle. [8-14 s] Fato 2: a campanha vai até 30/11. [14-18 s] Fato 3: o S26 FE a R$ 2.999 era preço de outubro, sem confirmação de hoje. [18-20 s] "Regras completas: link na bio."
-
-## 2026-11-24 · WhatsApp novidades: texto de visualização única no iPhone
-Link: https://nexustechai.com.br/posts/whatsapp-texto-visualizacao-unica-como-vai-funcionar-iphone-beta/
-- WhatsApp: O WhatsApp está testando mensagem de texto que some depois de lida, no iPhone. Ainda é beta e a Meta não confirmou nada: https://nexustechai.com.br/posts/whatsapp-texto-visualizacao-unica-como-vai-funcionar-iphone-beta/
-- X: WhatsApp testa texto de visualização única no iPhone: some após a leitura e bloqueia print, cópia e encaminhamento. É beta, sem data nem confirmação da Meta para o Brasil: https://nexustechai.com.br/posts/whatsapp-texto-visualizacao-unica-como-vai-funcionar-iphone-beta/
-- Instagram (legenda): Mensagem de texto que some depois de lida.
-  O WhatsApp testa isso no beta do iPhone, com bloqueio de print, cópia e encaminhamento.
-  Ainda é teste: a Meta não confirmou data nem Brasil.
-  Detalhes no link da bio.
-  #whatsapp #iphone #privacidade
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "WhatsApp vai ter texto que some?" [2-8 s] Fato 1: está em teste no beta do iPhone. [8-14 s] Fato 2: bloqueia print, cópia e encaminhamento. [14-18 s] Fato 3: a Meta não confirmou data nem Brasil. [18-20 s] "Como funciona: link na bio."
-
-## 2026-11-24 · Claude IA revisa código no GitHub: o que é o Code Review
-Link: https://nexustechai.com.br/posts/claude-ia-code-review-github-anthropic/
-- WhatsApp: O Claude agora revisa pull requests no GitHub com vários agentes, mas só comenta: não aprova nem bloqueia. Planos Team e Enterprise: https://nexustechai.com.br/posts/claude-ia-code-review-github-anthropic/
-- X: Code Review do Claude revisa pull requests no GitHub com vários agentes. Só comenta, não aprova nem bloqueia, e é para planos Team e Enterprise. O que faz e o que não faz: https://nexustechai.com.br/posts/claude-ia-code-review-github-anthropic/
-- Instagram (legenda): A IA que revisa seu código no GitHub já existe.
-  O Code Review do Claude usa vários agentes por pull request.
-  Só que ele comenta: não aprova nem bloqueia sozinho.
-  Só nos planos Team e Enterprise. Link na bio.
-  #claude #github #programacao
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "O Claude revisa seu código?" [2-8 s] Fato 1: o Code Review analisa pull requests com vários agentes. [8-14 s] Fato 2: ele só comenta, não aprova nem bloqueia. [14-18 s] Fato 3: vale só para planos Team e Enterprise. [18-20 s] "Detalhes: link na bio."
-
-## 2026-11-24 · Nintendo Switch Lite vale a pena em 2026? Para quem ainda serve
-Link: https://nexustechai.com.br/posts/nintendo-switch-lite-vale-a-pena-2026/
-- WhatsApp: Switch Lite em 2026: não joga na TV e tem a menor bateria da linha. Vale só para quem joga sozinho e em modo portátil: https://nexustechai.com.br/posts/nintendo-switch-lite-vale-a-pena-2026/
-- X: Switch Lite em 2026 ainda vale? Só se você joga sozinho, no portátil. Não joga na TV, tem a menor bateria da família e não roda exclusivo do Switch 2. Análise: https://nexustechai.com.br/posts/nintendo-switch-lite-vale-a-pena-2026/
-- Instagram (legenda): O Switch Lite ainda vale em 2026?
-  Só para quem joga sozinho e em modo portátil.
-  Não vai à TV, tem a menor bateria da linha e não roda o que é exclusivo do Switch 2.
-  Veja se é o seu caso. Link na bio.
-  #nintendoswitch #switchlite #games
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Switch Lite ainda vale em 2026?" [2-8 s] Fato 1: não joga na TV, é só portátil. [8-14 s] Fato 2: tem a menor bateria da família. [14-18 s] Fato 3: não roda o que é exclusivo do Switch 2. [18-20 s] "Para quem serve: link na bio."
-
-## 2026-11-24 · IA grátis para criar imagens: 4 opções e os limites reais
-Link: https://nexustechai.com.br/posts/ia-gratis-para-criar-imagens-como-fazer/
-- WhatsApp: Dá para criar imagem com IA de graça, mas todas têm limite. Gemini, ChatGPT, Leonardo e Meta AI comparados: https://nexustechai.com.br/posts/ia-gratis-para-criar-imagens-como-fazer/
-- X: IA grátis para criar imagens: Gemini, ChatGPT, Leonardo e Meta AI têm plano sem custo, mas nenhuma é ilimitada. Passo a passo e o limite de cada uma: https://nexustechai.com.br/posts/ia-gratis-para-criar-imagens-como-fazer/
-- Instagram (legenda): IA grátis para criar imagem existe, mas com teto.
-  Conferi Gemini, ChatGPT, Leonardo e Meta AI no WhatsApp.
-  Nenhuma é ilimitada, apesar do que muito guia promete.
-  Passo a passo no link da bio.
-  #ia #inteligenciaartificial #gemini
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "IA grátis para imagem: qual vale?" [2-8 s] Fato 1: Gemini, ChatGPT, Leonardo e Meta AI têm plano grátis. [8-14 s] Fato 2: nenhuma é ilimitada. [14-18 s] Fato 3: o Leonardo dá 150 tokens por dia. [18-20 s] "Passo a passo: link na bio."
-
-## Campanha Natal (começa 2026-12-01)
-Imagem: content/imagens/banners/natal-2026-quadrado.jpg
-- WhatsApp: Presentes de tecnologia para o Natal, escolhidos pela nota de quem já comprou: caixinha, fone, smartband e Alexa. Veja a seleção: https://nexustechai.com.br/ofertas/
-- Instagram: Procurando presente de tecnologia? Separei os mais bem avaliados do guia. Link na bio: nexustechai.com.br/ofertas/ (publicidade, confira o preço atual)
-- X: Presentes de tecnologia para o Natal, só com produto de nota alta e muitas avaliações: https://nexustechai.com.br/ofertas/

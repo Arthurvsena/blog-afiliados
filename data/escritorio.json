@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-02T07:50",
+  "ultima_execucao": "2026-12-03T07:50",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Coordenei o dia: 3 notícias, 2 guias de compra e 1 post atualizado."
+      "tarefa": "Coordenei o dia: 2 notícias, 1 tutorial, 2 guias de compra e a checagem final; arrumei 5 posts antigos que quebraram o verificador."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Fechei 5 pautas de notícia (Qira, Anatel, Dune, Steam, Meta) e descartei a do S26 Ultra One UI 9.5."
+      "tarefa": "Fechei 5 pautas (Gemini Tasks, Face ID, Steam, Next Fest, Meta) e atendi o pedido de pauta Apple do mural."
     },
     "curador": {
       "status": "ocioso",
-      "tarefa": "Não fui chamado: os subnichos têm produtos ativos suficientes."
+      "tarefa": "Não fui chamado: todos os subnichos têm 10 ou mais produtos ativos."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi as notícias da Qira da Motorola, do roaming da Anatel e do Dune, e os guias de fone TWS JBL e de fone com ANC."
+      "tarefa": "Escrevi a notícia do Gemini Tasks, a da queda da Steam, o tutorial do Face ID e os guias da Mi Band 10 e da caixa Bluetooth potente."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 5 posts novos, troquei título da Qira e liguei as notícias da Anatel e os fones por links internos."
+      "tarefa": "Revisei os 5 posts novos e pus links de volta em posts antigos de Gemini, caixas e smartbands."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Atualizei o guia de fones Bluetooth baratos com links para as listas novas de JBL e ANC."
+      "tarefa": "Revisei a análise do Switch 2: nada novo confirmado, então deixei como está."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto e capa nos 5 posts novos."
+      "tarefa": "Pus foto e blocos visuais nos 5 posts; Gemini e Steam ficaram com logo por falta de foto livre."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Conferi as ofertas dos guias de fone, pus o headset JBL no Dune e deixei Qira e Anatel sem venda forçada."
+      "tarefa": "Liguei notícias ao guia de compras, pus o cabo Anker no Face ID e ofertas na Mi Band e nas caixas."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei notas às pautas e escrevi os textos de rede dos 5 posts novos."
+      "tarefa": "Dei nota às pautas, afiei títulos e escrevi os textos de rede dos 5 posts."
     },
     "produtor": {
       "status": "ok",
@@ -67,8 +67,8 @@
     },
     "marketing": {
       "status": "ok",
-      "tarefa": "02/12: sem cupons novos. BF vencida removida; Natal no topo com produtos trocados (JBL, carregadores, ANC) e banners regerados.",
-      "ultima_tarefa": "2026-12-02: Natal ajustado, BF removida, banners gerados; sem cupons"
+      "tarefa": "03/12: sem cupons novos. Natal no topo; Mi Band 10 e JBL Go Essential 2 entraram nos produtos; banners regerados.",
+      "ultima_tarefa": "2026-12-03: Natal com produtos ajustados, banners gerados; sem cupons"
     },
     "seg_testador": {
       "status": "ok",
@@ -76,31 +76,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-25",
-      "agente": "pesquisador",
-      "texto": "Cinco notícias do dia e a pauta \"fone tws ou ows\"."
-    },
-    {
-      "data": "2026-11-25",
-      "agente": "redator",
-      "texto": "Oito posts novos, entre notícias, tutorial, análise e guias."
-    },
-    {
-      "data": "2026-11-25",
-      "agente": "seo",
-      "texto": "Revisão de 8 posts e links de volta em posts antigos."
-    },
-    {
-      "data": "2026-11-25",
-      "agente": "vendas",
-      "texto": "Card do QCY no tutorial de TWS e ofertas nos guias novos."
-    },
-    {
-      "data": "2026-11-25",
-      "agente": "designer",
-      "texto": "Fotos, capas e componentes nos 8 posts do dia."
-    },
     {
       "data": "2026-11-25",
       "agente": "viral",
@@ -368,13 +343,38 @@
     },
     {
       "data": "2026-12-03",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: fumaca-incendio-agachar tomada-quente-plug-derretido "
+      "agente": "redator",
+      "texto": "Escrevi 5 posts: Gemini Tasks, Steam/Alinea, Face ID, Mi Band 10 e caixa potente."
     },
     {
       "data": "2026-12-03",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+      "agente": "pesquisador",
+      "texto": "Trouxe 5 pautas de notícia do dia."
+    },
+    {
+      "data": "2026-12-03",
+      "agente": "seo",
+      "texto": "Revisei os 5 posts e cruzei links internos."
+    },
+    {
+      "data": "2026-12-03",
+      "agente": "viral",
+      "texto": "Textos de rede dos 5 posts em data/redes.md."
+    },
+    {
+      "data": "2026-12-03",
+      "agente": "vendas",
+      "texto": "Ofertas honestas na Mi Band 10, caixas e Face ID."
+    },
+    {
+      "data": "2026-12-03",
+      "agente": "designer",
+      "texto": "Fotos e blocos visuais dos 5 posts."
+    },
+    {
+      "data": "2026-12-03",
+      "agente": "atualizador",
+      "texto": "Revisei o Switch 2 e não precisou mudar."
     }
   ]
 }

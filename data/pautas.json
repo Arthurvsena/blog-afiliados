@@ -6716,10 +6716,11 @@
     "tipo": "guia",
     "produtos_necessarios": 0,
     "motivo": "Força 2,75 sem post; guia leva às caixas JBL, Soundcore e i2GO sem exigir produto.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-28",
     "prioridade": "alta",
-    "viral": 2
+    "viral": 2,
+    "post": "caixa-de-som-bluetooth-potente-o-que-olhar"
   },
   {
     "id": "fone-bluetooth-com-cancelamento-de-ruido-vale-a-pena",
@@ -6760,10 +6761,11 @@
     "tipo": "review",
     "produtos_necessarios": 1,
     "motivo": "Mi Band tem 8+ termos sem post dedicado; produto ativo; só comparativos existem.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-28",
     "prioridade": "alta",
-    "viral": 3
+    "viral": 3,
+    "post": "xiaomi-smart-band-10-vale-a-pena"
   },
   {
     "id": "como-configurar-impressora-epson-l3250-wifi",
@@ -7259,9 +7261,10 @@
     "produtos_necessarios": 0,
     "motivo": "Página oficial do Steamworks marca o evento (22/02 a 01/03) como cancelado; Canaltech cita a justificativa da Valve (aumento de jogos enviados, mais de 8 mil demos em outubro). Cuidado: a Valve não falou em IA; isso é leitura da imprensa. Próximo evento: junho de 2027. Buscadores ainda mostram o calendário antigo, confirmar a página no dia de escrever.",
     "prioridade": "hoje",
-    "status": "pendente",
+    "status": "descartada",
     "criada": "2026-12-02",
-    "viral": 3
+    "viral": 3,
+    "obs": "coberto no post da Alinea (fonte única GamingBolt)"
   },
   {
     "id": "meta-muse-charm-tamagotchi-ia-preco-brasil",
@@ -7340,5 +7343,86 @@
     "criada": "2026-12-02",
     "viral": 4,
     "post": "anatel-roaming-obrigatorio-cidades-pequenas-rodovias-como-vai-funcionar"
+  },
+  {
+    "id": "gemini-tasks-gratis-brasil-10-agendamentos-como-usar",
+    "titulo": "Gemini Tasks de graça no Brasil: o agente faz tarefas por você, com limite de 10 agendamentos",
+    "palavra_chave": "gemini google gratuito",
+    "secundarias": [
+      "gemini google gratis"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.75,
+    "editoria": "inteligencia-artificial",
+    "tipo": "noticia",
+    "prioridade": "hoje",
+    "fontes": [
+      {
+        "nome": "Canaltech (liberação do Tasks no Brasil, 02/12)",
+        "url": "https://canaltech.com.br/inteligencia-artificial/gemini-libera-no-brasil-agente-de-ia-gratuito-que-executa-tarefas-por-voce/"
+      },
+      {
+        "nome": "Google Brasil (Gemini Spark/Tasks)",
+        "url": "https://blog.google/intl/pt-br/produtos/conheca-o-gemini-spark-seu-agente-de-ia-pessoal-disponivel-24-horas-todos-os-dias-da-semana-agora-no-brasil/"
+      }
+    ],
+    "motivo": "Muda o que o post 'google-tasks-gemini-agente-gratis-seis-paises-brasil-so-pro' dizia: agora é grátis no Brasil (maiores de 18, conta pessoal, 10 agendamentos ativos, 1 execução/dia; Pro/Ultra 50). Só o Canaltech confirma o anúncio de 02/12 (a busca não achou comunicado do Google); abrir gemini.google.com e o blog do Google antes de escrever, e linkar o post anterior.",
+    "status": "publicada",
+    "criada": "2026-12-03",
+    "produtos_necessarios": 0,
+    "viral": 5,
+    "post": "gemini-tasks-gratis-brasil-10-agendamentos-como-usar"
+  },
+  {
+    "id": "como-configurar-outro-face-id-no-iphone-aparencia-alternativa",
+    "titulo": "Como configurar outro Face ID no iPhone (visual alternativo ou outra pessoa)",
+    "palavra_chave": "como configurar outro face id no iphone",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.0,
+    "editoria": "tutoriais",
+    "tipo": "tutorial",
+    "prioridade": "hoje",
+    "fontes": [
+      {
+        "nome": "Apple Suporte (Configure o Face ID no iPhone)",
+        "url": "https://support.apple.com/pt-br/guide/iphone/iph6d162927a/ios"
+      }
+    ],
+    "motivo": "Mural #152: Apple/iPhone puxa visitas. Termo real sem post. Caminho: Ajustes > Face ID e Código > Configurar um Visual Alternativo (duas leituras do rosto); exige código definido; resetar apaga os dois. Confirmar menus na página da Apple (iOS 27) e no fim linkar guias de iPhone existentes (carregador turbo iPhone USB-C).",
+    "status": "publicada",
+    "criada": "2026-12-03",
+    "produtos_necessarios": 0,
+    "viral": 4,
+    "post": "como-configurar-outro-face-id-no-iphone-aparencia-alternativa"
+  },
+  {
+    "id": "steam-receita-novembro-2026-primeira-queda-gta-6-alinea",
+    "titulo": "Steam tem a primeira queda de receita em novembro da história, e a Alinea culpa o GTA 6 nos consoles",
+    "palavra_chave": "gta 6 steam",
+    "secundarias": [],
+    "editoria": "games",
+    "tipo": "noticia",
+    "prioridade": "hoje",
+    "fontes": [
+      {
+        "nome": "Alinea Analytics (Steam's discoverability crisis)",
+        "url": "https://alineaanalytics.substack.com/p/steams-discoverability-crisis"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/gta-6-derruba-receita-do-steam-e-faz-loja-ter-1-queda-em-novembro-na-historia/"
+      }
+    ],
+    "motivo": "Estimativa de consultoria (US$ 1,59 bi em novembro, -2,7%; GTA 6 ~57 mi cópias), não dado da Valve: dizer que é estimativa. Termo 'gta 6 steam' conferir no palavras.json; senão usar 'gta 6 pc'. Ligar ao post do Next Fest cancelado. Se ficar muito parecido com ele, publique só um dos dois.",
+    "status": "publicada",
+    "criada": "2026-12-03",
+    "produtos_necessarios": 0,
+    "viral": 3,
+    "post": "gta-6-steam-receita-novembro-queda-alinea"
   }
 ]

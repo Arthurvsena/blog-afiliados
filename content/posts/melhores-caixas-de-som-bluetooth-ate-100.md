@@ -160,3 +160,5 @@ Se é para ficar com uma só, fique com a {{link:i2go-essential-sound-go|i2GO Es
 :::veredito
 A i2GO para a maioria, a QCY para quem vive longe da tomada, a Xiaomi para o bolso.
 :::
+
+**Não sabe** o que a ficha quer dizer? O guia sobre [caixa de som Bluetooth potente: watts, IP e bateria](/posts/caixa-de-som-bluetooth-potente-o-que-olhar/) explica RMS, IPX7 e bateria.

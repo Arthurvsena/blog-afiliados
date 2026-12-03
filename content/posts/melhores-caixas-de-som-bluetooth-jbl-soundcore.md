@@ -146,3 +146,5 @@ Se o orçamento é curto, veja também os [fones Bluetooth baratos e bons](/post
 :::veredito
 Para levar para todo lado, a JBL Go 4. Para bateria e água, a Soundcore 2. Para uma JBL com mãos livres, a Go Essential 2.
 :::
+
+**Para entender** RMS, IPX7 e bateria antes de escolher, leia o guia de [caixa de som Bluetooth potente](/posts/caixa-de-som-bluetooth-potente-o-que-olhar/).

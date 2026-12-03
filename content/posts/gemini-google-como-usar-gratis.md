@@ -129,3 +129,6 @@ Só se bater no limite ou precisar de espaço.
 :::veredito
 Na minha leitura, comece pelo grátis: ele já entrega imagens, Deep Research e voz, e só vale pagar quando o limite atrapalhar de verdade. Se você é estudante, resgate a oferta de 12 meses antes de pensar em assinar.
 :::
+
+
+**Atualização:** segundo o Canaltech, o [agente Tasks do Gemini ficou grátis no Brasil](/posts/gemini-tasks-gratis-brasil-10-agendamentos-como-usar/), com limites; o Google ainda não confirmou.

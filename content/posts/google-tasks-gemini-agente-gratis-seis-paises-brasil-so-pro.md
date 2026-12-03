@@ -68,3 +68,6 @@ Quer entender o resto do ecossistema? Veja [ChatGPT ou Gemini: qual o melhor par
 :::veredito
 Para assinar só por causa dele, eu esperaria: o melhor do pacote ainda nem chegou aqui.
 :::
+
+
+**Atualização (03/12):** o Canaltech relata que o [Tasks chegou grátis ao Brasil](/posts/gemini-tasks-gratis-brasil-10-agendamentos-como-usar/); sem confirmação do Google até agora.

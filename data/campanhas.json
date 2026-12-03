@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02",
+  "atualizado": "2026-12-03",
   "nota": "Arquivo do agente marketing. Uma campanha só aparece no site entre inicio e fim (horário de Brasília) e com os banners gerados por scripts/banner.py. Banners e botões levam à página /ofertas/; os links de compra são os de afiliado do data/produtos.csv. link_afiliado da campanha (página de ofertas do Mercado Livre) só entra gerado no Gerador de Links pela skill cadastrar-produtos ou pelo dono.",
   "campanhas": [
     {
@@ -27,9 +27,9 @@
         "amazon-echo-dot-5",
         "samsung-ep-ta800-25w",
         "baseus-gan5-30w",
-        "xiaomi-smart-band-9-active",
-        "ugreen-pb311-10000-20w",
-        "qcy-t13-anc"
+        "xiaomi-smart-band-10",
+        "jbl-go-essential-2",
+        "ugreen-pb311-10000-20w"
       ],
       "cupons": [],
       "link_afiliado": "",
