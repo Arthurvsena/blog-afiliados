@@ -297,11 +297,17 @@
   },
   {
    "slug": "davi-poupa-saul-na-caverna",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-04",
+   "release": "biblia-2026-12-04",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "salomao-e-as-duas-maes",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-04",
+   "release": "biblia-2026-12-04",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "ester-diante-do-rei",
