@@ -243,11 +243,29 @@
   },
   {
    "slug": "botijao-perto-tomada",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-04",
+   "release": "segura-2026-12-04",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "pergunta",
+    "duracao": "curto",
+    "legenda": "completa",
+    "hashtags": "amplas"
+   }
   },
   {
    "slug": "chuveiro-trocar-resistencia",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-04",
+   "release": "segura-2026-12-04",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "erro_chocante",
+    "duracao": "curto",
+    "legenda": "curta",
+    "hashtags": "casa"
+   }
   },
   {
    "slug": "extintor-onde-colocar",

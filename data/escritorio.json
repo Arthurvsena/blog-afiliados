@@ -51,7 +51,7 @@
     },
     "seg_animador": {
       "status": "ok",
-      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: gas-cheiro-interruptor incendio-eletrico-agua "
+      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: botijao-perto-tomada chuveiro-trocar-resistencia "
     },
     "seg_narrador": {
       "status": "ok",
@@ -80,16 +80,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-25",
-      "agente": "pesquisador",
-      "texto": "Cinco notícias do dia e a pauta \"fone tws ou ows\"."
-    },
-    {
-      "data": "2026-11-25",
-      "agente": "redator",
-      "texto": "Oito posts novos, entre notícias, tutorial, análise e guias."
-    },
     {
       "data": "2026-11-25",
       "agente": "seo",
@@ -379,6 +369,16 @@
       "data": "2026-12-03",
       "agente": "seg_publicador",
       "texto": "Chrome indisponível"
+    },
+    {
+      "data": "2026-12-04",
+      "agente": "seg_animador",
+      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: botijao-perto-tomada chuveiro-trocar-resistencia "
+    },
+    {
+      "data": "2026-12-04",
+      "agente": "seg_narrador",
+      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
     }
   ]
 }
