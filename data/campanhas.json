@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-03",
+  "atualizado": "2026-12-04",
   "nota": "Arquivo do agente marketing. Uma campanha só aparece no site entre inicio e fim (horário de Brasília) e com os banners gerados por scripts/banner.py. Banners e botões levam à página /ofertas/; os links de compra são os de afiliado do data/produtos.csv. link_afiliado da campanha (página de ofertas do Mercado Livre) só entra gerado no Gerador de Links pela skill cadastrar-produtos ou pelo dono.",
   "campanhas": [
     {
@@ -22,14 +22,14 @@
       },
       "produtos": [
         "jbl-go-4",
-        "jbl-wave-buds-2",
-        "jbl-tune-buds-2",
+        "samsung-galaxy-fit3",
         "amazon-echo-dot-5",
+        "jbl-wave-buds-2",
+        "qcy-t13",
+        "huawei-band-10",
+        "jbl-tune-520bt",
         "samsung-ep-ta800-25w",
-        "baseus-gan5-30w",
-        "xiaomi-smart-band-10",
-        "jbl-go-essential-2",
-        "ugreen-pb311-10000-20w"
+        "baseus-gan5-30w"
       ],
       "cupons": [],
       "link_afiliado": "",
@@ -47,6 +47,45 @@
         "card": "banners/natal-2026-card.jpg",
         "quadrado": "banners/natal-2026-quadrado.jpg"
       }
+    },
+    {
+      "id": "ano-novo-2026",
+      "evento": "ano-novo",
+      "tema": "ano-novo",
+      "nome": "Ano Novo",
+      "titulo": "Tecnologia para viajar e virar o ano",
+      "chamada": "Power bank, carregador e smartband com nota alta para a viagem de fim de ano.",
+      "inicio": "2026-12-25",
+      "fim": "2027-01-02",
+      "prioridade": 7,
+      "ativo": true,
+      "fonte": "",
+      "banner": {
+        "selo": "ANO NOVO · VIAGEM",
+        "titulo": "Leve carga para o novo ano",
+        "chamada": "Power banks e carregadores bem avaliados.",
+        "cta": "Ver as ofertas"
+      },
+      "produtos": [
+        "anker-nano-a1259-10000",
+        "ugreen-pb312-20000",
+        "baseus-bipow2-pro-20000",
+        "anker-maggo-a1664-10000",
+        "baseus-gan5-30w",
+        "ugreen-nexode-45w-2c",
+        "xiaomi-smart-band-9-active",
+        "amazfit-bip-6"
+      ],
+      "cupons": [],
+      "link_afiliado": "",
+      "lugares": [
+        "topo",
+        "artigo",
+        "lateral",
+        "lista",
+        "fim_post",
+        "ofertas"
+      ]
     }
   ],
   "cupons_avulsos": []

@@ -127,3 +127,7 @@ Para ver mais opções, confira as [melhores smartbands custo-benefício](/posts
 ## Veredito
 
 A Mi Band 10 vale a pena para quem quer uma smartband de uso diário, com tela bonita e bateria de semanas. Se GPS é indispensável, parta para outro modelo. Veja o preço atual na ficha acima.
+
+Comprou e quer configurar? Veja [Mi Band: como conectar ao celular](/posts/mi-band-como-conectar-celular/).
+
+Em dúvida entre pulseira e relógio? Leia [Mi Band ou Redmi Watch: qual comprar](/posts/mi-band-ou-redmi-watch-qual-comprar/).

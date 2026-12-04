@@ -183,3 +183,5 @@ Mi Band é a escolha certa para a maioria: bateria de semanas e o essencial por 
 :::
 
 **Veja também** a [análise da Mi Band 10: vale a pena?](/posts/xiaomi-smart-band-10-vale-a-pena/).
+
+Só falta decidir entre os dois? Veja o comparativo [Mi Band ou Redmi Watch](/posts/mi-band-ou-redmi-watch-qual-comprar/).

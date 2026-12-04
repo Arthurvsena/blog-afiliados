@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-02T07:50",
+  "ultima_execucao": "2026-12-04T07:55",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Coordenei o dia: 3 notícias, 2 guias de compra e 1 post atualizado."
+      "tarefa": "Coordenei o dia: 5 notícias, 1 tutorial, 2 guias de compra e 1 post atualizado."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Fechei 5 pautas de notícia (Qira, Anatel, Dune, Steam, Meta) e descartei a do S26 Ultra One UI 9.5."
+      "tarefa": "Fechei 5 pautas de notícia (Muse, Android Drop, iPhone 17, Messenger Kids, Instagram) e enchi a fila com 6 pautas."
     },
     "curador": {
-      "status": "ocioso",
-      "tarefa": "Não fui chamado: os subnichos têm produtos ativos suficientes."
+      "status": "ok",
+      "tarefa": "Atualizei as sugestões de teclado branco, Motorola e tomada Intelbras sem inventar nota nem link."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi as notícias da Qira da Motorola, do roaming da Anatel e do Dune, e os guias de fone TWS JBL e de fone com ANC."
+      "tarefa": "Escrevi as 5 notícias, o tutorial da Mi Band e os guias de carregador Samsung e Mi Band x Redmi Watch."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 5 posts novos, troquei título da Qira e liguei as notícias da Anatel e os fones por links internos."
+      "tarefa": "Revisei os 8 posts novos, separei os dois guias de carregador Samsung e liguei os posts por links internos."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Atualizei o guia de fones Bluetooth baratos com links para as listas novas de JBL e ANC."
+      "tarefa": "Atualizei o guia smartband ou smartwatch com o Redmi Watch e links para os posts novos."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto e capa nos 5 posts novos."
+      "tarefa": "Pus foto e capa nos 8 posts novos e conferi a diagramação do guia de smartbands."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Conferi as ofertas dos guias de fone, pus o headset JBL no Dune e deixei Qira e Anatel sem venda forçada."
+      "tarefa": "Pus a escolha principal na 1ª tela dos guias e um carregador MagSafe leve na notícia do iPhone 17."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei notas às pautas e escrevi os textos de rede dos 5 posts novos."
+      "tarefa": "Dei notas às pautas e escrevi os textos de rede dos 8 posts."
     },
     "produtor": {
       "status": "ok",
@@ -67,8 +67,8 @@
     },
     "marketing": {
       "status": "ok",
-      "tarefa": "02/12: sem cupons novos. BF vencida removida; Natal no topo com produtos trocados (JBL, carregadores, ANC) e banners regerados.",
-      "ultima_tarefa": "2026-12-02: Natal ajustado, BF removida, banners gerados; sem cupons"
+      "tarefa": "Troquei os produtos da campanha de Natal e gerei os banners.",
+      "ultima_tarefa": "2026-12-04: Natal ajustado, Ano Novo criada; sem cupons"
     },
     "seg_testador": {
       "status": "ok",
@@ -80,41 +80,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-25",
-      "agente": "seo",
-      "texto": "Revisão de 8 posts e links de volta em posts antigos."
-    },
-    {
-      "data": "2026-11-25",
-      "agente": "vendas",
-      "texto": "Card do QCY no tutorial de TWS e ofertas nos guias novos."
-    },
-    {
-      "data": "2026-11-25",
-      "agente": "designer",
-      "texto": "Fotos, capas e componentes nos 8 posts do dia."
-    },
-    {
-      "data": "2026-11-25",
-      "agente": "viral",
-      "texto": "Textos de rede para 8 posts e para o tutorial de TWS."
-    },
-    {
-      "data": "2026-11-26",
-      "agente": "produtor",
-      "texto": "Pauta do dia (WhatsApp agendar mensagens + Xiaomi 18 Pro global) e revisão dos roteiros."
-    },
-    {
-      "data": "2026-11-26",
-      "agente": "roteirista",
-      "texto": "Roteiros do Short do WhatsApp e do longo Lá Fora, Aqui do Xiaomi 18 Pro."
-    },
-    {
-      "data": "2026-11-26",
-      "agente": "analista",
-      "texto": "Leitura de 25/11 sem visitas (Cloudflare pediu login). Google 24/11: 205 impressões (+30% sobre a média), 0 cliques, posição 14,1. Canal: 5.058 views em 28 dias."
-    },
     {
       "data": "2026-11-26",
       "agente": "curador",
@@ -372,13 +337,48 @@
     },
     {
       "data": "2026-12-04",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: botijao-perto-tomada chuveiro-trocar-resistencia "
+      "agente": "chefe",
+      "texto": "Dia fechado: 8 posts novos e 1 atualizado."
     },
     {
       "data": "2026-12-04",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+      "agente": "pesquisador",
+      "texto": "5 notícias de hoje e 6 pautas novas na fila."
+    },
+    {
+      "data": "2026-12-04",
+      "agente": "redator",
+      "texto": "8 posts escritos, de notícias a guias."
+    },
+    {
+      "data": "2026-12-04",
+      "agente": "seo",
+      "texto": "Separei os dois guias de carregador Samsung."
+    },
+    {
+      "data": "2026-12-04",
+      "agente": "vendas",
+      "texto": "Escolha principal nos guias e card leve no iPhone 17."
+    },
+    {
+      "data": "2026-12-04",
+      "agente": "designer",
+      "texto": "Fotos e capas dos 8 posts."
+    },
+    {
+      "data": "2026-12-04",
+      "agente": "viral",
+      "texto": "Textos de rede dos 8 posts."
+    },
+    {
+      "data": "2026-12-04",
+      "agente": "atualizador",
+      "texto": "Guia smartband ou smartwatch atualizado."
+    },
+    {
+      "data": "2026-12-04",
+      "agente": "curador",
+      "texto": "Sugestões de teclado, Motorola e Intelbras."
     }
   ]
 }

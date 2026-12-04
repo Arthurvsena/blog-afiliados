@@ -7286,9 +7286,10 @@
     "produtos_necessarios": 0,
     "motivo": "Pré-venda aberta nos EUA, US$ 299, 5G Verizon com 12 meses grátis, 24 h de bateria; Canaltech diz sem previsão no Brasil. Abrir a página da Meta para conferir preço e specs antes de escrever; plano pago depois dos 12 meses ainda sem preço. Termo ainda sem busca confirmada, ver palavras.json antes.",
     "prioridade": "hoje",
-    "status": "pendente",
+    "status": "descartada",
     "criada": "2026-12-02",
-    "viral": 2
+    "viral": 2,
+    "motivo_descarte": "Notícia de 02/12 sem data no Brasil; superada pelo lançamento do Muse no Brasil (03/12), que interessa mais ao leitor."
   },
   {
     "id": "dune-awakening-blood-and-ice-expansao-gratis-o-que-traz",
@@ -7424,5 +7425,279 @@
     "produtos_necessarios": 0,
     "viral": 3,
     "post": "gta-6-steam-receita-novembro-queda-alinea"
+  },
+  {
+    "id": "meta-muse-brasil-agente-ia-gratis-whatsapp-como-funciona",
+    "titulo": "Muse chega ao Brasil: o agente de IA da Meta que age por você, grátis para maiores de 18 e dentro do WhatsApp",
+    "palavra_chave": "meta muse",
+    "secundarias": [
+      "muse meta ia"
+    ],
+    "editoria": "inteligencia-artificial",
+    "tipo": "noticia",
+    "prioridade": "hoje",
+    "fontes": [
+      {
+        "nome": "Meta Brasil (Muse chega ao Brasil, 03/12)",
+        "url": "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/"
+      },
+      {
+        "nome": "Meta Brasil (parceiros, 03/12)",
+        "url": "https://about.fb.com/br/news/2026/12/muse-chega-ao-brasil-conectado-as-marcas-que-fazem-parte-do-dia-a-dia-dos-brasileiros/"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/inteligencia-artificial/muse-chega-ao-brasil-testamos-o-agente-pessoal-de-ia-da-meta/"
+      }
+    ],
+    "motivo": "Lançamento oficial no Brasil em 03/12: app Android/iOS, muse.ai e WhatsApp, em português, 18+, mais de 20 parceiros, grátis para o básico com planos pagos (preços não informados: não inventar). Conectores liberados gradualmente. Termo 'muse' não está no palavras.json (nome do produto, como o manual permite). Cuidado com promessas de exemplos da Meta; explicar privacidade (VM na nuvem, não vê senhas).",
+    "status": "publicada",
+    "criada": "2026-12-04",
+    "produtos_necessarios": 0,
+    "viral": 4,
+    "post": "meta-muse-brasil-agente-ia-gratis-whatsapp"
+  },
+  {
+    "id": "android-drop-dezembro-2026-tap-to-share-signature-27-family-hub",
+    "titulo": "Android Drop de dezembro: Tap to Share chega ao Motorola Signature 27 e Google Fotos ganha criador de vídeo",
+    "palavra_chave": "android atualização mais recente",
+    "secundarias": [
+      "atualização android atual"
+    ],
+    "editoria": "celulares",
+    "tipo": "noticia",
+    "prioridade": "hoje",
+    "fontes": [
+      {
+        "nome": "Google (December Android Drop, 01/12)",
+        "url": "https://blog.google/products-and-platforms/platforms/android/Android-Drop-December-2026/"
+      },
+      {
+        "nome": "Android (novos recursos, dezembro 2026)",
+        "url": "https://www.android.com/new-features-on-android/featured/december-2026/"
+      },
+      {
+        "nome": "Android Authority",
+        "url": "https://androidauthority.com/google-december-android-drop-all-new-features-3741530/"
+      }
+    ],
+    "motivo": "7 recursos: Tap to Share (aproximar dois Android para enviar foto/vídeo, no estilo AirDrop) em Xiaomi 17/18 Pro, Oppo Find X10 e Motorola Signature 27, Samsung 'em breve'; Família no Android (localização, assinaturas, Google One) global; video maker no Fotos global; Gemini no Android Auto. Ask Family Link só nos EUA em inglês; emoji 3D e ASL só em Android 17 selecionados. Dizer o que vale no Brasil e que não chega a todos os aparelhos. Termo real: 'android atualização mais recente' (força 1,58, sem post).",
+    "status": "publicada",
+    "criada": "2026-12-04",
+    "produtos_necessarios": 0,
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.58,
+    "viral": 2,
+    "post": "android-atualizacao-mais-recente-drop-dezembro-2026"
+  },
+  {
+    "id": "google-mais-buscados-2026-iphone-17-lidera-celulares-brasil",
+    "titulo": "iPhone 17 é o celular mais buscado do Brasil no Google em 2026; veja o top 10 dos celulares",
+    "palavra_chave": "novo iphone 17 é bom",
+    "secundarias": [
+      "novo xiaomi vs iphone 17"
+    ],
+    "editoria": "celulares",
+    "tipo": "noticia",
+    "prioridade": "hoje",
+    "fontes": [
+      {
+        "nome": "Google Brasil (produtos mais buscados de 2026, 02/12)",
+        "url": "https://blog.google/intl/pt-br/do-minecraft-ao-crocs-do-relampago-mcqueen-os-produtos-mais-buscados-de-2026/"
+      },
+      {
+        "nome": "Oficina da Net",
+        "url": "https://www.oficinadanet.com.br/smartphones/74649-celulares-mais-procurado-google-2026"
+      }
+    ],
+    "motivo": "Tema Apple (mural #152). Ranking geral de 100 produtos (jan-out, volume e aceleração de buscas, não vendas): iPhone 17 em 4º, iPhone 16 em 5º, iPhone 18 em 22º, Galaxy S25 28º, POCO X8 Pro 41º, Moto G 45º, Galaxy S26 51º, POCO X7 Pro 52º, Xiaomi 17 Pro Max 55º, Galaxy A17 92º. Não é ranking de vendas; Google não dá número de buscas. Linkar análises de iPhone 11 a 14 e o guia iPhone novo ou recondicionado.",
+    "status": "publicada",
+    "criada": "2026-12-04",
+    "produtos_necessarios": 0,
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.0,
+    "viral": 5,
+    "post": "iphone-17-celular-mais-buscado-google-2026-brasil"
+  },
+  {
+    "id": "messenger-kids-vira-messenger-pais-veem-mais-mensagens-limite-diario",
+    "titulo": "Messenger Kids deixa de ser app separado: pais passam a ver texto, áudio e GIF e podem definir limite diário",
+    "palavra_chave": "messenger kids",
+    "secundarias": [
+      "controle parental messenger"
+    ],
+    "editoria": "tecnologia",
+    "tipo": "noticia",
+    "prioridade": "hoje",
+    "fontes": [
+      {
+        "nome": "Meta Brasil (Messenger Kids, 03/12)",
+        "url": "https://about.fb.com/br/news/2026/12/novas-atualizacoes-de-messenger-kids-uma-experiencia-mais-simples-para-os-pais-com-maior-controle/"
+      },
+      {
+        "nome": "Meta (comunicado global, 03/12)",
+        "url": "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/"
+      },
+      {
+        "nome": "MacMagazine",
+        "url": "https://macmagazine.com.br/post/2026/12/03/meta-integra-contas-infantis-ao-messenger-e-aprimora-controles-parentais/"
+      }
+    ],
+    "motivo": "Serviço do dia a dia para pais. Fatos: vira experiência dentro do Messenger; Central da Família mostra texto/áudio/GIF e mensagens removidas; limite diário; migração gradual 'nos próximos meses' com aviso por e-mail; conversas sem criptografia de ponta a ponta; sem IA, anúncios ou feed. Países/data no Brasil não informados na fonte: não afirmar data local. Termo não está no palavras.json (nome do produto).",
+    "status": "publicada",
+    "criada": "2026-12-04",
+    "produtos_necessarios": 0,
+    "viral": 3,
+    "post": "messenger-kids-vira-messenger-pais-veem-mais-mensagens-limite-diario"
+  },
+  {
+    "id": "instagram-rotulo-ia-imagem-realista-alcance-limitado-regra-2-dezembro",
+    "titulo": "Instagram vai limitar o alcance de imagem de IA sem rótulo: o que precisa marcar e como rotular",
+    "palavra_chave": "instagram ia rótulo",
+    "secundarias": [
+      "instagram conteúdo gerado por ia"
+    ],
+    "editoria": "tecnologia",
+    "tipo": "noticia",
+    "prioridade": "hoje",
+    "fontes": [
+      {
+        "nome": "Instagram para criadores (rótulos de IA, 02/12)",
+        "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+      },
+      {
+        "nome": "Meta (Facebook Dating com Instagram, 02/12)",
+        "url": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/"
+      },
+      {
+        "nome": "MacMagazine",
+        "url": "https://macmagazine.com.br/post/2026/12/03/instagram-ganha-integracao-com-o-facebook-dating-e-novas-regras-para-posts-com-ia/"
+      }
+    ],
+    "motivo": "Afeta quem posta no Instagram. Fatos: a partir de 02/12, imagem fotorrealista, vídeo e áudio realistas feitos com IA sem rótulo saem das recomendações; reincidência deixa o perfil inelegível; dá para ativar o rótulo ao publicar ou pedir revisão; edição leve e conteúdo estilizado (desenho, animação) não exigem. A fonte não diz se vale por região: tratar como anúncio global sem afirmar o Brasil. Termo não está no palavras.json (assunto como se busca).",
+    "status": "publicada",
+    "criada": "2026-12-04",
+    "produtos_necessarios": 0,
+    "viral": 4,
+    "post": "instagram-rotulo-ia-imagem-realista-alcance-limitado-regra-2-dezembro"
+  },
+  {
+    "id": "headset-gamer-havit-h2002d-vale-a-pena",
+    "titulo": "Headset gamer Havit H2002d vale a pena? O que esperar",
+    "palavra_chave": "headset gamer havit h2002d",
+    "secundarias": [
+      "headset gamer havit"
+    ],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 2.78,
+    "subnicho": "acessorios-gamer",
+    "tipo": "review",
+    "produtos_necessarios": 1,
+    "motivo": "Termo com Google e ML, cauda longa com modelo ativo no catalogo (havit-h2002d). Variacao \"headset gamer havit\" tem forca 4,03. Linkar melhores-headsets-gamer-baratos.",
+    "status": "pendente",
+    "criada": "2026-12-04"
+  },
+  {
+    "id": "carregador-usb-c-samsung-qual-comprar",
+    "titulo": "Carregador USB-C para Samsung: qual comprar e quantos watts o seu celular aceita",
+    "palavra_chave": "carregador usb c samsung",
+    "secundarias": [
+      "carregador turbo samsung"
+    ],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 3.7,
+    "subnicho": "power-banks-carregadores",
+    "tipo": "lista",
+    "produtos_necessarios": 3,
+    "motivo": "Forca 3,7 em Google e ML, sem post. Produtos ativos: samsung-ep-ta800-25w, ugreen-nexode-30w-cd226, baseus-gan5-30w. Reforca o Galaxy A07 (posicao 18,5). Linkar listas de energia.",
+    "status": "publicada",
+    "criada": "2026-12-04",
+    "post": "carregador-usb-c-samsung-qual-comprar"
+  },
+  {
+    "id": "mi-band-como-conectar-celular",
+    "titulo": "Como conectar a Mi Band ao celular (Android e iPhone) passo a passo",
+    "palavra_chave": "mi band como conectar",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.25,
+    "editoria": "tutoriais",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Tutorial perene em editoria com poucos posts; tutoriais trazem os cliques do Google. Linkar mi-band-10-ou-galaxy-fit-3 e mi-band-ou-huawei-band.",
+    "status": "publicada",
+    "criada": "2026-12-04",
+    "post": "mi-band-como-conectar-celular"
+  },
+  {
+    "id": "fone-bluetooth-compativel-iphone-guia",
+    "titulo": "Fone Bluetooth para iPhone: precisa ser da Apple? Como escolher",
+    "palavra_chave": "fone bluetooth compativel iphone",
+    "secundarias": [
+      "fone de ouvido sem fio para iphone",
+      "fone de ouvido sem fio iphone",
+      "fone bluetooth iphone"
+    ],
+    "fontes_termo": [
+      "mercadolivre",
+      "google"
+    ],
+    "forca": 3.38,
+    "subnicho": "fones-caixas-bluetooth",
+    "tipo": "guia",
+    "produtos_necessarios": 0,
+    "motivo": "Aposta Apple/TWS do plano: \"fone bluetooth iphone\" forca 3,38 em Google e ML. Guia sem produto, funil para melhores-fones-tws-bluetooth e tutoriais de TWS.",
+    "status": "pendente",
+    "criada": "2026-12-04"
+  },
+  {
+    "id": "mi-band-ou-redmi-watch-qual-comprar",
+    "titulo": "Mi Band ou Redmi Watch: qual vale mais a pena",
+    "palavra_chave": "mi band ou redmi watch",
+    "secundarias": [
+      "mi band vs redmi watch"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.92,
+    "subnicho": "smartwatches-smartbands",
+    "tipo": "comparativo",
+    "produtos_necessarios": 2,
+    "motivo": "Comparativo com termo real e dois produtos ativos (xiaomi-smart-band-10, xiaomi-redmi-watch-5-active). Linkar os outros comparativos de band.",
+    "status": "publicada",
+    "criada": "2026-12-04",
+    "post": "mi-band-ou-redmi-watch-qual-comprar"
+  },
+  {
+    "id": "fone-tws-e-bom-original-como-identificar",
+    "titulo": "Fone TWS e bom? Como saber se e original e vale a compra",
+    "palavra_chave": "fone tws é bom",
+    "secundarias": [
+      "fone tws original",
+      "fone bluetooth original"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 2.42,
+    "subnicho": "fones-caixas-bluetooth",
+    "tipo": "guia",
+    "produtos_necessarios": 0,
+    "motivo": "Intencao de compra com duvida (forca 2,42 + variacoes de \"original\"). Guia sem produto; linkar tutoriais de TWS e listas de TWS.",
+    "status": "pendente",
+    "criada": "2026-12-04"
   }
 ]

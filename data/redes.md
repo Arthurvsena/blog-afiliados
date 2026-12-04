@@ -2,6 +2,94 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-04 · Mi Band ou Redmi Watch: qual vale mais a pena em 2026
+Link: https://nexustechai.com.br/posts/mi-band-ou-redmi-watch-qual-comprar/
+- WhatsApp: Mi Band 10 ou Redmi Watch 5 Active? A Band 10 tem AMOLED e até 3 semanas de bateria; o Redmi Watch tem chamada Bluetooth e tela de 2". Qual levar: https://nexustechai.com.br/posts/mi-band-ou-redmi-watch-qual-comprar/
+- X: Mi Band 10 ou Redmi Watch 5 Active? Band: AMOLED e até 3 semanas de bateria. Redmi Watch: tela de 2" e chamadas Bluetooth confirmadas. Comparativo com quem deve levar cada um: https://nexustechai.com.br/posts/mi-band-ou-redmi-watch-qual-comprar/
+- Instagram (legenda): Mi Band ou Redmi Watch, qual comprar?
+  Band 10: tela AMOLED e até 3 semanas de bateria.
+  Redmi Watch 5 Active: tela de 2" e chamadas Bluetooth.
+  Três perguntas resolvem a escolha. Link na bio.
+  #miband #redmiwatch #smartband
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Mi Band ou Redmi Watch: qual comprar?" [2-8 s] A Band 10 tem AMOLED e até 3 semanas de bateria. [8-14 s] O Redmi Watch 5 Active tem tela de 2" e atende chamada pelo pulso. [14-17 s] Odeia carregar? Band. Atende ligação no pulso? Redmi Watch. [17-20 s] "Comparativo completo no link da bio."
+
+## 2026-12-04 · Carregador USB-C Samsung: qual comprar e quantos watts usar
+Link: https://nexustechai.com.br/posts/carregador-usb-c-samsung-qual-comprar/
+- WhatsApp: Antes de comprar carregador pro Galaxy: A07 e A16 carregam a 25 W, A56 e A36 a 45 W. Mais watts não deixa mais rápido. Veja qual levar: https://nexustechai.com.br/posts/carregador-usb-c-samsung-qual-comprar/
+- X: Galaxy A07 e A16 aceitam 25 W; A36 e A56, 45 W. Carregador de potência maior não acelera nada, o celular puxa só o que aguenta. Guia com qual comprar e o cabo certo: https://nexustechai.com.br/posts/carregador-usb-c-samsung-qual-comprar/
+- Instagram (legenda): Vai comprar carregador pro seu Galaxy?
+  Galaxy A07 e A16: 25 W. A36 e A56: 45 W.
+  Pagar por mais watts que o celular aceita é dinheiro jogado fora.
+  Veja o carregador certo para cada modelo, e o cabo que não limita a carga. Link na bio.
+  #samsung #galaxy #carregador
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Carregador de 45 W deixa seu Galaxy mais rápido? Depende." [2-8 s] A07 e A16 aceitam 25 W; A36 e A56 chegam a 45 W. [8-14 s] O celular puxa só o que aguenta, então mais watts não acelera. [14-17 s] E cabo fraco limita qualquer carregador. [17-20 s] "Guia completo no link da bio."
+
+## 2026-12-04 · Mi Band: como conectar ao celular (Android e iPhone)
+Link: https://nexustechai.com.br/posts/mi-band-como-conectar-celular/
+- WhatsApp: Mi Band 10 não conecta? Use o app Mi Fitness, não o Zepp Life (a Xiaomi diz que não é compatível). Passo a passo para Android e iPhone: https://nexustechai.com.br/posts/mi-band-como-conectar-celular/
+- X: Mi Band 10 não pareia? O app certo é o Mi Fitness; segundo a Xiaomi, a Smart Band 10 não é compatível com o Zepp Life. Passo a passo para Android e iPhone e o que fazer se falhar: https://nexustechai.com.br/posts/mi-band-como-conectar-celular/
+- Instagram (legenda): Mi Band não conecta no celular?
+  Baixou o Zepp Life? Esse é o app errado para a Mi Band 10.
+  Use o Mi Fitness, entre com a conta Xiaomi e toque no check da pulseira.
+  Vale para Android e iPhone.
+  #miband #xiaomi #smartband
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Sua Mi Band não conecta? Pode ser o app errado." [2-8 s] A Mi Band 10 só funciona com o Mi Fitness, não com o Zepp Life. [8-14 s] Entre com a conta Xiaomi, adicione o dispositivo e toque no check da pulseira. [14-17 s] No iPhone tem uma confirmação extra em Parear. [17-20 s] "Passo a passo no link da bio."
+
+## 2026-12-04 · Instagram IA rótulo: foto de IA sem aviso perde alcance
+Link: https://nexustechai.com.br/posts/instagram-rotulo-ia-imagem-realista-alcance-limitado-regra-2-dezembro/
+- WhatsApp: O Instagram passou a limitar o alcance de foto realista feita com IA sem rótulo (regra de 2/12). Quem repete pode sair das recomendações. Como rotular: https://nexustechai.com.br/posts/instagram-rotulo-ia-imagem-realista-alcance-limitado-regra-2-dezembro/
+- X: Instagram agora limita o alcance de imagem fotorrealista de IA sem rótulo, e quem repete o erro pode perder as recomendações do perfil. Ainda não está claro se vale no Brasil. Como rotular: https://nexustechai.com.br/posts/instagram-rotulo-ia-imagem-realista-alcance-limitado-regra-2-dezembro/
+- Instagram (legenda): Postou foto feita com IA sem avisar?
+  Desde 2/12 o Instagram limita o alcance de imagem realista sem rótulo.
+  Reincidente pode perder as recomendações do perfil.
+  Rotular leva um toque na hora de publicar.
+  #instagram #inteligenciaartificial #criadoresdeconteudo
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Foto de IA sem rótulo agora perde alcance no Instagram." [2-8 s] A regra vale desde 2 de dezembro e inclui imagem fotorrealista. [8-14 s] Quem repete pode sair das recomendações. [14-17 s] Ainda sem confirmação para o Brasil. [17-20 s] "Como rotular no link da bio."
+
+## 2026-12-04 · Messenger Kids vira perfil no Messenger e pais veem mais
+Link: https://nexustechai.com.br/posts/messenger-kids-vira-messenger-pais-veem-mais-mensagens-limite-diario/
+- WhatsApp: O Messenger Kids vai virar perfil dentro do Messenger: pais passam a ver texto, áudio e GIF dos filhos e a definir limite diário. Sem data para o Brasil. https://nexustechai.com.br/posts/messenger-kids-vira-messenger-pais-veem-mais-mensagens-limite-diario/
+- X: Messenger Kids deixa de ser app separado: pais passam a ver texto, áudio e GIF e a definir limite diário de uso. Conversas seguem sem criptografia de ponta a ponta. Sem data para o Brasil: https://nexustechai.com.br/posts/messenger-kids-vira-messenger-pais-veem-mais-mensagens-limite-diario/
+- Instagram (legenda): Seu filho usa o Messenger Kids? Vai mudar.
+  Pais passam a ver texto, áudio e GIF das conversas.
+  Também dá para definir limite diário de uso.
+  A Meta ainda não deu data para o Brasil.
+  #messengerkids #controleparental #meta
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu filho usa o Messenger Kids? Os pais vão ver mais." [2-8 s] O app vira perfil dentro do Messenger. [8-14 s] Pais veem texto, áudio e GIF e definem limite diário. [14-17 s] Mas sem criptografia e sem data para o Brasil. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-04 · Novo iPhone 17 é bom? É o mais buscado do Google em 2026
+Link: https://nexustechai.com.br/posts/iphone-17-celular-mais-buscado-google-2026-brasil/
+- WhatsApp: O iPhone 17 é o celular mais buscado do Google no Brasil em 2026 (4º entre 100 produtos). O iPhone 18, que nem saiu, está em 22º. Lista completa: https://nexustechai.com.br/posts/iphone-17-celular-mais-buscado-google-2026-brasil/
+- X: iPhone 17 é o celular mais buscado do Google Brasil em 2026: 4º lugar geral, atrás de Minecraft, passagens e PS5. O iPhone 18, ainda não lançado, aparece em 22º. Ranking mede busca, não venda: https://nexustechai.com.br/posts/iphone-17-celular-mais-buscado-google-2026-brasil/
+- Instagram (legenda): O iPhone 17 é o celular mais buscado do Google no Brasil em 2026.
+  4º lugar entre 100 produtos.
+  O iPhone 18, que nem existe ainda, aparece em 22º.
+  Mas atenção: ranking de busca mede curiosidade, não venda.
+  #iphone17 #apple #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "O celular mais buscado do Google no Brasil é este." [2-8 s] iPhone 17, 4º lugar entre 100 produtos de 2026. [8-14 s] O iPhone 18, que nem foi lançado, já está em 22º. [14-17 s] Mas o ranking mede curiosidade, não vendas. [17-20 s] "Lista dos 10 celulares no link da bio."
+
+## 2026-12-04 · Android atualização mais recente: o que vale no Brasil
+Link: https://nexustechai.com.br/posts/android-atualizacao-mais-recente-drop-dezembro-2026/
+- WhatsApp: O Drop de dezembro do Android traz o Tap to Share (encostar dois celulares para enviar), mas exige Android 17 e a Samsung ainda não tem data. O que vale aqui: https://nexustechai.com.br/posts/android-atualizacao-mais-recente-drop-dezembro-2026/
+- X: Android de dezembro: Tap to Share (envio por toque), criador de vídeos no Google Fotos e painel do Grupo Familiar. Tap to Share pede Android 17 e a Samsung ficou sem data. O que vale no Brasil: https://nexustechai.com.br/posts/android-atualizacao-mais-recente-drop-dezembro-2026/
+- Instagram (legenda): O Android de dezembro deixa você enviar arquivos só encostando dois celulares.
+  É o Tap to Share, que exige Android 17.
+  Samsung ainda está sem data, segundo o Google.
+  Fotos e Grupo Familiar já chegam a quase todo mundo.
+  #android #google #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu Android agora envia arquivo só encostando no outro." [2-8 s] É o Tap to Share, do Drop de dezembro: fotos, vídeos e contatos por toque. [8-14 s] Mas exige Android 17, e a Samsung está "em breve", sem data. [14-17 s] O criador de vídeos do Google Fotos já vale para todos. [17-20 s] "Lista completa no link da bio."
+
+## 2026-12-04 · Meta Muse chega ao Brasil: agente de IA grátis, no WhatsApp
+Link: https://nexustechai.com.br/posts/meta-muse-brasil-agente-ia-gratis-whatsapp/
+- WhatsApp: A Meta lançou no Brasil o Muse, agente de IA grátis (maiores de 18) que faz tarefas por você e pede aprovação antes de mandar e-mail ou comprar. Antes de conectar conta, leia: https://nexustechai.com.br/posts/meta-muse-brasil-agente-ia-gratis-whatsapp/
+- X: Meta Muse chegou ao Brasil: agente de IA que age por você (e-mail, preços, viagens), grátis na maior parte do uso. Pede aprovação antes de comprar. Nos EUA houve falhas de privacidade: https://nexustechai.com.br/posts/meta-muse-brasil-agente-ia-gratis-whatsapp/
+- Instagram (legenda): A Meta lançou o Muse no Brasil.
+  É um agente de IA que faz tarefas, não só responde.
+  Grátis na maior parte do uso, para maiores de 18.
+  Pede sua aprovação antes de enviar e-mail ou comprar.
+  #meta #inteligenciaartificial #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "A Meta lançou no Brasil uma IA que faz tarefas por você." [2-8 s] O Muse manda e-mail, compara preço e busca voo, e é grátis na maior parte do uso. [8-14 s] Ações sensíveis pedem sua aprovação, mas nos EUA já houve falha de privacidade. [14-17 s] Dica: não conecte banco nem e-mail de trabalho de cara. [17-20 s] "Detalhes no link da bio."
+
 ## 2026-12-03 · Caixa de som Bluetooth potente: 10 W RMS, IPX7 e bateria
 Link: https://nexustechai.com.br/posts/caixa-de-som-bluetooth-potente-o-que-olhar/
 - WhatsApp: Watts na caixa Bluetooth enganam: só vale RMS. E IPX7 não é para deixar na piscina. O que olhar na ficha: https://nexustechai.com.br/posts/caixa-de-som-bluetooth-potente-o-que-olhar/
@@ -357,92 +445,3 @@ Link: https://nexustechai.com.br/posts/celular-cyber-monday-2026-vale-esperar-30
   Passo a passo para decidir no link da bio.
   #cybermonday #celular #blackfriday
 - TikTok/Reels (roteiro de 20 s): [0-2 s] "Esperar a Cyber Monday por um celular?" [2-8 s] Fato 1: cai em 30/11, fim da campanha do Mercado Livre. [8-14 s] Fato 2: ainda não há lista nem preço divulgados. [14-18 s] Fato 3: anote o preço de hoje e compare na segunda. [18-20 s] "Guia no link da bio."
-
-## 2026-11-28 · OpenAI Apple processo: contra-ataque com 12 acusações
-Link: https://nexustechai.com.br/posts/openai-contraataca-apple-processo-segredos-industriais-fornecedores/
-- WhatsApp: A OpenAI processou a Apple de volta: 12 acusações, entre elas roubo de segredos e pressão sobre fornecedores. A Apple nega. É alegação, nada foi julgado: https://nexustechai.com.br/posts/openai-contraataca-apple-processo-segredos-industriais-fornecedores/
-- X: OpenAI contra-ataca a Apple na Justiça: 12 causas, com acusação de roubo de segredos e pressão a fornecedores. A Apple nega e fala em distração. Julgamento só em 19/7/2027. https://nexustechai.com.br/posts/openai-contraataca-apple-processo-segredos-industriais-fornecedores/
-- Instagram (legenda): A OpenAI processou a Apple de volta.
-  São 12 causas, incluindo segredos comerciais e pressão sobre fornecedores.
-  A Apple nega. Tudo é alegação, o julgamento é só em 2027.
-  Detalhes no link da bio.
-  #openai #apple #ia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "A OpenAI processou a Apple de volta." [2-8 s] Fato 1: 12 acusações, entre elas roubo de segredos. [8-14 s] Fato 2: diz que a Apple pressionou fornecedores. [14-18 s] Fato 3: a Apple nega; julgamento em 19/7/2027. [18-20 s] "Resumo no link da bio."
-
-## 2026-11-27 · Carregador USB-C para notebook: quantos watts você precisa
-Link: https://nexustechai.com.br/posts/carregador-usb-c-notebook-qual-comprar-watts/
-- WhatsApp: Carregador de celular carrega notebook? Só com Power Delivery e watts perto do original. Com pouco, a bateria cai até ligado na tomada: https://nexustechai.com.br/posts/carregador-usb-c-notebook-qual-comprar-watts/
-- X: Carregador USB-C para notebook: precisa ter Power Delivery e watts perto do original. 30 W serve ultrabook, 45 W é mais seguro. Mais watts não estraga; menos, atrapalha. https://nexustechai.com.br/posts/carregador-usb-c-notebook-qual-comprar-watts/
-- Instagram (legenda): Seu notebook carrega por USB-C?
-  Só se o carregador tiver Power Delivery e watts perto do original.
-  Mais watts não faz mal; menos deixa a carga lenta.
-  Guia de 30 W e 45 W no link da bio.
-  #carregador #notebook #usbc
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Carregador de celular carrega notebook?" [2-8 s] Fato 1: precisa de USB-C com Power Delivery. [8-14 s] Fato 2: com poucos watts a bateria cai até ligado na tomada. [14-18 s] Fato 3: mais watts que o original não faz mal. [18-20 s] "Guia no link da bio."
-
-## 2026-11-27 · Teclado mecânico ou magnético: qual vale para jogar?
-Link: https://nexustechai.com.br/posts/teclado-mecanico-ou-magnetico-qual-escolher/
-- WhatsApp: Teclado magnético é melhor que mecânico? Só para quem joga FPS competitivo. Para o resto, o mecânico basta e custa menos: https://nexustechai.com.br/posts/teclado-mecanico-ou-magnetico-qual-escolher/
-- X: Teclado magnético vs mecânico: o rapid trigger dá ganho de milissegundos, só útil em FPS competitivo. Para jogar no dia a dia, um bom mecânico resolve e custa menos. https://nexustechai.com.br/posts/teclado-mecanico-ou-magnetico-qual-escolher/
-- Instagram (legenda): Teclado magnético vale a pena?
-  Só se você joga FPS competitivo toda semana.
-  O rapid trigger ganha milissegundos; o mecânico ainda basta para a maioria.
-  Checklist de 4 perguntas no link da bio.
-  #tecladogamer #setupgamer #valorant
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Teclado magnético ou mecânico?" [2-8 s] Fato 1: o magnético mede até onde você apertou a tecla. [8-14 s] Fato 2: o rapid trigger ganha só milissegundos. [14-18 s] Fato 3: fora do FPS competitivo, o mecânico basta. [18-20 s] "Checklist no link da bio."
-
-## 2026-11-27 · Vale a pena comprar o iPhone 14 em 2026? Só até R$ 3.000
-Link: https://nexustechai.com.br/posts/analise-iphone-14-vale-a-pena-em-2026/
-- WhatsApp: iPhone 14 em 2026 ainda vale? Só abaixo de R$ 3.000, com nota fiscal. Ele está no iOS 27, mas tem Lightning, 60 Hz e não tem Apple Intelligence: https://nexustechai.com.br/posts/analise-iphone-14-vale-a-pena-em-2026/
-- X: iPhone 14 em 2026: está na lista do iOS 27, mas usa Lightning, tela de 60 Hz e não tem Apple Intelligence. Só compensa abaixo de uns R$ 3.000. https://nexustechai.com.br/posts/analise-iphone-14-vale-a-pena-em-2026/
-- Instagram (legenda): iPhone 14 ainda vale a pena em 2026?
-  Só abaixo de uns R$ 3.000, com nota fiscal e garantia.
-  Está no iOS 27, mas tem Lightning, 60 Hz e não tem Apple Intelligence.
-  Checklist de compra no link da bio.
-  #iphone14 #iphone #blackfriday
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "iPhone 14 em 2026: vale ou não?" [2-8 s] Fato 1: está na lista do iOS 27. [8-14 s] Fato 2: Lightning, 60 Hz e sem Apple Intelligence. [14-18 s] Fato 3: só abaixo de uns R$ 3.000. [18-20 s] "Checklist no link da bio."
-
-## 2026-11-27 · Gemini Google usar grátis: R$ 0, sem cartão e com limite
-Link: https://nexustechai.com.br/posts/gemini-google-como-usar-gratis/
-- WhatsApp: O Gemini do Google é de graça: basta uma Conta Google, sem cartão. O limite renova a cada 5 horas. Passo a passo: https://nexustechai.com.br/posts/gemini-google-como-usar-gratis/
-- X: Dá para usar o Gemini de graça só com Conta Google: R$ 0, imagens, Deep Research e voz. O limite renova a cada 5 horas e tem teto semanal. https://nexustechai.com.br/posts/gemini-google-como-usar-gratis/
-- Instagram (legenda): O Gemini do Google é de graça, sem cartão.
-  Só precisa de uma Conta Google.
-  Inclui imagens, Deep Research e Gemini Live, com limite de uso.
-  Passo a passo no link da bio.
-  #gemini #inteligenciaartificial #google
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Gemini de graça: como usar." [2-8 s] Fato 1: só Conta Google, sem cartão. [8-14 s] Fato 2: imagens, pesquisa e voz no plano de R$ 0. [14-18 s] Fato 3: limite renova a cada 5 horas. [18-20 s] "Passo a passo no link da bio."
-
-## 2026-11-27 · Celular até 2000 na Black Friday: 13 modelos para olhar
-Link: https://nexustechai.com.br/posts/celular-ate-2000-reais-black-friday-2026-modelos-para-olhar/
-- WhatsApp: Vai comprar celular até R$ 2.000 hoje? O Canaltech diz o preço que vale em 13 modelos: Galaxy A57 até R$ 1.800, Moto G86 perto de R$ 1.500. Acima disso, espere: https://nexustechai.com.br/posts/celular-ate-2000-reais-black-friday-2026-modelos-para-olhar/
-- X: Celular até R$ 2.000 na Black Friday: o Canaltech lista 13 modelos com meta de preço. Galaxy A57 até R$ 1.800, Moto G86 R$ 1.500, Galaxy A26 5G até R$ 1.000. Metas, não ofertas. https://nexustechai.com.br/posts/celular-ate-2000-reais-black-friday-2026-modelos-para-olhar/
-- Instagram (legenda): Quanto pagar em celular até R$ 2.000 na Black Friday?
-  Galaxy A57: até R$ 1.800. Moto G86: R$ 1.500 ou menos.
-  Galaxy A26 5G: meta de R$ 1.000, segundo o Canaltech.
-  São metas do veículo, não ofertas confirmadas. Lista completa no link da bio.
-  #blackfriday #celular #smartphone
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Celular até R$ 2.000: não pague mais que isso." [2-8 s] Fato 1: Galaxy A57 vale até R$ 1.800. [8-14 s] Fato 2: Moto G86 perto de R$ 1.500. [14-18 s] Fato 3: Galaxy A26 5G só abaixo de R$ 1.000. [18-20 s] "Metas do Canaltech, lista no link da bio."
-
-## 2026-11-27 · Novo Galaxy A57 na Black Friday: 128 GB bom até R$ 1.700
-Link: https://nexustechai.com.br/posts/galaxy-a57-black-friday-2026-quanto-pagar-faixas-de-preco/
-- WhatsApp: Vai comprar o Galaxy A57 na Black Friday? Pelo Canaltech, o 128 GB só é "excelente" perto de R$ 1.700 e o 256 GB perto de R$ 2.150. Ele lançou a R$ 3.599: https://nexustechai.com.br/posts/galaxy-a57-black-friday-2026-quanto-pagar-faixas-de-preco/
-- X: Galaxy A57 na Black Friday: segundo o Canaltech, 128 GB é preço excelente até R$ 1.700 e 256 GB até R$ 2.150 (lançou a R$ 3.599). Cuidado com cupom e Pix. https://nexustechai.com.br/posts/galaxy-a57-black-friday-2026-quanto-pagar-faixas-de-preco/
-- Instagram (legenda): Quanto pagar no Galaxy A57 na Black Friday?
-  128 GB: excelente até R$ 1.700, segundo o Canaltech.
-  256 GB: excelente até R$ 2.150.
-  Muita oferta exige cupom e Pix. Detalhes no link da bio.
-  #galaxya57 #blackfriday #samsung
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Galaxy A57: quanto pagar hoje?" [2-8 s] Fato 1: lançou a R$ 3.599 em abril. [8-14 s] Fato 2: 128 GB excelente até R$ 1.700, 256 GB até R$ 2.150. [14-18 s] Fato 3: cupom e Pix mudam o preço. [18-20 s] "Link na bio."
-
-## 2026-11-27 · Gemini Google para estudantes: 12 meses grátis até 31/12
-Link: https://nexustechai.com.br/posts/gemini-google-para-estudantes-ai-plus-12-meses-ate-31-dezembro/
-- WhatsApp: Universitário? O Google dá 12 meses do Gemini AI Plus de graça, com 400 GB na nuvem, se resgatar até 31/12. Depois cobra R$ 24,99 por mês se você não cancelar: https://nexustechai.com.br/posts/gemini-google-para-estudantes-ai-plus-12-meses-ate-31-dezembro/
-- X: O Google dá 12 meses do Gemini AI Plus para universitários no Brasil, resgate até 31/12. Vêm 400 GB de nuvem. Depois, R$ 24,99 por mês se não cancelar. https://nexustechai.com.br/posts/gemini-google-para-estudantes-ai-plus-12-meses-ate-31-dezembro/
-- Instagram (legenda): Estudante universitário? O Gemini AI Plus está grátis por 12 meses.
-  Resgate só até 31 de dezembro, com 400 GB de armazenamento.
-  Atenção: depois do ano grátis, a cobrança é de R$ 24,99 por mês.
-  Passo a passo no link da bio.
-  #gemini #estudantes #inteligenciaartificial
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Universitário ganha Gemini grátis por 1 ano." [2-8 s] Fato 1: plano AI Plus, 12 meses, 400 GB de nuvem. [8-14 s] Fato 2: resgate só até 31/12, com verificação de estudante. [14-18 s] Fato 3: depois cobra R$ 24,99 por mês, cancele antes. [18-20 s] "Passo a passo no link da bio."
-

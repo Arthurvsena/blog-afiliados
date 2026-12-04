@@ -204,3 +204,5 @@ Smart Band 10 para bateria e tela, Galaxy Fit3 para quem quer o histórico de co
 **Outra comparação popular:** [Mi Band vs Huawei Band](/posts/mi-band-ou-huawei-band-qual-comprar/), com bateria, tela e compatibilidade lado a lado.
 
 Veja também a [análise da Mi Band 10: vale a pena?](/posts/xiaomi-smart-band-10-vale-a-pena/).
+
+Já tem a pulseira? Veja [Mi Band: como conectar ao celular](/posts/mi-band-como-conectar-celular/).

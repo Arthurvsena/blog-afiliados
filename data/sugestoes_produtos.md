@@ -2,6 +2,34 @@
 
 O curador escreve aqui os produtos que vale cadastrar em data/produtos.csv.
 
+## Sugestões de 2026-12-04 (4 pautas travadas)
+
+**Aviso:** o ML bloqueia leitura aqui (403), então nota e avaliações do ML NÃO foram conferidas. Nenhuma nota, preço ou link foi inventado: os campos PRECO, NOTA e AVAL ficam para o cadastrador preencher no anúncio. Regra: só cadastrar com 200+ avaliações, 4,5+ e Anatel.
+
+### acessorios-gamer: teclado gamer branco (`teclado-gamer-branco-qual-comprar`)
+- **Teclado Sem Fio Mecânico Gamer Redragon Kumara Pro RGB, branco (K552RGB-BRS-W)** (Redragon). Por que: é a versão branca do Kumara Pro que já está ativo no CSV (preto, 473 avaliações), marca conhecida. Confirmado na KaBuM: branco, ABNT2, TKL, USB/sem fio/Bluetooth, switch Blue, RGB por tecla, hot-swappable, 12 meses de garantia. Na KaBuM está sem estoque e com só 3 avaliações (não vale como prova); ML não conferido. Cadastrar só se o anúncio do ML da versão branca tiver 200+ avaliações próprias (cuidado: ML às vezes junta variações de cor).
+  Busca no ML: `Teclado Redragon Kumara Pro K552RGB-BRS-W branco`
+  Linha pronta para o CSV (só falta o link):
+  `redragon-kumara-pro-branco,acessorios-gamer,Teclado Mecânico Redragon Kumara Pro Sem Fio Branco Switch Blue ABNT2,Redragon,PRECO,NOTA,AVAL,COLE_O_LINK,,Branco ABNT2 TKL;USB, sem fio e Bluetooth;Switch Blue hot-swappable;RGB por tecla,sim`
+- **Teclado Mecânico Redragon Pollux 75% RGB branco (switch Blue, ABNT2)** (Redragon). Por que: segundo branco da marca, aparece em vários anúncios do ML. Ficha técnica NÃO lida em fonte do fabricante; só cadastre depois de confirmar no anúncio. Sem linha de CSV até lá.
+  Busca no ML: `Teclado Redragon Pollux 75% branco ABNT2`
+- Alternativa se nenhum passar de 200: Redragon Fizz K617 (ativo, cinza e branco) como 1 opção, e o seo ajusta a pauta para 1 produto + o K617. Também vistos sem ficha: Redragon Shiva K512W (layout inglês, evitar), Ashe K626 branco, Lakshmi Daylight.
+
+### power-banks-carregadores: carregador Motorola (`carregador-turbo-motorola-qual-comprar`)
+- Sem produto novo seguro. Achados: a loja oficial Motorola no ML tem o Carregador Motorola Turbo Power 30 W (linha G) e o Carregador Motorola 30 W para iPhone, mas **a contagem de avaliações não apareceu**. Pichau mostra o 30 W com 0 avaliações. Um anúncio de terceiro "para Motorola 30 W" tem 4,7 com 83 avaliações: reprovado e não é Motorola. O Duo 50 W segue reprovado (127 avaliações em 11-27).
+  Busca no ML: `Carregador Motorola Turbo Power 30W USB-C loja oficial Motorola`
+  Sem linha de CSV: preencha só se o anúncio da loja oficial mostrar 200+ avaliações e Anatel.
+- Recomendação: o dono manda 2 links Motorola da loja oficial, ou a pauta vira guia comparativo com 1 Motorola mais os ativos (Samsung 25 W, Ugreen 30 W, Baseus 30 W).
+
+### casa-inteligente: tomada Intelbras (`tomada-inteligente-intelbras-vale-a-pena`)
+- Sem novidade hoje. Valem as linhas de 12-01 abaixo (ETW 1001 e EWS 301), ambas sem nota do ML conferida e com histórico de poucas avaliações (ETW 1001: 7 em 11-27). Se nenhuma passar de 200, mudar a pauta para "tomada inteligente: qual comprar" com Tapo P110, Positivo Smart Plug Max e Novadigital (ativas) e citar a Intelbras só como contexto, ou o dono manda link.
+
+### casa-inteligente: câmeras Wi-Fi com áudio (`melhores-cameras-wifi-com-audio`)
+- Nada a sugerir: já há 4 ativas (Tapo C200 e C210, C500 externa, Intelbras iM5SC), mais que as 3 necessárias. A pauta não está travada por produto; o redator pode escrever. Se estiver marcada como bloqueada, é erro de leitura da fila.
+
+### Resumo de 12-04
+Novas: acessorios-gamer 2 (Kumara Pro branco com linha de CSV; Pollux branco só como pista, sem linha), power-banks-carregadores 0, casa-inteligente 0. ML sem leitura: nota e avaliações pendentes.
+
 ## Sugestões de 2026-12-01 (reunião de estratégia; pautas de 12-01 e apostas de venda)
 
 **Aviso:** o ML segue sem leitura aqui, então nota e avaliações do ML não foram conferidas. Critério no cadastro: 4,5+ e 200+ avaliações, loja oficial ou MercadoLíder, Anatel. Nenhuma nota nem link foi inventado. Preços de outras lojas são indicativos e não vão para o texto.

@@ -113,6 +113,8 @@ Não consegui abrir as páginas oficiais de planos de nenhum dos dois nesta chec
 
 Na minha leitura, comece pelo Gemini: tem plano sem custo, edita foto e dispensa app novo para quem já usa Android. O ChatGPT é bom se você já mantém conta lá. O Leonardo serve para quem quer controlar o consumo, porque mostra o saldo. A Meta AI vale para o improviso no WhatsApp. Teste duas e fique com a que errar menos o seu estilo.
 
+Vai postar a imagem no Instagram? Veja a [nova regra de rótulo de IA do Instagram](/posts/instagram-rotulo-ia-imagem-realista-alcance-limitado-regra-2-dezembro/) para imagens realistas.
+
 :::dica Antes de usar comercialmente
 Leia a licença da ferramenta e do seu plano: não confirmei esse ponto para todas as opções.
 :::

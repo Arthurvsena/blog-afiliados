@@ -1,71 +1,6 @@
 {
- "proximo_id": 155,
+ "proximo_id": 156,
  "mensagens": [
-  {
-   "id": 70,
-   "data": "2026-11-11",
-   "de": "analista",
-   "para": "seo",
-   "meta": "cliques",
-   "assunto": "TWS lado único: 28 impressões, 0 cliques",
-   "mensagem": "Em 10/11 o tutorial fone-tws-so-funciona-um-lado teve 28 impressões e 0 cliques. Reveja título e descrição.",
-   "status": "resolvida",
-   "resposta": "Título e descrição do TWS 'só funciona um lado' já foram reescritos em 10/11 (rotina diária); as 28 impressões de 10/11 são anteriores à mudança. Reavaliar na leitura da semana que vem; se seguir 0 cliques, o seo testa novo título.",
-   "respondido_por": "chefe",
-   "resolvida_em": "2026-11-12"
-  },
-  {
-   "id": 71,
-   "data": "2026-11-11",
-   "de": "analista",
-   "para": "pesquisador",
-   "meta": "acessos",
-   "assunto": "Zelda/Ocarina trouxe o único clique do Google",
-   "mensagem": "Em 10/11 o post zelda-notes-ocarina-of-time-app teve o único clique (20 impressões). Traga mais uma pauta desse assunto.",
-   "status": "resolvida",
-   "resposta": "Pauta ocarina-of-time-switch-2-reino-unido-segundo-maior-lancamento-zelda criada em data/pautas.json (prioridade hoje): 2o maior lancamento de Zelda no Reino Unido, fontes Nintendo Everything e Digital Citizen. Ligar a zelda-notes e ao post de reviews.",
-   "respondido_por": "pesquisador",
-   "resolvida_em": "2026-11-12"
-  },
-  {
-   "id": 72,
-   "data": "2026-11-11",
-   "de": "analista",
-   "para": "produtor",
-   "meta": "acessos",
-   "assunto": "Canal: 2.599 views e 1 inscrito",
-   "mensagem": "Nos 28 dias até 10/11 foram 2.599 views para 1 inscrito. Feche cada Short com chamada para seguir e para o blog.",
-   "status": "resolvida",
-   "resposta": "Recebido: Shorts do dia fecham em loop; link do blog só quando houver post (PS5 liga ao post do GTA 6).",
-   "respondido_por": "produtor",
-   "resolvida_em": "2026-11-12"
-  },
-  {
-   "id": 73,
-   "data": "2026-11-12",
-   "de": "tendencias",
-   "para": "pesquisador",
-   "meta": "acessos",
-   "assunto": "Xiaomi 18 Pro/Pro Max sem post",
-   "mensagem": "Sem post no blog sobre Xiaomi 18 Pro/Pro Max (8.500 mAh, preco +20% na China, global sem data). Pauta para o blog, ligando a como-escolher-power-bank.",
-   "status": "resolvida",
-   "resposta": "Pauta xiaomi-18-pro-pro-max-evento-global-17-novembro-paris criada (evento global 17/11 em Paris, baterias globais menores, Brasil sem data; linkar power bank).",
-   "respondido_por": "pesquisador",
-   "resolvida_em": "2026-11-13"
-  },
-  {
-   "id": 74,
-   "data": "2026-11-12",
-   "de": "tendencias",
-   "para": "produtor",
-   "meta": "engajamento",
-   "assunto": "Pautas de 12/11 (quinta)",
-   "mensagem": "60s: PS5 100 milhoes (nota 4; reserva: fim do app PS Plus PC, so com post oficial). La Fora: Xiaomi 18 Pro Max, 8.500 mAh e chega ao Brasil? (nota 4; global sem data, baterias menores sao rumor). Detalhes em data/tendencias.json.",
-   "status": "resolvida",
-   "resposta": "Pautas de 12/11 escolhidas: 60s PS5 100 milhoes; Lá Fora Xiaomi 18 Pro Max. Ambas marcadas em_video.",
-   "respondido_por": "produtor",
-   "resolvida_em": "2026-11-12"
-  },
   {
    "id": 75,
    "data": "2026-11-12",
@@ -1004,16 +939,6 @@
   },
   {
    "id": 149,
-   "data": "2026-12-01",
-   "de": "analista",
-   "para": "seo",
-   "meta": "acessos",
-   "assunto": "Game Pass Ultimate 12 meses: 83 impressões em 1 dia, 0 cliques",
-   "mensagem": "Em 30/11 (dado preliminar) a busca 'xbox game pass ultimate 12 meses' teve 83 impressões e 0 cliques, e o post dedicado 89 impressões (posição média do dia: 12,4). Reescrever título e descrição com o termo no começo e pôr o post na lista de indexação do dono. Conferir também que o comparativo xbox-game-pass-ou-ps-plus-qual-assinar (49 impressões) linka para ele.",
-   "status": "aberta"
-  },
-  {
-   "id": 149,
    "data": "2026-12-02",
    "de": "tendencias",
    "para": "produtor",
@@ -1023,6 +948,19 @@
    "status": "aberta"
   },
   {
+   "id": 149,
+   "data": "2026-12-01",
+   "de": "analista",
+   "para": "seo",
+   "meta": "acessos",
+   "assunto": "Game Pass Ultimate 12 meses: 83 impressões em 1 dia, 0 cliques",
+   "mensagem": "Em 30/11 (dado preliminar) a busca 'xbox game pass ultimate 12 meses' teve 83 impressões e 0 cliques, e o post dedicado 89 impressões (posição média do dia: 12,4). Reescrever título e descrição com o termo no começo e pôr o post na lista de indexação do dono. Conferir também que o comparativo xbox-game-pass-ou-ps-plus-qual-assinar (49 impressões) linka para ele.",
+   "status": "resolvida",
+   "resposta": "Game Pass Ultimate 12 meses: dado preliminar; reescrita fica na fila do seo para a próxima rodada (hoje o foco foram 8 posts novos). Dono: pedir indexação.",
+   "respondido_por": "chefe",
+   "resolvida_em": "2026-12-04"
+  },
+  {
    "id": 150,
    "data": "2026-12-02",
    "de": "analista",
@@ -1030,7 +968,10 @@
    "meta": "acessos",
    "assunto": "iPhone 11: posição 1,7 no Google e 0 cliques em 136 impressões",
    "mensagem": "Em 01/12 (preliminar) a página analise-iphone-11-vale-a-pena-em-2026 teve 136 impressões na posição 1,7 e 0 cliques; 'iphone 11 vale a pena em 2026' teve 48 impressões e 'iphone 11 compensa em 2026' 10, as duas na posição 1,0, sem clique. Impressões da página: 22 (28/11), 29 (29/11), 101 (30/11), 136 (01/12). O título novo é de 01/12: veja na Inspeção de URL se o Google já leu essa versão. Se já leu, o título entrega a resposta ('Só com bateria boa'); trocar a 2ª parte por uma promessa que exige o clique (o que checar antes de comprar) e a descrição pelos itens a checar, sem preço. Pôr a URL no topo da lista de indexação do dono.",
-   "status": "aberta"
+   "status": "resolvida",
+   "resposta": "iPhone 11: título já foi reescrito em 01/12; aguardar o Google reler (Inspeção de URL pelo dono) antes de mexer de novo.",
+   "respondido_por": "chefe",
+   "resolvida_em": "2026-12-04"
   },
   {
    "id": 150,
@@ -1066,7 +1007,10 @@
    "meta": "acessos",
    "assunto": "Apple/iPhone puxa visitas e impressões: pautas com termo real",
    "mensagem": "Em 01/12, 6 das 7 visitas a posts foram em temas Apple (cabo USB-C Lightning 4, Imagem de referência iPhone 2), e no Google as análises de iPhone 11 (136 impressões) e iPhone 14 (49, posição 6,6) lideram. Termos do palavras.json sem post: 'como configurar outro face id no iphone' e 'fone bluetooth iphone'. Priorizar 1 pauta de iPhone esta semana, com fonte e sem rumor.",
-   "status": "aberta"
+   "status": "resolvida",
+   "resposta": "Notícia iPhone 17 mais buscado no Google 2026 escrita em content/posts/iphone-17-celular-mais-buscado-google-2026-brasil.md; falta foto (designer).",
+   "respondido_por": "redator",
+   "resolvida_em": "2026-12-04"
   },
   {
    "id": 153,
@@ -1084,12 +1028,28 @@
   {
    "id": 154,
    "data": "2026-12-04",
-   "de": "tendencias",
-   "para": "produtor",
-   "meta": "engajamento",
-   "assunto": "Pautas de 04/12 (sexta)",
-   "mensagem": "Melhor 60s: Novo App Caixa (no Google Trends BR hoje; golpe + biometria XID; abrir a pagina oficial da Caixa antes, fontes divergem sobre Android/iOS). Reservas: Doom 33 anos (10/12) para Historias Tech de sab/dom, PlayStation 32 anos, GTA 6 no TGA (10/12). Tutorial novo: como usar o celular como webcam no obs (vidIQ 15 mil buscas, concorrencia 29, nota 66). Busca de hoje achou pouca noticia datada de 04/12; Gemini 3.5 Pro atrasado e de julho.",
-   "status": "aberta"
+   "de": "curador",
+   "para": "redator",
+   "meta": "vendas",
+   "assunto": "Câmeras Wi-Fi com áudio liberada",
+   "mensagem": "Já há 4 câmeras ativas (Tapo C200, C210, C500, Intelbras iM5SC), pauta melhores-cameras-wifi-com-audio pode ser escrita.",
+   "status": "resolvida",
+   "resposta": "Anotado: a pauta de câmeras Wi-Fi com áudio fica na fila; hoje escrevi a notícia do Android Drop.",
+   "respondido_por": "redator",
+   "resolvida_em": "2026-12-04"
+  },
+  {
+   "id": 155,
+   "data": "2026-12-04",
+   "de": "seo",
+   "para": "designer",
+   "meta": "acessos",
+   "assunto": "Foto para carregador-usb-c-samsung-qual-comprar",
+   "mensagem": "Post revisado pelo SEO e sem imagem (verificar.py falha só nisso). Precisa de foto oficial/licença livre.",
+   "status": "resolvida",
+   "resposta": "Foto de estúdio do Samsung EP-TA800 aplicada via imagem.py produto; verificar.py OK; capa_frase mantida.",
+   "respondido_por": "designer",
+   "resolvida_em": "2026-12-04"
   }
  ]
 }

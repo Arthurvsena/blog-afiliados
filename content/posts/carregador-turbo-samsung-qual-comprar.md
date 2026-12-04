@@ -3,7 +3,7 @@ titulo: "Carregador turbo Samsung: 25 W ou 45 W? Veja o teto do Galaxy"
 slug: carregador-turbo-samsung-qual-comprar
 descricao: "Carregador turbo Samsung: veja quando 25 W basta, quando 45 W compensa e 4 carregadores USB-C do catálogo para comprar antes da Black Friday."
 palavra_chave: "carregador turbo samsung"
-palavras_secundarias: ["carregador turbo tipo c", "carregador usb c samsung", "carregador usb c turbo"]
+palavras_secundarias: ["carregador turbo tipo c", "carregador usb c turbo"]
 subnicho: power-banks-carregadores
 tipo: guia
 produtos: [samsung-ep-ta800-25w, baseus-gan5-30w, ugreen-nexode-30w-cd226, ugreen-nexode-45w-2c]
@@ -134,7 +134,7 @@ Chega a 45 W com PD, usa GaN, tem duas portas USB-C e homologação da Anatel, d
 
 O carregador da própria Samsung é a aposta segura de compatibilidade, e o EP-TA800 tem a maior base de avaliações do catálogo. As marcas Ugreen e Baseus entram quando você quer mais potência, duas portas ou um corpo menor. Em todos os casos, o selo da Anatel é o que separa carregador de verdade de risco na tomada.
 
-Procura um carregador USB-C Samsung para outro aparelho, como iPhone? Veja o [guia de carregador turbo para iPhone](/posts/carregador-turbo-iphone-usb-c-pd-qual-escolher/). Na prática, quem tem um Galaxy básico não ganha nada trocando o Samsung por um de 45 W. Quem tem topo de linha ganha.
+Quer saber os watts de cada modelo (A07, A16, A36, A56)? Veja o [guia de carregador USB-C Samsung por modelo](/posts/carregador-usb-c-samsung-qual-comprar/). Procura carregador para iPhone? Veja o [guia de carregador turbo para iPhone](/posts/carregador-turbo-iphone-usb-c-pd-qual-escolher/). Na prática, quem tem um Galaxy básico não ganha nada trocando o Samsung por um de 45 W. Quem tem topo de linha ganha.
 
 ## Erros comuns
 
