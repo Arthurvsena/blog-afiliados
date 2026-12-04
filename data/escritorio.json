@@ -81,11 +81,6 @@
   },
   "historico": [
     {
-      "data": "2026-11-26",
-      "agente": "curador",
-      "texto": "Cadastrei 6 produtos com link: 3 casa inteligente (Echo Dot 5, tomada Novadigital 20 A, Tapo C500), 2 fones/caixas (i2GO Essential Sound GO, JBL Tune Buds 2) e 1 smartwatch (Amazfit Active 2)."
-    },
-    {
       "data": "2026-11-27",
       "agente": "pesquisador",
       "texto": "Achei 4 notícias novas para hoje, Black Friday incluída."
@@ -379,6 +374,11 @@
       "data": "2026-12-04",
       "agente": "curador",
       "texto": "Sugestões de teclado, Motorola e Intelbras."
+    },
+    {
+      "data": "2026-12-04",
+      "agente": "seg_publicador",
+      "texto": "Chrome indisponível"
     }
   ]
 }
