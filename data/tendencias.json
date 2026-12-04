@@ -1,6 +1,82 @@
 {
-  "atualizado": "2026-12-03",
+  "atualizado": "2026-12-04",
   "tendencias": [
+    {
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "em_video",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "data": "2026-12-04",
+      "origem": "brasil",
+      "tipo": "short",
+      "quadro": "60s",
+      "formato": "alerta",
+      "nota": 4,
+      "assunto": "Novo App Caixa: o que muda com a senha única e a biometria facial (XID), e o golpe que aproveita a troca de app",
+      "por_que_em_alta": "'novo aplicativo da caixa' está no Google Trends BR de hoje (200+ buscas). Canaltech (28/10/2026), Jornal do Comércio (nov/2026) e a página oficial da Caixa descrevem: senha única, biometria facial, análise de comportamento e reconhecimento do aparelho (Identificação Digital Caixa, XID), Pix e boletos mais simples, assistente de IA. App Caixa e Caixa Tem continuam funcionando. Efeito direto no dia a dia de milhões de brasileiros.",
+      "evidencias": [
+        "https://canaltech.com.br/apps/caixa-libera-novo-aplicativo-para-ios-com-visual-repaginado-e-seguranca-reforcada/",
+        "https://www.caixa.gov.br/atendimento/aplicativos/nova-app-caixa/Paginas/default.aspx",
+        "https://www.jornaldocomercio.com/economia/2026/11/1270358-novo-app-da-caixa-reune-pix-fgts-credito-e-beneficios-sociais-com-senha-unica-e-biometria-facial.html",
+        "https://trends.google.com/trending/rss?geo=BR"
+      ],
+      "angulo": "Gancho: 'O app da Caixa mudou, e o golpista já sabe'. O que é o novo app, o que continua igual (Caixa Tem segue funcionando, sem prazo de migração), como o XID protege o primeiro acesso e o que a Caixa nunca pede. Comentário seco no fim. Imagens: página oficial da Caixa com crédito e gravação de tela do site.",
+      "fontes": [
+        {
+          "nome": "Caixa (página oficial do Novo App)",
+          "url": "https://www.caixa.gov.br/atendimento/aplicativos/nova-app-caixa/Paginas/default.aspx"
+        },
+        {
+          "nome": "Canaltech",
+          "url": "https://canaltech.com.br/apps/caixa-libera-novo-aplicativo-para-ios-com-visual-repaginado-e-seguranca-reforcada/"
+        },
+        {
+          "nome": "Jornal do Comércio",
+          "url": "https://www.jornaldocomercio.com/economia/2026/11/1270358-novo-app-da-caixa-reune-pix-fgts-credito-e-beneficios-sociais-com-senha-unica-e-biometria-facial.html"
+        }
+      ],
+      "verificar_antes": "Só li o Canaltech (28/10, via resumo) e resumos de busca das demais; abrir a página oficial da Caixa. Fontes divergem: Android em beta desde julho, iOS em teste, outra diz que já está nas duas lojas. Dizer só o que a Caixa confirma. Não afirmar fim do Caixa Tem. Não citar golpe específico sem fonte (Serasa/Febraban/Caixa). Não mostrar dados de ninguém."
+    },
+    {
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "nova",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "data": "2026-12-04",
+      "origem": "brasil",
+      "tipo": "longo",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "nota": 4,
+      "assunto": "Como usar o celular como webcam no OBS (Android e iPhone): passo a passo sem pagar nada",
+      "por_que_em_alta": "vidIQ (data/vidiq.json, 02/12): 'como usar o celular como webcam no obs', 15.016 buscas/mês, concorrência 29, nota 66 (atende nota >= 60 e concorrência <= 50). Termo irmão 'como usar o celular como webcam' tem 46.579 buscas/mês, concorrência 50, nota 62. Perene e fácil de mostrar em gravação de tela.",
+      "evidencias": [
+        "data/vidiq.json (termos 'como usar o celular como webcam no obs' e 'como usar o celular como webcam')"
+      ],
+      "angulo": "Resultado primeiro: em 6 minutos o celular vira webcam no OBS. Passos com gravação de tela do site oficial do OBS e das páginas de ajuda (Windows Câmera do celular / Link to Windows, Google, Apple Câmera de Continuidade). Erros comuns (cabo só de carga, driver, permissão da câmera) e para quem não serve (PC sem Wi-Fi e sem USB). Sem app milagroso nem instalar de site desconhecido.",
+      "fontes": [
+        {
+          "nome": "OBS Project (a conferir)",
+          "url": "https://obsproject.com/"
+        },
+        {
+          "nome": "Suporte Apple (a conferir)",
+          "url": "https://support.apple.com/pt-br"
+        },
+        {
+          "nome": "Ajuda do Google (a conferir)",
+          "url": "https://support.google.com/android/"
+        }
+      ],
+      "palavra_chave": "como usar o celular como webcam no obs",
+      "verificar_antes": "Conferir cada passo nas páginas oficiais (o método nativo varia por Windows, Android e iOS). Checar autocompletar do YouTube. Escolher métodos sem app pago; não recomendar app sem fonte. Pode usar ou não o produto de catálogo (suporte de celular/tripé) só se houver item ativo=sim."
+    },
     {
       "imagens_oficiais": [],
       "post_relacionado": "",
@@ -1324,76 +1400,6 @@
         {
           "nome": "Hardware.com.br",
           "url": "https://www.hardware.com.br/artigos/dia-blockbuster-nao-quis-comprar-a-netflix/"
-        }
-      ],
-      "nota": 4
-    },
-    {
-      "data": "2026-11-21",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "em_video",
-      "origem": "brasil",
-      "assunto": "Histórias Tech: Dreamcast, o console que a Sega lançou em 27/11/1998 e que influenciou tudo, mas fechou em 3 anos",
-      "por_que_em_alta": "Aniversário em 6 dias (27/11/1998, Japão; EUA 09/09/1999; Europa 14/10/1999). Canaltech ('o mais influente paradoxo'), Hardware.com.br, VGC e Wikipedia cobrem. Sega saiu do hardware em 2001. Vendas divergem (cerca de 9,13 milhões no ciclo todo x 5,87 mi até set/2000). [27/11] Aniversário é HOJE (28 anos): publicar neste fim de semana. [28/11] Aniversário foi ontem; busca de hoje reconfirmou 27/11/1998 (Japão), fim da produção em jan/2001 e perdas de 42,88 bi de ienes no ano fiscal 2000 (Hardware.com.br): ainda vale publicar sábado/domingo como \"28 anos\".",
-      "evidencias": [
-        "https://canaltech.com.br/games/20-anos-do-dreamcast-o-mais-influente-paradoxo-da-historia-dos-videogames-127787/",
-        "https://www.hardware.com.br/artigos/a-queda-do-dreamcast-ultimo-console-sega/",
-        "https://videogameschronicle.com/features/dreamcast-at-25-how-segas-final-console-was-one-of-gamings-most-beautiful-failures"
-      ],
-      "angulo": "Gancho: o console da Sega foi um dos mais influentes da história e ainda assim durou três anos. Auge: online e VMU em 1998/99, 500 mil unidades em 2 semanas nos EUA. Virada: PlayStation 2 e o legado do Saturn. Lição: ser o melhor não basta quando o público já escolheu. Publicar 27 a 29/11.",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "quadro": "historias",
-      "verificar_antes": "Confirmar em 2 fontes: datas por região, 500 mil em 2 semanas, 'parou de produzir em 2001' (jan/2001, Sega) e total vendido (usar 'cerca de 9 milhões', dado Wikipedia + 2ª fonte). Prejuízo da Sega diverge (US$ 242 mi x 269,8 mi): evitar. Fotos Wikimedia (licença livre).",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/games/20-anos-do-dreamcast-o-mais-influente-paradoxo-da-historia-dos-videogames-127787/"
-        },
-        {
-          "nome": "Hardware.com.br",
-          "url": "https://www.hardware.com.br/artigos/a-queda-do-dreamcast-ultimo-console-sega/"
-        },
-        {
-          "nome": "VGC",
-          "url": "https://videogameschronicle.com/features/dreamcast-at-25-how-segas-final-console-was-one-of-gamings-most-beautiful-failures"
-        }
-      ],
-      "nota": 4.5
-    },
-    {
-      "data": "2026-11-20",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "em_video",
-      "origem": "brasil",
-      "assunto": "GTA 6: falha no autosave faz jogadores perderem dezenas de horas no PS5 e no Xbox (e como se proteger)",
-      "por_que_em_alta": "Canaltech (19/11, 13h06, Raphael Giannotti): relatos de travamentos que corrompem o save, até 10+ horas perdidas, jogadores presos na 1ª missão; autosave não aparece no menu de salvar (fica na aba Carregar jogo); sem comunicado da Rockstar. Dia 2 do lançamento, assunto nº 1 do mês. Busca extra em inglês não achou confirmação independente.",
-      "evidencias": [
-        "https://canaltech.com.br/games/falha-grava-no-autosave-de-gta-6-faz-jogadores-perderem-dezenas-de-horas-de-gameplay/"
-      ],
-      "angulo": "Gancho: o jogo mais esperado da década pode apagar suas 10 horas. O que os jogadores relatam, o que ninguém confirmou (causa e frequência), e 3 defesas práticas: salvar manualmente, não desligar o console, procurar o autosave na aba Carregar jogo. Comentário Nexus: 13 anos de espera e o botão de salvar virou item de sobrevivência.",
-      "formato": "alerta",
-      "tipo": "short",
-      "quadro": "60s",
-      "verificar_antes": "Só o Canaltech lido; sem 2ª fonte nem posicionamento da Rockstar. Buscar Rockstar Support/newswire e imprensa de fora antes de gravar; dizer 'jogadores relatam'. Se a Rockstar soltar patch, atualizar. Não repetir os vídeos de golpes e de 30 fps.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/games/falha-grava-no-autosave-de-gta-6-faz-jogadores-perderem-dezenas-de-horas-de-gameplay/"
-        },
-        {
-          "nome": "Rockstar Support (a conferir)",
-          "url": "https://support.rockstargames.com/"
         }
       ],
       "nota": 4

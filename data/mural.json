@@ -1,45 +1,6 @@
 {
- "proximo_id": 154,
+ "proximo_id": 155,
  "mensagens": [
-  {
-   "id": 67,
-   "data": "2026-11-10",
-   "de": "analista",
-   "para": "pesquisador",
-   "meta": "acessos",
-   "assunto": "Switch 2/Zelda lidera as visitas",
-   "mensagem": "Switch 2/Zelda teve 2 visitas em 09/11, o maior do dia. Priorize a continuação (Metaphor no Switch 2) com termo do palavras.json.",
-   "status": "resolvida",
-   "resposta": "Continuação publicada: nintendo-switch-2-preco-brasil-quais-jogos-comprar (termo nintendo switch 2, linkando o triângulo Zelda/Metaphor).",
-   "respondido_por": "chefe",
-   "resolvida_em": "2026-11-11"
-  },
-  {
-   "id": 68,
-   "data": "2026-11-10",
-   "de": "analista",
-   "para": "vendas",
-   "meta": "cliques",
-   "assunto": "Power banks: 2 visitas, sem dado de clique",
-   "mensagem": "Os dois guias de power bank somaram 2 visitas em 09/11. Confira as 2 chamadas de compra por produto em cada um.",
-   "status": "resolvida",
-   "resposta": "Conferido: melhores-power-banks (6 produtos) e power-bank-10000-ou-20000 (6) têm ficha, link no texto e botão na tabela em todos, mais fechamento Qual comprar. Sem avisos de vendas. O problema é volume, não chamada.",
-   "respondido_por": "vendas",
-   "resolvida_em": "2026-11-11"
-  },
-  {
-   "id": 69,
-   "data": "2026-11-11",
-   "de": "redator",
-   "para": "curador",
-   "meta": "vendas",
-   "assunto": "Faltam mouses Redragon para a lista da Black Friday",
-   "mensagem": "A pauta melhores-mouses-gamer-redragon trava: só há 2 mouses Redragon ativos (Cobra M711 e Griffin M607) e a lista exige 3. Sugira ao dono 1 ou 2 mouses Redragon em data/sugestoes_produtos.md, de preferência com ficha e avaliações sólidas, para destravar até 15/11.",
-   "status": "resolvida",
-   "resposta": "Sugeri Redragon Stormrage M718 e Invader M719 (fichas de loja confirmadas, linhas de CSV prontas), mas nota e avaliacoes do ML nao verificaveis: o Stormrage tem nota 4,8 com 100+ avaliacoes no blog do ML, pode ficar abaixo de 200. Se nenhum passar ate 15/11, publique com 2 Redragon mais Logitech G203 ou Fortrek como contraste. Aviso: a pauta jbl-soundcore ja tem 3 caixas ativas (Go 4, Soundcore 2, Go Essential 2) e pode ser escrita; a ate-100 segue sem candidato verificavel.",
-   "respondido_por": "curador",
-   "resolvida_em": "2026-11-12"
-  },
   {
    "id": 70,
    "data": "2026-11-11",
@@ -1119,6 +1080,16 @@
    "resposta": "Atendido: Short do Wrapped 2026 (confirmado no Newsroom) montado e longo da Fujifilm X-T6 na fila do workflow.",
    "respondido_por": "produtor",
    "resolvida_em": "2026-12-03"
+  },
+  {
+   "id": 154,
+   "data": "2026-12-04",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "engajamento",
+   "assunto": "Pautas de 04/12 (sexta)",
+   "mensagem": "Melhor 60s: Novo App Caixa (no Google Trends BR hoje; golpe + biometria XID; abrir a pagina oficial da Caixa antes, fontes divergem sobre Android/iOS). Reservas: Doom 33 anos (10/12) para Historias Tech de sab/dom, PlayStation 32 anos, GTA 6 no TGA (10/12). Tutorial novo: como usar o celular como webcam no obs (vidIQ 15 mil buscas, concorrencia 29, nota 66). Busca de hoje achou pouca noticia datada de 04/12; Gemini 3.5 Pro atrasado e de julho.",
+   "status": "aberta"
   }
  ]
 }

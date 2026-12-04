@@ -1,0 +1,105 @@
+{
+ "tipo": "short",
+ "quadro": "60s",
+ "slug": "2026-12-04-novo-app-caixa-senha-unica",
+ "post": "",
+ "titulo": "Novo App Caixa: uma senha e o rosto no login #shorts",
+ "resumo": "O Novo App Caixa junta Pix, FGTS, crédito e benefícios sociais e usa uma senha única com biometria facial. A segurança vem da XID, que reconhece o rosto, o aparelho e o comportamento de quem acessa. O app antigo e o Caixa Tem seguem funcionando.",
+ "hashtags": [
+  "NovoAppCaixa",
+  "Caixa",
+  "Pix",
+  "Seguranca"
+ ],
+ "selo": "Nexus em 60s",
+ "fontes": [
+  {
+   "nome": "Jornal do Comércio",
+   "url": "https://www.jornaldocomercio.com/economia/2026/11/1270358-novo-app-da-caixa-reune-pix-fgts-credito-e-beneficios-sociais-com-senha-unica-e-biometria-facial.html"
+  },
+  {
+   "nome": "Canaltech",
+   "url": "https://canaltech.com.br/apps/caixa-libera-novo-aplicativo-para-ios-com-visual-repaginado-e-seguranca-reforcada/"
+  },
+  {
+   "nome": "Tecnoblog",
+   "url": "https://tecnoblog.net/noticias/finalmente-caixa-vai-dispensar-ida-a-agencia-para-ativar-app/"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "O app da Caixa agora tem uma senha só. E o seu rosto.",
+   "tela": "Novo App Caixa: senha única",
+   "imagens": [
+    "tela:https://canaltech.com.br/apps/caixa-libera-novo-aplicativo-para-ios-com-visual-repaginado-e-seguranca-reforcada/"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "O Novo App Caixa junta Pix, {FGTS|efe gê tê ésse}, crédito e benefícios sociais num lugar só.",
+   "imagens": [
+    "tela:https://www.jornaldocomercio.com/economia/2026/11/1270358-novo-app-da-caixa-reune-pix-fgts-credito-e-beneficios-sociais-com-senha-unica-e-biometria-facial.html"
+   ],
+   "fonte": "Jornal do Comércio, nov/2026"
+  },
+  {
+   "tipo": "manchete",
+   "fala": "A proposta do banco: uma senha única e biometria facial no lugar de várias autenticações.",
+   "manchete": {
+    "url": "https://www.jornaldocomercio.com/economia/2026/11/1270358-novo-app-da-caixa-reune-pix-fgts-credito-e-beneficios-sociais-com-senha-unica-e-biometria-facial.html",
+    "trecho": "senha única e biometria facial"
+   }
+  },
+  {
+   "tipo": "info",
+   "fala": "A segurança vem da {XID|xis-ai-dê}, a Identificação Digital Caixa. Ela olha o seu rosto, o seu aparelho e o seu comportamento.",
+   "icone": "cadeado",
+   "fonte": "Canaltech, 28/10"
+  },
+  {
+   "tipo": "lista",
+   "fala": "São três checagens de uma vez, em vez de um monte de senhas.",
+   "titulo_lista": "XID VALIDA",
+   "itens": [
+    "Biometria facial",
+    "Reconhecimento do aparelho",
+    "Análise de comportamento"
+   ],
+   "imagens": [
+    "tela:https://canaltech.com.br/apps/caixa-libera-novo-aplicativo-para-ios-com-visual-repaginado-e-seguranca-reforcada/"
+   ],
+   "fonte": "Canaltech, 28/10"
+  },
+  {
+   "tipo": "info",
+   "fala": "E o app antigo e o Caixa Tem? Continuam funcionando normalmente, por enquanto. O novo não é obrigatório.",
+   "icone": "check",
+   "fonte": "Canaltech e Jornal do Comércio",
+   "imagens": [
+    "tela:https://tecnoblog.net/noticias/finalmente-caixa-vai-dispensar-ida-a-agencia-para-ativar-app/"
+   ]
+  },
+  {
+   "tipo": "info",
+   "fala": "Na dúvida sobre qualquer mensagem em nome do banco, confira só nos canais oficiais da Caixa.",
+   "icone": "alerta"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Uma senha para tudo. Agora o desafio é não esquecer essa senha.",
+   "imagens": [
+    "busca:Caixa Econômica Federal agência"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "Quem não esquece a senha? Porque o app da Caixa agora tem uma senha só.",
+   "tela": "Você já usa o novo app?",
+   "imagens": [
+    "tela:https://www.jornaldocomercio.com/economia/2026/11/1270358-novo-app-da-caixa-reune-pix-fgts-credito-e-beneficios-sociais-com-senha-unica-e-biometria-facial.html"
+   ]
+  }
+ ],
+ "palavra_chave": "novo app caixa"
+}
