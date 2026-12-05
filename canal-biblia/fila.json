@@ -311,11 +311,17 @@
   },
   {
    "slug": "ester-diante-do-rei",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-05",
+   "release": "biblia-2026-12-05",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "jo-perde-tudo-e-nao-perde-a-fe",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-05",
+   "release": "biblia-2026-12-05",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "naama-e-o-rio-jordao",
