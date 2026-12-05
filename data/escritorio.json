@@ -51,7 +51,7 @@
     },
     "seg_animador": {
       "status": "ok",
-      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: botijao-perto-tomada chuveiro-trocar-resistencia "
+      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: extintor-onde-colocar fio-emenda-fita "
     },
     "seg_narrador": {
       "status": "ok",
@@ -80,6 +80,36 @@
     }
   },
   "historico": [
+    {
+      "data": "2026-11-27",
+      "agente": "seo",
+      "texto": "Revisei os 8 posts novos e liguei com links internos."
+    },
+    {
+      "data": "2026-11-27",
+      "agente": "viral",
+      "texto": "Textos de rede dos 8 posts prontos em data/redes.md."
+    },
+    {
+      "data": "2026-11-27",
+      "agente": "vendas",
+      "texto": "Chamadas de compra leves nos posts novos, sem preço de produto."
+    },
+    {
+      "data": "2026-11-27",
+      "agente": "designer",
+      "texto": "Foto e capa em todos os posts novos."
+    },
+    {
+      "data": "2026-11-27",
+      "agente": "atualizador",
+      "texto": "Atualizei o guia como escolher power bank."
+    },
+    {
+      "data": "2026-11-27",
+      "agente": "seg_publicador",
+      "texto": "Agendei 4 vídeos no TikTok (27/11 19:15 até 29/11 12:15), já com variações de teste"
+    },
     {
       "data": "2026-11-27",
       "agente": "seg_animador",
@@ -342,43 +372,13 @@
     },
     {
       "data": "2026-12-05",
-      "agente": "chefe",
-      "texto": "Coordenei o dia: 4 notícias, 1 tutorial, 1 análise, 2 guias de compra e 1 post atualizado."
+      "agente": "seg_animador",
+      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: extintor-onde-colocar fio-emenda-fita "
     },
     {
       "data": "2026-12-05",
-      "agente": "pesquisador",
-      "texto": "Fechei 5 pautas de notícia (iOS e WhatsApp, Epic, Spotify Wrapped, Mercado Livre, Logitech) e enchi a fila com 7 pautas."
-    },
-    {
-      "data": "2026-12-05",
-      "agente": "redator",
-      "texto": "Escrevi 4 notícias, o tutorial de fone no iPhone, a análise Claude ou GPT e 2 guias de compra."
-    },
-    {
-      "data": "2026-12-05",
-      "agente": "seo",
-      "texto": "Revisei os 8 posts e reforcei os links internos, com backlinks em 10 posts antigos."
-    },
-    {
-      "data": "2026-12-05",
-      "agente": "vendas",
-      "texto": "Pus a escolha principal na 1ª tela dos guias de fone e headset e ajustei a lâmpada inteligente."
-    },
-    {
-      "data": "2026-12-05",
-      "agente": "designer",
-      "texto": "Coloquei foto ou logo nos 8 posts e conferi a capa e os componentes da lâmpada."
-    },
-    {
-      "data": "2026-12-05",
-      "agente": "viral",
-      "texto": "Dei notas às pautas, afiei os compartilhares e escrevi os textos de redes dos 8 posts."
-    },
-    {
-      "data": "2026-12-05",
-      "agente": "atualizador",
-      "texto": "Atualizei a lâmpada inteligente com um FAQ novo sobre Matter."
+      "agente": "seg_narrador",
+      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
     }
   ]
 }

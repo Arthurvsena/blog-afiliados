@@ -269,11 +269,29 @@
   },
   {
    "slug": "extintor-onde-colocar",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-05",
+   "release": "segura-2026-12-05",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "numero",
+    "duracao": "curto",
+    "legenda": "pergunta",
+    "hashtags": "poucas"
+   }
   },
   {
    "slug": "fio-emenda-fita",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-05",
+   "release": "segura-2026-12-05",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "desafio",
+    "duracao": "curto",
+    "legenda": "completa",
+    "hashtags": "nicho"
+   }
   },
   {
    "slug": "trocar-tomada-sem-testar",
