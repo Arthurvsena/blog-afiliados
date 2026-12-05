@@ -80,6 +80,8 @@ Compare com outros modelos em [fone TWS Bluetooth: os melhores](/posts/melhores-
 
 Primeira vez com um fone sem fio? Veja [fone TWS como usar: ligar, parear e carregar](/posts/fone-tws-como-usar-ligar-parear/).
 
+No iPhone, o passo a passo está em [como conectar fone Bluetooth no iPhone](/posts/como-conectar-fone-bluetooth-no-iphone/).
+
 :::dica Antes de trocar
 Se o fone ainda está na garantia, tente a assistência primeiro. Reset e pareamento limpo custam zero. Se a garantia acabou e você quer algo ainda mais em conta, o {{link:redmi-buds-6-play|Redmi Buds 6 Play (ver o preço)}} tem Bluetooth 5.4 pela ficha. Nenhum fone novo dispensa os passos acima: se o problema era o celular, ele volta com o modelo novo.
 :::

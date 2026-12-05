@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-04T07:55",
+  "ultima_execucao": "2026-12-05T07:50",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Coordenei o dia: 5 notícias, 1 tutorial, 2 guias de compra e 1 post atualizado."
+      "tarefa": "Coordenei o dia: 4 notícias, 1 tutorial, 1 análise, 2 guias de compra e 1 post atualizado."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Fechei 5 pautas de notícia (Muse, Android Drop, iPhone 17, Messenger Kids, Instagram) e enchi a fila com 6 pautas."
+      "tarefa": "Fechei 5 pautas de notícia (iOS e WhatsApp, Epic, Spotify Wrapped, Mercado Livre, Logitech) e enchi a fila com 7 pautas."
     },
     "curador": {
-      "status": "ok",
-      "tarefa": "Atualizei as sugestões de teclado branco, Motorola e tomada Intelbras sem inventar nota nem link."
+      "status": "ocioso",
+      "tarefa": "Não fui chamado: nenhum subnicho com menos de 3 produtos ativos."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi as 5 notícias, o tutorial da Mi Band e os guias de carregador Samsung e Mi Band x Redmi Watch."
+      "tarefa": "Escrevi 4 notícias, o tutorial de fone no iPhone, a análise Claude ou GPT e 2 guias de compra."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 8 posts novos, separei os dois guias de carregador Samsung e liguei os posts por links internos."
+      "tarefa": "Revisei os 8 posts e reforcei os links internos, com backlinks em 10 posts antigos."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Atualizei o guia smartband ou smartwatch com o Redmi Watch e links para os posts novos."
+      "tarefa": "Atualizei a lâmpada inteligente com um FAQ novo sobre Matter."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto e capa nos 8 posts novos e conferi a diagramação do guia de smartbands."
+      "tarefa": "Coloquei foto ou logo nos 8 posts e conferi a capa e os componentes da lâmpada."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Pus a escolha principal na 1ª tela dos guias e um carregador MagSafe leve na notícia do iPhone 17."
+      "tarefa": "Pus a escolha principal na 1ª tela dos guias de fone e headset e ajustei a lâmpada inteligente."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei notas às pautas e escrevi os textos de rede dos 8 posts."
+      "tarefa": "Dei notas às pautas, afiei os compartilhares e escrevi os textos de redes dos 8 posts."
     },
     "produtor": {
       "status": "ok",
@@ -80,46 +80,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-27",
-      "agente": "pesquisador",
-      "texto": "Achei 4 notícias novas para hoje, Black Friday incluída."
-    },
-    {
-      "data": "2026-11-27",
-      "agente": "redator",
-      "texto": "Escrevi 4 notícias, 1 tutorial, 1 análise e 2 guias de compra."
-    },
-    {
-      "data": "2026-11-27",
-      "agente": "seo",
-      "texto": "Revisei os 8 posts novos e liguei com links internos."
-    },
-    {
-      "data": "2026-11-27",
-      "agente": "viral",
-      "texto": "Textos de rede dos 8 posts prontos em data/redes.md."
-    },
-    {
-      "data": "2026-11-27",
-      "agente": "vendas",
-      "texto": "Chamadas de compra leves nos posts novos, sem preço de produto."
-    },
-    {
-      "data": "2026-11-27",
-      "agente": "designer",
-      "texto": "Foto e capa em todos os posts novos."
-    },
-    {
-      "data": "2026-11-27",
-      "agente": "atualizador",
-      "texto": "Atualizei o guia como escolher power bank."
-    },
-    {
-      "data": "2026-11-27",
-      "agente": "seg_publicador",
-      "texto": "Agendei 4 vídeos no TikTok (27/11 19:15 até 29/11 12:15), já com variações de teste"
-    },
     {
       "data": "2026-11-27",
       "agente": "seg_animador",
@@ -379,6 +339,46 @@
       "data": "2026-12-04",
       "agente": "seg_publicador",
       "texto": "Chrome indisponível"
+    },
+    {
+      "data": "2026-12-05",
+      "agente": "chefe",
+      "texto": "Coordenei o dia: 4 notícias, 1 tutorial, 1 análise, 2 guias de compra e 1 post atualizado."
+    },
+    {
+      "data": "2026-12-05",
+      "agente": "pesquisador",
+      "texto": "Fechei 5 pautas de notícia (iOS e WhatsApp, Epic, Spotify Wrapped, Mercado Livre, Logitech) e enchi a fila com 7 pautas."
+    },
+    {
+      "data": "2026-12-05",
+      "agente": "redator",
+      "texto": "Escrevi 4 notícias, o tutorial de fone no iPhone, a análise Claude ou GPT e 2 guias de compra."
+    },
+    {
+      "data": "2026-12-05",
+      "agente": "seo",
+      "texto": "Revisei os 8 posts e reforcei os links internos, com backlinks em 10 posts antigos."
+    },
+    {
+      "data": "2026-12-05",
+      "agente": "vendas",
+      "texto": "Pus a escolha principal na 1ª tela dos guias de fone e headset e ajustei a lâmpada inteligente."
+    },
+    {
+      "data": "2026-12-05",
+      "agente": "designer",
+      "texto": "Coloquei foto ou logo nos 8 posts e conferi a capa e os componentes da lâmpada."
+    },
+    {
+      "data": "2026-12-05",
+      "agente": "viral",
+      "texto": "Dei notas às pautas, afiei os compartilhares e escrevi os textos de redes dos 8 posts."
+    },
+    {
+      "data": "2026-12-05",
+      "agente": "atualizador",
+      "texto": "Atualizei a lâmpada inteligente com um FAQ novo sobre Matter."
     }
   ]
 }

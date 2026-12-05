@@ -141,6 +141,8 @@ O Max custa US$ 100 por mês e dá 5x o uso do Pro, com créditos de API.
 
 ## Veredito
 
+Quer ver lado a lado com o concorrente? Leia [qual melhor IA, Claude ou GPT](/posts/qual-melhor-ia-claude-ou-gpt/).
+
 :::veredito
 Na minha leitura, o Claude Pro só compensa quando o limite do grátis já atrapalha o seu dia, ou quando você quer o Claude Code e o Research. Se não, fique no grátis e assine no dia em que o aviso de limite virar rotina.
 :::

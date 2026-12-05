@@ -191,6 +191,8 @@ Vai comprar na Black Friday (27/11)? Leia antes [como não cair em preço falso 
 
 Primeira vez com um fone sem fio? Veja [fone TWS como usar: ligar, parear e carregar](/posts/fone-tws-como-usar-ligar-parear/).
 
+Usa iPhone? Veja qual [fone Bluetooth compatível com iPhone](/posts/fone-bluetooth-compativel-iphone-guia/) vale a pena e [como conectar o fone Bluetooth no iPhone](/posts/como-conectar-fone-bluetooth-no-iphone/).
+
 :::veredito
 JBL Wave Buds 2 para quem quer silêncio, QCY T13 ENC para chamadas e bateria longa; Philips e Redmi cobrem o uso simples.
 :::

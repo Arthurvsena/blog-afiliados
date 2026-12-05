@@ -7602,7 +7602,8 @@
     "produtos_necessarios": 1,
     "motivo": "Termo com Google e ML, cauda longa com modelo ativo no catalogo (havit-h2002d). Variacao \"headset gamer havit\" tem forca 4,03. Linkar melhores-headsets-gamer-baratos.",
     "status": "pendente",
-    "criada": "2026-12-04"
+    "criada": "2026-12-04",
+    "viral": 2
   },
   {
     "id": "carregador-usb-c-samsung-qual-comprar",
@@ -7659,8 +7660,10 @@
     "tipo": "guia",
     "produtos_necessarios": 0,
     "motivo": "Aposta Apple/TWS do plano: \"fone bluetooth iphone\" forca 3,38 em Google e ML. Guia sem produto, funil para melhores-fones-tws-bluetooth e tutoriais de TWS.",
-    "status": "pendente",
-    "criada": "2026-12-04"
+    "status": "publicada",
+    "criada": "2026-12-04",
+    "viral": 3,
+    "post": "fone-bluetooth-compativel-iphone-guia"
   },
   {
     "id": "mi-band-ou-redmi-watch-qual-comprar",
@@ -7698,6 +7701,294 @@
     "produtos_necessarios": 0,
     "motivo": "Intencao de compra com duvida (forca 2,42 + variacoes de \"original\"). Guia sem produto; linkar tutoriais de TWS e listas de TWS.",
     "status": "pendente",
-    "criada": "2026-12-04"
+    "criada": "2026-12-04",
+    "viral": 3
+  },
+  {
+    "id": "whatsapp-telegram-ios-desatualizado-malware-site-como-atualizar",
+    "titulo": "WhatsApp e Telegram pedem para atualizar o iPhone: o que está em risco e como atualizar o iOS",
+    "palavra_chave": "atualizar ios whatsapp",
+    "secundarias": [],
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Canaltech (WhatsApp e Telegram pedem atualização urgente)",
+        "url": "https://canaltech.com.br/apps/whatsapp-e-telegram-pedem-atualizacao-urgente-contra-falha-critica-no-iphone/"
+      },
+      {
+        "nome": "Canaltech (WhatsApp vai bloquear acesso em versões vulneráveis)",
+        "url": "https://canaltech.com.br/apps/whatsapp-vai-bloquear-acesso-em-versoes-vulneraveis-do-ios-veja-quais/"
+      },
+      {
+        "nome": "Digit (alerta do chefe do WhatsApp)",
+        "url": "https://www.digit.in/news/apps/whatsapp-head-issues-warning-for-iphone-users-says-all-your-apps-can-get-compromised-here-is-what-you-should-do.html"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Afeta todo dono de iPhone com iOS velho, serviço do dia a dia. Redator: lista de versões vem só do WABetaInfo via Canaltech, atribuir; não afirmar prazo nem CVE; sem comunicado oficial linkado, tratar como 'segundo a Canaltech/WABetaInfo'. Fechar com passo a passo Ajustes > Geral > Atualização de Software; link interno para o tutorial de face id/iPhone se couber.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-05",
+    "viral": 4,
+    "post": "whatsapp-telegram-ios-desatualizado-malware-site-como-atualizar"
+  },
+  {
+    "id": "mercado-livre-desmente-vazamento-dados-boato-x-o-que-fazer",
+    "titulo": "Mercado Livre desmente vazamento de dados: o que se sabe e como proteger sua conta",
+    "palavra_chave": "mercado livre vazamento de dados",
+    "secundarias": [],
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Mercado Livre (nota à imprensa, citada pelo Olhar Digital)",
+        "url": "https://olhardigital.com.br/2026/12/04/seguranca/mercado-livre-desmente-boato-de-vazamento-de-dados-entenda-o-caso/"
+      },
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/04/seguranca/mercado-livre-desmente-boato-de-vazamento-de-dados-entenda-o-caso/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Público do site compra no ML. Tratar como boato desmentido pela empresa, sem sugerir que houve vazamento. ATENÇÃO redator: só há uma matéria (Olhar Digital); procurar 2ª fonte ou nota do ML antes de publicar, senão descartar. Incluir dicas de proteção (senha, 2 etapas, golpe de Pix falso do ML).",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-05",
+    "viral": 4,
+    "post": "mercado-livre-desmente-vazamento-dados-boato-x-o-que-fazer"
+  },
+  {
+    "id": "epic-games-jogos-gratis-natal-10-dezembro-2026-como-resgatar",
+    "titulo": "Epic Games vai dar jogos grátis de Natal a partir de 10 de dezembro: o que se sabe",
+    "palavra_chave": "jogos grátis epic games 2026",
+    "secundarias": [
+      "jogos grátis epic games hoje"
+    ],
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/epic-games-store-inicia-contagem-regressiva-para-jogo-gratis-misterioso-de-natal/"
+      },
+      {
+        "nome": "Epic Games Store (Jogos grátis)",
+        "url": "https://store.epic.com/pt-BR/free-games"
+      },
+      {
+        "nome": "Folha Vitória (primeiro jogo misterioso de Natal)",
+        "url": "https://www.folhavitoria.com.br/games/epic-games-primeiro-jogo-misterioso-de-natal-e-liberado/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Termo real do palavras.json (forca 1,67, google). Confirmado: início dia 10/12, jogo misterioso; não inventar quais jogos. Strange Antiquities sai de graça até quinta (10). Ligar ao tutorial como-resgatar-jogos-gratuitos-epic-games. Conferir a Epic no dia 10.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-05",
+    "viral": 5,
+    "post": "epic-games-jogos-gratis-natal-10-dezembro-2026-como-resgatar"
+  },
+  {
+    "id": "spotify-wrapped-2026-como-ver-audio-twin-novidades",
+    "titulo": "Spotify Wrapped 2026: como ver a sua retrospectiva e o que tem de novo",
+    "palavra_chave": "spotify wrapped 2026",
+    "secundarias": [],
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Spotify Newsroom (2026 Wrapped)",
+        "url": "https://newsroom.spotify.com/2026-wrapped/"
+      },
+      {
+        "nome": "Spotify Newsroom (experiência)",
+        "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/"
+      },
+      {
+        "nome": "O Povo",
+        "url": "https://www.opovo.com.br/vidaearte/2026/11/30/amp/spotify-wrapped-2026-quando-sai-e-como-ver.html"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Assunto de massa nesta semana, serviço prático (como ver, atualizar o app, excluir faixas do perfil). Novidades oficiais: Audio Twin, Sound Status, Listening Place, Listening Receipts, Wrapped Party. Termo não está no palavras.json: usar variação do termo de tecnologia; aviso sobre links falsos de Wrapped.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-05",
+    "viral": 5,
+    "post": "spotify-wrapped-2026-como-ver-audio-twin-novidades"
+  },
+  {
+    "id": "logitech-g-pro-x3-superstrike-pro-x2-rapid-brasil-precos",
+    "titulo": "Logitech G traz mouse PRO X3 Superstrike e teclado PRO X2 Rapid ao Brasil: preços sugeridos",
+    "palavra_chave": "logitech g pro x3 superstrike",
+    "secundarias": [],
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/hardware/logitech-lanca-mouse-pro-x3-superstrike-e-novos-perifericos-no-brasil-veja-precos"
+      },
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/04/games-e-consoles/logitech-g-linha-pro-novos-perifericos-brasil/"
+      },
+      {
+        "nome": "Logitech G Brasil",
+        "url": "https://www.logitechg.com/pt-br/shop/p/pro-x3-superstrike-mouse"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Preços sugeridos confirmados em reais (mouse R$ 1.299,90; teclado R$ 1.699,90). Datas divergem entre fontes: não cravar data de venda. Link interno para mouse-gamer-logitech-qual-escolher. Notícia é lançamento, preço oficial entra com data.",
+    "prioridade": "hoje",
+    "status": "pendente",
+    "criada": "2026-12-05",
+    "viral": 3
+  },
+  {
+    "id": "como-conectar-fone-bluetooth-no-iphone",
+    "titulo": "Como conectar fone Bluetooth no iPhone (e o que fazer se não aparece)",
+    "palavra_chave": "fone bluetooth iphone",
+    "secundarias": [
+      "fone de ouvido sem fio iphone",
+      "fone de ouvido sem fio para iphone"
+    ],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 3.38,
+    "editoria": "tutoriais",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Sugestão do viral. Termo no Google e ML (forca 3,38), sem post. Tutoriais de fone TWS trazem os cliques do Google. Foco em pareamento; o guia fone-bluetooth-compativel-iphone-guia cobre compatibilidade (linkar um ao outro). Card opcional: QCY T13 ou Redmi Buds 6 Play (ativos).",
+    "status": "publicada",
+    "criada": "2026-12-05",
+    "post": "como-conectar-fone-bluetooth-no-iphone"
+  },
+  {
+    "id": "alexa-spotify-netflix-youtube-music-como-usar",
+    "titulo": "Alexa com Spotify, YouTube Music e Netflix: o que funciona e como ativar",
+    "palavra_chave": "alexa compativel com youtube music",
+    "secundarias": [
+      "alexa compativel com spotify",
+      "alexa compativel com netflix"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 3.42,
+    "editoria": "tutoriais",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Três termos do mesmo assunto, forca 2,4 a 3,4, sem post. Dá link interno para os posts de Alexa e card do Echo Dot 5 (amazon-echo-dot-5, ativo). Confirmar compatibilidade na página oficial da Amazon antes de escrever.",
+    "status": "pendente",
+    "criada": "2026-12-05"
+  },
+  {
+    "id": "melhores-headsets-gamer-ps5",
+    "titulo": "Melhores headsets gamer para PS5: 4 opções custo-benefício",
+    "palavra_chave": "headset gamer ps5",
+    "secundarias": [],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 2.73,
+    "subnicho": "acessorios-gamer",
+    "tipo": "lista",
+    "produtos_necessarios": 4,
+    "produtos": [
+      "havit-h2002d",
+      "jbl-quantum-100m2",
+      "redragon-zeus-lite-h510-lt",
+      "hyperx-cloud-stinger-2"
+    ],
+    "motivo": "Google e Mercado Livre, sem post. 4 headsets ativos no CSV; checar compatibilidade com PS5 (P2/USB) de cada um na ficha antes de listar, descartar o que não servir.",
+    "status": "publicada",
+    "criada": "2026-12-05",
+    "post": "melhores-headsets-gamer-ps5"
+  },
+  {
+    "id": "review-xiaomi-redmi-note-14-vale-a-pena",
+    "titulo": "Xiaomi Redmi Note 14: vale a pena? Análise para quem quer um intermediário",
+    "palavra_chave": "review celular xiaomi redmi note 14",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 2.33,
+    "editoria": "analises",
+    "tipo": "analise",
+    "produtos_necessarios": 0,
+    "fontes": [
+      {
+        "nome": "Xiaomi Brasil (página do produto)",
+        "url": "https://www.mi.com/br"
+      }
+    ],
+    "motivo": "Termo de review com forca 2,33 e sem post; editoria analises tem poucos posts. Usar ficha oficial e 2 reviews confiáveis, sem afirmar teste próprio.",
+    "status": "pendente",
+    "criada": "2026-12-05"
+  },
+  {
+    "id": "alexa-compativel-ar-condicionado-como-controlar",
+    "titulo": "Alexa controla ar-condicionado? Quais funcionam e como configurar",
+    "palavra_chave": "alexa compativel com ar condicionado",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 2.67,
+    "subnicho": "casa-inteligente",
+    "tipo": "guia",
+    "produtos_necessarios": 0,
+    "motivo": "Guia sem produto, forca 2,67, sem post. Linkar para os posts de Alexa e Echo Dot (card amazon-echo-dot-5). Confirmar método (Wi-Fi nativo x controle IR) na Amazon e nos fabricantes.",
+    "status": "pendente",
+    "criada": "2026-12-05"
+  },
+  {
+    "id": "qual-melhor-ia-claude-ou-gpt",
+    "titulo": "Claude ou ChatGPT: qual IA vale mais para o dia a dia?",
+    "palavra_chave": "qual melhor ia claude ou gpt",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.42,
+    "editoria": "inteligencia-artificial",
+    "tipo": "analise",
+    "produtos_necessarios": 0,
+    "fontes": [
+      {
+        "nome": "Anthropic (planos e recursos)",
+        "url": "https://www.anthropic.com/pricing"
+      },
+      {
+        "nome": "OpenAI (planos ChatGPT)",
+        "url": "https://openai.com/chatgpt/pricing"
+      }
+    ],
+    "motivo": "Comparação com intenção de escolha; já temos chatgpt-ou-gemini e claude-ai-vale-a-pena, então linka os dois (engajamento). Usar só dados das páginas oficiais abertas na hora.",
+    "status": "publicada",
+    "criada": "2026-12-05",
+    "post": "qual-melhor-ia-claude-ou-gpt"
+  },
+  {
+    "id": "como-configurar-roteador-wifi-passo-a-passo",
+    "titulo": "Como configurar roteador Wi-Fi do zero: passo a passo",
+    "palavra_chave": "como configurar roteador",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.08,
+    "editoria": "tutoriais",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Tutorial perene, sem post; liga com o post de repetidor de Wi-Fi já publicado (links internos). Forca baixa, mas pouca concorrência de cauda longa se incluir senha, canal e 2,4 x 5 GHz.",
+    "status": "pendente",
+    "criada": "2026-12-05"
   }
 ]

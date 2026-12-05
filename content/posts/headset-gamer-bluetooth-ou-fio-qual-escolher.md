@@ -175,3 +175,5 @@ Para jogar de verdade em PC ou console, fique com o headset gamer com fio. Bluet
 - Se quer uma marca conhecida e microfone flexível, vá de {{link:hyperx-cloud-stinger-2|HyperX Cloud Stinger 2}}.
 - Se a mesa é perto e você quer algo compacto, vá de {{link:jbl-quantum-100m2|JBL Quantum 100M2}}.
 - Se joga no celular, não compre nenhum destes: Bluetooth faz mais sentido.
+
+Para console, veja a lista de [headset gamer PS5 com fio](/posts/melhores-headsets-gamer-ps5/).

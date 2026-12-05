@@ -8,7 +8,7 @@ subnicho: casa-inteligente
 tipo: guia
 produtos: []
 publicado: 2026-11-01
-atualizado: 2026-11-01
+atualizado: 2026-12-05
 capa_frase: "Luz que obedece, se você deixar"
 compartilhar: "Lâmpada inteligente: precisa de Wi-Fi 2,4 GHz e perde o controle se alguém desligar o interruptor."
 faq:
@@ -22,6 +22,8 @@ faq:
     resposta: "Depende do modelo. A maioria é compatível com a Alexa, e alguns também com o Google Assistente. Confira isso na ficha técnica antes de comprar, porque nem toda lâmpada fala com os dois."
   - pergunta: "O que acontece se alguém desligar no interruptor da parede?"
     resposta: "A lâmpada fica sem energia e sai da rede. Aplicativo, agenda e voz deixam de funcionar até o interruptor voltar para ligado. Por isso, quem mora com outras pessoas precisa combinar que o interruptor fica sempre ligado."
+  - pergunta: "E o padrão Matter, preciso procurar na caixa?"
+    resposta: "Matter é um padrão que busca fazer aparelhos de marcas diferentes conversarem entre si. Já existem lâmpadas Matter certificadas pela Connectivity Standards Alliance, como linhas da WiZ, mas certificação não garante que o modelo esteja à venda no Brasil. Para quem só quer acender a luz pela Alexa, o Wi-Fi comum resolve hoje; se a caixa trouxer o selo Matter, confira a compatibilidade com o seu assistente."
 imagem:
   arquivo: lampada-inteligente-vale-a-pena.jpg
   credito: AG20044018/Wikimedia Commons
@@ -30,7 +32,7 @@ imagem:
 ---
 **Lâmpada inteligente vale a pena** se você tem Wi-Fi 2,4 GHz em casa, quer acender e apagar a luz pelo celular ou pela voz e aceita que o interruptor da parede passa a ser um detalhe. Se o que você quer é só economizar na conta, o ganho vem do LED, e não da parte "inteligente".
 
-Sem rodeio: ela é um brinquedo útil, não uma revolução. Abaixo estão o que ela faz, o que não faz e como não errar na compra.
+Sem rodeio: ela é um brinquedo útil, não uma revolução. Abaixo estão o que ela faz, o que não faz e como não errar na compra. Se você quer só a resposta e já decidiu testar uma, {{link:elgin-smart-color-10w|veja a Elgin Smart Color 10 W}} (bivolt, Wi-Fi) e confirme na ficha a compatibilidade com a sua Alexa ou Google.
 
 | O que você quer | Lâmpada inteligente resolve? |
 |---|---|

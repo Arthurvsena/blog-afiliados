@@ -2,6 +2,88 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-05 · Headset gamer PS5: 4 opções com P3 e bom custo-benefício
+Link: https://nexustechai.com.br/posts/melhores-headsets-gamer-ps5/
+- WhatsApp: Headset gamer pro PS5 sem gastar muito? Quatro modelos com fio plugam direto no controle (P3 de 3,5 mm): Havit, JBL, Redragon e HyperX. Veja o preço atual: https://nexustechai.com.br/posts/melhores-headsets-gamer-ps5/
+- X: Headset gamer no PS5 não precisa ser USB nem sem fio: 4 modelos (Havit, JBL, Redragon, HyperX) plugam no P3 do controle DualSense. Lista com o que checar antes de comprar: https://nexustechai.com.br/posts/melhores-headsets-gamer-ps5/
+- Instagram (legenda): Headset gamer para PS5 sem gastar muito.
+  Havit, JBL, Redragon e HyperX plugam direto no P3 do controle.
+  Só confira se o plugue traz fone e microfone juntos. Link na bio.
+  #ps5 #headsetgamer #playstation
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Headset pro PS5 sem pagar caro?" [2-8 s] Quatro modelos com fio plugam direto no controle, na entrada de 3,5 mm. [8-14 s] Havit, JBL, Redragon e HyperX estão na lista. [14-17 s] Cuidado com o plugue: tem que ter fone e microfone juntos. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-05 · Qual melhor IA, Claude ou GPT? Veja o que cada plano dá
+Link: https://nexustechai.com.br/posts/qual-melhor-ia-claude-ou-gpt/
+- WhatsApp: Claude ou ChatGPT? Pelos planos oficiais: quer app completo com imagem e voz, ChatGPT. Quer texto, código e pesquisa, Claude. Os dois têm plano grátis: https://nexustechai.com.br/posts/qual-melhor-ia-claude-ou-gpt/
+- X: Claude ou ChatGPT? Pelas páginas oficiais, o ChatGPT leva em imagem, voz e vídeo; o Claude é mais forte em texto, código e pesquisa. Os dois têm plano grátis. Comparativo: https://nexustechai.com.br/posts/qual-melhor-ia-claude-ou-gpt/
+- Instagram (legenda): Claude ou ChatGPT: qual assinar?
+  ChatGPT: imagem, voz e vídeo no mesmo app.
+  Claude: foco em texto, código e pesquisa.
+  Os dois têm plano grátis, teste antes de pagar. Link na bio.
+  #chatgpt #claude #ia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Claude ou ChatGPT, qual é melhor?" [2-8 s] O ChatGPT traz imagem, voz e vídeo no app. [8-14 s] O Claude foca em texto, código e pesquisa. [14-17 s] Os dois têm plano grátis. Teste antes de pagar. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-05 · Fone Bluetooth compatível com iPhone: precisa ser Apple?
+Link: https://nexustechai.com.br/posts/fone-bluetooth-compativel-iphone-guia/
+- WhatsApp: Não precisa de AirPods: qualquer fone Bluetooth funciona no iPhone. O que muda são os extras (e o codec AAC). Guia antes de comprar: https://nexustechai.com.br/posts/fone-bluetooth-compativel-iphone-guia/
+- X: Fone Bluetooth no iPhone: qualquer um funciona, não precisa ser AirPods. Fone com aptX/LDAC conecta, mas o iPhone usa AAC ou SBC. Guia do que checar: https://nexustechai.com.br/posts/fone-bluetooth-compativel-iphone-guia/
+- Instagram (legenda): Precisa de AirPods pra usar fone no iPhone? Não.
+  Qualquer fone Bluetooth conecta, toca e atende chamada.
+  Pagar por aptX ou LDAC não melhora o som no iPhone: ele usa AAC.
+  Guia com 3 opções. Link na bio.
+  #iphone #fonebluetooth #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Precisa ser AirPods pro iPhone? Não." [2-8 s] Qualquer fone Bluetooth conecta e atende chamada. [8-14 s] AptX e LDAC não rendem mais no iPhone: ele usa AAC. [14-17 s] O que muda são extras, como o pop-up de bateria. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-05 · Fone Bluetooth no iPhone: como conectar (e se não aparecer)
+Link: https://nexustechai.com.br/posts/como-conectar-fone-bluetooth-no-iphone/
+- WhatsApp: Fone Bluetooth no iPhone em 5 passos. Se ele não aparece na lista, quase sempre é o fone que não está em modo de pareamento: https://nexustechai.com.br/posts/como-conectar-fone-bluetooth-no-iphone/
+- X: Fone Bluetooth não aparece no iPhone? Quase sempre o fone não está em modo de pareamento, não é defeito. 5 passos pelos Ajustes e o que fazer se falhar: https://nexustechai.com.br/posts/como-conectar-fone-bluetooth-no-iphone/
+- Instagram (legenda): Fone novo no iPhone em 1 minuto.
+  Ajustes > Bluetooth, com o fone em modo de pareamento.
+  Não aparece? Quase sempre é o fone que não está visível. Passo a passo no link da bio.
+  #iphone #bluetooth #tutorial
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Fone Bluetooth não aparece no iPhone?" [2-8 s] Quase sempre o fone não está em modo de pareamento. [8-14 s] Ajustes > Bluetooth > escolha o nome na lista. [14-17 s] Ainda não foi? Esqueça o dispositivo e pareie de novo. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-05 · Mercado Livre desmente boato de vazamento de dados no X
+Link: https://nexustechai.com.br/posts/mercado-livre-desmente-vazamento-dados-boato-x-o-que-fazer/
+- WhatsApp: Mercado Livre diz que é falso o boato de vazamento de cartões e CVV que circulou no X. Ninguém mostrou prova. Mesmo assim, 5 cuidados rápidos pra sua conta: https://nexustechai.com.br/posts/mercado-livre-desmente-vazamento-dados-boato-x-o-que-fazer/
+- X: Mercado Livre desmente vazamento de dados que circulava no X: "são falsas as informações". Sem prova técnica até agora. Veja 5 cuidados para a sua conta: https://nexustechai.com.br/posts/mercado-livre-desmente-vazamento-dados-boato-x-o-que-fazer/
+- Instagram (legenda): Mercado Livre desmente boato de vazamento de dados.
+  O boato falava em cartões e CVV; a empresa diz que é falso.
+  Ninguém apresentou prova. Mesmo assim, vale ativar a verificação em duas etapas. Link na bio.
+  #mercadolivre #seguranca #golpe
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Vazou dado do Mercado Livre? A empresa diz que não." [2-8 s] O boato no X falava em cartão e CVV. [8-14 s] Sem prova técnica até agora, segundo as matérias. [14-17 s] Ative a verificação em duas etapas e confira a fatura. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-05 · Spotify Wrapped 2026: como ver e o que é o Audio Twin
+Link: https://nexustechai.com.br/posts/spotify-wrapped-2026-como-ver-audio-twin-novidades/
+- WhatsApp: O Spotify Wrapped 2026 já saiu, para Free e Premium. Atualize o app e procure no topo do Início. Tem o Audio Twin, seu gêmeo musical em outro país: https://nexustechai.com.br/posts/spotify-wrapped-2026-como-ver-audio-twin-novidades/
+- X: Spotify Wrapped 2026 já está no app (Free e Premium). Novidade: o Audio Twin liga você a um desconhecido com gosto parecido. Como ver e o que mudou: https://nexustechai.com.br/posts/spotify-wrapped-2026-como-ver-audio-twin-novidades/
+- Instagram (legenda): Seu Spotify Wrapped 2026 já saiu.
+  Atualize o app e toque no Wrapped no topo do Início.
+  Novidade: o Audio Twin acha seu gêmeo musical em outro canto do mundo. Link na bio.
+  #spotifywrapped #spotify #musica
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu Spotify Wrapped 2026 já saiu." [2-8 s] Atualize o app e abra o Wrapped no topo do Início. [8-14 s] Novo: Audio Twin, seu gêmeo musical no mundo. [14-17 s] Cuidado com site que promete Wrapped e pede senha. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-05 · Atualizar iOS no WhatsApp e Telegram: o alerta e como fazer
+Link: https://nexustechai.com.br/posts/whatsapp-telegram-ios-desatualizado-malware-site-como-atualizar/
+- WhatsApp: WhatsApp e Telegram pedem: atualize o iOS do iPhone. Segundo o Canaltech, uma falha deixa um site malicioso infectar o aparelho. Passo a passo: https://nexustechai.com.br/posts/whatsapp-telegram-ios-desatualizado-malware-site-como-atualizar/
+- X: WhatsApp e Telegram pedem que donos de iPhone atualizem o iOS: falha permite malware só de abrir um site, segundo o Canaltech. Atualizar o app não resolve. Passo a passo: https://nexustechai.com.br/posts/whatsapp-telegram-ios-desatualizado-malware-site-como-atualizar/
+- Instagram (legenda): Atenção, dono de iPhone: atualize o iOS.
+  WhatsApp e Telegram deram o alerta: uma falha permite infectar o aparelho por um site.
+  Atualizar o app não resolve, tem que ser o sistema. Leva uns 20 minutos. Link na bio.
+  #iphone #whatsapp #seguranca
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "WhatsApp e Telegram mandam atualizar o iPhone." [2-8 s] Uma falha no iOS deixa um site infectar o aparelho. [8-14 s] Atualizar o app não resolve: é o sistema. [14-17 s] Ajustes > Geral > Atualização de Software. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-05 · Jogos grátis Epic Games 2026: Natal começa dia 10/12
+Link: https://nexustechai.com.br/posts/epic-games-jogos-gratis-natal-10-dezembro-2026-como-resgatar/
+- WhatsApp: Os jogos grátis de Natal da Epic começam dia 10/12 e o primeiro é segredo. Prepare a conta e atualize o launcher: https://nexustechai.com.br/posts/epic-games-jogos-gratis-natal-10-dezembro-2026-como-resgatar/
+- X: Jogos grátis de Natal da Epic Games começam quinta, 10/12, com o primeiro título em segredo. Basta uma conta gratuita. O que se sabe e como resgatar: https://nexustechai.com.br/posts/epic-games-jogos-gratis-natal-10-dezembro-2026-como-resgatar/
+- Instagram (legenda): Os jogos grátis de Natal da Epic começam dia 10/12.
+  O primeiro é segredo: a loja abriu uma contagem regressiva.
+  Basta conta gratuita. Atualize o launcher antes. Link na bio.
+  #epicgames #jogosgratis #pc
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Epic vai dar jogo grátis de Natal dia 10/12." [2-8 s] O primeiro jogo é um mistério. [8-14 s] Em 2025 foram 17 jogos, segundo o Canaltech. [14-17 s] Basta ter conta gratuita. Link na bio. [17-20 s] "Detalhes no link da bio."
+
 ## 2026-12-04 · Mi Band ou Redmi Watch: qual vale mais a pena em 2026
 Link: https://nexustechai.com.br/posts/mi-band-ou-redmi-watch-qual-comprar/
 - WhatsApp: Mi Band 10 ou Redmi Watch 5 Active? A Band 10 tem AMOLED e até 3 semanas de bateria; o Redmi Watch tem chamada Bluetooth e tela de 2". Qual levar: https://nexustechai.com.br/posts/mi-band-ou-redmi-watch-qual-comprar/
@@ -358,90 +440,3 @@ Link: https://nexustechai.com.br/posts/nintendo-switch-desbloqueado-riscos-garan
   #nintendoswitch #games #tecnologia
 - TikTok/Reels (roteiro de 20 s): [0-2 s] "Switch desbloqueado barato? Leia isto antes." [2-8 s] O contrato da Nintendo diz que pode ficar inutilizável após uma atualização. [8-14 s] Modificação não autorizada fica fora da garantia. [14-18 s] Desconfie de anúncio com "jogos instalados" e sem nota fiscal. [18-20 s] "Riscos completos no link da bio."
 
-## 2026-11-29 · IA grátis para fotos: como editar e melhorar no celular
-Link: https://nexustechai.com.br/posts/ia-gratis-para-fotos-como-editar-celular/
-- WhatsApp: Dá para tirar gente do fundo da foto com IA grátis no celular. 3 opções e o limite de cada uma: https://nexustechai.com.br/posts/ia-gratis-para-fotos-como-editar-celular/
-- X: IA grátis para editar foto no celular: Gemini, Google Fotos e Snapseed. Nenhum é ilimitado e o botão do Google Fotos pode nem aparecer na sua conta. Passo a passo: https://nexustechai.com.br/posts/ia-gratis-para-fotos-como-editar-celular/
-- Instagram (legenda): Tirar gente do fundo da foto sem pagar app.
-  Gemini, Google Fotos e Snapseed fazem de graça, cada um com um limite.
-  O botão de IA do Google Fotos pode não aparecer na sua conta.
-  Passo a passo no link da bio.
-  #ia #editardefotos #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Editar foto com IA de graça, sem app pago." [2-8 s] Gemini: envie a foto e escreva o pedido. [8-14 s] Google Fotos: botão Ajude-me a editar, se aparecer na sua conta. [14-18 s] Snapseed: apaga objetos pequenos. [18-20 s] "Passo a passo no link da bio."
-
-## 2026-11-29 · Epic Games jogos grátis esta semana: Firestone e Bread and Fred
-Link: https://nexustechai.com.br/posts/epic-games-firestone-bread-and-fred-gratis-26-novembro-3-dezembro/
-- WhatsApp: Bread and Fred (R$ 39,99 na loja) e Firestone estão grátis na Epic até 3/12, 13h de Brasília: https://nexustechai.com.br/posts/epic-games-firestone-bread-and-fred-gratis-26-novembro-3-dezembro/
-- X: Epic Games: Bread and Fred (R$ 39,99 na loja) e Firestone saem de graça até 3/12, 13h de Brasília. Fica na biblioteca para sempre. Como resgatar: https://nexustechai.com.br/posts/epic-games-firestone-bread-and-fred-gratis-26-novembro-3-dezembro/
-- Instagram (legenda): Dois jogos grátis na Epic até 3/12.
-  Bread and Fred custa R$ 39,99 na loja brasileira.
-  Resgatou, é seu para sempre.
-  Passo a passo no link da bio.
-  #epicgames #jogosgratis #games
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Jogo de R$ 39,99 de graça na Epic." [2-8 s] Bread and Fred e Firestone estão grátis. [8-14 s] Prazo: 3 de dezembro, 13h de Brasília. [14-18 s] Resgatou, fica na biblioteca. [18-20 s] "Passo a passo no link da bio."
-
-## 2026-11-29 · Black Friday das operadoras: planos com até 47% off e prazos
-Link: https://nexustechai.com.br/posts/black-friday-operadoras-planos-ate-47-tim-claro-vivo-prazos/
-- WhatsApp: Fibra de 1 Giga da TIM por R$ 99,99 (era R$ 189,99). Vivo vai até 30/11, TIM até 1/12: https://nexustechai.com.br/posts/black-friday-operadoras-planos-ate-47-tim-claro-vivo-prazos/
-- X: Black Friday das operadoras: TIM Ultrafibra 1 Gb cai de R$ 189,99 para R$ 99,99 no débito automático (Tecnoblog). Vivo até 30/11, TIM até 1/12. Preço varia por cidade: https://nexustechai.com.br/posts/black-friday-operadoras-planos-ate-47-tim-claro-vivo-prazos/
-- Instagram (legenda): Fibra de 1 Giga por R$ 99,99 na TIM, quase metade do preço de tabela.
-  Vivo e TIM têm prazo curto: 30/11 e 1/12.
-  A Claro não divulgou quando termina.
-  Planos e letra miúda no link da bio.
-  #blackfriday #internet #operadoras
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Fibra de 1 Giga por R$ 99,99?" [2-8 s] TIM Ultrafibra: de R$ 189,99 para R$ 99,99 no débito. [8-14 s] Vivo vai até 30/11, TIM até 1/12. [14-18 s] Claro não informou o prazo e o preço muda por cidade. [18-20 s] "Todos os planos no link da bio."
-
-## 2026-11-28 · Xbox Game Pass Ultimate 12 meses: vale pagar o ano todo?
-Link: https://nexustechai.com.br/posts/xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao/
-- WhatsApp: Game Pass Ultimate no mensal (R$ 76,90) fecha R$ 922,80 em 12 meses. Cartão de 12 meses só vale se custar menos: https://nexustechai.com.br/posts/xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao/
-- X: Game Pass Ultimate custa R$ 76,90/mês (Microsoft). 12 meses = R$ 922,80. Cartão de 12 meses só compensa abaixo disso e se você jogar o ano todo. A conta: https://nexustechai.com.br/posts/xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao/
-- Instagram (legenda): Cartão de Game Pass de 12 meses vale a pena?
-  Só se custar menos que R$ 922,80, o que dá pagar no mensal.
-  A página oficial não cita plano anual.
-  A conta completa está no link da bio.
-  #gamepass #xbox #games
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Cartão de Game Pass de 12 meses vale a pena?" [2-8 s] Mensal: R$ 76,90. [8-14 s] 12 meses no mensal: R$ 922,80. [14-18 s] Só compensa se o cartão custar menos e você jogar o ano todo. [18-20 s] "Conta no link da bio."
-
-## 2026-11-28 · Como configurar a câmera do iPhone: 6 ajustes que valem
-Link: https://nexustechai.com.br/posts/como-configurar-camera-iphone-melhores-ajustes/
-- WhatsApp: Em Ajustes > Câmera do iPhone tem 6 ajustes que evitam foto torta e configuração que volta ao padrão: https://nexustechai.com.br/posts/como-configurar-camera-iphone-melhores-ajustes/
-- X: Câmera do iPhone: 2 minutos em Ajustes > Câmera resolvem foto torta, modo que reseta e formato que o PC não abre. 6 ajustes, passo a passo: https://nexustechai.com.br/posts/como-configurar-camera-iphone-melhores-ajustes/
-- Instagram (legenda): Sua câmera do iPhone vem boa, mas a configuração padrão atrapalha.
-  Grade, formato, resolução e Preservar Ajustes.
-  6 mudanças em 2 minutos.
-  Passo a passo no link da bio.
-  #iphone #camera #dicasdeiphone
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Mexa nisso na câmera do seu iPhone." [2-8 s] Ajustes > Câmera > ative a grade. [8-14 s] Formato: Alta Eficiência ou Mais Compatível. [14-18 s] Preservar Ajustes para a câmera lembrar o modo. [18-20 s] "6 ajustes no link da bio."
-
-## 2026-11-28 · Mouse gamer bluetooth: 3 Redragon sem fio comparados
-Link: https://nexustechai.com.br/posts/melhores-mouses-gamer-sem-fio-redragon/
-- WhatsApp: Dos 3 mouses Redragon sem fio do guia, só o King Pro (50 g) tem Bluetooth: https://nexustechai.com.br/posts/melhores-mouses-gamer-sem-fio-redragon/
-- X: Mouse gamer Redragon sem fio: de 3 modelos, só o King Pro tem Bluetooth e é o mais leve (50 g). Cobra Pro e Storm Pro ficam no sem fio próprio. Comparativo: https://nexustechai.com.br/posts/melhores-mouses-gamer-sem-fio-redragon/
-- Instagram (legenda): Só um dos 3 Redragon sem fio tem Bluetooth.
-  É o King Pro, com 50 g.
-  Veja para quem cada um serve e quem deve evitar.
-  Comparativo no link da bio.
-  #redragon #mousegamer #setupgamer
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Mouse gamer Bluetooth? Só um." [2-8 s] King Pro: Bluetooth e 50 g. [8-14 s] Cobra Pro: 2.4 GHz, 8 botões. [14-18 s] Storm Pro: sem fio, 96,5 g. [18-20 s] "Comparativo no link da bio."
-
-## 2026-11-28 · Teclado gamer Redragon: Kumara, Fizz ou Dark Avenger?
-Link: https://nexustechai.com.br/posts/melhores-teclados-gamer-redragon/
-- WhatsApp: Teclado gamer Redragon: Kumara K552, Kumara Pro, Fizz 60% ou Dark Avenger? Comparei switch, tamanho e fio: https://nexustechai.com.br/posts/melhores-teclados-gamer-redragon/
-- X: Teclado gamer Redragon, 4 modelos: Kumara K552 (brown), Kumara Pro (Bluetooth), Fizz 60% (mesa pequena) e Dark Avenger (clique blue). Qual serve: https://nexustechai.com.br/posts/melhores-teclados-gamer-redragon/
-- Instagram (legenda): Qual teclado Redragon escolher?
-  Kumara K552 para equilíbrio, Kumara Pro sem fio,
-  Fizz 60% para mesa apertada, Dark Avenger para clique alto.
-  Comparativo no link da bio.
-  #redragon #tecladogamer #setup
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Qual teclado Redragon comprar?" [2-8 s] Kumara K552: brown, equilíbrio. [8-14 s] Kumara Pro: Bluetooth e cabo. Fizz: 60%. [14-18 s] Dark Avenger: switch blue, clique alto. [18-20 s] "Comparativo no link da bio."
-
-## 2026-11-28 · Celular Cyber Monday 2026: vale esperar até segunda (30/11)?
-Link: https://nexustechai.com.br/posts/celular-cyber-monday-2026-vale-esperar-30-11/
-- WhatsApp: Cyber Monday cai em 30/11. Celular vale esperar? Só se você já sabe o preço normal do modelo. Nenhuma loja divulgou lista ainda: https://nexustechai.com.br/posts/celular-cyber-monday-2026-vale-esperar-30-11/
-- X: Cyber Monday 2026 é segunda, 30/11. Nenhuma loja que abrimos divulgou lista de celulares. Esperar só compensa com o preço de referência na mão. https://nexustechai.com.br/posts/celular-cyber-monday-2026-vale-esperar-30-11/
-- Instagram (legenda): Vale esperar a Cyber Monday para comprar celular?
-  Só se você sabe quanto o modelo custava nas últimas semanas.
-  Ninguém confirmou lista nem preço para 30/11.
-  Passo a passo para decidir no link da bio.
-  #cybermonday #celular #blackfriday
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Esperar a Cyber Monday por um celular?" [2-8 s] Fato 1: cai em 30/11, fim da campanha do Mercado Livre. [8-14 s] Fato 2: ainda não há lista nem preço divulgados. [14-18 s] Fato 3: anote o preço de hoje e compare na segunda. [18-20 s] "Guia no link da bio."
