@@ -1,6 +1,155 @@
 {
-  "atualizado": "2026-12-04",
+  "atualizado": "2026-12-05",
   "tendencias": [
+    {
+      "data": "2026-12-05",
+      "quadro": "historias",
+      "assunto": "Histórias Tech: Mother of All Demos (9/12/1968), os 90 minutos em que Engelbart mostrou mouse, janelas, hipertexto e videochamada 'com 20 anos de antecedência'",
+      "por_que_em_alta": "Efeméride de 58 anos na quarta (9/12); Engadget, Smithsonian, SRI e IEEE (Milestone 2017) seguem citando a demo. Gancho de nostalgia + 'como era' que o vidIQ mostra render (referência: 'Como era a IA em 1988', 554 mil views).",
+      "evidencias": [
+        "https://en.wikipedia.org/wiki/Mother_of_All_Demos",
+        "https://www.engadget.com/2018-12-10-mother-of-all-demos-50th-anniversary.html",
+        "https://www.smithsonianmag.com/innovation/demo-man-180967498/"
+      ],
+      "angulo": "Gancho: 'Em 1968, um homem mostrou o mouse, a videochamada e o Google Docs a mil pessoas, e ninguém sabia o que fazer com isso.' Auge: a demo em São Francisco; virada: a equipe se dispersa e a Xerox PARC/Apple levam as ideias; lição: ser o primeiro não é ser o dono.",
+      "formato": "curiosidade",
+      "tipo": "short",
+      "fontes": [
+        {
+          "nome": "Wikipedia (Mother of All Demos)",
+          "url": "https://en.wikipedia.org/wiki/Mother_of_All_Demos"
+        },
+        {
+          "nome": "Engadget, 50 anos da demo",
+          "url": "https://www.engadget.com/2018-12-10-mother-of-all-demos-50th-anniversary.html"
+        },
+        {
+          "nome": "SRI International",
+          "url": "https://sri.com/?p=6327"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://www.sri.com (acervo Engelbart/SRI) e Wikimedia Commons (conferir licença)"
+      ],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Mouse custo-benefício do catálogo, só se couber de forma natural no fim"
+      },
+      "nota": 4.5,
+      "status": "em_video",
+      "origem": "efemeride",
+      "observacao": "Data 9/12/1968 e itens mostrados confirmados em 2+ fontes. Gravar domingo 6/12 ou publicar na quarta 9/12. Conferir a licença de cada foto no Commons."
+    },
+    {
+      "data": "2026-12-05",
+      "quadro": "historias",
+      "assunto": "Histórias Tech: Napster, a lista de 'baixar música de graça' que as gravadoras processaram em dezembro de 1999 (27 anos) e que virou o iTunes",
+      "por_que_em_alta": "Efeméride: processo das gravadoras contra o Napster em 6/7 de dezembro de 1999 (fontes divergem entre 6 e 7/12; usar 'dezembro de 1999' ou conferir em fonte primária do tribunal antes de falar o dia). Tema de pirataria x streaming volta com o Spotify Wrapped em alta.",
+      "evidencias": [
+        "https://en.wikipedia.org/wiki/A%26M_Records_v._Napster",
+        "https://www.history.com/this-day-in-history/the-death-spiral-of-napster-begins",
+        "https://www.techspot.com/article/3099-napster/"
+      ],
+      "angulo": "Gancho: 'Um garoto de 18 anos fez um programa em um quarto e, em 2 anos, tinha mais usuários que muita gravadora tinha ouvintes.' Virada: processo, liminar e fechamento em julho de 2001; lição: o streaming nasceu do que o Napster provou que o público queria.",
+      "formato": "curiosidade",
+      "tipo": "short",
+      "fontes": [
+        {
+          "nome": "Wikipedia (A&M Records v. Napster)",
+          "url": "https://en.wikipedia.org/wiki/A%26M_Records_v._Napster"
+        },
+        {
+          "nome": "History.com",
+          "url": "https://www.history.com/this-day-in-history/the-death-spiral-of-napster-begins"
+        },
+        {
+          "nome": "TechSpot, história do Napster",
+          "url": "https://www.techspot.com/article/3099-napster/"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Caixa de som/fone Bluetooth do catálogo, só se encaixar"
+      },
+      "nota": 4.2,
+      "status": "nova",
+      "origem": "efemeride",
+      "observacao": "ATENÇÃO: números de usuários divergem entre fontes (60 a 80 milhões); não usar número de pico sem 2 fontes iguais. Data do processo 6 ou 7/12/1999: confirmar."
+    },
+    {
+      "data": "2026-12-05",
+      "quadro": "historias",
+      "assunto": "Histórias Tech: ARPANET, os 4 computadores ligados em dezembro de 1969 (UCLA, SRI, UC Santa Barbara e Utah), o embrião da internet",
+      "por_que_em_alta": "Efeméride (5/12/1969, 57 anos). Cobertura recorrente de DARPA, SRI e Scientific American; pouco coberto em formato curto em português.",
+      "evidencias": [
+        "https://www.darpa.mil/news/features/arpanet",
+        "https://sri.com/?p=5417",
+        "https://www.historyofinformation.com/detail.php?id=3368"
+      ],
+      "angulo": "Gancho: 'A primeira mensagem da internet foi 'LO'... porque o sistema caiu.' (29/10/1969, DARPA). Auge: 4 nós em dez/1969; virada: e-mail e TCP/IP; lição: a rede nasceu para compartilhar computadores, não para conversar.",
+      "formato": "curiosidade",
+      "tipo": "short",
+      "fontes": [
+        {
+          "nome": "DARPA",
+          "url": "https://www.darpa.mil/news/features/arpanet"
+        },
+        {
+          "nome": "SRI International",
+          "url": "https://sri.com/?p=5417"
+        },
+        {
+          "nome": "History of Information",
+          "url": "https://www.historyofinformation.com/detail.php?id=3368"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Roteador Wi-Fi do catálogo, só se encaixar"
+      },
+      "nota": 3.6,
+      "status": "nova",
+      "origem": "efemeride",
+      "observacao": "CUIDADO com datas: as fontes divergem se UCSB entrou em nov ou dez/1969; a primeira mensagem UCLA-SRI é de 29/10/1969 (DARPA) e o link firme é de 21/11/1969 (SRI). Dizer 'até 5 de dezembro de 1969 já eram 4 computadores'."
+    },
+    {
+      "data": "2026-12-05",
+      "quadro": "tutorial",
+      "assunto": "Como espelhar a tela do celular na TV (Android e iPhone), sem cabo e sem pagar nada: passo a passo",
+      "por_que_em_alta": "vidIQ: 'como espelhar o celular na tv' 12,9 mil buscas/mês, concorrência 44; 'como espelhar a tela do celular no pc' 41 mil/mês (concorrência 55). Natal e festas de fim de ano aumentam o uso de TV.",
+      "evidencias": [
+        "data/vidiq.json (2026-12-02)"
+      ],
+      "angulo": "Resultado primeiro: 'em 2 minutos sua TV mostra o celular, sem comprar nada'. Páginas oficiais: Google Home/Chromecast, Samsung SmartThings, AirPlay (Apple).",
+      "formato": "tutorial",
+      "tipo": "longo",
+      "palavra_chave": "como espelhar o celular na tv",
+      "fontes": [
+        {
+          "nome": "Suporte Apple (AirPlay)",
+          "url": "https://support.apple.com/pt-br/guide/iphone/iph3c4cd0f6/ios"
+        },
+        {
+          "nome": "Ajuda Google (transmitir tela)",
+          "url": "https://support.google.com/android/answer/9082624"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Chromecast/streaming stick do catálogo, para quem tem TV sem Wi-Fi"
+      },
+      "nota": 4.2,
+      "status": "nova",
+      "origem": "vidiq",
+      "observacao": "Conferir os passos nas páginas oficiais na hora do roteiro (menus mudam por marca)."
+    },
     {
       "imagens_oficiais": [],
       "post_relacionado": "",
@@ -43,7 +192,7 @@
     {
       "imagens_oficiais": [],
       "post_relacionado": "",
-      "status": "nova",
+      "status": "em_video",
       "produto": {
         "id": "",
         "como_encaixa": "Editorial puro."
@@ -1259,150 +1408,6 @@
         }
       ],
       "verificar_antes": "Confirmar preço e data na Motorola Brasil e no projeto GrapheneOS; sem termo vidIQ: pauta com nota menor. Pode ser antecipada como 60s (já há pauta de 16/11)."
-    },
-    {
-      "data": "2026-11-22",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "origem": "brasil",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "quadro": "historias",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "assunto": "Histórias Tech: Tamagotchi, 30 anos (23/11/1996) do bichinho virtual que vendeu mais de 100 milhões e virou febre em dois anos",
-      "por_que_em_alta": "Aniversário de 30 anos amanhã (23/11/1996, Japão). Xataka Brasil (100 milhões em 30 anos, nostalgia), Domus (data de lançamento), Bandai (100 milhões até jul/2025) e Milenio (exposição 'Dai Tamagotchi' em Tóquio). Não é Microsoft: quebra a sequência Xbox/Windows. Divergência: idade da criadora Aki Maita (30 ou 31) e quem criou (Maita e Yokoi); evitar a idade.",
-      "evidencias": [
-        "https://www.xataka.com.br/diversos/100-milhoes-tamagotchis-em-30-anos-motivo-pelo-qual-eles-continuam-vendendo-tem-um-nome-nostalgia-millennial",
-        "https://www.domusweb.it/en/news/2026/01/22/tamagotchi-story-design-90s.html",
-        "https://www.milenio.com/tecnologia/tamagotchi-cumple-30-anos-japon-celebra-exposicion"
-      ],
-      "angulo": "Gancho: um brinquedo de plástico com três botões e um ovo na tela fez crianças do mundo todo sofrerem por um bicho que morria. Auge: lançamento em 23/11/1996 e mais de 40 milhões em ~2,5 anos. Virada: proibido em escolas, moda passa, Bandai quase some; volta em 2004 e na nostalgia. Lição: produto simples e emocional atravessa gerações. Fecha com pergunta: o seu morreu de quê? Gráfico: linha do tempo 1996-2026 e número 100 milhões.",
-      "fontes": [
-        {
-          "nome": "Xataka Brasil",
-          "url": "https://www.xataka.com.br/diversos/100-milhoes-tamagotchis-em-30-anos-motivo-pelo-qual-eles-continuam-vendendo-tem-um-nome-nostalgia-millennial"
-        },
-        {
-          "nome": "Domus",
-          "url": "https://www.domusweb.it/en/news/2026/01/22/tamagotchi-story-design-90s.html"
-        }
-      ],
-      "verificar_antes": "2 fontes para: data 23/11/1996, 40 milhões em 2,5 anos (Uniqlo, confirmar com Bandai), 100 milhões (Bandai jul/2025), volta em 2004. Fotos: Wikimedia CC ou imprensa Bandai com crédito. Publicar 22 ou 23/11.",
-      "nota": 4.5
-    },
-    {
-      "data": "2026-11-22",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "quadro": "historias",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "assunto": "Histórias Tech: Gradiente e Nintendo, o Phantom System e a joint venture Playtronic que levou o Nintendo 64 ao Brasil (R$ 680 em 1996)",
-      "por_que_em_alta": "N64 completa 30 anos em 2026 (Brasil, 29/09/1996 em uma só fonte). Canaltech, TecMundo, Time Extension e Vidaextra cobrem o lado brasileiro. Ângulo local forte e pouco contado em Shorts.",
-      "evidencias": [
-        "https://canaltech.com.br/games/quanto-custaria-um-nintendo-64-hoje-com-a-inflacao/",
-        "https://www.tecmundo.com.br/mercado/124706-historia-gradiente-marca-historica-brasil-video.htm",
-        "https://www.timeextension.com/features/its-almost-like-a-religion-the-incredible-journey-to-document-nintendos-history-in-brazil"
-      ],
-      "angulo": "Gancho: o Brasil já vendeu clone do NES e depois virou parceiro oficial da Nintendo. Auge: Playtronic (Gradiente+Estrela). Virada: dólar e fim da parceria em 2003. Lição: depender de importação em moeda forte.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/games/quanto-custaria-um-nintendo-64-hoje-com-a-inflacao/"
-        },
-        {
-          "nome": "TecMundo",
-          "url": "https://www.tecmundo.com.br/mercado/124706-historia-gradiente-marca-historica-brasil-video.htm"
-        }
-      ],
-      "verificar_antes": "Data 29/09/1996 e preço R$ 680 estão em uma fonte só; fim da parceria em 2003 conferir. Sem 2ª fonte, não publicar a data.",
-      "nota": 3.5
-    },
-    {
-      "data": "2026-11-21",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "nova",
-      "origem": "brasil",
-      "assunto": "Histórias Tech: Xbox 360, 21 anos do console que nasceu antes da Sony e quase morreu de superaquecimento (as 'luzes da morte')",
-      "por_que_em_alta": "Aniversário amanhã (22/11/2005, 21 anos). Hardware.com.br, Canaltech (retrospectiva), Tecnoblog, Vandal e Heise cobrem a data; Hardware.com.br e Vandal citam prejuízo acima de US$ 1 bilhão com os defeitos. Encaixa no sábado/domingo de Histórias Tech nº 3 e liga com a série Xbox/GTA 6. Cuidado: terceiro episódio da Microsoft em 8 dias (Xbox, Windows 1.0). [22/11: segurar para depois, regra de não repetir Microsoft; Tamagotchi tem prioridade.]",
-      "evidencias": [
-        "https://www.hardware.com.br/artigos/xbox-360-luzes-morte-historia/",
-        "https://canaltech.com.br/games/aniversario-xbox-360-20-relembre-historia/",
-        "https://vandal.elespanol.com/noticia/1350785266/20-anos-de-xbox-360-el-error-de-1150-millones-que-casi-mata-a-la-marca/"
-      ],
-      "angulo": "Gancho: o console da Microsoft chegou um ano antes do PS3 e, em 2005, já nasceu com gente relatando travamentos no dia do lançamento. Auge: saiu na frente (22/11/2005), Xbox Live e a geração HD. Virada: as luzes vermelhas, a garantia estendida e o prejuízo declarado. Lição: chegar primeiro não vale se o produto não aguenta. Fecha com pergunta: quem aqui teve um que apitou? Gráfico: linha do tempo 2005-2010 e número do prejuízo.",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "quadro": "historias",
-      "verificar_antes": "Confirmar em 2 fontes: 22/11/2005 (EUA/Canadá; Europa 02/12 e Japão 10/12), prejuízo (US$ 1,15 bi: conferir no relatório da Microsoft de 2007 ou Hardware.com.br lido por inteiro) e a extensão de garantia para 3 anos. Divergência: nº de países no lançamento (13 x 36): evitar. Significado das luzes diverge entre fontes: dizer só 'luzes vermelhas', sem decodificar. Fotos: Wikimedia (licença livre) ou imprensa Microsoft/Xbox.",
-      "fontes": [
-        {
-          "nome": "Hardware.com.br",
-          "url": "https://www.hardware.com.br/artigos/xbox-360-luzes-morte-historia/"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/games/aniversario-xbox-360-20-relembre-historia/"
-        },
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/especiais/a-historia-do-xbox-do-original-ao-series-x/"
-        }
-      ],
-      "nota": 5
-    },
-    {
-      "data": "2026-11-21",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "em_video",
-      "origem": "brasil",
-      "assunto": "Histórias Tech: Blockbuster e Netflix, a locadora que riu da oferta de US$ 50 milhões e fechou",
-      "por_que_em_alta": "Evergreen sempre forte e com gancho de Black Friday/streaming. Fortune (2023), Newsweek e Hardware.com.br contam a oferta de 2000 (US$ 50 mi); falência em 2010, última loja corporativa em 2014. Ressalva: o relato vem dos livros dos fundadores e o CEO da época contesta que tenha havido negociação séria.",
-      "evidencias": [
-        "https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/",
-        "https://newsweek.com/fact-check-did-blockbuster-turn-downchance-buy-netflix-50-million-1575557",
-        "https://www.hardware.com.br/artigos/dia-blockbuster-nao-quis-comprar-a-netflix/"
-      ],
-      "angulo": "Gancho: em 2000 a Netflix pediu US$ 50 milhões à Blockbuster e, segundo os fundadores, ouviu risada. Auge: milhares de lojas. Virada: multas por atraso, o DVD pelo correio e o streaming. Lição: o negócio que dava lucro era o que ia acabar. Dizer 'segundo os fundadores', citar a contestação do CEO, e fechar com a última loja (Oregon). Fecha com pergunta.",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "quadro": "historias",
-      "verificar_antes": "Conferir 2 fontes para: ano 2000, valor, falência (set/2010) e última loja corporativa fechada (2014). Atenção: relato contestado: não afirmar como fato absoluto. Número de lojas no auge: só se achar 2 fontes. Fotos: Wikimedia (licença livre) ou sem foto, gráfico nosso.",
-      "fontes": [
-        {
-          "nome": "Fortune",
-          "url": "https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/"
-        },
-        {
-          "nome": "Newsweek",
-          "url": "https://newsweek.com/fact-check-did-blockbuster-turn-downchance-buy-netflix-50-million-1575557"
-        },
-        {
-          "nome": "Hardware.com.br",
-          "url": "https://www.hardware.com.br/artigos/dia-blockbuster-nao-quis-comprar-a-netflix/"
-        }
-      ],
-      "nota": 4
     }
   ]
 }

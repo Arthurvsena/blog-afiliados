@@ -1,0 +1,123 @@
+{
+ "tipo": "short",
+ "quadro": "historias",
+ "numero": 6,
+ "slug": "2026-12-05-historias-tech-6-mother-of-all-demos",
+ "post": "",
+ "titulo": "Mother of All Demos: o dia em que o futuro ninguém entendeu #shorts",
+ "titulos_opcoes": [
+  "Mother of All Demos: o dia em que o futuro ninguém entendeu #shorts",
+  "Mother of All Demos: mouse e videochamada em 1968 #shorts",
+  "Como Engelbart mostrou o futuro em 1968 | Histórias Tech #6 #shorts"
+ ],
+ "palavra_chave": "mother of all demos",
+ "resumo": "A Mother of All Demos foi a apresentação de Douglas Engelbart, em 9 de dezembro de 1968, que mostrou mouse, janelas, hipertexto e videoconferência. Histórias Tech #6.",
+ "hashtags": [
+  "MotherOfAllDemos",
+  "Engelbart",
+  "HistóriasTech",
+  "Tecnologia"
+ ],
+ "selo": "Histórias Tech #6",
+ "fontes": [
+  {
+   "nome": "Wikipedia: Mother of All Demos",
+   "url": "https://en.wikipedia.org/wiki/Mother_of_All_Demos"
+  },
+  {
+   "nome": "Engadget: 50 anos da Mother of All Demos",
+   "url": "https://www.engadget.com/2018-12-10-mother-of-all-demos-50th-anniversary.html"
+  },
+  {
+   "nome": "SRI International",
+   "url": "https://sri.com/?p=6327"
+  },
+  {
+   "nome": "Smithsonian Magazine: How Douglas Engelbart Invented the Future",
+   "url": "https://www.smithsonianmag.com/innovation/demo-man-180967498/"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Em 1968, mostraram o futuro. Ninguém soube o que fazer.",
+   "tela": "1968. O futuro. Sem plateia pronta.",
+   "imagens": [
+    "tela:https://sri.com/?p=6327"
+   ]
+  },
+  {
+   "tipo": "data",
+   "fala": "Era 9 de dezembro de 1968, em São Francisco. Douglas Engelbart, do SRI, fazia uma demonstração ao vivo de cerca de noventa minutos.",
+   "destaque": "9 DEZ 1968",
+   "rotulo": "a Mother of All Demos",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/0/04/SRI_Douglas_Engelbart_1968.jpg|SRI International, CC BY-SA 3.0, via Wikimedia Commons"
+   ],
+   "fonte": "Wikipedia e SRI"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Na plateia, cerca de mil profissionais de computação. Na tela, um aparelho que mexia o cursor: o mouse.",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/c/cc/SRI_Computer_Mouse.jpg|SRI International, CC BY-SA 3.0, via Wikimedia Commons"
+   ],
+   "fonte": "Wikipedia"
+  },
+  {
+   "tipo": "lista",
+   "fala": "Ele mostrou janelas, texto com links clicáveis e até uma videoconferência, tudo no mesmo sistema.",
+   "titulo_lista": "O QUE ELE MOSTROU",
+   "itens": [
+    "Mouse",
+    "Janelas",
+    "Hipertexto",
+    "Videoconferência"
+   ],
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/0/04/SRI_Douglas_Engelbart_1968.jpg|SRI International, CC BY-SA 3.0, via Wikimedia Commons"
+   ],
+   "fonte": "Wikipedia e SRI"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Colegas no laboratório, em Menlo Park, editaram um texto junto com ele, em tempo real. Parecia um Google Docs, meio século antes.",
+   "imagens": [
+    "tela:https://en.wikipedia.org/wiki/Mother_of_All_Demos"
+   ],
+   "fonte": "Wikipedia e SRI"
+  },
+  {
+   "tipo": "fato",
+   "fala": "O projeto tinha dinheiro da ARPA, a agência de pesquisa do governo americano. Era ciência séria, não truque de palco.",
+   "imagens": [
+    "tela:https://sri.com/?p=6327"
+   ],
+   "fonte": "Wikipedia e SRI"
+  },
+  {
+   "tipo": "manchete",
+   "fala": "Mil pessoas na plateia aplaudiram de pé e foram embora. Segundo engenheiros ouvidos pela Smithsonian, nada ali parecia ligado ao trabalho deles.",
+   "manchete": {
+    "url": "https://www.smithsonianmag.com/innovation/demo-man-180967498/",
+    "trecho": "a crowd of 1,000"
+   },
+   "fonte": "Smithsonian (data lá: 8/12; Wikipedia: 9/12)"
+  },
+  {
+   "tipo": "fato",
+   "fala": "A lição: ser o primeiro não basta. Uma ideia só vira futuro quando alguém encontra o uso para ela.",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/c/cc/SRI_Computer_Mouse.jpg|SRI International, CC BY-SA 3.0, via Wikimedia Commons"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "Que tecnologia de hoje ainda parece estranha demais? Talvez você esteja diante de uma nova demo de 1968.",
+   "tela": "Qual tecnologia de hoje parece estranha demais?",
+   "imagens": [
+    "tela:https://sri.com/?p=6327"
+   ]
+  }
+ ]
+}
