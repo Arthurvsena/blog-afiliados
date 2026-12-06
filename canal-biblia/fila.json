@@ -325,11 +325,17 @@
   },
   {
    "slug": "naama-e-o-rio-jordao",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-06",
+   "release": "biblia-2026-12-06",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "o-nascimento-de-jesus",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-06",
+   "release": "biblia-2026-12-06",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "os-magos-e-a-estrela",
