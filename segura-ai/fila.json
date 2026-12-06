@@ -295,11 +295,29 @@
   },
   {
    "slug": "trocar-tomada-sem-testar",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-06",
+   "release": "segura-2026-12-06",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "pergunta",
+    "duracao": "medio",
+    "legenda": "curta",
+    "hashtags": "amplas"
+   }
   },
   {
    "slug": "secador-perto-da-pia",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-06",
+   "release": "segura-2026-12-06",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "desafio",
+    "duracao": "medio",
+    "legenda": "pergunta",
+    "hashtags": "casa"
+   }
   },
   {
    "slug": "gas-antes-de-viajar",
