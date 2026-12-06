@@ -1413,6 +1413,78 @@
     }
    ],
    "verificar_antes": "Confirmar preço e data na Motorola Brasil e no projeto GrapheneOS; sem termo vidIQ: pauta com nota menor. Pode ser antecipada como 60s (já há pauta de 16/11)."
+  },
+  {
+   "data": "2026-12-06",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "vidiq",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro; o produtor confere se um item do catálogo encaixa."
+   },
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "fontes": [],
+   "assunto": "Como conectar controle no PC (PS4, PS5, Xbox e genérico, com e sem fio)",
+   "palavra_chave": "como conectar controle no pc",
+   "nota": 4,
+   "por_que_em_alta": "Demanda medida no vidIQ em 2026-12-06: 243.419 buscas/mês estimadas. concorrência 21. nota 80.",
+   "evidencias": [
+    "vidIQ keyword_research questions 'pc' (pt), 2026-12-06: 'como conectar controle no pc' volume_mensal 243419, concorrencia 21, nota 80, crescimento_pct None"
+   ],
+   "angulo": "Resultado primeiro: controle funcionando no jogo. Gravação de tela das configurações do Windows (Bluetooth e cabo) e do Steam; erros comuns (controle não reconhecido, botões trocados).",
+   "verificar_antes": "Conferir os passos nas páginas oficiais da Microsoft (Bluetooth no Windows), PlayStation e Steam antes de gravar."
+  },
+  {
+   "data": "2026-12-06",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "vidiq",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro; o produtor confere se um item do catálogo encaixa."
+   },
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "fontes": [],
+   "assunto": "Como fazer live pelo PC no YouTube (passo a passo com OBS)",
+   "palavra_chave": "como fazer live pelo pc",
+   "nota": 4,
+   "por_que_em_alta": "Demanda medida no vidIQ em 2026-12-06: 294.948 buscas/mês estimadas. concorrência 25. nota 79.",
+   "evidencias": [
+    "vidIQ keyword_research questions 'pc' (pt), 2026-12-06: 'como fazer live pelo pc' volume_mensal 294948, concorrencia 25, nota 79, crescimento_pct None"
+   ],
+   "angulo": "Resultado primeiro: a live no ar. OBS grátis, chave de transmissão do YouTube Studio, cena com tela e câmera; o que fazer se travar.",
+   "verificar_antes": "Conferir os passos na ajuda oficial do YouTube (transmissão com codificador) e do OBS. Termo irmão em alta: 'como fazer live tiktok pc' (206 mil/mês, conc. 35, +75,9%)."
+  },
+  {
+   "data": "2026-12-06",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "vidiq",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro; o produtor confere se um item do catálogo encaixa."
+   },
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "fontes": [],
+   "assunto": "Como usar o CapCut no PC: edição do zero para iniciantes",
+   "palavra_chave": "como usar capcut pc",
+   "nota": 4,
+   "por_que_em_alta": "Demanda medida no vidIQ em 2026-12-06: 239.241 buscas/mês estimadas. concorrência 30. nota 76, crescimento -43.1%.",
+   "evidencias": [
+    "vidIQ keyword_research questions 'pc' (pt), 2026-12-06: 'como usar capcut pc' volume_mensal 239241, concorrencia 30, nota 76, crescimento_pct -43.1"
+   ],
+   "angulo": "Resultado primeiro: um vídeo cortado, com legenda automática e exportado. Mostrar o básico da versão para PC e o que é pago.",
+   "verificar_antes": "Conferir na página oficial do CapCut o que é grátis e o que exige assinatura hoje. Termo irmão: 'como editar capcut pc' (274 mil/mês, conc. 33, nota 76)."
   }
  ]
 }

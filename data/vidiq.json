@@ -1,7 +1,7 @@
 {
-  "atualizado": "2026-12-02",
+  "atualizado": "2026-12-06",
   "fonte": "vidIQ (keyword research, perguntas em português; outliers de Shorts)",
-  "creditos_restantes": 5,
+  "creditos_restantes": 135,
   "como_ler": "volume_mensal = buscas estimadas por mês no YouTube; concorrencia 0-100 (menor = mais fácil aparecer); nota 0-100 (maior = melhor oportunidade). Prefira nota >= 60 e concorrência <= 50.",
   "palavras": [
     {
@@ -289,6 +289,132 @@
       "quadro_sugerido": "tutorial",
       "pesquisa": "questions: whatsapp",
       "dia": "2026-11-08"
+    },
+    {
+      "termo": "como conectar controle no pc",
+      "volume_mensal": 243419,
+      "concorrencia": 21,
+      "nota": 80,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: pc (2026-12-06)"
+    },
+    {
+      "termo": "como fazer live pelo pc",
+      "volume_mensal": 294948,
+      "concorrencia": 25,
+      "nota": 79,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: pc (2026-12-06)"
+    },
+    {
+      "termo": "como usar capcut pc",
+      "volume_mensal": 239241,
+      "concorrencia": 30,
+      "nota": 76,
+      "crescimento_pct": -43.1,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: pc (2026-12-06)"
+    },
+    {
+      "termo": "como editar capcut pc",
+      "volume_mensal": 274852,
+      "concorrencia": 33,
+      "nota": 76,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: pc (2026-12-06)"
+    },
+    {
+      "termo": "como editar no pc",
+      "volume_mensal": 190729,
+      "concorrencia": 34,
+      "nota": 74,
+      "crescimento_pct": 38.9,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: pc (2026-12-06)"
+    },
+    {
+      "termo": "como fazer live tiktok pc",
+      "volume_mensal": 206209,
+      "concorrencia": 35,
+      "nota": 74,
+      "crescimento_pct": 75.9,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: pc (2026-12-06)"
+    },
+    {
+      "termo": "como jogar gta no pc",
+      "volume_mensal": 410018,
+      "concorrencia": 41,
+      "nota": 74,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: pc (2026-12-06)"
+    },
+    {
+      "termo": "como formatar o pc",
+      "volume_mensal": 270849,
+      "concorrencia": 39,
+      "nota": 73,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: pc (2026-12-06)"
+    },
+    {
+      "termo": "como gravar tela do pc",
+      "volume_mensal": 247803,
+      "concorrencia": 41,
+      "nota": 72,
+      "crescimento_pct": -49.8,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: pc (2026-12-06)"
+    },
+    {
+      "termo": "como gravar a tela do pc",
+      "volume_mensal": 209619,
+      "concorrencia": 43,
+      "nota": 71,
+      "crescimento_pct": -51.6,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: pc (2026-12-06)"
+    },
+    {
+      "termo": "como formatar pc",
+      "volume_mensal": 356785,
+      "concorrencia": 49,
+      "nota": 70,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: pc (2026-12-06)"
+    },
+    {
+      "termo": "como limpar pc",
+      "volume_mensal": 302382,
+      "concorrencia": 49,
+      "nota": 70,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: pc (2026-12-06)"
+    },
+    {
+      "termo": "como otimizar pc",
+      "volume_mensal": 200447,
+      "concorrencia": 47,
+      "nota": 69,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: pc (2026-12-06)"
+    },
+    {
+      "termo": "como jogar gta 6 no pc",
+      "volume_mensal": 310551,
+      "concorrencia": 48,
+      "nota": 70,
+      "crescimento_pct": null,
+      "quadro_sugerido": "60s",
+      "pesquisa": "questions: pc (2026-12-06)"
     }
   ],
   "videos_referencia": [
@@ -387,6 +513,102 @@
       "assunto": "internet via satélite",
       "angulo": "Duelo de gigantes com recorte Brasil: canal de 3,4 mil inscritos fez 20x a média (bom para Lá Fora, Aqui).",
       "dia": "2026-11-08"
+    },
+    {
+      "titulo": "A ESCOVA que limpa os dentes em segundos 🪥",
+      "canal": "Jovem Curioso",
+      "url": "https://www.youtube.com/shorts/9rrIuAfSSrI",
+      "views": 5100000,
+      "vph": 8400,
+      "breakout": 5.2,
+      "formato": "short",
+      "assunto": "gadget curioso",
+      "angulo": "Objeto do dia a dia reinventado, mostrado funcionando em menos de 50 s com emoji no título.",
+      "dia": "2026-12-06"
+    },
+    {
+      "titulo": "NOVO CARREGADOR INSANO DA BYD #carros #byd",
+      "canal": "DZK Resenhas automotivas",
+      "url": "https://www.youtube.com/shorts/YJegOJp_xYs",
+      "views": 514600,
+      "vph": 279.3,
+      "breakout": 39,
+      "formato": "short",
+      "assunto": "carro elétrico/recarga",
+      "angulo": "Marca chinesa conhecida + adjetivo forte sobre uma novidade concreta; 39x a média do canal.",
+      "dia": "2026-12-06"
+    },
+    {
+      "titulo": "O TÊNIS QUE SE APERTA SOZINHO! #curiosidades",
+      "canal": "PRE7",
+      "url": "https://www.youtube.com/shorts/3sHNTM86r64",
+      "views": 380600,
+      "vph": 171.3,
+      "breakout": 11,
+      "formato": "short",
+      "assunto": "gadget curioso",
+      "angulo": "Vídeo de 8 s: a cena impossível resolvida em um corte, título descreve o efeito.",
+      "dia": "2026-12-06"
+    },
+    {
+      "titulo": "Dessa vez, a CHINA ultrapassou TODOS os LIMITES 😮",
+      "canal": "Tô Falando Sério",
+      "url": "https://www.youtube.com/shorts/0f0nxYKfpTI",
+      "views": 48500,
+      "vph": 352.6,
+      "breakout": 2.3,
+      "formato": "short",
+      "assunto": "tecnologia chinesa",
+      "angulo": "Promessa de exagero sobre a China sem dizer o quê: curiosidade pura, alto vph em 2 dias.",
+      "dia": "2026-12-06"
+    },
+    {
+      "titulo": "Quem travou a TV do seu pai? 📺",
+      "canal": "Fatos Rápidos",
+      "url": "https://www.youtube.com/shorts/c5yFw112Ucc",
+      "views": 30100,
+      "vph": 3.7,
+      "breakout": 13,
+      "formato": "short",
+      "assunto": "TV/controle remoto",
+      "angulo": "Situação doméstica reconhecível (TV travada) em 21 s; canal de 8 mil inscritos fez 13x.",
+      "dia": "2026-12-06"
+    },
+    {
+      "titulo": "A Disney criou um chão onde você anda sem sair do lugar!",
+      "canal": "Lucas Rocha",
+      "url": "https://www.youtube.com/shorts/hBfBxRo81Q0",
+      "views": 17200,
+      "vph": 1100,
+      "breakout": 6.5,
+      "formato": "short",
+      "assunto": "invenção/realidade virtual",
+      "angulo": "Invenção de marca famosa explicada numa frase de efeito; 1,1 mil views/hora no 1º dia.",
+      "dia": "2026-12-06"
+    },
+    {
+      "titulo": "EMULANDO TUDO NO XBOX! TUTORIAL DEFINITIVO DE ATIVAÇÃO DO DEV MODE",
+      "canal": "VGA Games",
+      "url": "https://www.youtube.com/watch?v=6Eb8aLlFpwQ",
+      "views": 9100,
+      "vph": 8.3,
+      "breakout": 4.4,
+      "formato": "longo",
+      "assunto": "tutorial de console",
+      "angulo": "Tutorial longo 'definitivo' com resolução de problemas; canal de 1,1 mil inscritos fez 4,4x.",
+      "dia": "2026-12-06"
+    },
+    {
+      "titulo": "LightCraft: Tutorial Completo do Lightroom Alternativo Grátis!",
+      "canal": "COISAS DE DESIGNER",
+      "url": "https://www.youtube.com/watch?v=mipLw4DJnEY",
+      "views": 5000,
+      "vph": 9.5,
+      "breakout": 1.6,
+      "formato": "longo",
+      "assunto": "software grátis",
+      "angulo": "Alternativa grátis a programa pago famoso, ensinada do zero.",
+      "dia": "2026-12-06"
     }
   ],
   "historico_consultas": [
@@ -434,6 +656,21 @@
       "dia": "2026-12-02",
       "consulta": "nenhuma: saldo 5 < 20 (renova em 2026-12-03)",
       "creditos": 0
+    },
+    {
+      "dia": "2026-12-06",
+      "consulta": "keyword_research questions 'pc' pt",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-06",
+      "consulta": "outliers short pt 'tecnologia' thisMonth limit 15",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-06",
+      "consulta": "outliers long pt 'tutorial' threeMonths limit 15",
+      "creditos": 5
     }
   ]
 }
