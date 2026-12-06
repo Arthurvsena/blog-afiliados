@@ -82,11 +82,6 @@
   "historico": [
     {
       "data": "2026-11-27",
-      "agente": "designer",
-      "texto": "Foto e capa em todos os posts novos."
-    },
-    {
-      "data": "2026-11-27",
       "agente": "atualizador",
       "texto": "Atualizei o guia como escolher power bank."
     },
@@ -379,6 +374,11 @@
       "data": "2026-12-06",
       "agente": "seg_roteirista",
       "texto": "Escrevi 10 roteiros novos do Segura Aí 3D"
+    },
+    {
+      "data": "2026-12-06",
+      "agente": "seg_publicador",
+      "texto": "Chrome indisponível"
     }
   ]
 }
