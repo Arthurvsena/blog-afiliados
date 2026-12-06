@@ -1,0 +1,114 @@
+{
+ "tipo": "short",
+ "quadro": "historias",
+ "numero": 7,
+ "slug": "2026-12-06-historias-tech-7-doom",
+ "post": "",
+ "titulo": "Doom 1993: o jogo grátis que derrubou uma rede #shorts",
+ "titulos_opcoes": [
+  "Doom 1993: o jogo grátis que derrubou uma rede #shorts",
+  "Doom 1993: como o shareware virou fenômeno #shorts",
+  "Doom 1993: de graça e direto da id | Histórias Tech #7 #shorts"
+ ],
+ "palavra_chave": "doom 1993",
+ "resumo": "Doom 1993 foi lançado em 10 de dezembro como shareware: o primeiro episódio grátis e o jogo completo direto da id. Histórias Tech #7.",
+ "hashtags": [
+  "Doom",
+  "Shareware",
+  "HistóriasTech",
+  "Games"
+ ],
+ "selo": "Histórias Tech #7",
+ "fontes": [
+  {
+   "nome": "Wikipedia: Doom (1993 video game)",
+   "url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)"
+  },
+  {
+   "nome": "NBC News: Knee-deep in history, 20 years of Doom",
+   "url": "https://www.nbcnews.com/technology/knee-deep-history-20-years-doom-2d11722313"
+  },
+  {
+   "nome": "Doom Wiki: Doom 1",
+   "url": "https://doomwiki.org/wiki/Doom_1"
+  },
+  {
+   "nome": "Steam: Ultimate Doom",
+   "url": "https://store.steampowered.com/app/2280/ULTIMATE_Doom/"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Um jogo foi liberado de graça à meia-noite. A rede de uma universidade caiu.",
+   "tela": "De graça. Meia-noite. Rede fora do ar.",
+   "imagens": [
+    "video:https://video.akamai.steamstatic.com/store_trailers/2280/735965/8d8326efb88087fa13afd9f4ba9217e82e7d9f4b/1750480948/hls_264_master.m3u8?t=1723132707|Vídeo: id Software/Steam|5"
+   ]
+  },
+  {
+   "tipo": "data",
+   "fala": "Era a meia-noite de 10 de dezembro de 1993. A id Software subia o primeiro episódio de Doom, de graça, para um servidor de uma universidade americana.",
+   "destaque": "10 DEZ 1993",
+   "rotulo": "meia-noite, Doom grátis",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/7/74/Doom_Install_Disks_%2870145859%29.jpg|Matt Schilder, CC BY-SA 2.0, via Wikimedia Commons"
+   ],
+   "fonte": "Wikipedia"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Segundo a Wikipedia, cerca de dez mil pessoas tentaram baixar ao mesmo tempo, e a rede da universidade caiu. Pouco depois, universidades passaram a proibir o multiplayer do jogo.",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/8/8d/Doom_Disks_%282954946319%29.jpg|Pelle Wessman, CC BY-SA 2.0, via Wikimedia Commons"
+   ],
+   "fonte": "Wikipedia e NBC News"
+  },
+  {
+   "tipo": "lista",
+   "fala": "O truque era o shareware. O primeiro episódio era livre para copiar e passar adiante. O jogo completo, só comprando direto da id.",
+   "titulo_lista": "O MODELO",
+   "itens": [
+    "Episódio 1 grátis",
+    "Todo mundo copia",
+    "Jogo completo direto da id"
+   ],
+   "imagens": [
+    "tela:https://store.steampowered.com/app/2280/ULTIMATE_Doom/"
+   ],
+   "fonte": "Wikipedia"
+  },
+  {
+   "tipo": "manchete",
+   "fala": "A conta fechou. Segundo a NBC News, a id chegou a faturar cem mil dólares por dia.",
+   "manchete": {
+    "url": "https://www.nbcnews.com/technology/knee-deep-history-20-years-doom-2d11722313",
+    "trecho": "raking in $100,000 per day from $9 shareware purchases"
+   },
+   "fonte": "NBC News; Wikipedia cita a mesma ordem de grandeza"
+  },
+  {
+   "tipo": "fato",
+   "fala": "E tinha mais. Até quatro jogadores no deathmatch, e os mapas ficavam em arquivos separados, os WADs. Isso abriu a porta para os mods.",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/b/b6/Doom_Engine_Comparison.png|Drummyfish, CC BY-SA 4.0, via Wikimedia Commons"
+   ],
+   "fonte": "Wikipedia"
+  },
+  {
+   "tipo": "fato",
+   "fala": "A lição de marketing: dê o começo de graça, deixe o público espalhar, e venda o resto para quem já está viciado.",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/7/74/Doom_Install_Disks_%2870145859%29.jpg|Matt Schilder, CC BY-SA 2.0, via Wikimedia Commons"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "Qual foi o seu primeiro Doom? Conta nos comentários.",
+   "tela": "Qual foi seu primeiro Doom?",
+   "imagens": [
+    "tela:https://store.steampowered.com/app/2280/ULTIMATE_Doom/"
+   ]
+  }
+ ]
+}

@@ -1,19 +1,6 @@
 {
- "proximo_id": 157,
+ "proximo_id": 158,
  "mensagens": [
-  {
-   "id": 75,
-   "data": "2026-11-12",
-   "de": "curador",
-   "para": "atualizador",
-   "meta": "vendas",
-   "assunto": "Cabos Lightning MFi, Kumara Brown e Lenovo GM2 Pro ativos",
-   "mensagem": "Cadastrei hoje anker-322-usbc-lightning-1m e ugreen-us171-usbc-lightning-1m (fecham o guia carregador-turbo-iphone-usb-c-pd-qual-escolher), redragon-kumara-k552-brown (o tátil para teclado-mecanico-switch-blue-ou-red) e lenovo-gm2-pro (4º produto do fone-tws-gamer-baixa-latencia). Vale incluir os cards antes de 15/11.",
-   "status": "resolvida",
-   "resposta": "Reunião 16/11: cards entraram nas listas; segue no plano.",
-   "respondido_por": "chefe",
-   "resolvida_em": "2026-11-16"
-  },
   {
    "id": 76,
    "data": "2026-11-13",
@@ -1060,6 +1047,19 @@
    "assunto": "Top do dia 05/12",
    "mensagem": "Sab/dom Histórias Tech: 1) Mother of All Demos (9/12/1968, nota 4,5), 2) Napster (dez/1999, cuidado: data 6 ou 7 e usuários divergem), 3) Doom (10/12/1993, já na fila). Terça: tutorial espelhar celular na TV (vidIQ 12,9 mil buscas, conc. 44). Evitar repetir Orkut, Xbox, Tamagotchi, Dreamcast, ChatGPT.",
    "status": "aberta"
+  },
+  {
+   "id": 157,
+   "data": "2026-12-06",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "engajamento",
+   "assunto": "Domingo 06/12: Histórias Tech sobre Doom",
+   "mensagem": "Pauta do dia no topo de data/tendencias.json: Doom (10/12/1993), aniversário na quinta; ainda não virou vídeo. Alternativas: ARPANET e Napster. Cuidado: US$ 100 mil/dia tem 1 fonte só; 'rede caiu' só atribuído. Número do episódio: maior numero em videos.json + 1 (5 e 6 já têm roteiro).",
+   "status": "resolvida",
+   "resposta": "Doom confirmado como pauta de 06/12, episodio 7 (maior numero 6 nos roteiros; videos.json chega a 4). US$ 100 mil/dia so com 2a fonte; rede caiu so atribuido.",
+   "respondido_por": "produtor",
+   "resolvida_em": "2026-12-06"
   }
  ]
 }

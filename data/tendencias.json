@@ -1,1413 +1,1418 @@
 {
-  "atualizado": "2026-12-05",
-  "tendencias": [
+ "atualizado": "2026-12-06",
+ "tendencias": [
+  {
+   "data": "2026-12-06",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "origem": "brasil",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "tipo": "short",
+   "quadro": "historias",
+   "formato": "curiosidade",
+   "nota": 4.6,
+   "assunto": "Histórias Tech: Doom (10/12/1993), o jogo distribuído de graça por FTP à meia-noite que lotou a rede da universidade e fez a id Software lucrar US$ 100 mil por dia",
+   "por_que_em_alta": "Aniversário de 33 anos em 10/12 (quinta). Doom Wiki, Neowin e TechRadar confirmam o lançamento do shareware em 10/12/1993 no FTP da Univ. de Wisconsin-Madison; Doomworld relata que o FTP caiu na abertura. Domingo 06/12 é o momento de publicar a semana do aniversário.",
+   "evidencias": [
+    "https://doomwiki.org/wiki/Doom_1",
+    "https://www.neowin.net/news/a-quick-look-back-at-the-creation-of-doom-on-its-30th-anniversary/",
+    "https://www.techradar.com/news/gaming/doom-20-years-of-influencing-gaming-1205980",
+    "https://www.britannica.com/topic/Doom"
+   ],
+   "angulo": "Gancho: 'Um jogo foi liberado de graça à meia-noite e derrubou a rede de uma universidade'. Auge: shareware, a id vende por correio. Virada: multiplayer e a cultura de mods mudam o PC. Lição: dar de graça pode ser o melhor marketing. Fecha com pergunta: qual foi seu primeiro Doom? Gráfico nosso e fotos Wikimedia livres.",
+   "fontes": [
     {
-      "data": "2026-12-05",
-      "quadro": "historias",
-      "assunto": "Histórias Tech: Mother of All Demos (9/12/1968), os 90 minutos em que Engelbart mostrou mouse, janelas, hipertexto e videochamada 'com 20 anos de antecedência'",
-      "por_que_em_alta": "Efeméride de 58 anos na quarta (9/12); Engadget, Smithsonian, SRI e IEEE (Milestone 2017) seguem citando a demo. Gancho de nostalgia + 'como era' que o vidIQ mostra render (referência: 'Como era a IA em 1988', 554 mil views).",
-      "evidencias": [
-        "https://en.wikipedia.org/wiki/Mother_of_All_Demos",
-        "https://www.engadget.com/2018-12-10-mother-of-all-demos-50th-anniversary.html",
-        "https://www.smithsonianmag.com/innovation/demo-man-180967498/"
-      ],
-      "angulo": "Gancho: 'Em 1968, um homem mostrou o mouse, a videochamada e o Google Docs a mil pessoas, e ninguém sabia o que fazer com isso.' Auge: a demo em São Francisco; virada: a equipe se dispersa e a Xerox PARC/Apple levam as ideias; lição: ser o primeiro não é ser o dono.",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "fontes": [
-        {
-          "nome": "Wikipedia (Mother of All Demos)",
-          "url": "https://en.wikipedia.org/wiki/Mother_of_All_Demos"
-        },
-        {
-          "nome": "Engadget, 50 anos da demo",
-          "url": "https://www.engadget.com/2018-12-10-mother-of-all-demos-50th-anniversary.html"
-        },
-        {
-          "nome": "SRI International",
-          "url": "https://sri.com/?p=6327"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.sri.com (acervo Engelbart/SRI) e Wikimedia Commons (conferir licença)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Mouse custo-benefício do catálogo, só se couber de forma natural no fim"
-      },
-      "nota": 4.5,
-      "status": "em_video",
-      "origem": "efemeride",
-      "observacao": "Data 9/12/1968 e itens mostrados confirmados em 2+ fontes. Gravar domingo 6/12 ou publicar na quarta 9/12. Conferir a licença de cada foto no Commons."
+     "nome": "Doom Wiki",
+     "url": "https://doomwiki.org/wiki/Doom_1"
     },
     {
-      "data": "2026-12-05",
-      "quadro": "historias",
-      "assunto": "Histórias Tech: Napster, a lista de 'baixar música de graça' que as gravadoras processaram em dezembro de 1999 (27 anos) e que virou o iTunes",
-      "por_que_em_alta": "Efeméride: processo das gravadoras contra o Napster em 6/7 de dezembro de 1999 (fontes divergem entre 6 e 7/12; usar 'dezembro de 1999' ou conferir em fonte primária do tribunal antes de falar o dia). Tema de pirataria x streaming volta com o Spotify Wrapped em alta.",
-      "evidencias": [
-        "https://en.wikipedia.org/wiki/A%26M_Records_v._Napster",
-        "https://www.history.com/this-day-in-history/the-death-spiral-of-napster-begins",
-        "https://www.techspot.com/article/3099-napster/"
-      ],
-      "angulo": "Gancho: 'Um garoto de 18 anos fez um programa em um quarto e, em 2 anos, tinha mais usuários que muita gravadora tinha ouvintes.' Virada: processo, liminar e fechamento em julho de 2001; lição: o streaming nasceu do que o Napster provou que o público queria.",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "fontes": [
-        {
-          "nome": "Wikipedia (A&M Records v. Napster)",
-          "url": "https://en.wikipedia.org/wiki/A%26M_Records_v._Napster"
-        },
-        {
-          "nome": "History.com",
-          "url": "https://www.history.com/this-day-in-history/the-death-spiral-of-napster-begins"
-        },
-        {
-          "nome": "TechSpot, história do Napster",
-          "url": "https://www.techspot.com/article/3099-napster/"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Caixa de som/fone Bluetooth do catálogo, só se encaixar"
-      },
-      "nota": 4.2,
-      "status": "nova",
-      "origem": "efemeride",
-      "observacao": "ATENÇÃO: números de usuários divergem entre fontes (60 a 80 milhões); não usar número de pico sem 2 fontes iguais. Data do processo 6 ou 7/12/1999: confirmar."
+     "nome": "Neowin",
+     "url": "https://www.neowin.net/news/a-quick-look-back-at-the-creation-of-doom-on-its-30th-anniversary/"
     },
     {
-      "data": "2026-12-05",
-      "quadro": "historias",
-      "assunto": "Histórias Tech: ARPANET, os 4 computadores ligados em dezembro de 1969 (UCLA, SRI, UC Santa Barbara e Utah), o embrião da internet",
-      "por_que_em_alta": "Efeméride (5/12/1969, 57 anos). Cobertura recorrente de DARPA, SRI e Scientific American; pouco coberto em formato curto em português.",
-      "evidencias": [
-        "https://www.darpa.mil/news/features/arpanet",
-        "https://sri.com/?p=5417",
-        "https://www.historyofinformation.com/detail.php?id=3368"
-      ],
-      "angulo": "Gancho: 'A primeira mensagem da internet foi 'LO'... porque o sistema caiu.' (29/10/1969, DARPA). Auge: 4 nós em dez/1969; virada: e-mail e TCP/IP; lição: a rede nasceu para compartilhar computadores, não para conversar.",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "fontes": [
-        {
-          "nome": "DARPA",
-          "url": "https://www.darpa.mil/news/features/arpanet"
-        },
-        {
-          "nome": "SRI International",
-          "url": "https://sri.com/?p=5417"
-        },
-        {
-          "nome": "History of Information",
-          "url": "https://www.historyofinformation.com/detail.php?id=3368"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Roteador Wi-Fi do catálogo, só se encaixar"
-      },
-      "nota": 3.6,
-      "status": "nova",
-      "origem": "efemeride",
-      "observacao": "CUIDADO com datas: as fontes divergem se UCSB entrou em nov ou dez/1969; a primeira mensagem UCLA-SRI é de 29/10/1969 (DARPA) e o link firme é de 21/11/1969 (SRI). Dizer 'até 5 de dezembro de 1969 já eram 4 computadores'."
-    },
-    {
-      "data": "2026-12-05",
-      "quadro": "tutorial",
-      "assunto": "Como espelhar a tela do celular na TV (Android e iPhone), sem cabo e sem pagar nada: passo a passo",
-      "por_que_em_alta": "vidIQ: 'como espelhar o celular na tv' 12,9 mil buscas/mês, concorrência 44; 'como espelhar a tela do celular no pc' 41 mil/mês (concorrência 55). Natal e festas de fim de ano aumentam o uso de TV.",
-      "evidencias": [
-        "data/vidiq.json (2026-12-02)"
-      ],
-      "angulo": "Resultado primeiro: 'em 2 minutos sua TV mostra o celular, sem comprar nada'. Páginas oficiais: Google Home/Chromecast, Samsung SmartThings, AirPlay (Apple).",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "palavra_chave": "como espelhar o celular na tv",
-      "fontes": [
-        {
-          "nome": "Suporte Apple (AirPlay)",
-          "url": "https://support.apple.com/pt-br/guide/iphone/iph3c4cd0f6/ios"
-        },
-        {
-          "nome": "Ajuda Google (transmitir tela)",
-          "url": "https://support.google.com/android/answer/9082624"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Chromecast/streaming stick do catálogo, para quem tem TV sem Wi-Fi"
-      },
-      "nota": 4.2,
-      "status": "nova",
-      "origem": "vidiq",
-      "observacao": "Conferir os passos nas páginas oficiais na hora do roteiro (menus mudam por marca)."
-    },
-    {
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "data": "2026-12-04",
-      "origem": "brasil",
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "alerta",
-      "nota": 4,
-      "assunto": "Novo App Caixa: o que muda com a senha única e a biometria facial (XID), e o golpe que aproveita a troca de app",
-      "por_que_em_alta": "'novo aplicativo da caixa' está no Google Trends BR de hoje (200+ buscas). Canaltech (28/10/2026), Jornal do Comércio (nov/2026) e a página oficial da Caixa descrevem: senha única, biometria facial, análise de comportamento e reconhecimento do aparelho (Identificação Digital Caixa, XID), Pix e boletos mais simples, assistente de IA. App Caixa e Caixa Tem continuam funcionando. Efeito direto no dia a dia de milhões de brasileiros.",
-      "evidencias": [
-        "https://canaltech.com.br/apps/caixa-libera-novo-aplicativo-para-ios-com-visual-repaginado-e-seguranca-reforcada/",
-        "https://www.caixa.gov.br/atendimento/aplicativos/nova-app-caixa/Paginas/default.aspx",
-        "https://www.jornaldocomercio.com/economia/2026/11/1270358-novo-app-da-caixa-reune-pix-fgts-credito-e-beneficios-sociais-com-senha-unica-e-biometria-facial.html",
-        "https://trends.google.com/trending/rss?geo=BR"
-      ],
-      "angulo": "Gancho: 'O app da Caixa mudou, e o golpista já sabe'. O que é o novo app, o que continua igual (Caixa Tem segue funcionando, sem prazo de migração), como o XID protege o primeiro acesso e o que a Caixa nunca pede. Comentário seco no fim. Imagens: página oficial da Caixa com crédito e gravação de tela do site.",
-      "fontes": [
-        {
-          "nome": "Caixa (página oficial do Novo App)",
-          "url": "https://www.caixa.gov.br/atendimento/aplicativos/nova-app-caixa/Paginas/default.aspx"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/apps/caixa-libera-novo-aplicativo-para-ios-com-visual-repaginado-e-seguranca-reforcada/"
-        },
-        {
-          "nome": "Jornal do Comércio",
-          "url": "https://www.jornaldocomercio.com/economia/2026/11/1270358-novo-app-da-caixa-reune-pix-fgts-credito-e-beneficios-sociais-com-senha-unica-e-biometria-facial.html"
-        }
-      ],
-      "verificar_antes": "Só li o Canaltech (28/10, via resumo) e resumos de busca das demais; abrir a página oficial da Caixa. Fontes divergem: Android em beta desde julho, iOS em teste, outra diz que já está nas duas lojas. Dizer só o que a Caixa confirma. Não afirmar fim do Caixa Tem. Não citar golpe específico sem fonte (Serasa/Febraban/Caixa). Não mostrar dados de ninguém."
-    },
-    {
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "data": "2026-12-04",
-      "origem": "brasil",
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "nota": 4,
-      "assunto": "Como usar o celular como webcam no OBS (Android e iPhone): passo a passo sem pagar nada",
-      "por_que_em_alta": "vidIQ (data/vidiq.json, 02/12): 'como usar o celular como webcam no obs', 15.016 buscas/mês, concorrência 29, nota 66 (atende nota >= 60 e concorrência <= 50). Termo irmão 'como usar o celular como webcam' tem 46.579 buscas/mês, concorrência 50, nota 62. Perene e fácil de mostrar em gravação de tela.",
-      "evidencias": [
-        "data/vidiq.json (termos 'como usar o celular como webcam no obs' e 'como usar o celular como webcam')"
-      ],
-      "angulo": "Resultado primeiro: em 6 minutos o celular vira webcam no OBS. Passos com gravação de tela do site oficial do OBS e das páginas de ajuda (Windows Câmera do celular / Link to Windows, Google, Apple Câmera de Continuidade). Erros comuns (cabo só de carga, driver, permissão da câmera) e para quem não serve (PC sem Wi-Fi e sem USB). Sem app milagroso nem instalar de site desconhecido.",
-      "fontes": [
-        {
-          "nome": "OBS Project (a conferir)",
-          "url": "https://obsproject.com/"
-        },
-        {
-          "nome": "Suporte Apple (a conferir)",
-          "url": "https://support.apple.com/pt-br"
-        },
-        {
-          "nome": "Ajuda do Google (a conferir)",
-          "url": "https://support.google.com/android/"
-        }
-      ],
-      "palavra_chave": "como usar o celular como webcam no obs",
-      "verificar_antes": "Conferir cada passo nas páginas oficiais (o método nativo varia por Windows, Android e iOS). Checar autocompletar do YouTube. Escolher métodos sem app pago; não recomendar app sem fonte. Pode usar ou não o produto de catálogo (suporte de celular/tripé) só se houver item ativo=sim."
-    },
-    {
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "data": "2026-12-03",
-      "origem": "gringo",
-      "tipo": "longo",
-      "quadro": "lafora",
-      "formato": "comparativo",
-      "nota": 3,
-      "assunto": "Fujifilm X-T6: a nova câmera de 40 MP do X Summit de Paris (02/12) chega ao Brasil? por quanto?",
-      "por_que_em_alta": "The Verge (02/12, via agregador) e Engadget cobrem o anúncio do X-T6, sucessor do X-T5 depois de 4 anos, com sensor novo de 40,2 MP. PetaPixel e Phototrend confirmaram o X Summit em Paris em 02/12. Sem termo medido no vidIQ e sem item de câmera no Google Trends BR de hoje: nota menor. Único lançamento global novo e oficial que achei nas últimas 24 h.",
-      "evidencias": [
-        "https://petapixel.com/2026/11/18/fujifilm-will-host-an-x-summit-in-paris-on-december-2/",
-        "https://phototrend.fr/2026/11/fujifilm-x-summit-paris-2026/",
-        "https://canaltech.com.br/produtos/fujifilm-x-t6-pode-surpreender-com-sensor-totalmente-novo-de-40-mp/"
-      ],
-      "angulo": "Resultado primeiro: o que muda do X-T5 para o X-T6 (sensor, foco, preço de lançamento) e se vale esperar ou comprar um X-T5/X-T30 III. Preço lá fora convertido com data, Brasil como estimativa (a X-T30 III saiu aqui por R$ 8.990 na loja oficial, segundo o Hardware.com.br). Alternativas do catálogo só se houver câmera ou acessório com ativo=sim.",
-      "fontes": [
-        {
-          "nome": "Fujifilm X (comunicado oficial, a conferir)",
-          "url": "https://www.fujifilm-x.com/global/"
-        },
-        {
-          "nome": "PetaPixel",
-          "url": "https://petapixel.com/2026/11/18/fujifilm-will-host-an-x-summit-in-paris-on-december-2/"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/produtos/fujifilm-x-t6-pode-surpreender-com-sensor-totalmente-novo-de-40-mp/"
-        }
-      ],
-      "criterios_gringo": "1 sim (Verge, Engadget, PetaPixel); 2 parcial (preço BR desconhecido); 3 a verificar no YouTube BR; 4 a verificar (guia de câmeras?). 2 a 3 de 4.",
-      "verificar_antes": "NÃO li o comunicado oficial: tudo que sei do anúncio vem de resumo de busca e de um agregador. Abrir fujifilm-x.com e confirmar sensor (40,2 MP), preço US/EUR (vazamentos citavam 2.099, não confirmado), data de venda e se o Brasil é citado. Sem preço oficial, não gravar. Se não houver câmera no catálogo, fechar com 'veredito' sem produto. | 03/12 Produtor: fujifilm-x.com/global/products/cameras/x-t6 confirma 40,2 MP (pixels de fase), IBIS 8,0 stops, 8K/30p 4:2:2 10 bits, 21 simulações (nova FORTE CHROME), 2 slots SD, bateria NP-W255 (770 fotos Economy), 578 g. Página NÃO traz preço nem data de venda; Brasil não citado. Preço só se achar fonte oficial/imprensa (vazamentos 2.099 não valem)."
-    },
-    {
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "data": "2026-12-03",
-      "origem": "gringo",
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "explicador",
-      "nota": 3,
-      "assunto": "Spotify Wrapped (Retrospectiva) 2026: ainda sem data oficial; só gravar se sair hoje",
-      "por_que_em_alta": "Pelo histórico (2025 saiu em 03/12, segundo a Exame) a estreia cai entre 29/11 e 04/12. Nenhuma fonte desta busca confirma o lançamento de 2026 até agora; O Povo (27/11) e Fast Company Brasil só trazem dicas de preparação. Google Trends BR de hoje não tem 'spotify'. Reserva condicionada.",
-      "evidencias": [
-        "https://www.opovo.com.br/vidaearte/2026/11/27/spotify-wrapped-2026-saiba-como-personalizar-o-seu.html",
-        "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
-      ],
-      "angulo": "Só com anúncio no Newsroom do Spotify. Gancho: 'O Spotify liberou o seu ano em números, e dá para escolher o que mostrar'. Onde achar, o que a Retrospectiva conta e a janela de dados, e privacidade ao compartilhar. Sem exibir música de ninguém.",
-      "fontes": [
-        {
-          "nome": "Spotify Newsroom (a conferir)",
-          "url": "https://newsroom.spotify.com/tag/wrapped"
-        },
-        {
-          "nome": "O Povo",
-          "url": "https://www.opovo.com.br/vidaearte/2026/11/27/spotify-wrapped-2026-saiba-como-personalizar-o-seu.html"
-        }
-      ],
-      "verificar_antes": "Abrir o Newsroom: sem anúncio, descartar. Janela de dados de 2026 e data de estreia não confirmadas. Sem termo no vidIQ. | 03/12 Produtor: CONFIRMADO no Newsroom, 'Wrapped has arrived' em 02/12/2026 (newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/). Novidades: Sound Status (6 perfis, 18+), Listening Place (25 cenários), Audio Twin (outro país, 18+), Intro Track, Listening Receipts, Wrapped Party. Janela de dados não informada; Brasil não listado explicitamente (diz 'quase todos os mercados')."
-    },
-    {
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "data": "2026-12-03",
-      "origem": "brasil",
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "curiosidade",
-      "nota": 3.5,
-      "assunto": "60s de aniversário: o primeiro SMS da história completa 34 anos hoje (03/12/1992), 'Merry Christmas', digitado num computador",
-      "por_que_em_alta": "Data exata é hoje. Vodafone, History.com e NPR contam o episódio. Não é notícia nova: serve de 60s se nenhuma notícia confirmada de hoje passar na checagem (lição de 30/11: só fato confirmado com efeito no dia a dia). Já existe como pauta Histórias Tech de 28/11.",
-      "evidencias": [
-        "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent",
-        "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message",
-        "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
-      ],
-      "angulo": "Gancho: 'Há 34 anos, alguém digitou Merry Christmas num computador e mandou para um celular, porque o celular não tinha teclado'. Fato confirmado, comentário seco, loop. Dizer 'segundo a Vodafone' e citar a divergência do 'test'.",
-      "fontes": [
-        {
-          "nome": "Vodafone",
-          "url": "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message"
-        },
-        {
-          "nome": "History.com",
-          "url": "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
-        },
-        {
-          "nome": "NPR",
-          "url": "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
-        }
-      ],
-      "verificar_antes": "Abrir as 3 fontes inteiras (só resumo de busca). Se for gravado como 60s, tirar a pauta Histórias de 28/11 da fila para não repetir."
-    },
-    {
-      "data": "2026-12-02",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "brasil",
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "noticia",
-      "nota": 3.5,
-      "assunto": "GTA 6 lidera o The Game Awards 2026 com 8 indicações, inclusive Jogo do Ano; cerimônia em 10/12",
-      "por_que_em_alta": "VGC (17/11), Shacknews, Dot Esports e Epic Games Store listam os indicados; GTA 6 foi lançado em 19/11 e entrou na lista mesmo depois do prazo. Nossas pautas de GTA 6 já deram vídeo; pergunta do público é 'ganha?'. Não é notícia de hoje: o gancho de 02/12 é a contagem para 10/12.",
-      "evidencias": [
-        "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/",
-        "https://store.epicgames.com/news/the-game-awards-2026-nominees",
-        "https://www.shacknews.com/article/151383/gta-6-the-game-awards-2026-nominations"
-      ],
-      "angulo": "Gancho com número: 'O GTA 6 concorre a 8 prêmios no The Game Awards, e saiu 3 semanas antes'. Os 6 indicados a Jogo do Ano, a categoria de desempenho, a regra de votação (90% júri, 10% público, segundo a VGC) e a pergunta: um jogo que acabou de sair já merece? Sem torcida.",
-      "fontes": [
-        {
-          "nome": "Video Games Chronicle",
-          "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/"
-        },
-        {
-          "nome": "Epic Games Store (lista de indicados)",
-          "url": "https://store.epicgames.com/news/the-game-awards-2026-nominees"
-        },
-        {
-          "nome": "The Game Awards (a conferir)",
-          "url": "https://thegameawards.com/"
-        }
-      ],
-      "verificar_antes": "Só resumo de busca. Confirmar no site oficial a data (10/12, quinta), os 6 indicados e o 8 de indicações; a VGC traz ano 2025 por erro no texto. Pode ser guardada para 09-10/12. Imagens: página de imprensa da Rockstar com crédito."
-    },
-    {
-      "data": "2026-12-02",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "substituida",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "gringo",
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "explicador",
-      "nota": 3,
-      "assunto": "Spotify Wrapped 2026: previsto para hoje ou esta semana; como ver o seu e o que ele conta (sem data oficial confirmada)",
-      "por_que_em_alta": "Padrão histórico: estreia entre 29/11 e 4/12 (2025 foi em 3/12, segundo a Exame). Previsões apontam 2/12/2026, mas o Spotify não confirmou. Dá comentário e compartilhamento; sem termo medido no vidIQ.",
-      "evidencias": [
-        "https://www.techloy.com/spotify-wrapped-2026-release-date/",
-        "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
-      ],
-      "angulo": "Só gravar se o Spotify lançar. Gancho: 'O seu Wrapped chega hoje, mas ele só conta até meados de novembro'. Como achar no app, o que mostra, a privacidade do que compartilhar. Sem expor música de ninguém.",
-      "fontes": [
-        {
-          "nome": "Spotify Newsroom (a conferir)",
-          "url": "https://newsroom.spotify.com/tag/wrapped"
-        },
-        {
-          "nome": "Official Charts",
-          "url": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
-        }
-      ],
-      "verificar_antes": "Fontes são previsão, uma delas escrita com ajuda de IA. Abrir o newsroom: se não houver anúncio, descartar. Janela de dados de 2026 não confirmada. Reserva. | 03/12 Tendências: nova entrada de hoje.",
-      "criterios_gringo": "1 parcial; 2 sim; 3 a verificar; 4 não. Reserva."
-    },
-    {
-      "data": "2026-12-02",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "brasil",
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "nota": 3.5,
-      "assunto": "Como remover a conta Google do celular (Android) sem perder o aparelho: passo a passo pela ajuda oficial",
-      "por_que_em_alta": "vidIQ (data/vidiq.json): 'como remover conta google do celular', 24.495 buscas/mês, concorrência 46, nota 61 (crescimento -59,8%: queda de interesse, nota menor). Perene.",
-      "evidencias": [
-        "data/vidiq.json (termo 'como remover conta google do celular')"
-      ],
-      "angulo": "Resultado primeiro: em 3 minutos você tira a conta do aparelho e sabe o que some (e-mails, fotos, contatos sincronizados). Passos com gravação de tela da página oficial de ajuda do Google. Aviso do bloqueio FRP: remover a conta antes de vender; nada de 'bypass' em aparelho que não é seu.",
-      "fontes": [
-        {
-          "nome": "Ajuda do Google (a conferir)",
-          "url": "https://support.google.com/accounts"
-        },
-        {
-          "nome": "Ajuda do Android (a conferir)",
-          "url": "https://support.google.com/android/"
-        }
-      ],
-      "palavra_chave": "como remover conta google do celular",
-      "verificar_antes": "Conferir cada passo na ajuda oficial (menus variam por marca). Não ensinar contornar bloqueio. Não mostrar conta real."
-    },
-    {
-      "data": "2026-12-01",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "gringo",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "explicador",
-      "nota": 3.5,
-      "assunto": "Windows 11 mais caro para os fabricantes: licença OEM sobe 7% a 10% e pode encarecer PCs e notebooks (relato, não confirmado pela Microsoft)",
-      "por_que_em_alta": "Tecnoblog (manchete 'hoje' em 01/12), Canaltech, Hardware.com.br, TechRadar e Notebookcheck cobrem; origem é o United Daily News (Taiwan). Continua a série RAMageddon (vídeo de 30/11 sobre vendas de PC). Google Trends BR de hoje sem item de tecnologia forte.",
-      "evidencias": [
-        "https://tecnoblog.net/noticias/microsoft-teria-aumentado-preco-do-windows-11-oem-deixando-pcs-mais-caros/",
-        "https://www.hardware.com.br/noticias/pcs-windows-mais-caros-licencas-microsoft/amp/",
-        "https://techradar.com/computing/windows/microsoft-reportedly-pours-fuel-on-pc-pricing-flames-as-it-implements-a-significant-increase-for-windows-11-licenses"
-      ],
-      "angulo": "Gancho com número: 'A Microsoft teria aumentado em até 10% o que cobra dos fabricantes por cada Windows'. O que é licença OEM, por que isso não muda o preço do Windows avulso (US$ 99/199 segundo a Mezha), e o que pesa de fato no notebook (memória). Dizer 'segundo relato'.",
-      "fontes": [
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/microsoft-teria-aumentado-preco-do-windows-11-oem-deixando-pcs-mais-caros/"
-        },
-        {
-          "nome": "Hardware.com.br",
-          "url": "https://www.hardware.com.br/noticias/pcs-windows-mais-caros-licencas-microsoft/amp/"
-        },
-        {
-          "nome": "TechRadar",
-          "url": "https://techradar.com/computing/windows/microsoft-reportedly-pours-fuel-on-pc-pricing-flames-as-it-implements-a-significant-increase-for-windows-11-licenses"
-        }
-      ],
-      "verificar_antes": "Só resumo de busca. Um resultado data o relato em julho/agosto de 2026: confirmar a data da matéria do Tecnoblog antes de chamar de novidade. Fonte original é taiwanesa e a Microsoft não confirmou. Não repetir o ângulo do vídeo de 30/11. | 01/12 Produtor: matéria é antiga (Windows OEM: Tecnoblog 11/08/2026; Kojima/Sony: 06/07 e 01/07/2026). Não é notícia de hoje; descartada para o 60s.",
-      "criterios_gringo": "1 sim; 2 sim (preço de PC no BR); 3 a verificar; 4 parcial (guia de notebooks). 3 de 4."
-    },
-    {
-      "data": "2026-12-01",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "origem": "gringo",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "explicador",
-      "nota": 3.5,
-      "assunto": "Apple 'Referência': modo da câmera do iPhone 18 Pro que prova que a foto é real e não foi gerada ou alterada por IA",
-      "por_que_em_alta": "Tecnoblog e Canaltech (BR), Tom's Guide, Gizmodo, Notebookcheck e Hipertextual cobrem. Tema 'foto real x IA' dá comentário. Data do anúncio não confirmada nesta busca.",
-      "evidencias": [
-        "https://tecnoblog.net/noticias/iphone-ganhara-modo-que-prova-que-foto-e-real-e-nao-foi-gerada-por-ia/",
-        "https://www.tomsguide.com/phones/iphones/iphone-18-pro-reference-image-mode-helps-verify-if-an-image-has-been-altered-by-ai-heres-how-it-works",
-        "https://canaltech.com.br/smartphone/iphone-18-pro-ganha-recurso-para-provar-que-foto-nao-foi-criada-por-ia"
-      ],
-      "angulo": "Gancho: 'O iPhone agora consegue provar que a sua foto não é de IA'. Como funciona (modo Referência, assinatura do sensor, Private Cloud Compute, verificação no outro iPhone), o limite (não vem ativado, só nesse modo, só iPhone) e o que muda para quem recebe foto no golpe. Dizer o que está em beta e o que está confirmado.",
-      "fontes": [
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/iphone-ganhara-modo-que-prova-que-foto-e-real-e-nao-foi-gerada-por-ia/"
-        },
-        {
-          "nome": "Tom's Guide",
-          "url": "https://www.tomsguide.com/phones/iphones/iphone-18-pro-reference-image-mode-helps-verify-if-an-image-has-been-altered-by-ai-heres-how-it-works"
-        },
-        {
-          "nome": "Apple Newsroom (a conferir)",
-          "url": "https://www.apple.com/br/newsroom/"
-        }
-      ],
-      "verificar_antes": "Fontes divergem (beta do iOS 27 x anúncio do iPhone 18 Pro). Abrir o Newsroom da Apple e confirmar data, modelos e disponibilidade no Brasil. Só resumo de busca. | 01/12 Produtor: confirmado em support.apple.com/pt-br/128064: iPhone 18 Pro/Pro Max, iOS 27 (lançado 14/09 segundo MacRumors), função vem desativada (Ajustes > Câmera > Imagem de Referência), não disponível na UE nem na China continental; Brasil não excluído. Já NÃO é beta. Matérias do Tecnoblog são de 11/08.",
-      "criterios_gringo": "1 sim; 2 parcial (iPhone 18 Pro no BR a verificar); 3 a verificar; 4 não. 2 a 3 de 4: reserva."
-    },
-    {
-      "data": "2026-12-01",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "noticia",
-      "nota": 3,
-      "assunto": "Kojima chama de 'muito triste' o fim dos discos de jogos novos do PlayStation (Sony: produção encerra em jan/2028) e alerta que no digital você não é dono",
-      "por_que_em_alta": "Tecnoblog, TecMundo, TechRadar, GamesRadar, Dexerto e Wccftech cobrem. Sony confirmou em 1/7 o fim dos discos de novos jogos em janeiro de 2028. Petição contra a decisão com números divergentes (165 mil a 345 mil). Data da fala de Kojima não confirmada: pode ser agosto, não de hoje.",
-      "evidencias": [
-        "https://tecnoblog.net/noticias/hideo-kojima-critica-fim-da-midia-fisica-no-playstation/",
-        "https://techradar.com/gaming/gaming-industry/hideo-kojima-describes-sonys-decision-to-end-physical-games-as-scary-warns-that-you-wont-own-the-data-theres-a-server-somewhere-and-you-only-have-the-right-to-turn-on-the-tap",
-        "https://www.tecmundo.com.br/voxel/504748-hideo-kojima-estava-pistola-com-o-fim-da-midia-fisica-antes-mesmo-do-anuncio-da-sony.htm"
-      ],
-      "angulo": "Gancho: 'A Sony vai parar de fazer discos de jogos novos em 2028'. O que a Sony confirmou, o que Kojima disse, e o que muda para quem compra mídia física no Brasil. Sem tomar partido por fato; só dados.",
-      "fontes": [
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/hideo-kojima-critica-fim-da-midia-fisica-no-playstation/"
-        },
-        {
-          "nome": "TechRadar",
-          "url": "https://techradar.com/gaming/gaming-industry/hideo-kojima-describes-sonys-decision-to-end-physical-games-as-scary-warns-that-you-wont-own-the-data-theres-a-server-somewhere-and-you-only-have-the-right-to-turn-on-the-tap"
-        },
-        {
-          "nome": "Sony / PlayStation Blog (a conferir)",
-          "url": "https://blog.playstation.com/"
-        }
-      ],
-      "verificar_antes": "Conferir no comunicado da Sony o que exatamente termina em 2028 (só jogos novos?). Confirmar a data da fala do Kojima e do anúncio; pode já ter sido coberto em outro canal. Evidência fraca de 'hoje'. | 01/12 Produtor: matéria é antiga (Windows OEM: Tecnoblog 11/08/2026; Kojima/Sony: 06/07 e 01/07/2026). Não é notícia de hoje; descartada para o 60s."
-    },
-    {
-      "data": "2026-12-01",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "gringo",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "longo",
-      "quadro": "lafora",
-      "formato": "comparativo",
-      "nota": 3,
-      "assunto": "Amazon Leo x Starlink no Brasil: roteador homologado pela Anatel, serviço começa por empresas; chega para você? por quanto?",
-      "por_que_em_alta": "Canaltech e Tecnoblog cobrem Anatel e a parceria com Sky/DirecTV; vídeo de referência no vidIQ (netadept, 20x a média, 08/11). Datas das matérias inconsistentes na busca (prazo de 29/08 para início comercial, meados de 2026): status atual a verificar.",
-      "evidencias": [
-        "https://canaltech.com.br/telecom/starlink-x-amazon-leo-qual-internet-via-satelite-e-melhor/",
-        "https://canaltech.com.br/telecom/starlink-da-amazon-esta-chegando-ao-brasil-anatel-autoriza-venda-de-equipamento/",
-        "https://tecnoblog.net/noticias/amazon-renomeia-projeto-de-internet-via-satelite/"
-      ],
-      "angulo": "Resultado primeiro: quem pode contratar hoje, quanto custa e se vale trocar. Comparar Starlink (operando) com o Amazon Leo (anunciado: 400 Mbps no terminal, valor anunciado, não medido) em barras, regra da Anatel com data, e fechar com opinião baseada em fontes. Sem termo medido no vidIQ: nota menor.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/telecom/starlink-x-amazon-leo-qual-internet-via-satelite-e-melhor/"
-        },
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/amazon-renomeia-projeto-de-internet-via-satelite/"
-        },
-        {
-          "nome": "Anatel (a conferir)",
-          "url": "https://www.gov.br/anatel/pt-br"
-        }
-      ],
-      "verificar_antes": "Só resumo de busca. Confirmar na Anatel/Amazon se o serviço ao consumidor já começou, preços e número de satélites (140 a 240, divergente). Sem preço confirmado não gravar. | 03/12 Tendências: o Canaltech comparativo (Starlink R$ 236/mês, equipamento R$ 2.400, Leo com ~100 satélites) é de 03/12/2025, números de 1 ano atrás: não usar sem checar de novo. Início comercial do Leo ao consumidor continua sem confirmação.",
-      "criterios_gringo": "1 parcial; 2 sim; 3 parcial; 4 não. 2 a 3 de 4: reserva."
-    },
-    {
-      "data": "2026-12-01",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "nota": 3.5,
-      "assunto": "Como desbloquear o celular quando esquece a senha (sem perder tudo): Android e iPhone, pelas páginas oficiais",
-      "por_que_em_alta": "vidIQ (08/11): 'como desbloquear o celular quando esquece a senha', 15.548 buscas/mês, concorrência 26, nota 67 (crescimento -35%). Atende ao critério (nota >= 60, concorrência <= 50). Perene, não depende de notícia do dia.",
-      "evidencias": [
-        "data/vidiq.json (termo 'como desbloquear o celular quando esquece a senha')"
-      ],
-      "angulo": "Resultado primeiro: em 5 minutos você sabe qual caminho oficial seu aparelho aceita e o que se perde em cada um. Passos com gravação de tela das páginas oficiais (Google Encontre Meu Dispositivo, Apple 'esqueci o código', Samsung Find). Erros comuns e o aviso: sem 'app milagroso', nada de pagar por desbloqueio. Não ensinar contornar bloqueio de aparelho que não é seu.",
-      "fontes": [
-        {
-          "nome": "Google Ajuda (a conferir)",
-          "url": "https://support.google.com/android/"
-        },
-        {
-          "nome": "Apple Suporte (a conferir)",
-          "url": "https://support.apple.com/pt-br"
-        },
-        {
-          "nome": "Samsung Brasil (a conferir)",
-          "url": "https://www.samsung.com/br/support/"
-        }
-      ],
-      "verificar_antes": "Conferir cada passo nas páginas oficiais; checar se já foi feito (concorre com a pauta do site de compras em 02/12). Palavra-chave exata: 'como desbloquear o celular quando esquece a senha'. Não mostrar dados de ninguém.",
-      "palavra_chave": "como desbloquear o celular quando esquece a senha"
-    },
-    {
-      "data": "2026-11-29",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "nota": 4,
-      "assunto": "Histórias Tech: Doom (10/12/1993), o jogo distribuído de graça por FTP à meia-noite que lotou a rede da universidade e fez a id Software lucrar US$ 100 mil por dia",
-      "por_que_em_alta": "Aniversário de 33 anos em 10/12. Wikipedia/Doom Wiki e Neowin confirmam upload à meia-noite de 10/12/1993 no FTP da Univ. de Wisconsin-Madison; IBTimes cita ~US$ 100 mil/dia com shareware de US$ 9. Evergreen de games, publicar 06 a 10/12.",
-      "evidencias": [
-        "https://www.neowin.net/news/a-quick-look-back-at-the-creation-of-doom-on-its-30th-anniversary/",
-        "https://ibtimes.com/doom-turns-20-we-take-look-games-history-1505336",
-        "https://www.britannica.com/topic/Doom"
-      ],
-      "angulo": "Gancho: 'Um jogo foi liberado de graça à meia-noite e derrubou a rede de uma universidade'. Auge: shareware, a id vende por correio. Virada: multiplayer e a cultura de mods mudam o PC. Lição: dar de graça pode ser o melhor marketing. Fecha com pergunta: qual foi seu primeiro Doom? Gráfico nosso e fotos Wikimedia livres.",
-      "fontes": [
-        {
-          "nome": "Neowin",
-          "url": "https://www.neowin.net/news/a-quick-look-back-at-the-creation-of-doom-on-its-30th-anniversary/"
-        },
-        {
-          "nome": "Britannica",
-          "url": "https://www.britannica.com/topic/Doom"
-        }
-      ],
-      "verificar_antes": "Só vimos resumo de busca. Abrir as fontes inteiras; US$ 100 mil/dia vem de uma fonte (IBTimes): precisa de 2ª. Não dizer que a rede 'caiu' sem fonte (rumor conhecido de proibição em universidades: conferir)."
-    },
-    {
-      "data": "2026-11-29",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "nota": 3.5,
-      "assunto": "Histórias Tech: PlayStation, 32 anos (3/12/1994): o console que nasceu de um contrato desfeito com a Nintendo",
-      "por_que_em_alta": "Forbes Brasil data o lançamento em 3/12/1994 no Japão (matéria dos 30 anos). Data quase redonda; ligação com Nintendo 64 (30 anos) e PS5 100 milhões já cobertos no canal. Ainda sem vídeo PlayStation nas Histórias.",
-      "evidencias": [
-        "https://forbes.com.br/forbes-tech/2024/12/30-anos-de-playstation-relembre-a-trajetoria-de-um-icone-dos-games/"
-      ],
-      "angulo": "Gancho: 'A Sony só fez o PlayStation porque a Nintendo a deixou na mão'. Auge: 1994 no Japão, venda no Ocidente 1995. Virada: CD vs cartucho. Lição: parceiro rejeitado pode virar concorrente. Verificar a versão da Nintendo/SNES CD em 2 fontes.",
-      "fontes": [
-        {
-          "nome": "Forbes Brasil",
-          "url": "https://forbes.com.br/forbes-tech/2024/12/30-anos-de-playstation-relembre-a-trajetoria-de-um-icone-dos-games/"
-        },
-        {
-          "nome": "Sony (a conferir)",
-          "url": "https://www.sony.com/"
-        }
-      ],
-      "verificar_antes": "Fonte única lida em resumo; a história do contrato com a Nintendo precisa de 2 fontes. Data do Brasil não verificada. Publicar perto de 03/12."
-    },
-    {
-      "data": "2026-11-29",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "alerta",
-      "nota": 3,
-      "assunto": "60s: Cyber Monday (30/11): como conferir se a promoção é real em 1 minuto",
-      "por_que_em_alta": "Cyber Monday amanhã; busca de hoje só achou guias de anos anteriores (Olhar Digital, Canaltech, Tecnoblog), nenhum de 2026 confirmado. Reserva se não houver notícia melhor.",
-      "evidencias": [
-        "https://olhardigital.com.br/2025/12/01/reviews/chegou-a-cyber-monday-tem-smartphone-ar-condicionado-e-notebook-em-oferta/"
-      ],
-      "angulo": "Gancho com número do Procon (17 dicas) já usado em 24/11: mudar para o ângulo 'como conferir histórico de preço'. Sem citar loja.",
-      "fontes": [
-        {
-          "nome": "Procon-MPMG (a conferir)",
-          "url": "https://www.mpmg.mp.br/"
-        }
-      ],
-      "verificar_antes": "Evidência fraca e do ano passado; só se houver dado novo de 2026. Evitar repetir o vídeo de 24/11."
-    },
-    {
-      "data": "2026-11-28",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "nota": 5,
-      "assunto": "Histórias Tech: ChatGPT, 4 anos (30/11/2022): o 'projeto de pesquisa grátis' que chegou a 1 milhão de usuários em 5 dias e virou a virada da IA",
-      "por_que_em_alta": "Aniversário na segunda (30/11, 4 anos). Canaltech (curiosidades do aniversário), History.com, Hardware.com.br (1 milhão em 5 dias, comparativo com outros serviços), TecMundo (3 anos) e Olhar Digital cobrem. IA é o assunto de tecnologia mais amplo do canal; ainda nenhuma Histórias Tech sobre IA. Candidato ao domingo 29/11 (ou 'Nexus em 60s' de 30/11). [29/11] Aniversário amanhã (30/11); busca de hoje não achou cobertura dos 4 anos ainda (só dos 3 anos: Olhar Digital, TecMundo, Hardware.com.br, Semafor), então há espaço. Escolha do dia para Histórias Tech nº 5 (Dreamcast foi o nº 4, ontem).",
-      "evidencias": [
-        "https://www.history.com/this-day-in-history/november-30/chatgpt-released-openai",
-        "https://canaltech.com.br/inteligencia-artificial/aniversario-chatgpt-curiosidades-sobre-o-chatbot-da-openai/",
-        "https://www.hardware.com.br/noticias/chatgpt-apenas-5-dias-1-milhao-de-usuarios-veja-comparativo-outros-servicos-internet/amp/"
-      ],
-      "angulo": "Gancho: 'Em 5 dias, um site de teste da OpenAI chegou a 1 milhão de usuários'. Auge: 30/11/2022, versão de pesquisa grátis baseada no GPT-3.5; 100 milhões de usuários mensais em ~2 meses (estimativa UBS, jan/2023). Virada: Google e Microsoft correm atrás, nascem Gemini, Copilot, Claude. Lição: um produto simples (uma caixa de texto) pode mudar a indústria inteira. Fecha com pergunta: qual foi a primeira coisa que você perguntou? Gráfico: barras de tempo até 1 milhão/100 milhões.",
-      "fontes": [
-        {
-          "nome": "History.com",
-          "url": "https://www.history.com/this-day-in-history/november-30/chatgpt-released-openai"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/inteligencia-artificial/aniversario-chatgpt-curiosidades-sobre-o-chatbot-da-openai/"
-        },
-        {
-          "nome": "Hardware.com.br",
-          "url": "https://www.hardware.com.br/noticias/chatgpt-apenas-5-dias-1-milhao-de-usuarios-veja-comparativo-outros-servicos-internet/amp/"
-        }
-      ],
-      "verificar_antes": "Só o History.com foi lido por inteiro (data 30/11/2022, 1 milhão em 5 dias segundo Altman, ~100 mi mensais pelo UBS em jan/2023). Confirmar em 2ª fonte lida (Hardware.com.br/Canaltech). A frase 'mais de 1 bilhão de usuários mensais em jun/2026' veio só do History.com: não usar sem 2ª fonte. Dizer 'estimativa do UBS'. Sem logo como enfeite; usar gráfico nosso e imprensa oficial da OpenAI com crédito."
-    },
-    {
-      "data": "2026-11-28",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "nota": 3.5,
-      "assunto": "Histórias Tech: Pong, o jogo feito como exercício de treino que lotou um bar em Sunnyvale e quebrou porque a caixa de moedas encheu (1972)",
-      "por_que_em_alta": "Data redonda adjacente: 29/11/1972 (54 anos) aparece em Game Developer e sites de história como a noite da instalação no Andy Capp's Tavern; a Wikipedia diz agosto de 1972. Computer History Museum conta a máquina quebrada por excesso de moedas. Evergreen: origem da indústria de games, boa contrapartida a Dreamcast/Xbox (fim vs começo).",
-      "evidencias": [
-        "https://www.computerhistory.org/revolution/story/183",
-        "https://www.gamedeveloper.com/business/the-history-of-i-pong-i-avoid-missing-game-to-start-industry",
-        "https://www.theregister.com/Print/2012/03/05/pong_anniversary_al_alcorn/"
-      ],
-      "angulo": "Gancho: 'A máquina quebrou porque tinha moeda demais'. Auge: Al Alcorn faz o Pong como exercício, protótipo num bar. Virada: o bar liga dizendo que está estragada (caixa de leite de moedas entupida) e a Atari percebe o que tem. Lição: a demanda aparece antes do plano de negócio. Fecha com pergunta. Fotos: Wikimedia (licença livre) ou gráfico nosso.",
-      "fontes": [
-        {
-          "nome": "Computer History Museum",
-          "url": "https://www.computerhistory.org/revolution/story/183"
-        },
-        {
-          "nome": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/the-history-of-i-pong-i-avoid-missing-game-to-start-industry"
-        },
-        {
-          "nome": "The Register",
-          "url": "https://www.theregister.com/Print/2012/03/05/pong_anniversary_al_alcorn/"
-        }
-      ],
-      "verificar_antes": "Data diverge entre fontes (agosto x 29/11/1972): não cravar dia; dizer 'em 1972'. Abrir as 3 fontes por inteiro (só vimos resumo da busca). Valor da TV (US$ 75) e detalhe da caixa de leite: só com 2 fontes."
-    },
-    {
-      "data": "2026-11-28",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "nota": 3.5,
-      "assunto": "Histórias Tech: o primeiro SMS da história, 'Merry Christmas', enviado em 3/12/1992 por um engenheiro de 22 anos (e que ninguém achou que daria em nada)",
-      "por_que_em_alta": "Aniversário de 34 anos na quinta 03/12. Vodafone (25 anos), History.com, NPR, CBC e IET contam. Ressalva: Vodafone mantém a versão oficial 'Merry Christmas', mas um gerente da época lembra de um 'test' anterior. Boa história para a semana de Natal; evergreen.",
-      "evidencias": [
-        "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent",
-        "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message",
-        "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
-      ],
-      "angulo": "Gancho: 'A primeira mensagem de texto do mundo foi digitada num computador, porque o celular não tinha teclado'. Auge: SMS nasce como recurso de teste de rede. Virada: operadoras não acreditam; os jovens adotam e o SMS vira bilhões por dia. Lição: o uso que ninguém planejou vira o produto. Fecha: quando foi seu último SMS? Publicar 03 a 06/12.",
-      "fontes": [
-        {
-          "nome": "History.com",
-          "url": "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
-        },
-        {
-          "nome": "Vodafone",
-          "url": "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message"
-        },
-        {
-          "nome": "NPR",
-          "url": "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
-        }
-      ],
-      "verificar_antes": "Abrir as 3 fontes inteiras; dizer 'segundo a Vodafone' e citar a divergência do 'test'. Números de SMS por dia só com 2 fontes e ano. Fotos: imprensa Vodafone com crédito ou Wikimedia."
-    },
-    {
-      "data": "2026-11-28",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "explicador",
-      "nota": 3,
-      "assunto": "Depois da Black Friday: PS5 teve menor preço de 2026 entre R$ 2.881 (Digital) e R$ 3.267 (com disco), segundo o Canaltech; vale esperar a Cyber Monday?",
-      "por_que_em_alta": "Black Friday foi ontem (27/11), Cyber Monday segunda (30/11). Canaltech (guia 'PS5 ou PS5 Pro') cita o menor preço de 2026 e o PS5 Pro a R$ 4.806 na BF 2025; Tecnoblog (achados) mostra PS5 Slim com cupom. Dado visto só em resumo de busca.",
-      "evidencias": [
-        "https://canaltech.com.br/games/playstation-5-ou-playstation-5-pro-qual-comprar-black-friday-2026/",
-        "https://tecnoblog.net/achados/aproveite-playstation-5-slim-cai-de-preco-em-ate-12x-antes-da-black-friday/"
-      ],
-      "angulo": "Gancho com número: 'O PS5 já custou R$ 2.881 neste ano'. Barras do menor preço x preço de hoje, como conferir histórico de preço (sem citar loja como recomendação), e se vale esperar. Preço sempre com data, nunca promessa.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/games/playstation-5-ou-playstation-5-pro-qual-comprar-black-friday-2026/"
-        },
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/achados/aproveite-playstation-5-slim-cai-de-preco-em-ate-12x-antes-da-black-friday/"
-        }
-      ],
-      "verificar_antes": "Abrir o Canaltech por inteiro e conferir os valores e a data de cada preço; preço muda por hora: só gravar se for publicar na segunda. Sem link de loja."
-    },
-    {
-      "data": "2026-11-27",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "gringo",
-      "quadro": "60s",
-      "formato": "explicador",
-      "tipo": "short",
-      "nota": 3.5,
-      "assunto": "Vendas de PCs caem mais de 20% no 3º trimestre por causa da memória cara (IDC): o que isso faz com o preço do seu notebook",
-      "por_que_em_alta": "The Register, Guru3D (dados IDC), TechRadar ('RAMpocalypse', 20% em 12 meses) e Engadget (primeira queda em dois anos) cobrem a queda; IDC prevê -11,3% em 2026 e -20% no 4º tri. Black Friday: quem compra notebook hoje pergunta se vale esperar. Busca de hoje não achou matéria em português com os números do 3º tri (a verificar no YouTube BR). Continua a série RAMageddon: usar ângulo PC, não celular (já feito em 25/11).",
-      "evidencias": [
-        "https://www.techradar.com/pro/the-rampocalypse-has-led-global-pc-shipments-to-drop-20-percent-in-just-12-months",
-        "https://engadget.com/2210856/pc-shipments-just-fell-for-the-first-time-in-two-years-thanks-to-the-memory-shortage",
-        "https://www.guru3d.com/story/pc-shipments-fall-sharply-as-dram-and-ssd-costs-pressure-vendors/"
-      ],
-      "angulo": "Gancho com número: 'As vendas de PC caíram mais de 20% em um ano, e a culpa é da memória'. Barras 2025 x 2026, por que (servidores de IA consomem a memória de ponta), as fabricantes repassam o custo, e o que fazer na Black Friday: preço de lançamento não cai tanto. Dizer 'segundo a IDC'.",
-      "fontes": [
-        {
-          "nome": "TechRadar",
-          "url": "https://www.techradar.com/pro/the-rampocalypse-has-led-global-pc-shipments-to-drop-20-percent-in-just-12-months"
-        },
-        {
-          "nome": "Engadget",
-          "url": "https://engadget.com/2210856/pc-shipments-just-fell-for-the-first-time-in-two-years-thanks-to-the-memory-shortage"
-        },
-        {
-          "nome": "IDC (a conferir)",
-          "url": "https://www.idc.com/"
-        }
-      ],
-      "criterios_gringo": "1 sim (4 fontes); 2 sim (preço de notebook no BR); 3 a verificar; 4 parcial (guia de notebooks). 3 de 4.",
-      "verificar_antes": "O 20% do 3º tri vem de cobertura secundária (The Register, Guru3D); o texto do Engadget não foi lido por inteiro. Abrir o comunicado da IDC e confirmar trimestre, número e previsão (-11,3% no ano) antes de gravar. Dados globais, não do Brasil."
-    },
-    {
-      "data": "2026-11-27",
-      "imagens_oficiais": [],
-      "post_relacionado": "black-friday-2026-eletronicos-como-nao-cair-em-preco-falso",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "brasil",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 3.5,
-      "assunto": "Como saber se um site de compras é golpe antes de pagar (passo a passo, sem pagar nada)",
-      "por_que_em_alta": "Black Friday hoje (27/11) e Cyber Monday dia 30. Serasa (out/2026, via Forbes Brasil): sites falsos são a modalidade mais citada (53%), depois Pix (42%). Olhar Digital: endereço com letra trocada e pagamento só por Pix são os sinais mais comuns. Termo sem medição no vidIQ: nota menor; checar autocompletar do YouTube.",
-      "evidencias": [
-        "https://forbes.com.br/forbes-tech/2026/10/black-friday-como-se-proteger-de-golpes-digitais-e-evitar-prejuizos/",
-        "https://olhardigital.com.br/curiosidades/?p=34108"
-      ],
-      "angulo": "Resultado primeiro: em 5 minutos você testa uma loja desconhecida. Passos com gravação de tela: conferir o endereço, CNPJ na Receita, idade do domínio (Registro.br/WHOIS), reputação no Reclame Aqui, Pix e MED. Erros comuns e o que fazer se já pagou (banco e MED). Serve para o 'depois da Black Friday' e Cyber Monday.",
-      "fontes": [
-        {
-          "nome": "Forbes Brasil (Serasa)",
-          "url": "https://forbes.com.br/forbes-tech/2026/10/black-friday-como-se-proteger-de-golpes-digitais-e-evitar-prejuizos/"
-        },
-        {
-          "nome": "Olhar Digital",
-          "url": "https://olhardigital.com.br/curiosidades/?p=34108"
-        },
-        {
-          "nome": "Registro.br (a conferir)",
-          "url": "https://registro.br/"
-        }
-      ],
-      "palavra_chave": "como saber se um site é confiável",
-      "verificar_antes": "Conferir cada passo nas páginas oficiais (Receita Federal, Registro.br, Procon/Reclame Aqui) e buscar o termo no autocompletar. Não mostrar site golpista real com link. Candidato à terça 02/12 (concorre com 'esqueci a senha')."
-    },
-    {
-      "data": "2026-11-26",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "gringo",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 4.5,
-      "assunto": "WhatsApp finalmente deixa agendar mensagens: de 10 minutos até 14 dias, com criptografia (chega 'nas próximas semanas')",
-      "por_que_em_alta": "Engadget (25/11, Kris Holt): WhatsApp anuncia agendamento de texto, foto e vídeo, em conversas e grupos, segurando o botão de enviar; global 'nas próximas semanas'. Já havia teste em beta (9to5Mac 22/10, WABetaInfo, MacRumors fev/2026). WhatsApp é o app mais usado no Brasil: público máximo. Brasil não citado na matéria.",
-      "evidencias": [
-        "https://www.engadget.com/2328242/whatsapp-is-finally-offering-scheduled-messages/",
-        "https://9to5mac.com/2026/10/22/whatsapp-starts-testing-long-awaited-scheduled-messages-on-iphone/"
-      ],
-      "angulo": "Gancho com número: 'O WhatsApp vai deixar você agendar mensagem de 10 minutos até 14 dias'. Como funciona (segurar o botão de enviar, escolher data e hora, ver e cancelar), o que o destinatário vê (mensagem normal), cifrada de ponta a ponta. Comentário seco: o parabéns de madrugada sem acordar. Dizer 'nas próximas semanas, sem data para o Brasil'.",
-      "fontes": [
-        {
-          "nome": "Engadget",
-          "url": "https://www.engadget.com/2328242/whatsapp-is-finally-offering-scheduled-messages/"
-        },
-        {
-          "nome": "9to5Mac",
-          "url": "https://9to5mac.com/2026/10/22/whatsapp-starts-testing-long-awaited-scheduled-messages-on-iphone/"
-        },
-        {
-          "nome": "Blog oficial do WhatsApp (a conferir)",
-          "url": "https://blog.whatsapp.com/"
-        }
-      ],
-      "criterios_gringo": "1 sim (Engadget + 9to5Mac, MacRumors, WABetaInfo); 2 sim; 3 a verificar no YouTube BR; 4 parcial (tutorial futuro). 3 de 4.",
-      "verificar_antes": "Abrir o anúncio no blog oficial do WhatsApp (só o Engadget foi lido) e confirmar 14 dias e a chegada ao Brasil. Matéria cita 'global'; não afirmar data. Pode virar tutorial quando liberar. Melhor pauta do dia. [27/11] Busca de hoje: Canaltech diz que o WhatsApp já liberou agendamento nativo no Android e o Boca cita usuários brasileiros desde 'início de novembro' (ano não confirmado). Conferir se é a mesma função antes de dizer 'sem data para o Brasil'; se já chegou, virar tutorial 'como agendar mensagens'."
-    },
-    {
-      "data": "2026-11-26",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "brasil",
-      "quadro": "60s",
-      "formato": "explicador",
-      "tipo": "short",
-      "nota": 4,
-      "assunto": "Fabricantes cortam metas de celulares para 2027: Xiaomi -25%, Vivo -29%, Samsung -9,5% (memória cara); Counterpoint vê queda de 14% em 2026",
-      "por_que_em_alta": "Canaltech (25/11, 14h05, Renato Moura Jr.): metas internas citadas pelo portal chinês Jiemian News (Apple 233 para 220 milhões, Samsung 232 para 210, Xiaomi 120 para 90, Oppo 105 para 90, Vivo 85 para 60, Motorola 50 para 40); Counterpoint: -14% em 2026 e -6% em 2027, recuperação em 2028. Segue a série RAMageddon e a pauta de alta de preço dos Galaxy A, que deram vídeo.",
-      "evidencias": [
-        "https://canaltech.com.br/smartphone/apple-samsung-e-xiaomi-se-preparam-para-vender-menos-celulares-em-2027/",
-        "https://counterpointresearch.com/en/insights/Smartphone-Shipments-in-2026-to-See-Sharpest-Decline-on-Record-as-Memory-Crisis-deepens"
-      ],
-      "angulo": "Gancho com número: 'A Xiaomi quer vender 30 milhões de celulares a menos em 2027'. As metas em barras, por que (memória e armazenamento disputados por servidores de IA) e o que muda para quem compra no Brasil: celular mais caro e com menos memória; vale comprar agora? Dizer 'metas internas, não confirmadas pelas empresas'.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/smartphone/apple-samsung-e-xiaomi-se-preparam-para-vender-menos-celulares-em-2027/"
-        },
-        {
-          "nome": "Counterpoint Research",
-          "url": "https://counterpointresearch.com/en/insights/Smartphone-Shipments-in-2026-to-See-Sharpest-Decline-on-Record-as-Memory-Crisis-deepens"
-        }
-      ],
-      "verificar_antes": "Números das fabricantes são de um portal chinês (Jiemian) via Canaltech: dizer 'segundo'. Abrir a página da Counterpoint para o -14% (2026) e o -6% (2027); a busca só confirmou 2027 como queda, sem número. Não repetir o ângulo do vídeo de 18 e 23/11 (Galaxy A). | 27/11 Produtor: tabela das metas conferida no Canaltech (25/11). Counterpoint: página abre com -12,4% em 2026 (publicada 27/02) e sem % de 2027; o -14%/-6% só consta no Canaltech. Usar só as metas das fabricantes e atribuir ao Canaltech/Jiemian, sem citar Counterpoint com número."
-    },
-    {
-      "data": "2026-11-26",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "brasil",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 3.5,
-      "assunto": "Motorola Signature 27 esgota: entrega no Brasil em até 24 dias úteis e nos EUA só em 8 a 11/12 (era 19/11)",
-      "por_que_em_alta": "Canaltech (25/11, 12h53, João Melo): a Motorola diz que a procura superou o esperado. Continua a pauta do Signature 27 e do GrapheneOS (16 e 24/11). Gancho de escassez em semana de Black Friday.",
-      "evidencias": [
-        "https://canaltech.com.br/smartphone/motorola-adia-entregas-de-novo-celular-top-de-linha-apos-alta-procura/"
-      ],
-      "angulo": "Gancho: 'O celular top da Motorola esgotou antes de chegar'. O que a empresa disse, os prazos (BR até 24 dias úteis, EUA 8 a 11/12), e a pergunta: demanda real ou escassez de componentes (memória)? Sem opinião de fato, só dados.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/smartphone/motorola-adia-entregas-de-novo-celular-top-de-linha-apos-alta-procura/"
-        },
-        {
-          "nome": "Motorola Brasil (a conferir)",
-          "url": "https://www.motorola.com.br/"
-        }
-      ],
-      "verificar_antes": "Fonte única; abrir o comunicado da Motorola. Preço não informado na matéria: não inventar. Pode ser fundido com o Lá Fora do GrapheneOS."
-    },
-    {
-      "data": "2026-11-26",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "brasil",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "nota": 4,
-      "assunto": "Histórias Tech: Theranos, a startup das 'poucas gotas de sangue' que valeu US$ 9 bilhões e era fraude (documentário estreia hoje nos cinemas do Brasil)",
-      "por_que_em_alta": "Google Trends BR hoje: 'elizabeth holmes' (200+ buscas), com Estadão contando a fraude. O documentário 'Tudo Pode Ser Visto' (A24, Nathan Fielder e Lance Oppenheim) chega aos cinemas brasileiros em 26/11, segundo busca de hoje (conferir). Evergreen de tecnologia/ética e candidato ao fim de semana.",
-      "evidencias": [
-        "https://trends.google.com/trending/rss?geo=BR",
-        "https://www.history.com/this-day-in-history/november-18/elizabeth-holmes-sentence"
-      ],
-      "angulo": "Gancho: um teste de sangue de poucas gotas que nunca funcionou como prometido. Auge: capital bilionário e conselho de nomes famosos. Virada: reportagem do Wall Street Journal em 2015 e a condenação (nov/2022). Lição: demo sem prova não é produto. Fecha com pergunta. Sem foto de rosto sem licença: usar gráficos e Wikimedia CC.",
-      "fontes": [
-        {
-          "nome": "Estadão (a localizar)",
-          "url": "https://www.estadao.com.br/"
-        },
-        {
-          "nome": "History.com",
-          "url": "https://www.history.com/this-day-in-history/november-18/elizabeth-holmes-sentence"
-        }
-      ],
-      "verificar_antes": "Nenhum número lido por inteiro ainda. Conferir em 2 fontes: avaliação (US$ 9 bi), data da condenação (18/11/2022) e pena (11 anos e 3 meses), reportagem do WSJ (2015). Conferir a estreia do filme no Brasil. Falar da empresa e dos atos judicializados; nada além do que consta na sentença."
-    },
-    {
-      "data": "2026-11-26",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "brasil",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 3.5,
-      "assunto": "Take-Two derruba o 'Project Leonida', porte de GTA 6 para PC feito por jovem de 15 anos: DMCA em 3 mil cópias e Discord de 180 mil membros fechado",
-      "por_que_em_alta": "Canaltech (25/11, 09h37, Raphael Giannotti): conta banida por 2 anos, servidor do Discord com quase 180 mil membros encerrado, DMCA derrubou o repositório e mais de 3.000 derivados; PortWatchVI ainda rastreia 35 projetos (1 a 5 fps). Atualiza a pauta de 25/11 (PortWatchVI), que listava 30 projetos: números mudaram.",
-      "evidencias": [
-        "https://canaltech.com.br/games/rockstar-derruba-port-nao-oficial-de-gta-6-para-pc-criado-por-jovem-de-15-anos/"
-      ],
-      "angulo": "Só vale se o vídeo de 25/11 não tiver ido ao ar ou como atualização dele: 'A Take-Two apagou 3 mil cópias do GTA 6 de PC em um dia'. Sem link e sem ensinar a baixar nada; defesa: arquivo 'GTA 6 PC' é golpe.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/games/rockstar-derruba-port-nao-oficial-de-gta-6-para-pc-criado-por-jovem-de-15-anos/"
-        }
-      ],
-      "verificar_antes": "Fonte única; não há declaração pública da Rockstar na matéria. Não citar nem nomear o criador (menor de idade): dizer 'um adolescente'. ATENÇÃO: se o roteiro de 25/11 já está pronto, ajustar 30 para 35 projetos e incluir a derrubada."
-    },
-    {
-      "data": "2026-11-26",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "gringo",
-      "quadro": "lafora",
-      "formato": "explicador",
-      "tipo": "longo",
-      "nota": 2.5,
-      "assunto": "Nothing Ear (note): fone que transcreve e resume conversas e reuniões com IA (8/12): chega aqui? por quanto?",
-      "por_que_em_alta": "Engadget (25/11): lançamento em 8/12, botões Record e Talk, transcrição de conversas, chamadas e reuniões; preço e regiões não informados. O Ear (3a) já tem transcrição com 3 meses de versão Pro grátis (120 min/mês). Sem preço nem Brasil: ainda fraca para um longo.",
-      "evidencias": [
-        "https://www.engadget.com/2328122/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking/"
-      ],
-      "angulo": "Lá Fora, Aqui: fone com IA de anotações. Só gravar depois do preço e do Brasil serem divulgados (8/12). Mostrar o que a transcrição exige (assinatura Pro depois de 3 meses no 3a) e alternativas do catálogo.",
-      "fontes": [
-        {
-          "nome": "Engadget",
-          "url": "https://www.engadget.com/2328122/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking/"
-        },
-        {
-          "nome": "Nothing (a conferir)",
-          "url": "https://nothing.tech/"
-        }
-      ],
-      "criterios_gringo": "1 parcial (Engadget); 2 parcial (Nothing vende no Brasil? a verificar); 3 sim; 4 sim (guia de fones). 2 de 4: reserva.",
-      "verificar_antes": "Sem preço, sem Brasil, sem termo vidIQ. Reserva até 8/12."
-    },
-    {
-      "data": "2026-11-25",
-      "imagens_oficiais": [],
-      "post_relacionado": "take-two-ceo-pirataria-gta-6-medidas-legais-tecnicas",
-      "status": "em_video",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "assunto": "GTA 6 no PC: site rastreia 30 portes não oficiais e o mais avançado roda a 4 fps, sem texturas (72%)",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 4,
-      "por_que_em_alta": "Canaltech (24/11, 20h20, Gabriel Cavalheiro): PortWatchVI varre 30 projetos a cada 3 h; recompilação em 72%, jogável a cerca de 4 fps. Rockstar não confirmou PC. Pergunta recorrente do público desde o lançamento de 19/11 (nossas pautas de GTA 6 deram vídeo). Fonte única lida.",
-      "evidencias": [
-        "https://canaltech.com.br/games/site-mostra-ao-vivo-progresso-dos-ports-de-gta-6-para-o-pc-acompanhe/"
-      ],
-      "angulo": "Gancho com número na 1ª frase: 'Um site diz que o GTA 6 já está 72% portado para PC, e roda a 4 fps'. Explicar o que é porte não oficial, o que a Rockstar disse (nada de PC), e o risco: arquivo 'GTA 6 PC' fora da loja é golpe/vírus (liga com o vídeo de golpes). Sem link, sem ensinar a baixar nada.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/games/site-mostra-ao-vivo-progresso-dos-ports-de-gta-6-para-o-pc-acompanhe/"
-        },
-        {
-          "nome": "Rockstar Games (a conferir)",
-          "url": "https://www.rockstargames.com/newswire"
-        }
-      ],
-      "verificar_antes": "Só o Canaltech lido; abrir o PortWatchVI e o newswire da Rockstar. Não citar nem linkar projeto de pirataria, não incentivar. Dizer 'segundo o site' e que o método (72%) é do próprio site. Não repetir ângulo dos vídeos de 19 e 20/11."
-    },
-    {
-      "data": "2026-11-25",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "gringo",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "assunto": "Netflix e IA: 'As Novas Desventuras de Cliff Booth' (Fincher, Brad Pitt) é criticado por cenas que lembram IA generativa",
-      "quadro": "60s",
-      "formato": "explicador",
-      "tipo": "short",
-      "nota": 3.5,
-      "por_que_em_alta": "Tecnoblog (24/11, 20h55): estreia em IMAX hoje (25/11), streaming em 23/12; críticos de sessões antecipadas apontam cenas com cara de IA; Fincher respondeu à Dazed; a Netflix comprou a InterPositive (Ben Affleck) em março de 2026. Matéria não confirma qual ferramenta foi usada. Cruza IA, streaming e cinema: público amplo.",
-      "evidencias": [
-        "https://tecnoblog.net/noticias/filme-da-netflix-com-brad-pitt-e-alvo-de-criticas-por-uso-de-ia/"
-      ],
-      "angulo": "Gancho: 'A Netflix comprou uma empresa de IA em março e agora o filme dela é acusado de usar IA'. O que as ferramentas fazem (trocar fundo e luz de cena filmada, segundo a Netflix), o que ninguém provou, a frase de Fincher ('as intenções, não a tecnologia'). Fechar com pergunta. Sem ataque a pessoas.",
-      "fontes": [
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/filme-da-netflix-com-brad-pitt-e-alvo-de-criticas-por-uso-de-ia/"
-        },
-        {
-          "nome": "The Playlist (a localizar)",
-          "url": "https://theplaylist.net/"
-        },
-        {
-          "nome": "Dazed (a localizar)",
-          "url": "https://www.dazeddigital.com/"
-        }
-      ],
-      "verificar_antes": "Fonte única lida; abrir The Playlist e a entrevista da Dazed antes de gravar. Tudo é crítica de espectadores, não fato: dizer 'segundo críticos'. Confirmar a compra da InterPositive em fonte da Netflix. Sem fotos do filme sem crédito oficial (usar página de imprensa da Netflix).",
-      "criterios_gringo": "1 parcial (Tecnoblog, Playlist, Dazed); 2 parcial; 3 sim (pouca cobertura em vídeo BR a verificar); 4 não. 2 a 3 de 4: reserva."
-    },
-    {
-      "data": "2026-11-25",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "assunto": "Instagram não escuta o seu microfone, repete o chefe da rede: as 3 explicações para o anúncio 'que você falou'",
-      "quadro": "60s",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "nota": 3.5,
-      "por_que_em_alta": "Tecnoblog (25/11, 03h40): Adam Mosseri repetiu em vídeo (24/11) que o app não usa o microfone para anúncios; dá 3 explicações (já tinha visto o anúncio, assunto na cabeça, amigo próximo com dados analisados). Mesmo argumento de out/2025 (TechCrunch e outros). Tema que dá comentário e compartilhamento.",
-      "evidencias": [
-        "https://tecnoblog.net/noticias/chefe-do-instagram-reafirma-que-app-nao-escuta-o-que-voce-diz/"
-      ],
-      "angulo": "Gancho com número: 'O chefe do Instagram deu 3 explicações para o anúncio que aparece depois que você fala'. As 3 em 3 cenas, o que a Meta diz (sem microfone fora de recursos com permissão) e a defesa prática: revisar permissão de microfone nas configurações do celular. Comentário seco no fim.",
-      "fontes": [
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/chefe-do-instagram-reafirma-que-app-nao-escuta-o-que-voce-diz/"
-        },
-        {
-          "nome": "TechCrunch (2025, a conferir)",
-          "url": "https://techcrunch.com/"
-        }
-      ],
-      "verificar_antes": "Dizer 'segundo a Meta', não 'é verdade'. Abrir o vídeo/post original do Mosseri e uma 2ª fonte de 2026; repetição do que ele disse em out/2025: não vender como novidade absoluta. Conferir o caminho de permissões no Android e iOS nas páginas oficiais."
-    },
-    {
-      "data": "2026-11-25",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "gringo",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "assunto": "Gemini pode ganhar 'Criar uma voz': sotaque, tom e velocidade escolhidos por texto (vazamento)",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 2.5,
-      "por_que_em_alta": "Canaltech (24/11, 23h), a partir do Android Authority (código do app Google 17.78.13). Em 16/11 o Google liberou 66 vozes regionais no Gemini, incluindo português do Brasil. Não confirmado, recurso não ativável nos testes. Interessa a quem usa assistente de voz; assunto IA.",
-      "evidencias": [
-        "https://canaltech.com.br/apps/gemini-pode-ganhar-recurso-para-criar-vozes-personalizadas-com-sotaque-tom-e-velocidade/"
-      ],
-      "angulo": "Gancho: 'O Gemini pode deixar você descrever a voz que quer ouvir'. O que apareceu no código, o botão 'Surpreenda-me', o que o Google não disse (preço, data, sotaques). Rumor dito como rumor.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/apps/gemini-pode-ganhar-recurso-para-criar-vozes-personalizadas-com-sotaque-tom-e-velocidade/"
-        },
-        {
-          "nome": "Android Authority (a localizar)",
-          "url": "https://www.androidauthority.com/"
-        }
-      ],
-      "verificar_antes": "Vazamento de código, sem anúncio. Abrir o Android Authority antes. Reserva; só vale se virar anúncio oficial.",
-      "criterios_gringo": "1 parcial (Android Authority + Canaltech); 2 parcial; 3 sim; 4 parcial. Fraca: reserva."
-    },
-    {
-      "data": "2026-11-25",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "gringo",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "assunto": "Galaxy Z TriFold 2 em 2027? Samsung prepara o dobrável de três partes mais fino (codinome Q9m, rumor)",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 2.5,
-      "por_que_em_alta": "Canaltech (25/11, 7h), com GalaxyClub e Sam Mobile: sucessor com dobradiça nova, previsto para meados de 2027, lançamento possivelmente limitado como o 1º (Coreia, Singapura, Taiwan, Emirados, EUA; Brasil fora). Sem preço. Tudo rumor.",
-      "evidencias": [
-        "https://canaltech.com.br/smartphone/samsung-prepara-o-galaxy-z-trifold-2-para-2027-com-design-mais-fino-e-leve/"
-      ],
-      "angulo": "Reserva ou bloco de 'Lá Fora, Aqui': o 1º TriFold nem chegou ao Brasil; o 2º vai chegar? Dizer rumor, sem preço.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/smartphone/samsung-prepara-o-galaxy-z-trifold-2-para-2027-com-design-mais-fino-e-leve/"
-        },
-        {
-          "nome": "Samsung Newsroom Brasil (a conferir)",
-          "url": "https://news.samsung.com/br"
-        }
-      ],
-      "verificar_antes": "Rumor de site de leaks; o gancho do iPhone Duo/dobráveis já foi explorado. Reserva.",
-      "criterios_gringo": "1 parcial; 2 parcial (não chega); 3 sim; 4 não. Fraca: reserva."
-    },
-    {
-      "data": "2026-11-24",
-      "imagens_oficiais": [],
-      "post_relacionado": "black-friday-2026-eletronicos-como-nao-cair-em-preco-falso",
-      "status": "em_video",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "assunto": "Black Friday 27/11: o truque da 'metade do dobro' e os sinais de golpe em eletrônicos (Procon-MPMG, Anatel)",
-      "quadro": "60s",
-      "formato": "alerta",
-      "tipo": "short",
-      "nota": 4.5,
-      "por_que_em_alta": "Black Friday em 3 dias (27/11); Procon-MPMG publicou 17 dicas em 16/11 e Istoé, Band e Procon-PR cobrem golpes e falsas promoções. Gancho de número disponível (17 dicas, MED em até 80 dias).",
-      "evidencias": [
-        "https://clickpetroleoegas.com.br/procon-mpmg-divulga-17-dicas-para-a-black-friday-de-2026-que-cai-em-27-de-novembro-e-alerta-para-desconto-falso-frete-juros-do-parcelamento-e-golpes-com-pix-btl96/",
-        "https://istoe.com.br/black-friday-2026-como-evitar-golpes-falsas-promocoes"
-      ],
-      "angulo": "Gancho com número na 1ª frase: 'O Procon de Minas listou 17 armadilhas da Black Friday e a mais velha ainda funciona'. Mostrar preço inflado antes, frete por fora via Pix, selo Anatel. Comentário seco. Link do guia da BF na descrição.",
-      "fontes": [
-        {
-          "nome": "Procon-MPMG (via Click Petróleo e Gás)",
-          "url": "https://clickpetroleoegas.com.br/procon-mpmg-divulga-17-dicas-para-a-black-friday-de-2026-que-cai-em-27-de-novembro-e-alerta-para-desconto-falso-frete-juros-do-parcelamento-e-golpes-com-pix-btl96/"
-        },
-        {
-          "nome": "Istoé",
-          "url": "https://istoe.com.br/black-friday-2026-como-evitar-golpes-falsas-promocoes"
-        }
-      ],
-      "verificar_antes": "Abrir a nota do Procon-MPMG na fonte primária (site do MPMG) antes de gravar; as fontes acima são secundárias. Publicar até 26/11."
-    },
-    {
-      "data": "2026-11-24",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "assunto": "Como conferir se um celular ou eletrônico é homologado pela Anatel antes de comprar na Black Friday",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 3.5,
-      "por_que_em_alta": "Black Friday em 3 dias; reportagens de Procon citam o selo/homologação Anatel como proteção contra produto falso. Sem termo medido no vidIQ ainda: nota menor.",
-      "evidencias": [
-        "https://istoe.com.br/black-friday-2026-como-evitar-golpes-falsas-promocoes"
-      ],
-      "angulo": "Resultado primeiro: em 2 minutos você consulta o modelo na base da Anatel. Gravação de tela do site oficial da Anatel; erros comuns (modelo errado, número de homologação).",
-      "fontes": [
-        {
-          "nome": "Anatel",
-          "url": "https://www.gov.br/anatel/pt-br"
-        }
-      ],
-      "verificar_antes": "Conferir os passos na página oficial da Anatel (Mosaico/consulta de homologação) e buscar termo no autocompletar do YouTube/Google antes de gravar."
-    },
-    {
-      "data": "2026-11-24",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "gringo",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "assunto": "Android sem Google (GrapheneOS) no Motorola Signature 27: chega aqui? por quanto?",
-      "quadro": "lafora",
-      "formato": "explicador",
-      "tipo": "longo",
-      "nota": 3,
-      "por_que_em_alta": "Tecnoblog e Canaltech cobrem o Signature 27 (a partir de R$ 10.999 segundo a busca de hoje) com suporte ao GrapheneOS; Notebookcheck cobriu o plano da Motorola. Fontes divergem sobre data (alguns dizem 2027).",
-      "evidencias": [
-        "https://canaltech.com.br/smartphone/motorola-signature-27-ganha-suporte-a-sistema-android-ultrasseguro/",
-        "https://tecnoblog.net/noticias/motorola-tera-suporte-a-android-sem-google-com-foco-em-privacidade/"
-      ],
-      "angulo": "O que é o GrapheneOS, o que se perde sem os serviços do Google, quando e se chega ao Brasil. Tratar data como não confirmada.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/smartphone/motorola-signature-27-ganha-suporte-a-sistema-android-ultrasseguro/"
-        },
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/motorola-tera-suporte-a-android-sem-google-com-foco-em-privacidade/"
-        }
-      ],
-      "verificar_antes": "Confirmar preço e data na Motorola Brasil e no projeto GrapheneOS; sem termo vidIQ: pauta com nota menor. Pode ser antecipada como 60s (já há pauta de 16/11)."
+     "nome": "Britannica",
+     "url": "https://www.britannica.com/topic/Doom"
     }
-  ]
+   ],
+   "verificar_antes": "Abrir as fontes inteiras antes de escrever. US$ 100 mil/dia vem só do IBTimes: só usar com 2ª fonte, senão omitir. 'Rede caiu' só com atribuição (relato da Doomworld/Neowin). Fotos: Wikimedia livre ou gráfico nosso; trecho de vídeo só de fonte oficial."
+  },
+  {
+   "data": "2026-12-05",
+   "quadro": "historias",
+   "assunto": "Histórias Tech: Mother of All Demos (9/12/1968), os 90 minutos em que Engelbart mostrou mouse, janelas, hipertexto e videochamada 'com 20 anos de antecedência'",
+   "por_que_em_alta": "Efeméride de 58 anos na quarta (9/12); Engadget, Smithsonian, SRI e IEEE (Milestone 2017) seguem citando a demo. Gancho de nostalgia + 'como era' que o vidIQ mostra render (referência: 'Como era a IA em 1988', 554 mil views).",
+   "evidencias": [
+    "https://en.wikipedia.org/wiki/Mother_of_All_Demos",
+    "https://www.engadget.com/2018-12-10-mother-of-all-demos-50th-anniversary.html",
+    "https://www.smithsonianmag.com/innovation/demo-man-180967498/"
+   ],
+   "angulo": "Gancho: 'Em 1968, um homem mostrou o mouse, a videochamada e o Google Docs a mil pessoas, e ninguém sabia o que fazer com isso.' Auge: a demo em São Francisco; virada: a equipe se dispersa e a Xerox PARC/Apple levam as ideias; lição: ser o primeiro não é ser o dono.",
+   "formato": "curiosidade",
+   "tipo": "short",
+   "fontes": [
+    {
+     "nome": "Wikipedia (Mother of All Demos)",
+     "url": "https://en.wikipedia.org/wiki/Mother_of_All_Demos"
+    },
+    {
+     "nome": "Engadget, 50 anos da demo",
+     "url": "https://www.engadget.com/2018-12-10-mother-of-all-demos-50th-anniversary.html"
+    },
+    {
+     "nome": "SRI International",
+     "url": "https://sri.com/?p=6327"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.sri.com (acervo Engelbart/SRI) e Wikimedia Commons (conferir licença)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Mouse custo-benefício do catálogo, só se couber de forma natural no fim"
+   },
+   "nota": 4.5,
+   "status": "em_video",
+   "origem": "efemeride",
+   "observacao": "Data 9/12/1968 e itens mostrados confirmados em 2+ fontes. Gravar domingo 6/12 ou publicar na quarta 9/12. Conferir a licença de cada foto no Commons."
+  },
+  {
+   "data": "2026-12-05",
+   "quadro": "historias",
+   "assunto": "Histórias Tech: Napster, a lista de 'baixar música de graça' que as gravadoras processaram em dezembro de 1999 (27 anos) e que virou o iTunes",
+   "por_que_em_alta": "Efeméride: processo das gravadoras contra o Napster em 6/7 de dezembro de 1999 (fontes divergem entre 6 e 7/12; usar 'dezembro de 1999' ou conferir em fonte primária do tribunal antes de falar o dia). Tema de pirataria x streaming volta com o Spotify Wrapped em alta.",
+   "evidencias": [
+    "https://en.wikipedia.org/wiki/A%26M_Records_v._Napster",
+    "https://www.history.com/this-day-in-history/the-death-spiral-of-napster-begins",
+    "https://www.techspot.com/article/3099-napster/"
+   ],
+   "angulo": "Gancho: 'Um garoto de 18 anos fez um programa em um quarto e, em 2 anos, tinha mais usuários que muita gravadora tinha ouvintes.' Virada: processo, liminar e fechamento em julho de 2001; lição: o streaming nasceu do que o Napster provou que o público queria.",
+   "formato": "curiosidade",
+   "tipo": "short",
+   "fontes": [
+    {
+     "nome": "Wikipedia (A&M Records v. Napster)",
+     "url": "https://en.wikipedia.org/wiki/A%26M_Records_v._Napster"
+    },
+    {
+     "nome": "History.com",
+     "url": "https://www.history.com/this-day-in-history/the-death-spiral-of-napster-begins"
+    },
+    {
+     "nome": "TechSpot, história do Napster",
+     "url": "https://www.techspot.com/article/3099-napster/"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Caixa de som/fone Bluetooth do catálogo, só se encaixar"
+   },
+   "nota": 4.2,
+   "status": "nova",
+   "origem": "efemeride",
+   "observacao": "ATENÇÃO: números de usuários divergem entre fontes (60 a 80 milhões); não usar número de pico sem 2 fontes iguais. Data do processo 6 ou 7/12/1999: confirmar."
+  },
+  {
+   "data": "2026-12-05",
+   "quadro": "historias",
+   "assunto": "Histórias Tech: ARPANET, os 4 computadores ligados em dezembro de 1969 (UCLA, SRI, UC Santa Barbara e Utah), o embrião da internet",
+   "por_que_em_alta": "Efeméride (5/12/1969, 57 anos). Cobertura recorrente de DARPA, SRI e Scientific American; pouco coberto em formato curto em português.",
+   "evidencias": [
+    "https://www.darpa.mil/news/features/arpanet",
+    "https://sri.com/?p=5417",
+    "https://www.historyofinformation.com/detail.php?id=3368"
+   ],
+   "angulo": "Gancho: 'A primeira mensagem da internet foi 'LO'... porque o sistema caiu.' (29/10/1969, DARPA). Auge: 4 nós em dez/1969; virada: e-mail e TCP/IP; lição: a rede nasceu para compartilhar computadores, não para conversar.",
+   "formato": "curiosidade",
+   "tipo": "short",
+   "fontes": [
+    {
+     "nome": "DARPA",
+     "url": "https://www.darpa.mil/news/features/arpanet"
+    },
+    {
+     "nome": "SRI International",
+     "url": "https://sri.com/?p=5417"
+    },
+    {
+     "nome": "History of Information",
+     "url": "https://www.historyofinformation.com/detail.php?id=3368"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Roteador Wi-Fi do catálogo, só se encaixar"
+   },
+   "nota": 3.6,
+   "status": "nova",
+   "origem": "efemeride",
+   "observacao": "CUIDADO com datas: as fontes divergem se UCSB entrou em nov ou dez/1969; a primeira mensagem UCLA-SRI é de 29/10/1969 (DARPA) e o link firme é de 21/11/1969 (SRI). Dizer 'até 5 de dezembro de 1969 já eram 4 computadores'."
+  },
+  {
+   "data": "2026-12-05",
+   "quadro": "tutorial",
+   "assunto": "Como espelhar a tela do celular na TV (Android e iPhone), sem cabo e sem pagar nada: passo a passo",
+   "por_que_em_alta": "vidIQ: 'como espelhar o celular na tv' 12,9 mil buscas/mês, concorrência 44; 'como espelhar a tela do celular no pc' 41 mil/mês (concorrência 55). Natal e festas de fim de ano aumentam o uso de TV.",
+   "evidencias": [
+    "data/vidiq.json (2026-12-02)"
+   ],
+   "angulo": "Resultado primeiro: 'em 2 minutos sua TV mostra o celular, sem comprar nada'. Páginas oficiais: Google Home/Chromecast, Samsung SmartThings, AirPlay (Apple).",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "palavra_chave": "como espelhar o celular na tv",
+   "fontes": [
+    {
+     "nome": "Suporte Apple (AirPlay)",
+     "url": "https://support.apple.com/pt-br/guide/iphone/iph3c4cd0f6/ios"
+    },
+    {
+     "nome": "Ajuda Google (transmitir tela)",
+     "url": "https://support.google.com/android/answer/9082624"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Chromecast/streaming stick do catálogo, para quem tem TV sem Wi-Fi"
+   },
+   "nota": 4.2,
+   "status": "nova",
+   "origem": "vidiq",
+   "observacao": "Conferir os passos nas páginas oficiais na hora do roteiro (menus mudam por marca)."
+  },
+  {
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "data": "2026-12-04",
+   "origem": "brasil",
+   "tipo": "short",
+   "quadro": "60s",
+   "formato": "alerta",
+   "nota": 4,
+   "assunto": "Novo App Caixa: o que muda com a senha única e a biometria facial (XID), e o golpe que aproveita a troca de app",
+   "por_que_em_alta": "'novo aplicativo da caixa' está no Google Trends BR de hoje (200+ buscas). Canaltech (28/10/2026), Jornal do Comércio (nov/2026) e a página oficial da Caixa descrevem: senha única, biometria facial, análise de comportamento e reconhecimento do aparelho (Identificação Digital Caixa, XID), Pix e boletos mais simples, assistente de IA. App Caixa e Caixa Tem continuam funcionando. Efeito direto no dia a dia de milhões de brasileiros.",
+   "evidencias": [
+    "https://canaltech.com.br/apps/caixa-libera-novo-aplicativo-para-ios-com-visual-repaginado-e-seguranca-reforcada/",
+    "https://www.caixa.gov.br/atendimento/aplicativos/nova-app-caixa/Paginas/default.aspx",
+    "https://www.jornaldocomercio.com/economia/2026/11/1270358-novo-app-da-caixa-reune-pix-fgts-credito-e-beneficios-sociais-com-senha-unica-e-biometria-facial.html",
+    "https://trends.google.com/trending/rss?geo=BR"
+   ],
+   "angulo": "Gancho: 'O app da Caixa mudou, e o golpista já sabe'. O que é o novo app, o que continua igual (Caixa Tem segue funcionando, sem prazo de migração), como o XID protege o primeiro acesso e o que a Caixa nunca pede. Comentário seco no fim. Imagens: página oficial da Caixa com crédito e gravação de tela do site.",
+   "fontes": [
+    {
+     "nome": "Caixa (página oficial do Novo App)",
+     "url": "https://www.caixa.gov.br/atendimento/aplicativos/nova-app-caixa/Paginas/default.aspx"
+    },
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/apps/caixa-libera-novo-aplicativo-para-ios-com-visual-repaginado-e-seguranca-reforcada/"
+    },
+    {
+     "nome": "Jornal do Comércio",
+     "url": "https://www.jornaldocomercio.com/economia/2026/11/1270358-novo-app-da-caixa-reune-pix-fgts-credito-e-beneficios-sociais-com-senha-unica-e-biometria-facial.html"
+    }
+   ],
+   "verificar_antes": "Só li o Canaltech (28/10, via resumo) e resumos de busca das demais; abrir a página oficial da Caixa. Fontes divergem: Android em beta desde julho, iOS em teste, outra diz que já está nas duas lojas. Dizer só o que a Caixa confirma. Não afirmar fim do Caixa Tem. Não citar golpe específico sem fonte (Serasa/Febraban/Caixa). Não mostrar dados de ninguém."
+  },
+  {
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "data": "2026-12-04",
+   "origem": "brasil",
+   "tipo": "longo",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "nota": 4,
+   "assunto": "Como usar o celular como webcam no OBS (Android e iPhone): passo a passo sem pagar nada",
+   "por_que_em_alta": "vidIQ (data/vidiq.json, 02/12): 'como usar o celular como webcam no obs', 15.016 buscas/mês, concorrência 29, nota 66 (atende nota >= 60 e concorrência <= 50). Termo irmão 'como usar o celular como webcam' tem 46.579 buscas/mês, concorrência 50, nota 62. Perene e fácil de mostrar em gravação de tela.",
+   "evidencias": [
+    "data/vidiq.json (termos 'como usar o celular como webcam no obs' e 'como usar o celular como webcam')"
+   ],
+   "angulo": "Resultado primeiro: em 6 minutos o celular vira webcam no OBS. Passos com gravação de tela do site oficial do OBS e das páginas de ajuda (Windows Câmera do celular / Link to Windows, Google, Apple Câmera de Continuidade). Erros comuns (cabo só de carga, driver, permissão da câmera) e para quem não serve (PC sem Wi-Fi e sem USB). Sem app milagroso nem instalar de site desconhecido.",
+   "fontes": [
+    {
+     "nome": "OBS Project (a conferir)",
+     "url": "https://obsproject.com/"
+    },
+    {
+     "nome": "Suporte Apple (a conferir)",
+     "url": "https://support.apple.com/pt-br"
+    },
+    {
+     "nome": "Ajuda do Google (a conferir)",
+     "url": "https://support.google.com/android/"
+    }
+   ],
+   "palavra_chave": "como usar o celular como webcam no obs",
+   "verificar_antes": "Conferir cada passo nas páginas oficiais (o método nativo varia por Windows, Android e iOS). Checar autocompletar do YouTube. Escolher métodos sem app pago; não recomendar app sem fonte. Pode usar ou não o produto de catálogo (suporte de celular/tripé) só se houver item ativo=sim."
+  },
+  {
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "data": "2026-12-03",
+   "origem": "gringo",
+   "tipo": "longo",
+   "quadro": "lafora",
+   "formato": "comparativo",
+   "nota": 3,
+   "assunto": "Fujifilm X-T6: a nova câmera de 40 MP do X Summit de Paris (02/12) chega ao Brasil? por quanto?",
+   "por_que_em_alta": "The Verge (02/12, via agregador) e Engadget cobrem o anúncio do X-T6, sucessor do X-T5 depois de 4 anos, com sensor novo de 40,2 MP. PetaPixel e Phototrend confirmaram o X Summit em Paris em 02/12. Sem termo medido no vidIQ e sem item de câmera no Google Trends BR de hoje: nota menor. Único lançamento global novo e oficial que achei nas últimas 24 h.",
+   "evidencias": [
+    "https://petapixel.com/2026/11/18/fujifilm-will-host-an-x-summit-in-paris-on-december-2/",
+    "https://phototrend.fr/2026/11/fujifilm-x-summit-paris-2026/",
+    "https://canaltech.com.br/produtos/fujifilm-x-t6-pode-surpreender-com-sensor-totalmente-novo-de-40-mp/"
+   ],
+   "angulo": "Resultado primeiro: o que muda do X-T5 para o X-T6 (sensor, foco, preço de lançamento) e se vale esperar ou comprar um X-T5/X-T30 III. Preço lá fora convertido com data, Brasil como estimativa (a X-T30 III saiu aqui por R$ 8.990 na loja oficial, segundo o Hardware.com.br). Alternativas do catálogo só se houver câmera ou acessório com ativo=sim.",
+   "fontes": [
+    {
+     "nome": "Fujifilm X (comunicado oficial, a conferir)",
+     "url": "https://www.fujifilm-x.com/global/"
+    },
+    {
+     "nome": "PetaPixel",
+     "url": "https://petapixel.com/2026/11/18/fujifilm-will-host-an-x-summit-in-paris-on-december-2/"
+    },
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/produtos/fujifilm-x-t6-pode-surpreender-com-sensor-totalmente-novo-de-40-mp/"
+    }
+   ],
+   "criterios_gringo": "1 sim (Verge, Engadget, PetaPixel); 2 parcial (preço BR desconhecido); 3 a verificar no YouTube BR; 4 a verificar (guia de câmeras?). 2 a 3 de 4.",
+   "verificar_antes": "NÃO li o comunicado oficial: tudo que sei do anúncio vem de resumo de busca e de um agregador. Abrir fujifilm-x.com e confirmar sensor (40,2 MP), preço US/EUR (vazamentos citavam 2.099, não confirmado), data de venda e se o Brasil é citado. Sem preço oficial, não gravar. Se não houver câmera no catálogo, fechar com 'veredito' sem produto. | 03/12 Produtor: fujifilm-x.com/global/products/cameras/x-t6 confirma 40,2 MP (pixels de fase), IBIS 8,0 stops, 8K/30p 4:2:2 10 bits, 21 simulações (nova FORTE CHROME), 2 slots SD, bateria NP-W255 (770 fotos Economy), 578 g. Página NÃO traz preço nem data de venda; Brasil não citado. Preço só se achar fonte oficial/imprensa (vazamentos 2.099 não valem)."
+  },
+  {
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "data": "2026-12-03",
+   "origem": "gringo",
+   "tipo": "short",
+   "quadro": "60s",
+   "formato": "explicador",
+   "nota": 3,
+   "assunto": "Spotify Wrapped (Retrospectiva) 2026: ainda sem data oficial; só gravar se sair hoje",
+   "por_que_em_alta": "Pelo histórico (2025 saiu em 03/12, segundo a Exame) a estreia cai entre 29/11 e 04/12. Nenhuma fonte desta busca confirma o lançamento de 2026 até agora; O Povo (27/11) e Fast Company Brasil só trazem dicas de preparação. Google Trends BR de hoje não tem 'spotify'. Reserva condicionada.",
+   "evidencias": [
+    "https://www.opovo.com.br/vidaearte/2026/11/27/spotify-wrapped-2026-saiba-como-personalizar-o-seu.html",
+    "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
+   ],
+   "angulo": "Só com anúncio no Newsroom do Spotify. Gancho: 'O Spotify liberou o seu ano em números, e dá para escolher o que mostrar'. Onde achar, o que a Retrospectiva conta e a janela de dados, e privacidade ao compartilhar. Sem exibir música de ninguém.",
+   "fontes": [
+    {
+     "nome": "Spotify Newsroom (a conferir)",
+     "url": "https://newsroom.spotify.com/tag/wrapped"
+    },
+    {
+     "nome": "O Povo",
+     "url": "https://www.opovo.com.br/vidaearte/2026/11/27/spotify-wrapped-2026-saiba-como-personalizar-o-seu.html"
+    }
+   ],
+   "verificar_antes": "Abrir o Newsroom: sem anúncio, descartar. Janela de dados de 2026 e data de estreia não confirmadas. Sem termo no vidIQ. | 03/12 Produtor: CONFIRMADO no Newsroom, 'Wrapped has arrived' em 02/12/2026 (newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/). Novidades: Sound Status (6 perfis, 18+), Listening Place (25 cenários), Audio Twin (outro país, 18+), Intro Track, Listening Receipts, Wrapped Party. Janela de dados não informada; Brasil não listado explicitamente (diz 'quase todos os mercados')."
+  },
+  {
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "data": "2026-12-03",
+   "origem": "brasil",
+   "tipo": "short",
+   "quadro": "60s",
+   "formato": "curiosidade",
+   "nota": 3.5,
+   "assunto": "60s de aniversário: o primeiro SMS da história completa 34 anos hoje (03/12/1992), 'Merry Christmas', digitado num computador",
+   "por_que_em_alta": "Data exata é hoje. Vodafone, History.com e NPR contam o episódio. Não é notícia nova: serve de 60s se nenhuma notícia confirmada de hoje passar na checagem (lição de 30/11: só fato confirmado com efeito no dia a dia). Já existe como pauta Histórias Tech de 28/11.",
+   "evidencias": [
+    "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent",
+    "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message",
+    "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
+   ],
+   "angulo": "Gancho: 'Há 34 anos, alguém digitou Merry Christmas num computador e mandou para um celular, porque o celular não tinha teclado'. Fato confirmado, comentário seco, loop. Dizer 'segundo a Vodafone' e citar a divergência do 'test'.",
+   "fontes": [
+    {
+     "nome": "Vodafone",
+     "url": "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message"
+    },
+    {
+     "nome": "History.com",
+     "url": "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
+    },
+    {
+     "nome": "NPR",
+     "url": "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
+    }
+   ],
+   "verificar_antes": "Abrir as 3 fontes inteiras (só resumo de busca). Se for gravado como 60s, tirar a pauta Histórias de 28/11 da fila para não repetir."
+  },
+  {
+   "data": "2026-12-02",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "origem": "brasil",
+   "tipo": "short",
+   "quadro": "60s",
+   "formato": "noticia",
+   "nota": 3.5,
+   "assunto": "GTA 6 lidera o The Game Awards 2026 com 8 indicações, inclusive Jogo do Ano; cerimônia em 10/12",
+   "por_que_em_alta": "VGC (17/11), Shacknews, Dot Esports e Epic Games Store listam os indicados; GTA 6 foi lançado em 19/11 e entrou na lista mesmo depois do prazo. Nossas pautas de GTA 6 já deram vídeo; pergunta do público é 'ganha?'. Não é notícia de hoje: o gancho de 02/12 é a contagem para 10/12.",
+   "evidencias": [
+    "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/",
+    "https://store.epicgames.com/news/the-game-awards-2026-nominees",
+    "https://www.shacknews.com/article/151383/gta-6-the-game-awards-2026-nominations"
+   ],
+   "angulo": "Gancho com número: 'O GTA 6 concorre a 8 prêmios no The Game Awards, e saiu 3 semanas antes'. Os 6 indicados a Jogo do Ano, a categoria de desempenho, a regra de votação (90% júri, 10% público, segundo a VGC) e a pergunta: um jogo que acabou de sair já merece? Sem torcida.",
+   "fontes": [
+    {
+     "nome": "Video Games Chronicle",
+     "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/"
+    },
+    {
+     "nome": "Epic Games Store (lista de indicados)",
+     "url": "https://store.epicgames.com/news/the-game-awards-2026-nominees"
+    },
+    {
+     "nome": "The Game Awards (a conferir)",
+     "url": "https://thegameawards.com/"
+    }
+   ],
+   "verificar_antes": "Só resumo de busca. Confirmar no site oficial a data (10/12, quinta), os 6 indicados e o 8 de indicações; a VGC traz ano 2025 por erro no texto. Pode ser guardada para 09-10/12. Imagens: página de imprensa da Rockstar com crédito."
+  },
+  {
+   "data": "2026-12-02",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "substituida",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "origem": "gringo",
+   "tipo": "short",
+   "quadro": "60s",
+   "formato": "explicador",
+   "nota": 3,
+   "assunto": "Spotify Wrapped 2026: previsto para hoje ou esta semana; como ver o seu e o que ele conta (sem data oficial confirmada)",
+   "por_que_em_alta": "Padrão histórico: estreia entre 29/11 e 4/12 (2025 foi em 3/12, segundo a Exame). Previsões apontam 2/12/2026, mas o Spotify não confirmou. Dá comentário e compartilhamento; sem termo medido no vidIQ.",
+   "evidencias": [
+    "https://www.techloy.com/spotify-wrapped-2026-release-date/",
+    "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
+   ],
+   "angulo": "Só gravar se o Spotify lançar. Gancho: 'O seu Wrapped chega hoje, mas ele só conta até meados de novembro'. Como achar no app, o que mostra, a privacidade do que compartilhar. Sem expor música de ninguém.",
+   "fontes": [
+    {
+     "nome": "Spotify Newsroom (a conferir)",
+     "url": "https://newsroom.spotify.com/tag/wrapped"
+    },
+    {
+     "nome": "Official Charts",
+     "url": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
+    }
+   ],
+   "verificar_antes": "Fontes são previsão, uma delas escrita com ajuda de IA. Abrir o newsroom: se não houver anúncio, descartar. Janela de dados de 2026 não confirmada. Reserva. | 03/12 Tendências: nova entrada de hoje.",
+   "criterios_gringo": "1 parcial; 2 sim; 3 a verificar; 4 não. Reserva."
+  },
+  {
+   "data": "2026-12-02",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "origem": "brasil",
+   "tipo": "longo",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "nota": 3.5,
+   "assunto": "Como remover a conta Google do celular (Android) sem perder o aparelho: passo a passo pela ajuda oficial",
+   "por_que_em_alta": "vidIQ (data/vidiq.json): 'como remover conta google do celular', 24.495 buscas/mês, concorrência 46, nota 61 (crescimento -59,8%: queda de interesse, nota menor). Perene.",
+   "evidencias": [
+    "data/vidiq.json (termo 'como remover conta google do celular')"
+   ],
+   "angulo": "Resultado primeiro: em 3 minutos você tira a conta do aparelho e sabe o que some (e-mails, fotos, contatos sincronizados). Passos com gravação de tela da página oficial de ajuda do Google. Aviso do bloqueio FRP: remover a conta antes de vender; nada de 'bypass' em aparelho que não é seu.",
+   "fontes": [
+    {
+     "nome": "Ajuda do Google (a conferir)",
+     "url": "https://support.google.com/accounts"
+    },
+    {
+     "nome": "Ajuda do Android (a conferir)",
+     "url": "https://support.google.com/android/"
+    }
+   ],
+   "palavra_chave": "como remover conta google do celular",
+   "verificar_antes": "Conferir cada passo na ajuda oficial (menus variam por marca). Não ensinar contornar bloqueio. Não mostrar conta real."
+  },
+  {
+   "data": "2026-12-01",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "gringo",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "tipo": "short",
+   "quadro": "60s",
+   "formato": "explicador",
+   "nota": 3.5,
+   "assunto": "Windows 11 mais caro para os fabricantes: licença OEM sobe 7% a 10% e pode encarecer PCs e notebooks (relato, não confirmado pela Microsoft)",
+   "por_que_em_alta": "Tecnoblog (manchete 'hoje' em 01/12), Canaltech, Hardware.com.br, TechRadar e Notebookcheck cobrem; origem é o United Daily News (Taiwan). Continua a série RAMageddon (vídeo de 30/11 sobre vendas de PC). Google Trends BR de hoje sem item de tecnologia forte.",
+   "evidencias": [
+    "https://tecnoblog.net/noticias/microsoft-teria-aumentado-preco-do-windows-11-oem-deixando-pcs-mais-caros/",
+    "https://www.hardware.com.br/noticias/pcs-windows-mais-caros-licencas-microsoft/amp/",
+    "https://techradar.com/computing/windows/microsoft-reportedly-pours-fuel-on-pc-pricing-flames-as-it-implements-a-significant-increase-for-windows-11-licenses"
+   ],
+   "angulo": "Gancho com número: 'A Microsoft teria aumentado em até 10% o que cobra dos fabricantes por cada Windows'. O que é licença OEM, por que isso não muda o preço do Windows avulso (US$ 99/199 segundo a Mezha), e o que pesa de fato no notebook (memória). Dizer 'segundo relato'.",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "url": "https://tecnoblog.net/noticias/microsoft-teria-aumentado-preco-do-windows-11-oem-deixando-pcs-mais-caros/"
+    },
+    {
+     "nome": "Hardware.com.br",
+     "url": "https://www.hardware.com.br/noticias/pcs-windows-mais-caros-licencas-microsoft/amp/"
+    },
+    {
+     "nome": "TechRadar",
+     "url": "https://techradar.com/computing/windows/microsoft-reportedly-pours-fuel-on-pc-pricing-flames-as-it-implements-a-significant-increase-for-windows-11-licenses"
+    }
+   ],
+   "verificar_antes": "Só resumo de busca. Um resultado data o relato em julho/agosto de 2026: confirmar a data da matéria do Tecnoblog antes de chamar de novidade. Fonte original é taiwanesa e a Microsoft não confirmou. Não repetir o ângulo do vídeo de 30/11. | 01/12 Produtor: matéria é antiga (Windows OEM: Tecnoblog 11/08/2026; Kojima/Sony: 06/07 e 01/07/2026). Não é notícia de hoje; descartada para o 60s.",
+   "criterios_gringo": "1 sim; 2 sim (preço de PC no BR); 3 a verificar; 4 parcial (guia de notebooks). 3 de 4."
+  },
+  {
+   "data": "2026-12-01",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "origem": "gringo",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "tipo": "short",
+   "quadro": "60s",
+   "formato": "explicador",
+   "nota": 3.5,
+   "assunto": "Apple 'Referência': modo da câmera do iPhone 18 Pro que prova que a foto é real e não foi gerada ou alterada por IA",
+   "por_que_em_alta": "Tecnoblog e Canaltech (BR), Tom's Guide, Gizmodo, Notebookcheck e Hipertextual cobrem. Tema 'foto real x IA' dá comentário. Data do anúncio não confirmada nesta busca.",
+   "evidencias": [
+    "https://tecnoblog.net/noticias/iphone-ganhara-modo-que-prova-que-foto-e-real-e-nao-foi-gerada-por-ia/",
+    "https://www.tomsguide.com/phones/iphones/iphone-18-pro-reference-image-mode-helps-verify-if-an-image-has-been-altered-by-ai-heres-how-it-works",
+    "https://canaltech.com.br/smartphone/iphone-18-pro-ganha-recurso-para-provar-que-foto-nao-foi-criada-por-ia"
+   ],
+   "angulo": "Gancho: 'O iPhone agora consegue provar que a sua foto não é de IA'. Como funciona (modo Referência, assinatura do sensor, Private Cloud Compute, verificação no outro iPhone), o limite (não vem ativado, só nesse modo, só iPhone) e o que muda para quem recebe foto no golpe. Dizer o que está em beta e o que está confirmado.",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "url": "https://tecnoblog.net/noticias/iphone-ganhara-modo-que-prova-que-foto-e-real-e-nao-foi-gerada-por-ia/"
+    },
+    {
+     "nome": "Tom's Guide",
+     "url": "https://www.tomsguide.com/phones/iphones/iphone-18-pro-reference-image-mode-helps-verify-if-an-image-has-been-altered-by-ai-heres-how-it-works"
+    },
+    {
+     "nome": "Apple Newsroom (a conferir)",
+     "url": "https://www.apple.com/br/newsroom/"
+    }
+   ],
+   "verificar_antes": "Fontes divergem (beta do iOS 27 x anúncio do iPhone 18 Pro). Abrir o Newsroom da Apple e confirmar data, modelos e disponibilidade no Brasil. Só resumo de busca. | 01/12 Produtor: confirmado em support.apple.com/pt-br/128064: iPhone 18 Pro/Pro Max, iOS 27 (lançado 14/09 segundo MacRumors), função vem desativada (Ajustes > Câmera > Imagem de Referência), não disponível na UE nem na China continental; Brasil não excluído. Já NÃO é beta. Matérias do Tecnoblog são de 11/08.",
+   "criterios_gringo": "1 sim; 2 parcial (iPhone 18 Pro no BR a verificar); 3 a verificar; 4 não. 2 a 3 de 4: reserva."
+  },
+  {
+   "data": "2026-12-01",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "brasil",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "tipo": "short",
+   "quadro": "60s",
+   "formato": "noticia",
+   "nota": 3,
+   "assunto": "Kojima chama de 'muito triste' o fim dos discos de jogos novos do PlayStation (Sony: produção encerra em jan/2028) e alerta que no digital você não é dono",
+   "por_que_em_alta": "Tecnoblog, TecMundo, TechRadar, GamesRadar, Dexerto e Wccftech cobrem. Sony confirmou em 1/7 o fim dos discos de novos jogos em janeiro de 2028. Petição contra a decisão com números divergentes (165 mil a 345 mil). Data da fala de Kojima não confirmada: pode ser agosto, não de hoje.",
+   "evidencias": [
+    "https://tecnoblog.net/noticias/hideo-kojima-critica-fim-da-midia-fisica-no-playstation/",
+    "https://techradar.com/gaming/gaming-industry/hideo-kojima-describes-sonys-decision-to-end-physical-games-as-scary-warns-that-you-wont-own-the-data-theres-a-server-somewhere-and-you-only-have-the-right-to-turn-on-the-tap",
+    "https://www.tecmundo.com.br/voxel/504748-hideo-kojima-estava-pistola-com-o-fim-da-midia-fisica-antes-mesmo-do-anuncio-da-sony.htm"
+   ],
+   "angulo": "Gancho: 'A Sony vai parar de fazer discos de jogos novos em 2028'. O que a Sony confirmou, o que Kojima disse, e o que muda para quem compra mídia física no Brasil. Sem tomar partido por fato; só dados.",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "url": "https://tecnoblog.net/noticias/hideo-kojima-critica-fim-da-midia-fisica-no-playstation/"
+    },
+    {
+     "nome": "TechRadar",
+     "url": "https://techradar.com/gaming/gaming-industry/hideo-kojima-describes-sonys-decision-to-end-physical-games-as-scary-warns-that-you-wont-own-the-data-theres-a-server-somewhere-and-you-only-have-the-right-to-turn-on-the-tap"
+    },
+    {
+     "nome": "Sony / PlayStation Blog (a conferir)",
+     "url": "https://blog.playstation.com/"
+    }
+   ],
+   "verificar_antes": "Conferir no comunicado da Sony o que exatamente termina em 2028 (só jogos novos?). Confirmar a data da fala do Kojima e do anúncio; pode já ter sido coberto em outro canal. Evidência fraca de 'hoje'. | 01/12 Produtor: matéria é antiga (Windows OEM: Tecnoblog 11/08/2026; Kojima/Sony: 06/07 e 01/07/2026). Não é notícia de hoje; descartada para o 60s."
+  },
+  {
+   "data": "2026-12-01",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "gringo",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "tipo": "longo",
+   "quadro": "lafora",
+   "formato": "comparativo",
+   "nota": 3,
+   "assunto": "Amazon Leo x Starlink no Brasil: roteador homologado pela Anatel, serviço começa por empresas; chega para você? por quanto?",
+   "por_que_em_alta": "Canaltech e Tecnoblog cobrem Anatel e a parceria com Sky/DirecTV; vídeo de referência no vidIQ (netadept, 20x a média, 08/11). Datas das matérias inconsistentes na busca (prazo de 29/08 para início comercial, meados de 2026): status atual a verificar.",
+   "evidencias": [
+    "https://canaltech.com.br/telecom/starlink-x-amazon-leo-qual-internet-via-satelite-e-melhor/",
+    "https://canaltech.com.br/telecom/starlink-da-amazon-esta-chegando-ao-brasil-anatel-autoriza-venda-de-equipamento/",
+    "https://tecnoblog.net/noticias/amazon-renomeia-projeto-de-internet-via-satelite/"
+   ],
+   "angulo": "Resultado primeiro: quem pode contratar hoje, quanto custa e se vale trocar. Comparar Starlink (operando) com o Amazon Leo (anunciado: 400 Mbps no terminal, valor anunciado, não medido) em barras, regra da Anatel com data, e fechar com opinião baseada em fontes. Sem termo medido no vidIQ: nota menor.",
+   "fontes": [
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/telecom/starlink-x-amazon-leo-qual-internet-via-satelite-e-melhor/"
+    },
+    {
+     "nome": "Tecnoblog",
+     "url": "https://tecnoblog.net/noticias/amazon-renomeia-projeto-de-internet-via-satelite/"
+    },
+    {
+     "nome": "Anatel (a conferir)",
+     "url": "https://www.gov.br/anatel/pt-br"
+    }
+   ],
+   "verificar_antes": "Só resumo de busca. Confirmar na Anatel/Amazon se o serviço ao consumidor já começou, preços e número de satélites (140 a 240, divergente). Sem preço confirmado não gravar. | 03/12 Tendências: o Canaltech comparativo (Starlink R$ 236/mês, equipamento R$ 2.400, Leo com ~100 satélites) é de 03/12/2025, números de 1 ano atrás: não usar sem checar de novo. Início comercial do Leo ao consumidor continua sem confirmação.",
+   "criterios_gringo": "1 parcial; 2 sim; 3 parcial; 4 não. 2 a 3 de 4: reserva."
+  },
+  {
+   "data": "2026-12-01",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "origem": "brasil",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "tipo": "longo",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "nota": 3.5,
+   "assunto": "Como desbloquear o celular quando esquece a senha (sem perder tudo): Android e iPhone, pelas páginas oficiais",
+   "por_que_em_alta": "vidIQ (08/11): 'como desbloquear o celular quando esquece a senha', 15.548 buscas/mês, concorrência 26, nota 67 (crescimento -35%). Atende ao critério (nota >= 60, concorrência <= 50). Perene, não depende de notícia do dia.",
+   "evidencias": [
+    "data/vidiq.json (termo 'como desbloquear o celular quando esquece a senha')"
+   ],
+   "angulo": "Resultado primeiro: em 5 minutos você sabe qual caminho oficial seu aparelho aceita e o que se perde em cada um. Passos com gravação de tela das páginas oficiais (Google Encontre Meu Dispositivo, Apple 'esqueci o código', Samsung Find). Erros comuns e o aviso: sem 'app milagroso', nada de pagar por desbloqueio. Não ensinar contornar bloqueio de aparelho que não é seu.",
+   "fontes": [
+    {
+     "nome": "Google Ajuda (a conferir)",
+     "url": "https://support.google.com/android/"
+    },
+    {
+     "nome": "Apple Suporte (a conferir)",
+     "url": "https://support.apple.com/pt-br"
+    },
+    {
+     "nome": "Samsung Brasil (a conferir)",
+     "url": "https://www.samsung.com/br/support/"
+    }
+   ],
+   "verificar_antes": "Conferir cada passo nas páginas oficiais; checar se já foi feito (concorre com a pauta do site de compras em 02/12). Palavra-chave exata: 'como desbloquear o celular quando esquece a senha'. Não mostrar dados de ninguém.",
+   "palavra_chave": "como desbloquear o celular quando esquece a senha"
+  },
+  {
+   "data": "2026-11-29",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "brasil",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "tipo": "short",
+   "quadro": "historias",
+   "formato": "curiosidade",
+   "nota": 3.5,
+   "assunto": "Histórias Tech: PlayStation, 32 anos (3/12/1994): o console que nasceu de um contrato desfeito com a Nintendo",
+   "por_que_em_alta": "Forbes Brasil data o lançamento em 3/12/1994 no Japão (matéria dos 30 anos). Data quase redonda; ligação com Nintendo 64 (30 anos) e PS5 100 milhões já cobertos no canal. Ainda sem vídeo PlayStation nas Histórias.",
+   "evidencias": [
+    "https://forbes.com.br/forbes-tech/2024/12/30-anos-de-playstation-relembre-a-trajetoria-de-um-icone-dos-games/"
+   ],
+   "angulo": "Gancho: 'A Sony só fez o PlayStation porque a Nintendo a deixou na mão'. Auge: 1994 no Japão, venda no Ocidente 1995. Virada: CD vs cartucho. Lição: parceiro rejeitado pode virar concorrente. Verificar a versão da Nintendo/SNES CD em 2 fontes.",
+   "fontes": [
+    {
+     "nome": "Forbes Brasil",
+     "url": "https://forbes.com.br/forbes-tech/2024/12/30-anos-de-playstation-relembre-a-trajetoria-de-um-icone-dos-games/"
+    },
+    {
+     "nome": "Sony (a conferir)",
+     "url": "https://www.sony.com/"
+    }
+   ],
+   "verificar_antes": "Fonte única lida em resumo; a história do contrato com a Nintendo precisa de 2 fontes. Data do Brasil não verificada. Publicar perto de 03/12."
+  },
+  {
+   "data": "2026-11-29",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "brasil",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "tipo": "short",
+   "quadro": "60s",
+   "formato": "alerta",
+   "nota": 3,
+   "assunto": "60s: Cyber Monday (30/11): como conferir se a promoção é real em 1 minuto",
+   "por_que_em_alta": "Cyber Monday amanhã; busca de hoje só achou guias de anos anteriores (Olhar Digital, Canaltech, Tecnoblog), nenhum de 2026 confirmado. Reserva se não houver notícia melhor.",
+   "evidencias": [
+    "https://olhardigital.com.br/2025/12/01/reviews/chegou-a-cyber-monday-tem-smartphone-ar-condicionado-e-notebook-em-oferta/"
+   ],
+   "angulo": "Gancho com número do Procon (17 dicas) já usado em 24/11: mudar para o ângulo 'como conferir histórico de preço'. Sem citar loja.",
+   "fontes": [
+    {
+     "nome": "Procon-MPMG (a conferir)",
+     "url": "https://www.mpmg.mp.br/"
+    }
+   ],
+   "verificar_antes": "Evidência fraca e do ano passado; só se houver dado novo de 2026. Evitar repetir o vídeo de 24/11."
+  },
+  {
+   "data": "2026-11-28",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "origem": "brasil",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "tipo": "short",
+   "quadro": "historias",
+   "formato": "curiosidade",
+   "nota": 5,
+   "assunto": "Histórias Tech: ChatGPT, 4 anos (30/11/2022): o 'projeto de pesquisa grátis' que chegou a 1 milhão de usuários em 5 dias e virou a virada da IA",
+   "por_que_em_alta": "Aniversário na segunda (30/11, 4 anos). Canaltech (curiosidades do aniversário), History.com, Hardware.com.br (1 milhão em 5 dias, comparativo com outros serviços), TecMundo (3 anos) e Olhar Digital cobrem. IA é o assunto de tecnologia mais amplo do canal; ainda nenhuma Histórias Tech sobre IA. Candidato ao domingo 29/11 (ou 'Nexus em 60s' de 30/11). [29/11] Aniversário amanhã (30/11); busca de hoje não achou cobertura dos 4 anos ainda (só dos 3 anos: Olhar Digital, TecMundo, Hardware.com.br, Semafor), então há espaço. Escolha do dia para Histórias Tech nº 5 (Dreamcast foi o nº 4, ontem).",
+   "evidencias": [
+    "https://www.history.com/this-day-in-history/november-30/chatgpt-released-openai",
+    "https://canaltech.com.br/inteligencia-artificial/aniversario-chatgpt-curiosidades-sobre-o-chatbot-da-openai/",
+    "https://www.hardware.com.br/noticias/chatgpt-apenas-5-dias-1-milhao-de-usuarios-veja-comparativo-outros-servicos-internet/amp/"
+   ],
+   "angulo": "Gancho: 'Em 5 dias, um site de teste da OpenAI chegou a 1 milhão de usuários'. Auge: 30/11/2022, versão de pesquisa grátis baseada no GPT-3.5; 100 milhões de usuários mensais em ~2 meses (estimativa UBS, jan/2023). Virada: Google e Microsoft correm atrás, nascem Gemini, Copilot, Claude. Lição: um produto simples (uma caixa de texto) pode mudar a indústria inteira. Fecha com pergunta: qual foi a primeira coisa que você perguntou? Gráfico: barras de tempo até 1 milhão/100 milhões.",
+   "fontes": [
+    {
+     "nome": "History.com",
+     "url": "https://www.history.com/this-day-in-history/november-30/chatgpt-released-openai"
+    },
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/inteligencia-artificial/aniversario-chatgpt-curiosidades-sobre-o-chatbot-da-openai/"
+    },
+    {
+     "nome": "Hardware.com.br",
+     "url": "https://www.hardware.com.br/noticias/chatgpt-apenas-5-dias-1-milhao-de-usuarios-veja-comparativo-outros-servicos-internet/amp/"
+    }
+   ],
+   "verificar_antes": "Só o History.com foi lido por inteiro (data 30/11/2022, 1 milhão em 5 dias segundo Altman, ~100 mi mensais pelo UBS em jan/2023). Confirmar em 2ª fonte lida (Hardware.com.br/Canaltech). A frase 'mais de 1 bilhão de usuários mensais em jun/2026' veio só do History.com: não usar sem 2ª fonte. Dizer 'estimativa do UBS'. Sem logo como enfeite; usar gráfico nosso e imprensa oficial da OpenAI com crédito."
+  },
+  {
+   "data": "2026-11-28",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "brasil",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "tipo": "short",
+   "quadro": "historias",
+   "formato": "curiosidade",
+   "nota": 3.5,
+   "assunto": "Histórias Tech: Pong, o jogo feito como exercício de treino que lotou um bar em Sunnyvale e quebrou porque a caixa de moedas encheu (1972)",
+   "por_que_em_alta": "Data redonda adjacente: 29/11/1972 (54 anos) aparece em Game Developer e sites de história como a noite da instalação no Andy Capp's Tavern; a Wikipedia diz agosto de 1972. Computer History Museum conta a máquina quebrada por excesso de moedas. Evergreen: origem da indústria de games, boa contrapartida a Dreamcast/Xbox (fim vs começo).",
+   "evidencias": [
+    "https://www.computerhistory.org/revolution/story/183",
+    "https://www.gamedeveloper.com/business/the-history-of-i-pong-i-avoid-missing-game-to-start-industry",
+    "https://www.theregister.com/Print/2012/03/05/pong_anniversary_al_alcorn/"
+   ],
+   "angulo": "Gancho: 'A máquina quebrou porque tinha moeda demais'. Auge: Al Alcorn faz o Pong como exercício, protótipo num bar. Virada: o bar liga dizendo que está estragada (caixa de leite de moedas entupida) e a Atari percebe o que tem. Lição: a demanda aparece antes do plano de negócio. Fecha com pergunta. Fotos: Wikimedia (licença livre) ou gráfico nosso.",
+   "fontes": [
+    {
+     "nome": "Computer History Museum",
+     "url": "https://www.computerhistory.org/revolution/story/183"
+    },
+    {
+     "nome": "Game Developer",
+     "url": "https://www.gamedeveloper.com/business/the-history-of-i-pong-i-avoid-missing-game-to-start-industry"
+    },
+    {
+     "nome": "The Register",
+     "url": "https://www.theregister.com/Print/2012/03/05/pong_anniversary_al_alcorn/"
+    }
+   ],
+   "verificar_antes": "Data diverge entre fontes (agosto x 29/11/1972): não cravar dia; dizer 'em 1972'. Abrir as 3 fontes por inteiro (só vimos resumo da busca). Valor da TV (US$ 75) e detalhe da caixa de leite: só com 2 fontes."
+  },
+  {
+   "data": "2026-11-28",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "brasil",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "tipo": "short",
+   "quadro": "historias",
+   "formato": "curiosidade",
+   "nota": 3.5,
+   "assunto": "Histórias Tech: o primeiro SMS da história, 'Merry Christmas', enviado em 3/12/1992 por um engenheiro de 22 anos (e que ninguém achou que daria em nada)",
+   "por_que_em_alta": "Aniversário de 34 anos na quinta 03/12. Vodafone (25 anos), History.com, NPR, CBC e IET contam. Ressalva: Vodafone mantém a versão oficial 'Merry Christmas', mas um gerente da época lembra de um 'test' anterior. Boa história para a semana de Natal; evergreen.",
+   "evidencias": [
+    "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent",
+    "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message",
+    "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
+   ],
+   "angulo": "Gancho: 'A primeira mensagem de texto do mundo foi digitada num computador, porque o celular não tinha teclado'. Auge: SMS nasce como recurso de teste de rede. Virada: operadoras não acreditam; os jovens adotam e o SMS vira bilhões por dia. Lição: o uso que ninguém planejou vira o produto. Fecha: quando foi seu último SMS? Publicar 03 a 06/12.",
+   "fontes": [
+    {
+     "nome": "History.com",
+     "url": "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
+    },
+    {
+     "nome": "Vodafone",
+     "url": "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message"
+    },
+    {
+     "nome": "NPR",
+     "url": "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
+    }
+   ],
+   "verificar_antes": "Abrir as 3 fontes inteiras; dizer 'segundo a Vodafone' e citar a divergência do 'test'. Números de SMS por dia só com 2 fontes e ano. Fotos: imprensa Vodafone com crédito ou Wikimedia."
+  },
+  {
+   "data": "2026-11-28",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "brasil",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "tipo": "short",
+   "quadro": "60s",
+   "formato": "explicador",
+   "nota": 3,
+   "assunto": "Depois da Black Friday: PS5 teve menor preço de 2026 entre R$ 2.881 (Digital) e R$ 3.267 (com disco), segundo o Canaltech; vale esperar a Cyber Monday?",
+   "por_que_em_alta": "Black Friday foi ontem (27/11), Cyber Monday segunda (30/11). Canaltech (guia 'PS5 ou PS5 Pro') cita o menor preço de 2026 e o PS5 Pro a R$ 4.806 na BF 2025; Tecnoblog (achados) mostra PS5 Slim com cupom. Dado visto só em resumo de busca.",
+   "evidencias": [
+    "https://canaltech.com.br/games/playstation-5-ou-playstation-5-pro-qual-comprar-black-friday-2026/",
+    "https://tecnoblog.net/achados/aproveite-playstation-5-slim-cai-de-preco-em-ate-12x-antes-da-black-friday/"
+   ],
+   "angulo": "Gancho com número: 'O PS5 já custou R$ 2.881 neste ano'. Barras do menor preço x preço de hoje, como conferir histórico de preço (sem citar loja como recomendação), e se vale esperar. Preço sempre com data, nunca promessa.",
+   "fontes": [
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/games/playstation-5-ou-playstation-5-pro-qual-comprar-black-friday-2026/"
+    },
+    {
+     "nome": "Tecnoblog",
+     "url": "https://tecnoblog.net/achados/aproveite-playstation-5-slim-cai-de-preco-em-ate-12x-antes-da-black-friday/"
+    }
+   ],
+   "verificar_antes": "Abrir o Canaltech por inteiro e conferir os valores e a data de cada preço; preço muda por hora: só gravar se for publicar na segunda. Sem link de loja."
+  },
+  {
+   "data": "2026-11-27",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "origem": "gringo",
+   "quadro": "60s",
+   "formato": "explicador",
+   "tipo": "short",
+   "nota": 3.5,
+   "assunto": "Vendas de PCs caem mais de 20% no 3º trimestre por causa da memória cara (IDC): o que isso faz com o preço do seu notebook",
+   "por_que_em_alta": "The Register, Guru3D (dados IDC), TechRadar ('RAMpocalypse', 20% em 12 meses) e Engadget (primeira queda em dois anos) cobrem a queda; IDC prevê -11,3% em 2026 e -20% no 4º tri. Black Friday: quem compra notebook hoje pergunta se vale esperar. Busca de hoje não achou matéria em português com os números do 3º tri (a verificar no YouTube BR). Continua a série RAMageddon: usar ângulo PC, não celular (já feito em 25/11).",
+   "evidencias": [
+    "https://www.techradar.com/pro/the-rampocalypse-has-led-global-pc-shipments-to-drop-20-percent-in-just-12-months",
+    "https://engadget.com/2210856/pc-shipments-just-fell-for-the-first-time-in-two-years-thanks-to-the-memory-shortage",
+    "https://www.guru3d.com/story/pc-shipments-fall-sharply-as-dram-and-ssd-costs-pressure-vendors/"
+   ],
+   "angulo": "Gancho com número: 'As vendas de PC caíram mais de 20% em um ano, e a culpa é da memória'. Barras 2025 x 2026, por que (servidores de IA consomem a memória de ponta), as fabricantes repassam o custo, e o que fazer na Black Friday: preço de lançamento não cai tanto. Dizer 'segundo a IDC'.",
+   "fontes": [
+    {
+     "nome": "TechRadar",
+     "url": "https://www.techradar.com/pro/the-rampocalypse-has-led-global-pc-shipments-to-drop-20-percent-in-just-12-months"
+    },
+    {
+     "nome": "Engadget",
+     "url": "https://engadget.com/2210856/pc-shipments-just-fell-for-the-first-time-in-two-years-thanks-to-the-memory-shortage"
+    },
+    {
+     "nome": "IDC (a conferir)",
+     "url": "https://www.idc.com/"
+    }
+   ],
+   "criterios_gringo": "1 sim (4 fontes); 2 sim (preço de notebook no BR); 3 a verificar; 4 parcial (guia de notebooks). 3 de 4.",
+   "verificar_antes": "O 20% do 3º tri vem de cobertura secundária (The Register, Guru3D); o texto do Engadget não foi lido por inteiro. Abrir o comunicado da IDC e confirmar trimestre, número e previsão (-11,3% no ano) antes de gravar. Dados globais, não do Brasil."
+  },
+  {
+   "data": "2026-11-27",
+   "imagens_oficiais": [],
+   "post_relacionado": "black-friday-2026-eletronicos-como-nao-cair-em-preco-falso",
+   "status": "nova",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "origem": "brasil",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "nota": 3.5,
+   "assunto": "Como saber se um site de compras é golpe antes de pagar (passo a passo, sem pagar nada)",
+   "por_que_em_alta": "Black Friday hoje (27/11) e Cyber Monday dia 30. Serasa (out/2026, via Forbes Brasil): sites falsos são a modalidade mais citada (53%), depois Pix (42%). Olhar Digital: endereço com letra trocada e pagamento só por Pix são os sinais mais comuns. Termo sem medição no vidIQ: nota menor; checar autocompletar do YouTube.",
+   "evidencias": [
+    "https://forbes.com.br/forbes-tech/2026/10/black-friday-como-se-proteger-de-golpes-digitais-e-evitar-prejuizos/",
+    "https://olhardigital.com.br/curiosidades/?p=34108"
+   ],
+   "angulo": "Resultado primeiro: em 5 minutos você testa uma loja desconhecida. Passos com gravação de tela: conferir o endereço, CNPJ na Receita, idade do domínio (Registro.br/WHOIS), reputação no Reclame Aqui, Pix e MED. Erros comuns e o que fazer se já pagou (banco e MED). Serve para o 'depois da Black Friday' e Cyber Monday.",
+   "fontes": [
+    {
+     "nome": "Forbes Brasil (Serasa)",
+     "url": "https://forbes.com.br/forbes-tech/2026/10/black-friday-como-se-proteger-de-golpes-digitais-e-evitar-prejuizos/"
+    },
+    {
+     "nome": "Olhar Digital",
+     "url": "https://olhardigital.com.br/curiosidades/?p=34108"
+    },
+    {
+     "nome": "Registro.br (a conferir)",
+     "url": "https://registro.br/"
+    }
+   ],
+   "palavra_chave": "como saber se um site é confiável",
+   "verificar_antes": "Conferir cada passo nas páginas oficiais (Receita Federal, Registro.br, Procon/Reclame Aqui) e buscar o termo no autocompletar. Não mostrar site golpista real com link. Candidato à terça 02/12 (concorre com 'esqueci a senha')."
+  },
+  {
+   "data": "2026-11-26",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "origem": "gringo",
+   "quadro": "60s",
+   "formato": "noticia",
+   "tipo": "short",
+   "nota": 4.5,
+   "assunto": "WhatsApp finalmente deixa agendar mensagens: de 10 minutos até 14 dias, com criptografia (chega 'nas próximas semanas')",
+   "por_que_em_alta": "Engadget (25/11, Kris Holt): WhatsApp anuncia agendamento de texto, foto e vídeo, em conversas e grupos, segurando o botão de enviar; global 'nas próximas semanas'. Já havia teste em beta (9to5Mac 22/10, WABetaInfo, MacRumors fev/2026). WhatsApp é o app mais usado no Brasil: público máximo. Brasil não citado na matéria.",
+   "evidencias": [
+    "https://www.engadget.com/2328242/whatsapp-is-finally-offering-scheduled-messages/",
+    "https://9to5mac.com/2026/10/22/whatsapp-starts-testing-long-awaited-scheduled-messages-on-iphone/"
+   ],
+   "angulo": "Gancho com número: 'O WhatsApp vai deixar você agendar mensagem de 10 minutos até 14 dias'. Como funciona (segurar o botão de enviar, escolher data e hora, ver e cancelar), o que o destinatário vê (mensagem normal), cifrada de ponta a ponta. Comentário seco: o parabéns de madrugada sem acordar. Dizer 'nas próximas semanas, sem data para o Brasil'.",
+   "fontes": [
+    {
+     "nome": "Engadget",
+     "url": "https://www.engadget.com/2328242/whatsapp-is-finally-offering-scheduled-messages/"
+    },
+    {
+     "nome": "9to5Mac",
+     "url": "https://9to5mac.com/2026/10/22/whatsapp-starts-testing-long-awaited-scheduled-messages-on-iphone/"
+    },
+    {
+     "nome": "Blog oficial do WhatsApp (a conferir)",
+     "url": "https://blog.whatsapp.com/"
+    }
+   ],
+   "criterios_gringo": "1 sim (Engadget + 9to5Mac, MacRumors, WABetaInfo); 2 sim; 3 a verificar no YouTube BR; 4 parcial (tutorial futuro). 3 de 4.",
+   "verificar_antes": "Abrir o anúncio no blog oficial do WhatsApp (só o Engadget foi lido) e confirmar 14 dias e a chegada ao Brasil. Matéria cita 'global'; não afirmar data. Pode virar tutorial quando liberar. Melhor pauta do dia. [27/11] Busca de hoje: Canaltech diz que o WhatsApp já liberou agendamento nativo no Android e o Boca cita usuários brasileiros desde 'início de novembro' (ano não confirmado). Conferir se é a mesma função antes de dizer 'sem data para o Brasil'; se já chegou, virar tutorial 'como agendar mensagens'."
+  },
+  {
+   "data": "2026-11-26",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "origem": "brasil",
+   "quadro": "60s",
+   "formato": "explicador",
+   "tipo": "short",
+   "nota": 4,
+   "assunto": "Fabricantes cortam metas de celulares para 2027: Xiaomi -25%, Vivo -29%, Samsung -9,5% (memória cara); Counterpoint vê queda de 14% em 2026",
+   "por_que_em_alta": "Canaltech (25/11, 14h05, Renato Moura Jr.): metas internas citadas pelo portal chinês Jiemian News (Apple 233 para 220 milhões, Samsung 232 para 210, Xiaomi 120 para 90, Oppo 105 para 90, Vivo 85 para 60, Motorola 50 para 40); Counterpoint: -14% em 2026 e -6% em 2027, recuperação em 2028. Segue a série RAMageddon e a pauta de alta de preço dos Galaxy A, que deram vídeo.",
+   "evidencias": [
+    "https://canaltech.com.br/smartphone/apple-samsung-e-xiaomi-se-preparam-para-vender-menos-celulares-em-2027/",
+    "https://counterpointresearch.com/en/insights/Smartphone-Shipments-in-2026-to-See-Sharpest-Decline-on-Record-as-Memory-Crisis-deepens"
+   ],
+   "angulo": "Gancho com número: 'A Xiaomi quer vender 30 milhões de celulares a menos em 2027'. As metas em barras, por que (memória e armazenamento disputados por servidores de IA) e o que muda para quem compra no Brasil: celular mais caro e com menos memória; vale comprar agora? Dizer 'metas internas, não confirmadas pelas empresas'.",
+   "fontes": [
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/smartphone/apple-samsung-e-xiaomi-se-preparam-para-vender-menos-celulares-em-2027/"
+    },
+    {
+     "nome": "Counterpoint Research",
+     "url": "https://counterpointresearch.com/en/insights/Smartphone-Shipments-in-2026-to-See-Sharpest-Decline-on-Record-as-Memory-Crisis-deepens"
+    }
+   ],
+   "verificar_antes": "Números das fabricantes são de um portal chinês (Jiemian) via Canaltech: dizer 'segundo'. Abrir a página da Counterpoint para o -14% (2026) e o -6% (2027); a busca só confirmou 2027 como queda, sem número. Não repetir o ângulo do vídeo de 18 e 23/11 (Galaxy A). | 27/11 Produtor: tabela das metas conferida no Canaltech (25/11). Counterpoint: página abre com -12,4% em 2026 (publicada 27/02) e sem % de 2027; o -14%/-6% só consta no Canaltech. Usar só as metas das fabricantes e atribuir ao Canaltech/Jiemian, sem citar Counterpoint com número."
+  },
+  {
+   "data": "2026-11-26",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "origem": "brasil",
+   "quadro": "60s",
+   "formato": "noticia",
+   "tipo": "short",
+   "nota": 3.5,
+   "assunto": "Motorola Signature 27 esgota: entrega no Brasil em até 24 dias úteis e nos EUA só em 8 a 11/12 (era 19/11)",
+   "por_que_em_alta": "Canaltech (25/11, 12h53, João Melo): a Motorola diz que a procura superou o esperado. Continua a pauta do Signature 27 e do GrapheneOS (16 e 24/11). Gancho de escassez em semana de Black Friday.",
+   "evidencias": [
+    "https://canaltech.com.br/smartphone/motorola-adia-entregas-de-novo-celular-top-de-linha-apos-alta-procura/"
+   ],
+   "angulo": "Gancho: 'O celular top da Motorola esgotou antes de chegar'. O que a empresa disse, os prazos (BR até 24 dias úteis, EUA 8 a 11/12), e a pergunta: demanda real ou escassez de componentes (memória)? Sem opinião de fato, só dados.",
+   "fontes": [
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/smartphone/motorola-adia-entregas-de-novo-celular-top-de-linha-apos-alta-procura/"
+    },
+    {
+     "nome": "Motorola Brasil (a conferir)",
+     "url": "https://www.motorola.com.br/"
+    }
+   ],
+   "verificar_antes": "Fonte única; abrir o comunicado da Motorola. Preço não informado na matéria: não inventar. Pode ser fundido com o Lá Fora do GrapheneOS."
+  },
+  {
+   "data": "2026-11-26",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "origem": "brasil",
+   "quadro": "historias",
+   "formato": "curiosidade",
+   "tipo": "short",
+   "nota": 4,
+   "assunto": "Histórias Tech: Theranos, a startup das 'poucas gotas de sangue' que valeu US$ 9 bilhões e era fraude (documentário estreia hoje nos cinemas do Brasil)",
+   "por_que_em_alta": "Google Trends BR hoje: 'elizabeth holmes' (200+ buscas), com Estadão contando a fraude. O documentário 'Tudo Pode Ser Visto' (A24, Nathan Fielder e Lance Oppenheim) chega aos cinemas brasileiros em 26/11, segundo busca de hoje (conferir). Evergreen de tecnologia/ética e candidato ao fim de semana.",
+   "evidencias": [
+    "https://trends.google.com/trending/rss?geo=BR",
+    "https://www.history.com/this-day-in-history/november-18/elizabeth-holmes-sentence"
+   ],
+   "angulo": "Gancho: um teste de sangue de poucas gotas que nunca funcionou como prometido. Auge: capital bilionário e conselho de nomes famosos. Virada: reportagem do Wall Street Journal em 2015 e a condenação (nov/2022). Lição: demo sem prova não é produto. Fecha com pergunta. Sem foto de rosto sem licença: usar gráficos e Wikimedia CC.",
+   "fontes": [
+    {
+     "nome": "Estadão (a localizar)",
+     "url": "https://www.estadao.com.br/"
+    },
+    {
+     "nome": "History.com",
+     "url": "https://www.history.com/this-day-in-history/november-18/elizabeth-holmes-sentence"
+    }
+   ],
+   "verificar_antes": "Nenhum número lido por inteiro ainda. Conferir em 2 fontes: avaliação (US$ 9 bi), data da condenação (18/11/2022) e pena (11 anos e 3 meses), reportagem do WSJ (2015). Conferir a estreia do filme no Brasil. Falar da empresa e dos atos judicializados; nada além do que consta na sentença."
+  },
+  {
+   "data": "2026-11-26",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "origem": "brasil",
+   "quadro": "60s",
+   "formato": "noticia",
+   "tipo": "short",
+   "nota": 3.5,
+   "assunto": "Take-Two derruba o 'Project Leonida', porte de GTA 6 para PC feito por jovem de 15 anos: DMCA em 3 mil cópias e Discord de 180 mil membros fechado",
+   "por_que_em_alta": "Canaltech (25/11, 09h37, Raphael Giannotti): conta banida por 2 anos, servidor do Discord com quase 180 mil membros encerrado, DMCA derrubou o repositório e mais de 3.000 derivados; PortWatchVI ainda rastreia 35 projetos (1 a 5 fps). Atualiza a pauta de 25/11 (PortWatchVI), que listava 30 projetos: números mudaram.",
+   "evidencias": [
+    "https://canaltech.com.br/games/rockstar-derruba-port-nao-oficial-de-gta-6-para-pc-criado-por-jovem-de-15-anos/"
+   ],
+   "angulo": "Só vale se o vídeo de 25/11 não tiver ido ao ar ou como atualização dele: 'A Take-Two apagou 3 mil cópias do GTA 6 de PC em um dia'. Sem link e sem ensinar a baixar nada; defesa: arquivo 'GTA 6 PC' é golpe.",
+   "fontes": [
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/games/rockstar-derruba-port-nao-oficial-de-gta-6-para-pc-criado-por-jovem-de-15-anos/"
+    }
+   ],
+   "verificar_antes": "Fonte única; não há declaração pública da Rockstar na matéria. Não citar nem nomear o criador (menor de idade): dizer 'um adolescente'. ATENÇÃO: se o roteiro de 25/11 já está pronto, ajustar 30 para 35 projetos e incluir a derrubada."
+  },
+  {
+   "data": "2026-11-26",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "origem": "gringo",
+   "quadro": "lafora",
+   "formato": "explicador",
+   "tipo": "longo",
+   "nota": 2.5,
+   "assunto": "Nothing Ear (note): fone que transcreve e resume conversas e reuniões com IA (8/12): chega aqui? por quanto?",
+   "por_que_em_alta": "Engadget (25/11): lançamento em 8/12, botões Record e Talk, transcrição de conversas, chamadas e reuniões; preço e regiões não informados. O Ear (3a) já tem transcrição com 3 meses de versão Pro grátis (120 min/mês). Sem preço nem Brasil: ainda fraca para um longo.",
+   "evidencias": [
+    "https://www.engadget.com/2328122/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking/"
+   ],
+   "angulo": "Lá Fora, Aqui: fone com IA de anotações. Só gravar depois do preço e do Brasil serem divulgados (8/12). Mostrar o que a transcrição exige (assinatura Pro depois de 3 meses no 3a) e alternativas do catálogo.",
+   "fontes": [
+    {
+     "nome": "Engadget",
+     "url": "https://www.engadget.com/2328122/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking/"
+    },
+    {
+     "nome": "Nothing (a conferir)",
+     "url": "https://nothing.tech/"
+    }
+   ],
+   "criterios_gringo": "1 parcial (Engadget); 2 parcial (Nothing vende no Brasil? a verificar); 3 sim; 4 sim (guia de fones). 2 de 4: reserva.",
+   "verificar_antes": "Sem preço, sem Brasil, sem termo vidIQ. Reserva até 8/12."
+  },
+  {
+   "data": "2026-11-25",
+   "imagens_oficiais": [],
+   "post_relacionado": "take-two-ceo-pirataria-gta-6-medidas-legais-tecnicas",
+   "status": "em_video",
+   "origem": "brasil",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "assunto": "GTA 6 no PC: site rastreia 30 portes não oficiais e o mais avançado roda a 4 fps, sem texturas (72%)",
+   "quadro": "60s",
+   "formato": "noticia",
+   "tipo": "short",
+   "nota": 4,
+   "por_que_em_alta": "Canaltech (24/11, 20h20, Gabriel Cavalheiro): PortWatchVI varre 30 projetos a cada 3 h; recompilação em 72%, jogável a cerca de 4 fps. Rockstar não confirmou PC. Pergunta recorrente do público desde o lançamento de 19/11 (nossas pautas de GTA 6 deram vídeo). Fonte única lida.",
+   "evidencias": [
+    "https://canaltech.com.br/games/site-mostra-ao-vivo-progresso-dos-ports-de-gta-6-para-o-pc-acompanhe/"
+   ],
+   "angulo": "Gancho com número na 1ª frase: 'Um site diz que o GTA 6 já está 72% portado para PC, e roda a 4 fps'. Explicar o que é porte não oficial, o que a Rockstar disse (nada de PC), e o risco: arquivo 'GTA 6 PC' fora da loja é golpe/vírus (liga com o vídeo de golpes). Sem link, sem ensinar a baixar nada.",
+   "fontes": [
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/games/site-mostra-ao-vivo-progresso-dos-ports-de-gta-6-para-o-pc-acompanhe/"
+    },
+    {
+     "nome": "Rockstar Games (a conferir)",
+     "url": "https://www.rockstargames.com/newswire"
+    }
+   ],
+   "verificar_antes": "Só o Canaltech lido; abrir o PortWatchVI e o newswire da Rockstar. Não citar nem linkar projeto de pirataria, não incentivar. Dizer 'segundo o site' e que o método (72%) é do próprio site. Não repetir ângulo dos vídeos de 19 e 20/11."
+  },
+  {
+   "data": "2026-11-25",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "gringo",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "assunto": "Netflix e IA: 'As Novas Desventuras de Cliff Booth' (Fincher, Brad Pitt) é criticado por cenas que lembram IA generativa",
+   "quadro": "60s",
+   "formato": "explicador",
+   "tipo": "short",
+   "nota": 3.5,
+   "por_que_em_alta": "Tecnoblog (24/11, 20h55): estreia em IMAX hoje (25/11), streaming em 23/12; críticos de sessões antecipadas apontam cenas com cara de IA; Fincher respondeu à Dazed; a Netflix comprou a InterPositive (Ben Affleck) em março de 2026. Matéria não confirma qual ferramenta foi usada. Cruza IA, streaming e cinema: público amplo.",
+   "evidencias": [
+    "https://tecnoblog.net/noticias/filme-da-netflix-com-brad-pitt-e-alvo-de-criticas-por-uso-de-ia/"
+   ],
+   "angulo": "Gancho: 'A Netflix comprou uma empresa de IA em março e agora o filme dela é acusado de usar IA'. O que as ferramentas fazem (trocar fundo e luz de cena filmada, segundo a Netflix), o que ninguém provou, a frase de Fincher ('as intenções, não a tecnologia'). Fechar com pergunta. Sem ataque a pessoas.",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "url": "https://tecnoblog.net/noticias/filme-da-netflix-com-brad-pitt-e-alvo-de-criticas-por-uso-de-ia/"
+    },
+    {
+     "nome": "The Playlist (a localizar)",
+     "url": "https://theplaylist.net/"
+    },
+    {
+     "nome": "Dazed (a localizar)",
+     "url": "https://www.dazeddigital.com/"
+    }
+   ],
+   "verificar_antes": "Fonte única lida; abrir The Playlist e a entrevista da Dazed antes de gravar. Tudo é crítica de espectadores, não fato: dizer 'segundo críticos'. Confirmar a compra da InterPositive em fonte da Netflix. Sem fotos do filme sem crédito oficial (usar página de imprensa da Netflix).",
+   "criterios_gringo": "1 parcial (Tecnoblog, Playlist, Dazed); 2 parcial; 3 sim (pouca cobertura em vídeo BR a verificar); 4 não. 2 a 3 de 4: reserva."
+  },
+  {
+   "data": "2026-11-25",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "brasil",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "assunto": "Instagram não escuta o seu microfone, repete o chefe da rede: as 3 explicações para o anúncio 'que você falou'",
+   "quadro": "60s",
+   "formato": "curiosidade",
+   "tipo": "short",
+   "nota": 3.5,
+   "por_que_em_alta": "Tecnoblog (25/11, 03h40): Adam Mosseri repetiu em vídeo (24/11) que o app não usa o microfone para anúncios; dá 3 explicações (já tinha visto o anúncio, assunto na cabeça, amigo próximo com dados analisados). Mesmo argumento de out/2025 (TechCrunch e outros). Tema que dá comentário e compartilhamento.",
+   "evidencias": [
+    "https://tecnoblog.net/noticias/chefe-do-instagram-reafirma-que-app-nao-escuta-o-que-voce-diz/"
+   ],
+   "angulo": "Gancho com número: 'O chefe do Instagram deu 3 explicações para o anúncio que aparece depois que você fala'. As 3 em 3 cenas, o que a Meta diz (sem microfone fora de recursos com permissão) e a defesa prática: revisar permissão de microfone nas configurações do celular. Comentário seco no fim.",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "url": "https://tecnoblog.net/noticias/chefe-do-instagram-reafirma-que-app-nao-escuta-o-que-voce-diz/"
+    },
+    {
+     "nome": "TechCrunch (2025, a conferir)",
+     "url": "https://techcrunch.com/"
+    }
+   ],
+   "verificar_antes": "Dizer 'segundo a Meta', não 'é verdade'. Abrir o vídeo/post original do Mosseri e uma 2ª fonte de 2026; repetição do que ele disse em out/2025: não vender como novidade absoluta. Conferir o caminho de permissões no Android e iOS nas páginas oficiais."
+  },
+  {
+   "data": "2026-11-25",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "gringo",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "assunto": "Gemini pode ganhar 'Criar uma voz': sotaque, tom e velocidade escolhidos por texto (vazamento)",
+   "quadro": "60s",
+   "formato": "noticia",
+   "tipo": "short",
+   "nota": 2.5,
+   "por_que_em_alta": "Canaltech (24/11, 23h), a partir do Android Authority (código do app Google 17.78.13). Em 16/11 o Google liberou 66 vozes regionais no Gemini, incluindo português do Brasil. Não confirmado, recurso não ativável nos testes. Interessa a quem usa assistente de voz; assunto IA.",
+   "evidencias": [
+    "https://canaltech.com.br/apps/gemini-pode-ganhar-recurso-para-criar-vozes-personalizadas-com-sotaque-tom-e-velocidade/"
+   ],
+   "angulo": "Gancho: 'O Gemini pode deixar você descrever a voz que quer ouvir'. O que apareceu no código, o botão 'Surpreenda-me', o que o Google não disse (preço, data, sotaques). Rumor dito como rumor.",
+   "fontes": [
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/apps/gemini-pode-ganhar-recurso-para-criar-vozes-personalizadas-com-sotaque-tom-e-velocidade/"
+    },
+    {
+     "nome": "Android Authority (a localizar)",
+     "url": "https://www.androidauthority.com/"
+    }
+   ],
+   "verificar_antes": "Vazamento de código, sem anúncio. Abrir o Android Authority antes. Reserva; só vale se virar anúncio oficial.",
+   "criterios_gringo": "1 parcial (Android Authority + Canaltech); 2 parcial; 3 sim; 4 parcial. Fraca: reserva."
+  },
+  {
+   "data": "2026-11-25",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "gringo",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "assunto": "Galaxy Z TriFold 2 em 2027? Samsung prepara o dobrável de três partes mais fino (codinome Q9m, rumor)",
+   "quadro": "60s",
+   "formato": "noticia",
+   "tipo": "short",
+   "nota": 2.5,
+   "por_que_em_alta": "Canaltech (25/11, 7h), com GalaxyClub e Sam Mobile: sucessor com dobradiça nova, previsto para meados de 2027, lançamento possivelmente limitado como o 1º (Coreia, Singapura, Taiwan, Emirados, EUA; Brasil fora). Sem preço. Tudo rumor.",
+   "evidencias": [
+    "https://canaltech.com.br/smartphone/samsung-prepara-o-galaxy-z-trifold-2-para-2027-com-design-mais-fino-e-leve/"
+   ],
+   "angulo": "Reserva ou bloco de 'Lá Fora, Aqui': o 1º TriFold nem chegou ao Brasil; o 2º vai chegar? Dizer rumor, sem preço.",
+   "fontes": [
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/smartphone/samsung-prepara-o-galaxy-z-trifold-2-para-2027-com-design-mais-fino-e-leve/"
+    },
+    {
+     "nome": "Samsung Newsroom Brasil (a conferir)",
+     "url": "https://news.samsung.com/br"
+    }
+   ],
+   "verificar_antes": "Rumor de site de leaks; o gancho do iPhone Duo/dobráveis já foi explorado. Reserva.",
+   "criterios_gringo": "1 parcial; 2 parcial (não chega); 3 sim; 4 não. Fraca: reserva."
+  },
+  {
+   "data": "2026-11-24",
+   "imagens_oficiais": [],
+   "post_relacionado": "black-friday-2026-eletronicos-como-nao-cair-em-preco-falso",
+   "status": "em_video",
+   "origem": "brasil",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "assunto": "Black Friday 27/11: o truque da 'metade do dobro' e os sinais de golpe em eletrônicos (Procon-MPMG, Anatel)",
+   "quadro": "60s",
+   "formato": "alerta",
+   "tipo": "short",
+   "nota": 4.5,
+   "por_que_em_alta": "Black Friday em 3 dias (27/11); Procon-MPMG publicou 17 dicas em 16/11 e Istoé, Band e Procon-PR cobrem golpes e falsas promoções. Gancho de número disponível (17 dicas, MED em até 80 dias).",
+   "evidencias": [
+    "https://clickpetroleoegas.com.br/procon-mpmg-divulga-17-dicas-para-a-black-friday-de-2026-que-cai-em-27-de-novembro-e-alerta-para-desconto-falso-frete-juros-do-parcelamento-e-golpes-com-pix-btl96/",
+    "https://istoe.com.br/black-friday-2026-como-evitar-golpes-falsas-promocoes"
+   ],
+   "angulo": "Gancho com número na 1ª frase: 'O Procon de Minas listou 17 armadilhas da Black Friday e a mais velha ainda funciona'. Mostrar preço inflado antes, frete por fora via Pix, selo Anatel. Comentário seco. Link do guia da BF na descrição.",
+   "fontes": [
+    {
+     "nome": "Procon-MPMG (via Click Petróleo e Gás)",
+     "url": "https://clickpetroleoegas.com.br/procon-mpmg-divulga-17-dicas-para-a-black-friday-de-2026-que-cai-em-27-de-novembro-e-alerta-para-desconto-falso-frete-juros-do-parcelamento-e-golpes-com-pix-btl96/"
+    },
+    {
+     "nome": "Istoé",
+     "url": "https://istoe.com.br/black-friday-2026-como-evitar-golpes-falsas-promocoes"
+    }
+   ],
+   "verificar_antes": "Abrir a nota do Procon-MPMG na fonte primária (site do MPMG) antes de gravar; as fontes acima são secundárias. Publicar até 26/11."
+  },
+  {
+   "data": "2026-11-24",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "brasil",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "assunto": "Como conferir se um celular ou eletrônico é homologado pela Anatel antes de comprar na Black Friday",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "nota": 3.5,
+   "por_que_em_alta": "Black Friday em 3 dias; reportagens de Procon citam o selo/homologação Anatel como proteção contra produto falso. Sem termo medido no vidIQ ainda: nota menor.",
+   "evidencias": [
+    "https://istoe.com.br/black-friday-2026-como-evitar-golpes-falsas-promocoes"
+   ],
+   "angulo": "Resultado primeiro: em 2 minutos você consulta o modelo na base da Anatel. Gravação de tela do site oficial da Anatel; erros comuns (modelo errado, número de homologação).",
+   "fontes": [
+    {
+     "nome": "Anatel",
+     "url": "https://www.gov.br/anatel/pt-br"
+    }
+   ],
+   "verificar_antes": "Conferir os passos na página oficial da Anatel (Mosaico/consulta de homologação) e buscar termo no autocompletar do YouTube/Google antes de gravar."
+  },
+  {
+   "data": "2026-11-24",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "gringo",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "assunto": "Android sem Google (GrapheneOS) no Motorola Signature 27: chega aqui? por quanto?",
+   "quadro": "lafora",
+   "formato": "explicador",
+   "tipo": "longo",
+   "nota": 3,
+   "por_que_em_alta": "Tecnoblog e Canaltech cobrem o Signature 27 (a partir de R$ 10.999 segundo a busca de hoje) com suporte ao GrapheneOS; Notebookcheck cobriu o plano da Motorola. Fontes divergem sobre data (alguns dizem 2027).",
+   "evidencias": [
+    "https://canaltech.com.br/smartphone/motorola-signature-27-ganha-suporte-a-sistema-android-ultrasseguro/",
+    "https://tecnoblog.net/noticias/motorola-tera-suporte-a-android-sem-google-com-foco-em-privacidade/"
+   ],
+   "angulo": "O que é o GrapheneOS, o que se perde sem os serviços do Google, quando e se chega ao Brasil. Tratar data como não confirmada.",
+   "fontes": [
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/smartphone/motorola-signature-27-ganha-suporte-a-sistema-android-ultrasseguro/"
+    },
+    {
+     "nome": "Tecnoblog",
+     "url": "https://tecnoblog.net/noticias/motorola-tera-suporte-a-android-sem-google-com-foco-em-privacidade/"
+    }
+   ],
+   "verificar_antes": "Confirmar preço e data na Motorola Brasil e no projeto GrapheneOS; sem termo vidIQ: pauta com nota menor. Pode ser antecipada como 60s (já há pauta de 16/11)."
+  }
+ ]
 }
