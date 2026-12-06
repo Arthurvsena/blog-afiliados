@@ -1,0 +1,27 @@
+{
+ "slug": "subir-caixa-armario",
+ "titulo": "Você sobe em cadeira ou caixa pra pegar coisa no armário alto? O chão não perdoa",
+ "descricao": "Subir em cadeira ou caixa para alcançar armário alto é queda certa. Veja como organizar a cozinha para não precisar disso.",
+ "placar_nome": "ARMÁRIO",
+ "comenta": "ORGANIZEI",
+ "pergunta": "O que você guarda no armário mais alto da sua cozinha?",
+ "teste": {"gancho": "pergunta", "duracao": "curto"},
+ "hashtags": ["segurancadomestica", "quedas", "dicasdecasa", "organizacao", "animacao3d"],
+ "estilo_voz": "narrador brasileiro jovem, animado e bem-humorado, ritmo rápido de TikTok, como quem conta uma história engraçada para um amigo, sem pausas longas",
+ "fontes": [
+  "Orientações de prevenção de quedas em casa citadas a partir do Ministério da Saúde (reportagens): não subir em cadeiras ou caixas para alcançar armários altos",
+  "Manual de Prevenção de Quedas da Secretaria de Estado da Saúde de SP: manter objetos de uso frequente entre a altura dos ombros e da cintura"
+ ],
+ "cenas": [
+  {"fala": "Você sobe numa cadeira pra pegar coisa no armário alto? Armário um, você zero.", "ambiente": "cozinha", "camera": "personagem", "objetos": [{"id": "cad", "tipo": "cadeira_plastico", "x": 0.3, "z": -1.0}], "personagem": {"em_cima": "cad", "acao": "esticar", "alvo": "cad.topo", "momento": 0.1}, "placar": {"a": 1, "b": 0, "em": "um"}, "rebobinar": true},
+  {"fala": "Tentativa um: cadeira de plástico, que sempre tá ali do lado, só pra pegar a panela grande.", "ambiente": "cozinha", "camera": "geral", "tag": "TENTATIVA 1", "objetos": [{"id": "cad", "tipo": "cadeira_plastico", "x": 0.3, "z": -1.0}], "personagem": {"em_cima": "cad", "acao": "subir", "de": [1.2, 0.6], "esticar": true, "alvo": "cad.topo", "momento": 0.05}, "etiquetas": [{"texto": "Cadeira de plástico", "tipo": "erro", "em": "plastico", "alvo": "cad.assento"}]},
+  {"fala": "A cadeira escorrega e você vai junto com a panela. Armário dois, você zero.", "ambiente": "cozinha", "camera": "personagem", "tag": "TENTATIVA 1", "efeitos": ["noite"], "objetos": [{"id": "cad", "tipo": "cadeira_plastico", "x": 0.3, "z": -1.0}], "personagem": {"em_cima": "cad", "acao": "cair", "alvo": "cad.topo", "momento": "escorrega"}, "placar": {"a": 2, "b": 0, "em": "dois"}, "rebobinar": true},
+  {"fala": "Tentativa dois: caixa de papelão empilhada em cima de outra caixa, e você em cima das duas.", "ambiente": "cozinha", "camera": "geral", "tag": "TENTATIVA 2", "objetos": [{"id": "cx", "tipo": "caixa", "altura": 0.8, "x": 0.3, "z": -1.0}], "personagem": {"pos": [1.2, 0.0], "acao": "pensar", "momento": "caixas"}, "etiquetas": [{"texto": "Caixa sobre caixa", "tipo": "erro", "em": "caixa", "alvo": "cx.topo"}]},
+  {"fala": "Caixa amassa, a torre desmonta e você aterrissa de costas. Armário três, você zero.", "ambiente": "cozinha", "camera": "personagem", "tag": "TENTATIVA 2", "efeitos": ["noite"], "objetos": [{"id": "cx", "tipo": "caixa", "altura": 0.8, "x": 0.3, "z": -1.0}], "personagem": {"pos": [0.3, -0.4], "acao": "escorregar", "de": [1.2, 0.0], "momento": "amassa"}, "placar": {"a": 3, "b": 0, "em": "tres"}, "rebobinar": true},
+  {"fala": "Jeito certo, um: o que você usa todo dia fica entre a altura do ombro e da cintura.", "ambiente": "cozinha", "camera": "geral", "tag": "JEITO CERTO", "objetos": [{"tipo": "caixa", "altura": 0.9, "x": 0.8, "z": -1.5}], "personagem": {"pos": [0.0, 0.0], "acao": "apontar"}, "etiquetas": [{"texto": "1. Uso diário ao alcance", "tipo": "ok", "em": "ombro", "alvo": "caixa.topo"}]},
+  {"fala": "Dois: o que usa pouco vai pro alto, e o que é pesado fica sempre embaixo.", "ambiente": "cozinha", "camera": "geral", "tag": "JEITO CERTO", "objetos": [{"tipo": "caixa", "altura": 0.3, "x": 0.8, "z": -1.5}], "personagem": {"pos": [0.0, 0.0], "acao": "apontar"}, "etiquetas": [{"texto": "2. Pesado embaixo", "tipo": "ok", "em": "pesado", "alvo": "caixa.topo"}]},
+  {"fala": "Três: se precisa mesmo do alto, usa a escada aberta e travada, com alguém segurando.", "ambiente": "cozinha", "camera": "geral", "tag": "JEITO CERTO", "objetos": [{"id": "esc", "tipo": "escada", "x": 0.3, "z": -1.0, "degrau": 2}], "personagem": {"em_cima": "esc", "degrau": 2, "acao": "esticar", "alvo": "esc.topo", "momento": 0.1}, "etiquetas": [{"texto": "3. Escada aberta e travada", "tipo": "ok", "em": "escada", "alvo": "esc.topo"}]},
+  {"fala": "Cozinha organizada! Placar final: três a um pro armário, mas seu corpo seguiu inteiro.", "ambiente": "cozinha", "camera": "geral", "efeitos": ["confete"], "confete_em": "organizada", "objetos": [], "personagem": {"pos": [0.0, 0.0], "acao": "comemorar"}, "placar": {"a": 3, "b": 1, "em": "placar", "erro": false}},
+  {"fala": "Segue o Segura Aí pra sobreviver à sua própria casa. E se vai trocar as coisas de lugar hoje, comenta: ORGANIZEI.", "ambiente": "cozinha", "camera": "rosto", "objetos": [], "personagem": {"pos": [0.2, 0.6], "acao": "apontar", "capacete": true}, "chamada": {"nome": "SEGURA AÍ 3D", "comenta": "ORGANIZEI", "em": "comenta"}}
+ ]
+}

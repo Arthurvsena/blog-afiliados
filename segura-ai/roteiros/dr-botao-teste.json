@@ -1,0 +1,28 @@
+{
+ "slug": "dr-botao-teste",
+ "titulo": "Aposto que você nunca apertou o botão T do quadro de luz. O DR agradece",
+ "descricao": "O DR protege contra choque, mas precisa ser testado todo mês no botão T. Veja como e quando chamar o eletricista.",
+ "placar_nome": "CHOQUE",
+ "comenta": "TESTEI",
+ "pergunta": "Você sabe se a sua casa tem DR no quadro de luz?",
+ "teste": {"gancho": "desafio", "duracao": "curto"},
+ "hashtags": ["segurancadomestica", "eletricidade", "nr10", "dicasdecasa", "animacao3d"],
+ "estilo_voz": "narrador brasileiro jovem, animado e bem-humorado, ritmo rápido de TikTok, como quem conta uma história engraçada para um amigo, sem pausas longas",
+ "fontes": [
+  "Abracopel (reportagens): apertar o botão de teste do DR uma vez por mês; o DR deve desarmar na hora, senão está com defeito",
+  "NBR 5410, item 5.1.3.2.2: DR em áreas molhadas (banheiro, cozinha, área de serviço), conforme catálogo Siemens"
+ ],
+ "cenas": [
+  {"fala": "Aposto que você nunca apertou o botão T do quadro. Choque um, você zero.", "ambiente": "sala", "camera": "perto:quadro_disjuntores.quadro", "objetos": [{"tipo": "quadro_disjuntores"}], "personagem": {"pos": [-2.45, -2.15], "acao": "pensar"}, "placar": {"a": 1, "b": 0, "em": "um"}, "rebobinar": true},
+  {"fala": "Tentativa um: instalar o DR e esquecer dele pra sempre, porque se nunca desarmou, deve estar funcionando.", "ambiente": "sala", "camera": "perto:quadro_disjuntores.quadro", "tag": "TENTATIVA 1", "objetos": [{"tipo": "quadro_disjuntores"}], "personagem": {"pos": [-2.45, -2.15], "acao": "parado"}, "etiquetas": [{"texto": "Nunca testou", "tipo": "erro", "em": "nunca", "alvo": "quadro_disjuntores.quadro"}]},
+  {"fala": "Só que um DR com defeito não desarma na hora do vazamento de corrente. Choque dois, você zero.", "ambiente": "banheiro", "camera": "personagem", "tag": "TENTATIVA 1", "efeitos": ["noite"], "objetos": [{"tipo": "chuveiro"}, {"tipo": "poca", "x": 0.0, "z": 0.5}], "personagem": {"pos": [0.0, 0.5], "acao": "choque", "alvo": "chuveiro.chuveiro", "momento": "defeito", "duracao": 0.8}, "placar": {"a": 2, "b": 0, "em": "dois"}, "rebobinar": true},
+  {"fala": "Tentativa dois: o DR desarma e incomoda, então você prende o botão no talo pra não cair mais.", "ambiente": "sala", "camera": "perto:quadro_disjuntores.quadro", "tag": "TENTATIVA 2", "objetos": [{"tipo": "quadro_disjuntores"}], "personagem": {"pos": [-2.45, -2.15], "acao": "mexer", "alvo": "quadro_disjuntores.disjuntor", "momento": "prende"}, "etiquetas": [{"texto": "Travou o DR", "tipo": "erro", "em": "prende", "alvo": "quadro_disjuntores.disjuntor"}]},
+  {"fala": "Se ele desarmou, tinha uma fuga de corrente. Ignorar isso é pedir pro choque chegar. Choque três, você zero.", "ambiente": "sala", "camera": "personagem", "tag": "TENTATIVA 2", "efeitos": ["noite"], "objetos": [{"tipo": "quadro_disjuntores"}], "personagem": {"pos": [-2.45, -2.15], "acao": "choque", "alvo": "quadro_disjuntores.disjuntor", "momento": "pedir", "duracao": 0.8}, "placar": {"a": 3, "b": 0, "em": "tres"}, "rebobinar": true},
+  {"fala": "Jeito certo, um: uma vez por mês, aperta o botão de teste, o T, no DR do quadro.", "ambiente": "sala", "camera": "perto:quadro_disjuntores.quadro", "tag": "JEITO CERTO", "objetos": [{"tipo": "quadro_disjuntores"}], "personagem": {"pos": [-2.45, -2.15], "acao": "mexer", "alvo": "quadro_disjuntores.disjuntor", "momento": "aperta"}, "etiquetas": [{"texto": "1. Aperta o T todo mês", "tipo": "ok", "em": "aperta", "alvo": "quadro_disjuntores.disjuntor"}]},
+  {"fala": "Dois: ele tem que desarmar na hora. Desarmou? Beleza, é só religar a alavanca.", "ambiente": "sala", "camera": "perto:quadro_disjuntores.quadro", "tag": "JEITO CERTO", "objetos": [{"tipo": "quadro_disjuntores", "desligar_em": "desarmou"}], "personagem": {"pos": [-2.45, -2.15], "acao": "mexer", "alvo": "quadro_disjuntores.disjuntor", "momento": "desarmou"}, "etiquetas": [{"texto": "2. Desarmou = ok", "tipo": "ok", "em": "desarmou", "alvo": "quadro_disjuntores.disjuntor"}]},
+  {"fala": "Três: não desarmou? Aí o DR tá com defeito. Chama um eletricista pra trocar.", "ambiente": "sala", "camera": "perto:quadro_disjuntores.quadro", "tag": "JEITO CERTO", "objetos": [{"tipo": "quadro_disjuntores"}], "personagem": {"pos": [-2.45, -2.15], "acao": "apontar"}, "etiquetas": [{"texto": "3. Não desarmou? Eletricista", "tipo": "aviso", "em": "eletricista", "alvo": "quadro_disjuntores.quadro"}]},
+  {"fala": "E se ele desarmar sozinho, sem ninguém apertar, não é pra travar: é pra chamar o eletricista achar a fuga.", "ambiente": "sala", "camera": "geral", "tag": "JEITO CERTO", "objetos": [{"tipo": "quadro_disjuntores"}], "personagem": {"pos": [-2.45, -2.15], "acao": "pensar"}, "etiquetas": [{"texto": "Desarma sozinho? Eletricista", "tipo": "aviso", "em": "sozinho"}]},
+  {"fala": "DR testado! Placar final: três a um pro choque, mas o quadro agora trabalha por você.", "ambiente": "sala", "camera": "geral", "efeitos": ["confete"], "confete_em": "testado", "objetos": [{"tipo": "quadro_disjuntores"}], "personagem": {"pos": [-1.5, -1.5], "acao": "comemorar"}, "placar": {"a": 3, "b": 1, "em": "placar", "erro": false}},
+  {"fala": "Segue o Segura Aí pra sobreviver à sua própria casa. E se vai apertar o botão T hoje, comenta: TESTEI.", "ambiente": "sala", "camera": "rosto", "objetos": [{"tipo": "quadro_disjuntores"}], "personagem": {"pos": [0.2, 0.6], "acao": "apontar", "capacete": true}, "chamada": {"nome": "SEGURA AÍ 3D", "comenta": "TESTEI", "em": "comenta"}}
+ ]
+}

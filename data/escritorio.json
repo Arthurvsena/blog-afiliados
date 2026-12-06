@@ -59,7 +59,7 @@
     },
     "seg_roteirista": {
       "status": "ok",
-      "tarefa": "Escrevi 14 roteiros novos do Segura Aí 3D"
+      "tarefa": "Escrevi 10 roteiros novos do Segura Aí 3D"
     },
     "seg_publicador": {
       "status": "erro",
@@ -80,11 +80,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-27",
-      "agente": "vendas",
-      "texto": "Chamadas de compra leves nos posts novos, sem preço de produto."
-    },
     {
       "data": "2026-11-27",
       "agente": "designer",
@@ -379,6 +374,11 @@
       "data": "2026-12-06",
       "agente": "seg_narrador",
       "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-12-06",
+      "agente": "seg_roteirista",
+      "texto": "Escrevi 10 roteiros novos do Segura Aí 3D"
     }
   ]
 }

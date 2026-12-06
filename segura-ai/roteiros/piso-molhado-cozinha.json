@@ -1,0 +1,27 @@
+{
+ "slug": "piso-molhado-cozinha",
+ "titulo": "Água no chão da cozinha e você passa correndo? O piso escorregadio sempre cobra",
+ "descricao": "Piso molhado da cozinha derruba muita gente. Veja como secar na hora, avisar a casa e evitar a queda.",
+ "placar_nome": "PISO",
+ "comenta": "SEQUEI",
+ "pergunta": "Você já escorregou na cozinha de casa?",
+ "teste": {"gancho": "erro_chocante", "duracao": "curto"},
+ "hashtags": ["segurancadomestica", "quedas", "dicasdecasa", "curiosidades", "animacao3d"],
+ "estilo_voz": "narrador brasileiro jovem, animado e bem-humorado, ritmo rápido de TikTok, como quem conta uma história engraçada para um amigo, sem pausas longas",
+ "fontes": [
+  "Orientações de prevenção de quedas em casa do Ministério da Saúde (reportagens): manter o piso seco e a casa organizada e iluminada",
+  "Manual de Prevenção de Quedas da Secretaria de Estado da Saúde de SP: piso molhado como risco de queda dentro de casa"
+ ],
+ "cenas": [
+  {"fala": "Passar correndo por água no chão é queda certa. Piso um, você zero.", "ambiente": "cozinha", "camera": "personagem", "objetos": [{"tipo": "poca", "x": 0.4, "z": 0.4, "raio": 0.7}], "personagem": {"pos": [0.4, 0.4], "acao": "escorregar", "de": [1.8, 0.4], "momento": 0.3}, "placar": {"a": 1, "b": 0, "em": "um"}, "rebobinar": true},
+  {"fala": "Tentativa um: derrubou água lavando a louça e pensou que seca sozinha, bem rapidinho.", "ambiente": "cozinha", "camera": "geral", "tag": "TENTATIVA 1", "objetos": [{"tipo": "poca", "x": 0.4, "z": 0.4, "raio": 0.7}], "personagem": {"pos": [1.6, 0.4], "acao": "parado"}, "etiquetas": [{"texto": "Água no piso", "tipo": "erro", "em": "agua", "alvo": "poca.poca"}, {"texto": "Deixa que seca", "tipo": "erro", "em": "seca", "y": 440}]},
+  {"fala": "Dois minutos depois você volta com a panela quente na mão. Piso dois, você zero.", "ambiente": "cozinha", "camera": "personagem", "tag": "TENTATIVA 1", "efeitos": ["noite"], "objetos": [{"tipo": "poca", "x": 0.4, "z": 0.4, "raio": 0.7}], "personagem": {"pos": [0.4, 0.4], "acao": "escorregar", "de": [1.8, 0.4], "momento": "quente"}, "placar": {"a": 2, "b": 0, "em": "dois"}, "rebobinar": true},
+  {"fala": "Tentativa dois: secou o centro, mas largou a poça pequena ao lado do fogão, que ninguém vê.", "ambiente": "cozinha", "camera": "geral", "tag": "TENTATIVA 2", "objetos": [{"id": "fogao", "tipo": "fogao"}, {"tipo": "poca", "x": 1.0, "z": 0.3, "raio": 0.4}], "personagem": {"pos": [-1.2, 0.8], "acao": "andar", "de": [-2.2, 0.8], "momento": "fogao"}, "etiquetas": [{"texto": "Poça escondida", "tipo": "erro", "em": "poca", "alvo": "poca.poca"}]},
+  {"fala": "Quem passa de meia ou de chinelo liso não tem nem tempo de reclamar. Piso três, você zero.", "ambiente": "cozinha", "camera": "personagem", "tag": "TENTATIVA 2", "efeitos": ["noite"], "objetos": [{"id": "fogao", "tipo": "fogao"}, {"tipo": "poca", "x": 1.0, "z": 0.3, "raio": 0.4}], "personagem": {"pos": [1.0, 0.3], "acao": "escorregar", "de": [-0.2, 0.3], "momento": "reclamar"}, "placar": {"a": 3, "b": 0, "em": "tres"}, "rebobinar": true},
+  {"fala": "Jeito certo, um: derramou, secou na hora. Pano ou rodo, sem deixar pra depois.", "ambiente": "cozinha", "camera": "geral", "tag": "JEITO CERTO", "objetos": [{"tipo": "poca", "x": 0.4, "z": 0.4, "raio": 0.7}], "personagem": {"pos": [1.2, 0.4], "acao": "mexer", "alvo": "poca.poca", "momento": "hora"}, "etiquetas": [{"texto": "1. Seca na hora", "tipo": "ok", "em": "hora", "alvo": "poca.poca"}]},
+  {"fala": "Dois: se não dá pra secar agora, avisa a casa toda, pra ninguém passar por ali.", "ambiente": "cozinha", "camera": "geral", "tag": "JEITO CERTO", "objetos": [{"tipo": "poca", "x": 0.4, "z": 0.4, "raio": 0.7}], "personagem": {"pos": [1.4, 0.4], "acao": "apontar"}, "etiquetas": [{"texto": "2. Avisa a casa", "tipo": "ok", "em": "avisa", "alvo": "poca.poca"}]},
+  {"fala": "Três: sapato com solado antiderrapante na cozinha, e um tapete firme, que não corre no chão.", "ambiente": "cozinha", "camera": "geral", "tag": "JEITO CERTO", "objetos": [], "personagem": {"pos": [0.2, 0.6], "acao": "parado"}, "etiquetas": [{"texto": "3. Solado que agarra", "tipo": "ok", "em": "solado"}]},
+  {"fala": "Piso seco! Placar final: três a um pro piso, mas você cruzou a cozinha de pé.", "ambiente": "cozinha", "camera": "geral", "efeitos": ["confete"], "confete_em": "seco", "objetos": [], "personagem": {"pos": [0.2, 0.6], "acao": "comemorar"}, "placar": {"a": 3, "b": 1, "em": "placar", "erro": false}},
+  {"fala": "Segue o Segura Aí pra sobreviver à sua própria casa. E se você vai secar o chão na hora, comenta: SEQUEI.", "ambiente": "cozinha", "camera": "rosto", "objetos": [], "personagem": {"pos": [0.2, 0.6], "acao": "apontar", "capacete": true}, "chamada": {"nome": "SEGURA AÍ 3D", "comenta": "SEQUEI", "em": "comenta"}}
+ ]
+}

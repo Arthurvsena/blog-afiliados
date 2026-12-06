@@ -334,7 +334,17 @@
   {
    "slug": "chuveiro-fio-terra",
    "status": "pronto"
-  }
+  },
+  {"slug": "mangueira-gas-validade", "status": "pronto"},
+  {"slug": "botijao-deitado-sol", "status": "pronto"},
+  {"slug": "fogao-chama-apagou", "status": "pronto"},
+  {"slug": "extensao-enrolada-esquenta", "status": "pronto"},
+  {"slug": "panela-pressao-abrir-forcando", "status": "pronto"},
+  {"slug": "extintor-vencido", "status": "pronto"},
+  {"slug": "dr-botao-teste", "status": "pronto"},
+  {"slug": "chuveiro-chave-ligado", "status": "pronto"},
+  {"slug": "subir-caixa-armario", "status": "pronto"},
+  {"slug": "piso-molhado-cozinha", "status": "pronto"}
  ],
  "ideias": []
 }

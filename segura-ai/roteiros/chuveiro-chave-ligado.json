@@ -1,0 +1,29 @@
+{
+ "slug": "chuveiro-chave-ligado",
+ "titulo": "3 jeitos de estragar o chuveiro mexendo na chave verão e inverno",
+ "descricao": "Mudar a chave verão/inverno com o chuveiro ligado queima peças e dá choque. Veja a ordem certa.",
+ "placar_nome": "CHUVEIRO",
+ "comenta": "DESLIGUEI",
+ "pergunta": "Você já mexeu na chave do chuveiro com ele ligado?",
+ "teste": {"gancho": "numero", "duracao": "medio"},
+ "hashtags": ["segurancadomestica", "eletricidade", "chuveiro", "dicasdecasa", "animacao3d"],
+ "estilo_voz": "narrador brasileiro jovem, animado e bem-humorado, ritmo rápido de TikTok, como quem conta uma história engraçada para um amigo, sem pausas longas",
+ "fontes": [
+  "Reportagens com orientação de fabricantes (Olhar Digital, Catraca Livre): não mudar a chave verão/inverno com o chuveiro ligado; fechar a água e desligar o circuito antes",
+  "Manual do fabricante do chuveiro (seção do seletor de temperatura): seguir sempre o do seu modelo"
+ ],
+ "cenas": [
+  {"fala": "Três jeitos de estragar o chuveiro mexendo na chave. Chuveiro um, você zero.", "ambiente": "banheiro", "camera": "geral", "objetos": [{"tipo": "chuveiro"}], "personagem": {"pos": [0.0, 0.5], "acao": "pensar"}, "placar": {"a": 1, "b": 0, "em": "um"}, "rebobinar": true},
+  {"fala": "Jeito um: mudar de inverno pra verão com a água correndo, porque ficou quente demais.", "ambiente": "banheiro", "camera": "geral", "tag": "ERRO 1", "objetos": [{"tipo": "chuveiro"}], "personagem": {"pos": [0.0, 0.5], "acao": "esticar", "alvo": "chuveiro.chuveiro", "momento": "mudar"}, "etiquetas": [{"texto": "Chave com ele ligado", "tipo": "erro", "em": "agua", "alvo": "chuveiro.chuveiro"}]},
+  {"fala": "O contato solta faísca e queima. Dá até choque. Chuveiro dois, você zero.", "ambiente": "banheiro", "camera": "personagem", "tag": "ERRO 1", "efeitos": ["noite", "faisca:chuveiro.chuveiro"], "objetos": [{"tipo": "chuveiro"}], "personagem": {"pos": [0.0, 0.5], "acao": "choque", "alvo": "chuveiro.chuveiro", "momento": "faisca", "duracao": 0.8}, "placar": {"a": 2, "b": 0, "em": "dois"}, "rebobinar": true},
+  {"fala": "Jeito dois: deixar sempre na posição inverno, até em dia de calorão, porque nunca dá tempo de pensar.", "ambiente": "banheiro", "camera": "geral", "tag": "ERRO 2", "objetos": [{"tipo": "chuveiro"}], "personagem": {"pos": [0.0, 0.5], "acao": "parado"}, "etiquetas": [{"texto": "Inverno o ano todo", "tipo": "erro", "em": "inverno", "alvo": "chuveiro.chuveiro"}]},
+  {"fala": "Na posição inverno o chuveiro gasta mais energia. A conta chega e chuveiro três, você zero.", "ambiente": "banheiro", "camera": "perto:chuveiro.chuveiro", "tag": "ERRO 2", "efeitos": ["noite"], "objetos": [{"tipo": "chuveiro"}], "personagem": {"pos": [0.0, 0.5], "acao": "pensar"}, "etiquetas": [{"texto": "Mais potência, mais conta", "tipo": "erro", "em": "gasta", "alvo": "chuveiro.chuveiro"}], "placar": {"a": 3, "b": 0, "em": "tres"}, "rebobinar": true},
+  {"fala": "Jeito três: mexer na chave de pé, no piso molhado, com a mão molhada. Só falta o chinelo furado.", "ambiente": "banheiro", "camera": "geral", "tag": "ERRO 3", "objetos": [{"tipo": "chuveiro"}, {"tipo": "poca", "x": 0.0, "z": 0.5}], "personagem": {"pos": [0.0, 0.5], "acao": "mexer", "alvo": "chuveiro.chuveiro", "momento": "molhado"}, "etiquetas": [{"texto": "Mão e piso molhados", "tipo": "erro", "em": "molhada", "alvo": "poca.poca"}]},
+  {"fala": "Jeito certo, um: fecha o registro da água e desliga o disjuntor do chuveiro no quadro.", "ambiente": "banheiro", "camera": "perto:chuveiro.registro", "tag": "JEITO CERTO", "objetos": [{"tipo": "chuveiro"}], "personagem": {"pos": [1.0, -1.5], "acao": "mexer", "alvo": "chuveiro.registro", "momento": "fecha"}, "etiquetas": [{"texto": "1. Fecha a água", "tipo": "ok", "em": "registro", "alvo": "chuveiro.registro"}]},
+  {"fala": "Dois: com tudo desligado e a mão seca, aí sim muda a chave pra posição que quer.", "ambiente": "banheiro", "camera": "perto:chuveiro.chuveiro", "tag": "JEITO CERTO", "objetos": [{"tipo": "chuveiro"}], "personagem": {"pos": [0.0, 0.5], "acao": "mexer", "alvo": "chuveiro.chuveiro", "momento": "muda"}, "etiquetas": [{"texto": "2. Mão seca, tudo desligado", "tipo": "ok", "em": "seca", "alvo": "chuveiro.chuveiro"}]},
+  {"fala": "Três: religa o disjuntor, abre a água primeiro e só depois deixa o chuveiro esquentar.", "ambiente": "sala", "camera": "perto:quadro_disjuntores.quadro", "tag": "JEITO CERTO", "objetos": [{"tipo": "quadro_disjuntores", "desligar_em": "nada"}], "personagem": {"pos": [-2.45, -2.15], "acao": "mexer", "alvo": "quadro_disjuntores.disjuntor", "momento": "religa"}, "etiquetas": [{"texto": "3. Religa no fim", "tipo": "ok", "em": "religa", "alvo": "quadro_disjuntores.disjuntor"}]},
+  {"fala": "Bônus: cada modelo tem o seu manual. Se o seu tiver regra diferente, vale o manual do seu chuveiro.", "ambiente": "banheiro", "camera": "geral", "tag": "JEITO CERTO", "objetos": [{"tipo": "chuveiro"}], "personagem": {"pos": [0.0, 0.5], "acao": "apontar"}, "etiquetas": [{"texto": "Vale o manual do seu", "tipo": "info", "em": "manual"}]},
+  {"fala": "Chuveiro no ponto! Placar final: três a um pro chuveiro, mas o banho foi tranquilo.", "ambiente": "banheiro", "camera": "geral", "efeitos": ["confete"], "confete_em": "ponto", "objetos": [{"tipo": "chuveiro"}], "personagem": {"pos": [0.0, 0.5], "acao": "comemorar"}, "placar": {"a": 3, "b": 1, "em": "placar", "erro": false}},
+  {"fala": "Segue o Segura Aí pra sobreviver à sua própria casa. E se vai desligar tudo antes de mexer na chave, comenta: DESLIGUEI.", "ambiente": "banheiro", "camera": "rosto", "objetos": [{"tipo": "chuveiro"}], "personagem": {"pos": [0.2, 0.6], "acao": "apontar", "capacete": true}, "chamada": {"nome": "SEGURA AÍ 3D", "comenta": "DESLIGUEI", "em": "comenta"}}
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "extintor-vencido",
+ "titulo": "Extintor vencido na parede? Na hora do fogo ele só serve de enfeite",
+ "descricao": "Como conferir se o extintor está em dia: validade, ponteiro do manômetro e recarga por empresa certificada.",
+ "placar_nome": "FOGO",
+ "comenta": "CONFERI",
+ "pergunta": "Quando foi a última vez que você olhou o seu extintor?",
+ "teste": {"gancho": "erro_chocante", "duracao": "curto"},
+ "hashtags": ["segurancadomestica", "incendio", "dicasdecasa", "curiosidades", "animacao3d"],
+ "estilo_voz": "narrador brasileiro jovem, animado e bem-humorado, ritmo rápido de TikTok, como quem conta uma história engraçada para um amigo, sem pausas longas",
+ "fontes": [
+  "Corpo de Bombeiros de Roraima: carga do extintor com validade de um ano (varia por fabricante e estado; confirmar no Corpo de Bombeiros local)",
+  "Instrução Técnica 19/2018 do Corpo de Bombeiros de SP e cartilha de prevenção de incêndios da Prefeitura de São Paulo: inspeção anual dos extintores"
+ ],
+ "cenas": [
+  {"fala": "Extintor vencido não apaga fogo nenhum. Fogo um, você zero.", "ambiente": "cozinha", "camera": "geral", "objetos": [{"id": "fogao", "tipo": "fogao"}, {"tipo": "panela", "em_cima": "fogao", "fogo": true}, {"tipo": "extintor", "x": 1.4}], "personagem": {"pos": [0.6, 0.6], "acao": "pensar"}, "placar": {"a": 1, "b": 0, "em": "um"}, "rebobinar": true},
+  {"fala": "Tentativa um: comprar o extintor, pendurar na parede e nunca mais olhar pra ele.", "ambiente": "cozinha", "camera": "geral", "tag": "TENTATIVA 1", "objetos": [{"id": "fogao", "tipo": "fogao"}, {"tipo": "extintor", "x": 1.4}], "personagem": {"pos": [0.6, 0.6], "acao": "parado"}, "etiquetas": [{"texto": "Nunca confere", "tipo": "erro", "em": "nunca", "alvo": "extintor.extintor"}]},
+  {"fala": "Aí o fogo começa, você puxa o pino, e o extintor não faz nada. Fogo dois, você zero.", "ambiente": "cozinha", "camera": "personagem", "tag": "TENTATIVA 1", "efeitos": ["noite", "faisca:fogao.boca"], "objetos": [{"id": "fogao", "tipo": "fogao"}, {"tipo": "panela", "em_cima": "fogao", "fogo": true}, {"tipo": "extintor", "x": 1.4}], "personagem": {"pos": [0.6, 0.6], "acao": "esticar", "alvo": "extintor.extintor", "momento": "pino"}, "placar": {"a": 2, "b": 0, "em": "dois"}, "rebobinar": true},
+  {"fala": "Tentativa dois: achar que se o ponteiro tá no verde, tá tudo certo pra sempre.", "ambiente": "cozinha", "camera": "perto:extintor.extintor", "tag": "TENTATIVA 2", "objetos": [{"tipo": "extintor", "x": 1.4}], "personagem": {"pos": [0.6, 0.6], "acao": "apontar"}, "etiquetas": [{"texto": "Ponteiro no verde", "tipo": "info", "em": "ponteiro", "alvo": "extintor.extintor"}, {"texto": "Só isso não basta", "tipo": "erro", "em": "pra"}]},
+  {"fala": "O ponteiro mostra a pressão, mas não a validade da carga. Fogo três, você zero.", "ambiente": "cozinha", "camera": "personagem", "tag": "TENTATIVA 2", "efeitos": ["noite"], "objetos": [{"id": "fogao", "tipo": "fogao"}, {"tipo": "panela", "em_cima": "fogao", "fogo": true}, {"tipo": "extintor", "x": 1.4}], "personagem": {"pos": [0.6, 0.6], "acao": "deitado", "momento": "validade"}, "placar": {"a": 3, "b": 0, "em": "tres"}, "rebobinar": true},
+  {"fala": "Jeito certo, um: olha a etiqueta de validade e a data da última recarga, no corpo do extintor.", "ambiente": "cozinha", "camera": "perto:extintor.extintor", "tag": "JEITO CERTO", "objetos": [{"tipo": "extintor", "x": 1.4}], "personagem": {"pos": [0.6, 0.6], "acao": "apontar"}, "etiquetas": [{"texto": "1. Confere a validade", "tipo": "ok", "em": "etiqueta", "alvo": "extintor.extintor"}]},
+  {"fala": "Dois: ponteiro fora do verde, lacre rompido ou mangueira rachada? Não usa e leva pra recarregar.", "ambiente": "cozinha", "camera": "perto:extintor.extintor", "tag": "JEITO CERTO", "objetos": [{"tipo": "extintor", "x": 1.4}], "personagem": {"pos": [0.6, 0.6], "acao": "apontar"}, "etiquetas": [{"texto": "2. Ponteiro e lacre", "tipo": "ok", "em": "ponteiro", "alvo": "extintor.extintor"}]},
+  {"fala": "Três: a recarga é feita por empresa certificada, e normalmente é anual. Confirma o prazo com os bombeiros do seu estado.", "ambiente": "cozinha", "camera": "geral", "tag": "JEITO CERTO", "objetos": [{"tipo": "extintor", "x": 1.4}], "personagem": {"pos": [0.6, 0.6], "acao": "pensar"}, "etiquetas": [{"texto": "3. Recarga certificada", "tipo": "ok", "em": "recarga", "alvo": "extintor.extintor"}, {"texto": "Bombeiros: 193", "tipo": "info", "em": "bombeiros"}]},
+  {"fala": "Extintor em dia! Placar final: três a um pro fogo, mas agora você tem com o que lutar.", "ambiente": "cozinha", "camera": "geral", "efeitos": ["confete"], "confete_em": "dia", "objetos": [{"tipo": "extintor", "x": 1.4}], "personagem": {"pos": [0.6, 0.6], "acao": "comemorar"}, "placar": {"a": 3, "b": 1, "em": "placar", "erro": false}},
+  {"fala": "Segue o Segura Aí pra sobreviver à sua própria casa. E se vai olhar a data do seu extintor hoje, comenta: CONFERI.", "ambiente": "cozinha", "camera": "rosto", "objetos": [{"tipo": "extintor", "x": 1.4}], "personagem": {"pos": [0.2, 0.6], "acao": "apontar", "capacete": true}, "chamada": {"nome": "SEGURA AÍ 3D", "comenta": "CONFERI", "em": "comenta"}}
+ ]
+}

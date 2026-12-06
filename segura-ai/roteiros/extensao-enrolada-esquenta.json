@@ -1,0 +1,28 @@
+{
+ "slug": "extensao-enrolada-esquenta",
+ "titulo": "3 jeitos de transformar uma extensão elétrica em aquecedor sem querer",
+ "descricao": "Extensão enrolada, escondida ou com aparelho forte esquenta. Veja como usar sem risco de incêndio.",
+ "placar_nome": "EXTENSÃO",
+ "comenta": "DESENROLEI",
+ "pergunta": "Qual aparelho forte você já ligou numa extensão?",
+ "teste": {"gancho": "numero", "duracao": "curto"},
+ "hashtags": ["segurancadomestica", "eletricidade", "dicasdecasa", "curiosidades", "animacao3d"],
+ "estilo_voz": "narrador brasileiro jovem, animado e bem-humorado, ritmo rápido de TikTok, como quem conta uma história engraçada para um amigo, sem pausas longas",
+ "fontes": [
+  "Orientação de corpos de bombeiros (ex.: London Fire Brigade): desenrolar totalmente extensões de tambor, pois o cabo enrolado superaquece",
+  "Abracopel, recomendações sobre extensões e benjamins (reportagens): sinais de tomada quente e cheiro de queimado"
+ ],
+ "cenas": [
+  {"fala": "Três jeitos de transformar a extensão num aquecedor. Extensão um, você zero.", "ambiente": "sala", "camera": "geral", "objetos": [{"tipo": "tomada"}, {"tipo": "benjamim", "esquenta": true}], "personagem": {"pos": [1.2, 0.6], "acao": "pensar"}, "placar": {"a": 1, "b": 0, "em": "um"}, "rebobinar": true},
+  {"fala": "Número um: deixar a extensão toda enrolada no carretel e ligar um aparelho forte nela.", "ambiente": "sala", "camera": "geral", "tag": "ERRO 1", "objetos": [{"tipo": "tomada"}, {"tipo": "benjamim", "esquenta": true}], "personagem": {"pos": [1.2, 0.6], "acao": "apontar", "momento": "enrolada"}, "etiquetas": [{"texto": "Cabo enrolado", "tipo": "erro", "em": "enrolada", "alvo": "benjamim.benjamim"}]},
+  {"fala": "As voltas juntas prendem o calor, e o plástico amolece. Extensão dois, você zero.", "ambiente": "sala", "camera": "perto:benjamim.benjamim", "tag": "ERRO 1", "efeitos": ["noite", "faisca:benjamim.benjamim"], "objetos": [{"tipo": "tomada"}, {"tipo": "benjamim", "esquenta": true}], "personagem": {"pos": [1.2, 0.6], "acao": "parado"}, "etiquetas": [{"texto": "Calor preso", "tipo": "erro", "em": "calor", "alvo": "benjamim.benjamim"}], "placar": {"a": 2, "b": 0, "em": "dois"}, "rebobinar": true},
+  {"fala": "Número dois: esconder a extensão atrás do sofá, onde ninguém vê ela esquentar.", "ambiente": "sala", "camera": "geral", "tag": "ERRO 2", "objetos": [{"tipo": "tomada"}, {"tipo": "benjamim", "x": 1.2, "esquenta": true}, {"tipo": "fio_no_chao"}], "personagem": {"pos": [0.0, 0.6], "acao": "pensar", "momento": "sofa"}, "etiquetas": [{"texto": "Escondida", "tipo": "erro", "em": "esconder", "alvo": "benjamim.benjamim"}]},
+  {"fala": "Ninguém percebe o calor ou o cheiro de queimado, até ser tarde. Extensão três, você zero.", "ambiente": "sala", "camera": "personagem", "tag": "ERRO 2", "efeitos": ["noite", "faisca:benjamim.benjamim"], "objetos": [{"tipo": "tomada"}, {"tipo": "benjamim", "x": 1.2, "esquenta": true}], "personagem": {"pos": [0.0, 0.6], "acao": "deitado", "momento": "tarde"}, "placar": {"a": 3, "b": 0, "em": "tres"}, "rebobinar": true},
+  {"fala": "Número três: ligar vários aparelhos fortes na mesma extensão, tipo micro-ondas, ferro e chuveiro.", "ambiente": "cozinha", "camera": "geral", "tag": "ERRO 3", "objetos": [{"tipo": "tomada"}, {"tipo": "benjamim", "esquenta": true}], "personagem": {"pos": [1.2, 0.6], "acao": "apontar"}, "etiquetas": [{"texto": "Aparelhos fortes demais", "tipo": "erro", "em": "fortes", "alvo": "benjamim.benjamim"}]},
+  {"fala": "Jeito certo, um: desenrola o cabo por inteiro antes de usar, principalmente se for de carretel.", "ambiente": "sala", "camera": "geral", "tag": "JEITO CERTO", "objetos": [{"tipo": "tomada"}, {"tipo": "fio_no_chao"}], "personagem": {"pos": [0.5, 0.6], "acao": "apontar"}, "etiquetas": [{"texto": "1. Desenrola tudo", "tipo": "ok", "em": "desenrola", "alvo": "fio_no_chao.fio"}]},
+  {"fala": "Dois: aparelho forte vai direto na tomada da parede, não na extensão.", "ambiente": "sala", "camera": "perto:tomada.tomada", "tag": "JEITO CERTO", "objetos": [{"tipo": "tomada"}], "personagem": {"pos": [0.5, -1.4], "acao": "mexer", "alvo": "tomada.tomada", "momento": "direto"}, "etiquetas": [{"texto": "2. Direto na parede", "tipo": "ok", "em": "direto", "alvo": "tomada.tomada"}]},
+  {"fala": "Três: se a extensão ou o plugue estiver quente, ou com cheiro de queimado, desliga e troca.", "ambiente": "sala", "camera": "geral", "tag": "JEITO CERTO", "objetos": [{"tipo": "tomada"}, {"tipo": "benjamim", "esquenta": true}], "personagem": {"pos": [0.8, 0.6], "acao": "mexer", "alvo": "benjamim.benjamim", "momento": "troca"}, "etiquetas": [{"texto": "3. Quente? Troca", "tipo": "ok", "em": "troca", "alvo": "benjamim.benjamim"}]},
+  {"fala": "Extensão fria! Placar final: três a um pra extensão, mas a sala não pegou fogo.", "ambiente": "sala", "camera": "geral", "efeitos": ["confete"], "confete_em": "fria", "objetos": [{"tipo": "tomada"}], "personagem": {"pos": [0.5, 0.6], "acao": "comemorar"}, "placar": {"a": 3, "b": 1, "em": "placar", "erro": false}},
+  {"fala": "Segue o Segura Aí pra sobreviver à sua própria casa. E se vai desenrolar aquela extensão hoje, comenta: DESENROLEI.", "ambiente": "sala", "camera": "rosto", "objetos": [{"tipo": "tomada"}], "personagem": {"pos": [0.2, 0.6], "acao": "apontar", "capacete": true}, "chamada": {"nome": "SEGURA AÍ 3D", "comenta": "DESENROLEI", "em": "comenta"}}
+ ]
+}
