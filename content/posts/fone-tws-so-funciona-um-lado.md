@@ -82,3 +82,7 @@ Primeira vez com um fone sem fio? Veja [fone TWS como usar: ligar, parear e carr
 :::dica Se o problema voltar
 Se acontecer toda semana, desconfie do aparelho e não do seu jeito de usar. Fone que perde o par várias vezes não vale ficar remendando.
 :::
+
+## Veja também
+
+Desconfia da procedência? Veja [como saber se um fone TWS é original](/posts/fone-tws-e-bom-original-como-identificar/).

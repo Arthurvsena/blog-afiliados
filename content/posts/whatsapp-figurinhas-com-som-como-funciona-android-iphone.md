@@ -83,3 +83,7 @@ Outras novidades do app: [transcrição de áudios do WhatsApp](/posts/como-tran
 :::veredito
 Uma graça para o grupo da família, e um risco de incômodo em reunião.
 :::
+
+## Veja também
+
+Veja também: [como fazer uma enquete no WhatsApp com voto oculto](/posts/whatsapp-enquete-anonima-ocultar-votos-como-fazer/).

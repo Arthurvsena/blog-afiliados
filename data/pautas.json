@@ -6308,10 +6308,11 @@
     "tipo": "guia",
     "produtos_necessarios": 0,
     "motivo": "Termo de forca 2.83 sem cobertura; apoia o post de 'vale a pena' já publicado. Conferir preços na fonte oficial na redação.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-26",
     "prioridade": "normal",
-    "viral": 4
+    "viral": 4,
+    "post": "starlink-brasil-como-funciona-guia"
   },
   {
     "id": "playstation-portal-vale-a-pena",
@@ -7700,9 +7701,10 @@
     "tipo": "guia",
     "produtos_necessarios": 0,
     "motivo": "Intencao de compra com duvida (forca 2,42 + variacoes de \"original\"). Guia sem produto; linkar tutoriais de TWS e listas de TWS.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-04",
-    "viral": 3
+    "viral": 3,
+    "post": "fone-tws-e-bom-original-como-identificar"
   },
   {
     "id": "whatsapp-telegram-ios-desatualizado-malware-site-como-atualizar",
@@ -7844,7 +7846,7 @@
     "prioridade": "hoje",
     "status": "pendente",
     "criada": "2026-12-05",
-    "viral": 3
+    "viral": 2
   },
   {
     "id": "como-conectar-fone-bluetooth-no-iphone",
@@ -7883,8 +7885,10 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Três termos do mesmo assunto, forca 2,4 a 3,4, sem post. Dá link interno para os posts de Alexa e card do Echo Dot 5 (amazon-echo-dot-5, ativo). Confirmar compatibilidade na página oficial da Amazon antes de escrever.",
-    "status": "pendente",
-    "criada": "2026-12-05"
+    "status": "publicada",
+    "criada": "2026-12-05",
+    "viral": 3,
+    "post": "alexa-spotify-netflix-youtube-music-como-usar"
   },
   {
     "id": "melhores-headsets-gamer-ps5",
@@ -7929,8 +7933,10 @@
       }
     ],
     "motivo": "Termo de review com forca 2,33 e sem post; editoria analises tem poucos posts. Usar ficha oficial e 2 reviews confiáveis, sem afirmar teste próprio.",
-    "status": "pendente",
-    "criada": "2026-12-05"
+    "status": "publicada",
+    "criada": "2026-12-05",
+    "viral": 3,
+    "post": "review-xiaomi-redmi-note-14-vale-a-pena"
   },
   {
     "id": "alexa-compativel-ar-condicionado-como-controlar",
@@ -7990,5 +7996,135 @@
     "motivo": "Tutorial perene, sem post; liga com o post de repetidor de Wi-Fi já publicado (links internos). Forca baixa, mas pouca concorrência de cauda longa se incluir senha, canal e 2,4 x 5 GHz.",
     "status": "pendente",
     "criada": "2026-12-05"
+  },
+  {
+    "id": "whatsapp-enquete-anonima-ocultar-votos-como-fazer",
+    "titulo": "WhatsApp: como fazer enquete anônima e ocultar quem votou",
+    "palavra_chave": "whatsapp novidade permite ocultar identidade dos participantes em enquetes",
+    "secundarias": [
+      "como fazer uma enquete no whatsapp"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 4.33,
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Meta Brasil (comunicado sobre grupos do WhatsApp, agosto 2026)",
+        "url": "https://about.fb.com/br/news/2026/08/seus-grupos-agora-sao-ainda-melhores-apresentamos-as-novas-enquetes-o-comando-todos-e-muito-mais/"
+      },
+      {
+        "nome": "Blog do WhatsApp",
+        "url": "https://blog.whatsapp.com/your-group-chats-upgraded-introducing-better-polls-all-and-more?lang=pt"
+      },
+      {
+        "nome": "Showmetech",
+        "url": "https://www.showmetech.com.br/whatsapp-todos-enquetes-votos-anonimos-grupos/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Termo de 4,33 de força sem post; função oficial já liberada. Passo a passo (horário de encerramento, voto oculto, editar pergunta em 15 min; em grupos com mais de 32 pessoas só admin, segundo TNH1: conferir no blog oficial). Não é notícia de 24h: escrever como guia de uso, sem fingir novidade.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-06",
+    "viral": 5,
+    "post": "whatsapp-enquete-anonima-ocultar-votos-como-fazer"
+  },
+  {
+    "id": "the-game-awards-2026-como-assistir-horario-disney-plus",
+    "titulo": "The Game Awards 2026: horário no Brasil e onde assistir de graça",
+    "palavra_chave": "the game awards 2026 como assistir",
+    "secundarias": [
+      "the game awards 2026 horário"
+    ],
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "The Game Awards (site oficial)",
+        "url": "https://thegameawards.com"
+      },
+      {
+        "nome": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/the-game-awards-2026-comeca-as-21h30-no-brasil-em-10-de-dezembro/"
+      },
+      {
+        "nome": "Insider Gaming Brasil",
+        "url": "https://insider-gaming.com/br/the-game-awards-2026-sera-transmitido-ao-vivo-pelo-disney/"
+      },
+      {
+        "nome": "PlayNews",
+        "url": "https://www.playnews.gg/pt-br/noticias/game-awards-2026-onde-e-quando-assistir-a-cerimonia-tambem-no-disney"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Quinta 10/12 às 21h30 (Brasília), no Peacock Theater; transmissão grátis no YouTube, Twitch e Disney+ (primeira vez). Busca vai subir até o dia 10; já temos o post de indicados para linkar. Conferir o horário no site oficial antes de publicar (uma fonte fala que 21h30 é o pré-show).",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-06",
+    "viral": 5,
+    "post": "the-game-awards-2026-como-assistir-horario-disney-plus"
+  },
+  {
+    "id": "youtube-sala-de-jogos-como-acessar-celular-pc",
+    "titulo": "Sala de Jogos do YouTube: como acessar e jogar de graça no celular",
+    "palavra_chave": "youtube sala de jogos",
+    "secundarias": [
+      "youtube playables"
+    ],
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Google for Developers (Sala de jogos do YouTube)",
+        "url": "https://developers.google.com/youtube/gaming/playables?hl=pt-br"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/apps/conheca-sala-de-jogos-games-gratis-youtube/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Canaltech publicou ontem o passo a passo (aba Mais > Sala de Jogos no app; Explorar > Mais no PC); progresso salvo na conta Google, alguns jogos com anúncio, Premium sem. Serviço de uso diário, sem rumor. Não afirmar disponibilidade regional além do que a página oficial disser. Termo não está em palavras.json: pauta de serviço, prioridade média de busca.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-06",
+    "viral": 4,
+    "post": "youtube-sala-de-jogos-como-acessar-celular-pc"
+  },
+  {
+    "id": "one-ui-9-5-beta-2-galaxy-s26-brasil-fora-o-que-corrige",
+    "titulo": "One UI 9.5 beta 2 chega ao Galaxy S26, mas o Brasil segue de fora",
+    "palavra_chave": "android atualização samsung",
+    "secundarias": [
+      "lançamento celular samsung"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Samsung Newsroom Brasil",
+        "url": "https://news.samsung.com/br/samsung-inicia-programa-beta-da-one-ui-9-5"
+      },
+      {
+        "nome": "Oficina da Net",
+        "url": "https://www.oficinadanet.com.br/samsung/74604-galaxy-s26-recebe-segunda-beta-one-ui-9-5"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/apps/samsung-comeca-a-testar-one-ui-9-5-na-linha-galaxy-s26"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Beta 2 (02/12) corrige bugs de estabilidade, Bluetooth, biometria facial no S26/S26+/S26 Ultra; Brasil não está na lista de países, segundo Oficina da Net (confirmar na página da Samsung BR, que não abriu na pesquisa). Linkar para one-ui-9-quais-galaxy-recebem e samsung-app-lock-one-ui-9-5; não prometer data para o Brasil. Cuidado com canibalizar o post de One UI 9.",
+    "prioridade": "hoje",
+    "status": "pendente",
+    "criada": "2026-12-06",
+    "viral": 3
   }
 ]

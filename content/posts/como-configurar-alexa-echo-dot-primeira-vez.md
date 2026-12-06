@@ -115,3 +115,7 @@ Dê ao Echo o nome do cômodo onde ele fica. Depois, "acenda a luz da sala" func
 :::veredito
 Configurar o Echo Dot é simples: app, tomada, Wi-Fi e um comando de teste. Se travar, quase sempre é Bluetooth desligado, senha errada ou celular longe do aparelho.
 :::
+
+## Veja também
+
+Como próximo passo, veja se a [Alexa é compatível com Spotify, Netflix e YouTube Music](/posts/alexa-spotify-netflix-youtube-music-como-usar/).

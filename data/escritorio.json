@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-05T07:50",
+  "ultima_execucao": "2026-12-06T07:45",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Coordenei o dia: 4 notícias, 1 tutorial, 1 análise, 2 guias de compra e 1 post atualizado."
+      "tarefa": "Escolhi as pautas do dia, passei cada post pela fila de revisão e consertei os blocos que os links novos quebraram."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Fechei 5 pautas de notícia (iOS e WhatsApp, Epic, Spotify Wrapped, Mercado Livre, Logitech) e enchi a fila com 7 pautas."
+      "tarefa": "Achei 4 notícias com fonte: Game Awards, enquete anônima do WhatsApp, Sala de Jogos do YouTube e One UI 9.5 beta 2."
     },
     "curador": {
       "status": "ocioso",
-      "tarefa": "Não fui chamado: nenhum subnicho com menos de 3 produtos ativos."
+      "tarefa": "Não chamei: nenhum subnicho está abaixo de 3 produtos ativos e as pautas travadas não chegam a 3."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi 4 notícias, o tutorial de fone no iPhone, a análise Claude ou GPT e 2 guias de compra."
+      "tarefa": "Escrevi 3 notícias, o tutorial da Alexa, a análise do Redmi Note 14, o guia de fone TWS original e o guia do Starlink."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 8 posts e reforcei os links internos, com backlinks em 10 posts antigos."
+      "tarefa": "Revisei os 7 posts novos, achei links internos e pus links de volta em posts antigos."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Atualizei a lâmpada inteligente com um FAQ novo sobre Matter."
+      "tarefa": "Atualizei o tutorial de liberar espaço no WhatsApp com o atalho novo de armazenamento."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Coloquei foto ou logo nos 8 posts e conferi a capa e os componentes da lâmpada."
+      "tarefa": "Pus foto e blocos nos 7 posts e troquei a capa do tutorial de espaço do WhatsApp."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Pus a escolha principal na 1ª tela dos guias de fone e headset e ajustei a lâmpada inteligente."
+      "tarefa": "Conferi as ofertas: o guia de TWS ficou com 2 cards e o tutorial da Alexa com o Echo Dot na 1ª tela."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei notas às pautas, afiei os compartilhares e escrevi os textos de redes dos 8 posts."
+      "tarefa": "Dei nota às pautas e escrevi os textos de rede de todos os posts do dia."
     },
     "produtor": {
       "status": "ok",
@@ -67,8 +67,8 @@
     },
     "marketing": {
       "status": "ok",
-      "tarefa": "Troquei os produtos da campanha de Natal e gerei os banners.",
-      "ultima_tarefa": "2026-12-04: Natal ajustado, Ano Novo criada; sem cupons"
+      "tarefa": "Conferi Natal e Ano Novo: produtos todos ativos, banners do Natal regerados.",
+      "ultima_tarefa": "2026-12-06: sem cupons novos; Natal no ar; banners conferidos"
     },
     "seg_testador": {
       "status": "ok",
@@ -80,41 +80,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-27",
-      "agente": "seo",
-      "texto": "Revisei os 8 posts novos e liguei com links internos."
-    },
-    {
-      "data": "2026-11-27",
-      "agente": "viral",
-      "texto": "Textos de rede dos 8 posts prontos em data/redes.md."
-    },
-    {
-      "data": "2026-11-27",
-      "agente": "vendas",
-      "texto": "Chamadas de compra leves nos posts novos, sem preço de produto."
-    },
-    {
-      "data": "2026-11-27",
-      "agente": "designer",
-      "texto": "Foto e capa em todos os posts novos."
-    },
-    {
-      "data": "2026-11-27",
-      "agente": "atualizador",
-      "texto": "Atualizei o guia como escolher power bank."
-    },
-    {
-      "data": "2026-11-27",
-      "agente": "seg_publicador",
-      "texto": "Agendei 4 vídeos no TikTok (27/11 19:15 até 29/11 12:15), já com variações de teste"
-    },
-    {
-      "data": "2026-11-27",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: botijao-vazamento fio-no-chao "
-    },
     {
       "data": "2026-11-27",
       "agente": "seg_narrador",
@@ -379,6 +344,41 @@
       "data": "2026-12-05",
       "agente": "seg_narrador",
       "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-12-06",
+      "agente": "pesquisador",
+      "texto": "Trouxe 4 notícias do dia com fonte confirmada."
+    },
+    {
+      "data": "2026-12-06",
+      "agente": "redator",
+      "texto": "Escrevi 7 posts novos, entre notícias, tutorial, análise e guias."
+    },
+    {
+      "data": "2026-12-06",
+      "agente": "seo",
+      "texto": "Revisei os 7 posts e pus links de volta nos antigos."
+    },
+    {
+      "data": "2026-12-06",
+      "agente": "vendas",
+      "texto": "Limitei as ofertas a 2 por post, com a escolha principal na 1ª tela."
+    },
+    {
+      "data": "2026-12-06",
+      "agente": "designer",
+      "texto": "Peguei fotos e montei os blocos visuais dos 7 posts."
+    },
+    {
+      "data": "2026-12-06",
+      "agente": "viral",
+      "texto": "Escrevi os textos de rede dos 7 posts."
+    },
+    {
+      "data": "2026-12-06",
+      "agente": "atualizador",
+      "texto": "Atualizei o tutorial de espaço do WhatsApp."
     }
   ]
 }

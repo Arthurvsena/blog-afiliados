@@ -77,3 +77,7 @@ Vale esperar a versão normal.
 :::veredito
 O limite de duas semanas cobre bem aniversário, lembrete e mensagem de trabalho fora do horário, e dispensa app de terceiro que pede permissões demais. Só não conte com data: até agora, ela não existe.
 :::
+
+## Veja também
+
+Veja também: [WhatsApp permite ocultar quem votou em enquetes](/posts/whatsapp-enquete-anonima-ocultar-votos-como-fazer/).

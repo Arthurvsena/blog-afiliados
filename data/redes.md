@@ -2,6 +2,83 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-06 · WhatsApp permite ocultar quem votou em enquetes: como usar
+Link: https://nexustechai.com.br/posts/whatsapp-enquete-anonima-ocultar-votos-como-fazer/
+- WhatsApp: Dá para esconder quem votou na enquete do grupo do WhatsApp. O limite de 32 pessoas é do @todos, não das enquetes: https://nexustechai.com.br/posts/whatsapp-enquete-anonima-ocultar-votos-como-fazer/
+- X: WhatsApp deixa ocultar quem votou nas enquetes, marcar hora para encerrar e editar a pergunta em até 15 min. O limite de 32 pessoas é do @todos, não da enquete. https://nexustechai.com.br/posts/whatsapp-enquete-anonima-ocultar-votos-como-fazer/
+- Instagram (legenda): Enquete do WhatsApp sem mostrar quem votou.
+  Dá para marcar hora de encerramento e editar em até 15 min.
+  O limite de 32 pessoas é do @todos, não da enquete.
+  Passo a passo no link.
+  #whatsapp #enquete #dicasdetech
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Quer esconder quem votou na enquete do grupo?" [2-8 s] O WhatsApp já deixa ocultar os nomes. [8-14 s] Também dá para marcar hora de encerramento e editar a pergunta em até 15 minutos. [14-17 s] E o limite de 32 pessoas é do @todos, não da enquete. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-06 · YouTube Sala de Jogos: como acessar e jogar de graça
+Link: https://nexustechai.com.br/posts/youtube-sala-de-jogos-como-acessar-celular-pc/
+- WhatsApp: O YouTube tem jogos grátis que rodam sem instalar nada. No celular: aba Mais, depois Sala de Jogos: https://nexustechai.com.br/posts/youtube-sala-de-jogos-como-acessar-celular-pc/
+- X: O YouTube tem uma Sala de Jogos com games grátis sem instalar nada. Celular: aba Mais. PC: Explorar, Mais. O progresso fica na conta Google. https://nexustechai.com.br/posts/youtube-sala-de-jogos-como-acessar-celular-pc/
+- Instagram (legenda): Jogos grátis dentro do YouTube, sem instalar nada.
+  Celular: aba Mais, depois Sala de Jogos.
+  Progresso salvo na conta Google; Premium tira os anúncios.
+  Caminho no PC no link.
+  #youtube #jogosgratis #games
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Tem jogo grátis escondido no YouTube." [2-8 s] Aba Mais, depois Sala de Jogos, no celular. [8-14 s] Não instala nada e o progresso fica na conta Google. [14-17 s] No PC é Explorar, depois Mais. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-06 · Alexa compatível com YouTube Music, Spotify e Netflix?
+Link: https://nexustechai.com.br/posts/alexa-spotify-netflix-youtube-music-como-usar/
+- WhatsApp: Alexa liga no Spotify, mas Netflix só em Echo com tela. YouTube Music não aparece na lista: https://nexustechai.com.br/posts/alexa-spotify-netflix-youtube-music-como-usar/
+- X: Alexa e streaming: Spotify liga em poucos toques, Netflix só nos Echo com tela e o YouTube Music não aparece nas listas que conferi. Passo a passo: https://nexustechai.com.br/posts/alexa-spotify-netflix-youtube-music-como-usar/
+- Instagram (legenda): A Alexa funciona com Spotify, Netflix e YouTube Music?
+  Spotify: sim, vinculando a conta.
+  Netflix: só em Echo com tela, não no Echo Dot.
+  YouTube Music: não aparece nas listas que conferi.
+  #alexa #spotify #echodot
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Sua Alexa toca Spotify, Netflix e YouTube Music?" [2-8 s] Spotify liga em poucos toques. [8-14 s] Netflix só roda em Echo com tela, não no Echo Dot. [14-17 s] E o YouTube Music não aparece nas listas de serviços. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-06 · Review celular Xiaomi Redmi Note 14: vale a pena em 2026?
+Link: https://nexustechai.com.br/posts/review-xiaomi-redmi-note-14-vale-a-pena/
+- WhatsApp: Redmi Note 14 4G: tela AMOLED de 120 Hz e bateria de 5.500 mAh, mas sem 5G e sem NFC. Só em promoção: https://nexustechai.com.br/posts/review-xiaomi-redmi-note-14-vale-a-pena/
+- X: Redmi Note 14 4G em 2026: tela AMOLED de 120 Hz e bateria de 5.500 mAh, mas sem 5G e sem NFC. Só compensa em promoção. Análise (sem teste próprio): https://nexustechai.com.br/posts/review-xiaomi-redmi-note-14-vale-a-pena/
+- Instagram (legenda): Redmi Note 14 ainda vale a pena?
+  Tela AMOLED 120 Hz e bateria de 5.500 mAh.
+  Mas a versão 4G não tem 5G nem NFC.
+  Só em promoção. Análise no link.
+  #redminote14 #xiaomi #celular
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Redmi Note 14 ainda vale a pena em 2026?" [2-8 s] Tela AMOLED de 120 Hz e bateria de 5.500 mAh. [8-14 s] Mas a versão 4G não tem 5G nem NFC. [14-17 s] Só vale em promoção. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-06 · Fone TWS é bom? Como saber se é original antes de comprar
+Link: https://nexustechai.com.br/posts/fone-tws-e-bom-original-como-identificar/
+- WhatsApp: Fone TWS é bom, se for de marca real e homologado. Cinco checagens para não cair em cópia: https://nexustechai.com.br/posts/fone-tws-e-bom-original-como-identificar/
+- X: Fone TWS é bom? Depende de ser de marca real, vendedor confiável e homologação da Anatel. 5 checagens e 4 modelos seguros, sem preço no texto: https://nexustechai.com.br/posts/fone-tws-e-bom-original-como-identificar/
+- Instagram (legenda): Fone TWS é bom ou é cópia?
+  Marca real, vendedor confiável e Anatel.
+  5 checagens antes de comprar.
+  Os 4 modelos que eu olharia primeiro estão no link.
+  #fonetws #bluetooth #comprasonline
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Como saber se seu fone TWS é original?" [2-8 s] Marca real, vendedor confiável e homologação da Anatel. [8-14 s] Uma checagem sozinha não prova nada; são cinco. [14-17 s] Os modelos seguros estão no link da bio. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-06 · Starlink Brasil: como funciona, kit, instalação e limites
+Link: https://nexustechai.com.br/posts/starlink-brasil-como-funciona-guia/
+- WhatsApp: Starlink no Brasil: instala sem técnico, mas o que decide é o céu livre. Kit, limites e o que a Anatel liberou: https://nexustechai.com.br/posts/starlink-brasil-como-funciona-guia/
+- X: Starlink Brasil: antena + roteador + mensalidade. Instala sem técnico, mas precisa de céu livre. A autorização nova da Anatel não acelera a internet agora. https://nexustechai.com.br/posts/starlink-brasil-como-funciona-guia/
+- Instagram (legenda): Como funciona a Starlink no Brasil?
+  Antena no terreno, roteador e mensalidade.
+  Instala sem técnico, mas precisa de céu livre.
+  A nova autorização da Anatel não acelera nada agora.
+  #starlink #internetsatelite #anatel
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Como funciona a Starlink no Brasil?" [2-8 s] Antena no terreno fala com satélite e o roteador espalha o Wi-Fi. [8-14 s] Instala sem técnico, mas precisa de céu livre. [14-17 s] A autorização nova da Anatel não deixa mais rápida agora. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-06 · The Game Awards 2026: como assistir às 21h30 (10/12)
+Link: https://nexustechai.com.br/posts/the-game-awards-2026-como-assistir-horario-disney-plus/
+- WhatsApp: The Game Awards é quinta (10/12), 21h30 em Brasília, de graça no YouTube e na Twitch. O show principal começa às 22h: https://nexustechai.com.br/posts/the-game-awards-2026-como-assistir-horario-disney-plus/
+- X: The Game Awards 2026: quinta (10/12), 21h30 no horário de Brasília, grátis no YouTube e na Twitch. 21h30 é o pré-show; a cerimônia começa às 22h. Disney+ entra pela 1ª vez, mas sem confirmação no Brasil. https://nexustechai.com.br/posts/the-game-awards-2026-como-assistir-horario-disney-plus/
+- Instagram (legenda): The Game Awards 2026 é quinta, 10/12.
+  Pré-show às 21h30, cerimônia às 22h (Brasília).
+  Grátis no YouTube e na Twitch. GTA 6 lidera com 8 indicações.
+  Link na bio.
+  #thegameawards #gta6 #games
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "The Game Awards é quinta, que horas?" [2-8 s] Abre às 21h30 no horário de Brasília, mas é o pré-show. [8-14 s] O show principal começa às 22h, de graça no YouTube e na Twitch. [14-17 s] GTA 6 é o mais indicado, com 8 indicações. [17-20 s] "Detalhes no link da bio."
+
 ## 2026-12-05 · Headset gamer PS5: 4 opções com P3 e bom custo-benefício
 Link: https://nexustechai.com.br/posts/melhores-headsets-gamer-ps5/
 - WhatsApp: Headset gamer pro PS5 sem gastar muito? Quatro modelos com fio plugam direto no controle (P3 de 3,5 mm): Havit, JBL, Redragon e HyperX. Veja o preço atual: https://nexustechai.com.br/posts/melhores-headsets-gamer-ps5/
@@ -362,81 +439,4 @@ Link: https://nexustechai.com.br/posts/samsung-galaxy-a56-vale-a-pena-review/
   Análise completa no link da bio.
   #galaxya56 #samsung #blackfriday
 - TikTok/Reels (roteiro de 20 s): [0-2 s] "Galaxy A56 em promoção? Veja isto antes." [2-8 s] Tela de 120 Hz, IP67 e chip melhor que o do A55. [8-14 s] Mas as câmeras são só ok e o carregador da caixa não usa os 45 W. [14-18 s] Lançou a R$ 2.999; só valia perto de R$ 1.800 a R$ 1.900. [18-20 s] "Análise completa no link da bio."
-
-## 2026-11-30 · Fortnite Capitão X: evento 5 de dezembro às 16h e prêmios
-Link: https://nexustechai.com.br/posts/fortnite-capitao-x-evento-5-dezembro-sem-tempo-horario-recompensas/
-- WhatsApp: Fortnite revela o Capitão X sábado (5/12) às 16h de Brasília. Quem entrar ganha traje dourado. Termine a partida antes das 15h20: https://nexustechai.com.br/posts/fortnite-capitao-x-evento-5-dezembro-sem-tempo-horario-recompensas/
-- X: A Epic promete revelar o Capitão X do Fortnite sábado, 5/12, às 16h (Brasília). Participar dá traje dourado aleatório. A partir das 15h20 as outras listas ficam bloqueadas. https://nexustechai.com.br/posts/fortnite-capitao-x-evento-5-dezembro-sem-tempo-horario-recompensas/
-- Instagram (legenda): Sábado às 16h o Fortnite promete mostrar quem é o Capitão X.
-  Quem entrar no evento ganha um traje dourado aleatório.
-  Tem brinde de login das 11h às 17h.
-  Atenção: às 15h20 as outras partidas travam. Link na bio.
-  #fortnite #capitaox #games
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Sábado o Fortnite promete tirar a máscara do Capitão X." [2-8 s] Evento às 16h de Brasília, uma única vez. [8-14 s] Quem entrar ganha traje dourado aleatório, e o login rende brindes. [14-18 s] Às 15h20 as outras partidas travam, então termine a sua antes. [18-20 s] "Horário e prêmios no link da bio."
-
-## 2026-11-30 · Memória ChatGPT: como desativar (e no Gemini e no Claude)
-Link: https://nexustechai.com.br/posts/memoria-chatgpt-como-desativar-gemini-claude/
-- WhatsApp: ChatGPT, Gemini e Claude guardam memórias suas. Desligar o recurso não apaga o que já foi salvo. Passo a passo dos 3: https://nexustechai.com.br/posts/memoria-chatgpt-como-desativar-gemini-claude/
-- X: Desligar a memória do ChatGPT não apaga o que ele já guardou sobre você, e apagar o chat também não garante. Caminho de cada menu no ChatGPT, Gemini e Claude: https://nexustechai.com.br/posts/memoria-chatgpt-como-desativar-gemini-claude/
-- Instagram (legenda): Você desligou a memória do ChatGPT? Ele ainda lembra do que já salvou.
-  Desligar só para de criar memórias novas. As antigas ficam até você excluir.
-  Mostramos o caminho no ChatGPT, no Gemini e no Claude.
-  Passo a passo no link da bio.
-  #chatgpt #privacidade #ia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Desligou a memória do ChatGPT? Ele ainda lembra de você." [2-8 s] Desligar só impede memórias novas. [8-14 s] As antigas ficam até você excluir cada item, e apagar o chat não basta. [14-18 s] Gemini e Claude têm o mesmo botão, em outro menu. [18-20 s] "Passo a passo no link da bio."
-
-## 2026-11-30 · Google Home com Gemini no Brasil: sem data, idioma ou preço
-Link: https://nexustechai.com.br/posts/google-home-gemini-brasil-chave-digital-wallet-novembro/
-- WhatsApp: O Google Home com Gemini vai chegar ao Brasil, mas o Google não disse data, idioma nem preço. Detalhes: https://nexustechai.com.br/posts/google-home-gemini-brasil-chave-digital-wallet-novembro/
-- X: O Google colocou o Brasil entre os 6 novos países do Gemini for Home, mas não informou data, idioma nem se terá assinatura. A chave digital da porta no Wallet é só para Android. https://nexustechai.com.br/posts/google-home-gemini-brasil-chave-digital-wallet-novembro/
-- Instagram (legenda): Gemini na casa inteligente: o Brasil está na lista.
-  Mas o Google não disse data, idioma nem preço.
-  A chave digital da porta no Wallet é só para Android e exige fechadura compatível.
-  Por enquanto, não compre nada por causa disso. Link na bio.
-  #googlehome #gemini #casainteligente
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "O Gemini vai para a sua casa no Brasil, mas tem um porém." [2-8 s] O Google confirmou o Brasil entre 6 novos países. [8-14 s] Só não disse data, idioma nem se vai cobrar assinatura. [14-18 s] A chave digital da porta no Wallet é só para Android. [18-20 s] "Detalhes no link da bio."
-
-## 2026-11-30 · GTA 6 vendas: 53 milhões na 1ª semana é estimativa
-Link: https://nexustechai.com.br/posts/gta-6-53-milhoes-copias-primeira-semana-alinea/
-- WhatsApp: Circula que GTA 6 vendeu 53 milhões em 1 semana. É estimativa da Alinea, não balanço. O oficial da Take-Two é US$ 3,79 bi no varejo do 1º dia: https://nexustechai.com.br/posts/gta-6-53-milhoes-copias-primeira-semana-alinea/
-- X: GTA 6 teria vendido 53 milhões de cópias em 7 dias, mas é estimativa da Alinea Analytics, sem método divulgado. O que a Take-Two confirmou: US$ 3,79 bi em vendas no varejo no 1º dia. https://nexustechai.com.br/posts/gta-6-53-milhoes-copias-primeira-semana-alinea/
-- Instagram (legenda): 53 milhões de GTA 6 em uma semana? Calma, é estimativa.
-  A Alinea Analytics calcula US$ 4,7 bi, mas não mostrou o método.
-  A Take-Two só confirmou US$ 3,79 bi no varejo do 1º dia.
-  Tabela do que é oficial e do que é palpite no link da bio.
-  #gta6 #games #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "GTA 6 vendeu 53 milhões? Não é bem assim." [2-8 s] Esse número é estimativa da consultoria Alinea, sem método aberto. [8-14 s] O que a Take-Two confirmou: US$ 3,79 bilhões no varejo no primeiro dia. [14-18 s] Total oficial da semana, só no balanço. [18-20 s] "Detalhes no link da bio."
-
-## 2026-11-29 · Tomada inteligente compatível Alexa: 3 modelos para escolher
-Link: https://nexustechai.com.br/posts/melhores-tomadas-inteligentes-alexa/
-- WhatsApp: Tomada inteligente para a Alexa: 10 A, 16 A ou 20 A? Veja qual serve para abajur, ventilador ou carga maior: https://nexustechai.com.br/posts/melhores-tomadas-inteligentes-alexa/
-- X: Tomada inteligente compatível com Alexa: Positivo 16 A, Tapo P110 (10 A) e Novadigital 20 A de embutir, todas nota 4,9 no cadastro. O que decide a compra é a corrente, não o "liga e desliga": https://nexustechai.com.br/posts/melhores-tomadas-inteligentes-alexa/
-- Instagram (legenda): Tomada inteligente: a corrente decide a compra.
-  Positivo 16 A, Tapo P110 de 10 A e Novadigital 20 A de embutir.
-  Cada uma serve para um uso, e ar-condicionado exige ler o manual.
-  Comparativo no link da bio.
-  #casainteligente #alexa #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Tomada inteligente: não compre sem ver isto." [2-8 s] Tapo P110 aguenta 10 A, boa para abajur e roteador. [8-14 s] Positivo tem 16 A, mais folga. Novadigital é de 20 A e vai na parede. [14-18 s] Ar-condicionado: só se o manual aceitar. [18-20 s] "Comparativo no link da bio."
-
-## 2026-11-29 · Headset gamer PC: 4 opções até R$ 200 e o detalhe do plugue
-Link: https://nexustechai.com.br/posts/melhores-headsets-gamer-pc-ate-200/
-- WhatsApp: Vai comprar headset gamer para PC? Olhe o plugue antes. 4 modelos e qual vem com adaptador: https://nexustechai.com.br/posts/melhores-headsets-gamer-pc-ate-200/
-- X: Headset gamer para PC: os 4 modelos (Havit, Redragon, JBL e HyperX) usam P3 de 3,5 mm. Se seu PC tem entrada única, o Havit H2002d vem com adaptador. Comparativo: https://nexustechai.com.br/posts/melhores-headsets-gamer-pc-ate-200/
-- Instagram (legenda): Headset gamer para PC: o plugue decide a compra.
-  Havit, Redragon, JBL e HyperX, todos P3 de 3,5 mm.
-  Só o Havit H2002d traz adaptador para entrada única, pela ficha.
-  Comparativo no link da bio.
-  #headsetgamer #setupgamer #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Antes de comprar headset para PC, olhe isto." [2-8 s] Os 4 modelos usam plugue P3 de 3,5 mm. [8-14 s] Se o PC tem entrada única, precisa de adaptador. [14-18 s] O Havit H2002d vem com um, pela ficha. [18-20 s] "Comparativo no link da bio."
-
-## 2026-11-29 · Nintendo Switch desbloqueado: riscos, garantia e ban
-Link: https://nexustechai.com.br/posts/nintendo-switch-desbloqueado-riscos-garantia-ban/
-- WhatsApp: Vai comprar Switch "desbloqueado" barato? O contrato da Nintendo diz que ele pode ficar inutilizável após uma atualização: https://nexustechai.com.br/posts/nintendo-switch-desbloqueado-riscos-garantia-ban/
-- X: Switch desbloqueado sai mais barato, mas o contrato da Nintendo diz que o console pode ficar permanentemente inutilizável após uma atualização, e modificação fica fora da garantia. Os riscos: https://nexustechai.com.br/posts/nintendo-switch-desbloqueado-riscos-garantia-ban/
-- Instagram (legenda): Switch desbloqueado barato pode sair caro.
-  O contrato da Nintendo diz que o console pode ficar inutilizável após uma atualização.
-  Modificação não autorizada fica fora da garantia.
-  Riscos e sinais de anúncio ruim no link da bio.
-  #nintendoswitch #games #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Switch desbloqueado barato? Leia isto antes." [2-8 s] O contrato da Nintendo diz que pode ficar inutilizável após uma atualização. [8-14 s] Modificação não autorizada fica fora da garantia. [14-18 s] Desconfie de anúncio com "jogos instalados" e sem nota fiscal. [18-20 s] "Riscos completos no link da bio."
 

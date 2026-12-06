@@ -92,3 +92,7 @@ Se a biblioteca está crescendo e você quer jogar com mais conforto, nosso [gui
 :::veredito
 Vale, sem rodeio: um minuto por semana enche a biblioteca de graça.
 :::
+
+## Veja também
+
+Sem querer instalar nada? A [Sala de Jogos do YouTube](/posts/youtube-sala-de-jogos-como-acessar-celular-pc/) tem games grátis direto no app.

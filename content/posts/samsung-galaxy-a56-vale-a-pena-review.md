@@ -133,3 +133,5 @@ Se fechar o A56, lembre que o carregador da caixa é lento: veja o preço do {{l
 **Tem entrada para cartão microSD?** Não, segundo a ficha do Olhar Digital.
 
 **É resistente à água?** Tem IP67, que aguenta poeira e imersão rasa. Não é para mergulhar.
+
+Veja também a [review do Redmi Note 14 4G](/posts/review-xiaomi-redmi-note-14-vale-a-pena/), de outra faixa de preço.

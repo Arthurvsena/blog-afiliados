@@ -73,3 +73,7 @@ Se o celular novo vier sem carregador na caixa, vale já separar um. Nosso [guia
 :::veredito
 Na minha leitura, o Galaxy A57 perto de R$ 1.800 e o Moto G86 perto de R$ 1.500 são os mais interessantes, pelo que o Canaltech aponta. Acima da meta, espere: celular de faixa intermediária costuma voltar a cair.
 :::
+
+## Veja também
+
+Quer um intermediário mais barato? Veja a [review do Redmi Note 14](/posts/review-xiaomi-redmi-note-14-vale-a-pena/).

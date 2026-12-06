@@ -7,8 +7,10 @@ palavras_secundarias: ["whatsapp lotou a memória do celular", "liberar espaço 
 editoria: tutoriais
 tipo: tutorial
 publicado: 2026-11-01 10:00
-atualizado: 2026-11-01
+atualizado: 2026-12-06
 fontes:
+  - nome: "Meta: resumo de novos recursos do WhatsApp (março de 2026)"
+    url: "https://about.fb.com/br/news/2026/03/resumo-de-novos-recursos-libere-espaco-use-varias-contas-faca-transferencias-entre-plataformas-e-muito-mais/"
   - nome: "Central de Ajuda do WhatsApp: como liberar espaço de armazenamento"
     url: "https://faq.whatsapp.com/816636962486822/"
   - nome: "Central de Ajuda do WhatsApp: como parar de salvar mídias no celular"
@@ -29,9 +31,9 @@ faq:
     resposta: "O mesmo arquivo pode estar guardado também na galeria do celular. Apague essa cópia lá para o espaço ser liberado de fato."
 imagem:
   arquivo: como-liberar-espaco-whatsapp-android-iphone.jpg
-  credito: Gannu03/Wikimedia Commons
-  licenca: CC BY-SA 4.0
-  fonte: https://commons.wikimedia.org/wiki/File:OnePlus_Nord_smartphone_displaying_Android_home_screen.jpg
+  credito: 'Logo: WhatsApp (Wikimedia Commons)'
+  licenca: Public domain
+  fonte: https://commons.wikimedia.org/wiki/File:WhatsApp_Logo.svg
 ---
 Como liberar espaço no WhatsApp sem perder conversas? Use o **Gerenciar armazenamento**: ele mostra o que mais pesa e deixa você apagar só a mídia, com o texto intacto. Dá para fazer em uns cinco minutos, no Android e no iPhone.
 
@@ -68,6 +70,8 @@ Pronto, o diagnóstico está feito. Agora vem a limpeza.
 10. **Use** o filtro no canto superior direito para separar mídia recente, antiga ou pesada, e apague o que sobrou.
 
 O pulo do gato é começar pelos grupos mais pesados. Em geral, três ou quatro conversas respondem pela maior parte do espaço.
+
+Atalho para uma conversa só: em março de 2026, a Meta anunciou que dá para tocar no nome da conversa e escolher "Gerenciar armazenamento" para achar e apagar os arquivos grandes dela, sem excluir o histórico. A própria Meta diz que o recurso está sendo liberado aos poucos, então ele pode não aparecer no seu app ainda. Se não aparecer, o caminho pelas configurações segue valendo.
 
 Vale lembrar: apagar aqui remove só a mídia. As mensagens de texto ficam como estavam.
 

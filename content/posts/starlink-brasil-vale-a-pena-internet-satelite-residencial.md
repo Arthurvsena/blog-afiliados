@@ -144,3 +144,7 @@ Some o kit e doze mensalidades e divida por 12. Esse é o custo real por mês pa
 :::veredito
 Vale a pena se a fibra não chega até você. Se chega, não vale. Confirme preço, kit e plano no site da Starlink pelo seu endereço antes de contratar, porque os números mudam rápido.
 :::
+
+## Veja também
+
+Para entender a parte técnica, veja [Starlink Brasil: como funciona](/posts/starlink-brasil-como-funciona-guia/).

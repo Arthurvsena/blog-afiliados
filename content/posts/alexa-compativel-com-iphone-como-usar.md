@@ -139,3 +139,5 @@ Qual comprar?
 - Se você quer começar com iPhone e falar com a Alexa em casa, vá de {{link:amazon-echo-dot-5|ver o preço do Echo Dot 5}}.
 - Se já tem o Echo e quer ligar e desligar aparelhos, veja a {{link:positivo-smart-plug-max-16a|tomada Positivo Smart Plug Max}}.
 - Se quer controlar a luz por voz, veja a {{link:intelbras-ews-410|lâmpada Intelbras EWS 410}}.
+
+Também útil: [Alexa compatível com YouTube Music, Spotify e Netflix](/posts/alexa-spotify-netflix-youtube-music-como-usar/).

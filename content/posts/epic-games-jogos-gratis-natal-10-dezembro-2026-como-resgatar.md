@@ -59,3 +59,7 @@ Faltam três coisas: qual é o primeiro jogo, quantos serão no total e se algum
 Na minha leitura, vale deixar a conta pronta e conferir a loja às 13h do dia 10. Resgatar não custa nada, e o jogo fica na biblioteca mesmo depois do fim da oferta. O pulo do gato é não baixar tudo no impulso: pegue, e só instale o que você realmente vai jogar. Disco cheio é o presente de Natal que ninguém pediu.
 
 Para comparar com a rodada semanal que antecede a maratona, veja os [jogos grátis da Epic de 26/11 a 3/12](/posts/epic-games-firestone-bread-and-fred-gratis-26-novembro-3-dezembro/). Se vai jogar no console, confira também o [headset gamer PS5 com bom custo-benefício](/posts/melhores-headsets-gamer-ps5/).
+
+Veja também: [como assistir ao The Game Awards 2026](/posts/the-game-awards-2026-como-assistir-horario-disney-plus/).
+
+Para jogar sem instalar, veja a [Sala de Jogos do YouTube](/posts/youtube-sala-de-jogos-como-acessar-celular-pc/).

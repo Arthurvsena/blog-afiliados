@@ -87,3 +87,7 @@ Se for jogar os indicados e quiser melhorar o setup sem gastar muito, veja nosso
 :::veredito
 Na minha leitura, o GTA 6 é o favorito natural a Jogo do Ano: lidera as indicações, tem nota 99 no Metacritic e acabou de sair. Mas o júri é global e o campo é forte, com Zelda e Resident Evil Requiem na disputa.
 :::
+
+## Veja também
+
+Veja também: [horário no Brasil e onde assistir ao The Game Awards 2026](/posts/the-game-awards-2026-como-assistir-horario-disney-plus/).

@@ -107,3 +107,4 @@ Usar foto de terceiros em figurinha que circula em grupo pode dar problema. As d
 - [Como configurar a transcrição de áudio no WhatsApp](/posts/como-transcrever-audio-whatsapp-ativar/)
 - [Verificação em duas etapas no WhatsApp: como ativar](/posts/whatsapp-confirmacao-duas-etapas-como-ativar/)
 - [WhatsApp clonado: o que fazer agora, passo a passo](/posts/whatsapp-clonado-o-que-fazer-passo-a-passo/)
+- [WhatsApp permite ocultar quem votou em enquetes: como usar](/posts/whatsapp-enquete-anonima-ocultar-votos-como-fazer/)

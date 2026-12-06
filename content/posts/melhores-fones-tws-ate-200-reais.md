@@ -178,3 +178,7 @@ Para quem tem até R$ 200, {{link:qcy-t13|o QCY T13 ENC}} é a compra mais segur
 :::veredito
 QCY T13 ENC como padrão, Havit TW969 Lite para jogo, QCY T17 para bateria por carga e Philips para quem quer marca.
 :::
+
+## Veja também
+
+Desconfia da procedência? Veja [como saber se um fone TWS é original](/posts/fone-tws-e-bom-original-como-identificar/).
