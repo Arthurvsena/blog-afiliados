@@ -339,11 +339,17 @@
   },
   {
    "slug": "os-magos-e-a-estrela",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-07",
+   "release": "biblia-2026-12-07",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "jesus-aos-12-anos-no-templo",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-07",
+   "release": "biblia-2026-12-07",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "a-agua-que-virou-vinho",
