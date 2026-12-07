@@ -119,3 +119,5 @@ Configurar o Echo Dot é simples: app, tomada, Wi-Fi e um comando de teste. Se t
 ## Veja também
 
 Como próximo passo, veja se a [Alexa é compatível com Spotify, Netflix e YouTube Music](/posts/alexa-spotify-netflix-youtube-music-como-usar/).
+
+Próximo passo: [controle o ar-condicionado pela Alexa](/posts/alexa-compativel-ar-condicionado-como-controlar/).

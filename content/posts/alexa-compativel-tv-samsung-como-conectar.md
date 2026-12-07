@@ -92,3 +92,7 @@ Na minha leitura, quem tem TV Samsung de 2020 em diante nem precisa pensar em Ec
 :::dica Quer ir além da TV?
 Se a ideia é pôr a casa nas rotinas da Alexa, uma lâmpada é o começo mais barato. A {{link:intelbras-ews-410|lâmpada Intelbras EWS 410}} é anunciada com Alexa e funciona por Wi-Fi. Veja o preço atual antes de decidir, e se quiser comparar opções, passe pelo [guia de casa inteligente](/categoria/casa-inteligente/).
 :::
+
+## Veja também
+
+Também dá para comandar o split: veja [Alexa compatível com ar-condicionado](/posts/alexa-compativel-ar-condicionado-como-controlar/).

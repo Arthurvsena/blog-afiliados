@@ -7951,8 +7951,10 @@
     "tipo": "guia",
     "produtos_necessarios": 0,
     "motivo": "Guia sem produto, forca 2,67, sem post. Linkar para os posts de Alexa e Echo Dot (card amazon-echo-dot-5). Confirmar método (Wi-Fi nativo x controle IR) na Amazon e nos fabricantes.",
-    "status": "pendente",
-    "criada": "2026-12-05"
+    "status": "publicada",
+    "criada": "2026-12-05",
+    "viral": 3,
+    "post": "alexa-compativel-ar-condicionado-como-controlar"
   },
   {
     "id": "qual-melhor-ia-claude-ou-gpt",
@@ -7994,8 +7996,10 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Tutorial perene, sem post; liga com o post de repetidor de Wi-Fi já publicado (links internos). Forca baixa, mas pouca concorrência de cauda longa se incluir senha, canal e 2,4 x 5 GHz.",
-    "status": "pendente",
-    "criada": "2026-12-05"
+    "status": "publicada",
+    "criada": "2026-12-05",
+    "viral": 3,
+    "post": "como-configurar-roteador-wifi-passo-a-passo"
   },
   {
     "id": "whatsapp-enquete-anonima-ocultar-votos-como-fazer",
@@ -8123,8 +8127,371 @@
     "produtos_necessarios": 0,
     "motivo": "Beta 2 (02/12) corrige bugs de estabilidade, Bluetooth, biometria facial no S26/S26+/S26 Ultra; Brasil não está na lista de países, segundo Oficina da Net (confirmar na página da Samsung BR, que não abriu na pesquisa). Linkar para one-ui-9-quais-galaxy-recebem e samsung-app-lock-one-ui-9-5; não prometer data para o Brasil. Cuidado com canibalizar o post de One UI 9.",
     "prioridade": "hoje",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-06",
-    "viral": 3
+    "viral": 3,
+    "post": "one-ui-9-5-beta-2-galaxy-s26-brasil-fora-o-que-corrige"
+  },
+  {
+    "id": "discord-lives-liberadas-maiores-18-brasil-verificacao-idade",
+    "titulo": "Discord: Justiça libera lives só para maiores de 18 no Brasil",
+    "palavra_chave": "discord lives brasil",
+    "secundarias": [
+      "discord live liberada",
+      "discord verificação de idade"
+    ],
+    "fontes_termo": [],
+    "forca": 0,
+    "editoria": "tecnologia",
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "fontes": [
+      {
+        "nome": "CNN Brasil",
+        "url": "https://cnnbrasil.com.br/politica/justica-libera-lives-no-discord-para-maiores-de-18-anos"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/mercado/justica-libera-lives-do-discord-no-brasil-sob-vigilancia-policial-e-multa-milionaria/"
+      },
+      {
+        "nome": "Band",
+        "url": "https://www.band.com.br/politica/justica-libera-lives-no-discord-so-para-maiores-de-18-anos-sob-multa"
+      }
+    ],
+    "prioridade": "hoje",
+    "motivo": "Decisão da Justiça Federal do DF em 3/12 libera parcialmente as lives após cerca de 4 meses de suspensão da ANPD; só adultos com idade verificada. Dizer que a página do Discord ainda lista vídeo como indisponível sem data (Canaltech). Afeta muito gamer e pais.",
+    "status": "publicada",
+    "criada": "2026-12-07",
+    "viral": 4,
+    "post": "discord-lives-liberadas-maiores-18-brasil-verificacao-idade"
+  },
+  {
+    "id": "path-of-exile-2-versao-1-0-gratis-11-dezembro-ps5-xbox-pc",
+    "titulo": "Path of Exile 2 sai do acesso antecipado em 11/12 e fica grátis",
+    "palavra_chave": "path of exile 2",
+    "secundarias": [
+      "path of exile 2 grátis",
+      "poe 2 1.0 data"
+    ],
+    "fontes_termo": [],
+    "forca": 0,
+    "editoria": "games",
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "fontes": [
+      {
+        "nome": "Epic Games Store (comunicado GGG)",
+        "url": "https://store.epicgames.com/news/path-of-exile-2-1-0-release-date-free-to-play-december-11"
+      },
+      {
+        "nome": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/08/path-of-exile-2-reaches-1-0-on-11th-december-goes-free-to-play-on-ps5"
+      },
+      {
+        "nome": "GamingOnLinux",
+        "url": "https://www.gamingonlinux.com/2026/11/path-of-exile-2-releases-december-11-with-a-huge-update-it-goes-free-to-play/"
+      }
+    ],
+    "prioridade": "hoje",
+    "motivo": "Versão 1.0 em 11/12 (PST) para PC, PS5 e Xbox Series, free to play, classes Shadow e Duelist e liga Conquerors of Wraeclast; ressalva da Notebookcheck de conteúdo faltando. Jogo grátis atrai busca; conferir horário Brasil.",
+    "status": "publicada",
+    "criada": "2026-12-07",
+    "viral": 4,
+    "post": "path-of-exile-2-versao-1-0-gratis-11-dezembro-ps5-xbox-pc"
+  },
+  {
+    "id": "chatgpt-dots-agentes-pessoais-plus-chegam-brasil",
+    "titulo": "ChatGPT Dots: agentes pessoais chegam ao Plus; e no Brasil?",
+    "palavra_chave": "chatgpt dots",
+    "secundarias": [
+      "dots openai",
+      "agente pessoal chatgpt"
+    ],
+    "fontes_termo": [],
+    "forca": 0,
+    "editoria": "inteligencia-artificial",
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "fontes": [
+      {
+        "nome": "OpenAI (notas de versão do ChatGPT)",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      },
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/openai-libera-agentes-pessoais-do-chatgpt-para-mais-assinantes-veja-novidades"
+      },
+      {
+        "nome": "Fast Company Brasil",
+        "url": "https://fastcompanybrasil.com/ia/openai-amplia-acesso-dots-assistentes-ia-chatgpt/"
+      }
+    ],
+    "prioridade": "hoje",
+    "motivo": "Expansão dos Dots em 2/12 ao Plus (US$ 20/mês), Enterprise e Europa, com app móvel reformulado; Brasil não citado explicitamente, então verificar nas notas da OpenAI e dizer o que está confirmado. Compras com a Carteira só nos EUA. Limites de uso podem estourar no Plus.",
+    "status": "publicada",
+    "criada": "2026-12-07",
+    "viral": 3,
+    "post": "chatgpt-dots-agentes-pessoais-plus-chegam-brasil"
+  },
+  {
+    "id": "anatel-canal-oficial-teste-velocidade-banda-larga-prazo-marco-2027",
+    "titulo": "Anatel mantém teste de velocidade por Wi-Fi no canal oficial; operadoras têm até março de 2027",
+    "palavra_chave": "velocidade internet contratada anatel",
+    "secundarias": [
+      "teste de velocidade anatel",
+      "banda larga abaixo do contratado"
+    ],
+    "fontes_termo": [],
+    "forca": 0,
+    "editoria": "tecnologia",
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "fontes": [
+      {
+        "nome": "Convergência Digital",
+        "url": "https://convergenciadigital.com.br/?p=57466"
+      },
+      {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/"
+      },
+      {
+        "nome": "Anatel (referência da regra de velocidade)",
+        "url": "https://www.gov.br/anatel/pt-br"
+      }
+    ],
+    "prioridade": "hoje",
+    "motivo": "Conselho Diretor de 4/12 aprovou novo cronograma do canal oficial (feito com o NIC.br); manteve Wi-Fi nos testes e rejeitou pedido de operadoras sobre tolerância; medição abaixo do contratado não é descumprimento por si só. Só uma fonte detalha: confirmar a página da Anatel antes de publicar; tratar prazo como informado por Convergência Digital. Serviço com efeito no dia a dia.",
+    "status": "publicada",
+    "criada": "2026-12-07",
+    "viral": 4,
+    "post": "anatel-canal-oficial-teste-velocidade-banda-larga-prazo-marco-2027"
+  },
+  {
+    "id": "como-configurar-chromecast-espelhar-celular-na-tv",
+    "titulo": "Como configurar o Chromecast e espelhar o celular na TV",
+    "palavra_chave": "como configurar chromecast",
+    "secundarias": [
+      "como configurar original chromecast"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.17,
+    "editoria": "tutoriais",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Dúvida pura com 2 variações reais; 'espelhar celular na TV' não está no palavras.json, entra como subtítulo/H2 sem ser palavra-chave.",
+    "status": "pendente",
+    "criada": "2026-12-07"
+  },
+  {
+    "id": "como-configurar-impressora-imprimir-frente-e-verso",
+    "titulo": "Como imprimir frente e verso (duplex) no Windows e no celular",
+    "palavra_chave": "como configurar para imprimir frente e verso",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.33,
+    "editoria": "tutoriais",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Dúvida recorrente, intenção de resolver; tutorial passo a passo, complementa a pauta da Epson L3250.",
+    "status": "pendente",
+    "criada": "2026-12-07"
+  },
+  {
+    "id": "como-configurar-controle-de-portao-eletronico",
+    "titulo": "Como configurar o controle do portão eletrônico: copiar e cadastrar",
+    "palavra_chave": "como configurar controle de portão eletrônico",
+    "secundarias": [
+      "como configurar controle de portão",
+      "motor portao eletronico como configurar controle"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.5,
+    "editoria": "tutoriais",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Três variações reais da mesma dúvida; pouca concorrência de grandes portais.",
+    "status": "pendente",
+    "criada": "2026-12-07"
+  },
+  {
+    "id": "como-configurar-controle-universal-tv-ar",
+    "titulo": "Como configurar controle universal para TV e ar-condicionado",
+    "palavra_chave": "como configurar controle universal",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.08,
+    "editoria": "tutoriais",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Dúvida de uso e ponte para casa inteligente (controle IR com Alexa).",
+    "status": "pendente",
+    "criada": "2026-12-07"
+  },
+  {
+    "id": "como-criar-outro-email-gmail-conta-nova",
+    "titulo": "Como criar outro e-mail (Gmail) sem perder o atual",
+    "palavra_chave": "como fazer outro email",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.0,
+    "editoria": "tutoriais",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Tutorial básico de conta; a variação 'remover conta Google do celular' pedida não existe em palavras.json, cobrir como seção do post.",
+    "status": "pendente",
+    "criada": "2026-12-07"
+  },
+  {
+    "id": "atualizacao-android-com-problemas-o-que-fazer",
+    "titulo": "Atualização do Android com problemas: bateria, travadas e como voltar",
+    "palavra_chave": "atualização android com problemas",
+    "secundarias": [
+      "atualização android consumindo bateria"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.83,
+    "editoria": "tecnologia",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Duas buscas reais; tutorial de solução com fonte oficial do Google/Samsung.",
+    "status": "pendente",
+    "criada": "2026-12-07"
+  },
+  {
+    "id": "instalar-inteligencia-artificial-no-celular-passo-a-passo",
+    "titulo": "Como instalar inteligência artificial no celular, passo a passo",
+    "palavra_chave": "instalar inteligência artificial no celular",
+    "secundarias": [
+      "inteligência artificial para celular grátis",
+      "inteligência artificial gratuita para celular"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.83,
+    "editoria": "inteligencia-artificial",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Termo com 3 variações, ainda sem cobertura direta; links internos para posts de IA grátis.",
+    "status": "pendente",
+    "criada": "2026-12-07"
+  },
+  {
+    "id": "ia-gratis-em-portugues-quais-usar",
+    "titulo": "IA grátis em português: 6 opções para usar hoje",
+    "palavra_chave": "ia grátis em português",
+    "secundarias": [
+      "ia grátis online"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.83,
+    "editoria": "analises",
+    "tipo": "analise",
+    "produtos_necessarios": 0,
+    "motivo": "Termo sem cobertura; análise comparativa de ferramentas, conferir planos grátis nas páginas oficiais.",
+    "status": "pendente",
+    "criada": "2026-12-07"
+  },
+  {
+    "id": "vale-a-pena-trocar-bateria-do-iphone",
+    "titulo": "Vale a pena trocar a bateria do iPhone? Quando compensa",
+    "palavra_chave": "vale a pena trocar a bateria do iphone",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.0,
+    "editoria": "analises",
+    "tipo": "analise",
+    "produtos_necessarios": 0,
+    "motivo": "Intenção de compra/serviço; Apple Suporte como fonte; liga com posts de iPhone 11 a 14.",
+    "status": "publicada",
+    "criada": "2026-12-07",
+    "post": "vale-a-pena-trocar-bateria-do-iphone"
+  },
+  {
+    "id": "review-celular-poco-vale-a-pena",
+    "titulo": "Celular Poco vale a pena? Análise da linha no Brasil",
+    "palavra_chave": "review celular poco",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.33,
+    "editoria": "analises",
+    "tipo": "analise",
+    "produtos_necessarios": 0,
+    "motivo": "Linha Poco tem post de HyperOS e fila de Xiaomi; termo sem cobertura. Confirmar modelos vendidos no Brasil.",
+    "status": "pendente",
+    "criada": "2026-12-07"
+  },
+  {
+    "id": "review-celular-infinix-vale-a-pena",
+    "titulo": "Celular Infinix vale a pena? Análise e para quem serve",
+    "palavra_chave": "review celular infinix",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.5,
+    "editoria": "analises",
+    "tipo": "analise",
+    "produtos_necessarios": 0,
+    "motivo": "Termo sem cobertura; marca de entrada com busca crescente, verificar presença no Brasil.",
+    "status": "pendente",
+    "criada": "2026-12-07"
+  },
+  {
+    "id": "review-celular-oppo-vale-a-pena",
+    "titulo": "Celular Oppo vale a pena no Brasil? Análise da linha A e Reno",
+    "palavra_chave": "review celular oppo",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.83,
+    "editoria": "analises",
+    "tipo": "analise",
+    "produtos_necessarios": 0,
+    "motivo": "Complementa a notícia de Black Friday da Oppo; termo sem cobertura.",
+    "status": "pendente",
+    "criada": "2026-12-07"
+  },
+  {
+    "id": "smartwatch-barato-com-gps-qual-comprar",
+    "titulo": "Smartwatch barato com GPS: o que olhar antes de comprar",
+    "palavra_chave": "smartwatch barato com gps",
+    "secundarias": [
+      "smartwatch barato com gps integrado",
+      "smartwatch barato para corrida",
+      "smartwatch barato gps strava"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 2.92,
+    "editoria": "smartwatches-smartbands",
+    "tipo": "guia",
+    "produtos_necessarios": 0,
+    "motivo": "Intenção de compra, cauda longa, 10 produtos ativos (Amazfit etc.) para os links internos.",
+    "status": "publicada",
+    "criada": "2026-12-07",
+    "post": "smartwatch-barato-com-gps-qual-comprar"
   }
 ]

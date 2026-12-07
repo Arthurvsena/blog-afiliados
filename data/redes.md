@@ -2,6 +2,105 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-07 · Smartwatch barato com GPS: 3 com GPS integrado e nota 4,9
+Link: https://nexustechai.com.br/posts/smartwatch-barato-com-gps-qual-comprar/
+- WhatsApp: Smartwatch barato com GPS: cuidado, muito anúncio escreve "GPS" e o relógio usa o do celular. 3 opções com GPS integrado e nota 4,9: https://nexustechai.com.br/posts/smartwatch-barato-com-gps-qual-comprar/
+- X: Muita pulseira barata não tem GPS próprio. Se você quer correr sem o celular, a ficha precisa dizer "GPS integrado". 3 relógios com nota 4,9 e o que conferir antes de comprar: https://nexustechai.com.br/posts/smartwatch-barato-com-gps-qual-comprar/
+- Instagram (legenda): Quer correr sem levar o celular?
+  Procure "GPS integrado" na ficha, não só "GPS".
+  3 relógios com nota 4,9 entre compradores.
+  Guia completo no link da bio.
+  #smartwatch #corrida #gps
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Smartwatch barato com GPS: um detalhe da ficha muda tudo." [2-8 s] GPS integrado grava o percurso sem o celular; "GPS conectado" depende dele. [8-14 s] 3 opções: Amazfit Bip 6, Redmi Watch 5 Lite e Amazfit Active 2, todas com nota 4,9. [14-17 s] GPS gasta bateria: espere menos que o número do anúncio. [17-20 s] "Guia completo no link da bio."
+
+## 2026-12-07 · Alexa compatível com ar-condicionado: o seu tem Wi-Fi?
+Link: https://nexustechai.com.br/posts/alexa-compativel-ar-condicionado-como-controlar/
+- WhatsApp: Dá para ligar o ar-condicionado pela Alexa, mas depende de um detalhe: o seu tem Wi-Fi? Se não tem, ainda dá com um controle infravermelho: https://nexustechai.com.br/posts/alexa-compativel-ar-condicionado-como-controlar/
+- X: A Alexa liga o ar-condicionado, mas só direto se ele tiver Wi-Fi e app da marca. Split comum precisa de controle universal infravermelho. Os dois caminhos, passo a passo: https://nexustechai.com.br/posts/alexa-compativel-ar-condicionado-como-controlar/
+- Instagram (legenda): Seu ar-condicionado tem Wi-Fi?
+  Se tem, vincule o app da marca à Alexa.
+  Se não tem, um controle infravermelho com Wi-Fi resolve.
+  Guia completo no link da bio.
+  #alexa #casainteligente #arcondicionado
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu ar-condicionado obedece à Alexa? Depende de um detalhe." [2-8 s] Com Wi-Fi: vincule o app da marca à Alexa. [8-14 s] Sem Wi-Fi: controle universal infravermelho com Wi-Fi. [14-17 s] Cuidado: tomada inteligente não resolve. [17-20 s] "Guia completo no link da bio."
+
+## 2026-12-07 · Vale a pena trocar a bateria do iPhone? Quando compensa
+Link: https://nexustechai.com.br/posts/vale-a-pena-trocar-bateria-do-iphone/
+- WhatsApp: Seu iPhone dura cada vez menos? Veja a Saúde da Bateria: perto de 80%, a troca costuma compensar. Quando vale e quando é melhor trocar de aparelho: https://nexustechai.com.br/posts/vale-a-pena-trocar-bateria-do-iphone/
+- X: Bateria do iPhone acabando antes do fim do dia? Ajustes > Bateria > Saúde da Bateria. Perto de 80% ou com desligamentos do nada, a troca costuma valer se o aparelho ainda é bom. https://nexustechai.com.br/posts/vale-a-pena-trocar-bateria-do-iphone/
+- Instagram (legenda): Antes de comprar iPhone novo, abra Ajustes > Bateria.
+  Se a saúde está perto de 80%, a troca pode resolver.
+  Mas só vale se o aparelho ainda recebe atualização.
+  Análise completa no link da bio.
+  #iphone #bateria #apple
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu iPhone não precisa de troca, só de bateria nova. Talvez." [2-8 s] Abra Ajustes, Bateria, Saúde da Bateria. [8-14 s] Perto de 80% ou desligando sozinho: a troca faz sentido. [14-17 s] Se o iPhone já está sem atualização, compare com trocar de aparelho. [17-20 s] "Análise completa no link da bio."
+
+## 2026-12-07 · Como configurar roteador novo em 15 minutos: passo a passo
+Link: https://nexustechai.com.br/posts/como-configurar-roteador-wifi-passo-a-passo/
+- WhatsApp: Roteador novo? Em 15 minutos você deixa tudo certo: troque a senha de admin e atualize o firmware. Passo a passo: https://nexustechai.com.br/posts/como-configurar-roteador-wifi-passo-a-passo/
+- X: Internet "pegou" no roteador novo e você parou? Ele ainda está com a senha e o software de fábrica. Passo a passo de 15 minutos: painel, senha de admin, Wi-Fi 2,4 e 5 GHz e firmware. https://nexustechai.com.br/posts/como-configurar-roteador-wifi-passo-a-passo/
+- Instagram (legenda): Roteador novo funcionando não é roteador configurado.
+  A senha de admin continua a de fábrica.
+  Separe 2,4 e 5 GHz e atualize o firmware.
+  Passo a passo completo no link da bio.
+  #wifi #roteador #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu roteador novo ainda está com a senha de fábrica." [2-8 s] Entre no painel pelo endereço da etiqueta. [8-14 s] Troque a senha de admin e separe o Wi-Fi 2,4 e 5 GHz. [14-17 s] Atualize o firmware sem desligar o aparelho. [17-20 s] "Passo a passo no link da bio."
+
+## 2026-12-07 · ChatGPT Dots chega ao Plus, mas o Brasil não aparece
+Link: https://nexustechai.com.br/posts/chatgpt-dots-agentes-pessoais-plus-chegam-brasil/
+- WhatsApp: O ChatGPT Dots (agentes que trabalham sozinhos) chegou ao Plus, mas a OpenAI não cita o Brasil. Antes de assinar, veja o que está confirmado: https://nexustechai.com.br/posts/chatgpt-dots-agentes-pessoais-plus-chegam-brasil/
+- X: A OpenAI levou os Dots, agentes pessoais do ChatGPT, ao plano Plus em 2/12. Valem "regiões com suporte", sem lista de países. O Brasil não está confirmado. Compras pela Carteira, só nos EUA. https://nexustechai.com.br/posts/chatgpt-dots-agentes-pessoais-plus-chegam-brasil/
+- Instagram (legenda): Os agentes Dots do ChatGPT chegaram ao Plus.
+  Mas as notas da OpenAI não citam o Brasil.
+  Compras pela Carteira, só nos EUA por enquanto.
+  Abra o app e confira antes de assinar.
+  #chatgpt #openai #inteligenciaartificial
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "O ChatGPT agora tem agente que trabalha sozinho. Mas e no Brasil?" [2-8 s] Os Dots chegaram ao plano Plus em 2 de dezembro. [8-14 s] A OpenAI fala só em "regiões com suporte", sem listar países. [14-17 s] Brasil não confirmado. Confira no app antes de pagar. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-07 · Android atualização Samsung: beta 2 do S26 sem o Brasil
+Link: https://nexustechai.com.br/posts/one-ui-9-5-beta-2-galaxy-s26-brasil-fora-o-que-corrige/
+- WhatsApp: A Samsung liberou a beta 2 da One UI 9.5 para o Galaxy S26, com 10 correções. O Brasil ficou de fora de novo: https://nexustechai.com.br/posts/one-ui-9-5-beta-2-galaxy-s26-brasil-fora-o-que-corrige/
+- X: Samsung liberou a 2ª beta da One UI 9.5 para o Galaxy S26: 10 correções, nenhum recurso novo. O Brasil não aparece entre os países citados e não há data. https://nexustechai.com.br/posts/one-ui-9-5-beta-2-galaxy-s26-brasil-fora-o-que-corrige/
+- Instagram (legenda): A beta 2 da One UI 9.5 chegou ao Galaxy S26.
+  São 10 correções e nenhuma função nova.
+  O Brasil segue fora da lista de países.
+  Sem data da Samsung para chegar aqui.
+  #samsung #oneui #galaxys26
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu Galaxy S26 ainda não recebe essa atualização." [2-8 s] A Samsung liberou a beta 2 da One UI 9.5. [8-14 s] São 10 correções, sem recurso novo. [14-17 s] O Brasil não está na lista e não há data. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-07 · Velocidade internet contratada Anatel: Wi-Fi vale, 80% não
+Link: https://nexustechai.com.br/posts/anatel-canal-oficial-teste-velocidade-banda-larga-prazo-marco-2027/
+- WhatsApp: A Anatel negou o pedido das operadoras: o teste oficial de velocidade vai valer no Wi-Fi e 80% do contratado não basta. Prazo das empresas: março de 2027: https://nexustechai.com.br/posts/anatel-canal-oficial-teste-velocidade-banda-larga-prazo-marco-2027/
+- X: Anatel recusou os dois pedidos das operadoras: tirar o Wi-Fi do teste oficial de velocidade e aceitar 80% do contratado. Prazo para as empresas se adaptarem vai até março de 2027. Ainda sem data para o consumidor testar. https://nexustechai.com.br/posts/anatel-canal-oficial-teste-velocidade-banda-larga-prazo-marco-2027/
+- Instagram (legenda): A Anatel negou o que as operadoras queriam.
+  O teste oficial de velocidade vai valer no Wi-Fi.
+  E 80% da velocidade contratada não conta como cumprido.
+  Prazo das operadoras: março de 2027.
+  #anatel #internet #bandalarga
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "A Anatel negou o pedido das operadoras de internet." [2-8 s] Elas queriam tirar o Wi-Fi do teste de velocidade. [8-14 s] E aceitar 80% do contratado. Os dois pedidos foram negados. [14-17 s] Prazo das empresas: março de 2027. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-07 · Path of Exile 2 sai do acesso antecipado em 11/12 e fica grátis
+Link: https://nexustechai.com.br/posts/path-of-exile-2-versao-1-0-gratis-11-dezembro-ps5-xbox-pc/
+- WhatsApp: Path of Exile 2 fica grátis em 11/12 no PC, PS5 e Xbox, com campanha completa e 2 classes novas. Horário ainda não saiu: https://nexustechai.com.br/posts/path-of-exile-2-versao-1-0-gratis-11-dezembro-ps5-xbox-pc/
+- X: Path of Exile 2 sai do acesso antecipado em 11/12 e vira free to play no PC, PS5 e Xbox Series. Vem com Atos 5 e 6, duas classes novas e liga de 100 castelos. Horário ainda não anunciado. https://nexustechai.com.br/posts/path-of-exile-2-versao-1-0-gratis-11-dezembro-ps5-xbox-pc/
+- Instagram (legenda): Path of Exile 2 vai ficar grátis no dia 11/12.
+  Versão 1.0 no PC, PS5 e Xbox Series, com Atos 5 e 6.
+  Duas classes novas: Shadow e Duelist.
+  O horário exato ainda não saiu.
+  #pathofexile2 #games #gratis
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Path of Exile 2 vai ficar de graça." [2-8 s] Dia 11/12 sai do acesso antecipado no PC, PS5 e Xbox. [8-14 s] Campanha completa, Atos 5 e 6 e duas classes novas. [14-17 s] O horário ainda não foi anunciado. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-07 · Discord lives no Brasil: Justiça libera só para maiores de 18
+Link: https://nexustechai.com.br/posts/discord-lives-liberadas-maiores-18-brasil-verificacao-idade/
+- WhatsApp: A Justiça liberou as lives do Discord no Brasil, mas só para maiores de 18 com idade verificada. Ainda sem data para voltar: https://nexustechai.com.br/posts/discord-lives-liberadas-maiores-18-brasil-verificacao-idade/
+- X: Justiça Federal do DF liberou as lives do Discord no Brasil só para maiores de 18 com idade verificada. Multa de até R$ 10 milhões se der problema e monitoramento por 6 meses. O Discord ainda não deu data. https://nexustechai.com.br/posts/discord-lives-liberadas-maiores-18-brasil-verificacao-idade/
+- Instagram (legenda): As lives do Discord foram liberadas no Brasil, mas só para maiores de 18.
+  Precisa ter a idade verificada para transmitir ou assistir.
+  Multa vai de R$ 1 milhão a R$ 10 milhões, e há 6 meses de monitoramento.
+  O Discord ainda não deu data de retorno.
+  #discord #gamer #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "As lives do Discord foram liberadas no Brasil, mas tem pegadinha." [2-8 s] Só maiores de 18 com idade verificada. [8-14 s] Multa de até R$ 10 milhões e seis meses de monitoramento. [14-17 s] O Discord ainda não deu data. [17-20 s] "Detalhes no link da bio."
+
 ## 2026-12-06 · WhatsApp permite ocultar quem votou em enquetes: como usar
 Link: https://nexustechai.com.br/posts/whatsapp-enquete-anonima-ocultar-votos-como-fazer/
 - WhatsApp: Dá para esconder quem votou na enquete do grupo do WhatsApp. O limite de 32 pessoas é do @todos, não das enquetes: https://nexustechai.com.br/posts/whatsapp-enquete-anonima-ocultar-votos-como-fazer/
@@ -362,81 +461,9 @@ Link: https://nexustechai.com.br/posts/motorola-qira-ia-lista-celulares-android-
   #motorola #inteligenciaartificial #android
 - TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu Motorola vai ganhar IA?" [2-8 s] A Qira chega a 21 modelos Edge, Razr e Signature. [8-13 s] Moto G ficou de fora, por enquanto. [13-17 s] Vem por atualização do Android 17, sem data única. [17-20 s] "Lista completa no link da bio."
 
-## 2026-12-01 · Melhores caixa de som Bluetooth até 100 reais: 10 W e 17 h
-Link: https://nexustechai.com.br/posts/melhores-caixas-de-som-bluetooth-ate-100/
-- WhatsApp: Caixa Bluetooth até 100 reais: a i2GO tem 10 W, a QCY SP2 diz até 17 h de bateria e a Xiaomi cabe no bolso. Veja qual serve para você: https://nexustechai.com.br/posts/melhores-caixas-de-som-bluetooth-ate-100/
-- X: Caixa de som Bluetooth até 100 reais: 3 opções. i2GO com 10 W declarados, QCY SP2 Mini com até 17 h de bateria (anúncio) e Xiaomi de bolso. Para quem cada uma não serve: https://nexustechai.com.br/posts/melhores-caixas-de-som-bluetooth-ate-100/
-- Instagram (legenda): Qual caixa Bluetooth até 100 reais vale a pena?
-  Volume: i2GO, com 10 W declarados.
-  Bateria: QCY SP2 Mini, até 17 h segundo o anúncio.
-  Bolso: Xiaomi Mi Compact Speaker 2.
-  Comparativo completo no link da bio.
-  #caixadesom #bluetooth #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Caixa Bluetooth até 100 reais: qual escolher?" [2-8 s] Volume: i2GO, 10 W. [8-13 s] Bateria: QCY SP2 Mini, até 17 h. [13-17 s] Bolso: Xiaomi, de 2 W. [17-20 s] "Comparativo no link da bio."
 
-## 2026-12-01 · Carregador turbo tipo C: 5 de 25 W a 45 W, tomada e mochila
-Link: https://nexustechai.com.br/posts/melhores-carregadores-turbo-tipo-c/
-- WhatsApp: Carregador de 45 W não carrega mais rápido um celular de 25 W. Veja 5 opções turbo tipo C, de tomada e de mochila, e quanto você precisa: https://nexustechai.com.br/posts/melhores-carregadores-turbo-tipo-c/
-- X: Carregador turbo tipo C: mais watts não aceleram um celular que não aceita. Separei 5 opções, 3 de tomada (25 W, 30 W e 45 W) e 2 power banks Anker, e para quem serve cada uma. https://nexustechai.com.br/posts/melhores-carregadores-turbo-tipo-c/
-- Instagram (legenda): Mais watts não carregam seu celular mais rápido.
-  O aparelho puxa só o que aguenta.
-  Veja 5 carregadores turbo tipo C: 3 de tomada e 2 power banks.
-  Confira os watts do seu celular antes de comprar.
-  #carregador #tecnologia #celular
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Carregador de 45 W não acelera celular de 25 W." [2-8 s] O aparelho puxa só o que aguenta. [8-15 s] Três opções de tomada, de 25 W a 45 W, e dois power banks Anker. [15-20 s] "Lista completa no link da bio."
-
-## 2026-12-01 · ChatGPT Plus e Pro: limite de uso único com o Codex em dezembro
-Link: https://nexustechai.com.br/posts/chatgpt-codex-work-limite-uso-compartilhado-dezembro-plus-pro/
-- WhatsApp: Plus, Pro e Business do ChatGPT terão um só limite de uso para chat e Codex em dezembro. Modo Instantâneo não conta. Detalhes: https://nexustechai.com.br/posts/chatgpt-codex-work-limite-uso-compartilhado-dezembro-plus-pro/
-- X: ChatGPT Plus, Pro e Business passam a ter um só limite de uso para chat e Codex em dezembro, diz a OpenAI. Conversa no modo Instantâneo fica fora da conta. Tokens por plano e preço dos créditos ainda não saíram. https://nexustechai.com.br/posts/chatgpt-codex-work-limite-uso-compartilhado-dezembro-plus-pro/
-- Instagram (legenda): Seu ChatGPT e o Codex vão dividir o mesmo saldo.
-  Em dezembro, Plus, Pro e Business terão um limite único, segundo a OpenAI.
-  Modo Instantâneo não gasta a franquia.
-  Números por plano e preço dos créditos ainda não foram revelados.
-  #chatgpt #openai #ia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "ChatGPT e Codex vão dividir o mesmo limite." [2-8 s] Em dezembro, Plus, Pro e Business terão um saldo único. [8-14 s] Modo Instantâneo não conta. [14-18 s] A OpenAI ainda não disse quantos tokens cada plano terá. [18-20 s] "Detalhes no link da bio."
-
-## 2026-12-01 · Google Play vai exibir endereço e telefone de desenvolvedores
-Link: https://nexustechai.com.br/posts/google-play-endereco-telefone-desenvolvedores-publico-fevereiro-2027/
-- WhatsApp: Google Play vai mostrar endereço e telefone de quem faz apps a partir de 1º/3/2027. Ajuda a pegar app falso. Veja como checar hoje: https://nexustechai.com.br/posts/google-play-endereco-telefone-desenvolvedores-publico-fevereiro-2027/
-- X: Google Play vai exibir endereço e telefone de desenvolvedores que lucram com apps a partir de 1º/3/2027. Devs têm até 1º/2 para se declarar. Não blinda contra golpe, mas dá um fio para puxar. https://nexustechai.com.br/posts/google-play-endereco-telefone-desenvolvedores-publico-fevereiro-2027/
-- Instagram (legenda): Quem faz o app que você instala?
-  Em 1º/3/2027, o Google Play passa a mostrar endereço e telefone de desenvolvedores comerciais.
-  Devs têm até 1º/2 para se declarar. Passar do prazo pode bloquear atualizações.
-  Como conferir um app hoje, no link da bio.
-  #googleplay #android #seguranca
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Google Play vai mostrar o endereço de quem faz app." [2-8 s] A partir de 1º de março de 2027, desenvolvedores comerciais expõem endereço e telefone. [8-14 s] Devs têm até 1º de fevereiro para se declarar. [14-18 s] Ajuda contra app falso, mas golpista ainda pode mentir. [18-20 s] "Como checar um app, no link da bio."
-
-## 2026-12-01 · Xbox Game Pass jogos de dezembro: Hela e mais 4, com datas
-Link: https://nexustechai.com.br/posts/xbox-game-pass-dezembro-2026-hela-freestyle-football-2-o-que-entra/
-- WhatsApp: Game Pass de dezembro: Hela entra hoje (1/12) e mais 4 jogos chegam até dia 4. Veja qual plano recebe cada um: https://nexustechai.com.br/posts/xbox-game-pass-dezembro-2026-hela-freestyle-football-2-o-que-entra/
-- X: Xbox Game Pass em dezembro: Hela entra hoje (Ultimate e PC, não no Premium). Freestyle Football 2 e Dumpster Gang em 3/12, Digging a Hole em 4/12. Dumpster Gang só chega ao console em março. https://nexustechai.com.br/posts/xbox-game-pass-dezembro-2026-hela-freestyle-football-2-o-que-entra/
-- Instagram (legenda): Game Pass de dezembro já começou.
-  Hela entra hoje no Ultimate e no PC Game Pass.
-  Dia 3: Freestyle Football 2 e Dumpster Gang. Dia 4: Digging a Hole Together.
-  Datas e planos no link da bio.
-  #xboxgamepass #xbox #games
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "5 jogos novos no Game Pass de dezembro." [2-8 s] Hela entra hoje, no Ultimate e no PC Game Pass. [8-14 s] Dia 3 vêm Freestyle Football 2 e Dumpster Gang; dia 4, Digging a Hole Together. [14-18 s] Dumpster Gang só chega ao console em março. [18-20 s] "Datas e planos no link da bio."
-
-## 2026-11-30 · Alexa compatível com iPhone? Sim: como configurar e limites
-Link: https://nexustechai.com.br/posts/alexa-compativel-com-iphone-como-usar/
-- WhatsApp: Alexa funciona no iPhone, mas o app pede iOS 17 ou mais novo. E ela não conversa com a Siri. Passo a passo: https://nexustechai.com.br/posts/alexa-compativel-com-iphone-como-usar/
-- X: A Alexa roda no iPhone, em português, e configura o Echo Dot inteiro pelo app. Pela App Store, precisa de iOS 17 ou mais novo. Não integra com a Siri. https://nexustechai.com.br/posts/alexa-compativel-com-iphone-como-usar/
-- Instagram (legenda): Tem iPhone e quer um Echo em casa? Dá certo.
-  O app Amazon Alexa está na App Store, em português.
-  Exige iOS 17 ou mais novo e não fala com a Siri.
-  Passo a passo no link da bio.
-  #alexa #iphone #casainteligente
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Alexa funciona no iPhone? Funciona." [2-8 s] O app Amazon Alexa está na App Store, em português. [8-14 s] Mas a versão atual pede iOS 17 ou mais novo. [14-18 s] E ela não se integra com a Siri. [18-20 s] "Passo a passo no link da bio."
-
-## 2026-11-30 · Review celular Samsung A56: só vale com desconto de verdade
-Link: https://nexustechai.com.br/posts/samsung-galaxy-a56-vale-a-pena-review/
-- WhatsApp: Galaxy A56 na Black Friday? Lançou a R$ 2.999 e o Canaltech só via sentido perto de R$ 1.800 a R$ 1.900. Veja antes de comprar: https://nexustechai.com.br/posts/samsung-galaxy-a56-vale-a-pena-review/
-- X: Galaxy A56: tela de 120 Hz, IP67 e chip melhor que o do A55, mas câmeras só ok e carregador da caixa mais lento que os 45 W. Só vale com desconto de verdade. https://nexustechai.com.br/posts/samsung-galaxy-a56-vale-a-pena-review/
-- Instagram (legenda): Galaxy A56 está em oferta? Calma antes de comprar.
-  Tela de 120 Hz, IP67 e NFC, mas câmeras só ok.
-  Lançou a R$ 2.999; a faixa que o Canaltech achava justa era R$ 1.800 a R$ 1.900.
-  Análise completa no link da bio.
-  #galaxya56 #samsung #blackfriday
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Galaxy A56 em promoção? Veja isto antes." [2-8 s] Tela de 120 Hz, IP67 e chip melhor que o do A55. [8-14 s] Mas as câmeras são só ok e o carregador da caixa não usa os 45 W. [14-18 s] Lançou a R$ 2.999; só valia perto de R$ 1.800 a R$ 1.900. [18-20 s] "Análise completa no link da bio."
-
+## Campanha Natal 2026 (Promo, 07/12)
+Banner: content/imagens/banners/natal-2026-quadrado.jpg | Link: https://nexustechai.com.br/ofertas/
+- WhatsApp: Separei presentes de tecnologia para o Natal, de fone a caixa de som, todos com nota alta e muitas avaliações. Veja a seleção (peça publicitária, confira o preço atual no Mercado Livre): https://nexustechai.com.br/ofertas/
+- Instagram: Presente de Natal de tecnologia sem errar: escolhemos pela nota e pelas avaliações de quem já comprou. Link na bio. #Oferta #Natal #tecnologia
+- X: Presentes de tecnologia para o Natal, escolhidos pela nota e pelas avaliações de quem já comprou. Confira o preço atual: https://nexustechai.com.br/ofertas/ (oferta)

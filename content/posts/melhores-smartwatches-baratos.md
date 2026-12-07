@@ -152,7 +152,7 @@ Frequência cardíaca e sono são estimativas. Servem para acompanhar tendência
 - Se você corre ou pedala sem celular, vá de {{link:amazfit-bip-6|Amazfit Bip 6}}.
 - Se você quer o mais validado por compradores, vá de {{link:samsung-galaxy-fit3|Samsung Galaxy Fit3}}.
 
-Mais modelos na [seção de smartwatches e smartbands](/categoria/smartwatches-smartbands/).
+Se o GPS integrado é prioridade, veja o guia de [smartwatch barato com GPS](/posts/smartwatch-barato-com-gps-qual-comprar/). Mais modelos na [seção de smartwatches e smartbands](/categoria/smartwatches-smartbands/).
 
 :::veredito
 Redmi Watch 5 Active para tela grande e chamadas, Bip 6 só se o GPS entrar na rotina, e Galaxy Fit3 para quem quer o básico mais aprovado.

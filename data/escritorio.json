@@ -1,13 +1,13 @@
 {
-  "ultima_execucao": "2026-12-06T07:45",
+  "ultima_execucao": "2026-12-07T08:00",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Escolhi as pautas do dia, passei cada post pela fila de revisão e consertei os blocos que os links novos quebraram."
+      "tarefa": "Escolhi 9 pautas, conduzi cada post pela revisão e consertei o post da Alexa com TV que um link novo quebrou."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Achei 4 notícias com fonte: Game Awards, enquete anônima do WhatsApp, Sala de Jogos do YouTube e One UI 9.5 beta 2."
+      "tarefa": "Achei 4 notícias com fonte (Discord, Path of Exile 2, ChatGPT Dots e Anatel) e enchi a fila com 13 pautas de tutorial, análise e guia."
     },
     "curador": {
       "status": "ocioso",
@@ -15,27 +15,27 @@
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi 3 notícias, o tutorial da Alexa, a análise do Redmi Note 14, o guia de fone TWS original e o guia do Starlink."
+      "tarefa": "Escrevi 5 notícias, o tutorial do roteador, a análise da bateria do iPhone e os guias de Alexa com ar-condicionado e smartwatch com GPS."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 7 posts novos, achei links internos e pus links de volta em posts antigos."
+      "tarefa": "Revisei os 9 posts, tirei uma fonte que não abri e pus links cruzados entre os guias de Alexa e de smartwatch."
     },
     "atualizador": {
-      "status": "ok",
-      "tarefa": "Atualizei o tutorial de liberar espaço no WhatsApp com o atalho novo de armazenamento."
+      "status": "ocioso",
+      "tarefa": "Revisei o post de teclados mecânicos e não havia nada novo para mudar, então não mexi na data."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto e blocos nos 7 posts e troquei a capa do tutorial de espaço do WhatsApp."
+      "tarefa": "Pus foto e blocos visuais nos 9 posts; várias capas são logos por falta de foto de divulgação."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Conferi as ofertas: o guia de TWS ficou com 2 cards e o tutorial da Alexa com o Echo Dot na 1ª tela."
+      "tarefa": "Liguei as notícias aos guias e reforcei o botão do Echo Dot e dos três smartwatches com GPS."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei nota às pautas e escrevi os textos de rede de todos os posts do dia."
+      "tarefa": "Dei nota às pautas e escrevi os textos de rede dos 9 posts em data/redes.md."
     },
     "produtor": {
       "status": "ok",
@@ -68,7 +68,8 @@
     "marketing": {
       "status": "ok",
       "tarefa": "Conferi Natal e Ano Novo: produtos todos ativos, banners do Natal regerados.",
-      "ultima_tarefa": "2026-12-06: sem cupons novos; Natal no ar; banners conferidos"
+      "ultima_tarefa": "2026-12-06: sem cupons novos; Natal no ar; banners conferidos",
+      "ultima_acao": "2026-12-07: Natal no ar, banners conferidos, sem cupom novo"
     },
     "seg_testador": {
       "status": "ok",
@@ -80,31 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-27",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: botijao-vazamento fio-no-chao "
-    },
-    {
-      "data": "2026-11-27",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
-    },
-    {
-      "data": "2026-11-27",
-      "agente": "seg_publicador",
-      "texto": "Chrome indisponível"
-    },
-    {
-      "data": "2026-11-28",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: cabo-da-panela extintor-certo "
-    },
-    {
-      "data": "2026-11-28",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
-    },
     {
       "data": "2026-11-28",
       "agente": "seg_testador",
@@ -372,13 +348,38 @@
     },
     {
       "data": "2026-12-07",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: gas-antes-de-viajar meia-no-piso-liso "
+      "agente": "redator",
+      "texto": "Escrevi Discord 18+, Path of Exile 2, Anatel, One UI 9.5 e ChatGPT Dots, mais roteador, bateria do iPhone, Alexa com ar e smartwatch GPS."
     },
     {
       "data": "2026-12-07",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+      "agente": "pesquisador",
+      "texto": "Trouxe 4 notícias novas e 13 pautas para a fila."
+    },
+    {
+      "data": "2026-12-07",
+      "agente": "seo",
+      "texto": "Revisei os 9 posts do dia e tirei uma fonte que não consegui abrir."
+    },
+    {
+      "data": "2026-12-07",
+      "agente": "vendas",
+      "texto": "Reforcei os botões de compra nos guias de Alexa e smartwatch."
+    },
+    {
+      "data": "2026-12-07",
+      "agente": "designer",
+      "texto": "Fotos e blocos visuais nos 9 posts."
+    },
+    {
+      "data": "2026-12-07",
+      "agente": "viral",
+      "texto": "Textos de rede dos 9 posts."
+    },
+    {
+      "data": "2026-12-07",
+      "agente": "atualizador",
+      "texto": "Teclados mecânicos conferidos, sem mudança."
     }
   ]
 }

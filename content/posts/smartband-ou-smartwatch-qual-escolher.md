@@ -162,6 +162,8 @@ Veja o preço atual em cada botão. Se já decidiu por relógio, vá direto à l
 
 Quem anda muito com o celular pode conferir como manter a bateria em dia no [guia de como escolher power bank](/posts/como-escolher-power-bank/). E se o plano inclui treino com música, vale ver o [guia de como escolher fone Bluetooth](/posts/como-escolher-fone-bluetooth/).
 
+Quer GPS no pulso? Veja [3 opções de smartwatch barato com GPS integrado](/posts/smartwatch-barato-com-gps-qual-comprar/).
+
 :::veredito
 Smartband para passos, sono e bateria de sobra. Smartwatch se você realmente vai usar GPS, NFC ou chamadas no pulso.
 :::
