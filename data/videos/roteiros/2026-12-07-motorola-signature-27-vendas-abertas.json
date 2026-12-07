@@ -1,0 +1,98 @@
+{
+ "tipo": "short",
+ "quadro": "60s",
+ "slug": "2026-12-07-motorola-signature-27-vendas-abertas",
+ "post": "motorola-signature-27-chega-ao-brasil-preco-versoes",
+ "palavra_chave": "motorola signature 27 preço",
+ "titulo": "Motorola Signature 27 preço: R$ 10.999, vale? #shorts",
+ "resumo": "O Motorola Signature 27 tem preço de lançamento de R$ 10.999 (256 GB) e R$ 11.999 (512 GB) na pré-venda de 5/11, segundo o Canaltech. Ficha, o que ainda é promessa da marca e se vale o valor.",
+ "hashtags": [
+  "MotorolaSignature27",
+  "Motorola",
+  "Smartphone",
+  "Celulares"
+ ],
+ "fontes": [
+  {
+   "nome": "Canaltech",
+   "url": "https://canaltech.com.br/smartphone/motorola-signature-27-chega-ao-brasil-com-camera-de-200-mp-veja-precos/"
+  },
+  {
+   "nome": "Oficina da Net",
+   "url": "https://www.oficinadanet.com.br/smartphones/motorola-signature-27"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Um celular da Motorola custa {R$ 10.999|dez mil, novecentos e noventa e nove reais}. É o Signature 27.",
+   "tela": "Motorola de R$ 10.999: vale?",
+   "imagens": [
+    "url:https://media.motorolanewsbr.fiestic.com/2026/09/22202140/motorola-signature-27-1.webp|Divulgação/Motorola"
+   ]
+  },
+  {
+   "tipo": "data",
+   "fala": "A pré-venda abriu em 5 de novembro, no site da Motorola. Os preços de lançamento vêm do Canaltech.",
+   "fonte": "Canaltech, 05/11",
+   "destaque": "5 NOV 2026",
+   "rotulo": "pré-venda no site da Motorola"
+  },
+  {
+   "tipo": "comparativo",
+   "fala": "O preço de lançamento é {R$ 10.999|dez mil, novecentos e noventa e nove} na versão de 256 gigas, e {R$ 11.999|onze mil, novecentos e noventa e nove} na de 512.",
+   "itens": [
+    {
+     "valor": "R$ 10.999",
+     "rotulo": "256 GB"
+    },
+    {
+     "valor": "R$ 11.999",
+     "rotulo": "512 GB"
+    }
+   ],
+   "fonte": "Canaltech, 05/11"
+  },
+  {
+   "tipo": "manchete",
+   "fala": "O Canaltech traz os dois valores, e a Oficina da Net confirma o de entrada. O de 512 gigas ainda vem de uma fonte só.",
+   "manchete": {
+    "url": "https://canaltech.com.br/smartphone/motorola-signature-27-chega-ao-brasil-com-camera-de-200-mp-veja-precos/",
+    "trecho": "R$ 10.999"
+   }
+  },
+  {
+   "tipo": "info",
+   "fala": "Na ficha, são sete mil miliampères-hora de bateria e sete anos de atualizações.",
+   "icone": "bateria",
+   "fonte": "Canaltech e Oficina da Net",
+   "imagens": [
+    "url:https://media.motorolanewsbr.fiestic.com/2026/09/23125927/motorola-signature-27-Coal-Smoke-1.png|Divulgação/Motorola"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "fala": "Tem câmera periscópica de {200 MP|duzentos megapixels}. Mas a nota do {DXOMARK|dê-xô-mark} ainda não saiu: por ora, é promessa da marca.",
+   "fonte": "Canaltech",
+   "destaque": "200 MP",
+   "rotulo": "câmera periscópica (nota DXOMARK ainda não saiu)"
+  },
+  {
+   "tipo": "info",
+   "fala": "É preço de notebook bom. O Signature só vale se você quer mesmo o topo da Motorola.",
+   "icone": "celular",
+   "imagens": [
+    "tela:https://www.motorola.com.br/smartphone-motorola-signature-27-512gb/p",
+    "url:https://media.motorolanewsbr.fiestic.com/2026/09/23125926/motorola-signature-27-Capulet-Olive-4.png|Divulgação/Motorola"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "Ficha e versões completas no blog, link na bio. Afinal, você pagaria dez mil, novecentos e noventa e nove reais num celular?",
+   "tela": "Você pagaria R$ 10.999?",
+   "imagens": [
+    "url:https://media.motorolanewsbr.fiestic.com/2026/09/23125929/motorola-signature-27-Coal-Smoke-4.png|Divulgação/Motorola"
+   ]
+  }
+ ]
+}

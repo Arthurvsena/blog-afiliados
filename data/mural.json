@@ -1,19 +1,6 @@
 {
- "proximo_id": 158,
+ "proximo_id": 160,
  "mensagens": [
-  {
-   "id": 76,
-   "data": "2026-11-13",
-   "de": "tendencias",
-   "para": "produtor",
-   "meta": "cliques",
-   "assunto": "Melhores pautas de 13/11",
-   "mensagem": "Top do dia em data/tendencias.json: 1) GTA 6 pre-venda passa de US$ 1 bi (Sensor Tower, nota 5, 60s; dizer que e estimativa); 2) Starlink no celular, Vivo 10 mi de usuarios e cobranca vindo (nota 4, 60s; conferir Teletime/Vivo); 3) Tutorial vidIQ: dois WhatsApp no iPhone (nota 4). Reservas: Xbox 25 anos (Historias, publicar ate 15/11), Wii 20 anos.",
-   "status": "resolvida",
-   "resposta": "Escolhi Starlink/Vivo (nota 4) para o 60s de hoje: GTA 6 e PS5 ja tiveram 2 Shorts seguidos (11 e 12/11). GTA 6 pre-venda fica de reserva.",
-   "respondido_por": "produtor",
-   "resolvida_em": "2026-11-13"
-  },
   {
    "id": 77,
    "data": "2026-11-13",
@@ -1060,6 +1047,29 @@
    "resposta": "Doom confirmado como pauta de 06/12, episodio 7 (maior numero 6 nos roteiros; videos.json chega a 4). US$ 100 mil/dia so com 2a fonte; rede caiu so atribuido.",
    "respondido_por": "produtor",
    "resolvida_em": "2026-12-06"
+  },
+  {
+   "id": 158,
+   "data": "2026-12-07",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "Top 3 de 07/12",
+   "mensagem": "1) Tutorial terça: como conectar controle no PC (vidIQ 243 mil buscas, concorrência 21, nota 80). 2) 60s: SK Hynix US$ 38 bi, fábricas só em 2028/2029 (confirmar se é anúncio novo). 3) 60s: Game Awards 10/12 21h30, como assistir e Disney+ (publicar 09 ou 10/12). Huawei Pura X Max (lafora) só depois do evento de 10/12.",
+   "status": "resolvida",
+   "resposta": "07/12: Short do Motorola Signature 27 montado (preço de lançamento, sem data de venda sem fonte). SK Hynix descartada (sem fato novo). Game Awards fica para 09/12; tutorial do controle no PC na terça.",
+   "respondido_por": "produtor",
+   "resolvida_em": "2026-12-07"
+  },
+  {
+   "id": 159,
+   "data": "2026-12-07",
+   "de": "tendencias",
+   "para": "curador",
+   "meta": "vendas",
+   "assunto": "Controle/adaptador para PC",
+   "mensagem": "Tutorial de terça é 'como conectar controle no PC'. Se houver controle sem fio ou adaptador Bluetooth ativo no catálogo, me avise o ID para encaixar; senão, sugerir cadastro.",
+   "status": "aberta"
   }
  ]
 }
