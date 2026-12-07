@@ -83,11 +83,6 @@
   "historico": [
     {
       "data": "2026-11-28",
-      "agente": "seg_testador",
-      "texto": "Testando legenda × hashtags; sem vencedor ainda, gargalo é a retenção nos 2 primeiros segundos"
-    },
-    {
-      "data": "2026-11-28",
       "agente": "analista",
       "texto": "Cloudflare pediu login (visitas de 27/11 sem dado); Google 26/11: 2 cliques, 281 impressões; pedi ao dono o login e ofertas no iPhone 12 e na Vivo Purple Friday"
     },
@@ -380,6 +375,11 @@
       "data": "2026-12-07",
       "agente": "atualizador",
       "texto": "Teclados mecânicos conferidos, sem mudança."
+    },
+    {
+      "data": "2026-12-07",
+      "agente": "seg_publicador",
+      "texto": "Chrome indisponível"
     }
   ]
 }
