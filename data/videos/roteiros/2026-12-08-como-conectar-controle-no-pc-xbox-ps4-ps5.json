@@ -1,0 +1,248 @@
+{
+ "tipo": "longo",
+ "quadro": "tutorial",
+ "slug": "2026-12-08-como-conectar-controle-no-pc-xbox-ps4-ps5",
+ "post": "",
+ "titulo": "Como conectar controle no PC (Xbox e PS5) passo a passo",
+ "titulo_opcoes": [
+  "Como conectar controle no PC (Xbox e PS5) passo a passo",
+  "Como conectar controle no PC: cabo, Bluetooth e Steam",
+  "Controle não aparece no PC? Como conectar em 3 minutos"
+ ],
+ "palavra_chave": "como conectar controle no pc",
+ "resumo": "Como conectar controle no PC com Windows 11: o de Xbox e o de PS5 funcionam por cabo USB ou por Bluetooth, e o Steam ajuda a configurar o de PlayStation. Veja o passo a passo das páginas oficiais, o que fazer quando não pareia e quando o controle genérico não funciona.",
+ "hashtags": [
+  "ComoConectarControleNoPC",
+  "Tutorial",
+  "Windows11",
+  "Xbox",
+  "PS5"
+ ],
+ "selo": "Nexus Ensina",
+ "capa_texto": "FUNCIONANDO",
+ "capa_texto_b": "SEM CABO TAMBÉM?",
+ "capa_cena": 1,
+ "fontes": [
+  {
+   "nome": "Microsoft: como conectar um controle Xbox ao Windows",
+   "url": "https://www.microsoft.com/windows/tips/controller"
+  },
+  {
+   "nome": "PlayStation Suporte: usar o controle DualSense com PC, Mac e celular",
+   "url": "https://www.playstation.com/en-gb/support/hardware/pair-dualsense-controller-bluetooth/"
+  },
+  {
+   "nome": "Steamworks: guia do Steam Input para jogadores (cita PS4, Xbox One e genérico; o guia é antigo)",
+   "url": "https://partner.steamgames.com/doc/features/steam_controller/getting_started_for_players"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Seu controle não aparece no PC? Em três minutos ele funciona, com cabo ou sem.",
+   "tela": "Controle não aparece no PC?",
+   "imagens": [
+    "tela:https://www.xbox.com/pt-BR/accessories/controllers/xbox-wireless-controller"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "capitulo": "O resultado",
+   "fala": "Neste vídeo você vai ligar um controle de Xbox ou de PlayStation cinco no computador com Windows onze, por cabo e por Bluetooth, e ainda ver como o Steam entra nisso.",
+   "imagens": [
+    "tela:https://www.playstation.com/en-gb/support/hardware/pair-dualsense-controller-bluetooth/"
+   ],
+   "fonte": "Microsoft; PlayStation"
+  },
+  {
+   "tipo": "info",
+   "capitulo": "O que você precisa",
+   "icone": "jogo",
+   "fala": "O que você precisa. Um PC com Windows dez ou onze, e um controle de Xbox ou o DualSense, do PlayStation cinco. Para o cabo, um USB que caiba no seu controle. Para o sem fio, Bluetooth no computador.",
+   "tela": "Windows 10 ou 11 + controle",
+   "fonte": "PlayStation, Suporte"
+  },
+  {
+   "tipo": "info",
+   "icone": "alerta",
+   "fala": "Para quem não serve. Controle genérico sem fio que vem com adaptador próprio segue o manual do fabricante, e não os passos de Bluetooth deste vídeo.",
+   "tela": "Genérico com adaptador: veja o manual"
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "OS 3 CAMINHOS",
+   "fala": "São três caminhos. Um, o cabo. Dois, o Bluetooth do Windows onze. Três, o Steam, para o controle de PlayStation.",
+   "itens": [
+    "Cabo USB",
+    "Bluetooth no Windows 11",
+    "Steam para PlayStation"
+   ],
+   "imagens": [
+    "tela:https://www.playstation.com/pt-br/accessories/dualsense-wireless-controller/"
+   ]
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Passo 1: cabo",
+   "fala": "Passo um, o cabo. Ligue o controle ao PC com o cabo USB. No DualSense, a PlayStation pede um cabo com conector USB tipo C. É o jeito mais simples e o que menos dá problema.",
+   "tela": "Conecte o cabo USB ao PC",
+   "imagens": [
+    "tela:https://www.playstation.com/en-gb/support/hardware/pair-dualsense-controller-bluetooth/"
+   ],
+   "fonte": "PlayStation, Suporte"
+  },
+  {
+   "tipo": "info",
+   "icone": "check",
+   "fala": "A Microsoft diz que controles com fio são compatíveis com o Windows. Abra um jogo com suporte a controle e mexa nos analógicos para ver se ele responde.",
+   "tela": "Teste no jogo",
+   "fonte": "Microsoft, Windows"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Passo 2: Bluetooth, Xbox",
+   "fala": "Passo dois, Bluetooth, no controle de Xbox. Aperte o botão Xbox para ligar. Depois, segure o botão Pair, de pareamento, por três segundos, até o botão Xbox piscar.",
+   "tela": "Segure o botão Pair por 3 s",
+   "imagens": [
+    "tela:https://www.xbox.com/pt-BR/accessories/controllers/xbox-wireless-controller"
+   ],
+   "fonte": "Microsoft, Windows"
+  },
+  {
+   "tipo": "fato",
+   "fala": "No Windows onze, abra o Iniciar e vá em Configurações, Bluetooth e dispositivos. Ligue o Bluetooth, clique em Adicionar dispositivo e escolha o seu controle Xbox na lista.",
+   "tela": "Configurações > Bluetooth e dispositivos",
+   "imagens": [
+    "tela:https://www.playstation.com/en-gb/support/hardware/pair-dualsense-controller-bluetooth/"
+   ],
+   "fonte": "Microsoft, Windows"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Passo 2: Bluetooth, PS5",
+   "fala": "Agora o DualSense. Primeiro, o indicador de jogador tem que estar apagado. Se estiver aceso, segure o botão PS até apagar e tire qualquer cabo USB.",
+   "tela": "Indicador apagado, sem cabo",
+   "imagens": [
+    "video:https://gmedia.playstation.com/is/content/SIEPDC/global_pdc/en/hardware/ps5/channel-specific-content/pdc/2021/overview/akqa/video/ps5-immersive_controller-haptic_feedback-widescreen.mp4|Vídeo: PlayStation|2",
+    "tela:https://www.playstation.com/en-gb/support/hardware/pair-dualsense-controller-bluetooth/"
+   ],
+   "fonte": "PlayStation, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Segure o botão Create e, junto, o botão PS, até a barra de luz piscar. No PC, ligue o Bluetooth e escolha o controle na lista de dispositivos. Quando terminar, a luz pisca e o indicador de jogador acende.",
+   "tela": "Create + PS até a luz piscar",
+   "imagens": [
+    "tela:https://www.playstation.com/en-gb/support/hardware/pair-dualsense-controller-bluetooth/",
+    "video:https://gmedia.playstation.com/is/content/SIEPDC/global_pdc/en/hardware/ps5/channel-specific-content/pdc/2021/overview/akqa/video/ps5-immersive_controller-adaptive_triggers-mobile-hotspot-version-02-23.mp4|Vídeo: PlayStation|2"
+   ],
+   "fonte": "PlayStation, Suporte"
+  },
+  {
+   "tipo": "comparativo",
+   "fala": "Para comparar. No Xbox, o botão que importa é o Pair, por três segundos. No DualSense, é o Create junto com o PS, até a luz piscar.",
+   "itens": [
+    {
+     "valor": "Xbox",
+     "rotulo": "segure Pair por 3 s"
+    },
+    {
+     "valor": "DualSense",
+     "rotulo": "Create + PS"
+    }
+   ],
+   "fonte": "Microsoft; PlayStation",
+   "imagens": [
+    "tela:https://www.playstation.com/pt-br/accessories/dualsense-wireless-controller/"
+   ]
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Passo 3: Steam",
+   "fala": "Passo três, o Steam, para o controle de PlayStation. Com o controle conectado, abra o Steam, clique em Steam, depois em Configurações e em Controle.",
+   "tela": "Steam > Configurações > Controle",
+   "imagens": [
+    "tela:https://partner.steamgames.com/doc/features/steam_controller/getting_started_for_players",
+    "tela:https://store.steampowered.com/"
+   ],
+   "fonte": "Steamworks, guia do jogador"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Ali, marque a caixa de suporte à configuração do seu tipo de controle. Os controles conectados aparecem na própria tela. Se preferir o modo Big Picture, clique no ícone no canto superior direito, depois na engrenagem e em Ajustes de controle. O guia do Steam é antigo e cita o PS4, então os nomes podem variar um pouco no DualSense.",
+   "tela": "Marque o suporte ao seu controle",
+   "imagens": [
+    "tela:https://partner.steamgames.com/doc/features/steam_controller/getting_started_for_players"
+   ],
+   "fonte": "Steamworks, guia do jogador"
+  },
+  {
+   "tipo": "lista",
+   "capitulo": "Se não funcionou",
+   "titulo_lista": "SE NÃO FUNCIONOU",
+   "fala": "Se não funcionou, vamos aos três problemas mais comuns. Não pareia. A vibração não funciona. Ou o controle genérico não é reconhecido.",
+   "itens": [
+    "Não pareia",
+    "Vibração não funciona",
+    "Genérico não reconhecido"
+   ],
+   "imagens": [
+    "tela:https://store.steampowered.com/controller"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "Não pareia? Refaça do começo. No Xbox, segure de novo o botão Pair por três segundos. No DualSense, confira se o indicador de jogador estava apagado e se não havia cabo ligado antes de segurar Create e PS.",
+   "imagens": [
+    "tela:https://www.playstation.com/en-gb/support/hardware/pair-dualsense-controller-bluetooth/"
+   ],
+   "fonte": "Microsoft; PlayStation"
+  },
+  {
+   "tipo": "info",
+   "icone": "alerta",
+   "fala": "A vibração não funciona? No DualSense, a PlayStation avisa que a vibração avançada, a haptic, só funciona no PC com cabo USB, e apenas nos jogos que oferecem esse recurso.",
+   "tela": "Vibração avançada: só com cabo USB",
+   "fonte": "PlayStation, Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Controle genérico não reconhecido? Eu não encontrei um passo oficial único para isso. O caminho seguro é o manual do fabricante. E o guia do Steam avisa que programas de remapeamento fazem o Steam enxergar um controle de Xbox trezentos e sessenta emulado.",
+   "imagens": [
+    "tela:https://partner.steamgames.com/doc/features/steam_controller/getting_started_for_players"
+   ],
+   "fonte": "Steamworks, guia do jogador"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Para atualizar o software do DualSense no computador, a PlayStation indica o aplicativo PlayStation Accessories. No Xbox, a Microsoft indica o aplicativo Xbox Accessories, com o controle ligado por cabo.",
+   "imagens": [
+    "tela:https://www.playstation.com/en-gb/support/hardware/pair-dualsense-controller-bluetooth/",
+    "tela:https://www.xbox.com/pt-BR/accessories/controllers/xbox-wireless-controller"
+   ],
+   "fonte": "Microsoft; PlayStation"
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "RESUMO",
+   "fala": "Resumindo. Cabo: ligue e teste no jogo. Xbox sem fio: segure Pair por três segundos e adicione no Bluetooth do Windows. DualSense sem fio: Create mais PS. E no Steam, marque o suporte ao controle de PlayStation.",
+   "itens": [
+    "Cabo: ligue e teste",
+    "Xbox: Pair 3 s + Bluetooth",
+    "DualSense: Create + PS",
+    "Steam: Configurações > Controle"
+   ],
+   "imagens": [
+    "tela:https://help.steampowered.com/pt-br/faqs/view/7BEF-E2DB-5F26-C9F8"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "As páginas oficiais estão no link na descrição. E me conta: que tutorial você quer no próximo? Se inscreve no canal pra não perder.",
+   "tela": "Que tutorial você quer no próximo?",
+   "imagens": [
+    "tela:https://www.playstation.com/en-gb/support/hardware/pair-dualsense-controller-bluetooth/"
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "proximo_id": 165,
+ "proximo_id": 166,
  "mensagens": [
   {
    "id": 81,
@@ -1089,6 +1089,16 @@
    "meta": "acessos",
    "assunto": "Aposta da semana: CTR e hub",
    "mensagem": "Até 11/12: conferir CTR de 02 a 07/12 quando o dado entrar, listar URLs para indexação, resolver canibalização do post de novidades do Game Pass com o guia de compra e criar o hub ligando as análises iPhone 11, 12, 13 e 14.",
+   "status": "aberta"
+  },
+  {
+   "id": 165,
+   "data": "2026-12-08",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "engajamento",
+   "assunto": "Top do dia 08/12",
+   "mensagem": "1) Embraer E195-E2 decolagem automatica certificada pela Anac (60s, nota 4.4; abrir comunicado Embraer antes). 2) Game Awards quinta 21h30 como assistir (60s, publicar 09/12). 3) Tutorial terca 15/12: como fazer live pelo PC (vidIQ 295 mil, conc. 25). Doom 33 anos em 10/12 tambem esta na fila.",
    "status": "aberta"
   }
  ]

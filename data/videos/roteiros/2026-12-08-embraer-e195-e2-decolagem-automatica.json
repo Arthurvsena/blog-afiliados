@@ -1,0 +1,96 @@
+{
+ "tipo": "short",
+ "quadro": "60s",
+ "slug": "2026-12-08-embraer-e195-e2-decolagem-automatica",
+ "post": "",
+ "titulo": "Embraer E195-E2: decolagem automática certificada #shorts",
+ "resumo": "A Anac certificou o EATS, sistema de decolagem automática da Embraer, e o E195-E2 será o primeiro avião comercial a usá-lo. O piloto avança as manetes e liga o sistema, que cuida da rotação e da subida inicial.",
+ "hashtags": [
+  "Embraer",
+  "Aviação",
+  "Anac",
+  "E195E2"
+ ],
+ "fontes": [
+  {
+   "nome": "Boca",
+   "url": "https://boca.com.br/negocios/embraer-recebe-certificacao-tecnologia-decolagem-automatica"
+  },
+  {
+   "nome": "Interesting Engineering",
+   "url": "https://interestingengineering.com/transportation/worlds-first-airliner-certified-automatic-takeoff"
+  },
+  {
+   "nome": "Embraer (aeronave E195-E2)",
+   "url": "https://embraer.com/"
+  }
+ ],
+ "palavra_chave": "embraer decolagem automática",
+ "selo": "Aviação",
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "O primeiro avião comercial com decolagem automática certificada é brasileiro.",
+   "tela": "Decolagem automática, certificada",
+   "imagens": [
+    "url:https://commons.wikimedia.org/wiki/Special:FilePath/Embraer%20E195-E2,%20Air%20Show%202019,%20Le%20Bourget%20(SIAE0873).jpg?width=1600|Wikimedia Commons/MB-one (CC BY-SA 4.0)"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "A Anac certificou o {EATS|ê-ATS}, sistema de decolagem automática da Embraer. O {E195-E2|ê cento e noventa e cinco ê dois} será o primeiro avião comercial a usar.",
+   "imagens": [
+    "video:https://embraer.com/media/sbsdk3aq/eej-corporate-home-page-banner-video_final-version-1.mp4?rmode=pad&v=1dd145cd208ed10|Vídeo: Embraer|0",
+    "url:https://commons.wikimedia.org/wiki/Special:FilePath/Embraer%20E195-E2,%20Air%20Show%202019,%20Le%20Bourget%20(SIAE0894).jpg?width=1600|Wikimedia Commons/MB-one (CC BY-SA 4.0)"
+   ],
+   "fonte": "Boca, 30/11"
+  },
+  {
+   "tipo": "manchete",
+   "fala": "O sistema cuida da rotação do avião e da subida inicial.",
+   "manchete": {
+    "url": "https://boca.com.br/negocios/embraer-recebe-certificacao-tecnologia-decolagem-automatica",
+    "trecho": "melhorar a rotação da aeronave e a trajetória inicial de subida"
+   }
+  },
+  {
+   "tipo": "lista",
+   "fala": "O piloto avança as manetes e liga o sistema. Dali, o EATS assume a rotação e a subida inicial.",
+   "titulo_lista": "COMO FUNCIONA",
+   "itens": [
+    "Piloto avança as manetes",
+    "Liga o sistema",
+    "EATS faz rotação e subida"
+   ],
+   "imagens": [
+    "url:https://commons.wikimedia.org/wiki/Special:FilePath/Embraer%20E195-E2,%20Air%20Show%202019,%20Le%20Bourget%20(SIAE0998).jpg?width=1600|Wikimedia Commons/MB-one (CC BY-SA 4.0)"
+   ],
+   "fonte": "Interesting Engineering, 01/12"
+  },
+  {
+   "tipo": "numero",
+   "fala": "A vantagem é na pista. Pode reduzir a distância de decolagem em aeroportos apertados, como o Santos Dumont, com pistas de {1.323 e 1.260 metros|mil trezentos e vinte e três e mil duzentos e sessenta metros}.",
+   "destaque": "1.323 m",
+   "rotulo": "pista maior do Santos Dumont",
+   "imagens": [
+    "url:https://commons.wikimedia.org/wiki/Special:FilePath/KLM%20Cityhopper%20Embraer%20E195-E2%20PH-NXB%20at%20Schiphol%2024-11-2022.jpg?width=1600|Wikimedia Commons/Redalert2fan (CC BY-SA)"
+   ],
+   "fonte": "Boca, 30/11"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Ou seja, o piloto continua lá. Só ganhou um estagiário que nunca se atrasa.",
+   "imagens": [
+    "url:https://commons.wikimedia.org/wiki/Special:FilePath/Embraer%20E195-E2,%20Air%20Show%202019,%20Le%20Bourget%20(SIAE0894).jpg?width=1600|Wikimedia Commons/MB-one (CC BY-SA 4.0)"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "E é por isso que o primeiro avião comercial",
+   "tela": "Você embarcaria?",
+   "imagens": [
+    "url:https://commons.wikimedia.org/wiki/Special:FilePath/Embraer%20E195-E2,%20Air%20Show%202019,%20Le%20Bourget%20(SIAE0873).jpg?width=1600|Wikimedia Commons/MB-one (CC BY-SA 4.0)"
+   ]
+  }
+ ]
+}

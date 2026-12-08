@@ -1,12 +1,114 @@
 {
-  "atualizado": "2026-12-07",
+  "atualizado": "2026-12-08",
   "tendencias": [
+    {
+      "data": "2026-12-08",
+      "origem": "brasil",
+      "quadro": "60s",
+      "formato": "noticia",
+      "tipo": "short",
+      "nota": 4.4,
+      "assunto": "Embraer E195-E2 vira o primeiro avião comercial certificado com decolagem automática (Anac, 30/11); no Google Trends BR hoje",
+      "por_que_em_alta": "'decolagem' está no Google Trends BR de hoje (200+ buscas) com manchetes sobre a decolagem automática da Embraer e a reação do sindicato de pilotos. Fato confirmado: Anac certificou o EATS no E195-E2 (Boca de 30/11 e Interesting Engineering de 01/12). Referência vidIQ: Short 'Os aviões já conseguem voar sozinhos' com 358 mil views (3,9x a média do canal).",
+      "evidencias": [
+        "https://boca.com.br/negocios/embraer-recebe-certificacao-tecnologia-decolagem-automatica",
+        "https://interestingengineering.com/transportation/worlds-first-airliner-certified-automatic-takeoff",
+        "https://trends.google.com/trending/rss?geo=BR"
+      ],
+      "angulo": "Gancho: 'O avião brasileiro que decola sozinho já tem certificado'. O piloto avança a manete e liga o sistema; o EATS faz a rotação e a subida inicial, pode encurtar a pista (Santos Dumont). Comentário seco: o piloto continua lá. Sem dizer que 'voa sozinho'.",
+      "fontes": [
+        {
+          "nome": "Boca (Embraer/Anac)",
+          "url": "https://boca.com.br/negocios/embraer-recebe-certificacao-tecnologia-decolagem-automatica"
+        },
+        {
+          "nome": "Interesting Engineering",
+          "url": "https://interestingengineering.com/transportation/worlds-first-airliner-certified-automatic-takeoff"
+        },
+        {
+          "nome": "Embraer (comunicado, a conferir)",
+          "url": "https://embraer.com/"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://embraer.com/ (imprensa/galeria do E195-E2, crédito Divulgação/Embraer)"
+      ],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "status": "em_video",
+      "verificar_antes": "Li só 2 resumos; abrir o comunicado da Embraer/Anac. Prazo de entrada em serviço não informado. A reação do sindicato aparece só em manchete de busca: não afirmar sem abrir a matéria. Data 30/11 sem ano explícito no Boca (confirmar 2026)."
+    },
+    {
+      "data": "2026-12-08",
+      "origem": "vidiq",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "tipo": "longo",
+      "nota": 4.6,
+      "palavra_chave": "como fazer live pelo pc",
+      "assunto": "Como fazer live pelo PC (YouTube e TikTok) de graça, passo a passo com OBS",
+      "por_que_em_alta": "vidIQ (06/12): 'como fazer live pelo pc' 294.948 buscas/mês, concorrência 25, nota 79; 'como fazer live tiktok pc' 206 mil, concorrência 35, nota 74. Sugerido para a próxima terça (15/12).",
+      "evidencias": [
+        "data/vidiq.json: 'como fazer live pelo pc' (294.948 buscas/mês, concorrência 25)"
+      ],
+      "angulo": "Resultado primeiro: 'Sua live no ar em 5 minutos, sem pagar'. Gravação de tela do YouTube Studio e do OBS; erros: sem som, tela preta, travando. Liga com o tutorial de celular como webcam no OBS.",
+      "fontes": [
+        {
+          "nome": "Ajuda do YouTube (a conferir)",
+          "url": "https://support.google.com/youtube/answer/2474026"
+        },
+        {
+          "nome": "OBS Project",
+          "url": "https://obsproject.com/"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Microfone ou webcam do catálogo, se houver."
+      },
+      "status": "nova",
+      "verificar_antes": "Conferir passos nas páginas oficiais e a exigência de canal verificado/horas de espera do YouTube."
+    },
+    {
+      "data": "2026-12-08",
+      "origem": "vidiq",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "tipo": "longo",
+      "nota": 4.3,
+      "palavra_chave": "como gravar tela do pc",
+      "assunto": "Como gravar a tela do PC no Windows 11 sem instalar nada (Xbox Game Bar e Ferramenta de Captura)",
+      "por_que_em_alta": "vidIQ (06/12): 'como gravar tela do pc' 247.803 buscas/mês, concorrência 41, nota 72; 'como gravar a tela do pc' 209 mil, concorrência 43, nota 71.",
+      "evidencias": [
+        "data/vidiq.json: 'como gravar tela do pc' (247.803 buscas/mês, concorrência 41)"
+      ],
+      "angulo": "Resultado primeiro: 'Grave a tela com som em 30 segundos, sem programa'. Atalhos Win+G e Win+Alt+R, Ferramenta de Captura; erros: grava só um app, sem áudio.",
+      "fontes": [
+        {
+          "nome": "Suporte Microsoft (a conferir)",
+          "url": "https://support.microsoft.com/pt-br"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Nenhum."
+      },
+      "status": "nova",
+      "verificar_antes": "Conferir atalhos e menus na página oficial da Microsoft para o Windows 11."
+    },
     {
       "data": "2026-12-07",
       "origem": "brasil",
       "imagens_oficiais": [],
       "post_relacionado": "",
-      "status": "nova",
+      "status": "em_video",
       "assunto": "Como conectar controle de Xbox, PlayStation e genérico no PC (Windows 11): cabo, Bluetooth e Steam, passo a passo",
       "quadro": "tutorial",
       "formato": "tutorial",
@@ -1304,108 +1406,6 @@
         }
       ],
       "verificar_antes": "Fonte única; não há declaração pública da Rockstar na matéria. Não citar nem nomear o criador (menor de idade): dizer 'um adolescente'. ATENÇÃO: se o roteiro de 25/11 já está pronto, ajustar 30 para 35 projetos e incluir a derrubada."
-    },
-    {
-      "data": "2026-11-26",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "gringo",
-      "quadro": "lafora",
-      "formato": "explicador",
-      "tipo": "longo",
-      "nota": 2.5,
-      "assunto": "Nothing Ear (note): fone que transcreve e resume conversas e reuniões com IA (8/12): chega aqui? por quanto?",
-      "por_que_em_alta": "Engadget (25/11): lançamento em 8/12, botões Record e Talk, transcrição de conversas, chamadas e reuniões; preço e regiões não informados. O Ear (3a) já tem transcrição com 3 meses de versão Pro grátis (120 min/mês). Sem preço nem Brasil: ainda fraca para um longo.",
-      "evidencias": [
-        "https://www.engadget.com/2328122/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking/"
-      ],
-      "angulo": "Lá Fora, Aqui: fone com IA de anotações. Só gravar depois do preço e do Brasil serem divulgados (8/12). Mostrar o que a transcrição exige (assinatura Pro depois de 3 meses no 3a) e alternativas do catálogo.",
-      "fontes": [
-        {
-          "nome": "Engadget",
-          "url": "https://www.engadget.com/2328122/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking/"
-        },
-        {
-          "nome": "Nothing (a conferir)",
-          "url": "https://nothing.tech/"
-        }
-      ],
-      "criterios_gringo": "1 parcial (Engadget); 2 parcial (Nothing vende no Brasil? a verificar); 3 sim; 4 sim (guia de fones). 2 de 4: reserva.",
-      "verificar_antes": "Sem preço, sem Brasil, sem termo vidIQ. Reserva até 8/12."
-    },
-    {
-      "data": "2026-11-25",
-      "imagens_oficiais": [],
-      "post_relacionado": "take-two-ceo-pirataria-gta-6-medidas-legais-tecnicas",
-      "status": "em_video",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "assunto": "GTA 6 no PC: site rastreia 30 portes não oficiais e o mais avançado roda a 4 fps, sem texturas (72%)",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 4,
-      "por_que_em_alta": "Canaltech (24/11, 20h20, Gabriel Cavalheiro): PortWatchVI varre 30 projetos a cada 3 h; recompilação em 72%, jogável a cerca de 4 fps. Rockstar não confirmou PC. Pergunta recorrente do público desde o lançamento de 19/11 (nossas pautas de GTA 6 deram vídeo). Fonte única lida.",
-      "evidencias": [
-        "https://canaltech.com.br/games/site-mostra-ao-vivo-progresso-dos-ports-de-gta-6-para-o-pc-acompanhe/"
-      ],
-      "angulo": "Gancho com número na 1ª frase: 'Um site diz que o GTA 6 já está 72% portado para PC, e roda a 4 fps'. Explicar o que é porte não oficial, o que a Rockstar disse (nada de PC), e o risco: arquivo 'GTA 6 PC' fora da loja é golpe/vírus (liga com o vídeo de golpes). Sem link, sem ensinar a baixar nada.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/games/site-mostra-ao-vivo-progresso-dos-ports-de-gta-6-para-o-pc-acompanhe/"
-        },
-        {
-          "nome": "Rockstar Games (a conferir)",
-          "url": "https://www.rockstargames.com/newswire"
-        }
-      ],
-      "verificar_antes": "Só o Canaltech lido; abrir o PortWatchVI e o newswire da Rockstar. Não citar nem linkar projeto de pirataria, não incentivar. Dizer 'segundo o site' e que o método (72%) é do próprio site. Não repetir ângulo dos vídeos de 19 e 20/11."
-    },
-    {
-      "data": "2026-11-25",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "gringo",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "assunto": "Netflix e IA: 'As Novas Desventuras de Cliff Booth' (Fincher, Brad Pitt) é criticado por cenas que lembram IA generativa",
-      "quadro": "60s",
-      "formato": "explicador",
-      "tipo": "short",
-      "nota": 3.5,
-      "por_que_em_alta": "Tecnoblog (24/11, 20h55): estreia em IMAX hoje (25/11), streaming em 23/12; críticos de sessões antecipadas apontam cenas com cara de IA; Fincher respondeu à Dazed; a Netflix comprou a InterPositive (Ben Affleck) em março de 2026. Matéria não confirma qual ferramenta foi usada. Cruza IA, streaming e cinema: público amplo.",
-      "evidencias": [
-        "https://tecnoblog.net/noticias/filme-da-netflix-com-brad-pitt-e-alvo-de-criticas-por-uso-de-ia/"
-      ],
-      "angulo": "Gancho: 'A Netflix comprou uma empresa de IA em março e agora o filme dela é acusado de usar IA'. O que as ferramentas fazem (trocar fundo e luz de cena filmada, segundo a Netflix), o que ninguém provou, a frase de Fincher ('as intenções, não a tecnologia'). Fechar com pergunta. Sem ataque a pessoas.",
-      "fontes": [
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/filme-da-netflix-com-brad-pitt-e-alvo-de-criticas-por-uso-de-ia/"
-        },
-        {
-          "nome": "The Playlist (a localizar)",
-          "url": "https://theplaylist.net/"
-        },
-        {
-          "nome": "Dazed (a localizar)",
-          "url": "https://www.dazeddigital.com/"
-        }
-      ],
-      "verificar_antes": "Fonte única lida; abrir The Playlist e a entrevista da Dazed antes de gravar. Tudo é crítica de espectadores, não fato: dizer 'segundo críticos'. Confirmar a compra da InterPositive em fonte da Netflix. Sem fotos do filme sem crédito oficial (usar página de imprensa da Netflix).",
-      "criterios_gringo": "1 parcial (Tecnoblog, Playlist, Dazed); 2 parcial; 3 sim (pouca cobertura em vídeo BR a verificar); 4 não. 2 a 3 de 4: reserva."
     }
   ]
 }
