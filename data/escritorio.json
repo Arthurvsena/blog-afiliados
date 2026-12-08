@@ -84,11 +84,6 @@
     {
       "data": "2026-11-30",
       "agente": "analista",
-      "texto": "Cloudflare voltou: 29/11 teve 4 visitas (1 do Google) e 28/11 teve 9 (cabo USB-C Lightning com 5); Google 29/11: 349 impressões (recorde), 1 clique. Pedi card no fone-tws-nao-conecta, indexação do Game Pass 12 meses e pauta de fone TWS."
-    },
-    {
-      "data": "2026-11-30",
-      "agente": "analista",
       "texto": "Relatório da semana: 91 visitas, 13 cliques no ML, 0 pedidos, 4 cliques do Google. Meta: 16 cliques"
     },
     {
@@ -380,6 +375,11 @@
       "data": "2026-12-08",
       "agente": "atualizador",
       "texto": "Atualizei o Game Pass Ultimate 12 meses."
+    },
+    {
+      "data": "2026-12-08",
+      "agente": "seg_publicador",
+      "texto": "Chrome indisponível"
     }
   ]
 }
