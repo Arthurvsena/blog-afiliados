@@ -353,7 +353,10 @@
   },
   {
    "slug": "a-agua-que-virou-vinho",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-08",
+   "release": "biblia-2026-12-08",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "jesus-acalma-a-tempestade",
