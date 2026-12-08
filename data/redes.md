@@ -2,6 +2,114 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-08 · Melhores caixa de som Bluetooth custo benefício de presente
+Link: https://nexustechai.com.br/posts/presente-natal-caixa-som-bluetooth-ate-100-reais/
+- WhatsApp: Vai dar caixa de som de presente? 2 W e 10 W não são do mesmo mundo. A i2GO tem 10 W e nota 4,7 em 1.039 avaliações; tem opção para viagem e para bolso: https://nexustechai.com.br/posts/presente-natal-caixa-som-bluetooth-ate-100-reais/
+- X: Caixa de som Bluetooth de presente: a i2GO declara 10 W, cinco vezes a Xiaomi (2 W), e tem nota 4,7 em 1.039 avaliações. Para viagem, a QCY SP2 Mini declara até 17 h de bateria. Guia por perfil: https://nexustechai.com.br/posts/presente-natal-caixa-som-bluetooth-ate-100-reais/
+- Instagram (legenda): Caixa de som de presente sem erro.
+  i2GO: 10 W declarados e nota 4,7 em 1.039 avaliações.
+  QCY SP2 Mini: até 17 h de bateria para quem viaja.
+  Xiaomi: 2 W, de bolso, para ouvir de perto.
+  Guia completo no link da bio.
+  #presentedenatal #caixadesom #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "2 watts ou 10 watts: a caixa errada estraga o presente." [2-10 s] i2GO: 10 W declarados e nota 4,7 em 1.039 avaliações, boa para sala e quintal. [10-16 s] QCY SP2 Mini: até 17 h de bateria para viagem. Xiaomi: 2 W, só para ouvir de perto. [16-20 s] "Veja o preço atual no guia. Link na bio."
+
+## 2026-12-08 · Melhor fone TWS até 200 reais de presente de Natal
+Link: https://nexustechai.com.br/posts/presente-natal-fone-tws-ate-200-reais/
+- WhatsApp: Procurando fone de presente de Natal? O QCY T13 é a aposta segura: nota 4,8 em quase 36 mil avaliações. Tem opção para quem pega ônibus, joga no celular ou quer gastar menos: https://nexustechai.com.br/posts/presente-natal-fone-tws-ate-200-reais/
+- X: Fone TWS de presente de Natal: o QCY T13 tem nota 4,8 em quase 36 mil avaliações e até 40 h de bateria com o estojo. Guia por perfil (transporte, jogo, orçamento curto) e o prazo para chegar antes do dia 24: https://nexustechai.com.br/posts/presente-natal-fone-tws-ate-200-reais/
+- Instagram (legenda): Fone de presente sem errar.
+  QCY T13: nota 4,8 em quase 36 mil avaliações.
+  Para quem pega metrô, tem o T13 ANC com cancelamento de ruído.
+  Para quem joga, o Havit com modo gamer de 60 ms.
+  Guia completo no link da bio.
+  #presentedenatal #fonebluetooth #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Fone de presente que não volta para a loja." [2-10 s] QCY T13: 4,8 de nota em quase 36 mil avaliações e até 40 h de bateria com o estojo. [10-16 s] Para barulho, T13 ANC. Para jogo, Havit. Mais em conta, Redmi Buds 6 Play. [16-20 s] "Confira o prazo antes do dia 24. Guia no link da bio."
+
+## 2026-12-08 · Review celular Oppo: vale a pena? A5 Pro e Reno13 F
+Link: https://nexustechai.com.br/posts/review-celular-oppo-vale-a-pena/
+- WhatsApp: Oppo vale a pena? O A5 Pro gastou só 20% da bateria em 6h de uso (Canaltech), mas a tela é HD+ e o preço de lançamento pesa. O Reno13 F tem AMOLED e 12 GB de RAM: https://nexustechai.com.br/posts/review-celular-oppo-vale-a-pena/
+- X: Oppo A5 Pro: bateria de 5.800 mAh e 20% gastos em 6h no teste do Canaltech, mas tela HD+ e preço de lançamento alto. O Reno13 F tem AMOLED e OIS na ficha. Review com fichas lado a lado: https://nexustechai.com.br/posts/review-celular-oppo-vale-a-pena/
+- Instagram (legenda): Oppo vale a pena?
+  Bateria de 5.800 mAh e 45 W nos dois modelos.
+  O A5 Pro gastou 20% em 6h no teste do Canaltech, mas tem tela HD+.
+  O Reno13 F tem AMOLED, 12 GB de RAM e câmera com OIS.
+  Review completa no link da bio.
+  #oppo #celular #review
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Oppo A5 Pro: 20% de bateria gastos em 6 horas." [2-9 s] 5.800 mAh e carga de 45 W, e sinal melhor que um Samsung na comparação do Canaltech. [9-15 s] Mas a tela é HD+ e o preço de lançamento é alto. O Reno13 F tem AMOLED e 12 GB de RAM. [15-20 s] "Não testei: baseado em fichas e imprensa. Review no link da bio."
+
+## 2026-12-08 · Como configurar Chromecast e espelhar o celular na TV
+Link: https://nexustechai.com.br/posts/como-configurar-chromecast-espelhar-celular-na-tv/
+- WhatsApp: Passo a passo para configurar o Chromecast: 5 passos no app Google Home (computador não serve) e como espelhar a tela do Android na TV. Tem o que fazer quando o app não acha o aparelho: https://nexustechai.com.br/posts/como-configurar-chromecast-espelhar-celular-na-tv/
+- X: Como configurar o Chromecast: 5 passos no app Google Home, só por celular ou tablet (computador não serve). Tem também como espelhar a tela do Android na TV e o que fazer se o app não achar o aparelho. https://nexustechai.com.br/posts/como-configurar-chromecast-espelhar-celular-na-tv/
+- Instagram (legenda): Chromecast novo e a TV não aparece no app?
+  A configuração é em 5 passos, só pelo Google Home.
+  Computador não serve para configurar.
+  Se o app não achar o aparelho, confira as permissões de localização e Bluetooth.
+  Passo a passo completo no link da bio.
+  #chromecast #googlehome #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Chromecast configurado em 5 passos, só pelo celular." [2-9 s] Abra o Google Home, toque em Adicionar e Dispositivo, escaneie o QR code da TV. [9-15 s] Para espelhar no Android: segure o bloco do Chromecast, toque em Transmitir e Transmitir tela. [15-20 s] "Não achou o aparelho? Confira as permissões. Passo a passo no link da bio."
+
+## 2026-12-08 · PlayStation Portal ganha versão com armazenamento no Japão
+Link: https://nexustechai.com.br/posts/playstation-portal-player-armazenamento-japao/
+- WhatsApp: O PlayStation Portal ganhou uma versão com armazenamento interno, só no Japão (10/12, 39.980 ienes). A Sony não disse quanto cabe nem para que serve. Brasil: sem anúncio. https://nexustechai.com.br/posts/playstation-portal-player-armazenamento-japao/
+- X: Novo PlayStation Portal com armazenamento interno sai em 10/12 no Japão por 39.980 ienes, só com conta PSN japonesa. A Sony não revelou a capacidade nem o uso. Brasil sem anúncio. https://nexustechai.com.br/posts/playstation-portal-player-armazenamento-japao/
+- Instagram (legenda): O PlayStation Portal ganhou armazenamento interno.
+  Sai em 10/12 no Japão, por 39.980 ienes.
+  A Sony não disse a capacidade nem para que serve.
+  Só funciona com conta PSN japonesa; Brasil sem anúncio.
+  Detalhes no link da bio.
+  #playstation #ps5 #games
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "O PS Portal ganhou armazenamento, mas ninguém sabe quanto." [2-9 s] Versão preta, 39.980 ienes, lançamento em 10/12 só no Japão. [9-15 s] A Sony não disse a capacidade nem o uso, e exige conta PSN japonesa. [15-20 s] "Brasil sem anúncio. Detalhes no link da bio."
+
+## 2026-12-08 · Android 17 atualização dezembro: cores, Auracast e proteção
+Link: https://nexustechai.com.br/posts/android-17-versao-dezembro-cores-auracast-protecao-avancada-o-que-muda/
+- WhatsApp: O Google liberou a atualização de dezembro do Android 17: Auracast, proteção USB e cores personalizadas. Só não disse quais aparelhos recebem nem quando chega ao Brasil: https://nexustechai.com.br/posts/android-17-versao-dezembro-cores-auracast-protecao-avancada-o-que-muda/
+- X: Android 17 de dezembro: cores personalizadas, áudio Auracast (prévia), proteção USB na Proteção Avançada e controle de aparelhos auditivos. O Google não publicou lista de aparelhos nem data para o Brasil. https://nexustechai.com.br/posts/android-17-versao-dezembro-cores-auracast-protecao-avancada-o-que-muda/
+- Instagram (legenda): O Android 17 ganhou 4 novidades em dezembro.
+  Cores personalizadas, Auracast, proteção USB e controle de aparelho auditivo.
+  O Google fala em distribuição "nos próximos meses".
+  Não há lista de aparelhos nem data para o Brasil.
+  Detalhes no link da bio.
+  #android #google #tecnologia
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "O Android 17 tem novidade, mas sem data." [2-9 s] Cores personalizadas, Auracast em prévia, proteção USB e controle de aparelho auditivo. [9-15 s] O Google diz que chega "nos próximos meses", sem lista de aparelhos. [15-20 s] "Brasil sem data. Detalhes no link da bio."
+
+## 2026-12-08 · Corsair Nautilus II vazamento: vendas suspensas, e agora?
+Link: https://nexustechai.com.br/posts/corsair-nautilus-ii-vazamento-liquido-vendas-suspensas-o-que-fazer/
+- WhatsApp: A Corsair suspendeu as remessas do water cooler Nautilus II por vazamento (cerca de 1 a cada 2.000, segundo Canaltech e Notebookcheck). Se você tem um, vale inspecionar hoje. Brasil ainda não confirmado: https://nexustechai.com.br/posts/corsair-nautilus-ii-vazamento-liquido-vendas-suspensas-o-que-fazer/
+- X: Corsair suspendeu as remessas do water cooler Nautilus II após relatos de vazamento, cerca de 1 a cada 2.000 unidades. As fontes divergem sobre a causa e não há confirmação para o Brasil. O que checar: https://nexustechai.com.br/posts/corsair-nautilus-ii-vazamento-liquido-vendas-suspensas-o-que-fazer/
+- Instagram (legenda): Tem water cooler Corsair Nautilus II no PC?
+  A empresa parou de enviar o modelo por vazamento de líquido.
+  Cerca de 1 a cada 2.000 unidades, segundo as fontes.
+  A causa ainda não é consenso e o Brasil não foi confirmado.
+  Passo a passo no link da bio.
+  #corsair #pcgamer #hardware
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu water cooler Corsair pode vazar." [2-8 s] A Corsair suspendeu as remessas do Nautilus II, com vazamento em cerca de 1 a cada 2.000. [8-14 s] As fontes divergem sobre a causa, e o Brasil não está confirmado. [14-17 s] Se tem um, inspecione a área da bomba e abra chamado no suporte. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-08 · Marvel's Wolverine ganha atualização grátis com permadeath
+Link: https://nexustechai.com.br/posts/marvels-wolverine-atualizacao-gratuita-permadeath-traje-x-men-97-ps5/
+- WhatsApp: Marvel's Wolverine ganhou atualização grátis no PS5: modo permadeath (se Logan morre, a história volta ao começo), 4 Nightmare Trials e traje de X-Men '97 (só completando os desafios): https://nexustechai.com.br/posts/marvels-wolverine-atualizacao-gratuita-permadeath-traje-x-men-97-ps5/
+- X: Marvel's Wolverine recebeu update grátis no PS5 desde 4/12. Modo permadeath: Logan morreu, a história volta ao começo. Tem 4 Nightmare Trials e traje de X-Men '97, liberado só com os desafios. https://nexustechai.com.br/posts/marvels-wolverine-atualizacao-gratuita-permadeath-traje-x-men-97-ps5/
+- Instagram (legenda): Morreu, recomeça tudo.
+  Marvel's Wolverine ganhou update grátis no PS5.
+  Tem modo permadeath e 4 Nightmare Trials.
+  O traje de X-Men '97 só sai cumprindo os desafios.
+  Detalhes no link da bio.
+  #wolverine #ps5 #games
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Wolverine no PS5: morreu, recomeça tudo." [2-8 s] A atualização é grátis e saiu em 4 de dezembro, com modo permadeath. [8-14 s] São 4 Nightmare Trials, e completá-los libera o traje de X-Men '97. [14-17 s] Fontes: Game Informer e Gematsu. [17-20 s] "Detalhes no link da bio."
+
+## 2026-12-08 · The Game Awards 2026: Witcher 4, GTA 6 e o que esperar
+Link: https://nexustechai.com.br/posts/the-game-awards-2026-o-que-esperar-anuncios-witcher-4/
+- WhatsApp: The Game Awards é quinta (10/12), pré-show às 21h30 em Brasília. GTA 6 lidera com 8 indicações. Witcher 4 ainda é só palpite, o que é fato e o que é rumor está aqui: https://nexustechai.com.br/posts/the-game-awards-2026-o-que-esperar-anuncios-witcher-4/
+- X: The Game Awards 2026 é quinta (10/12), pré-show às 21h30 em Brasília. GTA 6 chega com 8 indicações. Witcher 4 e Spyro? Só indício, sem confirmação oficial. O que é fato e o que é rumor: https://nexustechai.com.br/posts/the-game-awards-2026-o-que-esperar-anuncios-witcher-4/
+- Instagram (legenda): Quinta tem The Game Awards.
+  Pré-show às 21h30 no horário de Brasília.
+  GTA 6 é o mais indicado, com 8 indicações.
+  Witcher 4 ainda é palpite, não anúncio confirmado.
+  Fato e rumor no link da bio.
+  #thegameawards #gta6 #games
+- TikTok/Reels (roteiro de 20 s): [0-2 s] "Game Awards quinta: o que é fato e o que é rumor." [2-8 s] Pré-show às 21h30 em Brasília, apresentação às 22h. [8-14 s] GTA 6 lidera com 8 indicações. Witcher 4 e Spyro são só indícios, sem confirmação. [14-17 s] Desconfie de print de "vazamento" até o show acabar. [17-20 s] "Guia completo no link da bio."
+
 ## 2026-12-07 · Smartwatch barato com GPS: 3 com GPS integrado e nota 4,9
 Link: https://nexustechai.com.br/posts/smartwatch-barato-com-gps-qual-comprar/
 - WhatsApp: Smartwatch barato com GPS: cuidado, muito anúncio escreve "GPS" e o relógio usa o do celular. 3 opções com GPS integrado e nota 4,9: https://nexustechai.com.br/posts/smartwatch-barato-com-gps-qual-comprar/

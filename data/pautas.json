@@ -7845,7 +7845,7 @@
     "produtos_necessarios": 0,
     "motivo": "Preços sugeridos confirmados em reais (mouse R$ 1.299,90; teclado R$ 1.699,90). Datas divergem entre fontes: não cravar data de venda. Link interno para mouse-gamer-logitech-qual-escolher. Notícia é lançamento, preço oficial entra com data.",
     "prioridade": "hoje",
-    "status": "pendente",
+    "status": "descartada",
     "criada": "2026-12-05",
     "viral": 2
   },
@@ -8284,8 +8284,10 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Dúvida pura com 2 variações reais; 'espelhar celular na TV' não está no palavras.json, entra como subtítulo/H2 sem ser palavra-chave.",
-    "status": "pendente",
-    "criada": "2026-12-07"
+    "status": "publicada",
+    "criada": "2026-12-07",
+    "viral": 3,
+    "post": "como-configurar-chromecast-espelhar-celular-na-tv"
   },
   {
     "id": "como-configurar-impressora-imprimir-frente-e-verso",
@@ -8301,7 +8303,8 @@
     "produtos_necessarios": 0,
     "motivo": "Dúvida recorrente, intenção de resolver; tutorial passo a passo, complementa a pauta da Epson L3250.",
     "status": "pendente",
-    "criada": "2026-12-07"
+    "criada": "2026-12-07",
+    "viral": 2
   },
   {
     "id": "como-configurar-controle-de-portao-eletronico",
@@ -8320,7 +8323,8 @@
     "produtos_necessarios": 0,
     "motivo": "Três variações reais da mesma dúvida; pouca concorrência de grandes portais.",
     "status": "pendente",
-    "criada": "2026-12-07"
+    "criada": "2026-12-07",
+    "viral": 2
   },
   {
     "id": "como-configurar-controle-universal-tv-ar",
@@ -8336,7 +8340,8 @@
     "produtos_necessarios": 0,
     "motivo": "Dúvida de uso e ponte para casa inteligente (controle IR com Alexa).",
     "status": "pendente",
-    "criada": "2026-12-07"
+    "criada": "2026-12-07",
+    "viral": 2
   },
   {
     "id": "como-criar-outro-email-gmail-conta-nova",
@@ -8471,8 +8476,9 @@
     "tipo": "analise",
     "produtos_necessarios": 0,
     "motivo": "Complementa a notícia de Black Friday da Oppo; termo sem cobertura.",
-    "status": "pendente",
-    "criada": "2026-12-07"
+    "status": "publicada",
+    "criada": "2026-12-07",
+    "post": "review-celular-oppo-vale-a-pena"
   },
   {
     "id": "smartwatch-barato-com-gps-qual-comprar",
@@ -8508,9 +8514,11 @@
     "tipo": "lista",
     "produtos_necessarios": 0,
     "motivo": "Reunião 08/12: nenhum post de presente; hub por faixa de preço ligado às listas de fone.",
-    "status": "pendente",
+    "status": "publicada",
     "prioridade": "alta",
-    "criada": "2026-12-08"
+    "criada": "2026-12-08",
+    "viral": 5,
+    "post": "presente-natal-fone-tws-ate-200-reais"
   },
   {
     "id": "presente-natal-caixa-som-bluetooth-ate-100-reais",
@@ -8525,8 +8533,165 @@
     "tipo": "lista",
     "produtos_necessarios": 0,
     "motivo": "Reunião 08/12: caixas até R$ 100 já têm 3 ativas; guia de presente.",
-    "status": "pendente",
+    "status": "publicada",
     "prioridade": "alta",
-    "criada": "2026-12-08"
+    "criada": "2026-12-08",
+    "viral": 5,
+    "post": "presente-natal-caixa-som-bluetooth-ate-100-reais"
+  },
+  {
+    "id": "playstation-portal-player-midnight-black-japao-armazenamento-10-dezembro",
+    "titulo": "PlayStation Portal Player Midnight Black com armazenamento interno sai no Japão em 10/12: e no Brasil?",
+    "palavra_chave": "playstation portal",
+    "secundarias": [
+      "ps portal",
+      "playstation portal armazenamento"
+    ],
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/11/new-ps-portal-announced-future-proofed-with-internal-storage-and-only-for-japan"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/sony-lanca-novo-modelo-de-playstation-portal-com-armazenamento-interno/"
+      },
+      {
+        "nome": "HotHardware",
+        "url": "https://hothardware.com/news/sonys-playstation-portal-adds-storage"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Lançamento em 10/12 (Japão, 39.980 ienes, só conta japonesa). Sony não disse capacidade nem uso do armazenamento; tratar como dúvida. Linkar o post playstation-portal-vale-a-pena.",
+    "status": "publicada",
+    "criada": "2026-12-08",
+    "viral": 2,
+    "post": "playstation-portal-player-armazenamento-japao"
+  },
+  {
+    "id": "marvels-wolverine-atualizacao-gratuita-permadeath-traje-x-men-97-ps5",
+    "titulo": "Marvel's Wolverine ganha atualização grátis no PS5: modo morte permanente e traje X-Men '97",
+    "palavra_chave": "marvel's wolverine atualização",
+    "secundarias": [
+      "wolverine ps5 permadeath",
+      "wolverine traje x-men 97"
+    ],
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Gematsu",
+        "url": "https://gematsu.com/2026/12/marvels-wolverine-update-now-available-adds-new-suit-expanded-combat-options-permadeath-mode-and-more"
+      },
+      {
+        "nome": "Game Informer",
+        "url": "https://gameinformer.com/2026/12/04/todays-free-wolverine-update-adds-a-new-suit-nightmare-trials-combat-options-and-more"
+      },
+      {
+        "nome": "Destructoid",
+        "url": "https://www.destructoid.com/free-update-marvels-wolverine-replayability-xmen97-suit-more/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Update 1.003.000 de 04/12 (Insomniac): modo Death of Wolverine em New Game+, 4 Nightmare Trials, traje Bone Claw Animated. Tentar confirmar no PlayStation Blog antes de publicar.",
+    "status": "publicada",
+    "criada": "2026-12-08",
+    "viral": 3,
+    "post": "marvels-wolverine-atualizacao-gratuita-permadeath-traje-x-men-97-ps5"
+  },
+  {
+    "id": "corsair-nautilus-ii-vazamento-liquido-vendas-suspensas-o-que-fazer",
+    "titulo": "Corsair suspende venda do water cooler Nautilus II por vazamento: o que fazer se você tem um",
+    "palavra_chave": "corsair nautilus ii vazamento",
+    "secundarias": [
+      "water cooler corsair vazamento"
+    ],
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Notebookcheck",
+        "url": "https://notebookcheck.net/Corsair-halts-NAUTILUS-II-shipments-over-coolant-leaks.1470121.0.html"
+      },
+      {
+        "nome": "Wccftech",
+        "url": "https://wccftech.com/at-least-seven-corsair-nautilus-ii-aio-coolers-leaked-in-just-two-months/"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/hardware/corsair-interrompe-venda-de-water-coolers-por-risco-de-vazamento-de-liquido/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Cerca de 1 em 2.000 unidades (240/360 mm). Veículos divergem na causa (vedação da bomba x pressão do suporte): dizer isso. Brasil não confirmado: mandar checar suporte Corsair.",
+    "status": "publicada",
+    "criada": "2026-12-08",
+    "viral": 3,
+    "post": "corsair-nautilus-ii-vazamento-liquido-vendas-suspensas-o-que-fazer"
+  },
+  {
+    "id": "android-17-versao-dezembro-cores-auracast-protecao-avancada-o-que-muda",
+    "titulo": "Android 17 de dezembro: cores personalizadas, Auracast e Proteção Avançada; veja o que muda",
+    "palavra_chave": "android 17 atualização dezembro",
+    "secundarias": [
+      "android 17 novidades",
+      "atualização android 17"
+    ],
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Google Brasil (blog oficial, 01/12)",
+        "url": "https://blog.google/intl/pt-br/produtos/android-chrome-play/android-17-december-2026-release/"
+      },
+      {
+        "nome": "Google Brasil (Android Drop de dezembro)",
+        "url": "https://blog.google/intl/pt-br/produtos/android-chrome-play/android-drop-december-2026/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Fonte primária. Já disponível, distribuição 'nos próximos meses', sem lista de aparelhos: não prometer data no Brasil. Evitar repetir o post android-atualizacao-mais-recente-drop-dezembro-2026 (linkar).",
+    "status": "publicada",
+    "criada": "2026-12-08",
+    "viral": 3,
+    "post": "android-17-versao-dezembro-cores-auracast-protecao-avancada-o-que-muda"
+  },
+  {
+    "id": "the-game-awards-2026-o-que-esperar-anuncios-confirmados-witcher-4",
+    "titulo": "The Game Awards 2026: o que esperar da noite de 10/12 (só o que está confirmado)",
+    "palavra_chave": "the game awards 2026",
+    "secundarias": [
+      "game awards 2026 anúncios",
+      "tga 2026 o que esperar"
+    ],
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/the-game-awards-2026-data-horario-como-assistir-ao-vivo/"
+      },
+      {
+        "nome": "Wccftech",
+        "url": "https://wccftech.com/the-game-awards-2026-where-to-watch-all-nominees-what-to-expect/"
+      },
+      {
+        "nome": "Dot Esports",
+        "url": "https://dotesports.com/general/news/the-game-awards-2026-date-announcements-nominees"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Cerimônia 10/12, 21h30 de Brasília (Disney+, YouTube, Twitch). Só listar o confirmado por fonte (ex.: Witcher 4 segundo Dot Esports; GTA 6 como indicado); nada de vazamento. Linkar os 2 posts de TGA já publicados.",
+    "status": "publicada",
+    "criada": "2026-12-08",
+    "viral": 5,
+    "post": "the-game-awards-2026-o-que-esperar-anuncios-witcher-4"
   }
 ]

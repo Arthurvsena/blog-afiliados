@@ -1,13 +1,13 @@
 ---
-titulo: "Xbox Game Pass Ultimate 12 meses: vale pagar o ano todo?"
+titulo: "Xbox Game Pass Ultimate 12 meses: cartão ou mensal?"
 slug: xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao
-descricao: "Cartão de Xbox Game Pass Ultimate 12 meses só compensa se sair abaixo de 12 mensalidades de R$ 76,90. Veja a conta e quando não vale."
+descricao: "Compre o cartão de Xbox Game Pass Ultimate 12 meses só se ele custar menos que 12 mensalidades e você jogar o ano todo. Veja a conta e as exceções."
 palavra_chave: "xbox game pass ultimate 12 meses"
 palavras_secundarias: ["xbox game pass ultimate 12", "xbox game pass barato", "xbox game pass valor", "xbox game pass ultimate digital"]
 editoria: analises
 tipo: analise
 publicado: 2026-11-28 11:00
-atualizado: 2026-11-28
+atualizado: 2026-12-08
 fontes:
   - nome: "Xbox Wire Brasil: Atualização no preço do Xbox Game Pass Ultimate"
     url: "https://news.xbox.com/pt-br/?p=24685"
@@ -18,13 +18,15 @@ fontes:
   - nome: "Canaltech: limite de extensão da assinatura do Game Pass"
     url: "https://canaltech.com.br/games/microsoft-vai-limitar-extensao-da-assinatura-do-xbox-game-pass-mas-ha-um-porem-285401/"
 tags: ["Xbox Game Pass", "Game Pass Ultimate", "assinatura", "games"]
-capa_frase: "12 meses = R$ 922,80 no mensal"
-compartilhar: "Game Pass Ultimate 12 meses mensal custa R$ 922,80. Cartão só vale se sair por menos que isso."
+capa_frase: "Cartão anual só vale com desconto real"
+compartilhar: "Game Pass Ultimate 12 meses: o cartão só vale se custar menos que 12 mensalidades."
 faq:
+  - pergunta: "Vale a pena comprar o Xbox Game Pass Ultimate 12 meses?"
+    resposta: "Vale se o cartão custar menos que 12 mensalidades do Ultimate e você for jogar o ano todo. Se o preço for igual ou maior, a mensal é melhor, porque você cancela quando quiser. Confira o valor atual no site oficial e na loja."
   - pergunta: "Existe plano anual do Game Pass Ultimate?"
     resposta: "Na página oficial do Game Pass no Brasil, que abri hoje, não há menção a plano anual. O que se vê por aí são cartões ou códigos de 12 meses, vendidos em lojas, que você resgata na sua conta Microsoft."
   - pergunta: "Quanto custa o Game Pass Ultimate por mês no Brasil?"
-    resposta: "Segundo a Microsoft, R$ 76,90 por mês desde 21 de abril de 2026 (antes eram R$ 119,90). Preço pode mudar, então confirme no site oficial."
+    resposta: "O valor mudou em 2026: a Microsoft reduziu a mensalidade em abril, segundo o Tecnoblog. Como preço muda, veja o valor atual na página oficial do Game Pass antes de fazer a conta."
   - pergunta: "Cartão de 12 meses vale mais a pena que pagar mensal?"
     resposta: "Só se o valor do cartão for menor que 12 vezes a mensalidade e você for usar o ano inteiro. Se o cartão custar igual ou mais, a mensal é melhor, porque você cancela quando quiser."
   - pergunta: "Dá para empilhar vários códigos de Game Pass Ultimate?"
@@ -38,9 +40,9 @@ imagem:
   fonte: https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Current_Console_Generation_CC-BY-SA.jpg
 ---
 
-**O cartão de Xbox Game Pass Ultimate de 12 meses só vale a pena se custar menos que 12 mensalidades** e se você realmente for jogar o ano inteiro. Segundo a Microsoft, a mensalidade do Ultimate no Brasil é R$ 76,90 desde 21 de abril de 2026. Doze meses pagos mês a mês dão R$ 922,80.
+**O cartão de Xbox Game Pass Ultimate de 12 meses só vale a pena se custar menos que 12 mensalidades** e se você realmente for jogar o ano inteiro. Se o preço do cartão for igual ou maior, fique na mensal. A Microsoft reduziu o valor do Ultimate no Brasil em abril de 2026, o que deixou o cartão anual menos atraente do que era.
 
-Vale lembrar: eu não testei o serviço. A conta abaixo vem do comunicado da Microsoft, do Tecnoblog e da página oficial do Game Pass, que abri nesta sexta-feira (28/11/2026).
+Vale lembrar: eu não testei o serviço. A conta abaixo vem do comunicado da Microsoft, do Tecnoblog e da página oficial do Game Pass, que reabri em 08/12/2026. Quer comparar com a concorrência? Veja [Xbox Game Pass ou PS Plus: qual assinar](/posts/xbox-game-pass-ou-ps-plus-qual-assinar/).
 
 ## Xbox Game Pass Ultimate 12 meses: a conta que decide
 
@@ -48,15 +50,19 @@ Pelo que vi, a página oficial não fala em plano anual do Ultimate. O que exist
 
 A regra é de supermercado: pacote grande só compensa se o preço por unidade cair.
 
-- Cartão por menos de R$ 922,80: você economiza em relação à mensal.
-- Cartão por R$ 922,80 ou mais: a mensal é melhor.
+- Cartão por menos de 12 mensalidades: você economiza em relação à mensal.
+- Cartão por 12 mensalidades ou mais: a mensal é melhor.
 - Cartão perto desse valor: empate, e a mensal ainda deixa você cancelar.
 
 Não cito preço de loja aqui porque ele muda de um dia para o outro. E não encontrei fonte confiável de promoção de Black Friday para esse cartão, então não vou afirmar que existe.
 
+## O que o Game Pass Ultimate inclui hoje
+
+Pela página oficial do Game Pass que abri hoje, o Ultimate reúne catálogo de mais de 400 jogos (console, PC e outros aparelhos), lançamentos no dia 1, nuvem, EA Play, Fortnite Crew e Ubisoft+ Classics. A própria Microsoft avisa que a biblioteca varia por região, plano e plataforma. O Premium tem catálogo menor e sem lançamentos no dia 1, e o PC Game Pass é só para PC. Para ver o que entrou agora, veja o [Game Pass de dezembro de 2026](/posts/xbox-game-pass-dezembro-2026-hela-freestyle-football-2-o-que-entra/).
+
 ## O que mudou no Game Pass em 2026
 
-Até abril, a mensalidade do Ultimate era R$ 119,90. A Microsoft cortou para R$ 76,90, queda de cerca de 36%, segundo o Tecnoblog. O PC Game Pass foi de R$ 69,90 para R$ 59,99. Essential (R$ 43,90) e Premium (R$ 59,90) ficaram como estavam.
+Até abril, a mensalidade do Ultimate era bem mais alta. A Microsoft cortou o valor em cerca de 36%, segundo o Tecnoblog. Essential, Premium e PC Game Pass seguem como outras opções.
 
 Por que isso pesa na sua decisão? Quem comprou um cartão de 12 meses quando a mensalidade era mais alta pagou uma base de comparação diferente. Hoje, o desconto do cartão precisa ser maior para fazer sentido. Na prática, o preço "de ano" de meses atrás pode ser pior do que a mensal de agora.
 
@@ -72,7 +78,7 @@ Pela página oficial, a assinatura mensal renova sozinha: você é cobrado a cad
 
 A página também diz que, se você cancelar em até 30 dias depois de uma cobrança, pode pedir reembolso do último pagamento. Isso vale uma vez por conta e por produto, e o pedido passa pelo suporte do Xbox. Cartão pré-pago não tem essa folga da mesma forma: o dinheiro já saiu.
 
-Outro detalhe que importa: a Microsoft avisa que os preços podem subir, com pelo menos 30 dias de aviso. Quem pagou o ano adiantado fica protegido de um reajuste. Quem paga mensal fica exposto, como aconteceu em outubro de 2025, quando o Ultimate passou a custar R$ 119,90, segundo o Tecnoblog. É o único argumento realmente forte a favor do cartão.
+Outro detalhe que importa: a Microsoft avisa que os preços podem subir, com pelo menos 30 dias de aviso. Quem pagou o ano adiantado fica protegido de um reajuste. Quem paga mensal fica exposto, como aconteceu em outubro de 2025, quando o Ultimate subiu de preço, segundo o Tecnoblog. É o único argumento realmente forte a favor do cartão.
 
 Só que o preço também pode cair, como caiu em abril. Travar o ano inteiro tem um lado bom e outro ruim. Para ver o que o catálogo tem agora, veja a [primeira leva de jogos do Game Pass em novembro de 2026](/posts/xbox-game-pass-novembro-2026-primeira-leva-warhammer-survivors/).
 
@@ -98,14 +104,14 @@ Cartão pré-pago é um pagamento adiantado. Se você enjoar do catálogo no qui
 - Quem só joga um ou dois títulos por ano: comprar o jogo em promoção costuma sair mais barato.
 :::
 
-**Na minha leitura,** com a mensalidade em R$ 76,90, o cartão anual deixou de ser atalho óbvio. Ele só ganha se o desconto for real e você for fiel ao serviço.
+**Na minha leitura,** com a mensalidade mais baixa desde abril, o cartão anual deixou de ser atalho óbvio. Ele só ganha se o desconto for real e você for fiel ao serviço.
 
 :::dica Para jogar online
-Se você vai usar o multiplayer, um headset ajuda. O {{link:jbl-quantum-100m2|JBL Quantum 100M2}} tem compatibilidade com PlayStation e Xbox, segundo a ficha. Veja também o nosso [guia da Black Friday 2026](/posts/black-friday-2026-eletronicos-como-nao-cair-em-preco-falso/) para não cair em preço falso. Se está montando o setup, veja o [guia de headsets gamer baratos](/posts/melhores-headsets-gamer-baratos/).
+Se você vai usar o multiplayer, um headset ajuda. O {{link:jbl-quantum-100m2|JBL Quantum 100M2}} tem compatibilidade com PlayStation e Xbox, segundo a ficha. Veja também o nosso [guia da Black Friday 2026](/posts/black-friday-2026-eletronicos-como-nao-cair-em-preco-falso/) para não cair em preço falso. Se está montando o setup, veja o [guia de headsets gamer baratos](/posts/melhores-headsets-gamer-baratos/) ou ver o preço do {{link:havit-h2002d|Havit H2002d}}, outra opção com conector P3.
 :::
 
 ## Veredito
 
 :::veredito
-Faça a conta: cartão abaixo de 12 vezes R$ 76,90 e uso o ano todo, compre. Caso contrário, fique na mensal e cancele quando enjoar.
+Faça a conta: cartão abaixo de 12 mensalidades e uso o ano todo, compre. Caso contrário, fique na mensal e cancele quando enjoar.
 :::

@@ -181,4 +181,6 @@ QCY T13 ENC como padrão, Havit TW969 Lite para jogo, QCY T17 para bateria por c
 
 ## Veja também
 
+Vai dar de presente? Veja o guia de [fone TWS até 200 reais para presente de Natal](/posts/presente-natal-fone-tws-ate-200-reais/), por perfil de quem recebe.
+
 Desconfia da procedência? Veja [como saber se um fone TWS é original](/posts/fone-tws-e-bom-original-como-identificar/).

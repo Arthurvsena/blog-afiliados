@@ -1,37 +1,37 @@
 {
-  "ultima_execucao": "2026-12-07T08:00",
+  "ultima_execucao": "2026-12-08T07:55",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Reunião: foco em CTR do que já aparece no Google, guias de presente de Natal e notícias com termo."
+      "tarefa": "Coordenei o dia: 5 notícias, 1 tutorial, 1 análise, 2 guias de presente de Natal e 1 atualização."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Propôs notícias com termo e foco em Game Awards, Epic e Path of Exile 2."
+      "tarefa": "Trouxe 5 notícias com fonte (Game Awards, Wolverine, Corsair, Android 17, PS Portal) e descartei a do Logitech, já velha."
     },
     "curador": {
-      "status": "ok",
-      "tarefa": "Sugeriu o controle 8BitDo Ultimate 2C; sem controle ou adaptador ativo para o tutorial de PC."
+      "status": "ocioso",
+      "tarefa": "Todos os subnichos têm 3+ produtos ativos; sugestões de Oppo, Motorola e Intelbras seguem com o dono."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Propôs guias de presente de Natal e review do Havit H2002d."
+      "tarefa": "Escrevi as 5 notícias, o tutorial do Chromecast, a análise dos Oppo e os guias de presente de fone TWS e caixa Bluetooth."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Relatório: Game Pass 12 meses e iPhone 14 com impressão e sem clique; falta hub de iPhone usado."
+      "tarefa": "Revisei os 9 posts novos, separei os guias de presente do comparativo antigo e liguei os posts entre si."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Propôs reescrever Game Pass 12 meses, iPhone 14 e Galaxy A07."
+      "tarefa": "Reescrevi o post de Game Pass Ultimate 12 meses para o termo certo no título, H2 e FAQ."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Sem problema visual."
+      "tarefa": "Pus foto real e componentes nos 9 posts novos e na atualização do Game Pass."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Pôs o card do cabo no iPhone 11; sem sub-ID não dá para medir clique por post."
+      "tarefa": "Pus a escolha principal na 1ª tela dos guias de presente e ofertas leves de headset nas notícias de games."
     },
     "viral": {
       "status": "ok",
@@ -67,9 +67,9 @@
     },
     "marketing": {
       "status": "ok",
-      "tarefa": "Conferi Natal e Ano Novo: produtos todos ativos, banners do Natal regerados.",
+      "tarefa": "2026-12-08: Natal com produtos dos guias de presente (fone TWS e caixa de som), banners regerados, sem cupom novo",
       "ultima_tarefa": "2026-12-06: sem cupons novos; Natal no ar; banners conferidos",
-      "ultima_acao": "2026-12-07: Natal no ar, banners conferidos, sem cupom novo"
+      "ultima_acao": "2026-12-08: Natal com produtos dos guias de presente (fone TWS e caixa de som), banners regerados, sem cupom novo"
     },
     "seg_testador": {
       "status": "ok",
@@ -81,31 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-29",
-      "agente": "seg_publicador",
-      "texto": "Chrome indisponível"
-    },
-    {
-      "data": "2026-11-30",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: disjuntor-desarmando tomada-molhada "
-    },
-    {
-      "data": "2026-11-30",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
-    },
-    {
-      "data": "2026-11-30",
-      "agente": "seg_roteirista",
-      "texto": "Escrevi 14 roteiros novos do Segura Aí 3D"
-    },
-    {
-      "data": "2026-11-30",
-      "agente": "seg_testador",
-      "texto": "Testando: nenhum vencedor; todos param em 115–135 views, teste passa para gancho × duração"
-    },
     {
       "data": "2026-11-30",
       "agente": "analista",
@@ -373,13 +348,38 @@
     },
     {
       "data": "2026-12-08",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: caixa-no-corredor chuveiro-fio-terra "
+      "agente": "pesquisador",
+      "texto": "Trouxe 5 notícias com fonte para hoje."
     },
     {
       "data": "2026-12-08",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+      "agente": "redator",
+      "texto": "Escrevi 9 posts novos: 5 notícias, 1 tutorial, 1 análise e 2 guias de presente."
+    },
+    {
+      "data": "2026-12-08",
+      "agente": "seo",
+      "texto": "Separei os guias de presente dos comparativos antigos."
+    },
+    {
+      "data": "2026-12-08",
+      "agente": "vendas",
+      "texto": "Botões de compra na 1ª tela dos guias de presente."
+    },
+    {
+      "data": "2026-12-08",
+      "agente": "designer",
+      "texto": "Fotos e componentes nos 9 posts."
+    },
+    {
+      "data": "2026-12-08",
+      "agente": "viral",
+      "texto": "Textos de rede dos 9 posts."
+    },
+    {
+      "data": "2026-12-08",
+      "agente": "atualizador",
+      "texto": "Atualizei o Game Pass Ultimate 12 meses."
     }
   ]
 }

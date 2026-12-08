@@ -162,3 +162,5 @@ A i2GO para a maioria, a QCY para quem vive longe da tomada, a Xiaomi para o bol
 :::
 
 **Não sabe** o que a ficha quer dizer? O guia sobre [caixa de som Bluetooth potente: watts, IP e bateria](/posts/caixa-de-som-bluetooth-potente-o-que-olhar/) explica RMS, IPX7 e bateria.
+
+**Veja também:** vai dar uma caixa de presente? O guia de [caixa de som Bluetooth de presente de Natal](/posts/presente-natal-caixa-som-bluetooth-ate-100-reais/) separa por perfil de quem recebe.

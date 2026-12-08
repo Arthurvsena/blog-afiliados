@@ -96,3 +96,5 @@ Se a ideia é pôr a casa nas rotinas da Alexa, uma lâmpada é o começo mais b
 ## Veja também
 
 Também dá para comandar o split: veja [Alexa compatível com ar-condicionado](/posts/alexa-compativel-ar-condicionado-como-controlar/).
+
+Para levar a tela do celular à TV, veja [como configurar o Chromecast e espelhar o celular na TV](/posts/como-configurar-chromecast-espelhar-celular-na-tv/).

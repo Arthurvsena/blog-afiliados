@@ -662,3 +662,6 @@ Termos de `data/palavras.json` (Google + Mercado Livre) que estas escolhas atend
 - ✅ Caixa QCY SP2 Mini (`qcy-sp2-mini`, 4,9 com 281): com Xiaomi Compact Speaker 2 e i2GO Essential Sound GO, a pauta de caixas até R$ 100 tem 3 ativas.
 - ✅ Fone QCY T13 ANC (`qcy-t13-anc`, 4,8 com 7.227, anúncio cita modo gamer de baixa latência): reforço para a pauta de TWS gamer.
 - ❌ Redragon Stormrage M718: 4,8 com 57 avaliações no ML. ❌ Intelbras ETW 1001: 5,0 com 7. ❌ Intelbras ETS 1001 Izy: 4,9 com 106. Ficam de fora até passarem de 200.
+
+## 2026-12-08 (vendas)
+- Celulares Oppo (A5 Pro 5G, Reno13 F 5G): a review `review-celular-oppo-vale-a-pena` está sem oferta por falta de celular no catálogo. Sugestão: cadastrar o Reno13 F 5G e/ou um intermediário com bateria grande (nota alta, 200+ avaliações) para a editoria de celulares.

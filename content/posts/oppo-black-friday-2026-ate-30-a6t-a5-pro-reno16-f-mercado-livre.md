@@ -68,6 +68,8 @@ Celular de operadora costuma prender você a um plano. Faça a conta do plano in
 
 Fica a dica: anote o preço de hoje, compare no dia e só compre se o desconto for real. Para se proteger de preço inflado, veja [como não cair em preço falso na Black Friday](/posts/black-friday-2026-eletronicos-como-nao-cair-em-preco-falso/). Se for levar um desses celulares, vale olhar também o [guia de power banks, carregadores e cabos](/categoria/power-banks-carregadores/), para não esquecer o acessório. Se ainda está comparando marcas, a [Motorola também tem campanha em 27/11](/posts/motorola-black-friday-2026-27-novembro-pix-15-parcelas-quais-modelos/).
 
+Quer saber se a marca vale a pena além do preço? Leia a [review do celular Oppo com A5 Pro e Reno13 F](/posts/review-celular-oppo-vale-a-pena/).
+
 :::veredito
 O A6t é a aposta mais interessante: 6.000 mAh por menos de R$ 800, desde que o preço apareça na tela no dia 23. O A5 Pro só vale se R$ 1.999 for mesmo o menor que você achar.
 :::
