@@ -2,6 +2,21 @@
 
 O curador escreve aqui os produtos que vale cadastrar em data/produtos.csv.
 
+## Sugestões de 2026-12-08 (reunião semanal; mural #159)
+
+**Aviso:** o ML segue sem leitura aqui. Nota, avaliações e preço do ML NÃO foram conferidos; nada foi inventado. Critério no cadastro: 4,5+ e 200+ avaliações, loja oficial ou MercadoLíder. Pendências de 12-04 e 12-01 (Motorola, Intelbras, teclado branco) seguem valendo e não se repetem aqui.
+
+### acessorios-gamer: controle sem fio para PC (mural #159, tutorial "como conectar controle no PC")
+- Catálogo hoje: **0 controles e 0 adaptadores Bluetooth ativos** (não há ID para encaixar).
+- **Controle 8BitDo Ultimate 2C** (8BitDo). Por que: citado por Canaltech e Hardware.com.br como referência de custo-benefício para PC (opinião editorial, não teste). Confirmado em lojas e imprensa: analógicos e gatilhos Hall Effect, polling de 1000 Hz, funciona com Windows e Android, versão Bluetooth/2,4 GHz/USB-C, sem vibração e sem indicador de bateria no Windows. **Xbox não confirmado: não escrever.** Há versão com fio (mais barata) e versão sem fio (mais cara): registre a que o anúncio do ML mostrar. Preço de loja só indicativo (R$ 150 a R$ 220); não vai no texto.
+  Busca no ML: `Controle 8BitDo Ultimate 2C Bluetooth PC`
+  Linha pronta para o CSV (só falta o link):
+  `8bitdo-ultimate-2c,acessorios-gamer,Controle 8BitDo Ultimate 2C para PC e Android,8BitDo,PRECO,NOTA,AVAL,COLE_O_LINK,,Analógicos e gatilhos Hall Effect;Polling de 1000 Hz;Compatível com Windows e Android;Sem vibração,sim`
+- Adaptador Bluetooth USB para PC: sem ficha lida. O dono manda o link de um adaptador de marca com 200+ avaliações. Até lá o tutorial não precisa de produto (a maioria dos PCs e notebooks já tem Bluetooth).
+
+### Resumo de 12-08
+Novas: acessorios-gamer 1 (8BitDo Ultimate 2C, com linha de CSV, sem nota do ML); adaptador Bluetooth 0; demais subnichos 0 (nada novo e verificado).
+
 ## Sugestões de 2026-12-04 (4 pautas travadas)
 
 **Aviso:** o ML bloqueia leitura aqui (403), então nota e avaliações do ML NÃO foram conferidas. Nenhuma nota, preço ou link foi inventado: os campos PRECO, NOTA e AVAL ficam para o cadastrador preencher no anúncio. Regra: só cadastrar com 200+ avaliações, 4,5+ e Anatel.

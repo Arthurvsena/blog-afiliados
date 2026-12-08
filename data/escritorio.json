@@ -3,35 +3,35 @@
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Escolhi 9 pautas, conduzi cada post pela revisão e consertei o post da Alexa com TV que um link novo quebrou."
+      "tarefa": "Reunião: foco em CTR do que já aparece no Google, guias de presente de Natal e notícias com termo."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Achei 4 notícias com fonte (Discord, Path of Exile 2, ChatGPT Dots e Anatel) e enchi a fila com 13 pautas de tutorial, análise e guia."
+      "tarefa": "Propôs notícias com termo e foco em Game Awards, Epic e Path of Exile 2."
     },
     "curador": {
-      "status": "ocioso",
-      "tarefa": "Não chamei: nenhum subnicho está abaixo de 3 produtos ativos e as pautas travadas não chegam a 3."
+      "status": "ok",
+      "tarefa": "Sugeriu o controle 8BitDo Ultimate 2C; sem controle ou adaptador ativo para o tutorial de PC."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi 5 notícias, o tutorial do roteador, a análise da bateria do iPhone e os guias de Alexa com ar-condicionado e smartwatch com GPS."
+      "tarefa": "Propôs guias de presente de Natal e review do Havit H2002d."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 9 posts, tirei uma fonte que não abri e pus links cruzados entre os guias de Alexa e de smartwatch."
+      "tarefa": "Relatório: Game Pass 12 meses e iPhone 14 com impressão e sem clique; falta hub de iPhone usado."
     },
     "atualizador": {
-      "status": "ocioso",
-      "tarefa": "Revisei o post de teclados mecânicos e não havia nada novo para mudar, então não mexi na data."
+      "status": "ok",
+      "tarefa": "Propôs reescrever Game Pass 12 meses, iPhone 14 e Galaxy A07."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto e blocos visuais nos 9 posts; várias capas são logos por falta de foto de divulgação."
+      "tarefa": "Sem problema visual."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Liguei as notícias aos guias e reforcei o botão do Echo Dot e dos três smartwatches com GPS."
+      "tarefa": "Pôs o card do cabo no iPhone 11; sem sub-ID não dá para medir clique por post."
     },
     "viral": {
       "status": "ok",
@@ -47,7 +47,7 @@
     },
     "analista": {
       "status": "ok",
-      "tarefa": "Ontem (01/12) foram 10 visitas humanas, todas diretas (399 de robô da China tiradas); Google: 432 impressões e 0 cliques (preliminar)."
+      "tarefa": "Sem dado novo desde 23/11 (visitas até 01/12); avisou do robô na China e do login do Cloudflare."
     },
     "seg_animador": {
       "status": "ok",
@@ -81,26 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-28",
-      "agente": "analista",
-      "texto": "Cloudflare pediu login (visitas de 27/11 sem dado); Google 26/11: 2 cliques, 281 impressões; pedi ao dono o login e ofertas no iPhone 12 e na Vivo Purple Friday"
-    },
-    {
-      "data": "2026-11-28",
-      "agente": "seg_publicador",
-      "texto": "Publiquei: 4 vídeos agendados de 29/11 a 01/12 (gás, fio no chão, cabo da panela, extintor)"
-    },
-    {
-      "data": "2026-11-28",
-      "agente": "seg_testador",
-      "texto": "Testando legenda × hashtags; sem vencedor ainda (dados insuficientes)"
-    },
-    {
-      "data": "2026-11-29",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: escada-domestica tomada-crianca "
-    },
     {
       "data": "2026-11-29",
       "agente": "seg_narrador",
@@ -380,6 +360,26 @@
       "data": "2026-12-07",
       "agente": "seg_publicador",
       "texto": "Chrome indisponível"
+    },
+    {
+      "data": "2026-12-08",
+      "agente": "chefe",
+      "texto": "Reunião: foco em CTR, guias de presente e notícias com termo."
+    },
+    {
+      "data": "2026-12-08",
+      "agente": "seo",
+      "texto": "Relatório SEO atualizado."
+    },
+    {
+      "data": "2026-12-08",
+      "agente": "vendas",
+      "texto": "Relatório de vendas atualizado e card no iPhone 11."
+    },
+    {
+      "data": "2026-12-08",
+      "agente": "curador",
+      "texto": "Sugestão do 8BitDo Ultimate 2C."
     }
   ]
 }

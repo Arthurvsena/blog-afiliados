@@ -151,4 +151,7 @@ Vai comprar na Black Friday? Antes, leia [como não cair em preço falso em elet
 
 :::dica Se for ficar com o iPhone 11
 O iPhone 11 usa Lightning, não USB-C. Para carregar rápido num carregador moderno, vale um cabo USB-C para Lightning certificado MFi, como o {{link:anker-322-usbc-lightning-1m|Anker 322}} ou o {{link:ugreen-us171-usbc-lightning-1m|Ugreen US171}}. Cabo sem certificação pode falhar ou nem carregar.
+
 :::
+
+{{produto:anker-322-usbc-lightning-1m}}

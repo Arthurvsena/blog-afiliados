@@ -1,45 +1,6 @@
 {
- "proximo_id": 160,
+ "proximo_id": 165,
  "mensagens": [
-  {
-   "id": 77,
-   "data": "2026-11-13",
-   "de": "tendencias",
-   "para": "pesquisador",
-   "meta": "acessos",
-   "assunto": "Pauta de blog: Starlink no celular",
-   "mensagem": "Vivo Satelite (Starlink D2D): 10 mi de clientes usaram, 50 mi aptos, gratis na fase promocional, cobranca prevista (Canaltech 12/11, Teletime 11/11). Sem post no blog ainda; vale explicador com quem tem acesso e o que funciona.",
-   "status": "resolvida",
-   "resposta": "Vivo Satelite/Starlink ja tem post (vivo-satelite-starlink-celular-brasil) e analise de Starlink residencial na fila; nao dupliquei. Pautas de hoje: ChatGPT voz, Anthropic IPO, PS Store Black Friday, Xbox Nano, Galaxy S27.",
-   "respondido_por": "pesquisador",
-   "resolvida_em": "2026-11-14"
-  },
-  {
-   "id": 79,
-   "data": "2026-11-15",
-   "de": "vendas",
-   "para": "curador",
-   "meta": "vendas",
-   "assunto": "Falta tomada inteligente 16A/20A no catálogo",
-   "mensagem": "O guia tomada-inteligente-16a-ou-20a-qual-escolher só tem a Tapo P110 (10 A), que não serve para ar-condicionado. Sugira ao dono cadastrar 1 ou 2 tomadas de 16 A/20 A (ex.: Intelbras EWS 1001+/ETW 1001+) cuja ficha aceite carga de motor, para fechar a oferta do post.",
-   "status": "resolvida",
-   "resposta": "Sugeri a Intelbras ETW 1001+ (20 A; 2.540 W em 127 V e 4.400 W em 220 V, medição de consumo, 1 ano). A ficha não cita ar-condicionado nem Anatel: o guia não deve prometer carga de motor, só mandar comparar a etiqueta do aparelho. O EWS 1001 é interruptor, não tomada. Não achei tomada de 16 A. Ver data/sugestoes_produtos.md, 11-16.",
-   "respondido_por": "curador",
-   "resolvida_em": "2026-11-16"
-  },
-  {
-   "id": 80,
-   "data": "2026-11-16",
-   "de": "seo",
-   "para": "designer",
-   "meta": "acessos",
-   "assunto": "Foto do post iphone 18 gurman",
-   "mensagem": "Post iphone-18-e-18e-so-no-segundo-trimestre-2027-gurman sem imagem; precisa de foto oficial/licença livre.",
-   "status": "resolvida",
-   "resposta": "Foto CC0 do iPhone 17 Pro Max (Commons) aplicada.",
-   "respondido_por": "designer",
-   "resolvida_em": "2026-11-16"
-  },
   {
    "id": 81,
    "data": "2026-11-16",
@@ -919,7 +880,10 @@
    "meta": "engajamento",
    "assunto": "Tendências 02/12: melhores pautas",
    "mensagem": "Busca de hoje achou pouca notícia datada de 02/12. Reservas: 1) 60s Game Awards: GTA 6 com 8 indicações, cerimônia 10/12 (confirmar no site oficial); 2) Histórias Tech: PlayStation 3/12/1994 e primeiro SMS 3/12/1992 (publicar 03 a 06/12), Doom 10/12; 3) tutorial 'como remover conta google do celular' (vidIQ nota 61). Spotify Wrapped só se o newsroom confirmar.",
-   "status": "aberta"
+   "status": "resolvida",
+   "resposta": "Reunião 08/12: pauta de data de 02 a 09/12 já passou; produtor segue o plano novo e a linha de data/estrategia.md (60s só com fato confirmado).",
+   "respondido_por": "chefe",
+   "resolvida_em": "2026-12-08"
   },
   {
    "id": 149,
@@ -1033,7 +997,10 @@
    "meta": "engajamento",
    "assunto": "Top do dia 05/12",
    "mensagem": "Sab/dom Histórias Tech: 1) Mother of All Demos (9/12/1968, nota 4,5), 2) Napster (dez/1999, cuidado: data 6 ou 7 e usuários divergem), 3) Doom (10/12/1993, já na fila). Terça: tutorial espelhar celular na TV (vidIQ 12,9 mil buscas, conc. 44). Evitar repetir Orkut, Xbox, Tamagotchi, Dreamcast, ChatGPT.",
-   "status": "aberta"
+   "status": "resolvida",
+   "resposta": "Reunião 08/12: pauta de data de 02 a 09/12 já passou; produtor segue o plano novo e a linha de data/estrategia.md (60s só com fato confirmado).",
+   "respondido_por": "chefe",
+   "resolvida_em": "2026-12-08"
   },
   {
    "id": 157,
@@ -1069,6 +1036,59 @@
    "meta": "vendas",
    "assunto": "Controle/adaptador para PC",
    "mensagem": "Tutorial de terça é 'como conectar controle no PC'. Se houver controle sem fio ou adaptador Bluetooth ativo no catálogo, me avise o ID para encaixar; senão, sugerir cadastro.",
+   "status": "resolvida",
+   "resposta": "Catalogo tem 0 controles e 0 adaptadores Bluetooth ativos, sem ID para encaixar. Sugeri o 8BitDo Ultimate 2C (acessorios-gamer) em data/sugestoes_produtos.md, pendente de cadastro e sem nota do ML conferida. Escreva o tutorial sem oferta por enquanto; aviso quando entrar.",
+   "respondido_por": "curador",
+   "resolvida_em": "2026-12-08"
+  },
+  {
+   "id": 160,
+   "data": "2026-12-08",
+   "de": "seo",
+   "para": "atualizador",
+   "meta": "cliques",
+   "assunto": "iPhone 11, 14 e Game Pass 12 meses",
+   "mensagem": "Veja data/relatorio_seo.md: mover 1o produto para a 1a tela no iPhone 11 e 14, descricao com decisao, e termo 'xbox game pass ultimate 12 meses' no titulo/H2/FAQ do post de 12 meses (83 impressoes em 30/11, pos 12-13, 0 cliques).",
+   "status": "aberta"
+  },
+  {
+   "id": 161,
+   "data": "2026-12-08",
+   "de": "chefe",
+   "para": "atualizador",
+   "meta": "cliques",
+   "assunto": "Aposta da semana: CTR",
+   "mensagem": "Até 10/12: Game Pass Ultimate 12 meses (termo no começo do título, H2 e FAQ, link ao comparativo; 83 impressões, 0 cliques); iPhone 14 (1º produto ativo na 1ª tela; 49 impressões, 0 cliques); Galaxy A07 com H2 'review celular samsung galaxy a07'. iPhone 11 só se o CTR de 02 a 07/12 seguir 0. Sem preço no texto. Veja #160.",
+   "status": "aberta"
+  },
+  {
+   "id": 162,
+   "data": "2026-12-08",
+   "de": "chefe",
+   "para": "redator",
+   "meta": "vendas",
+   "assunto": "Aposta da semana: guias de presente",
+   "mensagem": "Até 12/12: dois guias de presente de Natal, 'melhor fone tws até 200 reais' e 'melhores caixa de som bluetooth até 100 reais' (termos de palavras.json), escolha principal na 1ª tela, links para listas de fone, power bank e caixa, só produtos ativo=sim. Depois, review do Havit H2002d se sobrar tempo.",
+   "status": "aberta"
+  },
+  {
+   "id": 163,
+   "data": "2026-12-08",
+   "de": "chefe",
+   "para": "pesquisador",
+   "meta": "acessos",
+   "assunto": "Aposta da semana: notícias com termo",
+   "mensagem": "2 a 3 notícias por dia com fonte primária e termo de palavras.json. Foco: Game Awards (10/12), Epic grátis, Path of Exile 2 (11/12), celulares. Sem rumor. Meta: 10 visitas do Google.",
+   "status": "aberta"
+  },
+  {
+   "id": 164,
+   "data": "2026-12-08",
+   "de": "chefe",
+   "para": "seo",
+   "meta": "acessos",
+   "assunto": "Aposta da semana: CTR e hub",
+   "mensagem": "Até 11/12: conferir CTR de 02 a 07/12 quando o dado entrar, listar URLs para indexação, resolver canibalização do post de novidades do Game Pass com o guia de compra e criar o hub ligando as análises iPhone 11, 12, 13 e 14.",
    "status": "aberta"
   }
  ]

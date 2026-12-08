@@ -1,58 +1,66 @@
-# Relatório SEO: 2026-12-01 (Popo)
+# Relatório SEO: 2026-12-08 (Popo)
 
-Base: `data/metricas.json` (semana 23/11: 1.570 impressões, 4 cliques, CTR 0,25%, posição 14,3), `data/relatorio_metricas.md`, `data/palavras.json`. Menos de 100 visitas: é direção, não prova.
+Base: `data/metricas.json` (última semana fechada: 23/11, com 1.570 impressões, 4 cliques, CTR 0,3%, posição 14,3), `data/visitas.json` (diário até 01/12; 02 a 07/12 ainda sem dado de Search Console no arquivo), `data/palavras.json` (atualizado 08/12), `data/pautas.json` e os posts. Volume pequeno (menos de 100 visitas por semana): é direção, não prova. Dados de 01/12 estão marcados como preliminares.
 
 ## Oportunidades de palavras (sem `coberto_por`, por força)
-Ignorei os termos de notícia de WhatsApp (efêmeros).
-| # | Termo | Força | Post sugerido |
-|---|---|---|---|
-| 1 | carregador turbo tipo c | 4,22 | já em pauta; priorizar (ligar a melhores-carregadores-turbo) |
-| 2 | cabo usb c iphone | 4,06 | já em pauta; atualizar cabo-usb-c-lightning-qual-comprar-iphone com o termo |
-| 3 | headset gamer havit | 4,03 | já em pauta (lista) |
-| 4 | fone tws jbl | 3,89 | já em pauta; produtos JBL ativos |
-| 5 | teclado gamer branco | 3,78 | nova pauta (lista) |
-| 6 | tomada inteligente intelbras | 3,78 | nova pauta (review) |
-| 7 | carregador turbo motorola | 3,72 | nova pauta (guia) |
-| 8 | carregador usb c samsung | 3,70 | fundir com carregador-turbo-samsung-qual-comprar (conferir canibalização) |
-| 9 | vale a pena comprar o iphone 11 em 2026 | 3,67 | não é post novo: vira variação no iPhone 11 existente |
-| 10 | headset gamer redragon | 3,56 | já em pauta |
-Pautas novas adicionadas em `data/pautas.json`: 5, 6 e 7.
+Ignorei notícias de WhatsApp (efêmeras). Entre os 1.219 termos sem post, os mais fortes:
+| # | Termo | Força | Tipo | Situação |
+|---|---|---|---|---|
+| 1 | cabo usb c iphone | 4,06 | lista | pauta pendente; "cabo-usb-c-lightning-qual-comprar-iphone" já existe: atualizar com o termo em vez de post novo |
+| 2 | headset gamer havit | 4,03 | review | pauta pendente (Havit H2002d ativo) |
+| 3 | cabo usb c apple | 3,83 | lista | fundir com o item 1 |
+| 4 | tomada inteligente intelbras | 3,78 | review | pauta pendente; não há tomada Intelbras no catálogo (só lâmpada e câmera): dono cadastra ou o post vira guia |
+| 5 | teclado gamer branco | 3,78 | lista | pauta pendente; só há o Redragon Fizz K617 (cinza e branco) |
+| 6 | carregador turbo motorola | 3,72 | guia | pauta pendente; sem produto Motorola no catálogo |
+| 7 | tomada inteligente ekaza | 3,64 | review | sem pauta, depende de produto |
+| 8 | cabo usb c | 3,63 | guia | hub genérico do cluster de energia |
+| 9 | fone bluetooth lenovo / philips | 3,58 / 3,51 | lista | sem produto no catálogo; pedir ao curador |
+| 10 | headset gamer redragon | 3,47 | lista | sem pauta pendente confirmada |
+Já cobertos desde a semana passada: carregador turbo tipo c e fone tws jbl (os dois com post). Nenhuma pauta nova criada hoje: as melhores já estão na fila, o gargalo é publicar e cadastrar produtos. Termos de "presente de Natal" não existem em `palavras.json`; um guia de presentes só se justifica como hub dos posts por faixa de preço, sem tratá-lo como palavra de busca.
 
 ## Quase na 1ª página (posição 8 a 20)
-- **iPhone 11** (`analise-iphone-11-vale-a-pena-em-2026`): 224 impressões, posição 8,6, 0 cliques, 3ª semana. Além disso, 5 consultas "compensa/vale a pena comprar iphone 11 em 2026" somam ~110 impressões nas posições 8,4 a 9,8. Título atual "iPhone 11 compensa em 2026? Só com bateria boa" (46 caracteres): trocar para "Vale a pena comprar o iPhone 11 em 2026? Veja quando compensa", repetir a forma exata em um H2 e no FAQ, descrição com a decisão ("só compensa se..."). Linkar iPhone 12 e 13.
-- **PS4** (`analise-ps4-vale-a-pena-em-2026`): 121 impressões, posição 6,7, 0 cliques. Já está no topo da 1ª página, então o problema é o snippet: título com o veredito e o ano, descrição com um número concreto (ex.: jogos, preço de usado só com fonte aberta). Pedir indexação.
-- **Game Pass**: `xbox-game-pass-ou-ps-plus-qual-assinar` 198 impressões, posição 11,1; consultas "ps plus vs epic games" (42, pos. 8,2), "xbox game pass vs sling tv" (40), "vs audible", "ps plus vs netflix" são buscas em inglês que caem no comparativo: não vale persegui-las. Melhor: H2 "Game Pass ou PS Plus: qual compensa mais" e FAQ com preço-sem-número ("veja o preço atual") e ligação ao post do Game Pass Ultimate 12 meses. O post `xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao` (publicado 28/11, 15 impressões na busca exata) ainda não aparece entre as páginas fortes: dono deve pedir indexação no Search Console (mural #137).
-- Galaxy A07 (126, pos. 18,5), Gemini Google AI Plus (86, pos. 14,3), fone-tws-nao-conecta (52, pos. 13,9), iPhone 12 (70, pos. 11,2): segunda leva; reforçar H2 e FAQ.
+- **iPhone 11** (`analise-iphone-11-vale-a-pena-em-2026`): em 01/12 teve 136 impressões, posição média 1,7 e 0 cliques (preliminar). A consulta "iphone 11 vale a pena em 2026" teve 48 impressões na posição 1,0. Na semana anterior estava na posição 8 a 10. Mudou o diagnóstico: o título e o H2 já foram trocados (atualizado em 01/12) e o post subiu, mas posição 1 sem clique indica snippet fraco, resposta direta na página de resultados (por exemplo, um resumo de IA) ou impressão de dia só de pico. Não dá para concluir com 1 dia; conferir 02 a 07/12 no Search Console antes de mexer de novo. Sobre o card: o post só tem o cabo Anker (linha 157, no fim do texto) e links no corpo; não há produto de iPhone 11 no catálogo. Ação: mover o primeiro `{{produto:}}` para depois do veredito (primeira tela) e reescrever a `descricao` para começar pela decisão ("Só vale com bateria acima de 80% e nota fiscal"). Não usar número de bateria que não esteja numa fonte do post.
+- **iPhone 14** (`analise-iphone-14-vale-a-pena-em-2026`): 49 impressões em 01/12, posição 6,6, 0 cliques. Mesmo tratamento de snippet.
+- **Game Pass x PS Plus** (`xbox-game-pass-ou-ps-plus-qual-assinar`): 41 impressões em 01/12, posição 6,5, 0 cliques; no diário, de 35 a 62 impressões por dia. As consultas que trazem impressão são em inglês e fora do assunto ("ps plus vs epic games", "game pass vs audible"): não perseguir. Melhorar o snippet para "xbox game pass ou ps plus" com a decisão na descrição, e linkar o post `xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao` (83 impressões em 30/11 para "xbox game pass ultimate 12 meses", posição 12,4 a 13,1, 0 cliques). Este segundo post é o candidato real: título e H2 com "xbox game pass ultimate 12 meses" no começo e FAQ de duvida.
+- **PS4** (`analise-ps4-vale-a-pena-em-2026`): a semana de 23/11 tinha 121 impressões na posição 6,7; já tem título com veredito ("Só Slim usado e barato") e ano. Entre as 5 páginas mais vistas do diário de 01/12 ele saiu; acompanhar, sem nova reescrita.
+- **Galaxy A07** (`galaxy-a07-vale-a-pena-review`): 22 impressões em 01/12, posição 13,1; já tem o card do Samsung 25 W (linha 73). Falta H2 com a forma "review celular samsung galaxy a07" (termo de força 2,83, hoje coberto só por este post).
+- Segunda leva (sem dado novo; usar o da semana de 23/11): Gemini Google AI Plus (86 impressões, posição 14,3), fone-tws-nao-conecta (único com cliques do Google: 1 em 28/11 e 1 em 29/11).
 
-## Buscas com visita sem post próprio
-- "compensa comprar iphone 11 em 2026" (5 variações): resolver no mesmo post, não criar outro.
-- Comparativos de Game Pass em inglês: ignorar.
-- `fone-tws-so-funciona-um-lado` (10 visitas em um dia, possível robô): não tratar como tendência.
+## Buscas com impressão sem post próprio
+- "xbox game pass ultimate 12 meses": já tem post próprio, só falta subir de posição (acima).
+- "compensa/vale a pena comprar iphone 11 em 2026": variações do mesmo post; não criar outro.
+- "code review" (12 a 13 impressões): cai no post de Claude e code review do GitHub; é termo em inglês, ignorar.
+- "lampada alexa", "como configurar alexa echo dot" (semana de 16/11): caem em `melhores-lampadas-inteligentes-alexa`; sem post dedicado de configuração da Echo Dot. Sugestão: tutorial "como configurar a Alexa Echo Dot" (ver se existe produto Echo ativo antes).
 
 ## Clusters
-**Energia** (o que o leitor abre: 24 de 34 visitas fora da home). Existem: melhores-power-banks, -20000mah, -iphone, power-bank-10000-ou-20000, como-escolher-power-bank, power-bank-solar, review UGREEN PB311, melhores-carregadores-turbo, carregador-gan-ou-comum, carregador-usb-c-apple/notebook/samsung, cabo-usb-c-lightning. Faltam: carregador turbo tipo c, carregador turbo motorola, cabo usb c (genérico) e um comparativo power bank x carregador de parede. Todos devem ter o bloco "veja também" cruzado entre as 3 listas para subir de 1,25 páginas por visita.
-**Fone TWS**: existem melhores-fones-tws-bluetooth, -ate-200, fone-tws-gamer, como-usar, nao-conecta, so-funciona-um-lado, tws-ou-ows, fone-bluetooth-jbl. Faltam: fone tws jbl (lista), fone bluetooth iphone (3,38), e um review de um modelo ativo. Os tutoriais (que ganham tráfego) devem linkar a lista de compra com o texto "se o fone é antigo, veja opções" (funil tutorial para venda).
+**Energia** (o que o leitor abre fora da home): existem melhores-power-banks, -20000mah, -iphone, power-bank-10000-ou-20000, como-escolher-power-bank, power-bank-solar, review UGREEN PB311, melhores-carregadores-turbo, melhores-carregadores-turbo-tipo-c, carregador-gan-ou-comum, carregador-usb-c-apple/notebook/samsung, cabo-usb-c-lightning-qual-comprar-iphone. Faltam: carregador turbo Motorola (sem produto), cabo USB-C genérico (hub) e power bank x carregador de parede. Todos devem trocar o bloco "veja também" entre as listas.
+**iPhone usado** (hoje a maior fonte de impressões): existem análises do 11, 12, 13 e 14, iphone-novo-ou-recondicionado, vale-a-pena-trocar-bateria-do-iphone. Falta um hub "qual iPhone usado comprar em 2026" que ligue os 4 (cada análise compete só pelo próprio modelo) e que direcione quem está na análise do 11 para o 12 e o 13.
+**Fone TWS**: existem melhores-fones-tws-bluetooth, -ate-200, -jbl, fone-bluetooth-jbl, tws-ou-ows, fone-tws-gamer, como-usar, nao-conecta, so-funciona-um-lado. Faltam: fone bluetooth iphone como lista (já existe fone-bluetooth-compativel-iphone-guia, conferir), review de um modelo ativo. Tutoriais devem levar às listas.
+**Gamer / assinaturas**: existem os posts de Game Pass, comparativo com PS Plus e headsets (barato, PC, PS5, Bluetooth ou fio). Faltam: review Havit H2002d (pauta), teclado branco (pauta), PS Plus x Game Pass 12 meses diferenciado por título.
+**Casa inteligente**: lâmpadas Alexa e câmeras Wi-Fi cobertas; falta tomada inteligente (Intelbras e Ekaza), depende de produto.
 
 ## Canibalização
-- fones-bluetooth-baratos-bons x melhores-fones-tws-ate-200-reais x melhores-fones-tws-bluetooth: diferenciar por título e H2 (custo, formato, uso).
-- melhores-power-banks x melhores-power-banks-20000mah (posições 20,6 e 17,7): a página genérica disputa; manter 20000 para capacidade e a genérica como hub.
-- carregador-turbo-samsung x termo "carregador usb c samsung": conferir antes de nova pauta.
+- Game Pass: o termo principal da maioria dos termos de "xbox game pass" aponta para o post de novidades de 15/11 (`coberto_por` automático em `palavras.json`), e não para o guia de compra. Em `xbox game pass ultimate` (força 4,99), um post de notícia competindo com o guia anual; diferenciar: guia anual para compra e notícias só para o mês.
+- fones-bluetooth-baratos-bons x melhores-fones-tws-ate-200-reais x melhores-fones-tws-bluetooth: diferenciar por título e H2 (preço, formato, uso).
+- melhores-power-banks x melhores-power-banks-20000mah: a genérica como hub, a de 20000 para capacidade.
+- melhores-carregadores-turbo x melhores-carregadores-turbo-tipo-c x carregador-usb-c-samsung: títulos e H2 distintos (potência, tipo de aparelho).
+- Palavras-chave repetidas em notícias (nintendo switch 2, zelda ocarina, gta 6 vendas, gemini tasks, one ui 9): em notícia isso é normal, mas os 4 posts de "nintendo switch 2" devem apontar uns para os outros e para o guia de compra.
 
 ## Sazonalidade (próximas 8 semanas)
-- Cyber Monday (hoje, 01/12) e fim das ofertas de Black Friday: atualizar guia da BF para "ofertas que continuam".
-- Natal (25/12): presentes de tecnologia até R$ 200 e R$ 100 (fone, power bank, tomada, caixa); publicar até 10/12.
-- Fim de ano e Réveillon: caixas de som portáteis.
-- Janeiro: volta às aulas e CES (06 a 09/01, notícias); tendência de "iPhone 11/12 usado" cai depois do Natal.
-- Ano Novo: "melhores de 2026" e retrospectivas; atualizar títulos com 2027 só quando o conteúdo for revisado.
+- Natal (25/12): não há post de presentes. Criar guias de presente por faixa (até R$ 100 e R$ 200) com fone, power bank, caixa e tomada; publicar até 12/12 para o Google indexar.
+- Epic Games jogos grátis de Natal a partir de 10/12: post já existe; vira tráfego de notícia por alguns dias.
+- Entre Natal e Ano Novo: caixas de som portáteis (Réveillon) e "melhores de 2026"; usar 2027 nos títulos só em conteúdo revisado.
+- Janeiro: CES (06 a 09/01) para notícias; volta às aulas (notebook, fone, mochila) e, depois do Natal, queda de "iPhone usado".
+- Lançamentos de Game Pass do mês (dezembro): atualizar o post já publicado em vez de criar outro.
 
 ## Ações do dono
-1. Pedir indexação no Search Console: iPhone 11, PS4 (após reescrita), Game Pass Ultimate 12 meses.
-2. Cadastrar produtos Motorola, teclado branco e Intelbras se faltarem ativos.
-3. Divulgar as listas de energia no WhatsApp e no YouTube (primeira visita do canal já veio).
+1. Pedir indexação no Search Console de `xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao`, iPhone 11 e iPhone 14 (títulos e descrições mudaram) e conferir 02 a 07/12.
+2. Cadastrar produtos: tomada inteligente Intelbras, carregador Motorola, teclado branco, fone Lenovo/Philips (hoje sem produto ativo; só há Intelbras lâmpada e câmera).
+3. Divulgar as listas de energia e os tutoriais de fone TWS no WhatsApp e no YouTube.
 
-## Top 5 prioridades da semana
-1. Reescrever título/descrição/H2/FAQ do iPhone 11 (forma "vale a pena comprar... em 2026") e do PS4; pedir indexação.
-2. Pedir indexação do Game Pass Ultimate 12 meses e ligar com o comparativo Game Pass x PS Plus.
-3. Bloco "veja também" cruzado nas listas de energia e links dos tutoriais de TWS para as listas de compra.
-4. Publicar "carregador turbo tipo c" e "fone tws jbl" (força 4,22 e 3,89).
-5. Guia de presentes de Natal até R$ 200 antes de 10/12.
+## Top 5 prioridades da próxima semana
+1. Game Pass Ultimate 12 meses: título/H2/FAQ com o termo exato no começo e link para o comparativo (83 impressões em um dia, posição 12 a 13, 0 cliques).
+2. iPhone 11 e 14: primeira oferta na primeira tela e descrição que começa pela decisão; medir CTR de 02 a 07/12 antes de reescrever.
+3. Publicar os dois guias de presente de Natal até 12/12, ligados às listas de fone, power bank e caixa.
+4. Publicar as pautas pendentes sem dependência de produto: headset Havit H2002d e atualização do cabo USB-C para iPhone.
+5. Criar o hub "qual iPhone usado comprar" ligando as análises do 11, 12, 13 e 14.

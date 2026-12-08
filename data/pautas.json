@@ -7604,7 +7604,8 @@
     "motivo": "Termo com Google e ML, cauda longa com modelo ativo no catalogo (havit-h2002d). Variacao \"headset gamer havit\" tem forca 4,03. Linkar melhores-headsets-gamer-baratos.",
     "status": "pendente",
     "criada": "2026-12-04",
-    "viral": 2
+    "viral": 2,
+    "prioridade": "alta"
   },
   {
     "id": "carregador-usb-c-samsung-qual-comprar",
@@ -8493,5 +8494,39 @@
     "status": "publicada",
     "criada": "2026-12-07",
     "post": "smartwatch-barato-com-gps-qual-comprar"
+  },
+  {
+    "id": "presente-natal-fone-tws-ate-200-reais",
+    "titulo": "Presente de Natal: fones TWS bons até R$ 200",
+    "palavra_chave": "melhor fone tws até 200 reais",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.58,
+    "editoria": "fones-caixas-bluetooth",
+    "tipo": "lista",
+    "produtos_necessarios": 0,
+    "motivo": "Reunião 08/12: nenhum post de presente; hub por faixa de preço ligado às listas de fone.",
+    "status": "pendente",
+    "prioridade": "alta",
+    "criada": "2026-12-08"
+  },
+  {
+    "id": "presente-natal-caixa-som-bluetooth-ate-100-reais",
+    "titulo": "Presente de Natal: caixas de som Bluetooth até R$ 100",
+    "palavra_chave": "melhores caixa de som bluetooth até 100 reais",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.67,
+    "editoria": "fones-caixas-bluetooth",
+    "tipo": "lista",
+    "produtos_necessarios": 0,
+    "motivo": "Reunião 08/12: caixas até R$ 100 já têm 3 ativas; guia de presente.",
+    "status": "pendente",
+    "prioridade": "alta",
+    "criada": "2026-12-08"
   }
 ]
