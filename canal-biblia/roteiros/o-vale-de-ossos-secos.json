@@ -1,0 +1,27 @@
+{
+ "slug": "o-vale-de-ossos-secos",
+ "titulo": "Deus levou o profeta a um vale cheio de ossos e perguntou: eles podem viver?",
+ "descricao": "Deus levou o profeta a um vale cheio de ossos e perguntou: eles podem viver? Ezequiel 37:1–10 em menos de 1 minuto.\n\n\"Eis que farei entrar o espírito em vós, e vivereis.\" (Ezequiel 37:5)",
+ "hashtags": ["ezequiel", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Ezequiel 37:1–10",
+ "heroi": {"nome": "Ezequiel", "cores": ["#3b5d7d", "#c7954a", "#7d3f3a", "#ece2c8"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Deus levou o profeta a um vale cheio de ossos secos e perguntou: esses ossos podem viver?", "cenario": "deserto", "hora": "por_do_sol", "camera": "afasta",
+   "elementos": [{"tipo": "multidao", "x": 540, "n": 12, "pose": "caido", "plano": "fundo", "cor": "#d9cfb8"}, {"tipo": "heroi", "x": 540, "olhar": 1}]},
+  {"fala": "A mão do Senhor levou Ezequiel a um vale. Era um vale cheio de ossos muito secos.", "cenario": "deserto", "hora": "noite", "camera": "desce",
+   "elementos": [{"tipo": "multidao", "x": 540, "n": 12, "pose": "caido", "plano": "fundo", "cor": "#d9cfb8"}, {"tipo": "heroi", "x": 300, "olhar": 1}]},
+  {"fala": "Deus perguntou: filho do homem, será que estes ossos podem viver? Ezequiel respondeu: Senhor Deus, só o Senhor sabe.", "cenario": "deserto", "hora": "noite", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "orando"}, {"tipo": "multidao", "x": 260, "n": 5, "pose": "caido", "plano": "fundo", "cor": "#d9cfb8"}]},
+  {"fala": "Deus mandou: profetize sobre eles. Ezequiel falou, ouviu-se um estrondo, e os ossos se juntaram, osso com osso.", "cenario": "deserto", "hora": "noite", "camera": "aproxima", "tremor": true,
+   "elementos": [{"tipo": "heroi", "x": 300, "olhar": 1, "pose": "bracos_erguidos"}, {"tipo": "multidao", "x": 740, "n": 8, "pose": "caido", "plano": "fundo", "cor": "#d9cfb8", "treme": true}]},
+  {"fala": "Apareceram tendões, carne e pele por cima deles. Mas ainda não havia fôlego neles.", "cenario": "deserto", "hora": "noite", "camera": "zoom_forte",
+   "elementos": [{"tipo": "multidao", "x": 540, "n": 9, "pose": "caido", "plano": "fundo"}, {"tipo": "heroi", "x": 540, "olhar": 1}]},
+  {"fala": "Deus mandou profetizar de novo, e o espírito entrou neles. Eles viveram e se puseram de pé, um exército enorme.", "cenario": "deserto", "hora": "amanhecer", "camera": "afasta", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "multidao", "x": 540, "n": 12, "pose": "bracos_erguidos", "plano": "fundo"}, {"tipo": "heroi", "x": 540, "pose": "bracos_erguidos"}]},
+  {"fala": "O que parecia o fim de um povo era só o começo de uma nova vida.", "cenario": "deserto", "hora": "amanhecer", "camera": "aproxima", "efeitos": ["luz_divina", "arco_iris"],
+   "elementos": [{"tipo": "multidao", "x": 540, "n": 12, "plano": "fundo"}, {"tipo": "heroi", "x": 540, "pose": "bracos_erguidos"}]},
+  {"fala": "Eis que farei entrar o espírito em vós, e vivereis.", "versiculo": true, "texto_tela": "Ezequiel 37:5", "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

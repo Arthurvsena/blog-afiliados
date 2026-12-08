@@ -1,0 +1,27 @@
+{
+ "slug": "a-entrada-em-jerusalem",
+ "titulo": "A multidão cobriu o chão com mantos para um rei montado num jumentinho",
+ "descricao": "A multidão cobriu o chão com mantos para um rei montado num jumentinho. Mateus 21:1–11 em menos de 1 minuto.\n\n\"Hosana ao Filho de Davi! Bendito o que vem em nome do Senhor!\" (Mateus 21:9)",
+ "hashtags": ["jesus", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Mateus 21:1–11",
+ "heroi": {"nome": "Jesus", "cores": ["#efe5ca", "#7b4b8a", "#d29c42", "#4a7a68"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "A multidão cobriu o chão com mantos para um rei que chegava montado num jumentinho.", "cenario": "cidade", "hora": "dia", "camera": "afasta",
+   "elementos": [{"tipo": "multidao", "x": 300, "n": 8, "plano": "fundo", "pose": "bracos_erguidos"}, {"tipo": "camelo", "x": 620, "cor": "#8a8a8a", "escala": 0.7}, {"tipo": "heroi", "x": 620, "dy": -110, "veste": "branca", "pose": "sentado"}]},
+  {"fala": "Jesus chegou perto de Jerusalém e mandou dois discípulos à aldeia: vocês vão achar uma jumenta amarrada, com um jumentinho. Soltem e tragam.", "cenario": "campo", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "x": 540, "veste": "branca", "pose": "apontando"}, {"tipo": "pessoa", "variante": "homem", "x": 800, "olhar": -1, "plano": "fundo", "pose": "andando"}]},
+  {"fala": "Se alguém perguntar alguma coisa, respondam: o Senhor precisa deles.", "cenario": "campo", "hora": "dia", "camera": "zoom_forte",
+   "elementos": [{"tipo": "pessoa", "variante": "homem", "x": 300, "olhar": 1}, {"tipo": "pessoa", "variante": "homem", "x": 720, "olhar": -1, "pose": "apontando"}]},
+  {"fala": "Os discípulos fizeram assim, puseram os mantos sobre os animais e Jesus montou.", "cenario": "campo", "hora": "por_do_sol", "camera": "aproxima",
+   "elementos": [{"tipo": "camelo", "x": 540, "cor": "#8a8a8a", "escala": 0.7}, {"tipo": "heroi", "x": 540, "dy": -110, "veste": "branca", "pose": "sentado"}, {"tipo": "pessoa", "variante": "homem", "x": 260, "olhar": 1, "plano": "fundo"}]},
+  {"fala": "A multidão estendeu os mantos pelo caminho. Outros cortavam ramos de árvores e espalhavam pela estrada.", "cenario": "cidade", "hora": "dia", "camera": "direita",
+   "elementos": [{"tipo": "multidao", "x": 540, "n": 11, "plano": "fundo", "pose": "bracos_erguidos"}, {"tipo": "palmeira", "x": 150, "plano": "fundo"}, {"tipo": "palmeira", "x": 930, "plano": "fundo"}]},
+  {"fala": "E gritavam: Hosana ao Filho de Davi! Bendito o que vem em nome do Senhor!", "cenario": "cidade", "hora": "dia", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "multidao", "x": 300, "n": 7, "pose": "bracos_erguidos", "plano": "fundo"}, {"tipo": "heroi", "x": 680, "veste": "branca", "pose": "andando"}]},
+  {"fala": "A cidade inteira ficou agitada. E todos perguntavam: quem é este?", "cenario": "cidade", "hora": "amanhecer", "camera": "afasta",
+   "elementos": [{"tipo": "multidao", "x": 540, "n": 9, "plano": "fundo", "pose": "apontando"}, {"tipo": "heroi", "x": 540, "veste": "branca"}]},
+  {"fala": "Hosana ao Filho de Davi! Bendito o que vem em nome do Senhor!", "versiculo": true, "texto_tela": "Mateus 21:9", "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos", "veste": "branca"}]}
+ ]
+}

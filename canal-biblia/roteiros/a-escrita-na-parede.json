@@ -1,0 +1,27 @@
+{
+ "slug": "a-escrita-na-parede",
+ "titulo": "Uma mão apareceu do nada e escreveu na parede. O rei empalideceu",
+ "descricao": "Uma mão apareceu do nada e escreveu na parede. O rei empalideceu. Daniel 5 em menos de 1 minuto.\n\n\"Tequel: pesado foste na balança e achado em falta.\" (Daniel 5:27)",
+ "hashtags": ["daniel", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Daniel 5",
+ "heroi": {"nome": "Daniel", "cores": ["#2d4f7a", "#c9a24b", "#7b3a4f", "#e8dcc0"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "No meio de uma festa, uma mão apareceu do nada e começou a escrever na parede. O rei empalideceu.", "cenario": "palacio", "hora": "noite", "camera": "zoom_forte", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "pessoa", "variante": "rei", "x": 300, "olhar": 1, "pose": "caido"}, {"tipo": "multidao", "x": 780, "n": 7, "plano": "fundo"}]},
+  {"fala": "O rei Belsazar deu um grande banquete para mil nobres e mandou trazer as taças de ouro do templo de Jerusalém para beber nelas.", "cenario": "palacio", "hora": "noite", "camera": "afasta",
+   "elementos": [{"tipo": "mesa", "x": 540}, {"tipo": "pessoa", "variante": "rei", "x": 540, "plano": "fundo", "olhar": 1}, {"tipo": "multidao", "x": 260, "n": 5, "plano": "fundo"}]},
+  {"fala": "Os dedos de uma mão humana escreviam na parede. O rei ficou tão assustado que os joelhos batiam um no outro.", "cenario": "palacio", "hora": "noite", "camera": "aproxima", "tremor": true, "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "pessoa", "variante": "rei", "x": 400, "olhar": 1, "treme": true}, {"tipo": "luz", "x": 780, "altura": 800}]},
+  {"fala": "Chamaram os sábios do reino. Ninguém conseguiu ler o que estava escrito.", "cenario": "palacio", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "variante": "sacerdote", "x": 330, "olhar": 1}, {"tipo": "pessoa", "variante": "sacerdote", "x": 540, "olhar": 1}, {"tipo": "pessoa", "variante": "rei", "x": 780, "olhar": -1}]},
+  {"fala": "Então se lembraram de Daniel, o homem em quem havia o espírito dos deuses santos. Ele foi chamado diante do rei.", "cenario": "palacio", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "x": 300, "olhar": 1, "pose": "em_pe"}, {"tipo": "pessoa", "variante": "rei", "x": 780, "olhar": -1}]},
+  {"fala": "Daniel disse: Deus contou o seu reino, e pesou você na balança, e achou que lhe falta peso.", "cenario": "palacio", "hora": "noite", "camera": "zoom_forte",
+   "elementos": [{"tipo": "heroi", "x": 330, "olhar": 1, "pose": "apontando"}, {"tipo": "pessoa", "variante": "rei", "x": 780, "olhar": -1, "treme": true}]},
+  {"fala": "Naquela mesma noite, o rei Belsazar foi morto.", "cenario": "cidade", "hora": "noite", "camera": "desce", "tremor": true,
+   "elementos": [{"tipo": "pessoa", "variante": "rei", "x": 540, "pose": "caido"}]},
+  {"fala": "Tequel: pesado foste na balança e achado em falta.", "versiculo": true, "texto_tela": "Daniel 5:27", "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

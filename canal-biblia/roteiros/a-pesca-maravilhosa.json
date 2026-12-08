@@ -1,0 +1,27 @@
+{
+ "slug": "a-pesca-maravilhosa",
+ "titulo": "Pescaram a noite toda e não pegaram nada… até Jesus mandar jogar a rede de novo",
+ "descricao": "Pescaram a noite toda e não pegaram nada… até Jesus mandar jogar a rede de novo. Lucas 5:1–11 em menos de 1 minuto.\n\n\"Não temas; doravante serás pescador de homens.\" (Lucas 5:10)",
+ "hashtags": ["pedro", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Lucas 5:1–11",
+ "heroi": {"nome": "Pedro", "cores": ["#1f4e5f", "#d9a441", "#8c3b2e", "#efe3c2"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Pescaram a noite inteira e não pegaram nada. Então Jesus mandou jogar a rede mais uma vez.", "cenario": "mar", "hora": "amanhecer", "camera": "afasta",
+   "elementos": [{"tipo": "barco", "x": 540}, {"tipo": "heroi", "x": 540, "pose": "orando", "olhar": 1}]},
+  {"fala": "Pedro era pescador. Estava lavando as redes, cansado, depois de uma noite de trabalho em vão.", "cenario": "mar", "hora": "amanhecer", "camera": "aproxima",
+   "elementos": [{"tipo": "barco", "x": 540}, {"tipo": "heroi", "x": 380, "olhar": 1}]},
+  {"fala": "Jesus subiu no barco dele e ensinou a multidão que esperava na margem.", "cenario": "mar", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "barco", "x": 600}, {"tipo": "pessoa", "variante": "jesus", "x": 600, "olhar": -1}, {"tipo": "multidao", "x": 250, "n": 7, "plano": "fundo"}]},
+  {"fala": "Quando terminou, disse: vá para onde é mais fundo e lance as redes.", "cenario": "mar", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "barco", "x": 540}, {"tipo": "pessoa", "variante": "jesus", "x": 700, "olhar": -1, "pose": "apontando"}, {"tipo": "heroi", "x": 380, "olhar": 1}]},
+  {"fala": "Pedro respondeu: Mestre, trabalhamos a noite toda e nada pegamos. Mas, porque o Senhor manda, eu lanço as redes.", "cenario": "mar", "hora": "dia", "camera": "zoom_forte",
+   "elementos": [{"tipo": "barco", "x": 540}, {"tipo": "heroi", "x": 540, "olhar": 1, "pose": "andando"}]},
+  {"fala": "A rede ficou tão cheia de peixes que começou a rebentar. Eles chamaram os sócios no outro barco para ajudar.", "cenario": "mar", "hora": "dia", "camera": "afasta", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "barco", "x": 340}, {"tipo": "barco", "x": 800, "plano": "fundo"}, {"tipo": "cesto", "x": 560, "escala": 1.2}]},
+  {"fala": "Pedro caiu de joelhos, com medo. Mas Jesus disse: não tenha medo. De agora em diante, você vai pescar gente.", "cenario": "mar", "hora": "dia", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "barco", "x": 540}, {"tipo": "heroi", "x": 400, "pose": "ajoelhado", "olhar": 1}, {"tipo": "pessoa", "variante": "jesus", "x": 700, "olhar": -1}]},
+  {"fala": "Não temas; doravante serás pescador de homens.", "versiculo": true, "texto_tela": "Lucas 5:10", "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

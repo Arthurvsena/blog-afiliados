@@ -1,0 +1,27 @@
+{
+ "slug": "davi-e-ungido-rei",
+ "titulo": "Sete irmãos passaram na frente do profeta. Deus não escolheu nenhum deles",
+ "descricao": "Sete irmãos passaram na frente do profeta. Deus não escolheu nenhum deles. 1 Samuel 16:1–13 em menos de 1 minuto.\n\n\"O homem vê o exterior, porém o Senhor, o coração.\" (1 Samuel 16:7)",
+ "hashtags": ["davi", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "1 Samuel 16:1–13",
+ "heroi": {"nome": "Davi", "cores": ["#b5543a", "#e6c26a", "#3f7a62", "#f1e7ce"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Sete irmãos passaram na frente do profeta. Deus não escolheu nenhum deles.", "cenario": "interior", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "variante": "idoso", "x": 300, "olhar": 1, "barba": true}, {"tipo": "pessoa", "variante": "homem", "x": 640, "olhar": -1}, {"tipo": "pessoa", "variante": "homem", "x": 820, "plano": "fundo", "olhar": -1}]},
+  {"fala": "Deus mandou o profeta Samuel até a casa de Jessé, em Belém, para ungir o futuro rei de Israel.", "cenario": "campo", "hora": "dia", "camera": "direita",
+   "elementos": [{"tipo": "pessoa", "variante": "idoso", "x": 400, "pose": "andando", "olhar": 1, "cajado": true}, {"tipo": "palmeira", "x": 800, "plano": "fundo"}]},
+  {"fala": "Samuel viu o primeiro filho, Eliabe, alto e forte, e pensou: com certeza é ele.", "cenario": "interior", "hora": "dia", "camera": "zoom_forte",
+   "elementos": [{"tipo": "pessoa", "variante": "idoso", "x": 300, "olhar": 1}, {"tipo": "pessoa", "variante": "homem", "x": 720, "olhar": -1, "escala": 1.1}]},
+  {"fala": "Mas Deus disse: não olhe a aparência nem a altura. O homem vê o que está por fora, mas o Senhor vê o coração.", "cenario": "interior", "hora": "dia", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "pessoa", "variante": "idoso", "x": 540, "olhar": 1, "pose": "orando"}]},
+  {"fala": "Nenhum dos sete foi o escolhido. Samuel perguntou: são só estes? Jessé respondeu: falta o mais novo, que cuida das ovelhas.", "cenario": "interior", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "variante": "idoso", "x": 300, "olhar": 1}, {"tipo": "pessoa", "variante": "homem", "x": 760, "olhar": -1, "pose": "apontando"}]},
+  {"fala": "Então mandaram buscar Davi, o pastor. E Deus disse: levanta-te e unge este, pois é ele.", "cenario": "campo", "hora": "por_do_sol", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "variante": "crianca", "x": 300, "olhar": 1, "anda_ate": 520, "pose": "andando"}, {"tipo": "ovelha", "x": 800, "n": 4, "plano": "fundo"}]},
+  {"fala": "Samuel ungiu Davi no meio dos irmãos. E, daquele dia em diante, o Espírito do Senhor veio sobre ele.", "cenario": "interior", "hora": "amanhecer", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "pessoa", "variante": "idoso", "x": 330, "olhar": 1, "pose": "apontando"}, {"tipo": "heroi", "variante": "crianca", "x": 640, "olhar": -1, "pose": "ajoelhado"}]},
+  {"fala": "O homem vê o exterior, porém o Senhor, o coração.", "versiculo": true, "texto_tela": "1 Samuel 16:7", "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "variante": "crianca", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

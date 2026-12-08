@@ -1,0 +1,27 @@
+{
+ "slug": "as-dez-pragas",
+ "titulo": "Dez desastres caíram sobre o Egito porque um rei não quis libertar um povo",
+ "descricao": "Dez desastres caíram sobre o Egito porque um rei não quis libertar um povo. Êxodo 7–12 em menos de 1 minuto.\n\n\"Quando eu vir o sangue, passarei por cima de vós.\" (Êxodo 12:13)",
+ "hashtags": ["moises", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Êxodo 7–12",
+ "heroi": {"nome": "Moisés", "cores": ["#6b3e26", "#e0b04f", "#2f5d50", "#f3e6c4"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Dez desastres caíram sobre o Egito, um atrás do outro, porque um rei não quis libertar um povo.", "cenario": "cidade", "hora": "por_do_sol", "camera": "aproxima", "efeitos": ["raios"], "tremor": true,
+   "elementos": [{"tipo": "palmeira", "x": 200, "plano": "fundo"}, {"tipo": "heroi", "x": 540, "pose": "bracos_erguidos"}]},
+  {"fala": "Moisés foi ao Faraó e disse: deixa ir o meu povo. Mas o Faraó recusou.", "cenario": "palacio", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "trono", "x": 700}, {"tipo": "pessoa", "variante": "farao", "x": 700, "olhar": -1}, {"tipo": "heroi", "x": 300, "olhar": 1, "pose": "apontando"}]},
+  {"fala": "A água do rio virou sangue. Depois vieram rãs, piolhos, moscas, doença no gado, feridas, granizo e gafanhotos.", "cenario": "campo", "hora": "por_do_sol", "camera": "aproxima", "tempestade": true, "efeitos": ["chuva", "raios"],
+   "elementos": [{"tipo": "palmeira", "x": 250, "plano": "fundo"}, {"tipo": "heroi", "x": 560, "pose": "bracos_erguidos"}]},
+  {"fala": "E por três dias, uma escuridão tão densa que ninguém saiu do lugar.", "cenario": "cidade", "hora": "noite", "camera": "fixa", "texto_tela": "10 pragas",
+   "elementos": [{"tipo": "multidao", "x": 540, "n": 8, "pose": "sentado", "plano": "fundo"}]},
+  {"fala": "Na última noite, cada família de Israel marcou a porta com o sangue de um cordeiro.", "cenario": "cidade", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "ovelha", "x": 300, "n": 1}, {"tipo": "heroi", "x": 640, "olhar": -1, "pose": "apontando"}]},
+  {"fala": "O anjo passou por cima das casas marcadas. No Egito, a dor foi tão grande que o Faraó mandou o povo sair naquela mesma noite.", "cenario": "palacio", "hora": "noite", "camera": "aproxima", "tremor": true,
+   "elementos": [{"tipo": "pessoa", "variante": "farao", "x": 650, "olhar": -1, "pose": "caido"}, {"tipo": "heroi", "x": 300, "olhar": 1}]},
+  {"fala": "E o povo de Israel saiu livre.", "cenario": "deserto", "hora": "amanhecer", "camera": "afasta", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "multidao", "x": 540, "n": 11, "pose": "andando", "plano": "fundo"}, {"tipo": "heroi", "x": 540, "pose": "bracos_erguidos"}]},
+  {"fala": "Quando eu vir o sangue, passarei por cima de vós.", "versiculo": true, "texto_tela": "Êxodo 12:13", "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

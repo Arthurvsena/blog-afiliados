@@ -1,0 +1,27 @@
+{
+ "slug": "a-tentacao-de-jesus",
+ "titulo": "Quarenta dias sem comer, e foi aí que o diabo apareceu",
+ "descricao": "Quarenta dias sem comer, e foi aí que o diabo apareceu. Mateus 4:1–11 em menos de 1 minuto.\n\n\"Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus.\" (Mateus 4:4)",
+ "hashtags": ["jesus", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Mateus 4:1–11",
+ "heroi": {"nome": "Jesus", "cores": ["#efe6cc", "#2f6f8f", "#c49a50", "#6f4b34"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Quarenta dias sem comer. E foi aí que o diabo apareceu.", "cenario": "deserto", "hora": "por_do_sol", "camera": "aproxima", "texto_tela": "40 dias",
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "sentado", "veste": "branca"}, {"tipo": "pessoa", "variante": "homem", "x": 820, "cor": "#1c1c24", "plano": "fundo", "olhar": -1}]},
+  {"fala": "O Espírito levou Jesus ao deserto. Ele jejuou quarenta dias e quarenta noites, e sentiu fome.", "cenario": "deserto", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "orando", "veste": "branca"}]},
+  {"fala": "O tentador disse: se você é o Filho de Deus, manda essas pedras virarem pão.", "cenario": "deserto", "hora": "por_do_sol", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "variante": "homem", "x": 760, "cor": "#1c1c24", "olhar": -1, "pose": "apontando"}, {"tipo": "heroi", "x": 340, "olhar": 1, "veste": "branca"}]},
+  {"fala": "Jesus respondeu: está escrito, o homem não viverá só de pão, mas de toda palavra que sai da boca de Deus.", "cenario": "deserto", "hora": "amanhecer", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "veste": "branca", "pose": "bracos_erguidos"}]},
+  {"fala": "Então o diabo o levou ao ponto mais alto do templo e disse: jogue-se daqui. Jesus respondeu: não tentarás o Senhor, teu Deus.", "cenario": "templo", "hora": "dia", "camera": "sobe",
+   "elementos": [{"tipo": "heroi", "x": 420, "veste": "branca", "olhar": 1}, {"tipo": "pessoa", "variante": "homem", "x": 780, "cor": "#1c1c24", "olhar": -1, "pose": "apontando"}]},
+  {"fala": "Num monte alto, mostrou os reinos do mundo: tudo isto será seu, se você me adorar. Jesus mandou: vá embora, Satanás!", "cenario": "monte", "hora": "por_do_sol", "camera": "afasta",
+   "elementos": [{"tipo": "heroi", "x": 330, "veste": "branca", "olhar": 1, "pose": "apontando"}, {"tipo": "pessoa", "variante": "homem", "x": 780, "cor": "#1c1c24", "olhar": -1, "some_em": 0.7}]},
+  {"fala": "O diabo foi embora. E anjos vieram e serviram a Jesus.", "cenario": "deserto", "hora": "amanhecer", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "veste": "branca"}, {"tipo": "pessoa", "variante": "anjo", "x": 780, "olhar": -1, "plano": "fundo"}, {"tipo": "pessoa", "variante": "anjo", "x": 300, "olhar": 1, "plano": "fundo"}]},
+  {"fala": "Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus.", "versiculo": true, "texto_tela": "Mateus 4:4", "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos", "veste": "branca"}]}
+ ]
+}

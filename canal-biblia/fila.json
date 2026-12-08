@@ -369,7 +369,21 @@
   {
    "slug": "zaqueu-sobe-na-arvore",
    "status": "pronto"
-  }
+  },
+  {"slug": "a-pesca-maravilhosa", "status": "pronto"},
+  {"slug": "as-dez-pragas", "status": "pronto"},
+  {"slug": "a-filha-de-jairo", "status": "pronto"},
+  {"slug": "o-mana-no-deserto", "status": "pronto"},
+  {"slug": "os-dez-leprosos", "status": "pronto"},
+  {"slug": "a-jumenta-de-balaao", "status": "pronto"},
+  {"slug": "o-paralitico-e-o-telhado", "status": "pronto"},
+  {"slug": "a-escrita-na-parede", "status": "pronto"},
+  {"slug": "a-tentacao-de-jesus", "status": "pronto"},
+  {"slug": "o-vale-de-ossos-secos", "status": "pronto"},
+  {"slug": "jesus-abencoa-as-criancas", "status": "pronto"},
+  {"slug": "davi-e-ungido-rei", "status": "pronto"},
+  {"slug": "a-entrada-em-jerusalem", "status": "pronto"},
+  {"slug": "a-escada-de-jaco", "status": "pronto"}
  ],
  "ideias": []
 }

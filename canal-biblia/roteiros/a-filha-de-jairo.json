@@ -1,0 +1,27 @@
+{
+ "slug": "a-filha-de-jairo",
+ "titulo": "Disseram a ele: é tarde demais, sua filha morreu. Jesus respondeu: não tenha medo",
+ "descricao": "Disseram a ele: é tarde demais, sua filha morreu. Jesus respondeu: não tenha medo. Marcos 5:21–43 em menos de 1 minuto.\n\n\"Talita cumi, que quer dizer: Menina, a ti te digo, levanta-te.\" (Marcos 5:41)",
+ "hashtags": ["jairo", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Marcos 5:21–43",
+ "heroi": {"nome": "Jairo", "cores": ["#5a3a6e", "#d8a24a", "#3d7a6a", "#f2e4c8"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Disseram a ele: é tarde demais, sua filha morreu. Mas Jesus respondeu: não tenha medo.", "cenario": "cidade", "hora": "por_do_sol", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "x": 400, "olhar": 1, "pose": "caido"}, {"tipo": "pessoa", "variante": "jesus", "x": 700, "olhar": -1}]},
+  {"fala": "Jairo era chefe da sinagoga. Caiu aos pés de Jesus e pediu: minha filhinha está morrendo. Vem e põe as mãos sobre ela.", "cenario": "cidade", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "x": 400, "pose": "ajoelhado", "olhar": 1}, {"tipo": "pessoa", "variante": "jesus", "x": 700, "olhar": -1}]},
+  {"fala": "Jesus foi com ele, no meio de uma multidão que o apertava de todos os lados.", "cenario": "cidade", "hora": "dia", "camera": "direita",
+   "elementos": [{"tipo": "multidao", "x": 300, "n": 8, "plano": "fundo"}, {"tipo": "pessoa", "variante": "jesus", "x": 600, "pose": "andando"}, {"tipo": "heroi", "x": 780, "olhar": -1}]},
+  {"fala": "No caminho, chegaram os mensageiros: sua filha morreu. Para que incomodar o Mestre?", "cenario": "cidade", "hora": "por_do_sol", "camera": "zoom_forte",
+   "elementos": [{"tipo": "pessoa", "variante": "homem", "x": 700, "olhar": -1, "pose": "apontando"}, {"tipo": "heroi", "x": 330, "olhar": 1, "pose": "caido"}]},
+  {"fala": "Jesus ouviu e disse: não tenha medo, basta crer. Entrou na casa, onde todos choravam.", "cenario": "interior", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "variante": "jesus", "x": 540, "olhar": 1}, {"tipo": "heroi", "x": 260, "olhar": 1}, {"tipo": "multidao", "x": 850, "n": 4, "pose": "ajoelhado", "plano": "fundo"}]},
+  {"fala": "Tomou a menina pela mão e disse: Talita cumi. Menina, eu te digo, levanta-te.", "cenario": "interior", "hora": "noite", "camera": "zoom_forte", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "mesa", "x": 540}, {"tipo": "pessoa", "variante": "jesus", "x": 360, "olhar": 1, "pose": "apontando"}]},
+  {"fala": "Na mesma hora, a menina de doze anos se levantou e andou. E Jesus mandou que lhe dessem de comer.", "cenario": "interior", "hora": "amanhecer", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "pessoa", "variante": "crianca", "x": 540, "pose": "em_pe"}, {"tipo": "heroi", "x": 260, "olhar": 1, "pose": "bracos_erguidos"}]},
+  {"fala": "Talita cumi, que quer dizer: Menina, a ti te digo, levanta-te.", "versiculo": true, "texto_tela": "Marcos 5:41", "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

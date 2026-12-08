@@ -1,0 +1,27 @@
+{
+ "slug": "o-paralitico-e-o-telhado",
+ "titulo": "Eles abriram o telhado da casa para levar o amigo até Jesus",
+ "descricao": "Eles abriram o telhado da casa para levar o amigo até Jesus. Marcos 2:1–12 em menos de 1 minuto.\n\n\"Eu te mando: levanta-te, toma o teu leito e vai para tua casa.\" (Marcos 2:11)",
+ "hashtags": ["paralitico", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Marcos 2:1–12",
+ "heroi": {"nome": "O paralítico", "cores": ["#8a3f4c", "#3e7c8a", "#e4b856", "#f0e5cc"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Eles abriram o telhado de uma casa inteira só para levar o amigo até Jesus.", "cenario": "cidade", "hora": "dia", "camera": "sobe", "texto_tela": "4 amigos", "contar": false,
+   "elementos": [{"tipo": "pessoa", "variante": "homem", "x": 320, "escala": 0.9}, {"tipo": "pessoa", "variante": "homem", "x": 780, "escala": 0.9}, {"tipo": "heroi", "x": 540, "pose": "sentado"}]},
+  {"fala": "Jesus estava numa casa em Cafarnaum, e tanta gente se juntou que não cabia mais ninguém, nem na porta.", "cenario": "interior", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "multidao", "x": 540, "n": 10, "plano": "fundo"}, {"tipo": "pessoa", "variante": "jesus", "x": 540, "pose": "apontando"}]},
+  {"fala": "Quatro amigos carregavam um homem paralítico numa maca. Não conseguiram entrar.", "cenario": "cidade", "hora": "por_do_sol", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "variante": "homem", "x": 330}, {"tipo": "pessoa", "variante": "homem", "x": 720}, {"tipo": "heroi", "x": 540, "pose": "caido"}]},
+  {"fala": "Então subiram no telhado, abriram um buraco e desceram a maca bem na frente de Jesus.", "cenario": "interior", "hora": "dia", "camera": "desce", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "caido"}, {"tipo": "pessoa", "variante": "jesus", "x": 800, "olhar": -1}]},
+  {"fala": "Jesus viu a fé deles e disse ao paralítico: filho, os seus pecados estão perdoados.", "cenario": "interior", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "variante": "jesus", "x": 700, "olhar": -1, "pose": "apontando"}, {"tipo": "heroi", "x": 360, "olhar": 1, "pose": "sentado"}]},
+  {"fala": "Alguns mestres da lei murmuraram: quem pode perdoar pecados, a não ser Deus? Jesus respondeu: levanta-te, pega a tua maca e vai para casa.", "cenario": "interior", "hora": "dia", "camera": "zoom_forte",
+   "elementos": [{"tipo": "multidao", "x": 250, "n": 4, "plano": "fundo"}, {"tipo": "pessoa", "variante": "jesus", "x": 700, "olhar": -1, "pose": "apontando"}, {"tipo": "heroi", "x": 450, "olhar": 1, "pose": "sentado"}]},
+  {"fala": "O homem se levantou na hora, pegou a maca e saiu diante de todos. E o povo, espantado, louvou a Deus.", "cenario": "cidade", "hora": "dia", "camera": "afasta", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "bracos_erguidos"}, {"tipo": "multidao", "x": 260, "n": 6, "plano": "fundo", "pose": "bracos_erguidos"}]},
+  {"fala": "Eu te mando: levanta-te, toma o teu leito e vai para tua casa.", "versiculo": true, "texto_tela": "Marcos 2:11", "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

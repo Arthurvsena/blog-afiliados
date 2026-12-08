@@ -1,0 +1,27 @@
+{
+ "slug": "a-jumenta-de-balaao",
+ "titulo": "O profeta bateu três vezes no animal, até ele abrir a boca e falar",
+ "descricao": "O profeta bateu três vezes no animal, até ele abrir a boca e falar. Números 22:21–35 em menos de 1 minuto.\n\n\"Então o Senhor abriu os olhos a Balaão.\" (Números 22:31)",
+ "hashtags": ["balaao", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Números 22:21–35",
+ "heroi": {"nome": "Balaão", "cores": ["#7a4a2a", "#4d7f9a", "#d6b25c", "#eee0c0"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "O profeta bateu três vezes no animal. Até que o animal abriu a boca e falou.", "cenario": "deserto", "hora": "por_do_sol", "camera": "aproxima",
+   "elementos": [{"tipo": "camelo", "x": 600, "cor": "#8a8a8a", "olhar": -1}, {"tipo": "heroi", "x": 330, "olhar": 1, "pose": "apontando"}]},
+  {"fala": "Balaque, rei de Moabe, mandou chamar Balaão para amaldiçoar o povo de Israel. Balaão montou na sua jumenta e foi.", "cenario": "deserto", "hora": "dia", "camera": "direita",
+   "elementos": [{"tipo": "camelo", "x": 400, "cor": "#8a8a8a", "olhar": 1, "anda_ate": 640}, {"tipo": "heroi", "x": 400, "dy": -90, "olhar": 1, "pose": "sentado"}]},
+  {"fala": "No caminho, o Anjo do Senhor parou na frente deles, com a espada na mão. Só a jumenta o viu.", "cenario": "deserto", "hora": "por_do_sol", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "pessoa", "variante": "anjo", "x": 780, "olhar": -1, "plano": "fundo", "escala": 1.3}, {"tipo": "camelo", "x": 300, "cor": "#8a8a8a", "olhar": 1}]},
+  {"fala": "A jumenta desviou para o campo. Depois apertou o pé de Balaão contra o muro. E, por fim, deitou-se no chão.", "cenario": "campo", "hora": "dia", "camera": "aproxima", "tremor": true,
+   "elementos": [{"tipo": "camelo", "x": 540, "cor": "#8a8a8a", "pose": "caido"}, {"tipo": "heroi", "x": 300, "olhar": 1, "pose": "caido"}]},
+  {"fala": "Balaão ficou furioso e bateu nela três vezes.", "cenario": "campo", "hora": "dia", "camera": "zoom_forte",
+   "elementos": [{"tipo": "camelo", "x": 700, "cor": "#8a8a8a", "olhar": -1}, {"tipo": "heroi", "x": 340, "olhar": 1, "braco_d": 2.2}]},
+  {"fala": "Então o Senhor abriu a boca da jumenta, e ela disse: o que foi que eu te fiz, para me bateres três vezes?", "cenario": "campo", "hora": "dia", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "camelo", "x": 700, "cor": "#8a8a8a", "olhar": -1}, {"tipo": "heroi", "x": 340, "olhar": 1}]},
+  {"fala": "O Senhor abriu os olhos de Balaão, e ele viu o anjo. Caiu com o rosto no chão.", "cenario": "deserto", "hora": "amanhecer", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "pessoa", "variante": "anjo", "x": 750, "olhar": -1, "escala": 1.3}, {"tipo": "heroi", "x": 330, "pose": "ajoelhado", "olhar": 1}]},
+  {"fala": "Então o Senhor abriu os olhos a Balaão.", "versiculo": true, "texto_tela": "Números 22:31", "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

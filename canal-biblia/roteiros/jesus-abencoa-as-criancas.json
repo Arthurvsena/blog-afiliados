@@ -1,0 +1,27 @@
+{
+ "slug": "jesus-abencoa-as-criancas",
+ "titulo": "Os discípulos mandaram as crianças embora. Jesus ficou indignado",
+ "descricao": "Os discípulos mandaram as crianças embora. Jesus ficou indignado. Marcos 10:13–16 em menos de 1 minuto.\n\n\"Deixai vir a mim os pequeninos, e não os impeçais; porque dos tais é o reino de Deus.\" (Marcos 10:14)",
+ "hashtags": ["jesus", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Marcos 10:13–16",
+ "heroi": {"nome": "Jesus", "cores": ["#f0e6cc", "#d68a4a", "#4e8a74", "#7a5a45"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Os discípulos mandaram as crianças embora. E Jesus ficou indignado.", "cenario": "campo", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "variante": "homem", "x": 300, "olhar": 1, "pose": "apontando"}, {"tipo": "pessoa", "variante": "crianca", "x": 700, "olhar": -1, "escala": 0.9}, {"tipo": "heroi", "x": 560, "olhar": -1, "veste": "branca", "pose": "bracos_erguidos"}]},
+  {"fala": "Algumas mães traziam os filhos pequenos para Jesus tocar neles e abençoá-los.", "cenario": "campo", "hora": "dia", "camera": "direita",
+   "elementos": [{"tipo": "pessoa", "variante": "mulher", "x": 300, "pose": "andando"}, {"tipo": "pessoa", "variante": "crianca", "x": 420, "pose": "andando"}, {"tipo": "pessoa", "variante": "mulher", "x": 600, "plano": "fundo"}, {"tipo": "pessoa", "variante": "crianca", "x": 700, "plano": "fundo"}]},
+  {"fala": "Mas os discípulos repreenderam essas pessoas: não incomodem o Mestre.", "cenario": "campo", "hora": "por_do_sol", "camera": "zoom_forte",
+   "elementos": [{"tipo": "pessoa", "variante": "homem", "x": 300, "olhar": 1, "pose": "apontando"}, {"tipo": "multidao", "x": 780, "n": 5, "variante": "mulher", "plano": "fundo"}]},
+  {"fala": "Jesus viu, ficou indignado e disse: deixem vir a mim as crianças, e não as impeçam.", "cenario": "campo", "hora": "dia", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "veste": "branca", "pose": "bracos_erguidos"}]},
+  {"fala": "Porque o reino de Deus pertence a quem é como elas. Quem não receber o reino como uma criança, nunca vai entrar nele.", "cenario": "campo", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "x": 540, "veste": "branca", "pose": "apontando"}, {"tipo": "pessoa", "variante": "crianca", "x": 820, "olhar": -1}]},
+  {"fala": "E Jesus pegou as crianças no colo, pôs as mãos sobre elas e as abençoou.", "cenario": "campo", "hora": "amanhecer", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "veste": "branca", "pose": "abraco"}, {"tipo": "pessoa", "variante": "crianca", "x": 350, "olhar": 1}, {"tipo": "pessoa", "variante": "crianca", "x": 750, "olhar": -1}]},
+  {"fala": "Para Jesus, ninguém é pequeno demais.", "cenario": "jardim", "hora": "dia", "camera": "afasta", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "veste": "branca"}, {"tipo": "pessoa", "variante": "crianca", "x": 330, "olhar": 1}, {"tipo": "pessoa", "variante": "crianca", "x": 770, "olhar": -1}]},
+  {"fala": "Deixai vir a mim os pequeninos, e não os impeçais; porque dos tais é o reino de Deus.", "versiculo": true, "texto_tela": "Marcos 10:14", "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos", "veste": "branca"}]}
+ ]
+}

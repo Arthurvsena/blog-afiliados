@@ -1,0 +1,27 @@
+{
+ "slug": "os-dez-leprosos",
+ "titulo": "Dez homens foram curados no mesmo dia. Só um voltou para agradecer",
+ "descricao": "Dez homens foram curados no mesmo dia. Só um voltou para agradecer. Lucas 17:11–19 em menos de 1 minuto.\n\n\"Levanta-te e vai; a tua fé te salvou.\" (Lucas 17:19)",
+ "hashtags": ["samaritano", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Lucas 17:11–19",
+ "heroi": {"nome": "O samaritano", "cores": ["#3a6b3f", "#e2b448", "#8a4a35", "#f1e6cf"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Dez homens foram curados no mesmo dia. Só um voltou para agradecer.", "cenario": "campo", "hora": "dia", "camera": "afasta",
+   "elementos": [{"tipo": "multidao", "x": 300, "n": 5, "plano": "fundo", "pose": "bracos_erguidos"}, {"tipo": "heroi", "x": 760, "olhar": -1, "pose": "ajoelhado"}]},
+  {"fala": "Dez leprosos esperavam na entrada de uma aldeia. Doentes, sozinhos, de longe, eles gritaram: Jesus, Mestre, tem compaixão de nós!", "cenario": "campo", "hora": "por_do_sol", "camera": "aproxima",
+   "elementos": [{"tipo": "multidao", "x": 260, "n": 5, "plano": "fundo", "pose": "apontando"}, {"tipo": "pessoa", "variante": "jesus", "x": 800, "olhar": -1}]},
+  {"fala": "Jesus olhou para eles e disse: vão e mostrem-se aos sacerdotes.", "cenario": "campo", "hora": "por_do_sol", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "variante": "jesus", "x": 700, "olhar": -1, "pose": "apontando"}, {"tipo": "multidao", "x": 280, "n": 5, "plano": "fundo"}]},
+  {"fala": "E, enquanto eles iam, ficaram limpos. A doença sumiu.", "cenario": "campo", "hora": "dia", "camera": "zoom_forte", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "multidao", "x": 540, "n": 9, "plano": "fundo", "pose": "bracos_erguidos"}]},
+  {"fala": "Um deles, ao ver que estava curado, voltou correndo, louvando a Deus em voz alta.", "cenario": "campo", "hora": "dia", "camera": "direita",
+   "elementos": [{"tipo": "heroi", "x": 200, "anda_ate": 520, "pose": "andando", "olhar": 1}]},
+  {"fala": "Jogou-se aos pés de Jesus e agradeceu. E ele era samaritano, um estrangeiro.", "cenario": "campo", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "x": 400, "pose": "ajoelhado", "olhar": 1}, {"tipo": "pessoa", "variante": "jesus", "x": 700, "olhar": -1}]},
+  {"fala": "Jesus perguntou: não foram dez os curados? E os outros nove, onde estão?", "cenario": "campo", "hora": "por_do_sol", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "pessoa", "variante": "jesus", "x": 540, "pose": "apontando"}, {"tipo": "heroi", "x": 300, "pose": "ajoelhado", "olhar": 1}]},
+  {"fala": "Levanta-te e vai; a tua fé te salvou.", "versiculo": true, "texto_tela": "Lucas 17:19", "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

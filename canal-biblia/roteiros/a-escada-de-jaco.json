@@ -1,0 +1,27 @@
+{
+ "slug": "a-escada-de-jaco",
+ "titulo": "Ele fugiu sozinho, dormiu numa pedra e acordou dizendo: Deus estava aqui e eu não sabia",
+ "descricao": "Ele fugiu sozinho, dormiu numa pedra e acordou dizendo: Deus estava aqui e eu não sabia. Gênesis 28:10–22 em menos de 1 minuto.\n\n\"Na verdade o Senhor está neste lugar, e eu não o sabia.\" (Gênesis 28:16)",
+ "hashtags": ["jaco", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Gênesis 28:10–22",
+ "heroi": {"nome": "Jacó", "cores": ["#6d4a7f", "#d8a64a", "#3a7a8c", "#efe3c4"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Ele fugiu sozinho, dormiu com a cabeça numa pedra e acordou dizendo: Deus estava aqui e eu não sabia.", "cenario": "deserto", "hora": "noite", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "caido", "olhar": 1}, {"tipo": "pedra", "x": 420}]},
+  {"fala": "Jacó fugia do irmão, rumo a Harã. Ao pôr do sol, parou para dormir num lugar deserto.", "cenario": "deserto", "hora": "por_do_sol", "camera": "direita",
+   "elementos": [{"tipo": "heroi", "x": 300, "anda_ate": 540, "pose": "andando", "olhar": 1}]},
+  {"fala": "Pegou uma pedra, usou como travesseiro e deitou-se ali mesmo.", "cenario": "deserto", "hora": "noite", "camera": "desce",
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "caido", "olhar": 1}, {"tipo": "pedra", "x": 420}]},
+  {"fala": "Então sonhou com uma escada apoiada na terra, e o topo chegava ao céu. Anjos de Deus subiam e desciam por ela.", "cenario": "ceu", "hora": "noite", "camera": "sobe", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "pessoa", "variante": "anjo", "x": 360, "plano": "fundo", "escala": 1.2}, {"tipo": "pessoa", "variante": "anjo", "x": 720, "plano": "fundo", "escala": 1.2}, {"tipo": "luz", "x": 540, "altura": 900}]},
+  {"fala": "E, no alto, o Senhor disse: eu estou com você, e vou protegê-lo por onde quer que for.", "cenario": "ceu", "hora": "amanhecer", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "pessoa", "variante": "anjo", "x": 540, "escala": 1.5, "plano": "fundo"}]},
+  {"fala": "Jacó acordou assustado e disse: Deus está neste lugar, e eu não sabia!", "cenario": "deserto", "hora": "amanhecer", "camera": "zoom_forte", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "bracos_erguidos"}]},
+  {"fala": "Aquela pedra virou um marco, e o lugar ganhou o nome de Betel, que quer dizer casa de Deus.", "cenario": "deserto", "hora": "amanhecer", "camera": "afasta",
+   "elementos": [{"tipo": "pedra", "x": 540, "escala": 1.4}, {"tipo": "heroi", "x": 300, "olhar": 1, "pose": "ajoelhado"}]},
+  {"fala": "Na verdade o Senhor está neste lugar, e eu não o sabia.", "versiculo": true, "texto_tela": "Gênesis 28:16", "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}
