@@ -347,11 +347,29 @@
   },
   {
    "slug": "caixa-no-corredor",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-08",
+   "release": "segura-2026-12-08",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "numero",
+    "duracao": "curto",
+    "legenda": "pergunta",
+    "hashtags": "amplas"
+   }
   },
   {
    "slug": "chuveiro-fio-terra",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-08",
+   "release": "segura-2026-12-08",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "pergunta",
+    "duracao": "curto",
+    "legenda": "completa",
+    "hashtags": "casa"
+   }
   },
   {
    "slug": "mangueira-gas-validade",

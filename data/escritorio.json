@@ -51,7 +51,7 @@
     },
     "seg_animador": {
       "status": "ok",
-      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: gas-antes-de-viajar meia-no-piso-liso "
+      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: caixa-no-corredor chuveiro-fio-terra "
     },
     "seg_narrador": {
       "status": "ok",
@@ -81,16 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-11-29",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
-    },
-    {
-      "data": "2026-11-29",
-      "agente": "seg_roteirista",
-      "texto": "O lote de roteiros não saiu (veja o log do Actions)"
-    },
     {
       "data": "2026-11-29",
       "agente": "seg_publicador",
@@ -380,6 +370,16 @@
       "data": "2026-12-08",
       "agente": "curador",
       "texto": "Sugestão do 8BitDo Ultimate 2C."
+    },
+    {
+      "data": "2026-12-08",
+      "agente": "seg_animador",
+      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: caixa-no-corredor chuveiro-fio-terra "
+    },
+    {
+      "data": "2026-12-08",
+      "agente": "seg_narrador",
+      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
     }
   ]
 }
