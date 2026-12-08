@@ -1,6 +1,6 @@
 {
  "fones-caixas-bluetooth": {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-08",
   "termos": [
    {
     "termo": "fone bluetooth jbl",
@@ -33,7 +33,7 @@
     "forca": 3.89,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "melhores-fones-tws-jbl"
    },
    {
     "termo": "fone bluetooth barato",
@@ -77,29 +77,7 @@
     "forca": 3.38,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone bluetooth ouvido",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 3.3,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone tws m25",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 3.22,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "como-conectar-fone-bluetooth-no-iphone"
    },
    {
     "termo": "fone tws anc",
@@ -124,12 +102,45 @@
     "coberto_por": null
    },
    {
+    "termo": "fone tws m25",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 3.13,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "fone tws edifier",
     "fontes": [
      "google",
      "mercadolivre"
     ],
+    "forca": 3.07,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone bluetooth ouvido",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
     "forca": 2.98,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone tws philips",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.88,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -141,17 +152,6 @@
      "mercadolivre"
     ],
     "forca": 2.84,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone tws philips",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.8,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -173,18 +173,7 @@
      "google",
      "mercadolivre"
     ],
-    "forca": 2.5,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone bluetooth apple",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.44,
+    "forca": 2.58,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -278,6 +267,28 @@
     "coberto_por": null
    },
    {
+    "termo": "fone tws havit",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.22,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone bluetooth apple",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.19,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "fone bluetooth headset",
     "fontes": [
      "google",
@@ -295,6 +306,39 @@
      "mercadolivre"
     ],
     "forca": 2.19,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone bluetooth ps5",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.14,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone bluetooth baseus",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.13,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone bluetooth rosa",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.13,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -328,28 +372,6 @@
      "mercadolivre"
     ],
     "forca": 2.11,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone bluetooth baseus",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.05,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone bluetooth rosa",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.05,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -399,6 +421,28 @@
     "coberto_por": null
    },
    {
+    "termo": "fone bluetooth pequeno",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.94,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone tws air 31",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.94,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "fone tws sony",
     "fontes": [
      "google",
@@ -421,7 +465,29 @@
     "coberto_por": null
    },
    {
+    "termo": "fone bluetooth open ear",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.92,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "fone bluetooth sony",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.92,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone tws g37",
     "fontes": [
      "google",
      "mercadolivre"
@@ -454,62 +520,7 @@
     "coberto_por": null
    },
    {
-    "termo": "fone bluetooth ps5",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.89,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone tws s20",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.88,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "fone bluetooth osseo",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.86,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone bluetooth pequeno",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.86,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone tws air 31",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.86,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone tws i13",
     "fontes": [
      "google",
      "mercadolivre"
@@ -531,12 +542,12 @@
     "coberto_por": null
    },
    {
-    "termo": "fone bluetooth open ear",
+    "termo": "fone tws s20",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.81,
+    "forca": 1.8,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -554,6 +565,17 @@
    },
    {
     "termo": "fone bluetooth branco",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.77,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone bluetooth gancho",
     "fontes": [
      "google",
      "mercadolivre"
@@ -630,7 +652,7 @@
     "coberto_por": null
    },
    {
-    "termo": "fone bluetooth gancho",
+    "termo": "fone tws i13",
     "fontes": [
      "google",
      "mercadolivre"
@@ -663,7 +685,7 @@
     "coberto_por": null
    },
    {
-    "termo": "fone bluetooth corrida",
+    "termo": "fone bluetooth preto",
     "fontes": [
      "google",
      "mercadolivre"
@@ -680,39 +702,6 @@
      "mercadolivre"
     ],
     "forca": 1.58,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone tws m90",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.58,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone bluetooth over ear",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.57,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone bluetooth discreto",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.53,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -740,7 +729,18 @@
     "coberto_por": null
    },
    {
-    "termo": "fone bluetooth preto",
+    "termo": "fone bluetooth gm2 pro",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.51,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone bluetooth corrida",
     "fontes": [
      "google",
      "mercadolivre"
@@ -784,12 +784,23 @@
     "coberto_por": null
    },
    {
-    "termo": "fone bluetooth gm2 pro",
+    "termo": "fone bluetooth over ear",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.43,
+    "forca": 1.46,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone tws m90",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.42,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -801,6 +812,17 @@
      "mercadolivre"
     ],
     "forca": 1.38,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone bluetooth discreto",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.34,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -823,6 +845,17 @@
      "mercadolivre"
     ],
     "forca": 1.33,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone bluetooth anker",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.32,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -872,23 +905,23 @@
     "coberto_por": null
    },
    {
-    "termo": "fone bluetooth anker",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.15,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "fone bluetooth kaidi",
     "fontes": [
      "google",
      "mercadolivre"
     ],
     "forca": 1.09,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone bluetooth philco",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.07,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -905,6 +938,28 @@
     "coberto_por": null
    },
    {
+    "termo": "fone bluetooth multiponto",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 0.99,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone bluetooth harry potter",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 0.98,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "fone bluetooth m25",
     "fontes": [
      "google",
@@ -916,62 +971,7 @@
     "coberto_por": null
    },
    {
-    "termo": "fone bluetooth philco",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 0.98,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone bluetooth longa duração",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 0.91,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone bluetooth multiponto",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 0.91,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone bluetooth harry potter",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 0.88,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "fone bluetooth bateria longa",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 0.77,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone bluetooth in ear",
     "fontes": [
      "google",
      "mercadolivre"
@@ -993,6 +993,17 @@
     "coberto_por": null
    },
    {
+    "termo": "fone bluetooth longa duração",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 0.74,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "caixa de som bluetooth potente",
     "fontes": [
      "google"
@@ -1000,7 +1011,7 @@
     "forca": 2.92,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "caixa-de-som-bluetooth-potente-o-que-olhar"
    },
    {
     "termo": "fone tws so funciona um lado",
@@ -1020,7 +1031,7 @@
     "forca": 2.5,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "fone-bluetooth-com-cancelamento-de-ruido-vale-a-pena"
    },
    {
     "termo": "caixa de som bluetooth jbl",
@@ -1040,7 +1051,7 @@
     "forca": 2.42,
     "intencao": "compra",
     "tipo_post": "review",
-    "coberto_por": null
+    "coberto_por": "fone-tws-e-bom-original-como-identificar"
    },
    {
     "termo": "fone tws fnbt28",
@@ -1048,6 +1059,16 @@
      "mercadolivre"
     ],
     "forca": 2.28,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "caixa de som bluetooth boombox 4 jbl",
+    "fontes": [
+     "google"
+    ],
+    "forca": 2.25,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -1063,26 +1084,6 @@
     "coberto_por": null
    },
    {
-    "termo": "caixa de som bluetooth boombox 4 jbl",
-    "fontes": [
-     "google"
-    ],
-    "forca": 2.17,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone tws como usar",
-    "fontes": [
-     "google"
-    ],
-    "forca": 2.17,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": "fone-tws-como-usar-ligar-parear"
-   },
-   {
     "termo": "fone bluetooth compativel iphone",
     "fontes": [
      "mercadolivre"
@@ -1090,7 +1091,7 @@
     "forca": 2.06,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "fone-bluetooth-compativel-iphone-guia"
    },
    {
     "termo": "fone bluetooth original",
@@ -1143,16 +1144,6 @@
     "coberto_por": null
    },
    {
-    "termo": "fone de ouvido sem fio para corrida",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.92,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "caixa de som bluetooth",
     "fontes": [
      "google"
@@ -1173,14 +1164,24 @@
     "coberto_por": "melhores-caixas-de-som-bluetooth-jbl-soundcore"
    },
    {
-    "termo": "melhor fone tws até 300 reais",
+    "termo": "fone tws como conectar os dois",
     "fontes": [
      "google"
     ],
     "forca": 1.92,
-    "intencao": "compra",
-    "tipo_post": "lista",
+    "intencao": "duvida",
+    "tipo_post": "guia",
     "coberto_por": null
+   },
+   {
+    "termo": "fone tws como usar",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.92,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": "fone-tws-como-usar-ligar-parear"
    },
    {
     "termo": "fone tws original",
@@ -1213,7 +1214,7 @@
     "coberto_por": null
    },
    {
-    "termo": "fone de ouvido sem fio com cancelamento de ruido",
+    "termo": "fone de ouvido sem fio para corrida",
     "fontes": [
      "google"
     ],
@@ -1233,27 +1234,17 @@
     "coberto_por": null
    },
    {
-    "termo": "fone de ouvido sem fio custo beneficio",
+    "termo": "fone de ouvido sem fio como conectar",
     "fontes": [
      "google"
     ],
     "forca": 1.75,
-    "intencao": "compra",
-    "tipo_post": "lista",
+    "intencao": "duvida",
+    "tipo_post": "guia",
     "coberto_por": null
    },
    {
-    "termo": "fone de ouvido sem fio para pc",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.75,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "caixa de som bluetooth pequena",
+    "termo": "fone de ouvido sem fio com cancelamento de ruido",
     "fontes": [
      "google"
     ],
@@ -1273,23 +1264,13 @@
     "coberto_por": null
    },
    {
-    "termo": "fone tws com cancelamento de ruido",
+    "termo": "fone tws m25 é bom",
     "fontes": [
      "google"
     ],
     "forca": 1.75,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone tws m10 v5.1",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.75,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
+    "intencao": "compra",
+    "tipo_post": "review",
     "coberto_por": null
    },
    {
@@ -1298,6 +1279,16 @@
      "mercadolivre"
     ],
     "forca": 1.73,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone bluetooth para capacete",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.67,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -1353,17 +1344,27 @@
     "coberto_por": null
    },
    {
-    "termo": "fone de ouvido sem fio como usar",
+    "termo": "fone de ouvido sem fio custo beneficio",
     "fontes": [
      "google"
     ],
     "forca": 1.67,
-    "intencao": "duvida",
-    "tipo_post": "guia",
+    "intencao": "compra",
+    "tipo_post": "lista",
     "coberto_por": null
    },
    {
-    "termo": "caixa de som bluetooth grande",
+    "termo": "fone de ouvido sem fio para pc",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.67,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "caixa de som bluetooth pequena",
     "fontes": [
      "google"
     ],
@@ -1390,17 +1391,7 @@
     "forca": 1.67,
     "intencao": "compra",
     "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "caixa de som bluetooth custo beneficio",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.67,
-    "intencao": "compra",
-    "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "melhores-caixas-de-som-bluetooth-ate-100"
    },
    {
     "termo": "caixa de som bluetooth para pc",
@@ -1413,26 +1404,6 @@
     "coberto_por": null
    },
    {
-    "termo": "caixa de som bluetooth original jbl",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.67,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "melhor fone tws até 200 reais",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.67,
-    "intencao": "compra",
-    "tipo_post": "lista",
-    "coberto_por": "melhores-fones-tws-ate-200-reais"
-   },
-   {
     "termo": "fone ouvido tws sem fio",
     "fontes": [
      "google"
@@ -1443,13 +1414,13 @@
     "coberto_por": null
    },
    {
-    "termo": "fone tws como ligar",
+    "termo": "fone tws m10 v5.1",
     "fontes": [
      "google"
     ],
     "forca": 1.67,
-    "intencao": "duvida",
-    "tipo_post": "guia",
+    "intencao": "navegacao",
+    "tipo_post": "lista",
     "coberto_por": null
    },
    {
@@ -1473,17 +1444,7 @@
     "coberto_por": null
    },
    {
-    "termo": "fone bluetooth para capacete",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.58,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "fone de ouvido sem fio iphone",
+    "termo": "fone de ouvido sem fio faz mal a saude",
     "fontes": [
      "google"
     ],
@@ -1503,16 +1464,6 @@
     "coberto_por": null
    },
    {
-    "termo": "fone de ouvido sem fio para iphone",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.58,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "fone de ouvido sem fio original apple",
     "fontes": [
      "google"
@@ -1520,6 +1471,16 @@
     "forca": 1.58,
     "intencao": "compra",
     "tipo_post": "review",
+    "coberto_por": null
+   },
+   {
+    "termo": "caixa de som bluetooth grande",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.58,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
     "coberto_por": null
    },
    {
@@ -1533,23 +1494,63 @@
     "coberto_por": null
    },
    {
-    "termo": "fone tws nao conecta",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.58,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "fone-tws-nao-conecta"
-   },
-   {
-    "termo": "fone tws m25 é bom",
+    "termo": "mini caixa de som bluetooth original",
     "fontes": [
      "google"
     ],
     "forca": 1.58,
     "intencao": "compra",
     "tipo_post": "review",
+    "coberto_por": null
+   },
+   {
+    "termo": "melhor fone tws até 300 reais",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.58,
+    "intencao": "compra",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "melhor fone tws até 200 reais",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.58,
+    "intencao": "compra",
+    "tipo_post": "lista",
+    "coberto_por": "melhores-fones-tws-ate-200-reais"
+   },
+   {
+    "termo": "fone tws com melhor cancelamento de ruido",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.58,
+    "intencao": "compra",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone tws como ligar",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.58,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": null
+   },
+   {
+    "termo": "fone tws sem fio",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.58,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
     "coberto_por": null
    },
    {
@@ -1563,7 +1564,7 @@
     "coberto_por": null
    },
    {
-    "termo": "fone de ouvido sem fio com gancho",
+    "termo": "fone bluetooth para corrida",
     "fontes": [
      "google"
     ],
@@ -1573,29 +1574,29 @@
     "coberto_por": null
    },
    {
-    "termo": "mini caixa de som bluetooth original",
+    "termo": "fone de ouvido sem fio iphone",
     "fontes": [
      "google"
     ],
     "forca": 1.5,
-    "intencao": "compra",
-    "tipo_post": "review",
+    "intencao": "navegacao",
+    "tipo_post": "lista",
     "coberto_por": null
    },
    {
-    "termo": "melhor fone tws custo beneficio",
+    "termo": "fone de ouvido sem fio para iphone",
     "fontes": [
      "google"
     ],
     "forca": 1.5,
-    "intencao": "compra",
+    "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
    }
   ]
  },
  "power-banks-carregadores": {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-08",
   "termos": [
    {
     "termo": "cabo usb c lightning",
@@ -1628,7 +1629,7 @@
     "forca": 4.22,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "melhores-carregadores-turbo-tipo-c"
    },
    {
     "termo": "carregador usb c apple",
@@ -1716,7 +1717,7 @@
     "forca": 3.7,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "carregador-usb-c-samsung-qual-comprar"
    },
    {
     "termo": "power bank iphone",
@@ -1741,6 +1742,17 @@
     "coberto_por": "carregador-usb-c-notebook-qual-comprar-watts"
    },
    {
+    "termo": "cabo usb c",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 3.63,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "cabo usb c baseus",
     "fontes": [
      "google",
@@ -1752,23 +1764,12 @@
     "coberto_por": null
    },
    {
-    "termo": "cabo usb c",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 3.47,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "cabo usb c hdmi",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 3.4,
+    "forca": 3.32,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -1818,15 +1819,15 @@
     "coberto_por": null
    },
    {
-    "termo": "carregador usb c baseus",
+    "termo": "carregador usb c turbo",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 2.98,
+    "forca": 3.09,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "black-friday-2026-eletronicos-como-nao-cair-em-preco-falso"
    },
    {
     "termo": "power bank inducao",
@@ -1851,17 +1852,6 @@
     "coberto_por": null
    },
    {
-    "termo": "carregador usb c turbo",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.84,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "black-friday-2026-eletronicos-como-nao-cair-em-preco-falso"
-   },
-   {
     "termo": "cabo usb c displayport",
     "fontes": [
      "google",
@@ -1873,12 +1863,12 @@
     "coberto_por": null
    },
    {
-    "termo": "cabo usb c comprido",
+    "termo": "carregador usb c ugreen",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 2.8,
+    "forca": 2.73,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -1895,7 +1885,7 @@
     "coberto_por": null
    },
    {
-    "termo": "carregador usb c ugreen",
+    "termo": "carregador usb c baseus",
     "fontes": [
      "google",
      "mercadolivre"
@@ -2079,7 +2069,7 @@
     "forca": 2.3,
     "intencao": "compra",
     "tipo_post": "lista",
-    "coberto_por": "melhores-carregadores-turbo"
+    "coberto_por": "melhores-carregadores-turbo-tipo-c"
    },
    {
     "termo": "carregador turbo apple",
@@ -2225,6 +2215,17 @@
     "coberto_por": null
    },
    {
+    "termo": "power bank compacto",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.26,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "power-bank-10000-ou-20000-mah-qual-escolher"
+   },
+   {
     "termo": "power bank notebook",
     "fontes": [
      "google",
@@ -2269,17 +2270,6 @@
     "coberto_por": null
    },
    {
-    "termo": "cabo usb c curto",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.19,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "cabo usb c thunderbolt",
     "fontes": [
      "google",
@@ -2297,6 +2287,17 @@
      "mercadolivre"
     ],
     "forca": 2.19,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "power bank rosa",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.13,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -2412,6 +2413,17 @@
     "coberto_por": null
    },
    {
+    "termo": "carregador turbo v8",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.11,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "carregador usb carro",
     "fontes": [
      "google",
@@ -2435,6 +2447,17 @@
    },
    {
     "termo": "carregador usb c macbook",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.11,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "cabo usb c curto",
     "fontes": [
      "google",
      "mercadolivre"
@@ -2478,17 +2501,6 @@
     "coberto_por": null
    },
    {
-    "termo": "carregador turbo hmaston",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.08,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "carregador turbo ugreen",
     "fontes": [
      "google",
@@ -2500,7 +2512,7 @@
     "coberto_por": null
    },
    {
-    "termo": "power bank rosa",
+    "termo": "carregador turbo c",
     "fontes": [
      "google",
      "mercadolivre"
@@ -2520,17 +2532,6 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
-   },
-   {
-    "termo": "power bank compacto",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.04,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "power-bank-10000-ou-20000-mah-qual-escolher"
    },
    {
     "termo": "power bank elg",
@@ -2577,28 +2578,6 @@
     "coberto_por": "carregador-turbo-iphone-usb-c-pd-qual-escolher"
    },
    {
-    "termo": "carregador turbo automotivo",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.02,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "carregador turbo v8",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.02,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "carregador usb c rosa",
     "fontes": [
      "google",
@@ -2611,6 +2590,17 @@
    },
    {
     "termo": "cabo usb c anker",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.02,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "cabo usb c femea",
     "fontes": [
      "google",
      "mercadolivre"
@@ -2676,7 +2666,18 @@
     "coberto_por": null
    },
    {
-    "termo": "carregador turbo c",
+    "termo": "carregador turbo h'maston",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.98,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "cabo usb c comprido",
     "fontes": [
      "google",
      "mercadolivre"
@@ -2698,15 +2699,15 @@
     "coberto_por": null
    },
    {
-    "termo": "melhor power bank 50000mah",
+    "termo": "carregador turbo automotivo",
     "fontes": [
      "google",
      "mercadolivre"
     ],
     "forca": 1.94,
-    "intencao": "compra",
+    "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "melhores-power-banks"
+    "coberto_por": null
    },
    {
     "termo": "carregador turbo gan",
@@ -2740,17 +2741,6 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "carregador-turbo-samsung-qual-comprar"
-   },
-   {
-    "termo": "cabo usb c femea",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.94,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
    },
    {
     "termo": "cabo usb c gshield",
@@ -2797,6 +2787,17 @@
     "coberto_por": null
    },
    {
+    "termo": "carregador usb c retratil",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.89,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "cabo usb c geonav",
     "fontes": [
      "google",
@@ -2830,7 +2831,40 @@
     "coberto_por": null
    },
    {
+    "termo": "cabo usb c motorola",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.87,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "melhor power bank 50000mah",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.86,
+    "intencao": "compra",
+    "tipo_post": "lista",
+    "coberto_por": "melhores-power-banks"
+   },
+   {
     "termo": "power bank baseus 20000mah",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.86,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "power bank gold",
     "fontes": [
      "google",
      "mercadolivre"
@@ -2885,39 +2919,6 @@
     "coberto_por": "carregador-gan-ou-comum-iphone"
    },
    {
-    "termo": "cabo usb c iphone 15",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.86,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "power bank fancy",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.83,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "power bank mini",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.83,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "power bank tomada",
     "fontes": [
      "google",
@@ -2937,7 +2938,7 @@
     "forca": 1.83,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "melhores-carregadores-turbo-tipo-c"
    },
    {
     "termo": "cabo usb c apple 2m",
@@ -2995,45 +2996,12 @@
     "coberto_por": null
    },
    {
-    "termo": "carregador usb c usb c",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.81,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "cabo usb c intelbras",
     "fontes": [
      "google",
      "mercadolivre"
     ],
     "forca": 1.81,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "power bank pequeno",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.8,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "power bank gold",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.77,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -3047,7 +3015,7 @@
     "forca": 1.77,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "melhores-carregadores-turbo-tipo-c"
    },
    {
     "termo": "carregador usb c apple 20w",
@@ -3083,6 +3051,28 @@
     "coberto_por": null
    },
    {
+    "termo": "power bank fancy",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.75,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "power bank mini",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.75,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "carregador turbo samsung tipo c",
     "fontes": [
      "google",
@@ -3094,7 +3084,7 @@
     "coberto_por": "carregador-turbo-samsung-qual-comprar"
    },
    {
-    "termo": "cabo usb c rapido",
+    "termo": "carregador usb c tomada",
     "fontes": [
      "google",
      "mercadolivre"
@@ -3149,17 +3139,6 @@
     "coberto_por": null
    },
    {
-    "termo": "carregador turbo geonav",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.7,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "carregador turbo universal",
     "fontes": [
      "google",
@@ -3204,6 +3183,17 @@
     "coberto_por": null
    },
    {
+    "termo": "cabo usb c iphone 15",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.69,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "power bank indução iphone",
     "fontes": [
      "google",
@@ -3215,7 +3205,7 @@
     "coberto_por": null
    },
    {
-    "termo": "carregador turbo fam",
+    "termo": "carregador usb c usb c",
     "fontes": [
      "google",
      "mercadolivre"
@@ -3237,20 +3227,31 @@
     "coberto_por": null
    },
    {
-    "termo": "cabo usb c motorola",
+    "termo": "cabo usb c baseus 100w",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.65,
+    "forca": 1.64,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
+   },
+   {
+    "termo": "cabo usb c lightning 2m",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.64,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "cabo-usb-c-lightning-qual-comprar-iphone"
    }
   ]
  },
  "smartwatches-smartbands": {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-08",
   "termos": [
    {
     "termo": "smartband huawei band 10",
@@ -3280,7 +3281,7 @@
      "google",
      "mercadolivre"
     ],
-    "forca": 3.33,
+    "forca": 3.08,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "melhores-smartbands-custo-beneficio"
@@ -3306,17 +3307,6 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "melhores-smartbands-custo-beneficio"
-   },
-   {
-    "termo": "mi band active 9",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.3,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
    },
    {
     "termo": "mi band elastico",
@@ -3363,6 +3353,17 @@
     "coberto_por": null
    },
    {
+    "termo": "mi band active",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.22,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "mi band rosa",
     "fontes": [
      "google",
@@ -3385,7 +3386,7 @@
     "coberto_por": "melhores-smartbands-custo-beneficio"
    },
    {
-    "termo": "smartband nfc",
+    "termo": "mi band 10",
     "fontes": [
      "google",
      "mercadolivre"
@@ -3393,10 +3394,10 @@
     "forca": 2.19,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "melhores-smartbands-custo-beneficio"
+    "coberto_por": "xiaomi-smart-band-10-vale-a-pena"
    },
    {
-    "termo": "mi band 10",
+    "termo": "mi band active 9",
     "fontes": [
      "google",
      "mercadolivre"
@@ -3418,26 +3419,15 @@
     "coberto_por": null
    },
    {
-    "termo": "mi band active",
+    "termo": "smartband gps",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 2.11,
+    "forca": 2.05,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "mi band global",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.11,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "melhores-smartbands-custo-beneficio"
    },
    {
     "termo": "smartband m6",
@@ -3459,18 +3449,18 @@
     "forca": 2.0,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "melhores-smartbands-custo-beneficio"
+    "coberto_por": "xiaomi-smart-band-10-vale-a-pena"
    },
    {
-    "termo": "smartband gps",
+    "termo": "mi band global",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.97,
+    "forca": 2.0,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "melhores-smartbands-custo-beneficio"
+    "coberto_por": null
    },
    {
     "termo": "smartband relogio",
@@ -3528,12 +3518,12 @@
     "coberto_por": null
    },
    {
-    "termo": "mi band colar",
+    "termo": "mi band carregador",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.77,
+    "forca": 1.75,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -3550,6 +3540,28 @@
     "coberto_por": null
    },
    {
+    "termo": "mi band colar",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.69,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "smartband huawei band 9",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.58,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "melhores-smartbands-custo-beneficio"
+   },
+   {
     "termo": "mi band huawei",
     "fontes": [
      "google",
@@ -3561,6 +3573,17 @@
     "coberto_por": null
    },
    {
+    "termo": "smartband huawei band 11",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.51,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "melhores-smartbands-custo-beneficio"
+   },
+   {
     "termo": "mi band 9 pro",
     "fontes": [
      "google",
@@ -3570,17 +3593,6 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
-   },
-   {
-    "termo": "smartband huawei band 11",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.43,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "melhores-smartbands-custo-beneficio"
    },
    {
     "termo": "mi band 8",
@@ -3602,7 +3614,7 @@
     "forca": 1.32,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "xiaomi-smart-band-10-vale-a-pena"
    },
    {
     "termo": "smartband xiaomi 10",
@@ -3610,29 +3622,18 @@
      "google",
      "mercadolivre"
     ],
-    "forca": 1.31,
+    "forca": 1.23,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "melhores-smartbands-custo-beneficio"
    },
    {
-    "termo": "smartband multi b2",
+    "termo": "mi band 11",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.2,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "melhores-smartbands-custo-beneficio"
-   },
-   {
-    "termo": "mi band pro 7",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.02,
+    "forca": 1.16,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -3643,7 +3644,7 @@
      "google",
      "mercadolivre"
     ],
-    "forca": 0.96,
+    "forca": 1.15,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -3664,13 +3665,13 @@
     "fontes": [
      "google"
     ],
-    "forca": 3.75,
+    "forca": 3.58,
     "intencao": "compra",
     "tipo_post": "lista",
-    "coberto_por": "melhores-smartwatches-baratos"
+    "coberto_por": "smartwatch-barato-com-gps-qual-comprar"
    },
    {
-    "termo": "smartwatch barato com gps",
+    "termo": "smartwatch barato e bom",
     "fontes": [
      "google"
     ],
@@ -3680,11 +3681,21 @@
     "coberto_por": "melhores-smartwatches-baratos"
    },
    {
+    "termo": "smartwatch barato com gps",
+    "fontes": [
+     "google"
+    ],
+    "forca": 2.83,
+    "intencao": "compra",
+    "tipo_post": "lista",
+    "coberto_por": "smartwatch-barato-com-gps-qual-comprar"
+   },
+   {
     "termo": "smartwatch barato com nfc",
     "fontes": [
      "google"
     ],
-    "forca": 2.67,
+    "forca": 2.58,
     "intencao": "compra",
     "tipo_post": "lista",
     "coberto_por": "melhores-smartwatches-baratos"
@@ -3694,7 +3705,7 @@
     "fontes": [
      "google"
     ],
-    "forca": 2.67,
+    "forca": 2.5,
     "intencao": "compra",
     "tipo_post": "lista",
     "coberto_por": "melhores-smartwatches-baratos"
@@ -3704,17 +3715,7 @@
     "fontes": [
      "google"
     ],
-    "forca": 2.5,
-    "intencao": "compra",
-    "tipo_post": "lista",
-    "coberto_por": "melhores-smartwatches-baratos"
-   },
-   {
-    "termo": "smartwatch barato gps strava",
-    "fontes": [
-     "mercadolivre"
-    ],
-    "forca": 2.49,
+    "forca": 2.42,
     "intencao": "compra",
     "tipo_post": "lista",
     "coberto_por": "melhores-smartwatches-baratos"
@@ -3730,7 +3731,7 @@
     "coberto_por": "melhores-smartwatches-baratos"
    },
    {
-    "termo": "smartwatch barato para atividade fisica",
+    "termo": "smartwatch barato para iphone",
     "fontes": [
      "google"
     ],
@@ -3740,17 +3741,7 @@
     "coberto_por": "melhores-smartwatches-baratos"
    },
    {
-    "termo": "smartwatch barato compativel com iphone",
-    "fontes": [
-     "google"
-    ],
-    "forca": 2.25,
-    "intencao": "compra",
-    "tipo_post": "lista",
-    "coberto_por": "melhores-smartwatches-baratos"
-   },
-   {
-    "termo": "smartwatch barato vale a pena",
+    "termo": "smartwatch barato para atividade fisica",
     "fontes": [
      "google"
     ],
@@ -3770,7 +3761,7 @@
     "coberto_por": "melhores-smartwatches-baratos"
    },
    {
-    "termo": "smartwatch barato para treino",
+    "termo": "smartwatch barato vale a pena",
     "fontes": [
      "google"
     ],
@@ -3780,7 +3771,7 @@
     "coberto_por": "melhores-smartwatches-baratos"
    },
    {
-    "termo": "smartwatch barato é bom",
+    "termo": "smartwatch barato para treino",
     "fontes": [
      "google"
     ],
@@ -3798,6 +3789,16 @@
     "intencao": "compra",
     "tipo_post": "lista",
     "coberto_por": "melhores-smartwatches-baratos"
+   },
+   {
+    "termo": "smartband ou smartwatch",
+    "fontes": [
+     "google"
+    ],
+    "forca": 2.0,
+    "intencao": "comparacao",
+    "tipo_post": "comparativo",
+    "coberto_por": "smartband-ou-smartwatch-qual-escolher"
    },
    {
     "termo": "smartband vs smartwatch",
@@ -3927,7 +3928,7 @@
     "forca": 1.92,
     "intencao": "comparacao",
     "tipo_post": "comparativo",
-    "coberto_por": null
+    "coberto_por": "mi-band-ou-redmi-watch-qual-comprar"
    },
    {
     "termo": "qual smartwatch barato tem nfc",
@@ -3977,16 +3978,6 @@
     "forca": 1.83,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "melhores-smartbands-custo-beneficio"
-   },
-   {
-    "termo": "smartband original",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.83,
-    "intencao": "compra",
-    "tipo_post": "review",
     "coberto_por": "melhores-smartbands-custo-beneficio"
    },
    {
@@ -4040,16 +4031,6 @@
     "coberto_por": null
    },
    {
-    "termo": "smartwatch barato para academia",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.75,
-    "intencao": "compra",
-    "tipo_post": "lista",
-    "coberto_por": "melhores-smartwatches-baratos"
-   },
-   {
     "termo": "smartband samsung galaxy fit3 grafite",
     "fontes": [
      "google"
@@ -4060,17 +4041,27 @@
     "coberto_por": "melhores-smartbands-custo-beneficio"
    },
    {
-    "termo": "smartband para natação",
+    "termo": "smartband custo beneficio 2026",
     "fontes": [
      "google"
     ],
     "forca": 1.75,
-    "intencao": "navegacao",
+    "intencao": "compra",
     "tipo_post": "lista",
     "coberto_por": "melhores-smartbands-custo-beneficio"
    },
    {
-    "termo": "smartwatch barato para iphone",
+    "termo": "smartband original",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.75,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": "melhores-smartbands-custo-beneficio"
+   },
+   {
+    "termo": "smartwatch barato para academia",
     "fontes": [
      "google"
     ],
@@ -4090,12 +4081,12 @@
     "coberto_por": "melhores-smartbands-custo-beneficio"
    },
    {
-    "termo": "smartband custo beneficio 2026",
+    "termo": "smartband para natação",
     "fontes": [
      "google"
     ],
     "forca": 1.67,
-    "intencao": "compra",
+    "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "melhores-smartbands-custo-beneficio"
    },
@@ -4108,6 +4099,16 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "melhores-smartbands-custo-beneficio"
+   },
+   {
+    "termo": "relógio inteligente samsung",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.67,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
    },
    {
     "termo": "relógio inteligente com chip",
@@ -4140,6 +4141,16 @@
     "coberto_por": null
    },
    {
+    "termo": "smartwatch barato compativel com iphone",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.58,
+    "intencao": "compra",
+    "tipo_post": "lista",
+    "coberto_por": "melhores-smartwatches-baratos"
+   },
+   {
     "termo": "smartwatch bom e barato original",
     "fontes": [
      "google"
@@ -4158,26 +4169,6 @@
     "intencao": "compra",
     "tipo_post": "review",
     "coberto_por": "melhores-smartbands-custo-beneficio"
-   },
-   {
-    "termo": "relógio inteligente samsung",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.58,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "relógio inteligente feminino",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.58,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
    },
    {
     "termo": "relógio inteligente original a prova d água",
@@ -4220,32 +4211,22 @@
     "coberto_por": "melhores-smartbands-custo-beneficio"
    },
    {
-    "termo": "smartband para que serve",
+    "termo": "relógio inteligente feminino",
     "fontes": [
      "google"
     ],
     "forca": 1.5,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "melhores-smartbands-custo-beneficio"
+    "coberto_por": null
    },
    {
-    "termo": "smartband compatível com iphone",
+    "termo": "relógio inteligente para idosos com deteção de quedas",
     "fontes": [
      "google"
     ],
     "forca": 1.5,
     "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "melhores-smartbands-custo-beneficio"
-   },
-   {
-    "termo": "relogio inteligente custo beneficio",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.5,
-    "intencao": "compra",
     "tipo_post": "lista",
     "coberto_por": null
    },
@@ -4300,6 +4281,26 @@
     "coberto_por": "melhores-smartbands-custo-beneficio"
    },
    {
+    "termo": "smartband compatível com iphone",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.42,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "melhores-smartbands-custo-beneficio"
+   },
+   {
+    "termo": "relógio inteligente smartwatch",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.42,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "relógio inteligente infantil",
     "fontes": [
      "google"
@@ -4320,14 +4321,14 @@
     "coberto_por": null
    },
    {
-    "termo": "smartwatch barato e completo",
+    "termo": "mi band paraguai",
     "fontes": [
      "google"
     ],
-    "forca": 1.33,
-    "intencao": "compra",
+    "forca": 1.42,
+    "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "melhores-smartwatches-baratos"
+    "coberto_por": null
    },
    {
     "termo": "qual smartwatch barato tem nfc para pagamento",
@@ -4350,17 +4351,27 @@
     "coberto_por": "melhores-smartwatches-baratos"
    },
    {
-    "termo": "relógio inteligente para idosos com deteção de quedas",
+    "termo": "smartband para que serve",
     "fontes": [
      "google"
     ],
     "forca": 1.33,
     "intencao": "navegacao",
     "tipo_post": "lista",
+    "coberto_por": "melhores-smartbands-custo-beneficio"
+   },
+   {
+    "termo": "relogio inteligente custo beneficio",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.33,
+    "intencao": "compra",
+    "tipo_post": "lista",
     "coberto_por": null
    },
    {
-    "termo": "relógio inteligente com gps integrado",
+    "termo": "relógio inteligente com nfc para pagamento",
     "fontes": [
      "google"
     ],
@@ -4377,16 +4388,6 @@
     "forca": 1.33,
     "intencao": "compra",
     "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "mi band paraguai",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.33,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
     "coberto_por": null
    },
    {
@@ -4550,6 +4551,16 @@
     "coberto_por": null
    },
    {
+    "termo": "smartwatch barato e completo",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.25,
+    "intencao": "compra",
+    "tipo_post": "lista",
+    "coberto_por": "melhores-smartwatches-baratos"
+   },
+   {
     "termo": "smartwatch mais barato da samsung",
     "fontes": [
      "google"
@@ -4570,7 +4581,7 @@
     "coberto_por": "melhores-smartbands-custo-beneficio"
    },
    {
-    "termo": "relógio inteligente smartwatch",
+    "termo": "relógio inteligente apple",
     "fontes": [
      "google"
     ],
@@ -4580,7 +4591,7 @@
     "coberto_por": null
    },
    {
-    "termo": "relógio inteligente apple",
+    "termo": "relógio inteligente masculino",
     "fontes": [
      "google"
     ],
@@ -4600,6 +4611,16 @@
     "coberto_por": null
    },
    {
+    "termo": "relógio inteligente para criança de 10 anos",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.25,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "relógio inteligente lige é bom",
     "fontes": [
      "google"
@@ -4610,14 +4631,24 @@
     "coberto_por": null
    },
    {
-    "termo": "mi band como conectar",
+    "termo": "mi band para natação",
     "fontes": [
      "google"
     ],
     "forca": 1.25,
-    "intencao": "duvida",
-    "tipo_post": "guia",
+    "intencao": "navegacao",
+    "tipo_post": "lista",
     "coberto_por": null
+   },
+   {
+    "termo": "relogio smartwatch barato",
+    "fontes": [
+     "mercadolivre"
+    ],
+    "forca": 1.19,
+    "intencao": "compra",
+    "tipo_post": "lista",
+    "coberto_por": "melhores-smartwatches-baratos"
    },
    {
     "termo": "pulseira smartband amazfit bip 6",
@@ -4690,6 +4721,16 @@
     "coberto_por": null
    },
    {
+    "termo": "mi band global 10 rosa",
+    "fontes": [
+     "mercadolivre"
+    ],
+    "forca": 1.19,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "xiaomi mi band lite 5",
     "fontes": [
      "mercadolivre"
@@ -4748,51 +4789,11 @@
     "intencao": "compra",
     "tipo_post": "lista",
     "coberto_por": "melhores-smartwatches-baratos"
-   },
-   {
-    "termo": "smartwatch barato que atende ligação",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.17,
-    "intencao": "compra",
-    "tipo_post": "lista",
-    "coberto_por": "melhores-smartwatches-baratos"
-   },
-   {
-    "termo": "smartband vs smartwatch samsung",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.17,
-    "intencao": "comparacao",
-    "tipo_post": "comparativo",
-    "coberto_por": "melhores-smartbands-custo-beneficio"
-   },
-   {
-    "termo": "smartband huawei band 10 é bom",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.17,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": "melhores-smartbands-custo-beneficio"
-   },
-   {
-    "termo": "relógio inteligente para criança de 10 anos",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.17,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
    }
   ]
  },
  "acessorios-gamer": {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-08",
   "termos": [
    {
     "termo": "teclado gamer barato",
@@ -4828,17 +4829,6 @@
     "coberto_por": "melhores-mouses-gamer-redragon"
    },
    {
-    "termo": "mouse gamer barato",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 4.08,
-    "intencao": "compra",
-    "tipo_post": "lista",
-    "coberto_por": "melhores-mouses-gamer-baratos"
-   },
-   {
     "termo": "headset gamer havit",
     "fontes": [
      "google",
@@ -4848,17 +4838,6 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
-   },
-   {
-    "termo": "headset gamer barato",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 4.0,
-    "intencao": "compra",
-    "tipo_post": "lista",
-    "coberto_por": "melhores-headsets-gamer-baratos"
    },
    {
     "termo": "mouse gamer logitech",
@@ -4883,15 +4862,26 @@
     "coberto_por": "melhores-teclados-gamer-redragon"
    },
    {
-    "termo": "headset gamer bluetooth",
+    "termo": "headset gamer barato",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 3.8,
-    "intencao": "navegacao",
+    "forca": 3.89,
+    "intencao": "compra",
     "tipo_post": "lista",
-    "coberto_por": "headset-gamer-bluetooth-ou-fio-qual-escolher"
+    "coberto_por": "melhores-headsets-gamer-baratos"
+   },
+   {
+    "termo": "mouse gamer barato",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 3.87,
+    "intencao": "compra",
+    "tipo_post": "lista",
+    "coberto_por": "melhores-mouses-gamer-baratos"
    },
    {
     "termo": "teclado gamer branco",
@@ -4910,10 +4900,21 @@
      "google",
      "mercadolivre"
     ],
-    "forca": 3.56,
+    "forca": 3.47,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
+   },
+   {
+    "termo": "headset gamer bluetooth",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 3.38,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "headset-gamer-bluetooth-ou-fio-qual-escolher"
    },
    {
     "termo": "teclado gamer magnetico",
@@ -4945,17 +4946,6 @@
     ],
     "forca": 3.28,
     "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "teclado gamer custo beneficio",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 3.22,
-    "intencao": "compra",
     "tipo_post": "lista",
     "coberto_por": null
    },
@@ -5004,17 +4994,6 @@
     "coberto_por": "melhores-headsets-gamer-pc-ate-200"
    },
    {
-    "termo": "headset gamer logitech",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.8,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "headset gamer havit h2002d",
     "fontes": [
      "google",
@@ -5034,7 +5013,7 @@
     "forca": 2.73,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "melhores-headsets-gamer-ps5"
    },
    {
     "termo": "mouse gamer bluetooth",
@@ -5048,12 +5027,12 @@
     "coberto_por": "melhores-mouses-gamer-sem-fio-redragon"
    },
    {
-    "termo": "mouse gamer razer",
+    "termo": "headset gamer logitech",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 2.44,
+    "forca": 2.63,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -5065,6 +5044,17 @@
      "mercadolivre"
     ],
     "forca": 2.43,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "mouse gamer razer",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.36,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -5191,29 +5181,7 @@
     "coberto_por": null
    },
    {
-    "termo": "headset gamer hyperx",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.25,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "headset gamer entrada usb",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.22,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "teclado gamer notebook",
     "fontes": [
      "google",
      "mercadolivre"
@@ -5268,17 +5236,6 @@
     "coberto_por": null
    },
    {
-    "termo": "headset gamer onikuma",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.19,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "headset gamer verde",
     "fontes": [
      "google",
@@ -5323,7 +5280,29 @@
     "coberto_por": null
    },
    {
+    "termo": "headset gamer hyperx",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.17,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "mouse gamer g pro",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.13,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "teclado gamer notebook",
     "fontes": [
      "google",
      "mercadolivre"
@@ -5356,7 +5335,7 @@
     "coberto_por": null
    },
    {
-    "termo": "teclado gamer preto",
+    "termo": "headset gamer onikuma",
     "fontes": [
      "google",
      "mercadolivre"
@@ -5367,12 +5346,12 @@
     "coberto_por": null
    },
    {
-    "termo": "headset gamer mancer",
+    "termo": "teclado gamer preto",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 2.08,
+    "forca": 2.11,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -5400,7 +5379,7 @@
     "coberto_por": null
    },
    {
-    "termo": "mouse gamer corsair",
+    "termo": "headset gamer azul",
     "fontes": [
      "google",
      "mercadolivre"
@@ -5411,7 +5390,7 @@
     "coberto_por": null
    },
    {
-    "termo": "mouse gamer havit",
+    "termo": "mouse gamer corsair",
     "fontes": [
      "google",
      "mercadolivre"
@@ -5499,18 +5478,7 @@
     "coberto_por": null
    },
    {
-    "termo": "mouse gamer multilaser",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.98,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "headset gamer azul",
+    "termo": "mouse gamer havit",
     "fontes": [
      "google",
      "mercadolivre"
@@ -5527,6 +5495,17 @@
      "mercadolivre"
     ],
     "forca": 1.97,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "teclado gamer numerico",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.94,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -5565,12 +5544,12 @@
     "coberto_por": null
    },
    {
-    "termo": "teclado gamer numerico",
+    "termo": "mouse gamer notebook",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.86,
+    "forca": 1.88,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -5582,17 +5561,6 @@
      "mercadolivre"
     ],
     "forca": 1.86,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "headset gamer jbl quantum 100",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.83,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -5631,12 +5599,34 @@
     "coberto_por": null
    },
    {
+    "termo": "headset gamer g435",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.81,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "mouse gamer rosa",
     "fontes": [
      "google",
      "mercadolivre"
     ],
     "forca": 1.81,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "headset gamer mancer",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.78,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -5675,23 +5665,23 @@
     "coberto_por": null
    },
    {
-    "termo": "mouse gamer dpi",
+    "termo": "headset gamer mchose v9 pro",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.77,
+    "forca": 1.76,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
    },
    {
-    "termo": "mouse gamer notebook",
+    "termo": "headset gamer jbl quantum 100",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.77,
+    "forca": 1.75,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -5708,28 +5698,6 @@
     "coberto_por": null
    },
    {
-    "termo": "headset gamer g435",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.73,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "teclado gamer profissional",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.73,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "teclado gamer via bluetooth",
     "fontes": [
      "google",
@@ -5741,18 +5709,7 @@
     "coberto_por": null
    },
    {
-    "termo": "headset gamer tipo c",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.7,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "headset gamer logitech g435",
+    "termo": "mouse gamer dpi",
     "fontes": [
      "google",
      "mercadolivre"
@@ -5763,7 +5720,7 @@
     "coberto_por": null
    },
    {
-    "termo": "headset gamer mchose v9 pro",
+    "termo": "headset gamer logitech g335",
     "fontes": [
      "google",
      "mercadolivre"
@@ -5774,7 +5731,7 @@
     "coberto_por": null
    },
    {
-    "termo": "mouse gamer pro",
+    "termo": "mouse gamer g203",
     "fontes": [
      "google",
      "mercadolivre"
@@ -5791,6 +5748,17 @@
      "mercadolivre"
     ],
     "forca": 1.67,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "teclado gamer gravastar",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.65,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -5818,18 +5786,40 @@
     "coberto_por": null
    },
    {
-    "termo": "mouse gamer nitro",
+    "termo": "headset gamer tipo c",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.63,
+    "forca": 1.62,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
    },
    {
-    "termo": "teclado gamer aula f75",
+    "termo": "teclado gamer profissional",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.62,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "headset gamer logitech g435",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.61,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "headset gamer jbl quantum 360 wireless",
     "fontes": [
      "google",
      "mercadolivre"
@@ -5851,7 +5841,7 @@
     "coberto_por": null
    },
    {
-    "termo": "mouse gamer g203",
+    "termo": "mouse gamer pro",
     "fontes": [
      "google",
      "mercadolivre"
@@ -5862,7 +5852,7 @@
     "coberto_por": null
    },
    {
-    "termo": "headset gamer logitech g335",
+    "termo": "mouse gamer hyperx",
     "fontes": [
      "google",
      "mercadolivre"
@@ -5873,7 +5863,7 @@
     "coberto_por": null
    },
    {
-    "termo": "mouse gamer hyperx",
+    "termo": "mouse gamer verde",
     "fontes": [
      "google",
      "mercadolivre"
@@ -5917,7 +5907,7 @@
     "coberto_por": null
    },
    {
-    "termo": "teclado gamer led",
+    "termo": "mouse gamer nitro",
     "fontes": [
      "google",
      "mercadolivre"
@@ -5928,12 +5918,12 @@
     "coberto_por": null
    },
    {
-    "termo": "headset gamer jbl quantum",
+    "termo": "teclado gamer aula f75",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.48,
+    "forca": 1.51,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -5945,17 +5935,6 @@
      "mercadolivre"
     ],
     "forca": 1.48,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "mouse gamer verde",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.46,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -5994,12 +5973,12 @@
     "coberto_por": null
    },
    {
-    "termo": "headset gamer jbl quantum 360 wireless",
+    "termo": "teclado gamer led",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.43,
+    "forca": 1.44,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6027,34 +6006,12 @@
     "coberto_por": null
    },
    {
-    "termo": "headset gamer entrada p2",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.42,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "mouse gamer dragon",
     "fontes": [
      "google",
      "mercadolivre"
     ],
     "forca": 1.39,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "mouse gamer rgb",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.37,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6104,23 +6061,12 @@
     "coberto_por": null
    },
    {
-    "termo": "mouse gamer hyperx pulsefire",
+    "termo": "headset gamer jbl quantum",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.26,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "headset gamer ps4",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.23,
+    "forca": 1.29,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6131,10 +6077,32 @@
      "google",
      "mercadolivre"
     ],
-    "forca": 1.2,
+    "forca": 1.28,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "mouse-gamer-logitech-qual-escolher"
+   },
+   {
+    "termo": "mouse gamer hyperx pulsefire",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.17,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "mouse gamer rgb",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.12,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
    },
    {
     "termo": "teclado gamer 60",
@@ -6148,12 +6116,23 @@
     "coberto_por": null
    },
    {
-    "termo": "teclado gamer viper pro",
+    "termo": "headset gamer corsair",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.09,
+    "forca": 1.07,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "teclado gamer branco redragon",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.07,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6168,39 +6147,6 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "teclado-gamer-mecanico-qual-comprar"
-   },
-   {
-    "termo": "teclado gamer branco redragon",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 0.96,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "mouse gamer logitech g305",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 0.9,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "mouse-gamer-logitech-qual-escolher"
-   },
-   {
-    "termo": "teclado gamer pc",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 0.9,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
    },
    {
     "termo": "teclado gamer rise mode",
@@ -6219,7 +6165,7 @@
      "google",
      "mercadolivre"
     ],
-    "forca": 0.88,
+    "forca": 0.79,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6236,22 +6182,11 @@
     "coberto_por": null
    },
    {
-    "termo": "teclado gamer husky anchorage",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 0.57,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "teclado mecânico ou magnético",
     "fontes": [
      "google"
     ],
-    "forca": 3.75,
+    "forca": 3.83,
     "intencao": "comparacao",
     "tipo_post": "comparativo",
     "coberto_por": "teclado-mecanico-ou-magnetico-qual-escolher"
@@ -6317,31 +6252,11 @@
     "coberto_por": null
    },
    {
-    "termo": "teclado mecânico redragon",
-    "fontes": [
-     "google"
-    ],
-    "forca": 2.33,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "headset gamer combo",
-    "fontes": [
-     "mercadolivre"
-    ],
-    "forca": 2.17,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "mouse gamer compacto",
     "fontes": [
      "mercadolivre"
     ],
-    "forca": 2.17,
+    "forca": 2.28,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6397,16 +6312,6 @@
     "coberto_por": null
    },
    {
-    "termo": "headset gamer custo beneficio",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.92,
-    "intencao": "compra",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "mouse gamer sem fio",
     "fontes": [
      "google"
@@ -6425,11 +6330,101 @@
     "intencao": "compra",
     "tipo_post": "lista",
     "coberto_por": null
+   },
+   {
+    "termo": "mouse gamer com ou sem fio",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.92,
+    "intencao": "comparacao",
+    "tipo_post": "comparativo",
+    "coberto_por": null
+   },
+   {
+    "termo": "teclado mecânico sem fio",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.92,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "teclado mecânico barato",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.92,
+    "intencao": "compra",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "teclado mecânico custo beneficio",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.92,
+    "intencao": "compra",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "teclado gamer sem fio",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.92,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "teclado gamer custo beneficio",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.92,
+    "intencao": "compra",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "teclado gamer compativel ps5",
+    "fontes": [
+     "mercadolivre"
+    ],
+    "forca": 1.84,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "headset gamer custo beneficio",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.83,
+    "intencao": "compra",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "headset gamer para ps5",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.75,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
    }
   ]
  },
  "casa-inteligente": {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-08",
   "termos": [
    {
     "termo": "tomada inteligente alexa",
@@ -6470,7 +6465,7 @@
      "google",
      "mercadolivre"
     ],
-    "forca": 3.56,
+    "forca": 3.64,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6481,7 +6476,7 @@
      "google",
      "mercadolivre"
     ],
-    "forca": 3.26,
+    "forca": 3.34,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6492,7 +6487,7 @@
      "google",
      "mercadolivre"
     ],
-    "forca": 2.55,
+    "forca": 2.72,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6521,6 +6516,17 @@
    },
    {
     "termo": "tomada inteligente fame",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.3,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "tomada inteligente geonav",
     "fontes": [
      "google",
      "mercadolivre"
@@ -6570,17 +6576,6 @@
      "mercadolivre"
     ],
     "forca": 2.3,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "tomada inteligente geonav",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.22,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6674,6 +6669,17 @@
     "coberto_por": null
    },
    {
+    "termo": "tomada inteligente elgin",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.89,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "tomada inteligente intelbras 20a",
     "fontes": [
      "google",
@@ -6740,7 +6746,7 @@
     "coberto_por": null
    },
    {
-    "termo": "tomada inteligente elgin",
+    "termo": "tomada inteligente sonoff",
     "fontes": [
      "google",
      "mercadolivre"
@@ -6751,12 +6757,12 @@
     "coberto_por": null
    },
    {
-    "termo": "tomada inteligente sonoff",
+    "termo": "tomada inteligente coibeu",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.78,
+    "forca": 1.77,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6773,23 +6779,23 @@
     "coberto_por": null
    },
    {
+    "termo": "tomada inteligente multilaser",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.76,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "tomada inteligente preta",
     "fontes": [
      "google",
      "mercadolivre"
     ],
     "forca": 1.75,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "tomada inteligente coibeu",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.69,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6806,23 +6812,12 @@
     "coberto_por": null
    },
    {
-    "termo": "tomada inteligente multilaser",
+    "termo": "tomada inteligente neo avant",
     "fontes": [
      "google",
      "mercadolivre"
     ],
     "forca": 1.67,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "tomada inteligente embutir",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.64,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6839,17 +6834,6 @@
     "coberto_por": null
    },
    {
-    "termo": "tomada inteligente neo avant",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.57,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "tomada inteligente dupla 20a",
     "fontes": [
      "google",
@@ -6861,12 +6845,23 @@
     "coberto_por": null
    },
    {
-    "termo": "tomada inteligente i2go",
+    "termo": "tomada inteligente embutir",
     "fontes": [
      "google",
      "mercadolivre"
     ],
     "forca": 1.53,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "tomada inteligente tp link",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.51,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6883,23 +6878,12 @@
     "coberto_por": null
    },
    {
-    "termo": "tomada inteligente tp link",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.4,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "tomada inteligente ekaza 16a",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.26,
+    "forca": 1.34,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6916,12 +6900,12 @@
     "coberto_por": null
    },
    {
-    "termo": "tomada inteligente positivo 10a",
+    "termo": "tomada inteligente plug max",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 0.96,
+    "forca": 1.07,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6938,23 +6922,12 @@
     "coberto_por": null
    },
    {
-    "termo": "tomada inteligente dimmer",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 0.68,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "tomada inteligente avatto",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 0.66,
+    "forca": 0.68,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -6987,7 +6960,7 @@
     "forca": 3.42,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "alexa-spotify-netflix-youtube-music-como-usar"
    },
    {
     "termo": "alexa compativel com netflix",
@@ -7007,7 +6980,7 @@
     "forca": 2.67,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "alexa-compativel-ar-condicionado-como-controlar"
    },
    {
     "termo": "câmera wifi com bateria interna",
@@ -7090,7 +7063,7 @@
     "coberto_por": "lampada-inteligente-ou-interruptor-inteligente-qual-escolher"
    },
    {
-    "termo": "tomada inteligente com carregador de celular",
+    "termo": "tomada inteligente com interruptor",
     "fontes": [
      "google"
     ],
@@ -7190,7 +7163,7 @@
     "coberto_por": null
    },
    {
-    "termo": "tomada inteligente com interruptor",
+    "termo": "tomada inteligente com carregador de celular",
     "fontes": [
      "google"
     ],
@@ -7380,7 +7353,7 @@
     "coberto_por": null
    },
    {
-    "termo": "tomada inteligente com usb",
+    "termo": "tomada inteligente com medidor de consumo",
     "fontes": [
      "google"
     ],
@@ -7420,7 +7393,7 @@
     "coberto_por": null
    },
    {
-    "termo": "tomada inteligente com medidor de consumo",
+    "termo": "tomada inteligente com usb",
     "fontes": [
      "google"
     ],
@@ -7430,7 +7403,7 @@
     "coberto_por": null
    },
    {
-    "termo": "câmera wifi sem fio",
+    "termo": "câmera wifi interna intelbras",
     "fontes": [
      "google"
     ],
@@ -7500,32 +7473,22 @@
     "coberto_por": null
    },
    {
-    "termo": "tomada inteligente melhor custo beneficio",
+    "termo": "câmera wifi sem fio",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.25,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "melhor camera wifi custo beneficio",
     "fontes": [
      "google"
     ],
     "forca": 1.25,
     "intencao": "compra",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "tomada inteligente google home",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.25,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "câmera wifi interna intelbras",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.25,
-    "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
    },
@@ -7660,17 +7623,7 @@
     "coberto_por": null
    },
    {
-    "termo": "tomada inteligente 16a ou 20a",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.17,
-    "intencao": "comparacao",
-    "tipo_post": "comparativo",
-    "coberto_por": "tomada-inteligente-16a-ou-20a-qual-escolher"
-   },
-   {
-    "termo": "tomada inteligente para geladeira",
+    "termo": "lâmpada inteligente tem que deixar o interruptor ligado",
     "fontes": [
      "google"
     ],
@@ -7680,7 +7633,7 @@
     "coberto_por": null
    },
    {
-    "termo": "tomada inteligente com timer",
+    "termo": "tomada inteligente para ventilador",
     "fontes": [
      "google"
     ],
@@ -7690,12 +7643,12 @@
     "coberto_por": null
    },
    {
-    "termo": "melhor camera wifi custo beneficio",
+    "termo": "tomada inteligente google home",
     "fontes": [
      "google"
     ],
     "forca": 1.17,
-    "intencao": "compra",
+    "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
    },
@@ -7708,6 +7661,26 @@
     "intencao": "duvida",
     "tipo_post": "guia",
     "coberto_por": "camera-wifi-como-funciona-como-escolher"
+   },
+   {
+    "termo": "tomada inteligente 16a ou 20a",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.08,
+    "intencao": "comparacao",
+    "tipo_post": "comparativo",
+    "coberto_por": "tomada-inteligente-16a-ou-20a-qual-escolher"
+   },
+   {
+    "termo": "tomada inteligente com controle remoto",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.08,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
    },
    {
     "termo": "tomada inteligente alexa positivo",
@@ -7870,7 +7843,7 @@
     "coberto_por": null
    },
    {
-    "termo": "lâmpada inteligente da intelbras",
+    "termo": "lâmpada inteligente da elgin",
     "fontes": [
      "google"
     ],
@@ -7890,7 +7863,7 @@
     "coberto_por": null
    },
    {
-    "termo": "lâmpada inteligente gu10",
+    "termo": "lâmpada inteligente geonav",
     "fontes": [
      "google"
     ],
@@ -7978,6 +7951,26 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
+   },
+   {
+    "termo": "lampada inteligente velds",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.0,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "melhor tomada inteligente",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.0,
+    "intencao": "compra",
+    "tipo_post": "lista",
+    "coberto_por": null
    }
   ]
  },
@@ -7988,7 +7981,7 @@
  ],
  "_mercadolivre_bloqueado_no_servidor": false,
  "celulares": {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-08",
   "termos": [
    {
     "termo": "xiaomi brasil",
@@ -8022,17 +8015,57 @@
     "coberto_por": "vivo-purple-friday-galaxy-a57-s26-fe-ate-30-novembro-plano-exigido"
    },
    {
-    "termo": "novo iphone duo",
+    "termo": "novo iphone dobravel",
     "fontes": [
      "google"
     ],
-    "forca": 2.25,
+    "forca": 2.5,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
    },
    {
+    "termo": "xiaomi brasil pad 2 pro",
+    "fontes": [
+     "mercadolivre"
+    ],
+    "forca": 2.49,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "xiaomi-18-pro-pro-max-evento-global-17-novembro-paris"
+   },
+   {
+    "termo": "xiaomi brasil site oficial",
+    "fontes": [
+     "google"
+    ],
+    "forca": 2.33,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "xiaomi-18-pro-pro-max-evento-global-17-novembro-paris"
+   },
+   {
+    "termo": "novo galaxy s27 ultra",
+    "fontes": [
+     "google"
+    ],
+    "forca": 2.08,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "galaxy-s27-samsung-confirma-modelos-diferentes-o-que-e-rumor"
+   },
+   {
     "termo": "lançamento celular samsung",
+    "fontes": [
+     "google"
+    ],
+    "forca": 2.0,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "novo iphone duo",
     "fontes": [
      "google"
     ],
@@ -8060,6 +8093,16 @@
     "intencao": "compra",
     "tipo_post": "lista",
     "coberto_por": "motorola-lancamento-barato-qual-celular-comprar"
+   },
+   {
+    "termo": "novo galaxy s27",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.92,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "galaxy-s27-samsung-confirma-modelos-diferentes-o-que-e-rumor"
    },
    {
     "termo": "novo galaxy j hope",
@@ -8092,42 +8135,12 @@
     "coberto_por": "xiaomi-18-pro-pro-max-evento-global-17-novembro-paris"
    },
    {
-    "termo": "lançamento celular samsung 2026",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.83,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "novo galaxy s27",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.83,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "galaxy-s27-samsung-confirma-modelos-diferentes-o-que-e-rumor"
-   },
-   {
     "termo": "novo galaxy melhor camera",
     "fontes": [
      "google"
     ],
     "forca": 1.83,
     "intencao": "compra",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "novo iphone dobravel valor",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.83,
-    "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
    },
@@ -8150,6 +8163,16 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "xiaomi-brasil-comprar-black-friday-mercado-livre-selo-60-dias"
+   },
+   {
+    "termo": "lançamento celular samsung 2026",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.75,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
    },
    {
     "termo": "lançamento celular motorola",
@@ -8192,6 +8215,16 @@
     "coberto_por": null
    },
    {
+    "termo": "novo iphone dobravel valor",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.75,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "novo iphone barato",
     "fontes": [
      "google"
@@ -8212,24 +8245,14 @@
     "coberto_por": null
    },
    {
-    "termo": "xiaomi brasil reclame aqui",
+    "termo": "iphone novo original barato",
     "fontes": [
      "google"
     ],
-    "forca": 1.75,
-    "intencao": "navegacao",
+    "forca": 1.67,
+    "intencao": "compra",
     "tipo_post": "lista",
-    "coberto_por": "xiaomi-18-pro-pro-max-evento-global-17-novembro-paris"
-   },
-   {
-    "termo": "xiaomi brasil site oficial",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.75,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "xiaomi-18-pro-pro-max-evento-global-17-novembro-paris"
+    "coberto_por": null
    },
    {
     "termo": "motorola lançamento top de linha",
@@ -8242,7 +8265,27 @@
     "coberto_por": null
    },
    {
-    "termo": "xiaomi brasil assistência técnica",
+    "termo": "xiaomi brasil loja oficial",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.67,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "xiaomi-18-pro-pro-max-evento-global-17-novembro-paris"
+   },
+   {
+    "termo": "xiaomi brasil site",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.67,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "xiaomi-18-pro-pro-max-evento-global-17-novembro-paris"
+   },
+   {
+    "termo": "xiaomi brasil reclame aqui",
     "fontes": [
      "google"
     ],
@@ -8253,16 +8296,6 @@
    },
    {
     "termo": "lançamento celular moto g 2026",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.58,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "novo galaxy s26",
     "fontes": [
      "google"
     ],
@@ -8292,24 +8325,14 @@
     "coberto_por": "motorola-lancamento-barato-qual-celular-comprar"
    },
    {
-    "termo": "xiaomi brasil suporte",
+    "termo": "lançamento celular motorola 2026",
     "fontes": [
      "google"
     ],
-    "forca": 1.58,
+    "forca": 1.5,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "xiaomi-18-pro-pro-max-evento-global-17-novembro-paris"
-   },
-   {
-    "termo": "xiaomi brasil telefone",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.58,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "xiaomi-18-pro-pro-max-evento-global-17-novembro-paris"
+    "coberto_por": "motorola-signature-27-vs-signature-o-que-mudou-vale-trocar"
    },
    {
     "termo": "celular lançamento bom",
@@ -8332,7 +8355,7 @@
     "coberto_por": null
    },
    {
-    "termo": "novo galaxy da samsung",
+    "termo": "novo galaxy s26",
     "fontes": [
      "google"
     ],
@@ -8342,14 +8365,14 @@
     "coberto_por": null
    },
    {
-    "termo": "novo iphone preço",
+    "termo": "novo iphone paraguai",
     "fontes": [
      "google"
     ],
     "forca": 1.5,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "apple-memoria-mais-cara-2027-iphone-preco-brasil"
+    "coberto_por": null
    },
    {
     "termo": "motorola v3 lançamento brasil",
@@ -8360,16 +8383,6 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
-   },
-   {
-    "termo": "lançamento celular motorola 2026",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.42,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "motorola-signature-27-vs-signature-o-que-mudou-vale-trocar"
    },
    {
     "termo": "celular lançamento parecido com iphone",
@@ -8400,26 +8413,6 @@
     "intencao": "compra",
     "tipo_post": "lista",
     "coberto_por": "iphone-15-16-17-black-friday-2026-quanto-pagar-amazon-prime"
-   },
-   {
-    "termo": "novo iphone paraguai",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.42,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "xiaomi brasil poco x8 pro",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.42,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "xiaomi-hyperos-4-liberacao-lista-poco-x8-pro-brasil"
    },
    {
     "termo": "ouvidoria xiaomi brasil",
@@ -8482,44 +8475,14 @@
     "coberto_por": null
    },
    {
-    "termo": "novo galaxy s",
+    "termo": "novo iphone preço",
     "fontes": [
      "google"
     ],
     "forca": 1.33,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "novo galaxy dobravel",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.33,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "novo iphone como sera",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.33,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": null
-   },
-   {
-    "termo": "novo iphone dobrável",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.33,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "apple-memoria-mais-cara-2027-iphone-preco-brasil"
    },
    {
     "termo": "motorola lançamento casas bahia",
@@ -8532,7 +8495,7 @@
     "coberto_por": null
    },
    {
-    "termo": "xiaomi brasil cnpj",
+    "termo": "xiaomi brasil suporte",
     "fontes": [
      "google"
     ],
@@ -8540,6 +8503,16 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "xiaomi-18-pro-pro-max-evento-global-17-novembro-paris"
+   },
+   {
+    "termo": "xiaomi brasil poco x8 pro",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.33,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "xiaomi-hyperos-4-liberacao-lista-poco-x8-pro-brasil"
    },
    {
     "termo": "xiaomi brasil black friday",
@@ -8592,6 +8565,16 @@
     "coberto_por": "motorola-signature-27-vs-signature-o-que-mudou-vale-trocar"
    },
    {
+    "termo": "novo galaxy samsung",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.25,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "motorola lançamento mais recente",
     "fontes": [
      "google"
@@ -8600,6 +8583,16 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
+   },
+   {
+    "termo": "xiaomi brasil cnpj",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.25,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "xiaomi-18-pro-pro-max-evento-global-17-novembro-paris"
    },
    {
     "termo": "xiaomi brasil mercado livre",
@@ -8632,6 +8625,16 @@
     "coberto_por": null
    },
    {
+    "termo": "novo galaxy s",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.17,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "novo galaxy buds pro",
     "fontes": [
      "google"
@@ -8652,14 +8655,14 @@
     "coberto_por": null
    },
    {
-    "termo": "xiaomi brasil carregador",
+    "termo": "motorola signature lançamento no brasil",
     "fontes": [
      "google"
     ],
     "forca": 1.17,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "xiaomi-18-pro-pro-max-evento-global-17-novembro-paris"
+    "coberto_por": "motorola-signature-27-pre-venda-vivo-entrega-8-dezembro"
    },
    {
     "termo": "xiaomi brasil poco f7",
@@ -8702,6 +8705,16 @@
     "coberto_por": null
    },
    {
+    "termo": "melhor comprar iphone novo ou usado",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.08,
+    "intencao": "comparacao",
+    "tipo_post": "comparativo",
+    "coberto_por": "iphone-novo-ou-recondicionado-vale-a-pena"
+   },
+   {
     "termo": "novo iphone duo valor",
     "fontes": [
      "google"
@@ -8732,14 +8745,14 @@
     "coberto_por": "motorola-black-friday-2026-27-novembro-pix-15-parcelas-quais-modelos"
    },
    {
-    "termo": "motorola signature lançamento no brasil",
+    "termo": "motorola lançamento mais novo",
     "fontes": [
      "google"
     ],
     "forca": 1.08,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "motorola-signature-27-pre-venda-vivo-entrega-8-dezembro"
+    "coberto_por": null
    },
    {
     "termo": "melhor celular lançamento 2026",
@@ -8792,7 +8805,7 @@
     "coberto_por": null
    },
    {
-    "termo": "lançamento celular blackberry",
+    "termo": "lançamento celular brasil",
     "fontes": [
      "google"
     ],
@@ -8862,7 +8875,7 @@
     "coberto_por": null
    },
    {
-    "termo": "lançamento celular huawei",
+    "termo": "lançamento celular honor",
     "fontes": [
      "google"
     ],
@@ -8962,16 +8975,6 @@
     "coberto_por": null
    },
    {
-    "termo": "novo galaxy s26 ultra",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.0,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "qual novo galaxy",
     "fontes": [
      "google"
@@ -9013,6 +9016,16 @@
    },
    {
     "termo": "novo galaxy celular",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.0,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "novo galaxy dobravel",
     "fontes": [
      "google"
     ],
@@ -9232,16 +9245,6 @@
     "coberto_por": null
    },
    {
-    "termo": "iphone novo ate 3000",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.0,
-    "intencao": "compra",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "iphone novo ou recondicionado",
     "fontes": [
      "google"
@@ -9262,6 +9265,16 @@
     "coberto_por": null
    },
    {
+    "termo": "novo iphone como transferir",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.0,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": null
+   },
+   {
     "termo": "review novo iphone",
     "fontes": [
      "google"
@@ -9279,7 +9292,7 @@
     "forca": 1.0,
     "intencao": "compra",
     "tipo_post": "review",
-    "coberto_por": null
+    "coberto_por": "iphone-17-celular-mais-buscado-google-2026-brasil"
    },
    {
     "termo": "novo iphone air",
@@ -9470,32 +9483,34 @@
     "intencao": "compra",
     "tipo_post": "lista",
     "coberto_por": null
-   },
-   {
-    "termo": "melhores lançamentos motorola",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.0,
-    "intencao": "compra",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "qual motorola lançamento 2026",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.0,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": null
    }
   ]
  },
  "games": {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-08",
   "termos": [
+   {
+    "termo": "xbox game pass ultimate",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 4.99,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
+   },
+   {
+    "termo": "nintendo switch oled",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 4.63,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "nintendo-switch-oled-vale-a-pena-black-friday"
+   },
    {
     "termo": "nintendo switch barato",
     "fontes": [
@@ -9506,39 +9521,6 @@
     "intencao": "compra",
     "tipo_post": "lista",
     "coberto_por": "nintendo-switch-barato-qual-comprar"
-   },
-   {
-    "termo": "nintendo switch oled",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 4.47,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "nintendo-switch-oled-vale-a-pena-black-friday"
-   },
-   {
-    "termo": "xbox game pass ultimate",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 4.41,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
-   },
-   {
-    "termo": "xbox game pass pc",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 4.23,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
    },
    {
     "termo": "nintendo switch lite",
@@ -9552,12 +9534,23 @@
     "coberto_por": "nintendo-switch-lite-vale-a-pena-2026"
    },
    {
+    "termo": "xbox game pass pc",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 4.01,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
+   },
+   {
     "termo": "xbox game pass ultimate 12 meses",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 3.86,
+    "forca": 3.94,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao"
@@ -9568,10 +9561,21 @@
      "google",
      "mercadolivre"
     ],
-    "forca": 3.75,
+    "forca": 3.67,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "nintendo-switch-desbloqueado-riscos-garantia-ban"
+   },
+   {
+    "termo": "xbox game pass premium",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 3.39,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
    },
    {
     "termo": "nintendo switch oled desbloqueado",
@@ -9583,28 +9587,6 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "nintendo-switch-oled-vale-a-pena-black-friday"
-   },
-   {
-    "termo": "xbox game pass premium",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 3.07,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
-   },
-   {
-    "termo": "nintendo switch v2",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 3.07,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
    },
    {
     "termo": "playstation store",
@@ -9640,6 +9622,17 @@
     "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
    },
    {
+    "termo": "nintendo switch v2",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.73,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "playstation portal",
     "fontes": [
      "google",
@@ -9657,6 +9650,28 @@
      "mercadolivre"
     ],
     "forca": 2.62,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "xbox game pass essential",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.55,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
+   },
+   {
+    "termo": "playstation plus",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.42,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -9717,17 +9732,6 @@
     "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
    },
    {
-    "termo": "xbox game pass essential",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.3,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
-   },
-   {
     "termo": "nintendo switch games",
     "fontes": [
      "google",
@@ -9750,12 +9754,12 @@
     "coberto_por": null
    },
    {
-    "termo": "playstation plus",
+    "termo": "playstation plus extra",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 2.25,
+    "forca": 2.26,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -9783,7 +9787,7 @@
     "coberto_por": null
    },
    {
-    "termo": "playstation vr2",
+    "termo": "nintendo switch",
     "fontes": [
      "google",
      "mercadolivre"
@@ -9794,7 +9798,7 @@
     "coberto_por": null
    },
    {
-    "termo": "nintendo switch",
+    "termo": "nintendo switch mario kart",
     "fontes": [
      "google",
      "mercadolivre"
@@ -9860,7 +9864,7 @@
     "coberto_por": null
    },
    {
-    "termo": "nintendo switch rosa",
+    "termo": "nintendo switch sports resort",
     "fontes": [
      "google",
      "mercadolivre"
@@ -9871,12 +9875,12 @@
     "coberto_por": null
    },
    {
-    "termo": "nintendo switch sports resort",
+    "termo": "playstation vr2",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 2.19,
+    "forca": 2.13,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -9894,6 +9898,17 @@
    },
    {
     "termo": "nintendo switch pro controller",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.11,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "nintendo switch rosa",
     "fontes": [
      "google",
      "mercadolivre"
@@ -9926,12 +9941,12 @@
     "coberto_por": null
    },
    {
-    "termo": "playstation plus extra",
+    "termo": "nintendo switch mario",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 2.09,
+    "forca": 2.08,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -9948,18 +9963,7 @@
     "coberto_por": null
    },
    {
-    "termo": "nintendo switch mario kart",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 2.05,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "nintendo switch animal crossing",
+    "termo": "playstation headset",
     "fontes": [
      "google",
      "mercadolivre"
@@ -9970,12 +9974,12 @@
     "coberto_por": null
    },
    {
-    "termo": "nintendo switch branco",
+    "termo": "playstation vr",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 2.02,
+    "forca": 2.0,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -9992,7 +9996,7 @@
     "coberto_por": null
    },
    {
-    "termo": "playstation headset",
+    "termo": "playstation portátil",
     "fontes": [
      "google",
      "mercadolivre"
@@ -10003,7 +10007,18 @@
     "coberto_por": null
    },
    {
-    "termo": "playstation portátil",
+    "termo": "nintendo switch animal crossing",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.94,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "nintendo switch branco",
     "fontes": [
      "google",
      "mercadolivre"
@@ -10037,39 +10052,6 @@
    },
    {
     "termo": "playstation loja",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.92,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "playstation vr",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.92,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "nintendo switch joy con",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.92,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "nintendo switch mario",
     "fontes": [
      "google",
      "mercadolivre"
@@ -10157,6 +10139,39 @@
     "coberto_por": null
    },
    {
+    "termo": "playstation camera",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.81,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "nintendo switch joy con",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.81,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "playstation deluxe",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.78,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "nintendo switch antigo",
     "fontes": [
      "google",
@@ -10190,17 +10205,6 @@
     "coberto_por": null
    },
    {
-    "termo": "playstation oficial",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.75,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "xbox game pass core",
     "fontes": [
      "google",
@@ -10212,29 +10216,18 @@
     "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
    },
    {
-    "termo": "playstation camera",
+    "termo": "nintendo switch neon",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.7,
+    "forca": 1.72,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
    },
    {
-    "termo": "playstation one slim",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.69,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "playstation digital",
+    "termo": "playstation oficial",
     "fontes": [
      "google",
      "mercadolivre"
@@ -10245,7 +10238,7 @@
     "coberto_por": null
    },
    {
-    "termo": "nintendo switch edição zelda",
+    "termo": "playstation remote",
     "fontes": [
      "google",
      "mercadolivre"
@@ -10253,7 +10246,7 @@
     "forca": 1.67,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "zelda-notes-ocarina-of-time-app-celular-como-usar"
+    "coberto_por": null
    },
    {
     "termo": "nintendo switch v1 desbloqueado",
@@ -10300,17 +10293,6 @@
     "coberto_por": null
    },
    {
-    "termo": "nintendo switch gta",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.62,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "playstation rosa",
     "fontes": [
      "google",
@@ -10322,7 +10304,7 @@
     "coberto_por": null
    },
    {
-    "termo": "nintendo switch midia fisica",
+    "termo": "xbox game pass essencial",
     "fontes": [
      "google",
      "mercadolivre"
@@ -10330,26 +10312,26 @@
     "forca": 1.61,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
    },
    {
-    "termo": "playstation gift",
+    "termo": "nintendo switch edição zelda",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.55,
+    "forca": 1.58,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "zelda-notes-ocarina-of-time-app-celular-como-usar"
    },
    {
-    "termo": "nintendo switch neon",
+    "termo": "playstation digital",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.55,
+    "forca": 1.56,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -10377,7 +10359,7 @@
     "coberto_por": null
    },
    {
-    "termo": "xbox game pass essencial",
+    "termo": "playstation one slim",
     "fontes": [
      "google",
      "mercadolivre"
@@ -10385,7 +10367,7 @@
     "forca": 1.52,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
+    "coberto_por": null
    },
    {
     "termo": "nintendo switch desbloqueado oled",
@@ -10399,23 +10381,23 @@
     "coberto_por": "nintendo-switch-desbloqueado-riscos-garantia-ban"
    },
    {
+    "termo": "nintendo switch midia fisica",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.52,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "nintendo switch dois",
     "fontes": [
      "google",
      "mercadolivre"
     ],
     "forca": 1.51,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "playstation 5 slim",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.48,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -10432,23 +10414,12 @@
     "coberto_por": null
    },
    {
-    "termo": "playstation slim 5",
+    "termo": "playstation classic",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.42,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "playstation eye",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.39,
+    "forca": 1.44,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -10465,23 +10436,67 @@
     "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
    },
    {
+    "termo": "playstation slim 5",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.33,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "nintendo switch console oled 64gb",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.32,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "playstation 5 slim",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.31,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "playstation desbloqueado",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.29,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "nintendo switch portatil",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.29,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "nintendo switch animal crossing edition",
     "fontes": [
      "google",
      "mercadolivre"
     ],
     "forca": 1.26,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "playstation vr ps4",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.23,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -10498,12 +10513,45 @@
     "coberto_por": null
    },
    {
+    "termo": "playstation eye",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.2,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "playstation fortnite",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.12,
+    "forca": 1.2,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "nintendo switch oled zelda",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.17,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "nintendo-switch-oled-vale-a-pena-black-friday"
+   },
+   {
+    "termo": "playstation vr ps4",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.15,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -10531,6 +10579,28 @@
     "coberto_por": null
    },
    {
+    "termo": "nintendo switch grip",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.04,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "nintendo switch jogos midia fisica",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.04,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "nintendo switch bundle",
     "fontes": [
      "google",
@@ -10542,37 +10612,15 @@
     "coberto_por": null
    },
    {
-    "termo": "nintendo switch console oled 64gb",
+    "termo": "nintendo switch lite jogos",
     "fontes": [
      "google",
      "mercadolivre"
     ],
-    "forca": 1.02,
+    "forca": 0.98,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "nintendo switch oled zelda",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 1.01,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "nintendo-switch-oled-vale-a-pena-black-friday"
-   },
-   {
-    "termo": "nintendo switch jogos midia fisica",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 0.96,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "nintendo-switch-lite-vale-a-pena-2026"
    },
    {
     "termo": "playstation pro",
@@ -10586,18 +10634,7 @@
     "coberto_por": null
    },
    {
-    "termo": "nintendo switch grip",
-    "fontes": [
-     "google",
-     "mercadolivre"
-    ],
-    "forca": 0.93,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "nintendo switch lite jogos",
+    "termo": "nintendo switch online + pacote adicional",
     "fontes": [
      "google",
      "mercadolivre"
@@ -10605,7 +10642,7 @@
     "forca": 0.88,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "nintendo-switch-lite-vale-a-pena-2026"
+    "coberto_por": null
    },
    {
     "termo": "playstation move ps3",
@@ -10613,7 +10650,7 @@
      "google",
      "mercadolivre"
     ],
-    "forca": 0.82,
+    "forca": 0.74,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -10630,7 +10667,7 @@
     "coberto_por": null
    },
    {
-    "termo": "lançamento jogos outubro 2026",
+    "termo": "lançamento jogos vorazes amanhecer na colheita",
     "fontes": [
      "google"
     ],
@@ -10640,11 +10677,11 @@
     "coberto_por": null
    },
    {
-    "termo": "lançamento jogos vorazes amanhecer na colheita",
+    "termo": "lançamento jogos outubro 2026",
     "fontes": [
      "google"
     ],
-    "forca": 2.5,
+    "forca": 2.58,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -10670,14 +10707,14 @@
     "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
    },
    {
-    "termo": "jogos grátis epic games",
+    "termo": "xbox game pass outubro",
     "fontes": [
      "google"
     ],
     "forca": 2.0,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "epic-games-knightica-gratis-12-19-novembro-como-resgatar"
+    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
    },
    {
     "termo": "jogos gratis epic outubro",
@@ -10730,17 +10767,7 @@
     "coberto_por": null
    },
    {
-    "termo": "xbox game pass outubro",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.92,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
-   },
-   {
-    "termo": "jogos grátis epic games essa semana",
+    "termo": "jogos grátis epic games hoje",
     "fontes": [
      "google"
     ],
@@ -10748,16 +10775,6 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "epic-games-knightica-gratis-12-19-novembro-como-resgatar"
-   },
-   {
-    "termo": "jogos gratis epic para pc",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.92,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
    },
    {
     "termo": "xbox game pass ultimate digital",
@@ -10768,16 +10785,6 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
-   },
-   {
-    "termo": "lançamento jogos vorazes 2026",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.83,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
    },
    {
     "termo": "lançamento jogos outubro",
@@ -10800,6 +10807,26 @@
     "coberto_por": "lancamento-jogos-ps5-novembro-2026-gta-6"
    },
    {
+    "termo": "xbox game pass vale a pena",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.83,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
+   },
+   {
+    "termo": "xbox game pass outubro 2026",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.83,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
+   },
+   {
     "termo": "nintendo switch comprar",
     "fontes": [
      "google"
@@ -10808,26 +10835,6 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
-   },
-   {
-    "termo": "jogos grátis epic games hoje",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.83,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "epic-games-knightica-gratis-12-19-novembro-como-resgatar"
-   },
-   {
-    "termo": "jogos grátis epic games lista 2026",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.83,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "epic-games-knightica-gratis-12-19-novembro-como-resgatar"
    },
    {
     "termo": "jogos gratis epic outubro 2025",
@@ -10850,34 +10857,24 @@
     "coberto_por": "playstation-barato-qual-ps5-comprar-black-friday"
    },
    {
-    "termo": "xbox game pass jogos",
+    "termo": "jogos grátis epic games 2026",
     "fontes": [
      "google"
     ],
     "forca": 1.75,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
+    "coberto_por": "epic-games-jogos-gratis-natal-10-dezembro-2026-como-resgatar"
    },
    {
-    "termo": "xbox game pass vale a pena",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.75,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
-   },
-   {
-    "termo": "xbox game pass outubro 2026",
+    "termo": "jogos grátis epic games lista 2026",
     "fontes": [
      "google"
     ],
     "forca": 1.75,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
+    "coberto_por": "epic-games-knightica-gratis-12-19-novembro-como-resgatar"
    },
    {
     "termo": "jogos gratis epic lista vazada",
@@ -10910,14 +10907,24 @@
     "coberto_por": null
    },
    {
-    "termo": "nintendo switch barato 100 reais",
+    "termo": "lançamento jogos vorazes cinema",
     "fontes": [
      "google"
     ],
     "forca": 1.67,
-    "intencao": "compra",
+    "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "nintendo-switch-barato-qual-comprar"
+    "coberto_por": null
+   },
+   {
+    "termo": "xbox game pass jogos",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.67,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "xbox-game-pass-dezembro-2026-hela-freestyle-football-2-o-que-entra"
    },
    {
     "termo": "nintendo switch paraguai",
@@ -10930,7 +10937,7 @@
     "coberto_por": null
    },
    {
-    "termo": "jogos grátis epic games 2026",
+    "termo": "jogos grátis epic games essa semana",
     "fontes": [
      "google"
     ],
@@ -10950,7 +10957,7 @@
     "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
    },
    {
-    "termo": "lançamento jogos vorazes cinema",
+    "termo": "lançamento jogos de terror",
     "fontes": [
      "google"
     ],
@@ -10960,14 +10967,14 @@
     "coberto_por": null
    },
    {
-    "termo": "lançamento jogos de terror",
+    "termo": "playstation ou xbox qual o melhor",
     "fontes": [
      "google"
     ],
     "forca": 1.58,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
+    "intencao": "comparacao",
+    "tipo_post": "comparativo",
+    "coberto_por": "playstation-ou-xbox-qual-comprar-black-friday"
    },
    {
     "termo": "xbox game pass valor",
@@ -10990,14 +10997,24 @@
     "coberto_por": "xbox-game-pass-ou-ps-plus-qual-assinar"
    },
    {
-    "termo": "xbox game pass vs ps plus",
+    "termo": "nintendo switch barato 100 reais",
     "fontes": [
      "google"
     ],
     "forca": 1.58,
-    "intencao": "comparacao",
-    "tipo_post": "comparativo",
-    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
+    "intencao": "compra",
+    "tipo_post": "lista",
+    "coberto_por": "nintendo-switch-barato-qual-comprar"
+   },
+   {
+    "termo": "jogos grátis epic games lista",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.58,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "epic-games-knightica-gratis-12-19-novembro-como-resgatar"
    },
    {
     "termo": "melhores jogos gratis que a epic ja deu",
@@ -11020,24 +11037,14 @@
     "coberto_por": "como-resgatar-jogos-gratuitos-epic-games"
    },
    {
-    "termo": "xbox game pass ultimate 12",
+    "termo": "jogos nintendo switch baratos",
     "fontes": [
      "mercadolivre"
     ],
     "forca": 1.52,
-    "intencao": "navegacao",
+    "intencao": "compra",
     "tipo_post": "lista",
-    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
-   },
-   {
-    "termo": "lançamento jogos setembro 2026",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.5,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "nintendo-switch-barato-qual-comprar"
    },
    {
     "termo": "melhor playstation custo beneficio",
@@ -11060,16 +11067,6 @@
     "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
    },
    {
-    "termo": "xbox game pass para jogar na tv",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.5,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
-   },
-   {
     "termo": "xbox game pass como funciona",
     "fontes": [
      "google"
@@ -11080,21 +11077,21 @@
     "coberto_por": "xbox-game-pass-15-novembro-jogos-saem-toxic-commando-entra"
    },
    {
-    "termo": "lançamento jogos vorazes brasil",
+    "termo": "nintendo switch online",
     "fontes": [
      "google"
     ],
-    "forca": 1.42,
+    "forca": 1.5,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
    },
    {
-    "termo": "ordem lançamento.jogos tomb raider",
+    "termo": "jogos grátis epic steam prime",
     "fontes": [
      "google"
     ],
-    "forca": 1.42,
+    "forca": 1.5,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -11102,7 +11099,7 @@
   ]
  },
  "inteligencia-artificial": {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-08",
   "termos": [
    {
     "termo": "chatgpt plus",
@@ -11113,7 +11110,7 @@
     "forca": 3.41,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
+    "coberto_por": "chatgpt-codex-work-limite-uso-compartilhado-dezembro-plus-pro"
    },
    {
     "termo": "chatgpt pro",
@@ -11121,7 +11118,7 @@
      "google",
      "mercadolivre"
     ],
-    "forca": 3.03,
+    "forca": 2.94,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
@@ -11216,7 +11213,7 @@
     "forca": 2.5,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "motorola-qira-ia-lista-celulares-android-17"
    },
    {
     "termo": "inteligência artificial como usar no celular",
@@ -11259,16 +11256,6 @@
     "coberto_por": "ia-gratis-para-fotos-como-editar-celular"
    },
    {
-    "termo": "gemini google ai plus vale a pena",
-    "fontes": [
-     "google"
-    ],
-    "forca": 2.08,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": "gemini-google-ai-plus-vale-a-pena"
-   },
-   {
     "termo": "inteligência artificial gratuita para celular",
     "fontes": [
      "google"
@@ -11296,7 +11283,7 @@
     "forca": 2.06,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
+    "coberto_por": "chatgpt-codex-work-limite-uso-compartilhado-dezembro-plus-pro"
    },
    {
     "termo": "gemini google com",
@@ -11349,6 +11336,16 @@
     "coberto_por": "gemini-google-como-usar-gratis"
    },
    {
+    "termo": "gemini google ai plus vale a pena",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.92,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": "gemini-google-ai-plus-vale-a-pena"
+   },
+   {
     "termo": "gemini google reviews",
     "fontes": [
      "google"
@@ -11379,7 +11376,17 @@
     "coberto_por": null
    },
    {
-    "termo": "claude ia gratuita",
+    "termo": "claude ia de graça",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.92,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "anthropic-ipo-nasdaq-ant-s-1-claude"
+   },
+   {
+    "termo": "claude ia para advogados",
     "fontes": [
      "google"
     ],
@@ -11416,6 +11423,16 @@
     "forca": 1.83,
     "intencao": "navegacao",
     "tipo_post": "lista",
+    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
+   },
+   {
+    "termo": "chatgpt como usar",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.83,
+    "intencao": "duvida",
+    "tipo_post": "guia",
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
    },
    {
@@ -11459,56 +11476,6 @@
     "coberto_por": null
    },
    {
-    "termo": "claude ia de graça",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.83,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "anthropic-ipo-nasdaq-ant-s-1-claude"
-   },
-   {
-    "termo": "claude ia para advogados",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.83,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "anthropic-ipo-nasdaq-ant-s-1-claude"
-   },
-   {
-    "termo": "chatgpt app",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.75,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "chatgpt-classic-fim-30-janeiro-2027-app-desktop"
-   },
-   {
-    "termo": "chatgpt comha",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.75,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
-   },
-   {
-    "termo": "chatgpt ai",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.75,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
-   },
-   {
     "termo": "gemini google gratuito",
     "fontes": [
      "google"
@@ -11529,27 +11496,7 @@
     "coberto_por": "gemini-google-como-desativar-android"
    },
    {
-    "termo": "gemini google students",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.75,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "aplicativo inteligência artificial para celular",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.75,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "inteligencia artificial para rastrear celular",
     "fontes": [
      "google"
     ],
@@ -11569,7 +11516,57 @@
     "coberto_por": null
    },
    {
-    "termo": "chatgpt brasil",
+    "termo": "claude ia para estudante",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.75,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "anthropic-ipo-nasdaq-ant-s-1-claude"
+   },
+   {
+    "termo": "claude ia como usar",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.75,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": "claude-ia-como-usar-como-funciona"
+   },
+   {
+    "termo": "chatgpt gratis",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.67,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
+   },
+   {
+    "termo": "chatgpt app",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.67,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "chatgpt-classic-fim-30-janeiro-2027-app-desktop"
+   },
+   {
+    "termo": "chatgpt vs claude",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.67,
+    "intencao": "comparacao",
+    "tipo_post": "comparativo",
+    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
+   },
+   {
+    "termo": "chatgpt ai",
     "fontes": [
      "google"
     ],
@@ -11597,6 +11594,16 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "gemini-google-para-estudantes-ai-plus-12-meses-ate-31-dezembro"
+   },
+   {
+    "termo": "inteligencia artificial para rastrear celular",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.67,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
    },
    {
     "termo": "celular com inteligência artificial xiaomi",
@@ -11649,16 +11656,6 @@
     "coberto_por": null
    },
    {
-    "termo": "claude ia como usar",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.67,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": "claude-ia-como-usar-como-funciona"
-   },
-   {
     "termo": "chatgpt plus individual",
     "fontes": [
      "mercadolivre"
@@ -11666,7 +11663,7 @@
     "forca": 1.62,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
+    "coberto_por": "chatgpt-codex-work-limite-uso-compartilhado-dezembro-plus-pro"
    },
    {
     "termo": "chatgpt imagem",
@@ -11679,17 +11676,27 @@
     "coberto_por": "chatgpt-images-2-6-gif-como-criar"
    },
    {
-    "termo": "chatgpt vs claude",
+    "termo": "chatgpt com settings billing",
     "fontes": [
      "google"
     ],
     "forca": 1.58,
-    "intencao": "comparacao",
-    "tipo_post": "comparativo",
+    "intencao": "navegacao",
+    "tipo_post": "lista",
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
    },
    {
     "termo": "gemini google gratis",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.58,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "gemini google students",
     "fontes": [
      "google"
     ],
@@ -11719,6 +11726,16 @@
     "coberto_por": "anthropic-ipo-nasdaq-ant-s-1-claude"
    },
    {
+    "termo": "chatgpt download",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.5,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
+   },
+   {
     "termo": "chatgpt ou claude",
     "fontes": [
      "google"
@@ -11727,16 +11744,6 @@
     "intencao": "comparacao",
     "tipo_post": "comparativo",
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
-   },
-   {
-    "termo": "chatgpt ou gemini",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.5,
-    "intencao": "comparacao",
-    "tipo_post": "comparativo",
-    "coberto_por": "chatgpt-ou-gemini-qual-o-melhor"
    },
    {
     "termo": "chatgpt para estudantes",
@@ -11749,17 +11756,17 @@
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
    },
    {
-    "termo": "chatgpt como usar",
+    "termo": "chatgpt para windows",
     "fontes": [
      "google"
     ],
     "forca": 1.5,
-    "intencao": "duvida",
-    "tipo_post": "guia",
+    "intencao": "navegacao",
+    "tipo_post": "lista",
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
    },
    {
-    "termo": "gemini google usar",
+    "termo": "gemini google entrar",
     "fontes": [
      "google"
     ],
@@ -11789,7 +11796,7 @@
     "coberto_por": "gemini-sotaques-regionais-portugues-66-vozes-como-ativar"
    },
    {
-    "termo": "claude ai login",
+    "termo": "gemini google ai studio",
     "fontes": [
      "google"
     ],
@@ -11797,6 +11804,16 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
+   },
+   {
+    "termo": "claude ia gratuita",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.5,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "anthropic-ipo-nasdaq-ant-s-1-claude"
    },
    {
     "termo": "claude ai ou chatgpt",
@@ -11819,36 +11836,6 @@
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
    },
    {
-    "termo": "claude ia para estudante",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.5,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "anthropic-ipo-nasdaq-ant-s-1-claude"
-   },
-   {
-    "termo": "claude ai review",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.5,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "chatgpt gratis",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.42,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
-   },
-   {
     "termo": "chatgpt português",
     "fontes": [
      "google"
@@ -11857,26 +11844,6 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
-   },
-   {
-    "termo": "gemini google entrar",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.42,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "gemini google ai plus é bom",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.42,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
    },
    {
     "termo": "gemini google gemini",
@@ -11919,6 +11886,26 @@
     "coberto_por": null
    },
    {
+    "termo": "claude ai planos",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.42,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "claude ai login",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.42,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "qual melhor ia claude ou gpt",
     "fontes": [
      "google"
@@ -11926,7 +11913,7 @@
     "forca": 1.42,
     "intencao": "comparacao",
     "tipo_post": "comparativo",
-    "coberto_por": null
+    "coberto_por": "qual-melhor-ia-claude-ou-gpt"
    },
    {
     "termo": "claude ai vale a pena",
@@ -11946,10 +11933,10 @@
     "forca": 1.41,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
+    "coberto_por": "chatgpt-codex-work-limite-uso-compartilhado-dezembro-plus-pro"
    },
    {
-    "termo": "chatgpt download",
+    "termo": "chatgpt brasil",
     "fontes": [
      "google"
     ],
@@ -11959,7 +11946,7 @@
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
    },
    {
-    "termo": "chatgpt com br",
+    "termo": "chatgpt comh",
     "fontes": [
      "google"
     ],
@@ -11967,6 +11954,16 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
+   },
+   {
+    "termo": "gemini google com music",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.33,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
    },
    {
     "termo": "celular com inteligência artificial motorola",
@@ -11990,16 +11987,6 @@
    },
    {
     "termo": "ia grátis para estudantes",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.33,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "claude ai gratis",
     "fontes": [
      "google"
     ],
@@ -12119,37 +12106,37 @@
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
    },
    {
-    "termo": "chatgpt entrar",
+    "termo": "chatgpt barato",
     "fontes": [
      "google"
     ],
     "forca": 1.25,
-    "intencao": "navegacao",
+    "intencao": "compra",
     "tipo_post": "lista",
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
    },
    {
+    "termo": "chatgpt ou gemini",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.25,
+    "intencao": "comparacao",
+    "tipo_post": "comparativo",
+    "coberto_por": "chatgpt-ou-gemini-qual-o-melhor"
+   },
+   {
+    "termo": "gemini google usar ia",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.25,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "gemini google fotos",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.25,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "gemini google com music",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.25,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "gemini google ai studio",
     "fontes": [
      "google"
     ],
@@ -12179,17 +12166,7 @@
     "coberto_por": "como-desativar-ia-celular-samsung-android"
    },
    {
-    "termo": "ia grátis ilimitada",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.25,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "claude ai download",
+    "termo": "claude ai gratis",
     "fontes": [
      "google"
     ],
@@ -12217,6 +12194,16 @@
     "intencao": "duvida",
     "tipo_post": "guia",
     "coberto_por": "anthropic-ipo-nasdaq-ant-s-1-claude"
+   },
+   {
+    "termo": "claude ai review",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.25,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": null
    },
    {
     "termo": "chatgpt code",
@@ -12249,6 +12236,16 @@
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
    },
    {
+    "termo": "smartwatch chatgpt s11 pro mini",
+    "fontes": [
+     "mercadolivre"
+    ],
+    "forca": 1.19,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
+   },
+   {
     "termo": "livro claude ia",
     "fontes": [
      "mercadolivre"
@@ -12259,23 +12256,13 @@
     "coberto_por": "anthropic-ipo-nasdaq-ant-s-1-claude"
    },
    {
-    "termo": "chatgpt go vale a pena",
+    "termo": "chatgpt vs gemini",
     "fontes": [
      "google"
     ],
     "forca": 1.17,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
-   },
-   {
-    "termo": "chatgpt com /# settings billing",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.17,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
+    "intencao": "comparacao",
+    "tipo_post": "comparativo",
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
    },
    {
@@ -12309,7 +12296,7 @@
     "coberto_por": null
    },
    {
-    "termo": "claude ai preço",
+    "termo": "claude ai download",
     "fontes": [
      "google"
     ],
@@ -12317,6 +12304,16 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
+   },
+   {
+    "termo": "chatgpt gratuito em português",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.08,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
    },
    {
     "termo": "chatgpt privado",
@@ -12349,24 +12346,14 @@
     "coberto_por": null
    },
    {
-    "termo": "inteligência artificial para instalar no celular",
+    "termo": "gemini google ai plus é bom",
     "fontes": [
      "google"
     ],
     "forca": 1.08,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
+    "intencao": "compra",
+    "tipo_post": "review",
     "coberto_por": null
-   },
-   {
-    "termo": "claude ia para empresas",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.08,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "anthropic-ipo-nasdaq-ant-s-1-claude"
    },
    {
     "termo": "melhor chatgpt",
@@ -12419,13 +12406,13 @@
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
    },
    {
-    "termo": "chatgpt barato",
+    "termo": "chatgpt go vale a pena",
     "fontes": [
      "google"
     ],
     "forca": 1.0,
     "intencao": "compra",
-    "tipo_post": "lista",
+    "tipo_post": "review",
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
    },
    {
@@ -12439,7 +12426,7 @@
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
    },
    {
-    "termo": "chatgpt é bom",
+    "termo": "chatgpt é bom para estudar para concurso",
     "fontes": [
      "google"
     ],
@@ -12459,7 +12446,17 @@
     "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
    },
    {
-    "termo": "chatgpt caiu",
+    "termo": "chatgpt chatgpt",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.0,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
+   },
+   {
+    "termo": "chatgpt entrar",
     "fontes": [
      "google"
     ],
@@ -12611,7 +12608,7 @@
   ]
  },
  "tecnologia": {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-08",
   "termos": [
    {
     "termo": "windows 11 pro",
@@ -12652,7 +12649,18 @@
      "google",
      "mercadolivre"
     ],
-    "forca": 2.58,
+    "forca": 2.5,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
+   },
+   {
+    "termo": "windows 11 pro key",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 2.48,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
@@ -12702,6 +12710,17 @@
     "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
    },
    {
+    "termo": "windows 11 fpp",
+    "fontes": [
+     "google",
+     "mercadolivre"
+    ],
+    "forca": 1.8,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
+   },
+   {
     "termo": "windows 11 oem",
     "fontes": [
      "google",
@@ -12730,14 +12749,14 @@
     "forca": 4.33,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "whatsapp-enquete-anonima-ocultar-votos-como-fazer"
    },
    {
     "termo": "whatsapp novidade facilita contexto da conversa para novos participantes",
     "fontes": [
      "google"
     ],
-    "forca": 3.5,
+    "forca": 3.42,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -12747,7 +12766,7 @@
     "fontes": [
      "google"
     ],
-    "forca": 2.75,
+    "forca": 2.67,
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
@@ -12783,6 +12802,26 @@
     "coberto_por": null
    },
    {
+    "termo": "starlink brasil site oficial",
+    "fontes": [
+     "google"
+    ],
+    "forca": 2.25,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "whatsapp com novidade agora a figurinha vem com som",
+    "fontes": [
+     "google"
+    ],
+    "forca": 2.0,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
     "termo": "golpe pix errado",
     "fontes": [
      "google"
@@ -12791,6 +12830,16 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "golpe-pix-errado-o-que-fazer"
+   },
+   {
+    "termo": "windows 11 ou 10 para jogos",
+    "fontes": [
+     "google"
+    ],
+    "forca": 2.0,
+    "intencao": "comparacao",
+    "tipo_post": "comparativo",
+    "coberto_por": "windows-11-ou-10-para-jogos"
    },
    {
     "termo": "windows 11 comprar",
@@ -12823,16 +12872,6 @@
     "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
    },
    {
-    "termo": "windows 11 ou 10 para jogos",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.92,
-    "intencao": "comparacao",
-    "tipo_post": "comparativo",
-    "coberto_por": "windows-11-ou-10-para-jogos"
-   },
-   {
     "termo": "starlink brasil preço",
     "fontes": [
      "google"
@@ -12850,17 +12889,17 @@
     "forca": 1.92,
     "intencao": "duvida",
     "tipo_post": "guia",
-    "coberto_por": null
+    "coberto_por": "starlink-brasil-como-funciona-guia"
    },
    {
-    "termo": "golpe pix devolução",
+    "termo": "golpe pix o que fazer",
     "fontes": [
      "google"
     ],
     "forca": 1.83,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": "golpes-black-friday-2026-golpe-pix-o-que-fazer"
    },
    {
     "termo": "atualização android com problemas",
@@ -12893,16 +12932,6 @@
     "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
    },
    {
-    "termo": "starlink brasil site oficial",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.83,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "starlink brasil vale a pena",
     "fontes": [
      "google"
@@ -12913,14 +12942,14 @@
     "coberto_por": "starlink-brasil-vale-a-pena-internet-satelite-residencial"
    },
    {
-    "termo": "golpe pix o que fazer",
+    "termo": "golpe pix devolução",
     "fontes": [
      "google"
     ],
     "forca": 1.75,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": "golpes-black-friday-2026-golpe-pix-o-que-fazer"
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
    },
    {
     "termo": "android atualização samsung",
@@ -12943,16 +12972,6 @@
     "coberto_por": null
    },
    {
-    "termo": "windows 11 pro key",
-    "fontes": [
-     "mercadolivre"
-    ],
-    "forca": 1.73,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
-   },
-   {
     "termo": "android atualização atual",
     "fontes": [
      "google"
@@ -12963,7 +12982,17 @@
     "coberto_por": null
    },
    {
-    "termo": "starlink brasil para carro",
+    "termo": "starlink brasil planos",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.67,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "starlink brasil rio de janeiro",
     "fontes": [
      "google"
     ],
@@ -12993,16 +13022,6 @@
     "coberto_por": null
    },
    {
-    "termo": "golpe pix falso advogado",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.58,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "android atualização mais recente",
     "fontes": [
      "google"
@@ -13010,7 +13029,7 @@
     "forca": 1.58,
     "intencao": "navegacao",
     "tipo_post": "lista",
-    "coberto_por": null
+    "coberto_por": "android-atualizacao-mais-recente-drop-dezembro-2026"
    },
    {
     "termo": "atualização android redmi note 13 pro 5g",
@@ -13033,17 +13052,7 @@
     "coberto_por": null
    },
    {
-    "termo": "starlink brasil planos",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.58,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "starlink brasil rio de janeiro",
+    "termo": "starlink brasil para carro",
     "fontes": [
      "google"
     ],
@@ -13063,14 +13072,24 @@
     "coberto_por": null
    },
    {
-    "termo": "golpe pix como recuperar o dinheiro",
+    "termo": "golpe pix compra carro",
     "fontes": [
      "google"
     ],
     "forca": 1.5,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": "golpe-pix-como-recuperar-o-dinheiro"
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "golpe pix falso advogado",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.5,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
    },
    {
     "termo": "android atualização de segurança",
@@ -13133,36 +13152,6 @@
     "coberto_por": null
    },
    {
-    "termo": "starlink planos brasil mais barato",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.5,
-    "intencao": "compra",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "starlink brasil funciona bem",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.5,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": null
-   },
-   {
-    "termo": "golpe pix agendado",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.42,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "atualização android s25 ultra",
     "fontes": [
      "google"
@@ -13183,16 +13172,6 @@
     "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
    },
    {
-    "termo": "windows 11 ou 10 qual melhor",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.42,
-    "intencao": "comparacao",
-    "tipo_post": "comparativo",
-    "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
-   },
-   {
     "termo": "starlink brasil telefone",
     "fontes": [
      "google"
@@ -13200,6 +13179,26 @@
     "forca": 1.42,
     "intencao": "navegacao",
     "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "starlink planos brasil mais barato",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.42,
+    "intencao": "compra",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "starlink brasil funciona bem",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.42,
+    "intencao": "duvida",
+    "tipo_post": "guia",
     "coberto_por": null
    },
    {
@@ -13211,6 +13210,16 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
+   },
+   {
+    "termo": "golpe pix agendado",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.33,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
    },
    {
     "termo": "android atualização motorola",
@@ -13263,16 +13272,6 @@
     "coberto_por": null
    },
    {
-    "termo": "windows 11 ou 10",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.33,
-    "intencao": "comparacao",
-    "tipo_post": "comparativo",
-    "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
-   },
-   {
     "termo": "windows 11 como entrar no modo de segurança",
     "fontes": [
      "google"
@@ -13280,16 +13279,6 @@
     "forca": 1.33,
     "intencao": "duvida",
     "tipo_post": "guia",
-    "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
-   },
-   {
-    "termo": "windows 11 original preço",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.33,
-    "intencao": "compra",
-    "tipo_post": "review",
     "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
    },
    {
@@ -13323,7 +13312,7 @@
     "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
    },
    {
-    "termo": "cpu windows 11 dvd 1tb",
+    "termo": "pc gamer windows 11 ddr4",
     "fontes": [
      "mercadolivre"
     ],
@@ -13334,16 +13323,6 @@
    },
    {
     "termo": "notebook windows 11 enterprise",
-    "fontes": [
-     "mercadolivre"
-    ],
-    "forca": 1.3,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
-   },
-   {
-    "termo": "windows 11 fpp",
     "fontes": [
      "mercadolivre"
     ],
@@ -13433,6 +13412,16 @@
     "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
    },
    {
+    "termo": "golpe pix errado devolver",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.25,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": "golpe-pix-errado-o-que-fazer"
+   },
+   {
     "termo": "golpe pix responsabilidade banco",
     "fontes": [
      "google"
@@ -13443,17 +13432,17 @@
     "coberto_por": null
    },
    {
-    "termo": "golpe pix compra carro",
+    "termo": "golpe pix como recuperar o dinheiro",
     "fontes": [
      "google"
     ],
     "forca": 1.25,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": "golpe-pix-como-recuperar-o-dinheiro"
    },
    {
-    "termo": "windows 11 vale a pena em 2026",
+    "termo": "windows 11 original preço",
     "fontes": [
      "google"
     ],
@@ -13473,16 +13462,6 @@
     "coberto_por": null
    },
    {
-    "termo": "ouvidoria starlink brasil",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.25,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
     "termo": "starlink brasil review",
     "fontes": [
      "google"
@@ -13490,16 +13469,6 @@
     "forca": 1.25,
     "intencao": "compra",
     "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "starlink brasil assistencia tecnica",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.25,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
     "coberto_por": null
    },
    {
@@ -13543,7 +13512,7 @@
     "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
    },
    {
-    "termo": "pc gamer windows 11 ddr4",
+    "termo": "pendrive bootavel windows 11 drivers",
     "fontes": [
      "mercadolivre"
     ],
@@ -13673,16 +13642,6 @@
     "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
    },
    {
-    "termo": "golpe pix errado o que fazer",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.17,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": "golpe-pix-errado-o-que-fazer"
-   },
-   {
     "termo": "atualização android redmi note 13",
     "fontes": [
      "google"
@@ -13723,7 +13682,17 @@
     "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
    },
    {
-    "termo": "starlink brasil para empresas",
+    "termo": "windows 11 vale a pena em 2026",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.17,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
+   },
+   {
+    "termo": "starlink brasil assistencia tecnica",
     "fontes": [
      "google"
     ],
@@ -13731,6 +13700,26 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
+   },
+   {
+    "termo": "golpe pix como recuperar",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.08,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": null
+   },
+   {
+    "termo": "golpe pix errado o que fazer",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.08,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": "golpe-pix-errado-o-que-fazer"
    },
    {
     "termo": "atualização android poco c75",
@@ -13783,16 +13772,6 @@
     "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
    },
    {
-    "termo": "pendrive bootavel windows 11 drivers",
-    "fontes": [
-     "mercadolivre"
-    ],
-    "forca": 1.08,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
-   },
-   {
     "termo": "placa rede windows 11 ethernet",
     "fontes": [
      "mercadolivre"
@@ -13803,17 +13782,7 @@
     "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
    },
    {
-    "termo": "notebook acer windows 11 gamer",
-    "fontes": [
-     "mercadolivre"
-    ],
-    "forca": 1.08,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
-    "coberto_por": "microsoft-paint-falha-cve-2026-83844-atualizar-windows-11"
-   },
-   {
-    "termo": "windows 11 home chave",
+    "termo": "windows 11 home licenca vitalicia",
     "fontes": [
      "mercadolivre"
     ],
@@ -14003,7 +13972,7 @@
     "coberto_por": null
    },
    {
-    "termo": "golpe pix cartao de credito nubank",
+    "termo": "golpe pix caixa",
     "fontes": [
      "google"
     ],
@@ -14073,13 +14042,13 @@
     "coberto_por": null
    },
    {
-    "termo": "golpe pix nubank",
+    "termo": "golpe pix nubank o que fazer",
     "fontes": [
      "google"
     ],
     "forca": 1.0,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
+    "intencao": "duvida",
+    "tipo_post": "guia",
     "coberto_por": null
    },
    {
@@ -14093,13 +14062,13 @@
     "coberto_por": null
    },
    {
-    "termo": "golpe pix tiktok",
+    "termo": "golpe pix tem como recuperar o dinheiro",
     "fontes": [
      "google"
     ],
     "forca": 1.0,
-    "intencao": "navegacao",
-    "tipo_post": "lista",
+    "intencao": "duvida",
+    "tipo_post": "guia",
     "coberto_por": null
    },
    {
@@ -14121,11 +14090,41 @@
     "intencao": "navegacao",
     "tipo_post": "lista",
     "coberto_por": null
+   },
+   {
+    "termo": "android atualização",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.0,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
+   },
+   {
+    "termo": "qual ultima atualização android",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.0,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": null
+   },
+   {
+    "termo": "atualização para android 16",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.0,
+    "intencao": "navegacao",
+    "tipo_post": "lista",
+    "coberto_por": null
    }
   ]
  },
  "analises": {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-08",
   "termos": [
    {
     "termo": "vale a pena comprar o iphone 13 em 2026",
@@ -14133,7 +14132,7 @@
      "google",
      "search_console"
     ],
-    "forca": 4.42,
+    "forca": 4.83,
     "intencao": "compra",
     "tipo_post": "review",
     "coberto_por": "analise-iphone-13-vale-a-pena-em-2026"
@@ -14147,17 +14146,7 @@
     "forca": 3.67,
     "intencao": "compra",
     "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "vale a pena ou vale à pena",
-    "fontes": [
-     "google"
-    ],
-    "forca": 2.83,
-    "intencao": "comparacao",
-    "tipo_post": "comparativo",
-    "coberto_por": null
+    "coberto_por": "analise-iphone-11-vale-a-pena-em-2026"
    },
    {
     "termo": "review celular samsung galaxy a07",
@@ -14180,6 +14169,16 @@
     "coberto_por": null
    },
    {
+    "termo": "vale a pena ou vale a pena",
+    "fontes": [
+     "google"
+    ],
+    "forca": 2.58,
+    "intencao": "comparacao",
+    "tipo_post": "comparativo",
+    "coberto_por": null
+   },
+   {
     "termo": "review celular xiaomi redmi note 14",
     "fontes": [
      "google"
@@ -14187,7 +14186,7 @@
     "forca": 2.33,
     "intencao": "compra",
     "tipo_post": "review",
-    "coberto_por": null
+    "coberto_por": "review-xiaomi-redmi-note-14-vale-a-pena"
    },
    {
     "termo": "vale a pena ver de novo",
@@ -14254,17 +14253,7 @@
     "fontes": [
      "google"
     ],
-    "forca": 1.92,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "análise e desenvolvimento de sistemas",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.92,
+    "forca": 1.83,
     "intencao": "compra",
     "tipo_post": "review",
     "coberto_por": null
@@ -14300,6 +14289,16 @@
     "coberto_por": null
    },
    {
+    "termo": "análise e desenvolvimento de sistemas",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.83,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": null
+   },
+   {
     "termo": "análise combinatória e probabilidade",
     "fontes": [
      "google"
@@ -14310,11 +14309,11 @@
     "coberto_por": null
    },
    {
-    "termo": "vale a pena ver de novo hoje",
+    "termo": "análise swot",
     "fontes": [
      "google"
     ],
-    "forca": 1.67,
+    "forca": 1.75,
     "intencao": "compra",
     "tipo_post": "review",
     "coberto_por": null
@@ -14330,37 +14329,37 @@
     "coberto_por": null
    },
    {
+    "termo": "vale a pena comprar o iphone 15 em 2026",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.67,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": null
+   },
+   {
+    "termo": "vale a pena ver de novo hoje",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.58,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": null
+   },
+   {
+    "termo": "vale a pena ou valha a pena",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.58,
+    "intencao": "comparacao",
+    "tipo_post": "comparativo",
+    "coberto_por": null
+   },
+   {
     "termo": "vale a pena ouvir de novo",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.67,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "análise sinonimo",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.67,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "análise swot",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.67,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "vale a pena ser entregador da shopee",
     "fontes": [
      "google"
     ],
@@ -14380,6 +14379,16 @@
     "coberto_por": null
    },
    {
+    "termo": "análise sinonimo",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.58,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": null
+   },
+   {
     "termo": "análise combinatória exercícios",
     "fontes": [
      "google"
@@ -14390,17 +14399,7 @@
     "coberto_por": null
    },
    {
-    "termo": "vale a pena ou valha a pena",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.5,
-    "intencao": "comparacao",
-    "tipo_post": "comparativo",
-    "coberto_por": null
-   },
-   {
-    "termo": "vale a pena morar no paraguai",
+    "termo": "vale a pena ser entregador da shopee",
     "fontes": [
      "google"
     ],
@@ -14430,7 +14429,17 @@
     "coberto_por": null
    },
    {
-    "termo": "vale a pena ver de novo horário",
+    "termo": "análise e desenvolvimento de sistemas salário",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.5,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": null
+   },
+   {
+    "termo": "vale a pena morar no paraguai",
     "fontes": [
      "google"
     ],
@@ -14460,11 +14469,11 @@
     "coberto_por": null
    },
    {
-    "termo": "análise e desenvolvimento de sistemas salário",
+    "termo": "vale a pena ver de novo horário",
     "fontes": [
      "google"
     ],
-    "forca": 1.42,
+    "forca": 1.33,
     "intencao": "compra",
     "tipo_post": "review",
     "coberto_por": null
@@ -14500,6 +14509,16 @@
     "coberto_por": null
    },
    {
+    "termo": "vale a pena investir no tesouro direto",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.25,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": null
+   },
+   {
     "termo": "review celular jovi",
     "fontes": [
      "google"
@@ -14525,16 +14544,6 @@
      "google"
     ],
     "forca": 1.17,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "vale a pena comprar ações da vale hoje",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.08,
     "intencao": "compra",
     "tipo_post": "review",
     "coberto_por": null
@@ -14620,14 +14629,14 @@
     "coberto_por": null
    },
    {
-    "termo": "vale a pena comprar o iphone 12 em 2026",
+    "termo": "vale a pena comprar ações da vale hoje",
     "fontes": [
      "google"
     ],
     "forca": 1.0,
     "intencao": "compra",
     "tipo_post": "review",
-    "coberto_por": "analise-iphone-12-vale-a-pena-em-2026"
+    "coberto_por": null
    },
    {
     "termo": "med review vale a pena",
@@ -14670,7 +14679,17 @@
     "coberto_por": null
    },
    {
-    "termo": "vale a pena declarar dependente no imposto de renda",
+    "termo": "vale a pena desbloquear o ps4",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.0,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": null
+   },
+   {
+    "termo": "vale a pena em ingles",
     "fontes": [
      "google"
     ],
@@ -14700,27 +14719,7 @@
     "coberto_por": null
    },
    {
-    "termo": "vale a pena habilitar o open finance",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.0,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "vale a pena investir no tesouro direto",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.0,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "vale a pena jogar cyberpunk 2077",
+    "termo": "vale a pena hbo max",
     "fontes": [
      "google"
     ],
@@ -14740,7 +14739,27 @@
     "coberto_por": null
    },
    {
-    "termo": "vale a pena nubank croma",
+    "termo": "vale a pena nintendo switch 2",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.0,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": "switch-2-passa-26-milhoes-vendas-nintendo-balanco-semestre"
+   },
+   {
+    "termo": "vale a pena pagar o chatgpt",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.0,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
+   },
+   {
+    "termo": "vale a pena revender cacau show",
     "fontes": [
      "google"
     ],
@@ -14750,7 +14769,7 @@
     "coberto_por": null
    },
    {
-    "termo": "vale a pena pagar dívida caducada",
+    "termo": "vale a pena tem crase",
     "fontes": [
      "google"
     ],
@@ -14760,27 +14779,7 @@
     "coberto_por": null
    },
    {
-    "termo": "vale a pena recorrer de uma sentença trabalhista",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.0,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "vale a pena trocar a bateria do iphone",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.0,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "vale a pena um ps4 em 2026",
+    "termo": "vale a pena usar cartão de crédito no exterior",
     "fontes": [
      "google"
     ],
@@ -14990,17 +14989,7 @@
     "coberto_por": null
    },
    {
-    "termo": "análise combinatória pdf",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.0,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "analise review",
+    "termo": "review analise",
     "fontes": [
      "google"
     ],
@@ -15030,7 +15019,7 @@
     "coberto_por": null
    },
    {
-    "termo": "análise advocacia 2027",
+    "termo": "análise advocacia",
     "fontes": [
      "google"
     ],
@@ -15130,7 +15119,7 @@
     "coberto_por": null
    },
    {
-    "termo": "análise nodal",
+    "termo": "análise na fila nacional",
     "fontes": [
      "google"
     ],
@@ -15140,7 +15129,7 @@
     "coberto_por": null
    },
    {
-    "termo": "análise pestel",
+    "termo": "análise preditiva o que é",
     "fontes": [
      "google"
     ],
@@ -15210,6 +15199,16 @@
     "coberto_por": null
    },
    {
+    "termo": "qual vale a pena a vista ou a prazo",
+    "fontes": [
+     "google"
+    ],
+    "forca": 0.92,
+    "intencao": "comparacao",
+    "tipo_post": "comparativo",
+    "coberto_por": null
+   },
+   {
     "termo": "vale a pena vale a pena sim",
     "fontes": [
      "google"
@@ -15250,7 +15249,7 @@
     "coberto_por": null
    },
    {
-    "termo": "vale a pena parar de tomar café",
+    "termo": "vale a pena parar de beber",
     "fontes": [
      "google"
     ],
@@ -15258,6 +15257,16 @@
     "intencao": "compra",
     "tipo_post": "review",
     "coberto_por": null
+   },
+   {
+    "termo": "vale a pena comprar o iphone 12 em 2026",
+    "fontes": [
+     "google"
+    ],
+    "forca": 0.92,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": "analise-iphone-12-vale-a-pena-em-2026"
    },
    {
     "termo": "finclass vale a pena review",
@@ -15290,6 +15299,16 @@
     "coberto_por": null
    },
    {
+    "termo": "vale a pena assinar adapta",
+    "fontes": [
+     "google"
+    ],
+    "forca": 0.92,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": null
+   },
+   {
     "termo": "vale a pena blindar o celular",
     "fontes": [
      "google"
@@ -15300,7 +15319,7 @@
     "coberto_por": null
    },
    {
-    "termo": "vale a pena desbloquear o ps4",
+    "termo": "vale a pena desbloquear o ps5",
     "fontes": [
      "google"
     ],
@@ -15330,7 +15349,17 @@
     "coberto_por": null
    },
    {
-    "termo": "vale a pena hogwarts legacy no switch",
+    "termo": "vale a pena gta 6 ultimate edition",
+    "fontes": [
+     "google"
+    ],
+    "forca": 0.92,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": null
+   },
+   {
+    "termo": "vale a pena hub",
     "fontes": [
      "google"
     ],
@@ -15350,13 +15379,13 @@
     "coberto_por": null
    },
    {
-    "termo": "vale a pena junto ou separado",
+    "termo": "vale a pena jogar wow em 2026",
     "fontes": [
      "google"
     ],
     "forca": 0.92,
-    "intencao": "comparacao",
-    "tipo_post": "comparativo",
+    "intencao": "compra",
+    "tipo_post": "review",
     "coberto_por": null
    },
    {
@@ -15380,24 +15409,24 @@
     "coberto_por": null
    },
    {
-    "termo": "vale a pena nintendo switch 2",
+    "termo": "vale a pena namorar hoje em dia",
     "fontes": [
      "google"
     ],
     "forca": 0.92,
     "intencao": "compra",
     "tipo_post": "review",
-    "coberto_por": "switch-2-passa-26-milhoes-vendas-nintendo-balanco-semestre"
+    "coberto_por": null
    },
    {
-    "termo": "vale a pena pagar o chatgpt",
+    "termo": "vale a pena pagar inss atrasado",
     "fontes": [
      "google"
     ],
     "forca": 0.92,
     "intencao": "compra",
     "tipo_post": "review",
-    "coberto_por": "chatgpt-20-por-cento-buscas-google-openai-diz"
+    "coberto_por": null
    },
    {
     "termo": "vale a pena recondicionar caixa de direção",
@@ -15410,7 +15439,17 @@
     "coberto_por": null
    },
    {
-    "termo": "vale a pena uber one",
+    "termo": "vale a pena trocar a bateria do iphone",
+    "fontes": [
+     "google"
+    ],
+    "forca": 0.92,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": "vale-a-pena-trocar-bateria-do-iphone"
+   },
+   {
+    "termo": "vale a pena um ps4 em 2026",
     "fontes": [
      "google"
     ],
@@ -15588,51 +15627,11 @@
     "intencao": "compra",
     "tipo_post": "review",
     "coberto_por": null
-   },
-   {
-    "termo": "análise para o segundo turno",
-    "fontes": [
-     "google"
-    ],
-    "forca": 0.92,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "analise doney md reviews",
-    "fontes": [
-     "google"
-    ],
-    "forca": 0.92,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "analise bom dia camaradas",
-    "fontes": [
-     "google"
-    ],
-    "forca": 0.92,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
-   },
-   {
-    "termo": "análise de - originalidade",
-    "fontes": [
-     "google"
-    ],
-    "forca": 0.92,
-    "intencao": "compra",
-    "tipo_post": "review",
-    "coberto_por": null
    }
   ]
  },
  "tutoriais": {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-08",
   "termos": [
    {
     "termo": "como configurar alexa echo dot",
@@ -15640,13 +15639,13 @@
      "google",
      "search_console"
     ],
-    "forca": 3.0,
+    "forca": 2.92,
     "intencao": "duvida",
     "tipo_post": "guia",
     "coberto_por": "como-configurar-alexa-echo-dot-primeira-vez"
    },
    {
-    "termo": "como resolver cubo magico",
+    "termo": "como fazer bolinho de chuva",
     "fontes": [
      "google"
     ],
@@ -15656,21 +15655,11 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer figurinha com audio",
+    "termo": "como resolver cubo magico",
     "fontes": [
      "google"
     ],
-    "forca": 1.92,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": null
-   },
-   {
-    "termo": "como fazer bolinho de chuva",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.92,
+    "forca": 2.0,
     "intencao": "duvida",
     "tipo_post": "guia",
     "coberto_por": null
@@ -15686,6 +15675,26 @@
     "coberto_por": null
    },
    {
+    "termo": "como fazer brigadeiro",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.83,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": null
+   },
+   {
+    "termo": "como fazer panqueca",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.83,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": null
+   },
+   {
     "termo": "como configurar controle de portão",
     "fontes": [
      "google"
@@ -15696,7 +15705,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer brigadeiro",
+    "termo": "como configurar impressora epson l3250 no wifi",
     "fontes": [
      "google"
     ],
@@ -15716,37 +15725,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer panqueca",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.67,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": null
-   },
-   {
-    "termo": "como fazer 200 até 300",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.67,
-    "intencao": "compra",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "como configurar repetidor de wifi",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.67,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": "como-configurar-repetidor-wifi-passo-a-passo"
-   },
-   {
-    "termo": "como configurar repetidor de sinal",
+    "termo": "como fazer molho branco",
     "fontes": [
      "google"
     ],
@@ -15776,11 +15755,41 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer molho branco",
+    "termo": "como resolver porcentagem",
     "fontes": [
      "google"
     ],
     "forca": 1.58,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": null
+   },
+   {
+    "termo": "como configurar a camera do iphone",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.5,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": "como-configurar-camera-iphone-melhores-ajustes"
+   },
+   {
+    "termo": "como configurar repetidor de wifi",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.5,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": "como-configurar-repetidor-wifi-passo-a-passo"
+   },
+   {
+    "termo": "como configurar o teclado do celular",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.5,
     "intencao": "duvida",
     "tipo_post": "guia",
     "coberto_por": null
@@ -15790,37 +15799,27 @@
     "fontes": [
      "google"
     ],
-    "forca": 1.58,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": null
-   },
-   {
-    "termo": "como configurar controle de portão eletrônico",
-    "fontes": [
-     "google"
-    ],
     "forca": 1.5,
     "intencao": "duvida",
     "tipo_post": "guia",
     "coberto_por": null
    },
    {
-    "termo": "como configurar para nao receber chamadas de numeros desconhecidos",
+    "termo": "como fazer pure de batata",
     "fontes": [
      "google"
     ],
-    "forca": 1.5,
+    "forca": 1.42,
     "intencao": "duvida",
     "tipo_post": "guia",
-    "coberto_por": "como-bloquear-chamadas-numeros-desconhecidos-android-iphone"
+    "coberto_por": null
    },
    {
-    "termo": "como resolver porcentagem",
+    "termo": "como configurar repetidor de sinal",
     "fontes": [
      "google"
     ],
-    "forca": 1.5,
+    "forca": 1.42,
     "intencao": "duvida",
     "tipo_post": "guia",
     "coberto_por": null
@@ -15836,7 +15835,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer pure de batata",
+    "termo": "como fazer figurinha com audio",
     "fontes": [
      "google"
     ],
@@ -15846,7 +15845,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como configurar para imprimir frente e verso",
+    "termo": "como fazer arroz",
     "fontes": [
      "google"
     ],
@@ -15854,6 +15853,26 @@
     "intencao": "duvida",
     "tipo_post": "guia",
     "coberto_por": null
+   },
+   {
+    "termo": "como configurar duas telas no pc",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.33,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": null
+   },
+   {
+    "termo": "como configurar para nao receber chamadas de numeros desconhecidos",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.33,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": "como-bloquear-chamadas-numeros-desconhecidos-android-iphone"
    },
    {
     "termo": "como resolver uma equação de primeiro grau",
@@ -15886,7 +15905,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer arroz",
+    "termo": "como fazer pudim",
     "fontes": [
      "google"
     ],
@@ -15896,7 +15915,17 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer pudim",
+    "termo": "como fazer strogonoff de frango",
+    "fontes": [
+     "google"
+    ],
+    "forca": 1.25,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": null
+   },
+   {
+    "termo": "como configurar controle de portão eletrônico",
     "fontes": [
      "google"
     ],
@@ -15906,7 +15935,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como configurar chromecast",
+    "termo": "como resolver ouvido entupido",
     "fontes": [
      "google"
     ],
@@ -15916,7 +15945,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como configurar roteador",
+    "termo": "como fazer strogonoff",
     "fontes": [
      "google"
     ],
@@ -15926,7 +15955,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como configurar controle universal",
+    "termo": "como configurar para imprimir frente e verso",
     "fontes": [
      "google"
     ],
@@ -16036,7 +16065,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer vs",
+    "termo": "como fazer vs de músicas",
     "fontes": [
      "google"
     ],
@@ -16046,17 +16075,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer para",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.0,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": null
-   },
-   {
-    "termo": "como fazer comunicação de venda de um veículo",
+    "termo": "como fazer compressa morna",
     "fontes": [
      "google"
     ],
@@ -16096,7 +16115,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer cuscuz",
+    "termo": "como fazer chantilly com creme de leite",
     "fontes": [
      "google"
     ],
@@ -16116,7 +16135,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer empréstimo do bolsa família",
+    "termo": "como fazer enquete no whatsapp",
     "fontes": [
      "google"
     ],
@@ -16176,7 +16195,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer lavagem nasal",
+    "termo": "como fazer lavagem no ouvido em casa",
     "fontes": [
      "google"
     ],
@@ -16196,7 +16215,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer omelete",
+    "termo": "como fazer o cabelo crescer rápido",
     "fontes": [
      "google"
     ],
@@ -16206,17 +16225,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer risoto",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.0,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": null
-   },
-   {
-    "termo": "como fazer strogonoff de frango",
+    "termo": "como fazer rabanada",
     "fontes": [
      "google"
     ],
@@ -16236,7 +16245,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer uma enquete no whatsapp",
+    "termo": "como fazer um",
     "fontes": [
      "google"
     ],
@@ -16306,7 +16315,7 @@
     "coberto_por": "melhores-smartwatches-baratos"
    },
    {
-    "termo": "como configurar outro face id no iphone",
+    "termo": "como configurar outlook",
     "fontes": [
      "google"
     ],
@@ -16326,7 +16335,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como configurar comando de volante central multimídia",
+    "termo": "como configurar comando de voz na alexa",
     "fontes": [
      "google"
     ],
@@ -16366,17 +16375,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como configurar botao lateral iphone 17",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.0,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": null
-   },
-   {
-    "termo": "como configurar duas telas no pc",
+    "termo": "como configurar balança digital",
     "fontes": [
      "google"
     ],
@@ -16406,7 +16405,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como configurar google maps para avisar radar",
+    "termo": "como configurar gg mouse pro 3",
     "fontes": [
      "google"
     ],
@@ -16416,17 +16415,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como configurar hora no smartwatch",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.0,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": null
-   },
-   {
-    "termo": "como configurar impressora epson l3250 no wifi",
+    "termo": "como configurar headset redragon zeus pro",
     "fontes": [
      "google"
     ],
@@ -16446,14 +16435,14 @@
     "coberto_por": null
    },
    {
-    "termo": "como configurar lampada inteligente",
+    "termo": "como configurar lista suspensa no excel",
     "fontes": [
      "google"
     ],
     "forca": 1.0,
     "intencao": "duvida",
     "tipo_post": "guia",
-    "coberto_por": "como-configurar-lampada-inteligente-wifi-alexa"
+    "coberto_por": null
    },
    {
     "termo": "como configurar mensagem automática no whatsapp business",
@@ -16467,16 +16456,6 @@
    },
    {
     "termo": "como configurar numero de telefone no iphone",
-    "fontes": [
-     "google"
-    ],
-    "forca": 1.0,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": null
-   },
-   {
-    "termo": "como configurar o teclado do celular",
     "fontes": [
      "google"
     ],
@@ -16616,7 +16595,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como resolver apneia do sono",
+    "termo": "como resolver afta na boca",
     "fontes": [
      "google"
     ],
@@ -16636,7 +16615,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como resolver divisão",
+    "termo": "como resolver dor de cabeça sem remédio",
     "fontes": [
      "google"
     ],
@@ -16686,7 +16665,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como resolver mofo na parede",
+    "termo": "como resolver mofo no teto do banheiro",
     "fontes": [
      "google"
     ],
@@ -16716,7 +16695,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como resolver regra de três composta",
+    "termo": "como resolver raiz quadrada",
     "fontes": [
      "google"
     ],
@@ -16726,7 +16705,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como resolver sistema de equação",
+    "termo": "como resolver sua conexão não é particular",
     "fontes": [
      "google"
     ],
@@ -16746,7 +16725,7 @@
     "coberto_por": "como-resolver-toque-fantasma-celular"
    },
    {
-    "termo": "como resolver um cubo mágico",
+    "termo": "como resolver um cubo magico",
     "fontes": [
      "google"
     ],
@@ -16761,16 +16740,6 @@
      "google"
     ],
     "forca": 1.0,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": null
-   },
-   {
-    "termo": "como fazer o cálculo do décimo terceiro",
-    "fontes": [
-     "google"
-    ],
-    "forca": 0.92,
     "intencao": "duvida",
     "tipo_post": "guia",
     "coberto_por": null
@@ -16836,26 +16805,6 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer de 100 até 200",
-    "fontes": [
-     "google"
-    ],
-    "forca": 0.92,
-    "intencao": "compra",
-    "tipo_post": "lista",
-    "coberto_por": null
-   },
-   {
-    "termo": "como fazer 2000 até sábado",
-    "fontes": [
-     "google"
-    ],
-    "forca": 0.92,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": null
-   },
-   {
     "termo": "como fazer 3000 até sábado",
     "fontes": [
      "google"
@@ -16876,7 +16825,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer vs de músicas",
+    "termo": "como fazer vs",
     "fontes": [
      "google"
     ],
@@ -16886,17 +16835,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer para justificar o voto",
-    "fontes": [
-     "google"
-    ],
-    "forca": 0.92,
-    "intencao": "duvida",
-    "tipo_post": "guia",
-    "coberto_por": null
-   },
-   {
-    "termo": "como fazer compressa de água morna",
+    "termo": "como fazer compressa quente",
     "fontes": [
      "google"
     ],
@@ -16926,7 +16865,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer carbonara original",
+    "termo": "como fazer original em calça jeans",
     "fontes": [
      "google"
     ],
@@ -16936,7 +16875,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer assinatura digital pelo gov",
+    "termo": "como fazer almôndegas",
     "fontes": [
      "google"
     ],
@@ -16946,7 +16885,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer chocolate quente",
+    "termo": "como fazer cuscuz",
     "fontes": [
      "google"
     ],
@@ -16966,7 +16905,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer entregas para o mercado livre",
+    "termo": "como fazer empréstimo do bolsa família",
     "fontes": [
      "google"
     ],
@@ -16986,7 +16925,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer hidratação no cabelo em casa",
+    "termo": "como fazer hambúrguer de carne moída",
     "fontes": [
      "google"
     ],
@@ -17006,7 +16945,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer jejum intermitente para emagrecer",
+    "termo": "como fazer joelho de porco",
     "fontes": [
      "google"
     ],
@@ -17016,7 +16955,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer lasanha",
+    "termo": "como fazer login na conta do google",
     "fontes": [
      "google"
     ],
@@ -17046,7 +16985,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer ovo cozido",
+    "termo": "como fazer o teste de gravidez de farmácia",
     "fontes": [
      "google"
     ],
@@ -17056,7 +16995,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer rabanada",
+    "termo": "como fazer risoto",
     "fontes": [
      "google"
     ],
@@ -17086,7 +17025,7 @@
     "coberto_por": null
    },
    {
-    "termo": "como fazer um",
+    "termo": "como fazer um boletim de ocorrência online",
     "fontes": [
      "google"
     ],
@@ -17127,6 +17066,66 @@
    },
    {
     "termo": "como configurar qual whatsapp abrir",
+    "fontes": [
+     "google"
+    ],
+    "forca": 0.92,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": null
+   },
+   {
+    "termo": "como configurar outro face id no iphone",
+    "fontes": [
+     "google"
+    ],
+    "forca": 0.92,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": "como-configurar-outro-face-id-no-iphone-aparencia-alternativa"
+   },
+   {
+    "termo": "como configurar vscode para c",
+    "fontes": [
+     "google"
+    ],
+    "forca": 0.92,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": null
+   },
+   {
+    "termo": "como configurar comando de voz claro box tv",
+    "fontes": [
+     "google"
+    ],
+    "forca": 0.92,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": null
+   },
+   {
+    "termo": "como configurar bom ar automatico",
+    "fontes": [
+     "google"
+    ],
+    "forca": 0.92,
+    "intencao": "duvida",
+    "tipo_post": "guia",
+    "coberto_por": null
+   },
+   {
+    "termo": "como configurar balanca original line",
+    "fontes": [
+     "google"
+    ],
+    "forca": 0.92,
+    "intencao": "compra",
+    "tipo_post": "review",
+    "coberto_por": null
+   },
+   {
+    "termo": "como configurar bluetooth",
     "fontes": [
      "google"
     ],
