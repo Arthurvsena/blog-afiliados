@@ -187,3 +187,5 @@ Para o PS5, o HyperX Cloud Stinger 2 é a escolha para tiro, e o JBL Quantum 100
 - Se compatibilidade segura vem primeiro, escolha o {{link:jbl-quantum-100m2|JBL Quantum 100M2}}.
 - Se o sofá é longe da TV, o {{link:havit-h2002d|Havit H2002d}} tem o cabo mais longo.
 - Se quer cabo desmontável, veja o {{link:redragon-zeus-lite-h510-lt|Redragon Zeus Lite}}.
+
+Sobre o Havit em detalhe, leia a [análise do headset gamer Havit H2002d](/posts/headset-gamer-havit-h2002d-vale-a-pena/).

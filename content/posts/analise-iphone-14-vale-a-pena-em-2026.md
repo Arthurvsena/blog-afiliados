@@ -1,13 +1,13 @@
 ---
 titulo: "Vale a pena comprar o iPhone 14 em 2026? Só até R$ 3.000"
 slug: analise-iphone-14-vale-a-pena-em-2026
-descricao: "Vale a pena comprar o iPhone 14 em 2026? Está no iOS 27 e tem OLED e IP68, mas usa Lightning, 60 Hz e não tem Apple Intelligence. Veja quanto pagar."
+descricao: "Vale a pena comprar o iPhone 14 em 2026? Só se o preço estiver bem abaixo dos novos: tem iOS 27, OLED e IP68, mas Lightning, 60 Hz e sem Apple Intelligence."
 palavra_chave: "vale a pena comprar o iphone 14 em 2026"
 palavras_secundarias: ["iphone 14 vale a pena em 2026"]
 editoria: analises
 tipo: analise
 publicado: 2026-11-27 10:00
-atualizado: 2026-11-27
+atualizado: 2026-12-09
 fontes:
   - nome: "Canaltech (iPhones compatíveis com o iOS 27)"
     url: "https://canaltech.com.br/apps/apple-divulga-quais-iphones-terao-suporte-ao-ios-27-veja-se-o-seu-esta-na-lista/"
@@ -20,6 +20,7 @@ fontes:
 tags: ["Apple", "iPhone 14", "análise", "iOS 27", "Black Friday"]
 capa_frase: "iPhone 14: o preço decide tudo"
 compartilhar: "iPhone 14 em 2026 só vale abaixo de R$ 3.000: tem Lightning, 60 Hz e não tem Apple Intelligence."
+produtos: [anker-322-usbc-lightning-1m, samsung-ep-ta800-25w]
 faq:
   - pergunta: "Vale a pena comprar o iPhone 14 em 2026?"
     resposta: "Vale se o preço estiver bem abaixo do que se paga por um iPhone mais novo, com nota fiscal e garantia. Segundo o Canaltech, na faixa de R$ 2.900 a R$ 3.100 o modelo de 256 GB é um bom negócio (análise de janeiro de 2026)."
@@ -40,6 +41,10 @@ imagem:
 O iPhone 14 ainda vale a pena em 2026, mas só abaixo de uns R$ 3.000 e se você aceitar tela de 60 Hz, porta Lightning e nenhuma função de Apple Intelligence. Ele está na lista do iOS 27, então o software não é o problema: o preço é. Passou disso, vá de iPhone mais novo.
 
 Não tive o aparelho nas mãos. Esta análise parte da ficha técnica, da lista de compatibilidade do iOS 27 e do que a imprensa especializada publicou.
+
+Se fechar, o iPhone 14 usa Lightning e usado quase nunca vem com cabo. Vale já deixar separado um cabo USB-C para Lightning certificado, como o {{link:anker-322-usbc-lightning-1m|Anker 322}}, e ver o preço dele abaixo:
+
+{{produto:anker-322-usbc-lightning-1m}}
 
 :::veredito
 Bom celular, preço é que decide. Perto de R$ 3.000 e com garantia, o iPhone 14 ainda entrega. Pagando o que se pede em muita loja, não compensa.
@@ -103,7 +108,7 @@ Para não cair em preço inflado na Black Friday, leia [como não cair em preço
 - Confira o IMEI e se o aparelho não está bloqueado pelo iCloud.
 - Exija nota fiscal e garantia da loja.
 - Se você guarda muitas fotos e vídeos, prefira 256 GB.
-- Se o aparelho vier sem cabo, veja o preço do {{link:anker-322-usbc-lightning-1m|Anker 322 USB-C para Lightning}} antes de buscar um genérico sem certificação.
+- Se o aparelho vier sem cabo, prefira um cabo com certificação MFi a um genérico sem selo.
 :::
 
 :::dica Cabo e carregador
@@ -126,7 +131,7 @@ Aparelho usado quase nunca vem com carregador. Um carregador USB-C com Power Del
 
 ## Para quem é e para quem não é
 
-Vale para quem quer entrar no iOS gastando pouco, usa o celular para o básico e aceita a porta Lightning. Já tem um carregador USB-C? Falta só o cabo, e o {{link:anker-322-usbc-lightning-1m|Anker 322}} resolve. Se não tem nenhum, o {{link:samsung-ep-ta800-25w|Samsung de 25 W}} serve para a tomada (confira a compatibilidade na página).
+Vale para quem quer entrar no iOS gastando pouco, usa o celular para o básico e aceita a porta Lightning. Já tem um carregador USB-C? Falta só o cabo (veja a dica acima).
 
 Não vale para quem quer guardar o aparelho por muitos anos, usar a IA da Apple ou já trocou tudo para USB-C.
 

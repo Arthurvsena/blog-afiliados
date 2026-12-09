@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-08",
+  "atualizado": "2026-12-09",
   "nota": "Arquivo do agente marketing. Uma campanha só aparece no site entre inicio e fim (horário de Brasília) e com os banners gerados por scripts/banner.py. Banners e botões levam à página /ofertas/; os links de compra são os de afiliado do data/produtos.csv. link_afiliado da campanha (página de ofertas do Mercado Livre) só entra gerado no Gerador de Links pela skill cadastrar-produtos ou pelo dono.",
   "campanhas": [
     {
@@ -22,14 +22,14 @@
       },
       "produtos": [
         "qcy-t13",
-        "i2go-essential-sound-go",
-        "redmi-buds-6-play",
         "jbl-go-4",
-        "qcy-t13-anc",
+        "redmi-buds-6-play",
         "amazon-echo-dot-5",
-        "jbl-wave-buds-2",
-        "samsung-galaxy-fit3",
-        "qcy-sp2-mini"
+        "qcy-t13-anc",
+        "havit-tw969-lite",
+        "i2go-essential-sound-go",
+        "qcy-sp2-mini",
+        "lenovo-thinkplus-k3-pro"
       ],
       "cupons": [],
       "link_afiliado": "",

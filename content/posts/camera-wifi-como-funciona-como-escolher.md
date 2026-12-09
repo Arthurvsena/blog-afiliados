@@ -139,3 +139,5 @@ Câmera Wi-Fi vale a pena quando você resolve o básico antes: sinal, energia, 
 Se você precisa de câmera externa com microSD e já confirmou o sinal no local, a {{link:intelbras-im5sc|Mibo iM5SC}} cumpre isso. Se vai usar só dentro de casa, IP67 é desnecessário e vale comparar outros modelos. Para ver as ofertas do momento, veja o {{link:intelbras-im5sc|preço da Intelbras Mibo iM5SC}}.
 
 Se o sinal não chega até a câmera, veja [como configurar um repetidor de Wi-Fi](/posts/como-configurar-repetidor-wifi-passo-a-passo/) e onde posicioná-lo.
+
+Quer comparar modelos com áudio? Veja as [melhores câmeras Wi-Fi com áudio](/posts/melhores-cameras-wifi-com-audio/).

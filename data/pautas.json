@@ -5856,9 +5856,10 @@
     "tipo": "lista",
     "produtos_necessarios": 3,
     "motivo": "Termo de casa inteligente com força 2,42 e sem lista; catálogo tem Tapo C200, Tapo C210 e Intelbras IM5 SC.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-24",
-    "viral": 2
+    "viral": 3,
+    "post": "melhores-cameras-wifi-com-audio"
   },
   {
     "id": "carregador-usb-c-notebook-qual-comprar-watts",
@@ -7124,7 +7125,7 @@
     "prioridade": "media",
     "status": "pendente",
     "criada": "2026-12-01",
-    "viral": 2
+    "viral": 3
   },
   {
     "id": "tomada-inteligente-intelbras-vale-a-pena",
@@ -7602,10 +7603,11 @@
     "tipo": "review",
     "produtos_necessarios": 1,
     "motivo": "Termo com Google e ML, cauda longa com modelo ativo no catalogo (havit-h2002d). Variacao \"headset gamer havit\" tem forca 4,03. Linkar melhores-headsets-gamer-baratos.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-04",
-    "viral": 2,
-    "prioridade": "alta"
+    "viral": 3,
+    "prioridade": "alta",
+    "post": "headset-gamer-havit-h2002d-vale-a-pena"
   },
   {
     "id": "carregador-usb-c-samsung-qual-comprar",
@@ -8302,9 +8304,10 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Dúvida recorrente, intenção de resolver; tutorial passo a passo, complementa a pauta da Epson L3250.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-07",
-    "viral": 2
+    "viral": 3,
+    "post": "como-configurar-impressora-imprimir-frente-e-verso"
   },
   {
     "id": "como-configurar-controle-de-portao-eletronico",
@@ -8324,7 +8327,7 @@
     "motivo": "Três variações reais da mesma dúvida; pouca concorrência de grandes portais.",
     "status": "pendente",
     "criada": "2026-12-07",
-    "viral": 2
+    "viral": 3
   },
   {
     "id": "como-configurar-controle-universal-tv-ar",
@@ -8357,7 +8360,8 @@
     "produtos_necessarios": 0,
     "motivo": "Tutorial básico de conta; a variação 'remover conta Google do celular' pedida não existe em palavras.json, cobrir como seção do post.",
     "status": "pendente",
-    "criada": "2026-12-07"
+    "criada": "2026-12-07",
+    "viral": 2
   },
   {
     "id": "atualizacao-android-com-problemas-o-que-fazer",
@@ -8444,8 +8448,9 @@
     "tipo": "analise",
     "produtos_necessarios": 0,
     "motivo": "Linha Poco tem post de HyperOS e fila de Xiaomi; termo sem cobertura. Confirmar modelos vendidos no Brasil.",
-    "status": "pendente",
-    "criada": "2026-12-07"
+    "status": "publicada",
+    "criada": "2026-12-07",
+    "post": "review-celular-poco-vale-a-pena"
   },
   {
     "id": "review-celular-infinix-vale-a-pena",
@@ -8693,5 +8698,153 @@
     "criada": "2026-12-08",
     "viral": 5,
     "post": "the-game-awards-2026-o-que-esperar-anuncios-witcher-4"
+  },
+  {
+    "id": "golpe-pacote-retido-correios-taxa-pix-natal-como-identificar",
+    "titulo": "Golpe do pacote retido dos Correios volta no Natal: taxa por Pix é falsa, veja como checar",
+    "palavra_chave": "golpe pix o que fazer",
+    "secundarias": [
+      "golpe pix falso",
+      "golpe pix devolução"
+    ],
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Correios - Segurança, mensagens falsas sobre encomendas",
+        "url": "https://www.correios.com.br"
+      },
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/curiosidades/2026/12/06/golpe-do-pacote-retido-volta-no-fim-de-ano-mensagens-falsas-em-nome-dos-correios-cobram-taxa-via-pix-para-liberar-encomendas-que-nunca-existiram"
+      },
+      {
+        "nome": "O Liberal",
+        "url": "https://www.oliberal.com/brasil/black-friday-golpe-cobra-taxa-para-retirada-de-compras-saiba-como-se-proteger-1.1202117"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Pico de compras de Natal; liga ao termo 'golpe pix o que fazer' (forca 1,83) e ao MED de 80 dias. Redator: achar o link exato da página de segurança dos Correios antes de citar.",
+    "status": "publicada",
+    "criada": "2026-12-09",
+    "viral": 5,
+    "post": "golpe-pacote-retido-correios-taxa-pix-natal-como-identificar"
+  },
+  {
+    "id": "hollow-knight-silksong-sea-of-sorrow-11-dezembro-expansao-gratis-como-jogar",
+    "titulo": "Silksong: expansão grátis Sea of Sorrow chega dia 11 de dezembro; o que se sabe",
+    "palavra_chave": "hollow knight silksong sea of sorrow",
+    "secundarias": [],
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Gematsu",
+        "url": "https://gematsu.com/2026/11/hollow-knight-silksong-free-expansion-sea-of-sorrow-launches-december-11"
+      },
+      {
+        "nome": "Rolling Stone Brasil",
+        "url": "https://rollingstone.com.br/?p=331994"
+      },
+      {
+        "nome": "Insider Gaming Brasil",
+        "url": "https://insider-gaming.com/br/team-cherry-anuncia-hollow-knight-silksong-sea-of-sorrow-primeira-expansao-do-jogo/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Lançamento em 2 dias, grátis para quem tem o jogo, várias plataformas incl. Switch 2. Fonte primária da Team Cherry não encontrada: redator tentar o post oficial; horário não confirmado.",
+    "status": "publicada",
+    "criada": "2026-12-09",
+    "viral": 4,
+    "post": "hollow-knight-silksong-sea-of-sorrow-11-dezembro-expansao-gratis"
+  },
+  {
+    "id": "claude-app-apple-watch-conversa-por-voz-planos-gratis-como-usar",
+    "titulo": "Claude ganha app no Apple Watch com conversa por voz: quem pode usar e o que precisa",
+    "palavra_chave": "claude ia como usar",
+    "secundarias": [],
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "Fast Company Brasil",
+        "url": "https://fastcompanybrasil.com/ia/anthropic-lanca-aplicativo-claude-apple-watch/"
+      },
+      {
+        "nome": "Android Headlines",
+        "url": "https://www.androidheadlines.com/2026/12/claude-app-apple-watch-launch.html"
+      },
+      {
+        "nome": "Anthropic - notas de versão dos apps",
+        "url": "https://docs.anthropic.com/pt/release-notes/claude-apps"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Termos 'claude ia como usar' (1,75) e 'claude ia de graça' (1,92); funciona no plano grátis, exige watchOS 26. Lançamento em 01/12: ângulo de serviço (requisitos, login a cada 14 dias).",
+    "status": "publicada",
+    "criada": "2026-12-09",
+    "viral": 3,
+    "post": "claude-apple-watch-app-voz-plano-gratis"
+  },
+  {
+    "id": "celulares-vendas-caem-22-por-cento-brasil-memoria-counterpoint-preco-vai-subir",
+    "titulo": "Vendas de celular caem 22% no Brasil no 3º trimestre por causa da memória: o que muda no preço",
+    "palavra_chave": "celular mais caro 2026",
+    "secundarias": [],
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Counterpoint Research",
+        "url": "https://counterpointresearch.com/jp/insights/brazil-smartphone-shipments-decline-11-yoy-in-signaling-potential-double-digit"
+      },
+      {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/vendas-de-celulares-devem-registrar-queda-recorde-em-2026/"
+      },
+      {
+        "nome": "Oficina da Net",
+        "url": "https://www.oficinadanet.com.br/mercadotech/74550-mercado-brasileiro-celular-despenca-2026"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Memória passou a 54% do custo de componentes de um celular básico (Counterpoint); afeta quem vai trocar de celular. Redator: o link Counterpoint é do relatório do 1º semestre (-11%); usar o -22% do 3T só conforme a fonte aberta; 'recorde' de baixa é global, não do Brasil.",
+    "status": "publicada",
+    "criada": "2026-12-09",
+    "viral": 4,
+    "post": "celular-mais-caro-2026-remessas-caem-22-brasil-memoria"
+  },
+  {
+    "id": "preco-consoles-sobe-memoria-ia-ps5-brasil-xbox-switch-2-o-que-esperar",
+    "titulo": "Consoles ficam mais caros por causa da memória de IA: PS5 no Brasil e o que esperar de Xbox e Switch 2",
+    "palavra_chave": "preço ps5 brasil",
+    "secundarias": [],
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/01/games-e-consoles/preco-dos-consoles-ia-memoria"
+      },
+      {
+        "nome": "Tecmundo",
+        "url": "https://www.tecmundo.com.br/voxel/503898-sony-anuncia-grande-aumento-de-preco-no-ps5-e-playstation-portal-veja-novos-valores.htm"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/black-friday-quanto-vale-a-pena-pagar-playstation-5/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "PS5 R$ 5.099,90, Digital R$ 4.599,90, Pro R$ 7.499,90, Portal R$ 1.899,90 (preços sugeridos desde abril); Xbox Series X US$ 799,99; Switch 2 US$ 499,99; Nintendo sinaliza novos aumentos. Base é de 01/12: confirmar preços nas outras fontes antes de publicar, preço sempre com data.",
+    "status": "publicada",
+    "criada": "2026-12-09",
+    "viral": 4,
+    "post": "preco-ps5-brasil-memoria-ia-xbox-switch-2-o-que-esperar"
   }
 ]

@@ -2,6 +2,106 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-09 · Golpe Pix falso dos Correios: taxa de pacote retido no Natal
+Link: https://nexustechai.com.br/posts/golpe-pacote-retido-correios-taxa-pix-natal-como-identificar/
+- WhatsApp: Recebeu aviso dos Correios cobrando taxa por Pix? É golpe: a empresa não manda link de pagamento. Se já pagou, peça o MED ao banco em até 80 dias. https://nexustechai.com.br/posts/golpe-pacote-retido-correios-taxa-pix-natal-como-identificar/
+- X: Correios não cobram taxa de pacote retido por link de Pix. Golpe dá 15 min para pagar R$ 67,69. Se pagou, peça o MED em até 80 dias. https://nexustechai.com.br/posts/golpe-pacote-retido-correios-taxa-pix-natal-como-identificar/
+- Instagram (legenda): Pacote retido nos Correios com taxa por Pix?
+A mensagem dá 15 minutos para pagar. É golpe.
+Os Correios dizem que não mandam link de pagamento.
+Se já pagou, ligue para o banco e peça o MED (até 80 dias).
+Confira só em correios.com.br. Mande para quem está esperando presente.
+#golpedopix #correios #seguranca
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Chegou mensagem dos Correios cobrando taxa? Pare.' Fatos: 1) a taxa por Pix com link é golpe, os Correios dizem que não enviam link de pagamento; 2) a página falsa dá 15 minutos e cobra R$ 67,69; 3) se pagou, peça o MED ao banco em até 80 dias. Chamada: guia completo no link da bio.
+
+## 2026-12-09 · Hollow Knight Silksong Sea of Sorrow chega dia 11, grátis
+Link: https://nexustechai.com.br/posts/hollow-knight-silksong-sea-of-sorrow-11-dezembro-expansao-gratis/
+- WhatsApp: Silksong ganha expansão grátis sexta (11/12): Sea of Sorrow leva você ao oceano de Pharloom. Quem tem o jogo não paga nada. https://nexustechai.com.br/posts/hollow-knight-silksong-sea-of-sorrow-11-dezembro-expansao-gratis/
+- X: A expansão Sea of Sorrow, de Hollow Knight Silksong, sai sexta (11/12) e é grátis para quem tem o jogo. Ilhas, chefes e músicas novas. Horário ainda não confirmado. https://nexustechai.com.br/posts/hollow-knight-silksong-sea-of-sorrow-11-dezembro-expansao-gratis/
+- Instagram (legenda): Silksong ganha expansão grátis nesta sexta.
+Sea of Sorrow leva ao oceano esquecido de Pharloom, com ilhas, fortes e chefes novos.
+Quem já tem o jogo não paga nada.
+Horário e plataformas do dia 1 ainda não foram confirmados.
+#silksong #hollowknight #games
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Silksong ganha expansão grátis sexta.' Fatos: 1) Sea of Sorrow sai dia 11; 2) é grátis para quem tem o jogo; 3) traz ilhas, chefes e músicas novas de Christopher Larkin. Chamada: detalhes no link da bio.
+
+## 2026-12-09 · Celular mais caro em 2026: remessas caem 22% no Brasil
+Link: https://nexustechai.com.br/posts/celular-mais-caro-2026-remessas-caem-22-brasil-memoria/
+- WhatsApp: Brasil recebeu 22% menos celulares no 3º tri. A culpa é do chip de memória, e a pressão no preço pode ir até 2027. https://nexustechai.com.br/posts/celular-mais-caro-2026-remessas-caem-22-brasil-memoria/
+- X: O Brasil recebeu 22% menos celulares no 3º trimestre, diz a Counterpoint. Motivo: memória cara e escassa. Pressão no preço deve durar até 2027. Mede remessas, não vendas. https://nexustechai.com.br/posts/celular-mais-caro-2026-remessas-caem-22-brasil-memoria/
+- Instagram (legenda): Celular mais caro em 2026 não é impressão.
+Brasil recebeu 22% menos aparelhos no 3º tri (Counterpoint).
+Causa: chips de memória escassos e caros.
+Pensa em trocar? Pesquise preço antes.
+#celular #tecnologia #preco
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Seu próximo celular pode custar mais.' Fatos: 1) remessas ao Brasil caíram 22% no 3º tri; 2) a causa é a memória; 3) alívio só em 2027. Chamada: matéria no link da bio.
+
+## 2026-12-09 · Preço PS5 Brasil: R$ 5.099,90 e o que vem em Xbox e Switch 2
+Link: https://nexustechai.com.br/posts/preco-ps5-brasil-memoria-ia-xbox-switch-2-o-que-esperar/
+- WhatsApp: PS5 com leitor: R$ 5.099,90 (preço sugerido pela Sony desde abril). A Microsoft avisa que a memória vai encarecer mais. https://nexustechai.com.br/posts/preco-ps5-brasil-memoria-ia-xbox-switch-2-o-que-esperar/
+- X: PS5 no Brasil: R$ 5.099,90 (com leitor), R$ 4.599,90 (Digital), R$ 7.499,90 (Pro), preços sugeridos desde abril. Xbox e Switch 2 também subiram lá fora. https://nexustechai.com.br/posts/preco-ps5-brasil-memoria-ia-xbox-switch-2-o-que-esperar/
+- Instagram (legenda): Quanto custa o PS5 no Brasil?
+Com leitor: R$ 5.099,90. Digital: R$ 4.599,90. Pro: R$ 7.499,90.
+São preços sugeridos pela Sony desde abril.
+A Microsoft diz que a memória deve encarecer até 2027.
+#ps5 #games #preco
+- TikTok/Reels (roteiro de 20 s): Gancho: 'PS5 custa R$ 5.099,90 no Brasil.' Fatos: 1) Digital R$ 4.599,90 e Pro R$ 7.499,90; 2) preço sugerido desde abril; 3) memória cara pressiona Xbox e Switch 2. Chamada: link da bio.
+
+## 2026-12-09 · Claude IA como usar no Apple Watch: voz, grátis e requisitos
+Link: https://nexustechai.com.br/posts/claude-apple-watch-app-voz-plano-gratis/
+- WhatsApp: O Claude ganhou app para Apple Watch, com conversa por voz no pulso. Funciona até no plano grátis, com watchOS 26. https://nexustechai.com.br/posts/claude-apple-watch-app-voz-plano-gratis/
+- X: O Claude agora tem app para Apple Watch, com voz, em todos os planos (inclusive o grátis). Pede watchOS 26 e reautenticação a cada 14 dias. https://nexustechai.com.br/posts/claude-apple-watch-app-voz-plano-gratis/
+- Instagram (legenda): Claude no pulso: o app do Apple Watch chegou.
+Conversa por voz, em todos os planos, até o grátis.
+Precisa de watchOS 26 e iPhone atualizado.
+A cada 14 dias, chegue perto do iPhone para renovar o login.
+#claude #applewatch #ia
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Dá para falar com IA no relógio.' Fatos: 1) app do Claude para Apple Watch; 2) funciona no plano grátis; 3) exige watchOS 26. Chamada: passo a passo no link da bio.
+
+## 2026-12-09 · Como configurar para imprimir frente e verso no Windows
+Link: https://nexustechai.com.br/posts/como-configurar-impressora-imprimir-frente-e-verso/
+- WhatsApp: Quer gastar metade do papel? Veja como imprimir frente e verso no Windows, mesmo sem duplex automático. https://nexustechai.com.br/posts/como-configurar-impressora-imprimir-frente-e-verso/
+- X: Imprimir frente e verso no Windows: ache a opção de dois lados (duplex). Sem duplex automático, o Windows pede para virar as folhas. Passo a passo no link. https://nexustechai.com.br/posts/como-configurar-impressora-imprimir-frente-e-verso/
+- Instagram (legenda): Como imprimir frente e verso no Windows.
+Duplex é o nome técnico de dois lados.
+Sem unidade automática, dá para virar a folha à mão.
+Opção sumiu? O post mostra onde conferir o driver.
+#impressora #windows #dicas
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Você está gastando o dobro de papel.' Fatos: 1) duplex = frente e verso; 2) vale no automático ou manual; 3) opção sumiu, confira o driver. Chamada: tutorial no link da bio.
+
+## 2026-12-09 · Review celular Poco: vale a pena no Brasil? Análise da linha
+Link: https://nexustechai.com.br/posts/review-celular-poco-vale-a-pena/
+- WhatsApp: Poco vale a pena? O X8 Pro tem chip topo de linha e 6.500 mAh, mas o preço de lançamento foi alto. Só compensa em oferta. https://nexustechai.com.br/posts/review-celular-poco-vale-a-pena/
+- X: Poco vale a pena no Brasil? O X8 Pro traz Dimensity 8500 Ultra e bateria de 6.500 mAh, mas lançou caro. Sem carregamento sem fio. Compensa em oferta. https://nexustechai.com.br/posts/review-celular-poco-vale-a-pena/
+- Instagram (legenda): Poco vale a pena no Brasil?
+X8 Pro: chip Dimensity 8500 Ultra e bateria de 6.500 mAh.
+Mas o preço de lançamento foi alto e não tem carga sem fio.
+Só compensa em oferta.
+#poco #xiaomi #celular
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Poco é bom, mas por qual preço?' Fatos: 1) X8 Pro tem 6.500 mAh; 2) chip topo de linha; 3) lançamento caro. Chamada: análise no link da bio.
+
+## 2026-12-09 · Headset gamer Havit H2002d vale a pena? Review pela ficha
+Link: https://nexustechai.com.br/posts/headset-gamer-havit-h2002d-vale-a-pena/
+- WhatsApp: Havit H2002d: com fio, drivers de 53 mm, P3 e nota 4,9 em quase 30 mil avaliações. Análise pela ficha, sem teste. https://nexustechai.com.br/posts/headset-gamer-havit-h2002d-vale-a-pena/
+- X: Headset Havit H2002d vale a pena? Com fio, drivers de 53 mm e P3, nota 4,9 em quase 30 mil avaliações. Sem áudio espacial. Análise pela ficha. https://nexustechai.com.br/posts/headset-gamer-havit-h2002d-vale-a-pena/
+- Instagram (legenda): Headset gamer barato: o Havit H2002d vale?
+Drivers de 53 mm, plugue P3, microfone destacável.
+Nota 4,9 em quase 30 mil avaliações.
+Não é sem fio e não tem áudio espacial.
+#headset #gamer #havit
+- TikTok/Reels (roteiro de 20 s): Gancho: 'O headset que todo mundo compra.' Fatos: 1) 53 mm; 2) P3, funciona em PC e console; 3) nota 4,9. Chamada: link da bio.
+
+## 2026-12-09 · Câmera wifi com audio: as 3 melhores para casa em 2026
+Link: https://nexustechai.com.br/posts/melhores-cameras-wifi-com-audio/
+- WhatsApp: Câmera Wi-Fi com áudio nem sempre fala: algumas só escutam. Veja Tapo C200, C210 e Intelbras iM5 SC. https://nexustechai.com.br/posts/melhores-cameras-wifi-com-audio/
+- X: Câmera Wi-Fi com áudio nem sempre fala: algumas só têm microfone. Tapo C200 e C210 falam; a Intelbras iM5 SC só cita microfone. Comparativo no link. https://nexustechai.com.br/posts/melhores-cameras-wifi-com-audio/
+- Instagram (legenda): Câmera com áudio fala ou só escuta?
+Tapo C200 e C210: microfone e alto-falante.
+Intelbras iM5 SC: externa, mas só cita microfone.
+Sem cartão microSD, só vê ao vivo.
+#cameras #casainteligente #tapo
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Sua câmera só escuta?' Fatos: 1) áudio bidirecional é outra coisa; 2) Tapo fala, iM5 SC só escuta; 3) cartão microSD grava. Chamada: guia no link da bio.
+
 ## 2026-12-08 · Melhores caixa de som Bluetooth custo benefício de presente
 Link: https://nexustechai.com.br/posts/presente-natal-caixa-som-bluetooth-ate-100-reais/
 - WhatsApp: Vai dar caixa de som de presente? 2 W e 10 W não são do mesmo mundo. A i2GO tem 10 W e nota 4,7 em 1.039 avaliações; tem opção para viagem e para bolso: https://nexustechai.com.br/posts/presente-natal-caixa-som-bluetooth-ate-100-reais/
@@ -347,231 +447,3 @@ Link: https://nexustechai.com.br/posts/spotify-wrapped-2026-como-ver-audio-twin-
   Novidade: o Audio Twin acha seu gêmeo musical em outro canto do mundo. Link na bio.
   #spotifywrapped #spotify #musica
 - TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu Spotify Wrapped 2026 já saiu." [2-8 s] Atualize o app e abra o Wrapped no topo do Início. [8-14 s] Novo: Audio Twin, seu gêmeo musical no mundo. [14-17 s] Cuidado com site que promete Wrapped e pede senha. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-05 · Atualizar iOS no WhatsApp e Telegram: o alerta e como fazer
-Link: https://nexustechai.com.br/posts/whatsapp-telegram-ios-desatualizado-malware-site-como-atualizar/
-- WhatsApp: WhatsApp e Telegram pedem: atualize o iOS do iPhone. Segundo o Canaltech, uma falha deixa um site malicioso infectar o aparelho. Passo a passo: https://nexustechai.com.br/posts/whatsapp-telegram-ios-desatualizado-malware-site-como-atualizar/
-- X: WhatsApp e Telegram pedem que donos de iPhone atualizem o iOS: falha permite malware só de abrir um site, segundo o Canaltech. Atualizar o app não resolve. Passo a passo: https://nexustechai.com.br/posts/whatsapp-telegram-ios-desatualizado-malware-site-como-atualizar/
-- Instagram (legenda): Atenção, dono de iPhone: atualize o iOS.
-  WhatsApp e Telegram deram o alerta: uma falha permite infectar o aparelho por um site.
-  Atualizar o app não resolve, tem que ser o sistema. Leva uns 20 minutos. Link na bio.
-  #iphone #whatsapp #seguranca
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "WhatsApp e Telegram mandam atualizar o iPhone." [2-8 s] Uma falha no iOS deixa um site infectar o aparelho. [8-14 s] Atualizar o app não resolve: é o sistema. [14-17 s] Ajustes > Geral > Atualização de Software. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-05 · Jogos grátis Epic Games 2026: Natal começa dia 10/12
-Link: https://nexustechai.com.br/posts/epic-games-jogos-gratis-natal-10-dezembro-2026-como-resgatar/
-- WhatsApp: Os jogos grátis de Natal da Epic começam dia 10/12 e o primeiro é segredo. Prepare a conta e atualize o launcher: https://nexustechai.com.br/posts/epic-games-jogos-gratis-natal-10-dezembro-2026-como-resgatar/
-- X: Jogos grátis de Natal da Epic Games começam quinta, 10/12, com o primeiro título em segredo. Basta uma conta gratuita. O que se sabe e como resgatar: https://nexustechai.com.br/posts/epic-games-jogos-gratis-natal-10-dezembro-2026-como-resgatar/
-- Instagram (legenda): Os jogos grátis de Natal da Epic começam dia 10/12.
-  O primeiro é segredo: a loja abriu uma contagem regressiva.
-  Basta conta gratuita. Atualize o launcher antes. Link na bio.
-  #epicgames #jogosgratis #pc
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Epic vai dar jogo grátis de Natal dia 10/12." [2-8 s] O primeiro jogo é um mistério. [8-14 s] Em 2025 foram 17 jogos, segundo o Canaltech. [14-17 s] Basta ter conta gratuita. Link na bio. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-04 · Mi Band ou Redmi Watch: qual vale mais a pena em 2026
-Link: https://nexustechai.com.br/posts/mi-band-ou-redmi-watch-qual-comprar/
-- WhatsApp: Mi Band 10 ou Redmi Watch 5 Active? A Band 10 tem AMOLED e até 3 semanas de bateria; o Redmi Watch tem chamada Bluetooth e tela de 2". Qual levar: https://nexustechai.com.br/posts/mi-band-ou-redmi-watch-qual-comprar/
-- X: Mi Band 10 ou Redmi Watch 5 Active? Band: AMOLED e até 3 semanas de bateria. Redmi Watch: tela de 2" e chamadas Bluetooth confirmadas. Comparativo com quem deve levar cada um: https://nexustechai.com.br/posts/mi-band-ou-redmi-watch-qual-comprar/
-- Instagram (legenda): Mi Band ou Redmi Watch, qual comprar?
-  Band 10: tela AMOLED e até 3 semanas de bateria.
-  Redmi Watch 5 Active: tela de 2" e chamadas Bluetooth.
-  Três perguntas resolvem a escolha. Link na bio.
-  #miband #redmiwatch #smartband
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Mi Band ou Redmi Watch: qual comprar?" [2-8 s] A Band 10 tem AMOLED e até 3 semanas de bateria. [8-14 s] O Redmi Watch 5 Active tem tela de 2" e atende chamada pelo pulso. [14-17 s] Odeia carregar? Band. Atende ligação no pulso? Redmi Watch. [17-20 s] "Comparativo completo no link da bio."
-
-## 2026-12-04 · Carregador USB-C Samsung: qual comprar e quantos watts usar
-Link: https://nexustechai.com.br/posts/carregador-usb-c-samsung-qual-comprar/
-- WhatsApp: Antes de comprar carregador pro Galaxy: A07 e A16 carregam a 25 W, A56 e A36 a 45 W. Mais watts não deixa mais rápido. Veja qual levar: https://nexustechai.com.br/posts/carregador-usb-c-samsung-qual-comprar/
-- X: Galaxy A07 e A16 aceitam 25 W; A36 e A56, 45 W. Carregador de potência maior não acelera nada, o celular puxa só o que aguenta. Guia com qual comprar e o cabo certo: https://nexustechai.com.br/posts/carregador-usb-c-samsung-qual-comprar/
-- Instagram (legenda): Vai comprar carregador pro seu Galaxy?
-  Galaxy A07 e A16: 25 W. A36 e A56: 45 W.
-  Pagar por mais watts que o celular aceita é dinheiro jogado fora.
-  Veja o carregador certo para cada modelo, e o cabo que não limita a carga. Link na bio.
-  #samsung #galaxy #carregador
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Carregador de 45 W deixa seu Galaxy mais rápido? Depende." [2-8 s] A07 e A16 aceitam 25 W; A36 e A56 chegam a 45 W. [8-14 s] O celular puxa só o que aguenta, então mais watts não acelera. [14-17 s] E cabo fraco limita qualquer carregador. [17-20 s] "Guia completo no link da bio."
-
-## 2026-12-04 · Mi Band: como conectar ao celular (Android e iPhone)
-Link: https://nexustechai.com.br/posts/mi-band-como-conectar-celular/
-- WhatsApp: Mi Band 10 não conecta? Use o app Mi Fitness, não o Zepp Life (a Xiaomi diz que não é compatível). Passo a passo para Android e iPhone: https://nexustechai.com.br/posts/mi-band-como-conectar-celular/
-- X: Mi Band 10 não pareia? O app certo é o Mi Fitness; segundo a Xiaomi, a Smart Band 10 não é compatível com o Zepp Life. Passo a passo para Android e iPhone e o que fazer se falhar: https://nexustechai.com.br/posts/mi-band-como-conectar-celular/
-- Instagram (legenda): Mi Band não conecta no celular?
-  Baixou o Zepp Life? Esse é o app errado para a Mi Band 10.
-  Use o Mi Fitness, entre com a conta Xiaomi e toque no check da pulseira.
-  Vale para Android e iPhone.
-  #miband #xiaomi #smartband
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Sua Mi Band não conecta? Pode ser o app errado." [2-8 s] A Mi Band 10 só funciona com o Mi Fitness, não com o Zepp Life. [8-14 s] Entre com a conta Xiaomi, adicione o dispositivo e toque no check da pulseira. [14-17 s] No iPhone tem uma confirmação extra em Parear. [17-20 s] "Passo a passo no link da bio."
-
-## 2026-12-04 · Instagram IA rótulo: foto de IA sem aviso perde alcance
-Link: https://nexustechai.com.br/posts/instagram-rotulo-ia-imagem-realista-alcance-limitado-regra-2-dezembro/
-- WhatsApp: O Instagram passou a limitar o alcance de foto realista feita com IA sem rótulo (regra de 2/12). Quem repete pode sair das recomendações. Como rotular: https://nexustechai.com.br/posts/instagram-rotulo-ia-imagem-realista-alcance-limitado-regra-2-dezembro/
-- X: Instagram agora limita o alcance de imagem fotorrealista de IA sem rótulo, e quem repete o erro pode perder as recomendações do perfil. Ainda não está claro se vale no Brasil. Como rotular: https://nexustechai.com.br/posts/instagram-rotulo-ia-imagem-realista-alcance-limitado-regra-2-dezembro/
-- Instagram (legenda): Postou foto feita com IA sem avisar?
-  Desde 2/12 o Instagram limita o alcance de imagem realista sem rótulo.
-  Reincidente pode perder as recomendações do perfil.
-  Rotular leva um toque na hora de publicar.
-  #instagram #inteligenciaartificial #criadoresdeconteudo
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Foto de IA sem rótulo agora perde alcance no Instagram." [2-8 s] A regra vale desde 2 de dezembro e inclui imagem fotorrealista. [8-14 s] Quem repete pode sair das recomendações. [14-17 s] Ainda sem confirmação para o Brasil. [17-20 s] "Como rotular no link da bio."
-
-## 2026-12-04 · Messenger Kids vira perfil no Messenger e pais veem mais
-Link: https://nexustechai.com.br/posts/messenger-kids-vira-messenger-pais-veem-mais-mensagens-limite-diario/
-- WhatsApp: O Messenger Kids vai virar perfil dentro do Messenger: pais passam a ver texto, áudio e GIF dos filhos e a definir limite diário. Sem data para o Brasil. https://nexustechai.com.br/posts/messenger-kids-vira-messenger-pais-veem-mais-mensagens-limite-diario/
-- X: Messenger Kids deixa de ser app separado: pais passam a ver texto, áudio e GIF e a definir limite diário de uso. Conversas seguem sem criptografia de ponta a ponta. Sem data para o Brasil: https://nexustechai.com.br/posts/messenger-kids-vira-messenger-pais-veem-mais-mensagens-limite-diario/
-- Instagram (legenda): Seu filho usa o Messenger Kids? Vai mudar.
-  Pais passam a ver texto, áudio e GIF das conversas.
-  Também dá para definir limite diário de uso.
-  A Meta ainda não deu data para o Brasil.
-  #messengerkids #controleparental #meta
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu filho usa o Messenger Kids? Os pais vão ver mais." [2-8 s] O app vira perfil dentro do Messenger. [8-14 s] Pais veem texto, áudio e GIF e definem limite diário. [14-17 s] Mas sem criptografia e sem data para o Brasil. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-04 · Novo iPhone 17 é bom? É o mais buscado do Google em 2026
-Link: https://nexustechai.com.br/posts/iphone-17-celular-mais-buscado-google-2026-brasil/
-- WhatsApp: O iPhone 17 é o celular mais buscado do Google no Brasil em 2026 (4º entre 100 produtos). O iPhone 18, que nem saiu, está em 22º. Lista completa: https://nexustechai.com.br/posts/iphone-17-celular-mais-buscado-google-2026-brasil/
-- X: iPhone 17 é o celular mais buscado do Google Brasil em 2026: 4º lugar geral, atrás de Minecraft, passagens e PS5. O iPhone 18, ainda não lançado, aparece em 22º. Ranking mede busca, não venda: https://nexustechai.com.br/posts/iphone-17-celular-mais-buscado-google-2026-brasil/
-- Instagram (legenda): O iPhone 17 é o celular mais buscado do Google no Brasil em 2026.
-  4º lugar entre 100 produtos.
-  O iPhone 18, que nem existe ainda, aparece em 22º.
-  Mas atenção: ranking de busca mede curiosidade, não venda.
-  #iphone17 #apple #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "O celular mais buscado do Google no Brasil é este." [2-8 s] iPhone 17, 4º lugar entre 100 produtos de 2026. [8-14 s] O iPhone 18, que nem foi lançado, já está em 22º. [14-17 s] Mas o ranking mede curiosidade, não vendas. [17-20 s] "Lista dos 10 celulares no link da bio."
-
-## 2026-12-04 · Android atualização mais recente: o que vale no Brasil
-Link: https://nexustechai.com.br/posts/android-atualizacao-mais-recente-drop-dezembro-2026/
-- WhatsApp: O Drop de dezembro do Android traz o Tap to Share (encostar dois celulares para enviar), mas exige Android 17 e a Samsung ainda não tem data. O que vale aqui: https://nexustechai.com.br/posts/android-atualizacao-mais-recente-drop-dezembro-2026/
-- X: Android de dezembro: Tap to Share (envio por toque), criador de vídeos no Google Fotos e painel do Grupo Familiar. Tap to Share pede Android 17 e a Samsung ficou sem data. O que vale no Brasil: https://nexustechai.com.br/posts/android-atualizacao-mais-recente-drop-dezembro-2026/
-- Instagram (legenda): O Android de dezembro deixa você enviar arquivos só encostando dois celulares.
-  É o Tap to Share, que exige Android 17.
-  Samsung ainda está sem data, segundo o Google.
-  Fotos e Grupo Familiar já chegam a quase todo mundo.
-  #android #google #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu Android agora envia arquivo só encostando no outro." [2-8 s] É o Tap to Share, do Drop de dezembro: fotos, vídeos e contatos por toque. [8-14 s] Mas exige Android 17, e a Samsung está "em breve", sem data. [14-17 s] O criador de vídeos do Google Fotos já vale para todos. [17-20 s] "Lista completa no link da bio."
-
-## 2026-12-04 · Meta Muse chega ao Brasil: agente de IA grátis, no WhatsApp
-Link: https://nexustechai.com.br/posts/meta-muse-brasil-agente-ia-gratis-whatsapp/
-- WhatsApp: A Meta lançou no Brasil o Muse, agente de IA grátis (maiores de 18) que faz tarefas por você e pede aprovação antes de mandar e-mail ou comprar. Antes de conectar conta, leia: https://nexustechai.com.br/posts/meta-muse-brasil-agente-ia-gratis-whatsapp/
-- X: Meta Muse chegou ao Brasil: agente de IA que age por você (e-mail, preços, viagens), grátis na maior parte do uso. Pede aprovação antes de comprar. Nos EUA houve falhas de privacidade: https://nexustechai.com.br/posts/meta-muse-brasil-agente-ia-gratis-whatsapp/
-- Instagram (legenda): A Meta lançou o Muse no Brasil.
-  É um agente de IA que faz tarefas, não só responde.
-  Grátis na maior parte do uso, para maiores de 18.
-  Pede sua aprovação antes de enviar e-mail ou comprar.
-  #meta #inteligenciaartificial #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "A Meta lançou no Brasil uma IA que faz tarefas por você." [2-8 s] O Muse manda e-mail, compara preço e busca voo, e é grátis na maior parte do uso. [8-14 s] Ações sensíveis pedem sua aprovação, mas nos EUA já houve falha de privacidade. [14-17 s] Dica: não conecte banco nem e-mail de trabalho de cara. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-03 · Caixa de som Bluetooth potente: 10 W RMS, IPX7 e bateria
-Link: https://nexustechai.com.br/posts/caixa-de-som-bluetooth-potente-o-que-olhar/
-- WhatsApp: Watts na caixa Bluetooth enganam: só vale RMS. E IPX7 não é para deixar na piscina. O que olhar na ficha: https://nexustechai.com.br/posts/caixa-de-som-bluetooth-potente-o-que-olhar/
-- X: Caixa Bluetooth potente: confira se o watt é RMS (PMPO é pico e engana), se tem classe IP (IPX7 = imersão temporária) e a bateria, que é teto, não promessa: https://nexustechai.com.br/posts/caixa-de-som-bluetooth-potente-o-que-olhar/
-- Instagram (legenda): Watt grande na embalagem não quer dizer caixa potente.
-  RMS é a potência contínua; PMPO é pico e engana.
-  IPX7 aguenta respingo e mergulho acidental, não piscina o dia todo.
-  A bateria do anúncio é o teto, com volume alto ela cai.
-  #caixadesom #bluetooth #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Esse número na caixa de som é mentira." [2-8 s] PMPO é pico de um instante; o que vale é o RMS. [8-14 s] IPX7 aguenta respingo e mergulho acidental, não piscina. [14-17 s] Bateria do anúncio é o teto, com volume alto cai. [17-20 s] "Guia completo no link da bio."
-
-## 2026-12-03 · Mi Band 10 vale a pena? Até 3 semanas de bateria, sem GPS
-Link: https://nexustechai.com.br/posts/xiaomi-smart-band-10-vale-a-pena/
-- WhatsApp: Mi Band 10: tela AMOLED, até 21 dias de bateria (condição ideal, diz a Xiaomi) e 5 ATM. A ficha não lista GPS. Vale a pena? https://nexustechai.com.br/posts/xiaomi-smart-band-10-vale-a-pena/
-- X: Mi Band 10: AMOLED de 1,72 pol., até 21 dias de bateria, 5 ATM e compatível com iPhone. A página da Xiaomi Brasil não lista GPS. Veja para quem serve: https://nexustechai.com.br/posts/xiaomi-smart-band-10-vale-a-pena/
-- Instagram (legenda): Mi Band 10 vale a pena?
-  Tela AMOLED de 1,72 pol. e até 21 dias de bateria, segundo a Xiaomi.
-  Resiste a 5 ATM e funciona com Android e iPhone.
-  Ponto fraco: a ficha brasileira não lista GPS.
-  #miband10 #xiaomi #smartband
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Mi Band 10 vale a pena?" [2-8 s] AMOLED de 1,72 pol. e até 21 dias de bateria, no cenário ideal. [8-14 s] 5 ATM e funciona com iPhone, mas a ficha não lista GPS. [14-17 s] Serve para o dia a dia, não para corrida sem celular. [17-20 s] "Análise completa no link da bio."
-
-## 2026-12-03 · GTA 6 Steam: receita cai 2,7% em novembro, diz Alinea
-Link: https://nexustechai.com.br/posts/gta-6-steam-receita-novembro-queda-alinea/
-- WhatsApp: A Steam teria faturado 2,7% menos em novembro (US$ 1,59 bi), e a Alinea culpa o GTA 6 nos consoles. É estimativa, a Valve não divulga receita: https://nexustechai.com.br/posts/gta-6-steam-receita-novembro-queda-alinea/
-- X: Segundo a Alinea, a receita da Steam caiu 2,7% em novembro (US$ 1,59 bi vs US$ 1,63 bi). Motivo apontado: GTA 6 só nos consoles. É estimativa, não dado da Valve: https://nexustechai.com.br/posts/gta-6-steam-receita-novembro-queda-alinea/
-- Instagram (legenda): O GTA 6 pode ter tirado dinheiro da Steam.
-  A Alinea estima US$ 1,59 bi em novembro, 2,7% abaixo de 2025.
-  O analista chama de "soluço passageiro": o ano segue perto do recorde.
-  Atenção: a Valve não divulga receita, é estimativa.
-  #gta6 #steam #games
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "O GTA 6 derrubou a Steam?" [2-8 s] Segundo a Alinea, a receita de novembro caiu 2,7%, para US$ 1,59 bi. [8-14 s] A culpa seria do jogo só nos consoles; o ano segue perto do recorde. [14-17 s] Mas é estimativa: a Valve não divulga. [17-20 s] "Matéria completa no link da bio."
-
-## 2026-12-03 · Como configurar outro Face ID no iPhone em 5 passos
-Link: https://nexustechai.com.br/posts/como-configurar-outro-face-id-no-iphone-aparencia-alternativa/
-- WhatsApp: Deixou a barba ou passou a usar óculos e o Face ID não te reconhece? Ajustes > Face ID e Código > Configurar um Visual Alternativo. Leva 2 minutos: https://nexustechai.com.br/posts/como-configurar-outro-face-id-no-iphone-aparencia-alternativa/
-- X: O Face ID falha com barba nova ou óculos? Ajustes > Face ID e Código > Configurar um Visual Alternativo. 5 passos, 2 minutos, sem redefinir nada: https://nexustechai.com.br/posts/como-configurar-outro-face-id-no-iphone-aparencia-alternativa/
-- Instagram (legenda): Seu iPhone parou de te reconhecer?
-  Barba, óculos ou outro corte de cabelo confundem o Face ID.
-  Ajustes > Face ID e Código > Configurar um Visual Alternativo.
-  Faça o cadastro já com o visual novo e teste bloqueando a tela.
-  #iphone #faceid #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu Face ID não te reconhece mais?" [2-8 s] Abra Ajustes, Face ID e Código. [8-14 s] Toque em Configurar um Visual Alternativo e siga a moldura, já com a barba ou os óculos. [14-17 s] Teste bloqueando e desbloqueando. [17-20 s] "Passo a passo no link da bio."
-
-## 2026-12-03 · Gemini Google gratuito ganha Tasks no Brasil, diz Canaltech
-Link: https://nexustechai.com.br/posts/gemini-tasks-gratis-brasil-10-agendamentos-como-usar/
-- WhatsApp: Segundo o Canaltech, o agente Tasks do Gemini ficou grátis no Brasil: 10 agendamentos, 1 execução por dia. O Google ainda não confirmou. Passo a passo: https://nexustechai.com.br/posts/gemini-tasks-gratis-brasil-10-agendamentos-como-usar/
-- X: Segundo o Canaltech, o Tasks do Gemini saiu do plano pago no Brasil: até 10 agendamentos ativos, 1 execução por dia cada. Só um veículo relata, sem comunicado do Google. Como testar: https://nexustechai.com.br/posts/gemini-tasks-gratis-brasil-10-agendamentos-como-usar/
-- Instagram (legenda): O agente do Gemini pode ter ficado grátis no Brasil.
-  Segundo o Canaltech: 10 agendamentos ativos, 1 execução por dia.
-  Serve para resumo de e-mails e rotinas. Horário exato e alerta na hora seguem no plano pago.
-  O Google ainda não confirmou, então teste e veja se aparece na sua conta.
-  #gemini #inteligenciaartificial #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "O agente do Gemini pode ter ficado grátis no Brasil." [2-8 s] Segundo o Canaltech, são 10 agendamentos ativos, 1 execução por dia. [8-14 s] Serve para resumo de e-mails e rotinas; horário exato continua no plano pago. [14-17 s] O Google ainda não confirmou. [17-20 s] "Passo a passo no link da bio."
-
-## 2026-12-02 · Fone Bluetooth com cancelamento de ruído: vale a pena?
-Link: https://nexustechai.com.br/posts/fone-bluetooth-com-cancelamento-de-ruido-vale-a-pena/
-- WhatsApp: Fone com cancelamento de ruído abafa ônibus e ar-condicionado, mas não a voz do colega do lado. Antes de pagar mais, veja se vale para você: https://nexustechai.com.br/posts/fone-bluetooth-com-cancelamento-de-ruido-vale-a-pena/
-- X: ANC abafa ruído constante (ônibus, metrô, ar-condicionado), mas voz e barulho irregular passam. Vale pagar mais? Guia com 3 fones TWS do catálogo e como escolher: https://nexustechai.com.br/posts/fone-bluetooth-com-cancelamento-de-ruido-vale-a-pena/
-- Instagram (legenda): Cancelamento de ruído não apaga o mundo.
-  Ele abafa motor e ar-condicionado, mas a voz do colega passa.
-  O encaixe da borracha no ouvido pesa tanto quanto o ANC.
-  Guia com 3 fones TWS no link da bio.
-  #fonebluetooth #anc #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Fone com ANC não some com a voz do colega." [2-8 s] ANC abafa ruído constante: ônibus, metrô, ar-condicionado. [8-13 s] Voz e barulho irregular passam, quem segura é o encaixe. [13-17 s] Vale para quem pega transporte todo dia. [17-20 s] "Guia completo no link da bio."
-
-## 2026-12-02 · Fone TWS JBL: Wave Buds 2 ou Tune Buds 2, qual comprar
-Link: https://nexustechai.com.br/posts/melhores-fones-tws-jbl/
-- WhatsApp: Fone JBL com cancelamento de ruído: o Wave Buds 2 tem IP54 e nota 4,8 em mais de 28 mil avaliações. Comparei com o Tune Buds 2: https://nexustechai.com.br/posts/melhores-fones-tws-jbl/
-- X: Wave Buds 2 ou Tune Buds 2? Os dois JBL têm ANC e nota 4,8, mas só o Wave tem IP54 na ficha e mais de 28 mil avaliações (o Tune tem 1,1 mil). Comparativo: https://nexustechai.com.br/posts/melhores-fones-tws-jbl/
-- Instagram (legenda): Dois fones JBL com ANC, nota 4,8 nos dois.
-  A diferença está na amostra: 28 mil avaliações contra 1,1 mil.
-  O Wave Buds 2 ainda traz IP54 para treino.
-  Comparativo completo no link da bio.
-  #jbl #fonebluetooth #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Dois JBL com ANC, nota 4,8. Qual escolher?" [2-8 s] Wave Buds 2: IP54 e mais de 28 mil avaliações. [8-13 s] Tune Buds 2: ANC e resistente à água, só 1,1 mil avaliações. [13-17 s] Para treino, a ficha favorece o Wave. [17-20 s] "Comparativo no link da bio."
-
-## 2026-12-02 · Dune: Awakening Blood and Ice é grátis: o que traz o DLC
-Link: https://nexustechai.com.br/posts/dune-awakening-blood-and-ice-expansao-gratis-o-que-traz/
-- WhatsApp: Dune: Awakening ganhou um mapa novo de gelo, de graça: o Polar Sink, com cerca de 35 horas segundo a Funcom. Só precisa do jogo base. https://nexustechai.com.br/posts/dune-awakening-blood-and-ice-expansao-gratis-o-que-traz/
-- X: Dune: Awakening Blood and Ice chegou grátis em PC, PS5 e Xbox. Mapa novo no gelo (Polar Sink), cerca de 35 horas de progressão, segundo a Funcom. Precisa do jogo base. https://nexustechai.com.br/posts/dune-awakening-blood-and-ice-expansao-gratis-o-que-traz/
-- Instagram (legenda): Arrakis agora tem neve, e a expansão é grátis.
-  Blood and Ice traz o mapa Polar Sink.
-  Cerca de 35 horas de progressão, segundo a Funcom.
-  Precisa do jogo base (ou Game Pass).
-  Detalhes no link da bio.
-  #duneawakening #games #gamepass
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Dune ganhou um mapa de gelo, de graça." [2-8 s] Blood and Ice traz o Polar Sink, no norte congelado de Arrakis. [8-13 s] Cerca de 35 horas, segundo a Funcom. [13-17 s] Precisa do jogo base ou Game Pass. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-02 · Anatel roaming: celular usará outra rede em cidade pequena
-Link: https://nexustechai.com.br/posts/anatel-roaming-obrigatorio-cidades-pequenas-rodovias-como-vai-funcionar/
-- WhatsApp: A Anatel aprovou: sem sinal da sua operadora na estrada, o celular vai usar a rede de outra, sem custo extra. Ainda não vale: prazos de 90 a 210 dias. https://nexustechai.com.br/posts/anatel-roaming-obrigatorio-cidades-pequenas-rodovias-como-vai-funcionar/
-- X: Anatel aprova roaming obrigatório: em cidades com menos de 30 mil habitantes e rodovias, o celular usa outra operadora sem custo extra. Prazos de 90 a 210 dias, data exata ainda não confirmada. https://nexustechai.com.br/posts/anatel-roaming-obrigatorio-cidades-pequenas-rodovias-como-vai-funcionar/
-- Instagram (legenda): Sem sinal na estrada? A rede de outra operadora vai entrar.
-  Anatel aprovou o roaming obrigatório, sem custo extra.
-  Vale para cidades com menos de 30 mil habitantes e rodovias.
-  Prazos de 90 a 210 dias, ainda sem data oficial.
-  Detalhes no link da bio.
-  #anatel #operadoras #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Sem sinal na estrada? Isso vai mudar." [2-8 s] A Anatel aprovou roaming obrigatório: o celular usa a rede de outra operadora. [8-13 s] Sem custo extra e sem trocar de chip. [13-17 s] Prazos de 90 a 210 dias, ainda sem data exata. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-02 · Inteligência artificial no celular Motorola: 21 modelos na Qira
-Link: https://nexustechai.com.br/posts/motorola-qira-ia-lista-celulares-android-17/
-- WhatsApp: 21 celulares Motorola vão receber a IA Qira com o Android 17 (Edge, Razr e Signature). Moto G ficou de fora. Veja se o seu está na lista: https://nexustechai.com.br/posts/motorola-qira-ia-lista-celulares-android-17/
-- X: A Motorola vai levar a IA Qira a 21 modelos Edge, Razr e Signature com o Android 17, sem data única. Moto G fica de fora, segundo a imprensa. Lista completa e como checar o seu: https://nexustechai.com.br/posts/motorola-qira-ia-lista-celulares-android-17/
-- Instagram (legenda): O seu Motorola está na lista da Qira?
-  21 modelos Edge, Razr e Signature recebem a IA com o Android 17.
-  Moto G ficou de fora por enquanto.
-  Chega aos poucos, sem data única.
-  Lista completa no link da bio.
-  #motorola #inteligenciaartificial #android
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu Motorola vai ganhar IA?" [2-8 s] A Qira chega a 21 modelos Edge, Razr e Signature. [8-13 s] Moto G ficou de fora, por enquanto. [13-17 s] Vem por atualização do Android 17, sem data única. [17-20 s] "Lista completa no link da bio."
-
-
-## Campanha Natal 2026 (Promo, 07/12)
-Banner: content/imagens/banners/natal-2026-quadrado.jpg | Link: https://nexustechai.com.br/ofertas/
-- WhatsApp: Separei presentes de tecnologia para o Natal, de fone a caixa de som, todos com nota alta e muitas avaliações. Veja a seleção (peça publicitária, confira o preço atual no Mercado Livre): https://nexustechai.com.br/ofertas/
-- Instagram: Presente de Natal de tecnologia sem errar: escolhemos pela nota e pelas avaliações de quem já comprou. Link na bio. #Oferta #Natal #tecnologia
-- X: Presentes de tecnologia para o Natal, escolhidos pela nota e pelas avaliações de quem já comprou. Confira o preço atual: https://nexustechai.com.br/ofertas/ (oferta)
