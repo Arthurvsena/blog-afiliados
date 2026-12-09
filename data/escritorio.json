@@ -83,11 +83,6 @@
   "historico": [
     {
       "data": "2026-11-30",
-      "agente": "seg_publicador",
-      "texto": "Agendei 4 vídeos: Escada, Tomada e criança, Mão molhada e Disjuntor (01 a 03/12)"
-    },
-    {
-      "data": "2026-11-30",
       "agente": "seg_testador",
       "texto": "Testando: 7 de 7 vídeos param em 115–135 views; nenhum vencedor, próximo teste gancho × duração"
     },
@@ -380,6 +375,11 @@
       "data": "2026-12-09",
       "agente": "seg_narrador",
       "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-12-09",
+      "agente": "seg_publicador",
+      "texto": "Chrome indisponível"
     }
   ]
 }
