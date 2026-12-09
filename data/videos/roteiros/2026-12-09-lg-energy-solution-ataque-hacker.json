@@ -1,0 +1,88 @@
+{
+  "tipo": "short",
+  "quadro": "60s",
+  "slug": "2026-12-09-lg-energy-solution-ataque-hacker",
+  "post": "",
+  "titulo": "LG Energy Solution ataque hacker: 15 fábricas #shorts",
+  "resumo": "Um ataque hacker à LG Energy Solution, detectado no domingo, 6 de dezembro, parou as 15 fábricas de bateria da empresa. Na segunda, 7 das 15 já tinham voltado. O autor e o tipo de ataque não foram confirmados pela empresa.",
+  "hashtags": [
+    "LGEnergySolution",
+    "AtaqueHacker",
+    "Baterias",
+    "CarroElétrico"
+  ],
+  "fontes": [
+    {
+      "nome": "electrive",
+      "url": "https://electrive.com/2026/12/07/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt"
+    },
+    {
+      "nome": "InvestNews",
+      "url": "https://investnews.com.br/negocios/ataque-hacker-paralisa-fabricas-da-lg-energy-no-mundo-producao-comeca-a-ser-retomada/"
+    },
+    {
+      "nome": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/business/lg-energy-solution-halts-all-production-after-cyberattack/13009305"
+    }
+  ],
+  "palavra_chave": "lg energy solution ataque hacker",
+  "selo": "Tecnologia",
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Um ataque hacker parou 15 fábricas de bateria.",
+      "tela": "Hacker para 15 fábricas",
+      "imagens": [
+        "estoque:car battery factory production line"
+      ]
+    },
+    {
+      "tipo": "manchete",
+      "fala": "A {LG Energy Solution|ê-éle-gê Energy Solution} detectou a invasão no domingo, seis de dezembro, e desligou os sistemas.",
+      "manchete": {
+        "url": "https://www.koreajoongangdaily.com/business/lg-energy-solution-halts-all-production-after-cyberattack/13009305",
+        "trecho": "suspended production at all of its plants at home and abroad"
+      }
+    },
+    {
+      "tipo": "numero",
+      "fala": "São 15 fábricas pelo mundo, e todas pararam. Elas fazem baterias para carros elétricos.",
+      "destaque": "15",
+      "rotulo": "fábricas paradas",
+      "fonte": "electrive, 07/12",
+      "imagens": [
+        "estoque:lithium ion battery cells"
+      ]
+    },
+    {
+      "tipo": "info",
+      "fala": "Na segunda, sete das quinze já tinham voltado, depois de checagens de segurança. O resto volta aos poucos, sem data para normalizar.",
+      "icone": "check",
+      "fonte": "InvestNews, 07/12"
+    },
+    {
+      "tipo": "info",
+      "fala": "E o que a empresa não confirmou: o tipo de ataque, quem fez, e o tamanho do estrago. Entre os clientes estão Tesla e GM.",
+      "icone": "alerta",
+      "tela": "Ainda não se sabe",
+      "imagens": [
+        "estoque:server room data center"
+      ]
+    },
+    {
+      "tipo": "fato",
+      "fala": "Bateria é aquela peça que ninguém lembra, até ela parar.",
+      "imagens": [
+        "estoque:electric car charging battery"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "fala": "E é por isso que um ataque hacker",
+      "tela": "Sua fábrica está segura?",
+      "imagens": [
+        "estoque:cyber security hacker screen"
+      ]
+    }
+  ]
+}

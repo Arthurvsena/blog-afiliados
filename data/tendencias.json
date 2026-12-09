@@ -1,6 +1,122 @@
 {
-  "atualizado": "2026-12-08",
+  "atualizado": "2026-12-09",
   "tendencias": [
+    {
+      "data": "2026-12-09",
+      "origem": "brasil",
+      "quadro": "60s",
+      "formato": "alerta",
+      "tipo": "short",
+      "nota": 4.2,
+      "assunto": "Ataque hacker para as 15 fábricas de baterias da LG Energy Solution (fornecedora de Tesla e GM); produção volta aos poucos",
+      "por_que_em_alta": "Showmetech, InvestNews, Investidor10, Correio 24 Horas e NC News cobrem desde 07/12; electrive (07/12) e Xataka também. Olhar Digital (07/12) destaca a LG retomando parte da produção. Fato confirmado: invasão detectada no domingo (06/12), sistemas desligados, 7 de 15 fábricas já retomadas na segunda (outra fonte diz 10). Tipo de ataque e autor NÃO confirmados (suspeita de ransomware na imprensa coreana).",
+      "evidencias": [
+        "https://electrive.com/2026/12/07/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt",
+        "https://investnews.com.br/negocios/ataque-hacker-paralisa-fabricas-da-lg-energy-no-mundo-producao-comeca-a-ser-retomada/",
+        "https://www.showmetech.com.br/ataque-hacker-lg-energy-solution/"
+      ],
+      "angulo": "Gancho com número: 'Um ataque hacker parou 15 fábricas que fazem a bateria de carros elétricos'. O que se sabe (domingo, sistemas desligados, retomada gradual), o que NÃO se sabe (tipo de ataque, atrasos a Tesla/GM, dados vazados) e o efeito para o consumidor: por ora nenhum atraso reportado. Comentário seco: a fábrica é de ponta, a segurança tem que ser também. Sem dizer 'ransomware' como fato.",
+      "fontes": [
+        {
+          "nome": "electrive",
+          "url": "https://electrive.com/2026/12/07/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt"
+        },
+        {
+          "nome": "InvestNews",
+          "url": "https://investnews.com.br/negocios/ataque-hacker-paralisa-fabricas-da-lg-energy-no-mundo-producao-comeca-a-ser-retomada/"
+        },
+        {
+          "nome": "Showmetech",
+          "url": "https://www.showmetech.com.br/ataque-hacker-lg-energy-solution/"
+        }
+      ],
+      "imagens_oficiais": [
+        "Wikimedia Commons (logo/fábrica, conferir licença) ou gráfico nosso; logo só para identificar a empresa"
+      ],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "status": "em_video",
+      "verificar_antes": "Só li resumos de busca. Abrir electrive e a nota oficial da LGES: número de fábricas retomadas diverge (7 x 10); Tesla/GM sem confirmação de linha parada; LG CNS 'possíveis invasões' não ligada ao caso. Não dar valor de prejuízo (7,66 tri de wons é receita, não perda)."
+    },
+    {
+      "data": "2026-12-09",
+      "origem": "gringo",
+      "quadro": "60s",
+      "formato": "noticia",
+      "tipo": "short",
+      "nota": 3.8,
+      "assunto": "Xiaomi 18 chega amanhã (10/12, 19h na China): o executivo diz que os preços dos celulares vão continuar subindo por causa da memória",
+      "por_que_em_alta": "Gizmochina (07/12), Beebom, Notebookcheck e Root Nation confirmam a data; Lu Weibing disse que memória cara vai encarecer celulares e que a alta 'não acabou'. Já cobrimos Xiaomi 18 Pro Max Brasil em 12/11 e 26/11: ângulo novo = preço sobe. Liga à série memória cara (RAMageddon). Gravar depois do evento para ter specs e preço.",
+      "evidencias": [
+        "https://gizmochina.com/2026/12/07/xiaomi-18-confirmed-to-launch-this-week-official-says-phone-prices-will-keep-rising",
+        "https://gadgets.beebom.com/news/xiaomi-18-launch-date-china-confirmed"
+      ],
+      "angulo": "Gancho: 'O chefe da Xiaomi avisou: o seu próximo celular vai ficar mais caro'. Lançamento em 10/12, a causa (memória) e o efeito no Brasil. Só fato confirmado e citação atribuída.",
+      "fontes": [
+        {
+          "nome": "Gizmochina",
+          "url": "https://gizmochina.com/2026/12/07/xiaomi-18-confirmed-to-launch-this-week-official-says-phone-prices-will-keep-rising"
+        },
+        {
+          "nome": "Beebom",
+          "url": "https://gadgets.beebom.com/news/xiaomi-18-launch-date-china-confirmed"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://www.mi.com/global/ (imprensa Xiaomi, crédito Divulgação/Xiaomi)"
+      ],
+      "post_relacionado": "xiaomi-18-pro-max-brasil-fim-de-janeiro-2027-preco-europa",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Alternativas Xiaomi/Redmi do catálogo, se houver."
+      },
+      "status": "nova",
+      "criterios_gringo": "1 sim; 2 sim (preço do celular); 3 parcial (já cobrimos); 4 sim (post Xiaomi 18). 3 a 4 de 4.",
+      "verificar_antes": "Gizmochina deu 403: li só resumo de busca. Confirmar a citação de Lu Weibing em 2ª fonte e a data/hora do evento. Gravar só após 10/12 com specs e preço oficiais."
+    },
+    {
+      "data": "2026-12-09",
+      "origem": "gringo",
+      "quadro": "60s",
+      "formato": "alerta",
+      "tipo": "short",
+      "nota": 3.4,
+      "assunto": "Navegador Arc fecha em 22/12 e as contas serão desativadas; último dia para pedir cópia dos dados é 15/12",
+      "por_que_em_alta": "TechCrunch (22/10), Android Authority, Digital Trends, The Register e Canaltech cobrem. Anúncio é de outubro, mas o prazo de 15/12 (6 dias) cria urgência útil para quem usa. Engadget lista o fim de Arc em 22/12 entre as notícias recentes.",
+      "evidencias": [
+        "https://techcrunch.com/2026/10/22/arc-browser-sunsets-december-22-as-the-browser-company-doubles-down-on-dia/",
+        "https://www.androidauthority.com/arc-browser-shutting-down-december-2026-3726900/"
+      ],
+      "angulo": "Gancho: 'Se você usa o navegador Arc, tem até terça (15/12) para salvar os seus dados'. Prazos, o que acontece em 22/12, migração para o Dia. Pouco coberto em português em vídeo. Público pequeno no Brasil: só gravar se não houver notícia melhor.",
+      "fontes": [
+        {
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/22/arc-browser-sunsets-december-22-as-the-browser-company-doubles-down-on-dia/"
+        },
+        {
+          "nome": "Android Authority",
+          "url": "https://www.androidauthority.com/arc-browser-shutting-down-december-2026-3726900/"
+        },
+        {
+          "nome": "Canaltech",
+          "url": "https://canaltech.com.br/apps/navegador-arc-deixara-de-receber-novidades-e-empresa-vai-focar-em-ia/"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://arc.net/ e https://www.diabrowser.com/ (crédito Divulgação/The Browser Company)"
+      ],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "status": "nova",
+      "criterios_gringo": "1 sim; 2 parcial (público de nicho); 3 sim; 4 não. 2 a 3 de 4: reserva.",
+      "verificar_antes": "Confirmar datas (15/12 e 22/12) no comunicado oficial da The Browser Company; resultados eram resumos. Não afirmar que o Arc Search iOS segue sem conferir."
+    },
     {
       "data": "2026-12-08",
       "origem": "brasil",
@@ -1313,99 +1429,6 @@
         }
       ],
       "verificar_antes": "Números das fabricantes são de um portal chinês (Jiemian) via Canaltech: dizer 'segundo'. Abrir a página da Counterpoint para o -14% (2026) e o -6% (2027); a busca só confirmou 2027 como queda, sem número. Não repetir o ângulo do vídeo de 18 e 23/11 (Galaxy A). | 27/11 Produtor: tabela das metas conferida no Canaltech (25/11). Counterpoint: página abre com -12,4% em 2026 (publicada 27/02) e sem % de 2027; o -14%/-6% só consta no Canaltech. Usar só as metas das fabricantes e atribuir ao Canaltech/Jiemian, sem citar Counterpoint com número."
-    },
-    {
-      "data": "2026-11-26",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "brasil",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 3.5,
-      "assunto": "Motorola Signature 27 esgota: entrega no Brasil em até 24 dias úteis e nos EUA só em 8 a 11/12 (era 19/11)",
-      "por_que_em_alta": "Canaltech (25/11, 12h53, João Melo): a Motorola diz que a procura superou o esperado. Continua a pauta do Signature 27 e do GrapheneOS (16 e 24/11). Gancho de escassez em semana de Black Friday.",
-      "evidencias": [
-        "https://canaltech.com.br/smartphone/motorola-adia-entregas-de-novo-celular-top-de-linha-apos-alta-procura/"
-      ],
-      "angulo": "Gancho: 'O celular top da Motorola esgotou antes de chegar'. O que a empresa disse, os prazos (BR até 24 dias úteis, EUA 8 a 11/12), e a pergunta: demanda real ou escassez de componentes (memória)? Sem opinião de fato, só dados.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/smartphone/motorola-adia-entregas-de-novo-celular-top-de-linha-apos-alta-procura/"
-        },
-        {
-          "nome": "Motorola Brasil (a conferir)",
-          "url": "https://www.motorola.com.br/"
-        }
-      ],
-      "verificar_antes": "Fonte única; abrir o comunicado da Motorola. Preço não informado na matéria: não inventar. Pode ser fundido com o Lá Fora do GrapheneOS."
-    },
-    {
-      "data": "2026-11-26",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "brasil",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "nota": 4,
-      "assunto": "Histórias Tech: Theranos, a startup das 'poucas gotas de sangue' que valeu US$ 9 bilhões e era fraude (documentário estreia hoje nos cinemas do Brasil)",
-      "por_que_em_alta": "Google Trends BR hoje: 'elizabeth holmes' (200+ buscas), com Estadão contando a fraude. O documentário 'Tudo Pode Ser Visto' (A24, Nathan Fielder e Lance Oppenheim) chega aos cinemas brasileiros em 26/11, segundo busca de hoje (conferir). Evergreen de tecnologia/ética e candidato ao fim de semana.",
-      "evidencias": [
-        "https://trends.google.com/trending/rss?geo=BR",
-        "https://www.history.com/this-day-in-history/november-18/elizabeth-holmes-sentence"
-      ],
-      "angulo": "Gancho: um teste de sangue de poucas gotas que nunca funcionou como prometido. Auge: capital bilionário e conselho de nomes famosos. Virada: reportagem do Wall Street Journal em 2015 e a condenação (nov/2022). Lição: demo sem prova não é produto. Fecha com pergunta. Sem foto de rosto sem licença: usar gráficos e Wikimedia CC.",
-      "fontes": [
-        {
-          "nome": "Estadão (a localizar)",
-          "url": "https://www.estadao.com.br/"
-        },
-        {
-          "nome": "History.com",
-          "url": "https://www.history.com/this-day-in-history/november-18/elizabeth-holmes-sentence"
-        }
-      ],
-      "verificar_antes": "Nenhum número lido por inteiro ainda. Conferir em 2 fontes: avaliação (US$ 9 bi), data da condenação (18/11/2022) e pena (11 anos e 3 meses), reportagem do WSJ (2015). Conferir a estreia do filme no Brasil. Falar da empresa e dos atos judicializados; nada além do que consta na sentença."
-    },
-    {
-      "data": "2026-11-26",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "brasil",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 3.5,
-      "assunto": "Take-Two derruba o 'Project Leonida', porte de GTA 6 para PC feito por jovem de 15 anos: DMCA em 3 mil cópias e Discord de 180 mil membros fechado",
-      "por_que_em_alta": "Canaltech (25/11, 09h37, Raphael Giannotti): conta banida por 2 anos, servidor do Discord com quase 180 mil membros encerrado, DMCA derrubou o repositório e mais de 3.000 derivados; PortWatchVI ainda rastreia 35 projetos (1 a 5 fps). Atualiza a pauta de 25/11 (PortWatchVI), que listava 30 projetos: números mudaram.",
-      "evidencias": [
-        "https://canaltech.com.br/games/rockstar-derruba-port-nao-oficial-de-gta-6-para-pc-criado-por-jovem-de-15-anos/"
-      ],
-      "angulo": "Só vale se o vídeo de 25/11 não tiver ido ao ar ou como atualização dele: 'A Take-Two apagou 3 mil cópias do GTA 6 de PC em um dia'. Sem link e sem ensinar a baixar nada; defesa: arquivo 'GTA 6 PC' é golpe.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/games/rockstar-derruba-port-nao-oficial-de-gta-6-para-pc-criado-por-jovem-de-15-anos/"
-        }
-      ],
-      "verificar_antes": "Fonte única; não há declaração pública da Rockstar na matéria. Não citar nem nomear o criador (menor de idade): dizer 'um adolescente'. ATENÇÃO: se o roteiro de 25/11 já está pronto, ajustar 30 para 35 projetos e incluir a derrubada."
     }
   ]
 }
