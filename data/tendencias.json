@@ -3,6 +3,97 @@
   "tendencias": [
     {
       "data": "2026-12-09",
+      "origem": "vidiq",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "tipo": "longo",
+      "nota": 4.5,
+      "palavra_chave": "como configurar obs para live",
+      "assunto": "Como configurar o OBS Studio para live (resolução, bitrate e áudio) sem travar",
+      "por_que_em_alta": "vidIQ research BR (09/12): 'como configurar obs para live' 170.651 buscas/mês, concorrência 23, nota 78 (busca caiu 54,9%, mas segue alta). Vizinho 'como fazer live no obs' tem 638.836 buscas/mês, concorrência 29, nota 80.",
+      "evidencias": [
+        "data/vidiq.json: 'como configurar obs para live' (170.651 buscas/mês, concorrência 23, nota 78)",
+        "data/vidiq.json: 'como fazer live no obs' (638.836 buscas/mês, concorrência 29, nota 80)"
+      ],
+      "angulo": "Resultado primeiro: a tela de configuração certa para PC fraco e para PC bom. Erros comuns: live travando, sem som, tela preta. Emenda com o tutorial 'como fazer live pelo pc' e com o de celular como webcam no OBS.",
+      "fontes": [
+        {
+          "nome": "OBS Project (a conferir)",
+          "url": "https://obsproject.com/"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Webcam ou microfone do catálogo, se houver."
+      },
+      "status": "nova",
+      "verificar_antes": "Conferir a versão atual do OBS e os valores recomendados nas páginas oficiais (YouTube/Twitch) antes de citar números."
+    },
+    {
+      "data": "2026-12-09",
+      "origem": "vidiq",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "tipo": "longo",
+      "nota": 4.3,
+      "palavra_chave": "como formatar o pc",
+      "assunto": "Como formatar o PC com Windows 11 sem perder arquivos, passo a passo",
+      "por_que_em_alta": "vidIQ questions 'pc' (06/12): 'como formatar o pc' 270.849 buscas/mês, concorrência 39, nota 73. Outliers longos (09/12): 'ESQUEÇA FORMATAÇÃO!' (Xerife Tech, 28 mil views, 3,9x) e 'PC LENTO? 7 DICAS' (TecnoArt, 117,6 mil views) mostram que o tema PC lento está quente.",
+      "evidencias": [
+        "data/vidiq.json: 'como formatar o pc' (270.849 buscas/mês, concorrência 39, nota 73)",
+        "https://www.youtube.com/watch?v=631S8H4ksz0",
+        "https://www.youtube.com/watch?v=TU9uGbltY-s"
+      ],
+      "angulo": "Começar pelo backup (o medo de perder tudo) e mostrar o 'Restaurar o PC' do Windows antes do pendrive. Para quem não serve: quem só quer deixar o PC mais rápido (aí é limpeza).",
+      "fontes": [
+        {
+          "nome": "Suporte Microsoft (a conferir)",
+          "url": "https://support.microsoft.com/"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Pendrive ou SSD externo do catálogo, se houver."
+      },
+      "status": "nova",
+      "verificar_antes": "Conferir os passos atuais do Windows 11 na página da Microsoft."
+    },
+    {
+      "data": "2026-12-09",
+      "origem": "vidiq",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "tipo": "longo",
+      "nota": 4.1,
+      "palavra_chave": "como limpar pc",
+      "assunto": "Como limpar o PC e deixar mais rápido sem programa pago",
+      "por_que_em_alta": "vidIQ questions 'pc' (06/12): 'como limpar pc' 302.382 buscas/mês, concorrência 49, nota 70. Outlier 'PC LENTO? 7 DICAS' (TecnoArt, 117,6 mil views, 148 views/hora em 09/12).",
+      "evidencias": [
+        "data/vidiq.json: 'como limpar pc' (302.382 buscas/mês, concorrência 49, nota 70)",
+        "https://www.youtube.com/watch?v=TU9uGbltY-s"
+      ],
+      "angulo": "Só ferramentas do próprio Windows (Limpeza de disco, Sensor de Armazenamento, inicialização). Avisar contra 'otimizadores' milagrosos. Liga com o tutorial de formatar.",
+      "fontes": [
+        {
+          "nome": "Suporte Microsoft (a conferir)",
+          "url": "https://support.microsoft.com/"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "SSD do catálogo para quem tem HD, se houver."
+      },
+      "status": "nova",
+      "verificar_antes": "Conferir nomes das opções no Windows 11 atual."
+    },
+    {
+      "data": "2026-12-09",
       "origem": "brasil",
       "quadro": "60s",
       "formato": "alerta",

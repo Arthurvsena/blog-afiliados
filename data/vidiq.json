@@ -1,7 +1,7 @@
 {
-  "atualizado": "2026-12-06",
+  "atualizado": "2026-12-09",
   "fonte": "vidIQ (keyword research, perguntas em português; outliers de Shorts)",
-  "creditos_restantes": 135,
+  "creditos_restantes": 120,
   "como_ler": "volume_mensal = buscas estimadas por mês no YouTube; concorrencia 0-100 (menor = mais fácil aparecer); nota 0-100 (maior = melhor oportunidade). Prefira nota >= 60 e concorrência <= 50.",
   "palavras": [
     {
@@ -301,12 +301,12 @@
     },
     {
       "termo": "como fazer live pelo pc",
-      "volume_mensal": 294948,
+      "volume_mensal": 305085,
       "concorrencia": 25,
       "nota": 79,
       "crescimento_pct": null,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: pc (2026-12-06)"
+      "pesquisa": "questions: pc (2026-12-06); remedido em research BR 2026-12-09 (290.203 no Brasil)"
     },
     {
       "termo": "como usar capcut pc",
@@ -415,45 +415,99 @@
       "crescimento_pct": null,
       "quadro_sugerido": "60s",
       "pesquisa": "questions: pc (2026-12-06)"
+    },
+    {
+      "termo": "como fazer live",
+      "volume_mensal": 2747776,
+      "concorrencia": 26,
+      "nota": 87,
+      "crescimento_pct": -33.9,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+    },
+    {
+      "termo": "como fazer live no tiktok",
+      "volume_mensal": 895146,
+      "concorrencia": 31,
+      "nota": 81,
+      "crescimento_pct": -32.3,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+    },
+    {
+      "termo": "fazer live no youtube",
+      "volume_mensal": 721553,
+      "concorrencia": 32,
+      "nota": 80,
+      "crescimento_pct": -36.7,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+    },
+    {
+      "termo": "como fazer live no youtube",
+      "volume_mensal": 676133,
+      "concorrencia": 30,
+      "nota": 80,
+      "crescimento_pct": -39.9,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+    },
+    {
+      "termo": "como fazer live no obs",
+      "volume_mensal": 638836,
+      "concorrencia": 29,
+      "nota": 80,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+    },
+    {
+      "termo": "como fazer live na twitch",
+      "volume_mensal": 209307,
+      "concorrencia": 25,
+      "nota": 77,
+      "crescimento_pct": -53.8,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+    },
+    {
+      "termo": "como configurar obs para live",
+      "volume_mensal": 170651,
+      "concorrencia": 23,
+      "nota": 78,
+      "crescimento_pct": -54.9,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+    },
+    {
+      "termo": "como fazer live no youtube pelo pc",
+      "volume_mensal": 41054,
+      "concorrencia": 31,
+      "nota": 69,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+    },
+    {
+      "termo": "como fazer live na twitch pelo pc",
+      "volume_mensal": 29565,
+      "concorrencia": 29,
+      "nota": 68,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+    },
+    {
+      "termo": "como fazer lives na twitch",
+      "volume_mensal": 7681,
+      "concorrencia": 23,
+      "nota": 66,
+      "crescimento_pct": 73.3,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
     }
   ],
   "videos_referencia": [
-    {
-      "titulo": "o COMANDO SECRETO do GOOGLE 😱",
-      "canal": "TutzXD",
-      "url": "https://www.youtube.com/shorts/0Cys2g9fXi8",
-      "views": 680600,
-      "vph": 1100,
-      "breakout": 5.4,
-      "formato": "short",
-      "assunto": "truque do Google",
-      "angulo": "Truque escondido de ferramenta que todo mundo usa, mostrado em 26 s com promessa de segredo.",
-      "dia": "2026-11-08"
-    },
-    {
-      "titulo": "Como era a INTELIGÊNCIA ARTIFICIAL em 1988? 🤖 Jornal Nacional com Cid Moreira",
-      "canal": "Engenharia Podcast",
-      "url": "https://www.youtube.com/shorts/oF3hm1iToPc",
-      "views": 554500,
-      "vph": 4.2,
-      "breakout": 843,
-      "formato": "short",
-      "assunto": "história da IA",
-      "angulo": "Arquivo antigo de TV contrastado com a IA de hoje: nostalgia + tema quente (casa com Histórias Tech).",
-      "dia": "2026-11-08"
-    },
-    {
-      "titulo": "OS AVIÕES JA CONSEGUEM VOAR SOZINHOS",
-      "canal": "História em corte",
-      "url": "https://www.youtube.com/shorts/WTXZnTUz_60",
-      "views": 358500,
-      "vph": 776.6,
-      "breakout": 3.9,
-      "formato": "short",
-      "assunto": "automação/aviação",
-      "angulo": "Pergunta curiosa sobre tecnologia do dia a dia respondida com afirmação forte no título.",
-      "dia": "2026-11-08"
-    },
     {
       "titulo": "QUAL PAÍS TEM MAIS TECNOLOGIA? #3continentes",
       "canal": "dichava",
@@ -609,6 +663,90 @@
       "assunto": "software grátis",
       "angulo": "Alternativa grátis a programa pago famoso, ensinada do zero.",
       "dia": "2026-12-06"
+    },
+    {
+      "titulo": "Por que o radar sabe sua velocidade se nem encosta no seu carro?",
+      "canal": "Aprenda Montando",
+      "url": "https://www.youtube.com/shorts/Sl5y40AiSRw",
+      "views": 178500,
+      "vph": 4.2,
+      "breakout": 26,
+      "formato": "short",
+      "assunto": "como funciona (tecnologia do dia a dia)",
+      "angulo": "Pergunta curiosa sobre um aparelho que todo motorista conhece, respondida com explicação simples.",
+      "dia": "2026-12-09"
+    },
+    {
+      "titulo": "IA de 744 bilhões rodando num notebook sem placa de vídeo: o colibri (52 mil estrelas no GitHub)",
+      "canal": "Maestros.mp4",
+      "url": "https://www.youtube.com/shorts/W1BYFQeNr8Y",
+      "views": 52900,
+      "vph": 3.2,
+      "breakout": 67,
+      "formato": "short",
+      "assunto": "IA local no notebook",
+      "angulo": "Número gigante (744 bilhões) contra hardware comum, com prova social do GitHub no título.",
+      "dia": "2026-12-09"
+    },
+    {
+      "titulo": "Drones FPV estão mudando as regras da guerra",
+      "canal": "Mercado Binário",
+      "url": "https://www.youtube.com/shorts/oo8NAjJ8iCQ",
+      "views": 16600,
+      "vph": 389.1,
+      "breakout": 2.1,
+      "formato": "short",
+      "assunto": "drones/tecnologia militar",
+      "angulo": "Tecnologia barata mudando algo grande; publicado ontem e ainda subindo rápido.",
+      "dia": "2026-12-09"
+    },
+    {
+      "titulo": "Montando meu primeiro PC: peças, montagem e resultado final",
+      "canal": "Yasmin Ranzi",
+      "url": "https://www.youtube.com/watch?v=eXQjN8n1mwQ",
+      "views": 72000,
+      "vph": 18.9,
+      "breakout": 228,
+      "formato": "longo",
+      "assunto": "montar PC",
+      "angulo": "Jornada de iniciante do zero ao resultado, em canal pequeno (1,1 mil inscritos).",
+      "dia": "2026-12-09"
+    },
+    {
+      "titulo": "GTA VI NO PC!! TUTORIAL + CONFIGURAÇÕES!! NATIVO NO PC!!",
+      "canal": "Cika Sparrow",
+      "url": "https://www.youtube.com/watch?v=h_81vIdF4FE",
+      "views": 26000,
+      "vph": 25.3,
+      "breakout": 49,
+      "formato": "longo",
+      "assunto": "GTA 6 no PC",
+      "angulo": "Aproveita a curiosidade sobre GTA 6 no PC com promessa de configuração; conferir fatos antes de qualquer pauta parecida (GTA 6 não saiu para PC).",
+      "dia": "2026-12-09"
+    },
+    {
+      "titulo": "PC LENTO? 7 DICAS PARA DEIXAR O PC RÁPIDO E SEM TRAVAMENTOS (2026)",
+      "canal": "TecnoArt",
+      "url": "https://www.youtube.com/watch?v=TU9uGbltY-s",
+      "views": 117600,
+      "vph": 148.1,
+      "breakout": 1.2,
+      "formato": "longo",
+      "assunto": "PC lento/otimizar",
+      "angulo": "Dor comum (PC lento) em lista numerada com ano no título.",
+      "dia": "2026-12-09"
+    },
+    {
+      "titulo": "ESQUEÇA FORMATAÇÃO! Esse Programa Grátis Ressuscita Qualquer PC Lento!",
+      "canal": "Xerife Tech",
+      "url": "https://www.youtube.com/watch?v=631S8H4ksz0",
+      "views": 28000,
+      "vph": 18.1,
+      "breakout": 3.9,
+      "formato": "longo",
+      "assunto": "PC lento/formatar",
+      "angulo": "Contraria o passo óbvio (formatar) e promete solução grátis.",
+      "dia": "2026-12-09"
     }
   ],
   "historico_consultas": [
@@ -670,6 +808,21 @@
     {
       "dia": "2026-12-06",
       "consulta": "outliers long pt 'tutorial' threeMonths limit 15",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-09",
+      "consulta": "keyword_research research BR 'como fazer live pelo pc'",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-09",
+      "consulta": "outliers short pt 'tecnologia' thisMonth limit 15",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-09",
+      "consulta": "outliers long pt 'tutorial pc' threeMonths limit 15",
       "creditos": 5
     }
   ]
