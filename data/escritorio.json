@@ -51,7 +51,7 @@
     },
     "seg_animador": {
       "status": "ok",
-      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: caixa-no-corredor chuveiro-fio-terra "
+      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: botijao-deitado-sol mangueira-gas-validade "
     },
     "seg_narrador": {
       "status": "ok",
@@ -81,6 +81,31 @@
     }
   },
   "historico": [
+    {
+      "data": "2026-11-30",
+      "agente": "seg_publicador",
+      "texto": "Agendei 4 vídeos: Escada, Tomada e criança, Mão molhada e Disjuntor (01 a 03/12)"
+    },
+    {
+      "data": "2026-11-30",
+      "agente": "seg_testador",
+      "texto": "Testando: 7 de 7 vídeos param em 115–135 views; nenhum vencedor, próximo teste gancho × duração"
+    },
+    {
+      "data": "2026-11-30",
+      "agente": "seg_publicador",
+      "texto": "Nenhum vídeo do Segura Aí para agendar (lote de 30/11 ainda sem produção)"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "chefe",
+      "texto": "Reunião: foco em atualizar o que o Google já mostra e listas com termo real"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "analista",
+      "texto": "Resumo da semana 23-29/11: 91 visitas, 13 cliques, 0 pedidos"
+    },
     {
       "data": "2026-12-01",
       "agente": "seo",
@@ -348,38 +373,13 @@
     },
     {
       "data": "2026-12-09",
-      "agente": "pesquisador",
-      "texto": "Pautei 5 notícias com fonte, com o golpe do pacote dos Correios à frente."
+      "agente": "seg_animador",
+      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: botijao-deitado-sol mangueira-gas-validade "
     },
     {
       "data": "2026-12-09",
-      "agente": "redator",
-      "texto": "Escrevi 9 posts: 5 notícias, tutorial, análise, review do Havit e lista de câmeras."
-    },
-    {
-      "data": "2026-12-09",
-      "agente": "seo",
-      "texto": "Revisei os 9 posts e resolvi a canibalização do golpe Pix."
-    },
-    {
-      "data": "2026-12-09",
-      "agente": "viral",
-      "texto": "Escrevi os textos de rede dos 9 posts."
-    },
-    {
-      "data": "2026-12-09",
-      "agente": "vendas",
-      "texto": "Reforcei ofertas em Havit e câmeras."
-    },
-    {
-      "data": "2026-12-09",
-      "agente": "designer",
-      "texto": "Fotos e componentes nos 9 posts."
-    },
-    {
-      "data": "2026-12-09",
-      "agente": "atualizador",
-      "texto": "Atualizei o iPhone 14 para ganhar clique."
+      "agente": "seg_narrador",
+      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
     }
   ]
 }

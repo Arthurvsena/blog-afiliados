@@ -373,11 +373,29 @@
   },
   {
    "slug": "mangueira-gas-validade",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-09",
+   "release": "segura-2026-12-09",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "pergunta",
+    "duracao": "curto",
+    "legenda": "curta",
+    "hashtags": "poucas"
+   }
   },
   {
    "slug": "botijao-deitado-sol",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-09",
+   "release": "segura-2026-12-09",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "erro_chocante",
+    "duracao": "curto",
+    "legenda": "pergunta",
+    "hashtags": "nicho"
+   }
   },
   {
    "slug": "fogao-chama-apagou",
