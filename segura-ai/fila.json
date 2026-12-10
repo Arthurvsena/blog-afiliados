@@ -399,11 +399,29 @@
   },
   {
    "slug": "fogao-chama-apagou",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-10",
+   "release": "segura-2026-12-10",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "desafio",
+    "duracao": "curto",
+    "legenda": "completa",
+    "hashtags": "amplas"
+   }
   },
   {
    "slug": "extensao-enrolada-esquenta",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-10",
+   "release": "segura-2026-12-10",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "numero",
+    "duracao": "curto",
+    "legenda": "curta",
+    "hashtags": "casa"
+   }
   },
   {
    "slug": "panela-pressao-abrir-forcando",

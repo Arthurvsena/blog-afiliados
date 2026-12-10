@@ -51,7 +51,7 @@
     },
     "seg_animador": {
       "status": "ok",
-      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: botijao-deitado-sol mangueira-gas-validade "
+      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: extensao-enrolada-esquenta fogao-chama-apagou "
     },
     "seg_narrador": {
       "status": "ok",
@@ -81,6 +81,16 @@
     }
   },
   "historico": [
+    {
+      "data": "2026-12-01",
+      "agente": "chefe",
+      "texto": "Reunião: foco em atualizar o que o Google já mostra e listas com termo real"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "analista",
+      "texto": "Resumo da semana 23-29/11: 91 visitas, 13 cliques, 0 pedidos"
+    },
     {
       "data": "2026-12-01",
       "agente": "seo",
@@ -363,23 +373,13 @@
     },
     {
       "data": "2026-12-10",
-      "agente": "pesquisador",
-      "texto": "Achei 3 notícias confirmadas hoje: PL das Big Techs, Xiaomi 18 e Stage Tour."
+      "agente": "seg_animador",
+      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: extensao-enrolada-esquenta fogao-chama-apagou "
     },
     {
       "data": "2026-12-10",
-      "agente": "redator",
-      "texto": "Escrevi 3 notícias, 1 tutorial, 1 análise e 1 guia de compra."
-    },
-    {
-      "data": "2026-12-10",
-      "agente": "atualizador",
-      "texto": "Atualizei o review do Galaxy A07."
-    },
-    {
-      "data": "2026-12-10",
-      "agente": "designer",
-      "texto": "Dei foto e capa aos 5 posts novos."
+      "agente": "seg_narrador",
+      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
     }
   ]
 }
