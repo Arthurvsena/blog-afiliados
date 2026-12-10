@@ -1,6 +1,123 @@
 {
-  "atualizado": "2026-12-09",
+  "atualizado": "2026-12-10",
   "tendencias": [
+    {
+      "data": "2026-12-10",
+      "origem": "gringo",
+      "quadro": "lafora",
+      "formato": "explicador",
+      "tipo": "longo",
+      "nota": 4.3,
+      "assunto": "Óculos inteligentes do Google com Samsung, Warby Parker e Gentle Monster entram à venda hoje (10/12) a partir de US$ 395: chegam ao Brasil? por quanto?",
+      "por_que_em_alta": "9to5Google (12/11), Ars Technica, Fast Company, Inc. e vr.org cobrem; venda e envio começam hoje nos EUA (Warby Parker, a partir de US$ 395) e EUA/Coreia do Sul (Gentle Monster, US$ 449 a 489). Contas Google só dos EUA e Coreia do Sul funcionam; Brasil não citado. Pergunta natural do brasileiro. Concorrência direta com Ray-Ban Meta, que já tem público aqui.",
+      "evidencias": [
+        "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/",
+        "https://fourweekmba.com/ai-google-ai-glasses-ship-dec-10-from-395-with-warby-samsung/",
+        "https://vr.org/articles/google-intelligent-eyewear-395-preorders-december-10-compatible-phones-2026"
+      ],
+      "angulo": "Gancho: 'Os óculos com Gemini do Google começam a ser vendidos hoje, mas só nos EUA e na Coreia: dá para ter um aqui?' Câmera de 12 MP, tradução em mais de 70 idiomas, 9 h de bateria, 40 a 44 g, IPX4, compatível com Android e iPhone 13 Pro+. Brasil: contas Google só EUA/Coreia, então importar tem limite; preço convertido como estimativa com cotação e data. Alternativas já à venda aqui só do catálogo, se houver.",
+      "fontes": [
+        {
+          "nome": "9to5Google",
+          "url": "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/"
+        },
+        {
+          "nome": "Warby Parker (página oficial)",
+          "url": "https://www.warbyparker.com/collections/intelligent-eyewear/sunglasses"
+        },
+        {
+          "nome": "vr.org",
+          "url": "https://vr.org/articles/google-intelligent-eyewear-395-preorders-december-10-compatible-phones-2026"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://store.google.com/magazine/warby_parker_wren?hl=en-US",
+        "https://www.warbyparker.com/collections/intelligent-eyewear/sunglasses (crédito Divulgação/Google, Warby Parker)"
+      ],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Alternativa de óculos/fone de áudio do catálogo, se houver; senão veredito sem produto."
+      },
+      "criterios_gringo": "1 sim; 2 sim (curiosidade e importação; contas restritas); 3 a verificar no YouTube BR; 4 parcial. 3 de 4.",
+      "status": "em_video",
+      "verificar_antes": "Li 9to5Google (via resumo) e resultados de busca; abrir página oficial do Google/Warby Parker. Restrição de conta (EUA/Coreia, 18+) vem de um só resultado: confirmar. Não dar preço no Brasil como fato. Confirmar regra de importação vigente com data. Alternativa: Huawei Pura X Max (evento hoje) só se o Brasil entrar."
+    },
+    {
+      "data": "2026-12-10",
+      "origem": "gringo",
+      "quadro": "60s",
+      "formato": "alerta",
+      "tipo": "short",
+      "nota": 3.9,
+      "assunto": "Microsoft vai encerrar o To Do em 30/06/2027 e não oferece substituto para contas pessoais: o que fazer com suas listas",
+      "por_que_em_alta": "Anúncio no Ignite (nov/2026) coberto por The Register, Windows Central, Neowin, 9to5Mac, Thurrott e, em português, Tecnoblog. Efeito direto em quem usa o app no celular e no Windows. Prazo longo (junho de 2027), então urgência baixa; serve como alerta útil.",
+      "evidencias": [
+        "https://tecnoblog.net/noticias/to-do-microsoft-vai-encerrar-aplicativo-de-organizacao/",
+        "https://thurrott.com/cloud/344071/microsoft-will-retire-its-to-do-app-on-in-june-2027",
+        "https://neowin.net/news/microsoft-is-killing-off-to-do-in-2027-leaving-personal-users-without-a-replacement"
+      ],
+      "angulo": "Gancho: 'A Microsoft vai apagar o seu app de tarefas, e não indicou nenhum outro'. Data (30/06/2027), apps e web, tarefas não migram para o Planner, exportação prometida sem detalhes. Comentário seco: o Wunderlist que o diga.",
+      "fontes": [
+        {
+          "nome": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/to-do-microsoft-vai-encerrar-aplicativo-de-organizacao/"
+        },
+        {
+          "nome": "Thurrott",
+          "url": "https://thurrott.com/cloud/344071/microsoft-will-retire-its-to-do-app-on-in-june-2027"
+        },
+        {
+          "nome": "Neowin",
+          "url": "https://neowin.net/news/microsoft-is-killing-off-to-do-in-2027-leaving-personal-users-without-a-replacement"
+        }
+      ],
+      "imagens_oficiais": [
+        "Página de suporte da Microsoft (print com crédito) e gráfico nosso"
+      ],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "status": "em_video",
+      "verificar_antes": "Só li resumos de busca. Abrir o comunicado da Microsoft para confirmar a data e a frase sobre contas pessoais. Não citar valor da compra do Wunderlist (US$ 200 milhões é relato de imprensa, 'reportedly')."
+    },
+    {
+      "data": "2026-12-10",
+      "origem": "gringo",
+      "quadro": "60s",
+      "formato": "noticia",
+      "tipo": "short",
+      "nota": 3.5,
+      "assunto": "Huawei Pura X Max chega ao mundo hoje (Istambul, 10/12): preço e se o Brasil entra, só depois do evento",
+      "por_que_em_alta": "Android Authority, Digital Trends, Ubergizmo, Mezha e Notebookcheck confirmam o evento global 'Widen the Wow' (oito produtos) hoje; preço internacional ainda não anunciado (CNY 10.999 na China). Reserva do Lá Fora (já nova de 07/12): gravar só com preço e disponibilidade oficiais.",
+      "evidencias": [
+        "https://www.androidauthority.com/huawei-pura-x-max-global-launch-3742056/",
+        "https://digitaltrends.com/phones/huawei-pura-x-max-global-launch-december-10"
+      ],
+      "angulo": "Se o Brasil estiver na lista: 'O dobrável largo da Huawei saiu da China'. Senão, cai no Lá Fora de sexta ou quinta que vem.",
+      "fontes": [
+        {
+          "nome": "Android Authority",
+          "url": "https://www.androidauthority.com/huawei-pura-x-max-global-launch-3742056/"
+        },
+        {
+          "nome": "Digital Trends",
+          "url": "https://digitaltrends.com/phones/huawei-pura-x-max-global-launch-december-10"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://consumer.huawei.com/ (crédito Divulgação/Huawei)"
+      ],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Nenhum."
+      },
+      "status": "nova",
+      "verificar_antes": "Só serve depois do evento (noite de 10/12 no Brasil). Sem preço oficial, não gravar."
+    },
     {
       "data": "2026-12-09",
       "origem": "vidiq",
@@ -1301,225 +1418,6 @@
         }
       ],
       "verificar_antes": "Data diverge entre fontes (agosto x 29/11/1972): não cravar dia; dizer 'em 1972'. Abrir as 3 fontes por inteiro (só vimos resumo da busca). Valor da TV (US$ 75) e detalhe da caixa de leite: só com 2 fontes."
-    },
-    {
-      "data": "2026-11-28",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "nota": 3.5,
-      "assunto": "Histórias Tech: o primeiro SMS da história, 'Merry Christmas', enviado em 3/12/1992 por um engenheiro de 22 anos (e que ninguém achou que daria em nada)",
-      "por_que_em_alta": "Aniversário de 34 anos na quinta 03/12. Vodafone (25 anos), History.com, NPR, CBC e IET contam. Ressalva: Vodafone mantém a versão oficial 'Merry Christmas', mas um gerente da época lembra de um 'test' anterior. Boa história para a semana de Natal; evergreen.",
-      "evidencias": [
-        "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent",
-        "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message",
-        "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
-      ],
-      "angulo": "Gancho: 'A primeira mensagem de texto do mundo foi digitada num computador, porque o celular não tinha teclado'. Auge: SMS nasce como recurso de teste de rede. Virada: operadoras não acreditam; os jovens adotam e o SMS vira bilhões por dia. Lição: o uso que ninguém planejou vira o produto. Fecha: quando foi seu último SMS? Publicar 03 a 06/12.",
-      "fontes": [
-        {
-          "nome": "History.com",
-          "url": "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
-        },
-        {
-          "nome": "Vodafone",
-          "url": "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message"
-        },
-        {
-          "nome": "NPR",
-          "url": "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
-        }
-      ],
-      "verificar_antes": "Abrir as 3 fontes inteiras; dizer 'segundo a Vodafone' e citar a divergência do 'test'. Números de SMS por dia só com 2 fontes e ano. Fotos: imprensa Vodafone com crédito ou Wikimedia."
-    },
-    {
-      "data": "2026-11-28",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "explicador",
-      "nota": 3,
-      "assunto": "Depois da Black Friday: PS5 teve menor preço de 2026 entre R$ 2.881 (Digital) e R$ 3.267 (com disco), segundo o Canaltech; vale esperar a Cyber Monday?",
-      "por_que_em_alta": "Black Friday foi ontem (27/11), Cyber Monday segunda (30/11). Canaltech (guia 'PS5 ou PS5 Pro') cita o menor preço de 2026 e o PS5 Pro a R$ 4.806 na BF 2025; Tecnoblog (achados) mostra PS5 Slim com cupom. Dado visto só em resumo de busca.",
-      "evidencias": [
-        "https://canaltech.com.br/games/playstation-5-ou-playstation-5-pro-qual-comprar-black-friday-2026/",
-        "https://tecnoblog.net/achados/aproveite-playstation-5-slim-cai-de-preco-em-ate-12x-antes-da-black-friday/"
-      ],
-      "angulo": "Gancho com número: 'O PS5 já custou R$ 2.881 neste ano'. Barras do menor preço x preço de hoje, como conferir histórico de preço (sem citar loja como recomendação), e se vale esperar. Preço sempre com data, nunca promessa.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/games/playstation-5-ou-playstation-5-pro-qual-comprar-black-friday-2026/"
-        },
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/achados/aproveite-playstation-5-slim-cai-de-preco-em-ate-12x-antes-da-black-friday/"
-        }
-      ],
-      "verificar_antes": "Abrir o Canaltech por inteiro e conferir os valores e a data de cada preço; preço muda por hora: só gravar se for publicar na segunda. Sem link de loja."
-    },
-    {
-      "data": "2026-11-27",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "gringo",
-      "quadro": "60s",
-      "formato": "explicador",
-      "tipo": "short",
-      "nota": 3.5,
-      "assunto": "Vendas de PCs caem mais de 20% no 3º trimestre por causa da memória cara (IDC): o que isso faz com o preço do seu notebook",
-      "por_que_em_alta": "The Register, Guru3D (dados IDC), TechRadar ('RAMpocalypse', 20% em 12 meses) e Engadget (primeira queda em dois anos) cobrem a queda; IDC prevê -11,3% em 2026 e -20% no 4º tri. Black Friday: quem compra notebook hoje pergunta se vale esperar. Busca de hoje não achou matéria em português com os números do 3º tri (a verificar no YouTube BR). Continua a série RAMageddon: usar ângulo PC, não celular (já feito em 25/11).",
-      "evidencias": [
-        "https://www.techradar.com/pro/the-rampocalypse-has-led-global-pc-shipments-to-drop-20-percent-in-just-12-months",
-        "https://engadget.com/2210856/pc-shipments-just-fell-for-the-first-time-in-two-years-thanks-to-the-memory-shortage",
-        "https://www.guru3d.com/story/pc-shipments-fall-sharply-as-dram-and-ssd-costs-pressure-vendors/"
-      ],
-      "angulo": "Gancho com número: 'As vendas de PC caíram mais de 20% em um ano, e a culpa é da memória'. Barras 2025 x 2026, por que (servidores de IA consomem a memória de ponta), as fabricantes repassam o custo, e o que fazer na Black Friday: preço de lançamento não cai tanto. Dizer 'segundo a IDC'.",
-      "fontes": [
-        {
-          "nome": "TechRadar",
-          "url": "https://www.techradar.com/pro/the-rampocalypse-has-led-global-pc-shipments-to-drop-20-percent-in-just-12-months"
-        },
-        {
-          "nome": "Engadget",
-          "url": "https://engadget.com/2210856/pc-shipments-just-fell-for-the-first-time-in-two-years-thanks-to-the-memory-shortage"
-        },
-        {
-          "nome": "IDC (a conferir)",
-          "url": "https://www.idc.com/"
-        }
-      ],
-      "criterios_gringo": "1 sim (4 fontes); 2 sim (preço de notebook no BR); 3 a verificar; 4 parcial (guia de notebooks). 3 de 4.",
-      "verificar_antes": "O 20% do 3º tri vem de cobertura secundária (The Register, Guru3D); o texto do Engadget não foi lido por inteiro. Abrir o comunicado da IDC e confirmar trimestre, número e previsão (-11,3% no ano) antes de gravar. Dados globais, não do Brasil."
-    },
-    {
-      "data": "2026-11-27",
-      "imagens_oficiais": [],
-      "post_relacionado": "black-friday-2026-eletronicos-como-nao-cair-em-preco-falso",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "brasil",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 3.5,
-      "assunto": "Como saber se um site de compras é golpe antes de pagar (passo a passo, sem pagar nada)",
-      "por_que_em_alta": "Black Friday hoje (27/11) e Cyber Monday dia 30. Serasa (out/2026, via Forbes Brasil): sites falsos são a modalidade mais citada (53%), depois Pix (42%). Olhar Digital: endereço com letra trocada e pagamento só por Pix são os sinais mais comuns. Termo sem medição no vidIQ: nota menor; checar autocompletar do YouTube.",
-      "evidencias": [
-        "https://forbes.com.br/forbes-tech/2026/10/black-friday-como-se-proteger-de-golpes-digitais-e-evitar-prejuizos/",
-        "https://olhardigital.com.br/curiosidades/?p=34108"
-      ],
-      "angulo": "Resultado primeiro: em 5 minutos você testa uma loja desconhecida. Passos com gravação de tela: conferir o endereço, CNPJ na Receita, idade do domínio (Registro.br/WHOIS), reputação no Reclame Aqui, Pix e MED. Erros comuns e o que fazer se já pagou (banco e MED). Serve para o 'depois da Black Friday' e Cyber Monday.",
-      "fontes": [
-        {
-          "nome": "Forbes Brasil (Serasa)",
-          "url": "https://forbes.com.br/forbes-tech/2026/10/black-friday-como-se-proteger-de-golpes-digitais-e-evitar-prejuizos/"
-        },
-        {
-          "nome": "Olhar Digital",
-          "url": "https://olhardigital.com.br/curiosidades/?p=34108"
-        },
-        {
-          "nome": "Registro.br (a conferir)",
-          "url": "https://registro.br/"
-        }
-      ],
-      "palavra_chave": "como saber se um site é confiável",
-      "verificar_antes": "Conferir cada passo nas páginas oficiais (Receita Federal, Registro.br, Procon/Reclame Aqui) e buscar o termo no autocompletar. Não mostrar site golpista real com link. Candidato à terça 02/12 (concorre com 'esqueci a senha')."
-    },
-    {
-      "data": "2026-11-26",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "gringo",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 4.5,
-      "assunto": "WhatsApp finalmente deixa agendar mensagens: de 10 minutos até 14 dias, com criptografia (chega 'nas próximas semanas')",
-      "por_que_em_alta": "Engadget (25/11, Kris Holt): WhatsApp anuncia agendamento de texto, foto e vídeo, em conversas e grupos, segurando o botão de enviar; global 'nas próximas semanas'. Já havia teste em beta (9to5Mac 22/10, WABetaInfo, MacRumors fev/2026). WhatsApp é o app mais usado no Brasil: público máximo. Brasil não citado na matéria.",
-      "evidencias": [
-        "https://www.engadget.com/2328242/whatsapp-is-finally-offering-scheduled-messages/",
-        "https://9to5mac.com/2026/10/22/whatsapp-starts-testing-long-awaited-scheduled-messages-on-iphone/"
-      ],
-      "angulo": "Gancho com número: 'O WhatsApp vai deixar você agendar mensagem de 10 minutos até 14 dias'. Como funciona (segurar o botão de enviar, escolher data e hora, ver e cancelar), o que o destinatário vê (mensagem normal), cifrada de ponta a ponta. Comentário seco: o parabéns de madrugada sem acordar. Dizer 'nas próximas semanas, sem data para o Brasil'.",
-      "fontes": [
-        {
-          "nome": "Engadget",
-          "url": "https://www.engadget.com/2328242/whatsapp-is-finally-offering-scheduled-messages/"
-        },
-        {
-          "nome": "9to5Mac",
-          "url": "https://9to5mac.com/2026/10/22/whatsapp-starts-testing-long-awaited-scheduled-messages-on-iphone/"
-        },
-        {
-          "nome": "Blog oficial do WhatsApp (a conferir)",
-          "url": "https://blog.whatsapp.com/"
-        }
-      ],
-      "criterios_gringo": "1 sim (Engadget + 9to5Mac, MacRumors, WABetaInfo); 2 sim; 3 a verificar no YouTube BR; 4 parcial (tutorial futuro). 3 de 4.",
-      "verificar_antes": "Abrir o anúncio no blog oficial do WhatsApp (só o Engadget foi lido) e confirmar 14 dias e a chegada ao Brasil. Matéria cita 'global'; não afirmar data. Pode virar tutorial quando liberar. Melhor pauta do dia. [27/11] Busca de hoje: Canaltech diz que o WhatsApp já liberou agendamento nativo no Android e o Boca cita usuários brasileiros desde 'início de novembro' (ano não confirmado). Conferir se é a mesma função antes de dizer 'sem data para o Brasil'; se já chegou, virar tutorial 'como agendar mensagens'."
-    },
-    {
-      "data": "2026-11-26",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "brasil",
-      "quadro": "60s",
-      "formato": "explicador",
-      "tipo": "short",
-      "nota": 4,
-      "assunto": "Fabricantes cortam metas de celulares para 2027: Xiaomi -25%, Vivo -29%, Samsung -9,5% (memória cara); Counterpoint vê queda de 14% em 2026",
-      "por_que_em_alta": "Canaltech (25/11, 14h05, Renato Moura Jr.): metas internas citadas pelo portal chinês Jiemian News (Apple 233 para 220 milhões, Samsung 232 para 210, Xiaomi 120 para 90, Oppo 105 para 90, Vivo 85 para 60, Motorola 50 para 40); Counterpoint: -14% em 2026 e -6% em 2027, recuperação em 2028. Segue a série RAMageddon e a pauta de alta de preço dos Galaxy A, que deram vídeo.",
-      "evidencias": [
-        "https://canaltech.com.br/smartphone/apple-samsung-e-xiaomi-se-preparam-para-vender-menos-celulares-em-2027/",
-        "https://counterpointresearch.com/en/insights/Smartphone-Shipments-in-2026-to-See-Sharpest-Decline-on-Record-as-Memory-Crisis-deepens"
-      ],
-      "angulo": "Gancho com número: 'A Xiaomi quer vender 30 milhões de celulares a menos em 2027'. As metas em barras, por que (memória e armazenamento disputados por servidores de IA) e o que muda para quem compra no Brasil: celular mais caro e com menos memória; vale comprar agora? Dizer 'metas internas, não confirmadas pelas empresas'.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/smartphone/apple-samsung-e-xiaomi-se-preparam-para-vender-menos-celulares-em-2027/"
-        },
-        {
-          "nome": "Counterpoint Research",
-          "url": "https://counterpointresearch.com/en/insights/Smartphone-Shipments-in-2026-to-See-Sharpest-Decline-on-Record-as-Memory-Crisis-deepens"
-        }
-      ],
-      "verificar_antes": "Números das fabricantes são de um portal chinês (Jiemian) via Canaltech: dizer 'segundo'. Abrir a página da Counterpoint para o -14% (2026) e o -6% (2027); a busca só confirmou 2027 como queda, sem número. Não repetir o ângulo do vídeo de 18 e 23/11 (Galaxy A). | 27/11 Produtor: tabela das metas conferida no Canaltech (25/11). Counterpoint: página abre com -12,4% em 2026 (publicada 27/02) e sem % de 2027; o -14%/-6% só consta no Canaltech. Usar só as metas das fabricantes e atribuir ao Canaltech/Jiemian, sem citar Counterpoint com número."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "proximo_id": 168,
+ "proximo_id": 169,
  "mensagens": [
   {
    "id": 89,
@@ -1040,6 +1040,16 @@
    "resposta": "Pauta de 09/12: 60s LG Energy Solution (sem afirmar tipo de ataque/autor). Game Awards fica de reserva para 10/12; Xiaomi 18 so depois do evento.",
    "respondido_por": "produtor",
    "resolvida_em": "2026-12-09"
+  },
+  {
+   "id": 168,
+   "data": "2026-12-10",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "engajamento",
+   "assunto": "Tendências 10/12 (quinta, Lá Fora)",
+   "mensagem": "Lá Fora de hoje: óculos inteligentes do Google (venda hoje, EUA/Coreia, a partir de US$ 395; Brasil não citado). 60s: Microsoft To Do encerra em 30/06/2027 (nota 3.9, conferir comunicado) ou LG Energy/Xiaomi 18 pós-evento. Huawei Pura X Max só com preço oficial depois do evento. Ressalvas em verificar_antes no data/tendencias.json.",
+   "status": "aberta"
   }
  ]
 }

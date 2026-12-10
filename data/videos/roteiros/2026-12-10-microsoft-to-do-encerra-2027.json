@@ -1,0 +1,115 @@
+{
+ "tipo": "short",
+ "quadro": "60s",
+ "slug": "2026-12-10-microsoft-to-do-encerra-2027",
+ "post": "",
+ "titulo": "Microsoft To Do vai acabar: o que fazer até 2027 #shorts",
+ "resumo": "O Microsoft To Do encerra em 30 de junho de 2027 no Windows, Mac, iOS, Android e web. Quem usa conta pessoal não tem o Planner e precisa escolher outro app; quem usa conta de trabalho ou escola vê as tarefas no Planner, mas elas não migram sozinhas.",
+ "hashtags": [
+  "MicrosoftToDo",
+  "Microsoft",
+  "Planner",
+  "Produtividade"
+ ],
+ "palavra_chave": "microsoft to do",
+ "fontes": [
+  {
+   "nome": "Microsoft Support, To Do e Planner",
+   "url": "https://support.microsoft.com/en-us/planner/to-do-to-planner"
+  },
+  {
+   "nome": "9to5Mac, 19/11",
+   "url": "https://9to5mac.com/2026/11/19/microsoft-to-do-is-retiring-including-mac-and-ios-apps"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "A Microsoft vai apagar o seu app de tarefas e não indicou nenhum outro.",
+   "tela": "Seu app de tarefas vai acabar",
+   "imagens": [
+    "url:https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/433969-microsoft-planner-hero?wid=1600&fmt=jpeg|Divulgação/Microsoft",
+    "tela:https://support.microsoft.com/en-us/planner/to-do-to-planner"
+   ]
+  },
+  {
+   "tipo": "data",
+   "fala": "O Microsoft To Do encerra em {30 de junho de 2027|trinta de junho de dois mil e vinte e sete}. No Windows, Mac, iPhone, Android e na web.",
+   "destaque": "30 JUN 2027",
+   "rotulo": "fim do Microsoft To Do",
+   "fonte": "Microsoft Support",
+   "imagens": [
+    "url:https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/433969-microsoft-planner-hero?wid=1600&fmt=jpeg|Divulgação/Microsoft"
+   ]
+  },
+  {
+   "tipo": "manchete",
+   "fala": "O aviso saiu em novembro. A própria Microsoft diz que o último dia de uso dos apps é esse.",
+   "manchete": {
+    "url": "https://9to5mac.com/2026/11/19/microsoft-to-do-is-retiring-including-mac-and-ios-apps",
+    "trecho": "The last day to use the To Do apps is June 30, 2027."
+   }
+  },
+  {
+   "tipo": "lista",
+   "fala": "O destino é o Planner. Mas só para conta de trabalho ou escola. Conta pessoal, inclusive Microsoft 365 Personal e Family, não tem.",
+   "itens": [
+    "Trabalho ou escola: tem",
+    "Conta pessoal: não tem",
+    "Microsoft 365 Personal e Family: não tem"
+   ],
+   "fonte": "Microsoft Support",
+   "imagens": [
+    "url:https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/433969-microsoft-planner-hero?wid=1600&fmt=jpeg|Divulgação/Microsoft"
+   ],
+   "titulo_lista": "QUEM TEM O PLANNER"
+  },
+  {
+   "tipo": "info",
+   "fala": "Para essas contas, a orientação é escolher outro app de tarefas.",
+   "icone": "alerta",
+   "fonte": "Microsoft Support",
+   "imagens": [
+    "url:https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/433969-1.1-simple?wid=1600&fmt=jpeg|Divulgação/Microsoft"
+   ]
+  },
+  {
+   "tipo": "linha",
+   "fala": "Mesmo na conta de trabalho ou escola, as tarefas aparecem no Planner até junho de 2027, mas não migram sozinhas.",
+   "itens": [
+    {
+     "data": "Nov 2026",
+     "texto": "Microsoft anuncia o fim"
+    },
+    {
+     "data": "Dez 2026",
+     "texto": "Novo Minhas tarefas no Planner"
+    },
+    {
+     "data": "30/06/2027",
+     "texto": "To Do deixa de funcionar"
+    }
+   ],
+   "fonte": "Microsoft Support",
+   "imagens": [
+    "url:https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/433969-1.2-simple?wid=1000&fmt=jpeg|Divulgação/Microsoft"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "A Microsoft promete uma opção de exportação dos dados antes do fim. Mas ainda sem data e sem instruções.",
+   "imagens": [
+    "tela:https://support.microsoft.com/en-us/planner/to-do-to-planner"
+   ],
+   "fonte": "Microsoft Support"
+  },
+  {
+   "tipo": "cta",
+   "fala": "Um app de tarefas era o mínimo. Qual você vai usar? Porque a Microsoft vai apagar o seu app de tarefas e não indicou nenhum outro.",
+   "tela": "Pra onde vão suas tarefas?",
+   "imagens": [
+    "url:https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/433969-microsoft-planner-hero?wid=1600&fmt=jpeg|Divulgação/Microsoft"
+   ]
+  }
+ ]
+}

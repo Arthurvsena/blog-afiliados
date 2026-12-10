@@ -1,0 +1,336 @@
+{
+ "tipo": "longo",
+ "quadro": "lafora",
+ "slug": "2026-12-10-oculos-inteligentes-google-gemini-venda-brasil",
+ "post": "oculos-warby-parker-gemini-pre-venda-12-novembro",
+ "palavra_chave": "óculos inteligentes google",
+ "titulo": "Óculos inteligentes do Google: dá para ter um no Brasil?",
+ "titulos_opcoes": [
+  "Óculos inteligentes do Google: dá para ter um no Brasil?",
+  "Óculos inteligentes Google à venda: US$ 395, e aqui?",
+  "Óculos inteligentes Google com Gemini: chega no Brasil?"
+ ],
+ "resumo": "Os óculos inteligentes do Google com Gemini, feitos com Samsung, Warby Parker e Gentle Monster, começam a ser vendidos hoje nos EUA e na Coreia do Sul, a partir de US$ 395. O Brasil não aparece na lista. Veja o que eles fazem e quanto custaria importar, em estimativa.",
+ "hashtags": [
+  "óculosinteligentes",
+  "Gemini",
+  "Google",
+  "Samsung"
+ ],
+ "selo": "Lá Fora, Aqui",
+ "capa_texto": "E NO BRASIL?",
+ "capa_texto_b": "US$ 395",
+ "capa_cena": 0,
+ "fontes": [
+  {
+   "nome": "9to5Google: Google lança Intelligent Eyewear (12/11/2026)",
+   "url": "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/"
+  },
+  {
+   "nome": "Road to VR: óculos Android XR da Warby Parker e Gentle Monster (12/11/2026)",
+   "url": "https://roadtovr.com/android-xr-warby-parker-gentle-monster-release-date-price/"
+  },
+  {
+   "nome": "Android Central: óculos do Google e da Samsung",
+   "url": "https://www.androidcentral.com/wearables/google-and-samsungs-smart-glasses-are-here-and-theyre-cheaper-than-metas"
+  },
+  {
+   "nome": "Google (blog): Android XR no I/O 2026",
+   "url": "https://blog.google/products-and-platforms/platforms/android/android-xr-io-2026/"
+  },
+  {
+   "nome": "Santander: tributação de produtos importados (atualizado em 15/05/2026)",
+   "url": "https://www.santander.com.br/blog/taxacao-produtos-importados"
+  },
+  {
+   "nome": "Brasil 61: dólar fecha a R$ 5,68 (07/12/2026)",
+   "url": "https://brasil61.com/n/dolar-fecha-em-queda-de-0-43-e-e-cotado-a-r-5-68-bras2617580"
+  }
+ ],
+ "produtos": [],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "capitulo": "Começam a vender hoje",
+   "tela": "À venda hoje: dá para ter um aqui?",
+   "fala": "Óculos com Gemini à venda hoje. Dá para ter um aqui?",
+   "imagens": [
+    "url:https://9to5google.com/wp-content/uploads/sites/4/2026/11/WP_ALDEN-PINE-OPT-Horizontal.jpg|Divulgação/Warby Parker, Google, Samsung",
+    "tela:https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "alerta",
+   "fala": "Os óculos inteligentes do Google, feitos com a Samsung, começam a ser vendidos hoje, dez de dezembro. Mas só nos Estados Unidos e na Coreia do Sul. Eu juntei o que dá pra saber sobre comprar um do Brasil."
+  },
+  {
+   "tipo": "manchete",
+   "fonte": "9to5Google, 12/11",
+   "fala": "O 9to5Google confirma: as pré-vendas abriram em doze de novembro, e os óculos de áudio chegam às lojas em dez de dezembro.",
+   "manchete": {
+    "url": "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/",
+    "trecho": "Pre-orders start today at Gentle Monster and Warby Parker, with the audio glasses shipping on December 10"
+   }
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Post Nexus Tech, 08/11",
+   "fala": "Se você viu a nossa matéria de novembro, é esse mesmo produto. Naquela época não havia preço. Agora há, e vamos a eles.",
+   "imagens": [
+    "url:https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/11/wp-android-xr.jpg?resize=1800%2C1200&quality=89&ssl=1|Divulgação/Warby Parker, Google, Samsung",
+    "url:https://9to5google.com/wp-content/uploads/sites/4/2026/11/WP_REID-BLACK-SUN-Horizontal.jpg|Divulgação/Warby Parker, Google, Samsung"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "check",
+   "fala": "Os links e o post do blog estão na descrição. Primeiro, o que são esses óculos."
+  },
+  {
+   "tipo": "fato",
+   "capitulo": "Por que bombou",
+   "fonte": "Road to VR, 12/11",
+   "fala": "São três marcas juntas. A Samsung fez o hardware, o Google entrega o Gemini, e a Warby Parker e a Gentle Monster assinam o design.",
+   "imagens": [
+    "url:https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/11/gm-android-xr.jpg?resize=1800%2C1200&quality=89&ssl=1|Divulgação/Gentle Monster, Google, Samsung",
+    "url:https://roadtovr.com/wp-content/uploads/2026/11/android-xr-glasses.jpg|Divulgação/Google, Samsung",
+    "tela:https://blog.google/products-and-platforms/platforms/android/android-xr-io-2026/"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "destaque": "US$ 395",
+   "rotulo": "preço inicial, Warby Parker",
+   "fonte": "9to5Google e Android Central, 12/11",
+   "fala": "O modelo mais barato, da Warby Parker, começa em {395 dólares|trezentos e noventa e cinco dólares}."
+  },
+  {
+   "tipo": "comparativo",
+   "fonte": "9to5Google e Android Central, 12/11",
+   "itens": [
+    {
+     "valor": "US$ 395",
+     "rotulo": "Warby Parker, a partir de"
+    },
+    {
+     "valor": "US$ 449 a 489",
+     "rotulo": "Gentle Monster"
+    }
+   ],
+   "fala": "Os da Gentle Monster custam de {449 a 489 dólares|quatrocentos e quarenta e nove a quatrocentos e oitenta e nove dólares}, dependendo da configuração."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Road to VR, 12/11",
+   "fala": "E por que isso chama atenção? Porque parecem óculos normais. Nada de tela nas lentes nem visual de ficção científica.",
+   "imagens": [
+    "url:https://9to5google.com/wp-content/uploads/sites/4/2026/11/WP_REID-BLACK-SUN-Horizontal.jpg|Divulgação/Warby Parker, Google, Samsung",
+    "url:https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/11/gm-android-xr.jpg?resize=1800%2C1200&quality=89&ssl=1|Divulgação/Gentle Monster, Google, Samsung"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "camera",
+   "capitulo": "Como funciona",
+   "fala": "Vamos ao que eles fazem, segundo o que o Google e a imprensa publicaram."
+  },
+  {
+   "tipo": "manchete",
+   "fonte": "9to5Google, 12/11",
+   "fala": "Tem uma câmera ultra grande angular de doze megapixels, para foto e vídeo.",
+   "manchete": {
+    "url": "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/",
+    "trecho": "There is a 12-megapixel ultra-wide camera for photos and videos"
+   }
+  },
+  {
+   "tipo": "numero",
+   "destaque": "12 MP",
+   "rotulo": "câmera ultra-wide, 3K a 30 fps",
+   "fonte": "9to5Google, 12/11",
+   "fala": "Grava em três K a trinta quadros por segundo, ou em full HD, com estabilização de imagem."
+  },
+  {
+   "tipo": "numero",
+   "destaque": "70+",
+   "rotulo": "idiomas na tradução em tempo real",
+   "fonte": "9to5Google, 12/11",
+   "fala": "A tradução em tempo real com o Google Tradutor cobre mais de setenta idiomas. Sobre o português, a fonte não detalha."
+  },
+  {
+   "tipo": "barras",
+   "titulo_lista": "BATERIA",
+   "fonte": "9to5Google, 12/11",
+   "itens": [
+    {
+     "rotulo": "No óculos",
+     "valor": 9,
+     "unidade": "h"
+    },
+    {
+     "rotulo": "Com o estojo (7 cargas)",
+     "valor": 63,
+     "unidade": "h"
+    }
+   ],
+   "fala": "A bateria dura até nove horas por carga, e o estojo dá mais ou menos sete cargas extras. É número do fabricante, sem teste independente."
+  },
+  {
+   "tipo": "comparativo",
+   "fonte": "9to5Google, 12/11",
+   "itens": [
+    {
+     "valor": "40 a 44 g",
+     "rotulo": "peso da armação"
+    },
+    {
+     "valor": "IPX4",
+     "rotulo": "resistência a respingos"
+    }
+   ],
+   "imagens": [
+    "url:https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/11/android-xr.jpg?resize=1800%2C1200&quality=89&ssl=1|Divulgação/Google, Samsung",
+    "tela:https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/"
+   ],
+   "fala": "Cada armação pesa de quarenta a quarenta e quatro gramas, e tem proteção {IPX4|i-p-x quatro}, contra respingos."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "9to5Google, 12/11",
+   "fala": "Tem quatro microfones, dois alto-falantes abertos no ouvido, e dá para controlar por voz ou toque na haste.",
+   "imagens": [
+    "url:https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/11/wp-android-xr.jpg?resize=1800%2C1200&quality=89&ssl=1|Divulgação/Warby Parker, Google, Samsung",
+    "tela:https://blog.google/products-and-platforms/platforms/android/android-xr-io-2026/"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "FUNCIONA COM",
+   "fonte": "9to5Google, 12/11",
+   "itens": [
+    "iPhone 13 Pro ou mais novo",
+    "Pixel 7 ou mais novo",
+    "Galaxy com One UI 9"
+   ],
+   "fala": "Funciona com iPhone treze Pro ou mais novo, Pixel sete em diante e Galaxys com One UI nove. Ou seja, não precisa ser Android."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "9to5Google, 12/11",
+   "fala": "Sobre privacidade, tem uma chave física de liga e desliga e uma luz branca que acende quando ele grava.",
+   "imagens": [
+    "url:https://roadtovr.com/wp-content/uploads/2026/11/android-xr-glasses.jpg|Divulgação/Google, Samsung",
+    "estoque:person wearing glasses city street"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "dinheiro",
+   "capitulo": "E no Brasil?",
+   "fala": "Agora a parte que importa pra gente. E no Brasil?"
+  },
+  {
+   "tipo": "info",
+   "icone": "alerta",
+   "fala": "Nas listas de países que eu li, só aparecem Estados Unidos e Coreia do Sul. O Brasil não aparece na lista. E a Samsung, no nosso post de novembro, disse que não havia previsão para cá."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Road to VR e Android Central, 12/11",
+   "fala": "Uma ressalva: as fontes divergem sobre a Gentle Monster. Uma diz Estados Unidos e Coreia, outra, só Coreia. A Warby Parker vende só nos Estados Unidos.",
+   "imagens": [
+    "url:https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/11/gm-android-xr.jpg?resize=1800%2C1200&quality=89&ssl=1|Divulgação/Gentle Monster, Google, Samsung",
+    "url:https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/11/wp-android-xr.jpg?resize=1800%2C1200&quality=89&ssl=1|Divulgação/Warby Parker, Google, Samsung"
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "fonte": "Cotação R$ 5,68 (fechamento de 07/12, Brasil 61), estimativa",
+   "itens": [
+    {
+     "valor": "R$ 2.240",
+     "rotulo": "US$ 395, sem imposto"
+    },
+    {
+     "valor": "R$ 2.780",
+     "rotulo": "US$ 489, sem imposto"
+    }
+   ],
+   "fala": "Convertendo na cotação de cinco reais e sessenta e oito, de sete de dezembro: os trezentos e noventa e cinco dólares viram uns dois mil, duzentos e quarenta reais. Os quatrocentos e oitenta e nove, uns dois mil, setecentos e oitenta. Estimativa, sem imposto nem frete."
+  },
+  {
+   "tipo": "info",
+   "icone": "caixa",
+   "fala": "E tem a regra de importação. Segundo um guia do Santander atualizado em quinze de maio, compra acima de cinquenta dólares paga sessenta por cento de imposto federal, fora o ICMS estadual."
+  },
+  {
+   "tipo": "numero",
+   "destaque": "~ R$ 3.500",
+   "rotulo": "estimativa do mais barato com imposto federal",
+   "fonte": "Santander (15/05) e cotação de 07/12; estimativa",
+   "fala": "Com isso, o modelo mais barato passaria de uns três mil e quinhentos reais. É estimativa minha, e a regra pode mudar, então confira na Receita."
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "IMPORTAR TEM LIMITE",
+   "fonte": "Road to VR e 9to5Google",
+   "itens": [
+    "Só EUA e Coreia na venda",
+    "Sem garantia aqui",
+    "Recursos podem não vir em português"
+   ],
+   "fala": "Além do preço, o problema é de serviço. Venda só nos dois países, sem garantia no Brasil e sem saber o que funciona em português. Se a conta do Google precisar ser de lá, não consegui confirmar."
+  },
+  {
+   "tipo": "fato",
+   "capitulo": "Contra o que concorrem",
+   "fonte": "Road to VR, 12/11",
+   "fala": "Sobre a concorrência, o Road to VR compara o preço da Warby Parker com os óculos mais novos da Meta, de trezentos dólares, sem a marca Ray-Ban ou Oakley. E diz que o Google não é tão barato quanto eles.",
+   "imagens": [
+    "url:https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/11/wp-android-xr.jpg?resize=1800%2C1200&quality=89&ssl=1|Divulgação/Warby Parker, Google, Samsung",
+    "url:https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/11/gm-android-xr.jpg?resize=1800%2C1200&quality=89&ssl=1|Divulgação/Gentle Monster, Google, Samsung"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "ia",
+   "fala": "Além disso, não achei nenhum teste comparando os dois lado a lado. Eu também não testei nenhum deles."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Google, I/O 2026",
+   "imagens": [
+    "tela:https://roadtovr.com/android-xr-warby-parker-gentle-monster-release-date-price/"
+   ],
+   "fala": "Aliás, o Google apresentou o projeto no I/O deste ano, e só agora ele chega às lojas."
+  },
+  {
+   "tipo": "info",
+   "icone": "cadeado",
+   "fala": "E câmera no rosto levanta dúvida de privacidade. O Google diz que as imagens do Gemini não ficam salvas no histórico, mas isso é declaração da empresa."
+  },
+  {
+   "tipo": "lista",
+   "capitulo": "Veredito Nexus",
+   "titulo_lista": "VEREDITO NEXUS",
+   "itens": [
+    "Ideia certa: óculos normais",
+    "Brasil: fora da lista",
+    "Importar: caro e arriscado",
+    "Esperar os primeiros testes"
+   ],
+   "fala": "Meu veredito, baseado nas fontes: a ideia é boa, porque parece óculos de verdade. Mas hoje o Brasil não aparece na lista, importar sai caro e sem garantia. Espere os primeiros testes independentes."
+  },
+  {
+   "tipo": "info",
+   "icone": "relogio",
+   "fala": "Se a vontade é ter um assistente de voz no ouvido agora, o nosso guia de fones Bluetooth, no link da descrição, mostra opções que já chegam ao Brasil."
+  },
+  {
+   "tipo": "cta",
+   "tela": "Você pagaria isso num óculos com Gemini?",
+   "fala": "E você, pagaria perto de três mil reais num óculos com Gemini? Responde nos comentários. Se inscreve no canal pra não perder o próximo Lá Fora, Aqui, e o link do post está na descrição."
+  }
+ ]
+}
