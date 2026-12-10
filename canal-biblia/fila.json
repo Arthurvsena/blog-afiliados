@@ -374,11 +374,17 @@
   },
   {
    "slug": "zaqueu-sobe-na-arvore",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-10",
+   "release": "biblia-2026-12-10",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "a-pesca-maravilhosa",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-10",
+   "release": "biblia-2026-12-10",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "as-dez-pragas",
