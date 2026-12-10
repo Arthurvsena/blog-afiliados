@@ -7110,9 +7110,10 @@
     "produtos_necessarios": 2,
     "motivo": "Termo real, força 3,72, sem post. Cluster energia; linkar melhores-carregadores-turbo e carregador-gan-ou-comum-iphone. Conferir produtos Motorola ativos no CSV.",
     "prioridade": "media",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-01",
-    "viral": 3
+    "viral": 3,
+    "post": "carregador-turbo-motorola-qual-comprar"
   },
   {
     "id": "teclado-gamer-branco-qual-comprar",
@@ -8361,7 +8362,7 @@
     "motivo": "Tutorial básico de conta; a variação 'remover conta Google do celular' pedida não existe em palavras.json, cobrir como seção do post.",
     "status": "pendente",
     "criada": "2026-12-07",
-    "viral": 2
+    "viral": 3
   },
   {
     "id": "atualizacao-android-com-problemas-o-que-fazer",
@@ -8379,7 +8380,8 @@
     "produtos_necessarios": 0,
     "motivo": "Duas buscas reais; tutorial de solução com fonte oficial do Google/Samsung.",
     "status": "pendente",
-    "criada": "2026-12-07"
+    "criada": "2026-12-07",
+    "viral": 3
   },
   {
     "id": "instalar-inteligencia-artificial-no-celular-passo-a-passo",
@@ -8397,8 +8399,10 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Termo com 3 variações, ainda sem cobertura direta; links internos para posts de IA grátis.",
-    "status": "pendente",
-    "criada": "2026-12-07"
+    "status": "publicada",
+    "criada": "2026-12-07",
+    "viral": 4,
+    "post": "instalar-inteligencia-artificial-no-celular-passo-a-passo"
   },
   {
     "id": "ia-gratis-em-portugues-quais-usar",
@@ -8415,8 +8419,10 @@
     "tipo": "analise",
     "produtos_necessarios": 0,
     "motivo": "Termo sem cobertura; análise comparativa de ferramentas, conferir planos grátis nas páginas oficiais.",
-    "status": "pendente",
-    "criada": "2026-12-07"
+    "status": "publicada",
+    "criada": "2026-12-07",
+    "viral": 4,
+    "post": "ia-gratis-em-portugues-quais-usar"
   },
   {
     "id": "vale-a-pena-trocar-bateria-do-iphone",
@@ -8846,5 +8852,104 @@
     "criada": "2026-12-09",
     "viral": 4,
     "post": "preco-ps5-brasil-memoria-ia-xbox-switch-2-o-que-esperar"
+  },
+  {
+    "id": "xiaomi-18-lancamento-china-10-dezembro-preco-brasil",
+    "titulo": "Xiaomi 18 chega hoje na China: o que muda e quando pode vir ao Brasil",
+    "palavra_chave": "xiaomi 18",
+    "secundarias": [],
+    "fontes_termo": [
+      "noticia"
+    ],
+    "forca": 0.0,
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Gizmochina (cita post oficial de Lu Weibing no Weibo)",
+        "url": "https://gizmochina.com/2026/12/07/xiaomi-18-confirmed-to-launch-this-week-official-says-phone-prices-will-keep-rising"
+      },
+      {
+        "nome": "Beebom",
+        "url": "https://gadgets.beebom.com/news/xiaomi-18-launch-date-china-confirmed"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/smartphone/novo-celular-top-da-xiaomi-ja-tem-data-de-lancamento-veja-tudo-o-que-sabemos"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Lançamento grande hoje (10/12, 19h China); Xiaomi diz que preços de celular vão continuar subindo; sem plano global anunciado, deixar claro que Brasil não está confirmado e ligar ao post do 18 Pro Max",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-10",
+    "viral": 4,
+    "post": "xiaomi-18-lancamento-china-10-dezembro-preco-brasil"
+  },
+  {
+    "id": "stage-tour-guitar-hero-sucessor-lanca-hoje-ps5-xbox-switch-2-pc",
+    "titulo": "Stage Tour, sucessor de Guitar Hero, sai hoje no PS5, Xbox, Switch 2 e PC",
+    "palavra_chave": "stage tour guitar hero",
+    "secundarias": [],
+    "fontes_termo": [
+      "noticia"
+    ],
+    "forca": 0.0,
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Gematsu (anúncio da RedOctane Games)",
+        "url": "https://www.gematsu.com/2026/08/stage-tour-launches-december-10"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/guitar-hero-esta-de-volta-em-stage-tour-com-guitarra-microfone-e-bateria/"
+      },
+      {
+        "nome": "Criticalhits",
+        "url": "https://criticalhits.com.br/games/15-lancamentos-da-semana-chegam-entre-7-e-11-de-dezembro/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Lançamento de hoje (10/12) em todas as plataformas; preço de lançamento US$ 39,99 (sem preço em reais confirmado, dizer isso); 45 músicas confirmadas, guitarra, baixo, bateria e voz",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-10",
+    "viral": 3,
+    "post": "stage-tour-guitar-hero-sucessor-lanca-hoje-ps5-xbox-switch-2-pc"
+  },
+  {
+    "id": "pl-das-big-techs-camara-aprova-senado-o-que-muda-usuario",
+    "titulo": "PL das Big Techs passa na Câmara: o que muda para quem usa Google, Apple e Meta",
+    "palavra_chave": "pl das big techs",
+    "secundarias": [],
+    "fontes_termo": [
+      "noticia"
+    ],
+    "forca": 0.0,
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/camara-aprova-pl-das-big-techs-para-fiscalizar-plataformas-digitais/"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/mercado/camara-aprova-pl-que-permite-regulacao-das-big-techs-no-brasil/"
+      },
+      {
+        "nome": "Convergência Digital",
+        "url": "https://convergenciadigital.com.br/governo/regulamentacao-economica-das-big-techs-passa-na-camara-sem-moderacao-de-conteudo/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "PL 4675/2025 aprovado 311 a 160 (votação em 2 a 3/12, fontes divergem no dia), dá poder ao Cade sobre plataformas com faturamento acima de R$ 5 bi no Brasil; segue ao Senado. Explicar sem exagero o efeito para o usuário (lojas de apps, pagamentos) e que a tributação não está no texto",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-10",
+    "viral": 4,
+    "post": "pl-das-big-techs-camara-aprova-senado-o-que-muda-usuario"
   }
 ]

@@ -125,6 +125,8 @@ Conversa por voz e geração de imagem mantêm a tela e a conexão ligadas, e is
 Na minha leitura, o grátis de 2026 já resolve a maior parte do que uma pessoa comum pede a uma IA. O limite é o que separa os planos, e não a qualidade do básico.
 Quem ainda não escolheu nenhuma não precisa de pesquisa longa: baixe o Gemini hoje, e se ele não agradar, o ChatGPT está a um toque de distância. A troca não custa nada, e você descobre rápido qual estilo de resposta combina com o seu jeito de pedir.
 
+Precisa de ajuda para baixar? Siga o [passo a passo para instalar inteligência artificial no celular](/posts/instalar-inteligencia-artificial-no-celular-passo-a-passo/).
+
 :::veredito
 Gemini primeiro, ChatGPT de reserva. Claude e Copilot valem se o seu uso combina com o que cada um faz melhor.
 :::

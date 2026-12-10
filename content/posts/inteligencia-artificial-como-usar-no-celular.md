@@ -103,3 +103,5 @@ Diga quem você é, o que quer e o formato da resposta. "Sou iniciante, explique
 Quer baixar inteligência artificial no celular e não sabe qual app instalar primeiro? O [comparativo entre ChatGPT e Gemini](/posts/chatgpt-ou-gemini-qual-o-melhor/) ajuda, e a lista de [IAs grátis para Android](/posts/melhores-ias-gratis-celular-android/) mostra os limites de cada uma. Se o celular já tem IA demais, veja [como desativar a IA no Samsung](/posts/como-desativar-ia-celular-samsung-android/).
 
 Na minha leitura, vale começar pelo botão liga/desliga e pelo microfone. O resto você aprende no uso, e nada disso custa nada para testar.
+
+Ainda não instalou? Veja o [passo a passo para instalar inteligência artificial no celular](/posts/instalar-inteligencia-artificial-no-celular-passo-a-passo/).

@@ -2,6 +2,72 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-10 · Xiaomi 18 chega hoje à China: ficha e quando vem ao Brasil
+Link: https://nexustechai.com.br/posts/xiaomi-18-lancamento-china-10-dezembro-preco-brasil/
+- WhatsApp: O Xiaomi 18 padrão sai hoje na China, às 8h de Brasília, com 2 câmeras Leica de 200 MP. Brasil e preço: nada confirmado ainda. https://nexustechai.com.br/posts/xiaomi-18-lancamento-china-10-dezembro-preco-brasil/
+- X: Xiaomi 18 padrão é lançado hoje na China (8h em Brasília): 2 câmeras de 200 MP e tela de 6,4". Chip e bateria ainda são vazamento. Brasil e preço: sem confirmação. https://nexustechai.com.br/posts/xiaomi-18-lancamento-china-10-dezembro-preco-brasil/
+- Instagram (legenda): Xiaomi 18 chega hoje à China.
+São 2 câmeras Leica de 200 MP e tela de 6,4 polegadas, segundo os teasers.
+Chip e bateria ainda são vazamento.
+Brasil e preço em reais: nada confirmado.
+#xiaomi #xiaomi18 #celulares
+- TikTok/Reels (roteiro de 20 s): Gancho: 'O Xiaomi 18 sai hoje. Vem ao Brasil?' Fatos: 1) apresentação às 8h de Brasília; 2) duas câmeras Leica de 200 MP, uma periscópica; 3) Brasil e preço não confirmados, só o 18 Pro Max tem data. Chamada: ficha completa no link da bio.
+
+## 2026-12-10 · Stage Tour, sucessor de Guitar Hero, sai hoje em 4 plataformas
+Link: https://nexustechai.com.br/posts/stage-tour-guitar-hero-sucessor-lanca-hoje-ps5-xbox-switch-2-pc/
+- WhatsApp: O sucessor de Guitar Hero sai hoje: Stage Tour no PS5, Xbox, Switch 2 e PC. Jogo a US$ 39,99 lá fora. Aqui, preço ainda não saiu. https://nexustechai.com.br/posts/stage-tour-guitar-hero-sucessor-lanca-hoje-ps5-xbox-switch-2-pc/
+- X: Stage Tour, sucessor espiritual de Guitar Hero, sai hoje no PS5, Xbox Series, Switch 2 e PC. Jogo: US$ 39,99. Kit com instrumentos: US$ 299,99. Preço no Brasil não confirmado. https://nexustechai.com.br/posts/stage-tour-guitar-hero-sucessor-lanca-hoje-ps5-xbox-switch-2-pc/
+- Instagram (legenda): O Guitar Hero voltou, com outro nome.
+Stage Tour sai hoje no PS5, Xbox, Switch 2 e PC.
+São mais de 90 músicas e até 4 jogadores em casa.
+Jogo a US$ 39,99; preço no Brasil não saiu.
+#stagetour #guitarhero #games
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Guitar Hero voltou, e sai hoje.' Fatos: 1) Stage Tour em PS5, Xbox, Switch 2 e PC; 2) mais de 90 músicas, 4 jogadores locais; 3) jogo a US$ 39,99, kit completo a US$ 299,99, Brasil sem preço. Chamada: detalhes no link da bio.
+
+## 2026-12-10 · IA grátis em português: 5 opções para usar hoje
+Link: https://nexustechai.com.br/posts/ia-gratis-em-portugues-quais-usar/
+- WhatsApp: Qual IA grátis em português vale mais? Comparei ChatGPT, Gemini, Claude, Copilot e Perplexity pelas páginas oficiais e mostrei onde o limite aperta. https://nexustechai.com.br/posts/ia-gratis-em-portugues-quais-usar/
+- X: 5 IAs grátis em português: ChatGPT, Gemini, Claude, Copilot e Perplexity. Todas têm plano sem cartão, mas o limite aperta em lugares diferentes. Qual escolher: https://nexustechai.com.br/posts/ia-gratis-em-portugues-quais-usar/
+- Instagram (legenda): Qual IA grátis usar?
+Comparei ChatGPT, Gemini, Claude, Copilot e Perplexity.
+Todas têm plano grátis, mas cada uma limita de um jeito.
+Veja qual cobre o seu uso.
+#ia #chatgpt #gemini
+- TikTok/Reels (roteiro de 20 s): Gancho: 'IA grátis tem pegadinha?' Fatos: 1) 5 opções com plano grátis; 2) Gemini e Claude renovam o limite em janelas de 5 horas; 3) cada uma serve melhor a um uso. Chamada: comparação no link da bio.
+
+## 2026-12-10 · Instalar inteligência artificial no celular: passo a passo
+Link: https://nexustechai.com.br/posts/instalar-inteligencia-artificial-no-celular-passo-a-passo/
+- WhatsApp: Quer IA no celular? Dá para instalar o Gemini ou o ChatGPT de graça, no Android e no iPhone. Passo a passo e como não cair em app falso: https://nexustechai.com.br/posts/instalar-inteligencia-artificial-no-celular-passo-a-passo/
+- X: Como instalar IA grátis no celular: Gemini e ChatGPT, no Android e no iPhone. Confira o desenvolvedor na loja para não baixar app falso que cobra assinatura. https://nexustechai.com.br/posts/instalar-inteligencia-artificial-no-celular-passo-a-passo/
+- Instagram (legenda): IA no celular em 5 minutos.
+Baixe o Gemini ou o ChatGPT na loja, entre com a conta e pronto.
+Confira o desenvolvedor para não cair em app falso.
+Passo a passo no link.
+#ia #gemini #chatgpt
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Instalar IA no celular é de graça.' Fatos: 1) Gemini e ChatGPT são grátis nas lojas; 2) precisa de conta e internet; 3) confira o desenvolvedor para evitar app falso. Chamada: passo a passo no link da bio.
+
+## 2026-12-10 · Carregador turbo Motorola: qual comprar e quantos watts
+Link: https://nexustechai.com.br/posts/carregador-turbo-motorola-qual-comprar/
+- WhatsApp: Carregador de outra marca serve no seu Moto? Se for USB-C com Power Delivery, em geral sim. Quem manda é o teto do celular. Guia com 4 opções: https://nexustechai.com.br/posts/carregador-turbo-motorola-qual-comprar/
+- X: Carregador turbo Motorola: um USB-C com Power Delivery de outra marca costuma servir no seu Moto. A velocidade é limitada pelo celular, não pela caixa. Guia: https://nexustechai.com.br/posts/carregador-turbo-motorola-qual-comprar/
+- Instagram (legenda): Carregador turbo Motorola original é a única saída?
+Não: USB-C com Power Delivery de marca séria costuma servir.
+O teto é o do seu Moto, então veja a ficha antes.
+Guia com 4 opções no link.
+#motorola #carregador #celulares
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Seu Moto precisa do carregador original?' Fatos: 1) USB-C com Power Delivery costuma servir; 2) o celular define o máximo de watts; 3) exija selo da Anatel. Chamada: guia no link da bio.
+
+## 2026-12-10 · PL das Big Techs passa na Câmara: o que muda para o usuário
+Link: https://nexustechai.com.br/posts/pl-das-big-techs-camara-aprova-senado-o-que-muda-usuario/
+- WhatsApp: O PL das Big Techs passou na Câmara por 311 a 160. No seu celular nada muda hoje: falta o Senado e a sanção. Explico o que está em jogo: https://nexustechai.com.br/posts/pl-das-big-techs-camara-aprova-senado-o-que-muda-usuario/
+- X: PL das Big Techs aprovado na Câmara por 311 a 160 e agora vai ao Senado. Dá ao Cade poder sobre plataformas gigantes. Não trata de moderação nem de imposto. Nada muda no seu celular ainda. https://nexustechai.com.br/posts/pl-das-big-techs-camara-aprova-senado-o-que-muda-usuario/
+- Instagram (legenda): PL das Big Techs passou na Câmara por 311 a 160.
+Ele dá ao Cade poder para impor regras a plataformas gigantes.
+Não mexe em moderação de conteúdo nem em imposto.
+Para o usuário, nada muda hoje: falta o Senado e a sanção.
+#bigtechs #cade #tecnologia
+- TikTok/Reels (roteiro de 20 s): Gancho: 'A Câmara aprovou o PL das Big Techs. E o seu celular?' Fatos: 1) aprovado por 311 a 160, agora vai ao Senado; 2) dá ao Cade poder sobre plataformas gigantes; 3) não trata de moderação nem de imposto, e nada muda hoje. Chamada: explicação completa no link da bio.
+
 ## 2026-12-09 · Golpe Pix falso dos Correios: taxa de pacote retido no Natal
 Link: https://nexustechai.com.br/posts/golpe-pacote-retido-correios-taxa-pix-natal-como-identificar/
 - WhatsApp: Recebeu aviso dos Correios cobrando taxa por Pix? É golpe: a empresa não manda link de pagamento. Se já pagou, peça o MED ao banco em até 80 dias. https://nexustechai.com.br/posts/golpe-pacote-retido-correios-taxa-pix-natal-como-identificar/
@@ -386,64 +452,3 @@ Link: https://nexustechai.com.br/posts/the-game-awards-2026-como-assistir-horari
   #thegameawards #gta6 #games
 - TikTok/Reels (roteiro de 20 s): [0-2 s] "The Game Awards é quinta, que horas?" [2-8 s] Abre às 21h30 no horário de Brasília, mas é o pré-show. [8-14 s] O show principal começa às 22h, de graça no YouTube e na Twitch. [14-17 s] GTA 6 é o mais indicado, com 8 indicações. [17-20 s] "Detalhes no link da bio."
 
-## 2026-12-05 · Headset gamer PS5: 4 opções com P3 e bom custo-benefício
-Link: https://nexustechai.com.br/posts/melhores-headsets-gamer-ps5/
-- WhatsApp: Headset gamer pro PS5 sem gastar muito? Quatro modelos com fio plugam direto no controle (P3 de 3,5 mm): Havit, JBL, Redragon e HyperX. Veja o preço atual: https://nexustechai.com.br/posts/melhores-headsets-gamer-ps5/
-- X: Headset gamer no PS5 não precisa ser USB nem sem fio: 4 modelos (Havit, JBL, Redragon, HyperX) plugam no P3 do controle DualSense. Lista com o que checar antes de comprar: https://nexustechai.com.br/posts/melhores-headsets-gamer-ps5/
-- Instagram (legenda): Headset gamer para PS5 sem gastar muito.
-  Havit, JBL, Redragon e HyperX plugam direto no P3 do controle.
-  Só confira se o plugue traz fone e microfone juntos. Link na bio.
-  #ps5 #headsetgamer #playstation
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Headset pro PS5 sem pagar caro?" [2-8 s] Quatro modelos com fio plugam direto no controle, na entrada de 3,5 mm. [8-14 s] Havit, JBL, Redragon e HyperX estão na lista. [14-17 s] Cuidado com o plugue: tem que ter fone e microfone juntos. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-05 · Qual melhor IA, Claude ou GPT? Veja o que cada plano dá
-Link: https://nexustechai.com.br/posts/qual-melhor-ia-claude-ou-gpt/
-- WhatsApp: Claude ou ChatGPT? Pelos planos oficiais: quer app completo com imagem e voz, ChatGPT. Quer texto, código e pesquisa, Claude. Os dois têm plano grátis: https://nexustechai.com.br/posts/qual-melhor-ia-claude-ou-gpt/
-- X: Claude ou ChatGPT? Pelas páginas oficiais, o ChatGPT leva em imagem, voz e vídeo; o Claude é mais forte em texto, código e pesquisa. Os dois têm plano grátis. Comparativo: https://nexustechai.com.br/posts/qual-melhor-ia-claude-ou-gpt/
-- Instagram (legenda): Claude ou ChatGPT: qual assinar?
-  ChatGPT: imagem, voz e vídeo no mesmo app.
-  Claude: foco em texto, código e pesquisa.
-  Os dois têm plano grátis, teste antes de pagar. Link na bio.
-  #chatgpt #claude #ia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Claude ou ChatGPT, qual é melhor?" [2-8 s] O ChatGPT traz imagem, voz e vídeo no app. [8-14 s] O Claude foca em texto, código e pesquisa. [14-17 s] Os dois têm plano grátis. Teste antes de pagar. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-05 · Fone Bluetooth compatível com iPhone: precisa ser Apple?
-Link: https://nexustechai.com.br/posts/fone-bluetooth-compativel-iphone-guia/
-- WhatsApp: Não precisa de AirPods: qualquer fone Bluetooth funciona no iPhone. O que muda são os extras (e o codec AAC). Guia antes de comprar: https://nexustechai.com.br/posts/fone-bluetooth-compativel-iphone-guia/
-- X: Fone Bluetooth no iPhone: qualquer um funciona, não precisa ser AirPods. Fone com aptX/LDAC conecta, mas o iPhone usa AAC ou SBC. Guia do que checar: https://nexustechai.com.br/posts/fone-bluetooth-compativel-iphone-guia/
-- Instagram (legenda): Precisa de AirPods pra usar fone no iPhone? Não.
-  Qualquer fone Bluetooth conecta, toca e atende chamada.
-  Pagar por aptX ou LDAC não melhora o som no iPhone: ele usa AAC.
-  Guia com 3 opções. Link na bio.
-  #iphone #fonebluetooth #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Precisa ser AirPods pro iPhone? Não." [2-8 s] Qualquer fone Bluetooth conecta e atende chamada. [8-14 s] AptX e LDAC não rendem mais no iPhone: ele usa AAC. [14-17 s] O que muda são extras, como o pop-up de bateria. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-05 · Fone Bluetooth no iPhone: como conectar (e se não aparecer)
-Link: https://nexustechai.com.br/posts/como-conectar-fone-bluetooth-no-iphone/
-- WhatsApp: Fone Bluetooth no iPhone em 5 passos. Se ele não aparece na lista, quase sempre é o fone que não está em modo de pareamento: https://nexustechai.com.br/posts/como-conectar-fone-bluetooth-no-iphone/
-- X: Fone Bluetooth não aparece no iPhone? Quase sempre o fone não está em modo de pareamento, não é defeito. 5 passos pelos Ajustes e o que fazer se falhar: https://nexustechai.com.br/posts/como-conectar-fone-bluetooth-no-iphone/
-- Instagram (legenda): Fone novo no iPhone em 1 minuto.
-  Ajustes > Bluetooth, com o fone em modo de pareamento.
-  Não aparece? Quase sempre é o fone que não está visível. Passo a passo no link da bio.
-  #iphone #bluetooth #tutorial
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Fone Bluetooth não aparece no iPhone?" [2-8 s] Quase sempre o fone não está em modo de pareamento. [8-14 s] Ajustes > Bluetooth > escolha o nome na lista. [14-17 s] Ainda não foi? Esqueça o dispositivo e pareie de novo. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-05 · Mercado Livre desmente boato de vazamento de dados no X
-Link: https://nexustechai.com.br/posts/mercado-livre-desmente-vazamento-dados-boato-x-o-que-fazer/
-- WhatsApp: Mercado Livre diz que é falso o boato de vazamento de cartões e CVV que circulou no X. Ninguém mostrou prova. Mesmo assim, 5 cuidados rápidos pra sua conta: https://nexustechai.com.br/posts/mercado-livre-desmente-vazamento-dados-boato-x-o-que-fazer/
-- X: Mercado Livre desmente vazamento de dados que circulava no X: "são falsas as informações". Sem prova técnica até agora. Veja 5 cuidados para a sua conta: https://nexustechai.com.br/posts/mercado-livre-desmente-vazamento-dados-boato-x-o-que-fazer/
-- Instagram (legenda): Mercado Livre desmente boato de vazamento de dados.
-  O boato falava em cartões e CVV; a empresa diz que é falso.
-  Ninguém apresentou prova. Mesmo assim, vale ativar a verificação em duas etapas. Link na bio.
-  #mercadolivre #seguranca #golpe
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Vazou dado do Mercado Livre? A empresa diz que não." [2-8 s] O boato no X falava em cartão e CVV. [8-14 s] Sem prova técnica até agora, segundo as matérias. [14-17 s] Ative a verificação em duas etapas e confira a fatura. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-05 · Spotify Wrapped 2026: como ver e o que é o Audio Twin
-Link: https://nexustechai.com.br/posts/spotify-wrapped-2026-como-ver-audio-twin-novidades/
-- WhatsApp: O Spotify Wrapped 2026 já saiu, para Free e Premium. Atualize o app e procure no topo do Início. Tem o Audio Twin, seu gêmeo musical em outro país: https://nexustechai.com.br/posts/spotify-wrapped-2026-como-ver-audio-twin-novidades/
-- X: Spotify Wrapped 2026 já está no app (Free e Premium). Novidade: o Audio Twin liga você a um desconhecido com gosto parecido. Como ver e o que mudou: https://nexustechai.com.br/posts/spotify-wrapped-2026-como-ver-audio-twin-novidades/
-- Instagram (legenda): Seu Spotify Wrapped 2026 já saiu.
-  Atualize o app e toque no Wrapped no topo do Início.
-  Novidade: o Audio Twin acha seu gêmeo musical em outro canto do mundo. Link na bio.
-  #spotifywrapped #spotify #musica
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu Spotify Wrapped 2026 já saiu." [2-8 s] Atualize o app e abra o Wrapped no topo do Início. [8-14 s] Novo: Audio Twin, seu gêmeo musical no mundo. [14-17 s] Cuidado com site que promete Wrapped e pede senha. [17-20 s] "Detalhes no link da bio."

@@ -1,13 +1,13 @@
 ---
-titulo: "Review celular Samsung Galaxy A07: 6 anos de suporte, sem NFC"
+titulo: "Review celular Samsung Galaxy A07: vale a pena?"
 slug: galaxy-a07-vale-a-pena-review
-descricao: "Review celular Samsung Galaxy A07: tem 6 anos de atualizações e bateria de 5.000 mAh, mas não tem NFC nem 5G na versão 4G. Veja para quem serve."
+descricao: "Review celular Samsung Galaxy A07: tem 6 anos de atualizações e bateria de 5.000 mAh, mas sem NFC. Veja se vale a pena."
 palavra_chave: "review celular samsung galaxy a07"
 produtos: [samsung-ep-ta800-25w]
 editoria: analises
 tipo: analise
 publicado: 2026-11-19 10:00
-atualizado: 2026-12-01
+atualizado: 2026-12-10
 fontes:
   - nome: "Samsung Brasil (página do Galaxy A07)"
     url: "https://shop.samsung.com/br/galaxy-a07/p"
@@ -28,7 +28,7 @@ faq:
   - pergunta: "Quantos anos de atualização o Galaxy A07 recebe?"
     resposta: "Até 6 atualizações do Android e 6 anos de patches de segurança, segundo a Samsung."
   - pergunta: "Quanto custa o Galaxy A07?"
-    resposta: "O lançamento foi a partir de R$ 899, segundo o Tecnoblog. O preço caiu depois, então confira o valor atual nas lojas."
+    resposta: "O preço varia bastante entre lojas e promoções, então confira o valor atual antes de comprar. Compare a versão de 4 GB e a de 8 GB de RAM."
 imagem:
   arquivo: galaxy-a07-vale-a-pena-review.jpg
   credito: Divulgação/Samsung
@@ -36,13 +36,13 @@ imagem:
   fonte: https://shop.samsung.com/br/galaxy-a07/p
 ---
 
-Esta review do celular Samsung Galaxy A07 responde direto: o A07 vale a pena se você quer um celular barato, com bateria que dura e suporte de software longo da Samsung. Não vale se você paga tudo por aproximação, joga pesado ou tira muita foto.
+O Galaxy A07 vale a pena? Vale se você quer um celular barato, com bateria que dura e suporte de software longo da Samsung. Não vale se você paga tudo por aproximação, joga pesado ou tira muita foto. Nesta review do celular Samsung Galaxy A07, você vê a ficha, os pontos fracos e qual versão escolher.
 
 Esta análise parte da ficha técnica e do que a imprensa e os compradores relatam. Eu não testei o aparelho.
 
-## Review celular Samsung Galaxy A07: ficha técnica
+## Review celular Samsung Galaxy A07
 
-A Samsung lançou o A07 no Brasil em setembro de 2025, com preço inicial de R$ 899 na versão de 128 GB, segundo o Tecnoblog. Abaixo, a versão 4G.
+A Samsung lançou o A07 no Brasil em setembro de 2025, segundo o Tecnoblog. Abaixo, a ficha técnica da versão 4G.
 
 | Item | Galaxy A07 (4G) |
 |---|---|
@@ -93,7 +93,7 @@ Vale lembrar: nota alta em celular barato mede satisfação para o preço, não 
 
 ## Galaxy A07 4G ou 5G: não confunda
 
-Em maio de 2026, a Samsung lançou o A07 5G no Brasil por R$ 1.399, segundo o Tecnoblog. Ele usa o Dimensity 6300, tem bateria de 6.000 mAh e tela de até 120 Hz, e vem só em preto, com 128 GB.
+Em maio de 2026, a Samsung lançou o A07 5G no Brasil, segundo o Tecnoblog. Ele usa o Dimensity 6300, tem bateria de 6.000 mAh e tela de até 120 Hz, e vem só em preto, com 128 GB.
 
 O detalhe que importa: a lista de conectividade da matéria não cita NFC. Confira isso na caixa ou na página do anúncio antes de comprar.
 
