@@ -464,7 +464,21 @@
   {
    "slug": "piso-molhado-cozinha",
    "status": "pronto"
-  }
+  },
+  {"slug": "puxar-plugue-pelo-fio", "status": "pronto"},
+  {"slug": "celular-carregando-banheiro", "status": "pronto"},
+  {"slug": "interruptor-mao-molhada", "status": "pronto"},
+  {"slug": "gas-teste-espuma", "status": "pronto"},
+  {"slug": "extintor-como-usar", "status": "pronto"},
+  {"slug": "botijao-troca-fogao-aceso", "status": "pronto"},
+  {"slug": "escada-carregando-caixa", "status": "pronto"},
+  {"slug": "fio-sob-tapete", "status": "pronto"},
+  {"slug": "lampada-piscando-bocal", "status": "pronto"},
+  {"slug": "incendio-cozinha-saia-193", "status": "pronto"},
+  {"slug": "lampada-quebrada-bocal", "status": "pronto"},
+  {"slug": "poca-perto-tomada", "status": "pronto"},
+  {"slug": "gas-cheiro-ligar-de-fora", "status": "pronto"},
+  {"slug": "tomada-estalo-faisca", "status": "pronto"}
  ],
  "ideias": []
 }
