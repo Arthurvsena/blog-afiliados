@@ -388,11 +388,17 @@
   },
   {
    "slug": "as-dez-pragas",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-11",
+   "release": "biblia-2026-12-11",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "a-filha-de-jairo",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-11",
+   "release": "biblia-2026-12-11",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "o-mana-no-deserto",
