@@ -137,6 +137,7 @@ Não vale para quem quer guardar o aparelho por muitos anos, usar a IA da Apple 
 
 ## Alternativas
 
+- **iPhone 15:** USB-C e câmera de 48 MP, se o preço ficar perto de R$ 3.500. Leia [Vale a pena comprar o iPhone 15 em 2026? Só até R$ 3.600](/posts/analise-iphone-15-vale-a-pena-em-2026/).
 - **iPhone 13:** mais barato, quase a mesma experiência. Leia a [análise do iPhone 13](/posts/analise-iphone-13-vale-a-pena-em-2026/).
 - **iPhone 12 e iPhone 11:** só com orçamento apertado e bateria boa. Veja o [iPhone 12](/posts/analise-iphone-12-vale-a-pena-em-2026/) e o [iPhone 11](/posts/analise-iphone-11-vale-a-pena-em-2026/).
 - **iPhone 15 ou 16:** se a diferença for pequena, o USB-C e o suporte mais longo pesam mais.

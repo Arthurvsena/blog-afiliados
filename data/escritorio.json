@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-11",
+  "ultima_execucao": "2026-12-11T07:38",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Coordenei o dia: 3 notícias, 1 tutorial, 1 análise, 1 guia de compra e 1 atualização."
+      "tarefa": "Coordenei o dia: 5 notícias, 1 tutorial, 1 análise e 2 guias de compra."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Trouxe só 3 notícias com fonte (PL das Big Techs, Xiaomi 18, Stage Tour); a busca devolveu quase só material velho."
+      "tarefa": "Trouxe 5 notícias com fonte (Game Awards, KOTOR, God of War, Vivo/iPhone 15, consumo do ChatGPT) e subi a fila para 21 pautas."
     },
     "curador": {
-      "status": "ocioso",
-      "tarefa": "Não fui chamado: o teclado branco e a tomada Intelbras seguem esperando cadastro do dono."
+      "status": "ok",
+      "tarefa": "Sugeri controle universal e repetidor Wi-Fi; teclado branco, Intelbras e Motorola seguem esperando o dono."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi as 3 notícias, o tutorial de IA no celular, a análise de IAs grátis e o guia do carregador turbo Motorola."
+      "tarefa": "Escrevi as 5 notícias, o tutorial da Epson L3250, a análise do iPhone 15 e os guias de mouse branco e headset USB."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 5 posts, tirei do PL das Big Techs fonte que ninguém abriu e pus termos reais nos guias."
+      "tarefa": "Revisei os 9 posts e liguei as análises iPhone 11 a 15 e o cluster do Game Awards."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Reabri o Galaxy A07 com título e H2 pelo termo de busca e tirei o preço do texto."
+      "tarefa": "Conferi a análise do Switch 2; nada mudou, então não alterei."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto, capa e componentes nos 5 posts novos; Xiaomi 18 e as IAs ficaram só com logo."
+      "tarefa": "Pus foto (cinco com logo de reserva) e blocos visuais nos 9 posts."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Pus uma dica de power bank no tutorial de IA e liguei as notícias às categorias."
+      "tarefa": "Pus a escolha principal na 1ª tela do guia de headset; mouse branco segue sem produto no catálogo."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei nota às pautas e escrevi os textos de rede dos 5 posts (Xiaomi 18 primeiro)."
+      "tarefa": "Dei nota às pautas e escrevi os textos de rede dos 9 posts."
     },
     "produtor": {
       "status": "ok",
@@ -67,9 +67,9 @@
     },
     "marketing": {
       "status": "ok",
-      "tarefa": "2026-12-10: sem cupom novo; Natal com os 4 do banner por mais avaliações (QCY T13, JBL Go 4, Echo Dot, QCY T13 ANC), banners regerados e conferidos; Ano Novo gera banner a partir de 18/12",
-      "ultima_tarefa": "2026-12-09: Natal com mix fone/caixa/Echo Dot nos 4 do banner e guias de presente na lista, banners regerados, sem cupom; Ano Novo gera banner a partir de 18/12",
-      "ultima_acao": "2026-12-10: sem cupom novo; Natal com os 4 do banner por mais avaliações (QCY T13, JBL Go 4, Echo Dot, QCY T13 ANC), banners regerados e conferidos; Ano Novo gera banner a partir de 18/12"
+      "tarefa": "2026-12-11: sem cupom novo (cupons.md vazio); Natal mantida (9 produtos ativos, banners regerados e conferidos); Ano Novo gera banner a partir de 18/12",
+      "ultima_tarefa": "2026-12-10: sem cupom novo; Natal com os 4 do banner por mais avaliações (QCY T13, JBL Go 4, Echo Dot, QCY T13 ANC), banners regerados e conferidos; Ano Novo gera banner a partir de 18/12",
+      "ultima_acao": "2026-12-11: sem cupom novo (cupons.md vazio); Natal mantida (9 produtos ativos, banners regerados e conferidos); Ano Novo gera banner a partir de 18/12"
     },
     "seg_testador": {
       "status": "ok",
@@ -81,36 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-01",
-      "agente": "analista",
-      "texto": "Resumo da semana 23-29/11: 91 visitas, 13 cliques, 0 pedidos"
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "seo",
-      "texto": "Relatório SEO: iPhone 11 e PS4 perto da 1ª página sem clique"
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "vendas",
-      "texto": "Relatório de vendas e card nos tutoriais de TWS"
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "curador",
-      "texto": "Sugestões atualizadas: Motorola, Intelbras, teclado branco"
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "designer",
-      "texto": "Revisão de marca: nada a mudar"
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "pesquisador",
-      "texto": "Propostas: carregador turbo tipo c e fone TWS JBL"
-    },
     {
       "data": "2026-12-01",
       "agente": "redator",
@@ -383,13 +353,33 @@
     },
     {
       "data": "2026-12-11",
-      "agente": "produtor",
-      "texto": "Revisei o Short do Xiaomi 18 Pro Max: fatos conferidos, título novo."
+      "agente": "redator",
+      "texto": "Escrevi 5 notícias, 1 tutorial, 1 análise e 2 guias."
     },
     {
       "data": "2026-12-11",
-      "agente": "roteirista",
-      "texto": "Escrevi o Short do Xiaomi 18 Pro Max no Brasil (previsão de fim de janeiro)."
+      "agente": "seo",
+      "texto": "Revisei 9 posts e liguei o hub do iPhone."
+    },
+    {
+      "data": "2026-12-11",
+      "agente": "viral",
+      "texto": "Textos de rede dos 9 posts novos."
+    },
+    {
+      "data": "2026-12-11",
+      "agente": "designer",
+      "texto": "Fotos e blocos visuais nos 9 posts."
+    },
+    {
+      "data": "2026-12-11",
+      "agente": "vendas",
+      "texto": "Chamada de compra no guia de headset."
+    },
+    {
+      "data": "2026-12-11",
+      "agente": "pesquisador",
+      "texto": "5 notícias do dia e fila reabastecida."
     }
   ]
 }

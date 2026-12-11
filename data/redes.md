@@ -2,6 +2,101 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-11 · The Game Awards 2026 vencedores: GTA 6 é Jogo do Ano
+Link: https://nexustechai.com.br/posts/the-game-awards-2026-vencedores-gta-6-jogo-do-ano/
+- WhatsApp: GTA 6 é o Jogo do Ano no The Game Awards 2026 e levou 7 de 8 indicações. Lista completa: https://nexustechai.com.br/posts/the-game-awards-2026-vencedores-gta-6-jogo-do-ano/
+- X: GTA 6 é o Jogo do Ano no The Game Awards 2026 e levou 7 das 8 indicações. Só perdeu Direção de Arte. The Witcher 4 foi o Mais Aguardado. Lista: https://nexustechai.com.br/posts/the-game-awards-2026-vencedores-gta-6-jogo-do-ano/
+- Instagram (legenda): GTA 6 é o Jogo do Ano.
+Levou 7 das 8 categorias em que era indicado.
+The Witcher 4 ficou com Jogo Mais Aguardado.
+Lista completa no link da bio.
+#gta6 #thegameawards #games
+- TikTok/Reels (roteiro de 20 s): Gancho: 'GTA 6 ganhou quase tudo no TGA.' Fatos: 1) Jogo do Ano; 2) 7 de 8 indicações; 3) The Witcher 4 foi o Mais Aguardado. Chamada: lista completa no link da bio.
+
+## 2026-12-11 · Vivo Natal: iPhone 15 por R$ 3.249 exige plano Família
+Link: https://nexustechai.com.br/posts/vivo-natal-iphone-15-oferta-3249-galaxy-a37-plano/
+- WhatsApp: A Vivo vende o iPhone 15 de 256 GB por R$ 3.249, mas só para quem tem plano Família 4 ou 5. Veja os outros preços: https://nexustechai.com.br/posts/vivo-natal-iphone-15-oferta-3249-galaxy-a37-plano/
+- X: Vivo Natal: iPhone 15 (256 GB) por R$ 3.249, só com plano Vivo Família 4 ou 5. Galaxy A37 por R$ 1.849 exige outro plano. Prazo não informado. https://nexustechai.com.br/posts/vivo-natal-iphone-15-oferta-3249-galaxy-a37-plano/
+- Instagram (legenda): iPhone 15 por R$ 3.249 na Vivo.
+A pegadinha: só com plano Família 4 ou 5.
+Galaxy A37 5G sai por R$ 1.849 com o Total Família 2.
+Prazo não informado.
+#vivo #iphone15 #oferta
+- TikTok/Reels (roteiro de 20 s): Gancho: 'iPhone 15 a R$ 3.249, mas tem pegadinha.' Fatos: 1) precisa do plano Família 4 ou 5; 2) Galaxy A37 por R$ 1.849 com outro plano; 3) prazo não informado. Chamada: tabela completa no link da bio.
+
+## 2026-12-11 · Star Wars Knights of the Old Republic Remake: trailer e Game Pass
+Link: https://nexustechai.com.br/posts/star-wars-kotor-remake-tga-2026-trailer-elenco-game-pass-plataformas/
+- WhatsApp: O remake de Star Wars KOTOR voltou no TGA, com protagonista dublado e Game Pass no lançamento. Data ainda não saiu: https://nexustechai.com.br/posts/star-wars-kotor-remake-tga-2026-trailer-elenco-game-pass-plataformas/
+- X: O remake de Star Wars KOTOR ganhou trailer no TGA 2026: protagonista dublado (Ben Starr e Alix Wilton Regan), elenco original de volta e Game Pass no dia 1. Data oficial: nenhuma. https://nexustechai.com.br/posts/star-wars-kotor-remake-tga-2026-trailer-elenco-game-pass-plataformas/
+- Instagram (legenda): O remake de KOTOR está vivo.
+O protagonista agora fala, com Ben Starr e Alix Wilton Regan.
+Chega ao Game Pass no lançamento.
+Data oficial ainda não saiu.
+#starwars #kotor #gamepass
+- TikTok/Reels (roteiro de 20 s): Gancho: 'O remake de KOTOR voltou.' Fatos: 1) trailer no TGA 2026; 2) protagonista dublado; 3) Game Pass no lançamento, sem data. Chamada: detalhes no link da bio.
+
+## 2026-12-11 · God of War Laufey: data de lançamento é 20 de maio de 2027
+Link: https://nexustechai.com.br/posts/god-of-war-laufey-data-de-lancamento-20-maio-2027/
+- WhatsApp: God of War Laufey foi adiado: sai em 20 de maio de 2027, só no PS5. https://nexustechai.com.br/posts/god-of-war-laufey-data-de-lancamento-20-maio-2027/
+- X: God of War Laufey agora tem data: 20 de maio de 2027, exclusivo do PS5. Era 16 de fevereiro. Preço no Brasil e pré-venda: nada informado. https://nexustechai.com.br/posts/god-of-war-laufey-data-de-lancamento-20-maio-2027/
+- Instagram (legenda): God of War Laufey mudou de data.
+Sai em 20 de maio de 2027, só no PS5.
+Antes era 16 de fevereiro.
+Preço no Brasil ainda não saiu.
+#godofwar #ps5 #games
+- TikTok/Reels (roteiro de 20 s): Gancho: 'God of War Laufey foi adiado.' Fatos: 1) era 16 de fevereiro; 2) agora é 20 de maio de 2027; 3) só no PS5. Chamada: detalhes no link da bio.
+
+## 2026-12-11 · ChatGPT: consumo de energia e água por pergunta, segundo a OpenAI
+Link: https://nexustechai.com.br/posts/chatgpt-consumo-energia-agua-pergunta-openai-numeros/
+- WhatsApp: Quanto uma pergunta ao ChatGPT gasta? Mediana de 0,33 Wh, média de 2,9 Wh, segundo a OpenAI: https://nexustechai.com.br/posts/chatgpt-consumo-energia-agua-pergunta-openai-numeros/
+- X: A OpenAI abriu o consumo por pergunta: mediana de 0,33 Wh e 0,002 mL de água; média de 2,9 Wh e 0,97 mL. Dados da própria empresa, de julho de 2026, sem treinamento. https://nexustechai.com.br/posts/chatgpt-consumo-energia-agua-pergunta-openai-numeros/
+- Instagram (legenda): Quanto uma pergunta ao ChatGPT gasta?
+Mediana: 0,33 Wh. Média: 2,9 Wh.
+São números da própria OpenAI.
+O treinamento do modelo fica de fora.
+#chatgpt #openai #ia
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Quanto gasta uma pergunta ao ChatGPT?' Fatos: 1) mediana de 0,33 Wh; 2) média de 2,9 Wh; 3) dados da OpenAI, sem auditoria independente. Chamada: relatório explicado no link da bio.
+
+## 2026-12-11 · Como configurar a impressora Epson L3250 no Wi-Fi
+Link: https://nexustechai.com.br/posts/como-configurar-impressora-epson-l3250-wifi/
+- WhatsApp: Passo a passo para ligar a Epson L3250 no Wi-Fi, pelo app ou pelo botão WPS: https://nexustechai.com.br/posts/como-configurar-impressora-epson-l3250-wifi/
+- X: Como ligar a Epson L3250 no Wi-Fi: use o app Epson Smart Panel ou o WPS do roteador, sem digitar senha. Luzes piscando? Tem solução no guia. https://nexustechai.com.br/posts/como-configurar-impressora-epson-l3250-wifi/
+- Instagram (legenda): A Epson L3250 não tem tela para digitar a senha do Wi-Fi.
+Dois jeitos de resolver: app Epson Smart Panel ou botão WPS.
+Luzes piscando tem passo a passo no guia.
+#epson #l3250 #impressora
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Sua Epson L3250 não conecta no Wi-Fi?' Fatos: 1) use o app Epson Smart Panel; 2) ou o WPS do roteador; 3) luz piscando é erro de conexão. Chamada: passo a passo no link da bio.
+
+## 2026-12-11 · Vale a pena comprar o iPhone 15 em 2026? Só até R$ 3.600
+Link: https://nexustechai.com.br/posts/analise-iphone-15-vale-a-pena-em-2026/
+- WhatsApp: O iPhone 15 ainda vale a pena em 2026? Só perto de R$ 3.600, e sem Apple Intelligence: https://nexustechai.com.br/posts/analise-iphone-15-vale-a-pena-em-2026/
+- X: iPhone 15 em 2026: tem USB-C, câmera de 48 MP e iOS 27, mas não tem Apple Intelligence. Só vale perto de R$ 3.600 (128 GB). Análise: https://nexustechai.com.br/posts/analise-iphone-15-vale-a-pena-em-2026/
+- Instagram (legenda): O iPhone 15 ainda compensa?
+Só perto de R$ 3.600, no modelo de 128 GB.
+Tem USB-C e câmera de 48 MP, mas não tem Apple Intelligence.
+#iphone15 #apple #celulares
+- TikTok/Reels (roteiro de 20 s): Gancho: 'iPhone 15 ainda vale a pena?' Fatos: 1) USB-C e câmera de 48 MP; 2) recebe o iOS 27; 3) sem Apple Intelligence, só vale perto de R$ 3.600. Chamada: análise no link da bio.
+
+## 2026-12-11 · Mouse gamer branco: como escolher sensor, peso e conexão
+Link: https://nexustechai.com.br/posts/mouse-gamer-branco-como-escolher/
+- WhatsApp: Vai comprar mouse gamer branco? Olhe sensor, peso e conexão antes da cor: https://nexustechai.com.br/posts/mouse-gamer-branco-como-escolher/
+- X: Mouse gamer branco: a cor é o último critério. Olhe sensor, peso e conexão (2.4 GHz serve melhor para jogo que Bluetooth). Guia: https://nexustechai.com.br/posts/mouse-gamer-branco-como-escolher/
+- Instagram (legenda): Mouse gamer branco bonito, mas o sensor manda.
+Olhe sensor, peso e conexão antes da cor.
+Para jogar, 800 a 1.600 DPI cobre a maioria.
+#mousegamer #setup #games
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Mouse branco bonito pode ser ruim.' Fatos: 1) sensor vem primeiro; 2) 2.4 GHz serve melhor que Bluetooth para jogo; 3) 800 a 1.600 DPI basta. Chamada: guia no link da bio.
+
+## 2026-12-11 · Headset gamer USB: como escolher som 7.1, microfone e conforto
+Link: https://nexustechai.com.br/posts/guia-headset-gamer-usb-como-escolher/
+- WhatsApp: Headset gamer USB vale a pena? O 7.1 quase sempre é software. O que pesa é microfone e conforto: https://nexustechai.com.br/posts/guia-headset-gamer-usb-como-escolher/
+- X: Headset gamer USB: o 7.1 costuma ser virtual, com só dois drivers. Microfone e conforto pesam mais. O USB ajuda se o áudio do PC é fraco. Guia: https://nexustechai.com.br/posts/guia-headset-gamer-usb-como-escolher/
+- Instagram (legenda): O 7.1 do headset gamer quase sempre é virtual.
+Microfone e conforto pesam mais na hora de comprar.
+USB ajuda quando o áudio do PC é fraco.
+#headsetgamer #setup #games
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Headset 7.1 é mesmo 7.1?' Fatos: 1) na maioria é virtual; 2) microfone e conforto pesam mais; 3) USB ajuda se o áudio do PC é fraco. Chamada: guia no link da bio.
+
 ## 2026-12-10 · Xiaomi 18 chega hoje à China: ficha e quando vem ao Brasil
 Link: https://nexustechai.com.br/posts/xiaomi-18-lancamento-china-10-dezembro-preco-brasil/
 - WhatsApp: O Xiaomi 18 padrão sai hoje na China, às 8h de Brasília, com 2 câmeras Leica de 200 MP. Brasil e preço: nada confirmado ainda. https://nexustechai.com.br/posts/xiaomi-18-lancamento-china-10-dezembro-preco-brasil/

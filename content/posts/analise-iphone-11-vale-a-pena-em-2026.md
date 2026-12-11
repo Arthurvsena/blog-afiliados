@@ -139,6 +139,7 @@ Não vale para quem quer guardar o aparelho por muitos anos, usar a IA da Apple,
 ## Alternativas
 
 - **iPhone 13:** mais novo, com OLED e chip A15, mas com perguntas parecidas sobre preço. Veja [Vale a pena comprar o iPhone 13 em 2026? Só por um preço](/posts/analise-iphone-13-vale-a-pena-em-2026/).
+- **iPhone 15:** se o orçamento esticar, tem USB-C e câmera de 48 MP. Veja [Vale a pena comprar o iPhone 15 em 2026? Só até R$ 3.600](/posts/analise-iphone-15-vale-a-pena-em-2026/).
 - **[iPhone 12](/posts/analise-iphone-12-vale-a-pena-em-2026/):** meio-termo, já com tela OLED. Só vale se o preço ficar claramente abaixo do 13.
 - **iPhone 14 ou 15:** custam mais, mas têm vida de software mais longa. O 15 ainda traz USB-C.
 - **Android intermediário:** no mesmo orçamento costuma dar tela mais nova e carga mais rápida, sem o iOS.

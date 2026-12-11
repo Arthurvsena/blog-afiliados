@@ -6782,10 +6782,11 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Tutorial com termo real e poucos concorrentes específicos; seção tutoriais é a que menos tem posts.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-11-28",
     "prioridade": "alta",
-    "viral": 2
+    "viral": 2,
+    "post": "como-configurar-impressora-epson-l3250-wifi"
   },
   {
     "id": "nintendo-switch-desbloqueado-riscos-garantia-ban",
@@ -8472,7 +8473,8 @@
     "produtos_necessarios": 0,
     "motivo": "Termo sem cobertura; marca de entrada com busca crescente, verificar presença no Brasil.",
     "status": "pendente",
-    "criada": "2026-12-07"
+    "criada": "2026-12-07",
+    "viral": 2
   },
   {
     "id": "review-celular-oppo-vale-a-pena",
@@ -8951,5 +8953,381 @@
     "criada": "2026-12-10",
     "viral": 4,
     "post": "pl-das-big-techs-camara-aprova-senado-o-que-muda-usuario"
+  },
+  {
+    "id": "the-game-awards-2026-vencedores-gta-6-jogo-do-ano",
+    "titulo": "The Game Awards 2026: GTA 6 é Jogo do Ano; veja todos os vencedores",
+    "palavra_chave": "the game awards 2026 vencedores",
+    "secundarias": [
+      "the game awards vencedores",
+      "gta 6 jogo do ano"
+    ],
+    "fontes_termo": [
+      "noticia"
+    ],
+    "forca": 0.0,
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/11/games-e-consoles/the-game-awards-2026-vencedores-gta-6-jogo-do-ano/"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/gta-6-vence-jogo-do-ano-the-game-awards-2026/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Resultado de ontem (10/12): GTA 6 levou GOTY e 7 das 8 categorias (perdeu Direção de Arte para Zelda Ocarina of Time); Pokopia 2, Big Walk 2, Phantom Blade Zero Ação, Witcher 4 Mais Aguardado. Fechar com os 2 posts já publicados (indicados e o que esperar). Conferir a lista completa nas 2 fontes; Canaltech diz 8 prêmios, Olhar lista 7 de 8 indicações: tratar a divergência com cuidado.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-11",
+    "viral": 5,
+    "post": "the-game-awards-2026-vencedores-gta-6-jogo-do-ano"
+  },
+  {
+    "id": "star-wars-kotor-remake-tga-2026-trailer-elenco-game-pass-plataformas",
+    "titulo": "KOTOR Remake volta no Game Awards: trailer, elenco, plataformas e Game Pass",
+    "palavra_chave": "star wars knights of the old republic remake",
+    "secundarias": [],
+    "fontes_termo": [
+      "noticia"
+    ],
+    "forca": 0.0,
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/star-wars-kotor-remake-revive-no-tga-2026-com-elenco-de-peso-e-novidade-no-xbox/"
+      },
+      {
+        "nome": "Canal oficial Star Wars / Lucasfilm Games (conferir trailer e comunicado)",
+        "url": "https://www.starwars.com/games-apps"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Sem data de lancamento; PC, PS5, Switch 2 e Xbox Series, dia 1 no Game Pass; Ben Starr e Alix Wilton-Jones no elenco. Redator: confirmar com segunda fonte (Xbox Wire ou Tecmundo) antes de publicar e nao afirmar data.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-11",
+    "viral": 4,
+    "post": "star-wars-kotor-remake-tga-2026-trailer-elenco-game-pass-plataformas"
+  },
+  {
+    "id": "god-of-war-laufey-adiado-20-maio-2027-ps5-tga",
+    "titulo": "God of War Laufey muda de data: o que a Sony confirmou no Game Awards",
+    "palavra_chave": "god of war laufey data de lançamento",
+    "secundarias": [],
+    "fontes_termo": [
+      "noticia"
+    ],
+    "forca": 0.0,
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/god-of-war-laufey-ganha-trailer-no-tga-2026-com-salto-grafico-e-kratos/"
+      },
+      {
+        "nome": "Sortiraparis",
+        "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/346506-god-of-war-laufey-faye-s-adventures-in-the-afterlife-delayed-new-release-date"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "ATENCAO: em julho a data era 16/02/2027 (Tecmundo, Canaltech, PlayStation Store). Canaltech do TGA e Sortiraparis falam em 20/05/2027, exclusivo PS5. Redator: confirmar no PlayStation Blog que houve adiamento antes de publicar; se nao confirmar, descartar.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-11",
+    "viral": 4,
+    "post": "god-of-war-laufey-data-de-lancamento-20-maio-2027"
+  },
+  {
+    "id": "vivo-natal-iphone-15-r-3249-galaxy-a37-z-flip8-quem-pode-comprar",
+    "titulo": "Vivo Natal: iPhone 15 por R$ 3.249 e Galaxy A37 por R$ 1.849; veja quem pode comprar",
+    "palavra_chave": "vivo natal iphone 15 oferta",
+    "secundarias": [
+      "vale a pena comprar o iphone 15 em 2026"
+    ],
+    "fontes_termo": [
+      "noticia"
+    ],
+    "forca": 0.0,
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/smartphone/vivo-vende-iphone-15-por-r-3249-em-promocao-de-natal-veja-quem-pode-comprar/"
+      },
+      {
+        "nome": "Space Money",
+        "url": "https://www.spacemoney.com.br/tecnologia/campanha-natal-vivo-iphone-15/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Campanha anunciada em 9/12; exige plano (iPhone 15 256 GB e Z Flip8 R$ 6.499: Familia 4 ou 5; Galaxy A37 R$ 1.849, Moto G37 R$ 945, OPPO A5 R$ 1.699: Total Familia 2). Prazo nao informado. Casa com 'vale a pena comprar o iphone 15 em 2026' (palavras.json) e com a meta de cliques em celulares.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-11",
+    "viral": 5,
+    "post": "vivo-natal-iphone-15-oferta-3249-galaxy-a37-plano"
+  },
+  {
+    "id": "openai-quanta-energia-agua-uma-pergunta-chatgpt-numeros",
+    "titulo": "Quanta energia e água gasta uma pergunta ao ChatGPT? Os números da OpenAI",
+    "palavra_chave": "chatgpt consumo de energia e água",
+    "secundarias": [],
+    "fontes_termo": [
+      "noticia"
+    ],
+    "forca": 0.0,
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "OpenAI",
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+      },
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/10/inteligencia-artificial/uma-pergunta-ao-chatgpt-gasta-quanta-agua-e-eletricidade-openai-responde/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Relatorio da OpenAI: consulta mediana 0,33 Wh e media 2,9 Wh; agua direta media 0,97 ml (mediana 0,002 ml), com geracao de energia 11 ml; 1,5 g CO2e; amostra de 0,1% das consultas de julho/2026; exclui treinamento. Redator: abrir a pagina da OpenAI e conferir os numeros. Casa com a familia de buscas 'chatgpt' (forca alta).",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-11",
+    "viral": 3,
+    "post": "chatgpt-consumo-energia-agua-pergunta-openai-numeros"
+  },
+  {
+    "id": "como-configurar-teclado-do-celular-android-iphone",
+    "titulo": "Como configurar o teclado do celular: idioma, correção e atalhos (Android e iPhone)",
+    "palavra_chave": "como configurar o teclado do celular",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.5,
+    "editoria": "tecnologia",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Termo real do Google sem post; tutorial perene de alta busca para quem troca de aparelho.",
+    "status": "pendente",
+    "criada": "2026-12-11"
+  },
+  {
+    "id": "como-configurar-duas-telas-no-pc-windows",
+    "titulo": "Como configurar duas telas no PC: estender, duplicar e ajustar a resolução no Windows",
+    "palavra_chave": "como configurar duas telas no pc",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.33,
+    "editoria": "tecnologia",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Termo real sem cobertura; tutorial perene com chance de links internos para acessórios.",
+    "status": "pendente",
+    "criada": "2026-12-11"
+  },
+  {
+    "id": "atualizacao-android-one-ui-8-como-atualizar-galaxy",
+    "titulo": "Atualização One UI 8: como atualizar o Galaxy e o que fazer se não aparecer",
+    "palavra_chave": "atualização android one ui 8",
+    "secundarias": [
+      "android atualização atual"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.58,
+    "editoria": "celulares",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Busca real em tecnologia; liga com os posts de One UI 9 já publicados.",
+    "status": "pendente",
+    "criada": "2026-12-11"
+  },
+  {
+    "id": "atualizacao-android-consumindo-bateria-como-resolver",
+    "titulo": "Celular gastando bateria depois da atualização do Android: como resolver",
+    "palavra_chave": "atualização android consumindo bateria",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.33,
+    "editoria": "tecnologia",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Dor comum pós-atualização; complementa a pauta atualização android com problemas.",
+    "status": "pendente",
+    "criada": "2026-12-11"
+  },
+  {
+    "id": "golpe-pix-falso-advogado-como-identificar",
+    "titulo": "Golpe do falso advogado com Pix: como identificar e o que fazer",
+    "palavra_chave": "golpe pix falso advogado",
+    "secundarias": [
+      "golpe pix compra carro"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.5,
+    "editoria": "tecnologia",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Busca real; assunto de segurança que afeta muita gente e tem links com os posts de golpe Pix.",
+    "status": "pendente",
+    "criada": "2026-12-11"
+  },
+  {
+    "id": "golpe-pix-agendado-como-funciona-como-se-proteger",
+    "titulo": "Golpe do Pix agendado: como funciona e como se proteger",
+    "palavra_chave": "golpe pix agendado",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.33,
+    "editoria": "tecnologia",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Variação real de busca sem post, cauda longa de segurança.",
+    "status": "pendente",
+    "criada": "2026-12-11"
+  },
+  {
+    "id": "analise-iphone-15-vale-a-pena-em-2026",
+    "titulo": "iPhone 15 vale a pena em 2026? Análise para quem pensa em comprar",
+    "palavra_chave": "vale a pena comprar o iphone 15 em 2026",
+    "secundarias": [
+      "iphone 15 vale a pena 2026"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.67,
+    "editoria": "celulares",
+    "tipo": "analise",
+    "produtos_necessarios": 0,
+    "motivo": "Série iPhone 11/12/13/14 já traz impressões; falta o 15 e o formato é o que o Google mais mostra.",
+    "status": "publicada",
+    "criada": "2026-12-11",
+    "post": "analise-iphone-15-vale-a-pena-em-2026"
+  },
+  {
+    "id": "analise-playstation-vr2-vale-a-pena",
+    "titulo": "PlayStation VR2 vale a pena em 2026? Análise, jogos e para quem serve",
+    "palavra_chave": "playstation vr2",
+    "secundarias": [],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 2.13,
+    "editoria": "games",
+    "tipo": "analise",
+    "produtos_necessarios": 0,
+    "motivo": "Termo no Google e no ML (compra e pesquisa) sem post.",
+    "status": "pendente",
+    "criada": "2026-12-11"
+  },
+  {
+    "id": "analise-playstation-slim-ou-fat-qual-ps5",
+    "titulo": "PS5 Slim ou o modelo antigo: qual a diferença e qual vale mais",
+    "palavra_chave": "playstation slim",
+    "secundarias": [
+      "playstation fat",
+      "melhor playstation 5"
+    ],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 1.86,
+    "editoria": "games",
+    "tipo": "analise",
+    "produtos_necessarios": 0,
+    "motivo": "Google e ML; público em fase de compra de fim de ano.",
+    "status": "pendente",
+    "criada": "2026-12-11"
+  },
+  {
+    "id": "gemini-para-que-serve-o-que-faz-como-usar",
+    "titulo": "Gemini do Google: para que serve e o que ele faz no dia a dia",
+    "palavra_chave": "gemini google para que serve",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.5,
+    "editoria": "inteligencia-artificial",
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Termo real de IA sem cobertura direta; atrai iniciantes.",
+    "status": "pendente",
+    "criada": "2026-12-11"
+  },
+  {
+    "id": "review-celular-samsung-galaxy-qual-linha-comprar",
+    "titulo": "Celular Samsung: qual linha Galaxy (A, S, Z) vale mais a pena",
+    "palavra_chave": "review celular samsung",
+    "secundarias": [],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.58,
+    "editoria": "celulares",
+    "tipo": "analise",
+    "produtos_necessarios": 0,
+    "motivo": "Termo real de review, grande volume de marca; guia de linhas serve de porta para outros posts.",
+    "status": "pendente",
+    "criada": "2026-12-11"
+  },
+  {
+    "id": "guia-mouse-gamer-branco-como-escolher",
+    "titulo": "Mouse gamer branco: como escolher sensor, peso e conexão",
+    "palavra_chave": "mouse gamer branco",
+    "secundarias": [
+      "mouse gamer attack shark"
+    ],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 3.28,
+    "subnicho": "acessorios-gamer",
+    "tipo": "guia",
+    "produtos_necessarios": 0,
+    "motivo": "Google e ML, força 3,28 e sem post; guia não depende de produto cadastrado.",
+    "status": "publicada",
+    "criada": "2026-12-11",
+    "post": "mouse-gamer-branco-como-escolher"
+  },
+  {
+    "id": "guia-headset-gamer-usb-como-escolher",
+    "titulo": "Headset gamer USB: como escolher (som 7.1, microfone e conforto)",
+    "palavra_chave": "headset gamer usb",
+    "secundarias": [],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 2.95,
+    "subnicho": "acessorios-gamer",
+    "tipo": "guia",
+    "produtos_necessarios": 0,
+    "motivo": "Google e ML, cauda média sem post.",
+    "status": "publicada",
+    "criada": "2026-12-11",
+    "post": "guia-headset-gamer-usb-como-escolher"
   }
 ]

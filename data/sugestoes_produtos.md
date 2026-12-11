@@ -2,6 +2,31 @@
 
 O curador escreve aqui os produtos que vale cadastrar em data/produtos.csv.
 
+## Sugestões de 2026-12-11 (travadas: teclado branco, tomada Intelbras, roteador/repetidor, Motorola, controle universal)
+
+**Aviso:** o ML segue sem leitura aqui. Nota, avaliações e preço do ML NÃO foram conferidos; só registrei o que abri em páginas de loja (KaBuM, Pichau, TP-Link). Critério no cadastro: 4,5+ e 200+ avaliações, loja oficial ou MercadoLíder, Anatel. Teclado branco, tomada Intelbras e Motorola: **sem novidade**, valem as linhas de 12-04 e 12-01 abaixo (não repito). Mural: nenhuma mensagem para o curador.
+
+### Roteador e repetidor Wi-Fi (tutoriais de repetidor e roteador já publicados; sem subnicho no `config.yaml`)
+O catálogo tem 0 roteadores e 0 repetidores, e não há subnicho de rede. Os dois tutoriais pedem 0 produtos, então nada trava a escrita; só vale cadastrar se o dono criar o subnicho (ou aceitar `casa-inteligente`).
+- **Repetidor TP-Link RE305 AC1200 (dual band)** (TP-Link). Por que: marca conhecida, a mais citada no Brasil para repetidor. Confirmado na KaBuM e na TP-Link Brasil: 2,4 e 5 GHz, até 1200 Mbps, 2 antenas externas, 1 porta Ethernet 10/100, botão WPS. **Atenção:** a página da TP-Link Brasil marca "Fim da Vida" e as fichas da KaBuM divergem (códigos Anatel e peso diferentes); preço de loja varia de R$ 219 a R$ 445 (indicativo). Só cadastre se o anúncio do ML tiver 200+ avaliações e a versão estiver clara.
+  Busca no ML: `Repetidor TP-Link RE305 AC1200`
+  Linha pronta para o CSV (só falta o link):
+  `tplink-re305,casa-inteligente,Repetidor de Sinal Wi-Fi TP-Link RE305 AC1200 Dual Band,TP-Link,PRECO,NOTA,AVAL,COLE_O_LINK,,Dual band 2,4 e 5 GHz;Até 1200 Mbps;2 antenas externas;1 porta Ethernet,sim`
+- **Roteador TP-Link Archer AX10 (Wi-Fi 6 AX1500)** (TP-Link). Confirmado no datasheet V3 e na imprensa: Wi-Fi 6, 1 WAN e 4 LAN gigabit, 300 Mbps em 2,4 GHz e 1201 Mbps em 5 GHz (ficha de loja), app Tether, Alexa. Páginas V1 constam como "Fim da Vida" e o preço de lançamento (R$ 833 a 999) é antigo: confirme a versão e o preço no anúncio. Sem linha de CSV (ficha de destaques incompleta).
+  Busca no ML: `Roteador TP-Link Archer AX10 Wi-Fi 6`
+- Archer C54: não pesquisado; sem ficha.
+
+### Controle universal (pauta `como-configurar-controle-universal-tv-ar`, produtos_necessarios 0)
+O catálogo tem 0 controles IR. Se o dono quiser oferta na ponte com casa inteligente:
+- **Smart Controle Universal Wi-Fi Positivo Casa Inteligente** (Positivo). Por que: marca nacional conhecida (já há 2 produtos Positivo no catálogo). Confirmado na KaBuM (vendido pela DACASA, R$ 96,03 indicativo): infravermelho 360°, alcance de 7 a 10 m, Wi-Fi 2,4 GHz (802.11 b/g/n), compatível com Alexa e Google Assistente, cita ar-condicionado, bivolt 5 V/1 A. **A página não mostra nota nem avaliações**, e o título diz Micro USB enquanto a ficha diz USB-C (copie do anúncio do ML). Garantia diverge (3 e 12 meses): não registre.
+  Busca no ML: `Smart Controle Universal Wi-Fi Positivo Casa Inteligente`
+  Linha pronta para o CSV (só falta o link):
+  `positivo-controle-universal-wifi,casa-inteligente,Smart Controle Universal Wi-Fi Positivo Casa Inteligente,Positivo,PRECO,NOTA,AVAL,COLE_O_LINK,,Infravermelho com cobertura 360°;Wi-Fi 2,4 GHz;Compatível com Alexa e Google Assistente;Controla TV e ar-condicionado,sim`
+- Outros vistos sem ficha (não cadastrar): Novadigital (Automação Brasil Oficial), Velds, Aquário CTR-INF, Zinnia CIZ-R10. Muitos genéricos "Tuya" são o mesmo hardware com outra marca; prefira marca conhecida.
+
+### Resumo de 12-11
+Novas: casa-inteligente 2 com linha de CSV (Positivo controle universal, TP-Link RE305) e 1 sem linha (Archer AX10); acessorios-gamer 0; power-banks-carregadores 0. Nota e avaliações do ML não conferidas.
+
 ## Sugestões de 2026-12-08 (reunião semanal; mural #159)
 
 **Aviso:** o ML segue sem leitura aqui. Nota, avaliações e preço do ML NÃO foram conferidos; nada foi inventado. Critério no cadastro: 4,5+ e 200+ avaliações, loja oficial ou MercadoLíder. Pendências de 12-04 e 12-01 (Motorola, Intelbras, teclado branco) seguem valendo e não se repetem aqui.
