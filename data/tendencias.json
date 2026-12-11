@@ -1,6 +1,179 @@
 {
-  "atualizado": "2026-12-10",
+  "atualizado": "2026-12-11",
   "tendencias": [
+    {
+      "data": "2026-12-11",
+      "origem": "br",
+      "quadro": "60s",
+      "formato": "noticia",
+      "tipo": "short",
+      "nota": 4.0,
+      "assunto": "The Game Awards 2026 aconteceu ontem (10/12): quem levou Jogo do Ano e o que GTA 6 (8 indicações) ganhou",
+      "por_que_em_alta": "Cerimônia ocorreu em 10/12 (Peacock Theater, Los Angeles); GTA 6 liderava com 8 indicações (Canaltech, Fast Company Brasil, O Povo). Cellbit concorreu a Criador de Conteúdo do Ano. Busca de hoje não achou lista de vencedores indexada ainda.",
+      "evidencias": [
+        "https://canaltech.com.br/games/gta-6-e-o-jogo-mais-indicado-no-the-game-awards-2026-veja-a-lista/",
+        "https://fastcompanybrasil.com/games/gta-6-oito-categorias-the-game-awards-concorrentes/"
+      ],
+      "angulo": "Gancho: 'GTA 6 entrou com 8 indicações no The Game Awards: quantas levou?' Só gravar com a lista oficial de vencedores confirmada em thegameawards.com e em 1 veículo.",
+      "fontes": [
+        {
+          "nome": "The Game Awards (oficial)",
+          "url": "https://thegameawards.com"
+        },
+        {
+          "nome": "Canaltech",
+          "url": "https://canaltech.com.br/games/gta-6-e-o-jogo-mais-indicado-no-the-game-awards-2026-veja-a-lista/"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://thegameawards.com (crédito Divulgação/The Game Awards)"
+      ],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Sem produto."
+      },
+      "status": "nova",
+      "verificar_antes": "NÃO confirmei vencedores nesta busca (só indicações). Se a lista oficial não estiver confirmada, descartar. Já temos roteiro de 02/12 sobre as indicações: abrir pelo resultado, não repetir."
+    },
+    {
+      "data": "2026-12-11",
+      "origem": "br",
+      "quadro": "60s",
+      "formato": "noticia",
+      "tipo": "short",
+      "nota": 3.6,
+      "assunto": "Xiaomi 18 Pro Max tem previsão de chegar ao Brasil no fim de janeiro de 2027 (sem preço)",
+      "por_que_em_alta": "Showmetech diz que a Xiaomi confirmou ao site a previsão do Pro Max para o fim de janeiro de 2027; Xiaomi 18 padrão em pré-venda na China (Canaltech). Já cobrimos preço Brasil x Europa em 26/11, então o ângulo é a data.",
+      "evidencias": [
+        "https://www.showmetech.com.br/xiaomi-18-pro-pro-max-lancamento-global-brasil-janeiro-2027/",
+        "https://canaltech.com.br/smartphone/xiaomi-18-aparece-em-pre-venda-na-china-e-lancamento-pode-estar-proximo/"
+      ],
+      "angulo": "Gancho: 'O Xiaomi 18 Pro Max tem data para o Brasil: fim de janeiro.' O que já é fato (confirmação da Xiaomi) e o que é estimativa (preço).",
+      "fontes": [
+        {
+          "nome": "Showmetech",
+          "url": "https://www.showmetech.com.br/xiaomi-18-pro-pro-max-lancamento-global-brasil-janeiro-2027/"
+        },
+        {
+          "nome": "Canaltech",
+          "url": "https://canaltech.com.br/smartphone/oficial-xiaomi-18-pro-chega-com-bateria-gigante-e-tela-de-privacidade/"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://www.mi.com/br (crédito Divulgação/Xiaomi)"
+      ],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Sem produto; se houver Xiaomi no catálogo, citar como alternativa já à venda."
+      },
+      "status": "em_video",
+      "verificar_antes": "Confirmar a data no comunicado da Xiaomi Brasil ou em 2ª fonte (só vi resumo de busca de um site). Sem confirmação, tratar como previsão. | 11/12 Produtor: confirmado por Showmetech (Xiaomi confirmou ao site), Oficina da Net e Techload: Pro Max no fim de janeiro de 2027, sem preço e sem abertura de vendas; Xiaomi 18 Pro comum sem data. Canaltech antigo diz sem confirmação (anterior)."
+    },
+    {
+      "data": "2026-12-11",
+      "origem": "br",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "tipo": "longo",
+      "nota": 4.0,
+      "assunto": "Como tirar anúncios do celular (Android): notificações, pop-ups e apps que abrem propaganda, passo a passo",
+      "por_que_em_alta": "vidIQ: 12,4 mil buscas/mês, concorrência 40, nota 61. Dá para mostrar na tela do celular e conferir na ajuda oficial do Google.",
+      "evidencias": [
+        "data/vidiq.json: como tirar anuncios do celular (12436, conc 40, nota 61)"
+      ],
+      "palavra_chave": "como tirar anuncios do celular",
+      "angulo": "Resultado primeiro: celular sem propaganda no meio do app em 5 minutos; achar o app culpado, bloquear notificações do Chrome, DNS privado; erros comuns.",
+      "fontes": [
+        {
+          "nome": "Ajuda do Google Chrome",
+          "url": "https://support.google.com/chrome/answer/95472"
+        },
+        {
+          "nome": "Ajuda do Android",
+          "url": "https://support.google.com/android"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Sem produto."
+      },
+      "status": "nova",
+      "verificar_antes": "Conferir os passos nas páginas oficiais antes de escrever; menus variam por marca."
+    },
+    {
+      "data": "2026-12-11",
+      "origem": "br",
+      "quadro": "historias",
+      "formato": "curiosidade",
+      "tipo": "short",
+      "nota": 4.1,
+      "assunto": "Histórias Tech: a estreia da Apple na bolsa (12/12/1980), a ação que fez mais milionários do que qualquer outra até então",
+      "por_que_em_alta": "Aniversário redondo de 46 anos neste sábado (12/12), tema perene de história de empresa com auge, virada e lição. Sem dado de busca do dia; vale pelo gancho da data.",
+      "evidencias": [
+        "https://en.wikipedia.org/wiki/Apple_Inc."
+      ],
+      "angulo": "Gancho: 'Em 1980 a Apple abriu o capital e, em minutos, criou mais milionários do que qualquer empresa antes.' Ato 2: o preço da ação x o que Jobs e Wozniak ainda não sabiam; lição: produto primeiro, valor depois.",
+      "fontes": [
+        {
+          "nome": "Computer History Museum",
+          "url": "https://computerhistory.org"
+        },
+        {
+          "nome": "SEC / Apple (documentos de imprensa)",
+          "url": "https://www.apple.com/newsroom/"
+        }
+      ],
+      "imagens_oficiais": [
+        "Wikimedia Commons (CC) com crédito"
+      ],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Sem produto."
+      },
+      "status": "nova",
+      "verificar_antes": "Toda data e todo número (preço da oferta, ações vendidas, valor levantado) em 2 fontes antes de escrever; não confiei na memória nem em fonte aberta nesta busca."
+    },
+    {
+      "data": "2026-12-11",
+      "origem": "gringo",
+      "quadro": "60s",
+      "formato": "noticia",
+      "tipo": "short",
+      "nota": 3.2,
+      "assunto": "Android Drop de dezembro: Gemini no Android Auto, Tap to Share e Ask Family Link chegam aos celulares",
+      "por_que_em_alta": "Android Authority, Droid-Life, Tech Advisor, Fonearena e a página oficial android.com cobrem desde 01/12 (2+ fontes de fora). Chegada ao Brasil e por modelo não confirmada.",
+      "evidencias": [
+        "https://androidauthority.com/google-december-android-drop-all-new-features-3741530/",
+        "https://www.android.com/new-features-on-android/featured/december-2026/"
+      ],
+      "angulo": "Gancho: 'O Android do seu celular ganha 7 recursos novos este mês: veja quais já podem chegar.' Só o que a página oficial confirmar para o Brasil.",
+      "fontes": [
+        {
+          "nome": "Android (oficial)",
+          "url": "https://www.android.com/new-features-on-android/featured/december-2026/"
+        },
+        {
+          "nome": "Android Authority",
+          "url": "https://androidauthority.com/google-december-android-drop-all-new-features-3741530/"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://www.android.com/new-features-on-android/featured/december-2026/"
+      ],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Sem produto."
+      },
+      "criterios_gringo": "1 sim; 2 parcial; 3 a verificar no YouTube BR; 4 não. 2 de 4 (fraca).",
+      "status": "nova",
+      "verificar_antes": "Abrir a página oficial e ver o que vale para o Brasil; se só EUA, descartar."
+    },
     {
       "data": "2026-12-10",
       "origem": "gringo",
@@ -525,7 +698,7 @@
       "origem": "brasil",
       "imagens_oficiais": [],
       "post_relacionado": "",
-      "status": "nova",
+      "status": "descartada",
       "assunto": "The Game Awards 2026 é quinta (10/12), 21h30 em Brasília: como assistir de graça, a estreia no Disney+ e os brasileiros indicados (Cellbit, LOUD)",
       "quadro": "60s",
       "formato": "guia",
@@ -550,7 +723,8 @@
       "produto": {
         "id": "",
         "como_encaixa": "Nenhum."
-      }
+      },
+      "observacao": "Evento passou em 10/12; substituída pela pauta de resultados (11/12)."
     },
     {
       "data": "2026-12-07",
@@ -1245,179 +1419,6 @@
       ],
       "verificar_antes": "Só resumo de busca. Confirmar na Anatel/Amazon se o serviço ao consumidor já começou, preços e número de satélites (140 a 240, divergente). Sem preço confirmado não gravar. | 03/12 Tendências: o Canaltech comparativo (Starlink R$ 236/mês, equipamento R$ 2.400, Leo com ~100 satélites) é de 03/12/2025, números de 1 ano atrás: não usar sem checar de novo. Início comercial do Leo ao consumidor continua sem confirmação.",
       "criterios_gringo": "1 parcial; 2 sim; 3 parcial; 4 não. 2 a 3 de 4: reserva."
-    },
-    {
-      "data": "2026-12-01",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "nota": 3.5,
-      "assunto": "Como desbloquear o celular quando esquece a senha (sem perder tudo): Android e iPhone, pelas páginas oficiais",
-      "por_que_em_alta": "vidIQ (08/11): 'como desbloquear o celular quando esquece a senha', 15.548 buscas/mês, concorrência 26, nota 67 (crescimento -35%). Atende ao critério (nota >= 60, concorrência <= 50). Perene, não depende de notícia do dia.",
-      "evidencias": [
-        "data/vidiq.json (termo 'como desbloquear o celular quando esquece a senha')"
-      ],
-      "angulo": "Resultado primeiro: em 5 minutos você sabe qual caminho oficial seu aparelho aceita e o que se perde em cada um. Passos com gravação de tela das páginas oficiais (Google Encontre Meu Dispositivo, Apple 'esqueci o código', Samsung Find). Erros comuns e o aviso: sem 'app milagroso', nada de pagar por desbloqueio. Não ensinar contornar bloqueio de aparelho que não é seu.",
-      "fontes": [
-        {
-          "nome": "Google Ajuda (a conferir)",
-          "url": "https://support.google.com/android/"
-        },
-        {
-          "nome": "Apple Suporte (a conferir)",
-          "url": "https://support.apple.com/pt-br"
-        },
-        {
-          "nome": "Samsung Brasil (a conferir)",
-          "url": "https://www.samsung.com/br/support/"
-        }
-      ],
-      "verificar_antes": "Conferir cada passo nas páginas oficiais; checar se já foi feito (concorre com a pauta do site de compras em 02/12). Palavra-chave exata: 'como desbloquear o celular quando esquece a senha'. Não mostrar dados de ninguém.",
-      "palavra_chave": "como desbloquear o celular quando esquece a senha"
-    },
-    {
-      "data": "2026-11-29",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "nota": 3.5,
-      "assunto": "Histórias Tech: PlayStation, 32 anos (3/12/1994): o console que nasceu de um contrato desfeito com a Nintendo",
-      "por_que_em_alta": "Forbes Brasil data o lançamento em 3/12/1994 no Japão (matéria dos 30 anos). Data quase redonda; ligação com Nintendo 64 (30 anos) e PS5 100 milhões já cobertos no canal. Ainda sem vídeo PlayStation nas Histórias.",
-      "evidencias": [
-        "https://forbes.com.br/forbes-tech/2024/12/30-anos-de-playstation-relembre-a-trajetoria-de-um-icone-dos-games/"
-      ],
-      "angulo": "Gancho: 'A Sony só fez o PlayStation porque a Nintendo a deixou na mão'. Auge: 1994 no Japão, venda no Ocidente 1995. Virada: CD vs cartucho. Lição: parceiro rejeitado pode virar concorrente. Verificar a versão da Nintendo/SNES CD em 2 fontes.",
-      "fontes": [
-        {
-          "nome": "Forbes Brasil",
-          "url": "https://forbes.com.br/forbes-tech/2024/12/30-anos-de-playstation-relembre-a-trajetoria-de-um-icone-dos-games/"
-        },
-        {
-          "nome": "Sony (a conferir)",
-          "url": "https://www.sony.com/"
-        }
-      ],
-      "verificar_antes": "Fonte única lida em resumo; a história do contrato com a Nintendo precisa de 2 fontes. Data do Brasil não verificada. Publicar perto de 03/12."
-    },
-    {
-      "data": "2026-11-29",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "alerta",
-      "nota": 3,
-      "assunto": "60s: Cyber Monday (30/11): como conferir se a promoção é real em 1 minuto",
-      "por_que_em_alta": "Cyber Monday amanhã; busca de hoje só achou guias de anos anteriores (Olhar Digital, Canaltech, Tecnoblog), nenhum de 2026 confirmado. Reserva se não houver notícia melhor.",
-      "evidencias": [
-        "https://olhardigital.com.br/2025/12/01/reviews/chegou-a-cyber-monday-tem-smartphone-ar-condicionado-e-notebook-em-oferta/"
-      ],
-      "angulo": "Gancho com número do Procon (17 dicas) já usado em 24/11: mudar para o ângulo 'como conferir histórico de preço'. Sem citar loja.",
-      "fontes": [
-        {
-          "nome": "Procon-MPMG (a conferir)",
-          "url": "https://www.mpmg.mp.br/"
-        }
-      ],
-      "verificar_antes": "Evidência fraca e do ano passado; só se houver dado novo de 2026. Evitar repetir o vídeo de 24/11."
-    },
-    {
-      "data": "2026-11-28",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "nota": 5,
-      "assunto": "Histórias Tech: ChatGPT, 4 anos (30/11/2022): o 'projeto de pesquisa grátis' que chegou a 1 milhão de usuários em 5 dias e virou a virada da IA",
-      "por_que_em_alta": "Aniversário na segunda (30/11, 4 anos). Canaltech (curiosidades do aniversário), History.com, Hardware.com.br (1 milhão em 5 dias, comparativo com outros serviços), TecMundo (3 anos) e Olhar Digital cobrem. IA é o assunto de tecnologia mais amplo do canal; ainda nenhuma Histórias Tech sobre IA. Candidato ao domingo 29/11 (ou 'Nexus em 60s' de 30/11). [29/11] Aniversário amanhã (30/11); busca de hoje não achou cobertura dos 4 anos ainda (só dos 3 anos: Olhar Digital, TecMundo, Hardware.com.br, Semafor), então há espaço. Escolha do dia para Histórias Tech nº 5 (Dreamcast foi o nº 4, ontem).",
-      "evidencias": [
-        "https://www.history.com/this-day-in-history/november-30/chatgpt-released-openai",
-        "https://canaltech.com.br/inteligencia-artificial/aniversario-chatgpt-curiosidades-sobre-o-chatbot-da-openai/",
-        "https://www.hardware.com.br/noticias/chatgpt-apenas-5-dias-1-milhao-de-usuarios-veja-comparativo-outros-servicos-internet/amp/"
-      ],
-      "angulo": "Gancho: 'Em 5 dias, um site de teste da OpenAI chegou a 1 milhão de usuários'. Auge: 30/11/2022, versão de pesquisa grátis baseada no GPT-3.5; 100 milhões de usuários mensais em ~2 meses (estimativa UBS, jan/2023). Virada: Google e Microsoft correm atrás, nascem Gemini, Copilot, Claude. Lição: um produto simples (uma caixa de texto) pode mudar a indústria inteira. Fecha com pergunta: qual foi a primeira coisa que você perguntou? Gráfico: barras de tempo até 1 milhão/100 milhões.",
-      "fontes": [
-        {
-          "nome": "History.com",
-          "url": "https://www.history.com/this-day-in-history/november-30/chatgpt-released-openai"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/inteligencia-artificial/aniversario-chatgpt-curiosidades-sobre-o-chatbot-da-openai/"
-        },
-        {
-          "nome": "Hardware.com.br",
-          "url": "https://www.hardware.com.br/noticias/chatgpt-apenas-5-dias-1-milhao-de-usuarios-veja-comparativo-outros-servicos-internet/amp/"
-        }
-      ],
-      "verificar_antes": "Só o History.com foi lido por inteiro (data 30/11/2022, 1 milhão em 5 dias segundo Altman, ~100 mi mensais pelo UBS em jan/2023). Confirmar em 2ª fonte lida (Hardware.com.br/Canaltech). A frase 'mais de 1 bilhão de usuários mensais em jun/2026' veio só do History.com: não usar sem 2ª fonte. Dizer 'estimativa do UBS'. Sem logo como enfeite; usar gráfico nosso e imprensa oficial da OpenAI com crédito."
-    },
-    {
-      "data": "2026-11-28",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "nota": 3.5,
-      "assunto": "Histórias Tech: Pong, o jogo feito como exercício de treino que lotou um bar em Sunnyvale e quebrou porque a caixa de moedas encheu (1972)",
-      "por_que_em_alta": "Data redonda adjacente: 29/11/1972 (54 anos) aparece em Game Developer e sites de história como a noite da instalação no Andy Capp's Tavern; a Wikipedia diz agosto de 1972. Computer History Museum conta a máquina quebrada por excesso de moedas. Evergreen: origem da indústria de games, boa contrapartida a Dreamcast/Xbox (fim vs começo).",
-      "evidencias": [
-        "https://www.computerhistory.org/revolution/story/183",
-        "https://www.gamedeveloper.com/business/the-history-of-i-pong-i-avoid-missing-game-to-start-industry",
-        "https://www.theregister.com/Print/2012/03/05/pong_anniversary_al_alcorn/"
-      ],
-      "angulo": "Gancho: 'A máquina quebrou porque tinha moeda demais'. Auge: Al Alcorn faz o Pong como exercício, protótipo num bar. Virada: o bar liga dizendo que está estragada (caixa de leite de moedas entupida) e a Atari percebe o que tem. Lição: a demanda aparece antes do plano de negócio. Fecha com pergunta. Fotos: Wikimedia (licença livre) ou gráfico nosso.",
-      "fontes": [
-        {
-          "nome": "Computer History Museum",
-          "url": "https://www.computerhistory.org/revolution/story/183"
-        },
-        {
-          "nome": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/the-history-of-i-pong-i-avoid-missing-game-to-start-industry"
-        },
-        {
-          "nome": "The Register",
-          "url": "https://www.theregister.com/Print/2012/03/05/pong_anniversary_al_alcorn/"
-        }
-      ],
-      "verificar_antes": "Data diverge entre fontes (agosto x 29/11/1972): não cravar dia; dizer 'em 1972'. Abrir as 3 fontes por inteiro (só vimos resumo da busca). Valor da TV (US$ 75) e detalhe da caixa de leite: só com 2 fontes."
     }
   ]
 }

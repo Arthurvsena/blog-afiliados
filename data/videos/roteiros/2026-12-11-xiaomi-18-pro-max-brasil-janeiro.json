@@ -1,0 +1,73 @@
+{
+ "tipo": "short",
+ "quadro": "60s",
+ "slug": "2026-12-11-xiaomi-18-pro-max-brasil-janeiro",
+ "post": "xiaomi-18-pro-max-brasil-fim-de-janeiro-2027-preco-europa",
+ "palavra_chave": "xiaomi 18 pro max brasil",
+ "titulo": "Xiaomi 18 Pro Max no Brasil: chega em janeiro, e o preço? #shorts",
+ "titulos_opcoes": [
+  "Xiaomi 18 Pro Max no Brasil: chega em janeiro, e o preço? #shorts",
+  "Xiaomi 18 Pro Max no Brasil: previsão é fim de janeiro #shorts",
+  "Xiaomi 18 Pro Max tem data no Brasil, mas sem preço #shorts"
+ ],
+ "resumo": "O Xiaomi 18 Pro Max no Brasil tem previsão de chegada no fim de janeiro de 2027, segundo a própria Xiaomi. O preço em reais ainda não foi divulgado e a venda não começou.",
+ "hashtags": ["Xiaomi18ProMax", "Xiaomi", "Celulares", "Lançamento"],
+ "selo": "Celulares",
+ "fontes": [
+  {"nome": "Showmetech", "url": "https://www.showmetech.com.br/xiaomi-18-pro-pro-max-lancamento-global-brasil-janeiro-2027/"},
+  {"nome": "Canaltech", "url": "https://canaltech.com.br/smartphone/xiaomi-18-pro-max-e-oficial-veja-o-que-muda-no-novo-top-de-linha/"}
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "O {Xiaomi 18 Pro Max|Xiaomi dezoito Pro Max} tem data para o Brasil: fim de janeiro.",
+   "tela": "Pro Max no Brasil: fim de janeiro",
+   "imagens": ["content/imagens/xiaomi-18-pro-max-brasil-fim-de-janeiro-2027-preco-europa.jpg"]
+  },
+  {
+   "tipo": "fato",
+   "fala": "A Xiaomi disse que o Pro Max chega ao país a partir do fim de janeiro de {2027|dois mil e vinte e sete}. É uma previsão, não uma data de venda.",
+   "imagens": ["content/imagens/xiaomi-18-pro-pro-max-evento-global-17-novembro-paris.jpg"],
+   "fonte": "Showmetech, 17/11"
+  },
+  {
+   "tipo": "manchete",
+   "fala": "A empresa confirmou o aviso no dia do lançamento global.",
+   "manchete": {
+    "url": "https://canaltech.com.br/smartphone/xiaomi-18-pro-max-e-oficial-veja-o-que-muda-no-novo-top-de-linha/",
+    "trecho": "começará a ser vendido no Brasil no final de janeiro de 2027"
+   }
+  },
+  {
+   "tipo": "data",
+   "fala": "Ou seja: faltam mais de seis semanas, e a venda não abriu.",
+   "destaque": "JAN 2027",
+   "rotulo": "previsão para o Brasil",
+   "fonte": "Showmetech"
+  },
+  {
+   "tipo": "info",
+   "fala": "E o preço em reais? Não saiu. Nem cores, nem versões de memória.",
+   "icone": "dinheiro",
+   "imagens": ["content/imagens/xiaomi-18-pro-versao-global-brasil-preco-vazado.jpg"],
+   "fonte": "Canaltech"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Detalhe: só o Pro Max tem previsão. O {18 Pro|dezoito Pro} comum segue sem data por aqui.",
+   "imagens": ["content/imagens/xiaomi-18-lancamento-china-10-dezembro-preco-brasil.jpg"],
+   "fonte": "Showmetech"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Até lá, o melhor plano é esperar o valor em reais antes de decidir.",
+   "imagens": ["tela:https://canaltech.com.br/smartphone/xiaomi-18-pro-max-e-oficial-veja-o-que-muda-no-novo-top-de-linha/"]
+  },
+  {
+   "tipo": "cta",
+   "fala": "Tudo o que se sabe está no link da bio. Quem espera o preço sai ganhando. Ou, pelo menos, sai menos surpreso. Afinal, o Pro Max, por enquanto, só tem data.",
+   "tela": "Vai esperar o Pro Max?",
+   "imagens": ["content/imagens/xiaomi-18-pro-max-brasil-fim-de-janeiro-2027-preco-europa.jpg"]
+  }
+ ]
+}
