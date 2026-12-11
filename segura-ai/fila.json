@@ -425,11 +425,29 @@
   },
   {
    "slug": "panela-pressao-abrir-forcando",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-11",
+   "release": "segura-2026-12-11",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "pergunta",
+    "duracao": "medio",
+    "legenda": "pergunta",
+    "hashtags": "poucas"
+   }
   },
   {
    "slug": "extintor-vencido",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-11",
+   "release": "segura-2026-12-11",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "erro_chocante",
+    "duracao": "curto",
+    "legenda": "completa",
+    "hashtags": "nicho"
+   }
   },
   {
    "slug": "dr-botao-teste",

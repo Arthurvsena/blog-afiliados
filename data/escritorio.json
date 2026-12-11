@@ -51,7 +51,7 @@
     },
     "seg_animador": {
       "status": "ok",
-      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: extensao-enrolada-esquenta fogao-chama-apagou "
+      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: extintor-vencido panela-pressao-abrir-forcando "
     },
     "seg_narrador": {
       "status": "ok",
@@ -81,6 +81,26 @@
     }
   },
   "historico": [
+    {
+      "data": "2026-12-01",
+      "agente": "vendas",
+      "texto": "Relatório de vendas e card nos tutoriais de TWS"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "curador",
+      "texto": "Sugestões atualizadas: Motorola, Intelbras, teclado branco"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "designer",
+      "texto": "Revisão de marca: nada a mudar"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "pesquisador",
+      "texto": "Propostas: carregador turbo tipo c e fone TWS JBL"
+    },
     {
       "data": "2026-12-01",
       "agente": "redator",
@@ -353,33 +373,13 @@
     },
     {
       "data": "2026-12-11",
-      "agente": "redator",
-      "texto": "Escrevi 5 notícias, 1 tutorial, 1 análise e 2 guias."
+      "agente": "seg_animador",
+      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: extintor-vencido panela-pressao-abrir-forcando "
     },
     {
       "data": "2026-12-11",
-      "agente": "seo",
-      "texto": "Revisei 9 posts e liguei o hub do iPhone."
-    },
-    {
-      "data": "2026-12-11",
-      "agente": "viral",
-      "texto": "Textos de rede dos 9 posts novos."
-    },
-    {
-      "data": "2026-12-11",
-      "agente": "designer",
-      "texto": "Fotos e blocos visuais nos 9 posts."
-    },
-    {
-      "data": "2026-12-11",
-      "agente": "vendas",
-      "texto": "Chamada de compra no guia de headset."
-    },
-    {
-      "data": "2026-12-11",
-      "agente": "pesquisador",
-      "texto": "5 notícias do dia e fila reabastecida."
+      "agente": "seg_narrador",
+      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
     }
   ]
 }
