@@ -77,3 +77,7 @@ Confira sempre pelo site ou aplicativo oficial e, se estiver esperando mesmo uma
 :::veredito
 Cobrança por link de mensagem, com prazo de minutos, é golpe até prova em contrário.
 :::
+
+## Leia também
+
+Outro golpe com Pix e pressa: o do [falso advogado](/posts/golpe-pix-falso-advogado-como-identificar/).

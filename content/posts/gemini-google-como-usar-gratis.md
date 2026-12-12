@@ -132,3 +132,5 @@ Na minha leitura, comece pelo grátis: ele já entrega imagens, Deep Research e 
 
 
 **Atualização:** segundo o Canaltech, o [agente Tasks do Gemini ficou grátis no Brasil](/posts/gemini-tasks-gratis-brasil-10-agendamentos-como-usar/), com limites; o Google ainda não confirmou.
+
+No iPhone, o Gemini ficou em 6º entre os [apps mais baixados de 2026 no Brasil](/posts/app-store-apps-mais-baixados-2026-brasil-chatgpt-lidera/).

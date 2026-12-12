@@ -2,6 +2,82 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-12 · Quick Share Android aproximação: como usar e quais modelos
+Link: https://nexustechai.com.br/posts/quick-share-encostar-celulares-android-como-usar-quais-modelos/
+- WhatsApp: O Quick Share do Android agora envia contato, foto e vídeo só de encostar dois celulares. Veja quais modelos têm: https://nexustechai.com.br/posts/quick-share-encostar-celulares-android-como-usar-quais-modelos/
+- X: Quick Share do Android ganhou o 'tap to share': encostou um celular no outro, enviou contato, foto ou vídeo. Google confirma Pixel 6 em diante; Xiaomi, Oppo e Motorola também constam. Modelos: https://nexustechai.com.br/posts/quick-share-encostar-celulares-android-como-usar-quais-modelos/
+- Instagram (legenda): Android agora tem o 'AirDrop de encostar'.
+Encostou um celular no outro, enviou foto, vídeo ou contato.
+O Google confirma Pixel 6 em diante, e a lista inclui Xiaomi, Oppo e Motorola.
+Modelos no link da bio.
+#android #quickshare #pixel
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Android agora envia arquivo só de encostar.' Fatos: 1) vale para contato, foto e vídeo; 2) Google confirma Pixel 6 e mais novos; 3) Xiaomi, Oppo e Motorola aparecem na ajuda do Google. Chamada: lista de modelos no link da bio.
+
+## 2026-12-12 · Golpe Pix falso advogado: como identificar e o que fazer
+Link: https://nexustechai.com.br/posts/golpe-pix-falso-advogado-como-identificar/
+- WhatsApp: Se um 'advogado' pedir Pix para liberar dinheiro de processo, não pague. Confirme no ConfirmADV da OAB. Já pagou? Peça o MED ao banco em até 80 dias: https://nexustechai.com.br/posts/golpe-pix-falso-advogado-como-identificar/
+- X: Golpe do falso advogado: dizem que há dinheiro a liberar, mas só depois de um Pix. Confirme no ConfirmADV (OAB). Se já pagou, peça o MED ao banco em até 80 dias. Passo a passo: https://nexustechai.com.br/posts/golpe-pix-falso-advogado-como-identificar/
+- Instagram (legenda): Um 'advogado' disse que há dinheiro de processo para você, mas pede um Pix antes?
+É golpe. A OAB tem o ConfirmADV para checar o profissional.
+Já pagou? Peça o MED ao banco em até 80 dias.
+Mande para quem pode cair.
+#golpepix #seguranca #oab
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Advogado pedindo Pix para liberar dinheiro? É golpe.' Fatos: 1) o golpista usa nome e dados de processos reais; 2) confirme no ConfirmADV, da OAB; 3) se pagou, peça o MED ao banco em até 80 dias. Chamada: passo a passo no link da bio.
+
+## 2026-12-12 · PlayStation Slim ou fat: qual PS5 vale mais a pena
+Link: https://nexustechai.com.br/posts/analise-playstation-slim-ou-fat-qual-ps5/
+- WhatsApp: PlayStation Slim ou fat? O desempenho é o mesmo. O que muda é tamanho, peso, USB e base vertical. Antes de comprar: https://nexustechai.com.br/posts/analise-playstation-slim-ou-fat-qual-ps5/
+- X: PS5 Slim ou o antigo? Para jogar, é igual. Muda tamanho, peso, USB e base vertical (no Slim, vendida à parte). Veja qual levar: https://nexustechai.com.br/posts/analise-playstation-slim-ou-fat-qual-ps5/
+- Instagram (legenda): PS5 Slim ou fat: qual comprar?
+Nos jogos, nenhuma diferença.
+Muda o tamanho, o peso, a USB e a base vertical.
+O que conferir antes de pagar, no link da bio.
+#ps5 #playstation #games
+- TikTok/Reels (roteiro de 20 s): Gancho: 'PS5 Slim ou antigo: qual vale mais?' Fatos: 1) o desempenho em jogos é o mesmo; 2) muda tamanho, peso, USB e base vertical; 3) confira a ficha da loja, porque o SSD varia. Chamada: análise no link da bio.
+
+## 2026-12-12 · YouTube thumbnails dinâmicas: até 3 capas por vídeo
+Link: https://nexustechai.com.br/posts/youtube-thumbnails-dinamicas-ate-tres-capas-por-video/
+- WhatsApp: O YouTube começou a liberar thumbnails dinâmicas: o criador envia até 3 capas e a plataforma escolhe qual mostrar: https://nexustechai.com.br/posts/youtube-thumbnails-dinamicas-ate-tres-capas-por-video/
+- X: YouTube começou a liberar thumbnails dinâmicas: até 3 capas por vídeo, e a plataforma escolhe qual cada pessoa vê. Sem data para todos os canais. Como funciona: https://nexustechai.com.br/posts/youtube-thumbnails-dinamicas-ate-tres-capas-por-video/
+- Instagram (legenda): Cada pessoa pode ver uma capa diferente do mesmo vídeo no YouTube.
+O criador sobe até 3 thumbnails e a plataforma escolhe.
+O lançamento começou, mas sem data para todos os canais.
+Detalhes no link da bio.
+#youtube #criadores #thumbnail
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Seu vídeo do YouTube pode ter 3 capas.' Fatos: 1) o criador sobe até 3 thumbnails; 2) a plataforma escolhe qual cada pessoa vê; 3) ainda sem data para todos os canais. Chamada: explicação no link da bio.
+
+## 2026-12-12 · Apps mais baixados do iPhone em 2026: ChatGPT lidera de novo
+Link: https://nexustechai.com.br/posts/app-store-apps-mais-baixados-2026-brasil-chatgpt-lidera/
+- WhatsApp: ChatGPT é o app mais baixado do iPhone no Brasil em 2026, pelo 2º ano. WhatsApp é 2º e o gov.br entrou no top 5: https://nexustechai.com.br/posts/app-store-apps-mais-baixados-2026-brasil-chatgpt-lidera/
+- X: Apple divulgou os apps mais baixados de 2026 no Brasil: ChatGPT em 1º pelo 2º ano, WhatsApp em 2º, gov.br no top 5, Gemini em 6º. Os 20 (só iPhone e iPad): https://nexustechai.com.br/posts/app-store-apps-mais-baixados-2026-brasil-chatgpt-lidera/
+- Instagram (legenda): O app mais baixado do iPhone no Brasil em 2026 é o ChatGPT, de novo.
+WhatsApp ficou em 2º, gov.br entrou no top 5 e o Gemini é o 6º.
+A lista completa dos 20 está no link da bio.
+#iphone #chatgpt #appstore
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Esse foi o app mais baixado do iPhone no Brasil.' Fatos: 1) ChatGPT em 1º pelo 2º ano; 2) WhatsApp em 2º e gov.br no top 5; 3) Gemini em 6º, e a lista vale só para App Store. Chamada: top 20 no link da bio.
+
+## 2026-12-12 · Meu INSS Helô ganha IA generativa em teste: quem pode usar
+Link: https://nexustechai.com.br/posts/inss-helo-ia-generativa-meu-inss-teste-como-participar/
+- WhatsApp: A Helô, assistente do Meu INSS, ganhou IA generativa em teste, mas só para cerca de 70 mil usuários do beta. Quem pode usar: https://nexustechai.com.br/posts/inss-helo-ia-generativa-meu-inss-teste-como-participar/
+- X: INSS testa IA generativa na Helô, do Meu INSS. Só ~70 mil usuários do beta têm acesso; ela orienta, mas não faz pedidos nem vê seus dados. Sem data para todos: https://nexustechai.com.br/posts/inss-helo-ia-generativa-meu-inss-teste-como-participar/
+- Instagram (legenda): O Meu INSS está testando IA na Helô.
+Você escreve a dúvida do seu jeito e ela indica o serviço certo.
+Por ora, só cerca de 70 mil usuários do beta. Sem data para os demais.
+Detalhes no link da bio.
+#inss #meuinss #ia
+- TikTok/Reels (roteiro de 20 s): Gancho: 'A Helô do Meu INSS agora tem IA.' Fatos: 1) teste começou em 11 de dezembro; 2) só cerca de 70 mil usuários do beta; 3) ela orienta, não faz pedidos. Chamada: quem pode usar no link da bio.
+
+## 2026-12-12 · PlayStation Wrap-Up 2026: veja até 8 de janeiro (exige 10 h)
+Link: https://nexustechai.com.br/posts/playstation-wrap-up-2026-como-ver-retrospectiva-ps5-ps4/
+- WhatsApp: A retrospectiva do PlayStation 2026 já está no ar, mas só para quem jogou 10 horas no ano. Vale até 8 de janeiro: https://nexustechai.com.br/posts/playstation-wrap-up-2026-como-ver-retrospectiva-ps5-ps4/
+- X: PlayStation Wrap-Up 2026 já saiu para PS5 e PS4. Prazo: 8 de janeiro. Exige 10 horas de jogo em 2026 e a coleta de dados ativada no console. Como ver: https://nexustechai.com.br/posts/playstation-wrap-up-2026-como-ver-retrospectiva-ps5-ps4/
+- Instagram (legenda): Sua retrospectiva do PlayStation 2026 já saiu.
+Dá para ver até 8 de janeiro, pelo navegador.
+Só entra quem jogou 10 horas no ano e liberou a coleta de dados.
+Passo a passo no link da bio.
+#playstation #ps5 #wrapup
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Seu Wrap-Up do PlayStation já saiu.' Fatos: 1) vale até 8 de janeiro; 2) precisa de 10 horas de jogo em 2026; 3) tem que autorizar a coleta de dados no console. Chamada: passo a passo no link da bio.
+
 ## 2026-12-11 · The Game Awards 2026 vencedores: GTA 6 é Jogo do Ano
 Link: https://nexustechai.com.br/posts/the-game-awards-2026-vencedores-gta-6-jogo-do-ano/
 - WhatsApp: GTA 6 é o Jogo do Ano no The Game Awards 2026 e levou 7 de 8 indicações. Lista completa: https://nexustechai.com.br/posts/the-game-awards-2026-vencedores-gta-6-jogo-do-ano/
@@ -370,180 +446,3 @@ Link: https://nexustechai.com.br/posts/the-game-awards-2026-o-que-esperar-anunci
   Fato e rumor no link da bio.
   #thegameawards #gta6 #games
 - TikTok/Reels (roteiro de 20 s): [0-2 s] "Game Awards quinta: o que é fato e o que é rumor." [2-8 s] Pré-show às 21h30 em Brasília, apresentação às 22h. [8-14 s] GTA 6 lidera com 8 indicações. Witcher 4 e Spyro são só indícios, sem confirmação. [14-17 s] Desconfie de print de "vazamento" até o show acabar. [17-20 s] "Guia completo no link da bio."
-
-## 2026-12-07 · Smartwatch barato com GPS: 3 com GPS integrado e nota 4,9
-Link: https://nexustechai.com.br/posts/smartwatch-barato-com-gps-qual-comprar/
-- WhatsApp: Smartwatch barato com GPS: cuidado, muito anúncio escreve "GPS" e o relógio usa o do celular. 3 opções com GPS integrado e nota 4,9: https://nexustechai.com.br/posts/smartwatch-barato-com-gps-qual-comprar/
-- X: Muita pulseira barata não tem GPS próprio. Se você quer correr sem o celular, a ficha precisa dizer "GPS integrado". 3 relógios com nota 4,9 e o que conferir antes de comprar: https://nexustechai.com.br/posts/smartwatch-barato-com-gps-qual-comprar/
-- Instagram (legenda): Quer correr sem levar o celular?
-  Procure "GPS integrado" na ficha, não só "GPS".
-  3 relógios com nota 4,9 entre compradores.
-  Guia completo no link da bio.
-  #smartwatch #corrida #gps
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Smartwatch barato com GPS: um detalhe da ficha muda tudo." [2-8 s] GPS integrado grava o percurso sem o celular; "GPS conectado" depende dele. [8-14 s] 3 opções: Amazfit Bip 6, Redmi Watch 5 Lite e Amazfit Active 2, todas com nota 4,9. [14-17 s] GPS gasta bateria: espere menos que o número do anúncio. [17-20 s] "Guia completo no link da bio."
-
-## 2026-12-07 · Alexa compatível com ar-condicionado: o seu tem Wi-Fi?
-Link: https://nexustechai.com.br/posts/alexa-compativel-ar-condicionado-como-controlar/
-- WhatsApp: Dá para ligar o ar-condicionado pela Alexa, mas depende de um detalhe: o seu tem Wi-Fi? Se não tem, ainda dá com um controle infravermelho: https://nexustechai.com.br/posts/alexa-compativel-ar-condicionado-como-controlar/
-- X: A Alexa liga o ar-condicionado, mas só direto se ele tiver Wi-Fi e app da marca. Split comum precisa de controle universal infravermelho. Os dois caminhos, passo a passo: https://nexustechai.com.br/posts/alexa-compativel-ar-condicionado-como-controlar/
-- Instagram (legenda): Seu ar-condicionado tem Wi-Fi?
-  Se tem, vincule o app da marca à Alexa.
-  Se não tem, um controle infravermelho com Wi-Fi resolve.
-  Guia completo no link da bio.
-  #alexa #casainteligente #arcondicionado
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu ar-condicionado obedece à Alexa? Depende de um detalhe." [2-8 s] Com Wi-Fi: vincule o app da marca à Alexa. [8-14 s] Sem Wi-Fi: controle universal infravermelho com Wi-Fi. [14-17 s] Cuidado: tomada inteligente não resolve. [17-20 s] "Guia completo no link da bio."
-
-## 2026-12-07 · Vale a pena trocar a bateria do iPhone? Quando compensa
-Link: https://nexustechai.com.br/posts/vale-a-pena-trocar-bateria-do-iphone/
-- WhatsApp: Seu iPhone dura cada vez menos? Veja a Saúde da Bateria: perto de 80%, a troca costuma compensar. Quando vale e quando é melhor trocar de aparelho: https://nexustechai.com.br/posts/vale-a-pena-trocar-bateria-do-iphone/
-- X: Bateria do iPhone acabando antes do fim do dia? Ajustes > Bateria > Saúde da Bateria. Perto de 80% ou com desligamentos do nada, a troca costuma valer se o aparelho ainda é bom. https://nexustechai.com.br/posts/vale-a-pena-trocar-bateria-do-iphone/
-- Instagram (legenda): Antes de comprar iPhone novo, abra Ajustes > Bateria.
-  Se a saúde está perto de 80%, a troca pode resolver.
-  Mas só vale se o aparelho ainda recebe atualização.
-  Análise completa no link da bio.
-  #iphone #bateria #apple
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu iPhone não precisa de troca, só de bateria nova. Talvez." [2-8 s] Abra Ajustes, Bateria, Saúde da Bateria. [8-14 s] Perto de 80% ou desligando sozinho: a troca faz sentido. [14-17 s] Se o iPhone já está sem atualização, compare com trocar de aparelho. [17-20 s] "Análise completa no link da bio."
-
-## 2026-12-07 · Como configurar roteador novo em 15 minutos: passo a passo
-Link: https://nexustechai.com.br/posts/como-configurar-roteador-wifi-passo-a-passo/
-- WhatsApp: Roteador novo? Em 15 minutos você deixa tudo certo: troque a senha de admin e atualize o firmware. Passo a passo: https://nexustechai.com.br/posts/como-configurar-roteador-wifi-passo-a-passo/
-- X: Internet "pegou" no roteador novo e você parou? Ele ainda está com a senha e o software de fábrica. Passo a passo de 15 minutos: painel, senha de admin, Wi-Fi 2,4 e 5 GHz e firmware. https://nexustechai.com.br/posts/como-configurar-roteador-wifi-passo-a-passo/
-- Instagram (legenda): Roteador novo funcionando não é roteador configurado.
-  A senha de admin continua a de fábrica.
-  Separe 2,4 e 5 GHz e atualize o firmware.
-  Passo a passo completo no link da bio.
-  #wifi #roteador #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu roteador novo ainda está com a senha de fábrica." [2-8 s] Entre no painel pelo endereço da etiqueta. [8-14 s] Troque a senha de admin e separe o Wi-Fi 2,4 e 5 GHz. [14-17 s] Atualize o firmware sem desligar o aparelho. [17-20 s] "Passo a passo no link da bio."
-
-## 2026-12-07 · ChatGPT Dots chega ao Plus, mas o Brasil não aparece
-Link: https://nexustechai.com.br/posts/chatgpt-dots-agentes-pessoais-plus-chegam-brasil/
-- WhatsApp: O ChatGPT Dots (agentes que trabalham sozinhos) chegou ao Plus, mas a OpenAI não cita o Brasil. Antes de assinar, veja o que está confirmado: https://nexustechai.com.br/posts/chatgpt-dots-agentes-pessoais-plus-chegam-brasil/
-- X: A OpenAI levou os Dots, agentes pessoais do ChatGPT, ao plano Plus em 2/12. Valem "regiões com suporte", sem lista de países. O Brasil não está confirmado. Compras pela Carteira, só nos EUA. https://nexustechai.com.br/posts/chatgpt-dots-agentes-pessoais-plus-chegam-brasil/
-- Instagram (legenda): Os agentes Dots do ChatGPT chegaram ao Plus.
-  Mas as notas da OpenAI não citam o Brasil.
-  Compras pela Carteira, só nos EUA por enquanto.
-  Abra o app e confira antes de assinar.
-  #chatgpt #openai #inteligenciaartificial
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "O ChatGPT agora tem agente que trabalha sozinho. Mas e no Brasil?" [2-8 s] Os Dots chegaram ao plano Plus em 2 de dezembro. [8-14 s] A OpenAI fala só em "regiões com suporte", sem listar países. [14-17 s] Brasil não confirmado. Confira no app antes de pagar. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-07 · Android atualização Samsung: beta 2 do S26 sem o Brasil
-Link: https://nexustechai.com.br/posts/one-ui-9-5-beta-2-galaxy-s26-brasil-fora-o-que-corrige/
-- WhatsApp: A Samsung liberou a beta 2 da One UI 9.5 para o Galaxy S26, com 10 correções. O Brasil ficou de fora de novo: https://nexustechai.com.br/posts/one-ui-9-5-beta-2-galaxy-s26-brasil-fora-o-que-corrige/
-- X: Samsung liberou a 2ª beta da One UI 9.5 para o Galaxy S26: 10 correções, nenhum recurso novo. O Brasil não aparece entre os países citados e não há data. https://nexustechai.com.br/posts/one-ui-9-5-beta-2-galaxy-s26-brasil-fora-o-que-corrige/
-- Instagram (legenda): A beta 2 da One UI 9.5 chegou ao Galaxy S26.
-  São 10 correções e nenhuma função nova.
-  O Brasil segue fora da lista de países.
-  Sem data da Samsung para chegar aqui.
-  #samsung #oneui #galaxys26
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu Galaxy S26 ainda não recebe essa atualização." [2-8 s] A Samsung liberou a beta 2 da One UI 9.5. [8-14 s] São 10 correções, sem recurso novo. [14-17 s] O Brasil não está na lista e não há data. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-07 · Velocidade internet contratada Anatel: Wi-Fi vale, 80% não
-Link: https://nexustechai.com.br/posts/anatel-canal-oficial-teste-velocidade-banda-larga-prazo-marco-2027/
-- WhatsApp: A Anatel negou o pedido das operadoras: o teste oficial de velocidade vai valer no Wi-Fi e 80% do contratado não basta. Prazo das empresas: março de 2027: https://nexustechai.com.br/posts/anatel-canal-oficial-teste-velocidade-banda-larga-prazo-marco-2027/
-- X: Anatel recusou os dois pedidos das operadoras: tirar o Wi-Fi do teste oficial de velocidade e aceitar 80% do contratado. Prazo para as empresas se adaptarem vai até março de 2027. Ainda sem data para o consumidor testar. https://nexustechai.com.br/posts/anatel-canal-oficial-teste-velocidade-banda-larga-prazo-marco-2027/
-- Instagram (legenda): A Anatel negou o que as operadoras queriam.
-  O teste oficial de velocidade vai valer no Wi-Fi.
-  E 80% da velocidade contratada não conta como cumprido.
-  Prazo das operadoras: março de 2027.
-  #anatel #internet #bandalarga
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "A Anatel negou o pedido das operadoras de internet." [2-8 s] Elas queriam tirar o Wi-Fi do teste de velocidade. [8-14 s] E aceitar 80% do contratado. Os dois pedidos foram negados. [14-17 s] Prazo das empresas: março de 2027. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-07 · Path of Exile 2 sai do acesso antecipado em 11/12 e fica grátis
-Link: https://nexustechai.com.br/posts/path-of-exile-2-versao-1-0-gratis-11-dezembro-ps5-xbox-pc/
-- WhatsApp: Path of Exile 2 fica grátis em 11/12 no PC, PS5 e Xbox, com campanha completa e 2 classes novas. Horário ainda não saiu: https://nexustechai.com.br/posts/path-of-exile-2-versao-1-0-gratis-11-dezembro-ps5-xbox-pc/
-- X: Path of Exile 2 sai do acesso antecipado em 11/12 e vira free to play no PC, PS5 e Xbox Series. Vem com Atos 5 e 6, duas classes novas e liga de 100 castelos. Horário ainda não anunciado. https://nexustechai.com.br/posts/path-of-exile-2-versao-1-0-gratis-11-dezembro-ps5-xbox-pc/
-- Instagram (legenda): Path of Exile 2 vai ficar grátis no dia 11/12.
-  Versão 1.0 no PC, PS5 e Xbox Series, com Atos 5 e 6.
-  Duas classes novas: Shadow e Duelist.
-  O horário exato ainda não saiu.
-  #pathofexile2 #games #gratis
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Path of Exile 2 vai ficar de graça." [2-8 s] Dia 11/12 sai do acesso antecipado no PC, PS5 e Xbox. [8-14 s] Campanha completa, Atos 5 e 6 e duas classes novas. [14-17 s] O horário ainda não foi anunciado. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-07 · Discord lives no Brasil: Justiça libera só para maiores de 18
-Link: https://nexustechai.com.br/posts/discord-lives-liberadas-maiores-18-brasil-verificacao-idade/
-- WhatsApp: A Justiça liberou as lives do Discord no Brasil, mas só para maiores de 18 com idade verificada. Ainda sem data para voltar: https://nexustechai.com.br/posts/discord-lives-liberadas-maiores-18-brasil-verificacao-idade/
-- X: Justiça Federal do DF liberou as lives do Discord no Brasil só para maiores de 18 com idade verificada. Multa de até R$ 10 milhões se der problema e monitoramento por 6 meses. O Discord ainda não deu data. https://nexustechai.com.br/posts/discord-lives-liberadas-maiores-18-brasil-verificacao-idade/
-- Instagram (legenda): As lives do Discord foram liberadas no Brasil, mas só para maiores de 18.
-  Precisa ter a idade verificada para transmitir ou assistir.
-  Multa vai de R$ 1 milhão a R$ 10 milhões, e há 6 meses de monitoramento.
-  O Discord ainda não deu data de retorno.
-  #discord #gamer #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "As lives do Discord foram liberadas no Brasil, mas tem pegadinha." [2-8 s] Só maiores de 18 com idade verificada. [8-14 s] Multa de até R$ 10 milhões e seis meses de monitoramento. [14-17 s] O Discord ainda não deu data. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-06 · WhatsApp permite ocultar quem votou em enquetes: como usar
-Link: https://nexustechai.com.br/posts/whatsapp-enquete-anonima-ocultar-votos-como-fazer/
-- WhatsApp: Dá para esconder quem votou na enquete do grupo do WhatsApp. O limite de 32 pessoas é do @todos, não das enquetes: https://nexustechai.com.br/posts/whatsapp-enquete-anonima-ocultar-votos-como-fazer/
-- X: WhatsApp deixa ocultar quem votou nas enquetes, marcar hora para encerrar e editar a pergunta em até 15 min. O limite de 32 pessoas é do @todos, não da enquete. https://nexustechai.com.br/posts/whatsapp-enquete-anonima-ocultar-votos-como-fazer/
-- Instagram (legenda): Enquete do WhatsApp sem mostrar quem votou.
-  Dá para marcar hora de encerramento e editar em até 15 min.
-  O limite de 32 pessoas é do @todos, não da enquete.
-  Passo a passo no link.
-  #whatsapp #enquete #dicasdetech
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Quer esconder quem votou na enquete do grupo?" [2-8 s] O WhatsApp já deixa ocultar os nomes. [8-14 s] Também dá para marcar hora de encerramento e editar a pergunta em até 15 minutos. [14-17 s] E o limite de 32 pessoas é do @todos, não da enquete. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-06 · YouTube Sala de Jogos: como acessar e jogar de graça
-Link: https://nexustechai.com.br/posts/youtube-sala-de-jogos-como-acessar-celular-pc/
-- WhatsApp: O YouTube tem jogos grátis que rodam sem instalar nada. No celular: aba Mais, depois Sala de Jogos: https://nexustechai.com.br/posts/youtube-sala-de-jogos-como-acessar-celular-pc/
-- X: O YouTube tem uma Sala de Jogos com games grátis sem instalar nada. Celular: aba Mais. PC: Explorar, Mais. O progresso fica na conta Google. https://nexustechai.com.br/posts/youtube-sala-de-jogos-como-acessar-celular-pc/
-- Instagram (legenda): Jogos grátis dentro do YouTube, sem instalar nada.
-  Celular: aba Mais, depois Sala de Jogos.
-  Progresso salvo na conta Google; Premium tira os anúncios.
-  Caminho no PC no link.
-  #youtube #jogosgratis #games
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Tem jogo grátis escondido no YouTube." [2-8 s] Aba Mais, depois Sala de Jogos, no celular. [8-14 s] Não instala nada e o progresso fica na conta Google. [14-17 s] No PC é Explorar, depois Mais. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-06 · Alexa compatível com YouTube Music, Spotify e Netflix?
-Link: https://nexustechai.com.br/posts/alexa-spotify-netflix-youtube-music-como-usar/
-- WhatsApp: Alexa liga no Spotify, mas Netflix só em Echo com tela. YouTube Music não aparece na lista: https://nexustechai.com.br/posts/alexa-spotify-netflix-youtube-music-como-usar/
-- X: Alexa e streaming: Spotify liga em poucos toques, Netflix só nos Echo com tela e o YouTube Music não aparece nas listas que conferi. Passo a passo: https://nexustechai.com.br/posts/alexa-spotify-netflix-youtube-music-como-usar/
-- Instagram (legenda): A Alexa funciona com Spotify, Netflix e YouTube Music?
-  Spotify: sim, vinculando a conta.
-  Netflix: só em Echo com tela, não no Echo Dot.
-  YouTube Music: não aparece nas listas que conferi.
-  #alexa #spotify #echodot
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Sua Alexa toca Spotify, Netflix e YouTube Music?" [2-8 s] Spotify liga em poucos toques. [8-14 s] Netflix só roda em Echo com tela, não no Echo Dot. [14-17 s] E o YouTube Music não aparece nas listas de serviços. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-06 · Review celular Xiaomi Redmi Note 14: vale a pena em 2026?
-Link: https://nexustechai.com.br/posts/review-xiaomi-redmi-note-14-vale-a-pena/
-- WhatsApp: Redmi Note 14 4G: tela AMOLED de 120 Hz e bateria de 5.500 mAh, mas sem 5G e sem NFC. Só em promoção: https://nexustechai.com.br/posts/review-xiaomi-redmi-note-14-vale-a-pena/
-- X: Redmi Note 14 4G em 2026: tela AMOLED de 120 Hz e bateria de 5.500 mAh, mas sem 5G e sem NFC. Só compensa em promoção. Análise (sem teste próprio): https://nexustechai.com.br/posts/review-xiaomi-redmi-note-14-vale-a-pena/
-- Instagram (legenda): Redmi Note 14 ainda vale a pena?
-  Tela AMOLED 120 Hz e bateria de 5.500 mAh.
-  Mas a versão 4G não tem 5G nem NFC.
-  Só em promoção. Análise no link.
-  #redminote14 #xiaomi #celular
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Redmi Note 14 ainda vale a pena em 2026?" [2-8 s] Tela AMOLED de 120 Hz e bateria de 5.500 mAh. [8-14 s] Mas a versão 4G não tem 5G nem NFC. [14-17 s] Só vale em promoção. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-06 · Fone TWS é bom? Como saber se é original antes de comprar
-Link: https://nexustechai.com.br/posts/fone-tws-e-bom-original-como-identificar/
-- WhatsApp: Fone TWS é bom, se for de marca real e homologado. Cinco checagens para não cair em cópia: https://nexustechai.com.br/posts/fone-tws-e-bom-original-como-identificar/
-- X: Fone TWS é bom? Depende de ser de marca real, vendedor confiável e homologação da Anatel. 5 checagens e 4 modelos seguros, sem preço no texto: https://nexustechai.com.br/posts/fone-tws-e-bom-original-como-identificar/
-- Instagram (legenda): Fone TWS é bom ou é cópia?
-  Marca real, vendedor confiável e Anatel.
-  5 checagens antes de comprar.
-  Os 4 modelos que eu olharia primeiro estão no link.
-  #fonetws #bluetooth #comprasonline
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Como saber se seu fone TWS é original?" [2-8 s] Marca real, vendedor confiável e homologação da Anatel. [8-14 s] Uma checagem sozinha não prova nada; são cinco. [14-17 s] Os modelos seguros estão no link da bio. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-06 · Starlink Brasil: como funciona, kit, instalação e limites
-Link: https://nexustechai.com.br/posts/starlink-brasil-como-funciona-guia/
-- WhatsApp: Starlink no Brasil: instala sem técnico, mas o que decide é o céu livre. Kit, limites e o que a Anatel liberou: https://nexustechai.com.br/posts/starlink-brasil-como-funciona-guia/
-- X: Starlink Brasil: antena + roteador + mensalidade. Instala sem técnico, mas precisa de céu livre. A autorização nova da Anatel não acelera a internet agora. https://nexustechai.com.br/posts/starlink-brasil-como-funciona-guia/
-- Instagram (legenda): Como funciona a Starlink no Brasil?
-  Antena no terreno, roteador e mensalidade.
-  Instala sem técnico, mas precisa de céu livre.
-  A nova autorização da Anatel não acelera nada agora.
-  #starlink #internetsatelite #anatel
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Como funciona a Starlink no Brasil?" [2-8 s] Antena no terreno fala com satélite e o roteador espalha o Wi-Fi. [8-14 s] Instala sem técnico, mas precisa de céu livre. [14-17 s] A autorização nova da Anatel não deixa mais rápida agora. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-06 · The Game Awards 2026: como assistir às 21h30 (10/12)
-Link: https://nexustechai.com.br/posts/the-game-awards-2026-como-assistir-horario-disney-plus/
-- WhatsApp: The Game Awards é quinta (10/12), 21h30 em Brasília, de graça no YouTube e na Twitch. O show principal começa às 22h: https://nexustechai.com.br/posts/the-game-awards-2026-como-assistir-horario-disney-plus/
-- X: The Game Awards 2026: quinta (10/12), 21h30 no horário de Brasília, grátis no YouTube e na Twitch. 21h30 é o pré-show; a cerimônia começa às 22h. Disney+ entra pela 1ª vez, mas sem confirmação no Brasil. https://nexustechai.com.br/posts/the-game-awards-2026-como-assistir-horario-disney-plus/
-- Instagram (legenda): The Game Awards 2026 é quinta, 10/12.
-  Pré-show às 21h30, cerimônia às 22h (Brasília).
-  Grátis no YouTube e na Twitch. GTA 6 lidera com 8 indicações.
-  Link na bio.
-  #thegameawards #gta6 #games
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "The Game Awards é quinta, que horas?" [2-8 s] Abre às 21h30 no horário de Brasília, mas é o pré-show. [8-14 s] O show principal começa às 22h, de graça no YouTube e na Twitch. [14-17 s] GTA 6 é o mais indicado, com 8 indicações. [17-20 s] "Detalhes no link da bio."
-

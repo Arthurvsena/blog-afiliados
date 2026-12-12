@@ -9118,7 +9118,8 @@
     "produtos_necessarios": 0,
     "motivo": "Termo real do Google sem post; tutorial perene de alta busca para quem troca de aparelho.",
     "status": "pendente",
-    "criada": "2026-12-11"
+    "criada": "2026-12-11",
+    "viral": 2
   },
   {
     "id": "como-configurar-duas-telas-no-pc-windows",
@@ -9134,7 +9135,8 @@
     "produtos_necessarios": 0,
     "motivo": "Termo real sem cobertura; tutorial perene com chance de links internos para acessórios.",
     "status": "pendente",
-    "criada": "2026-12-11"
+    "criada": "2026-12-11",
+    "viral": 2
   },
   {
     "id": "atualizacao-android-one-ui-8-como-atualizar-galaxy",
@@ -9152,7 +9154,8 @@
     "produtos_necessarios": 0,
     "motivo": "Busca real em tecnologia; liga com os posts de One UI 9 já publicados.",
     "status": "pendente",
-    "criada": "2026-12-11"
+    "criada": "2026-12-11",
+    "viral": 3
   },
   {
     "id": "atualizacao-android-consumindo-bateria-como-resolver",
@@ -9168,7 +9171,8 @@
     "produtos_necessarios": 0,
     "motivo": "Dor comum pós-atualização; complementa a pauta atualização android com problemas.",
     "status": "pendente",
-    "criada": "2026-12-11"
+    "criada": "2026-12-11",
+    "viral": 3
   },
   {
     "id": "golpe-pix-falso-advogado-como-identificar",
@@ -9185,8 +9189,10 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Busca real; assunto de segurança que afeta muita gente e tem links com os posts de golpe Pix.",
-    "status": "pendente",
-    "criada": "2026-12-11"
+    "status": "publicada",
+    "criada": "2026-12-11",
+    "viral": 4,
+    "post": "golpe-pix-falso-advogado-como-identificar"
   },
   {
     "id": "golpe-pix-agendado-como-funciona-como-se-proteger",
@@ -9202,7 +9208,8 @@
     "produtos_necessarios": 0,
     "motivo": "Variação real de busca sem post, cauda longa de segurança.",
     "status": "pendente",
-    "criada": "2026-12-11"
+    "criada": "2026-12-11",
+    "viral": 4
   },
   {
     "id": "analise-iphone-15-vale-a-pena-em-2026",
@@ -9238,7 +9245,8 @@
     "produtos_necessarios": 0,
     "motivo": "Termo no Google e no ML (compra e pesquisa) sem post.",
     "status": "pendente",
-    "criada": "2026-12-11"
+    "criada": "2026-12-11",
+    "viral": 3
   },
   {
     "id": "analise-playstation-slim-ou-fat-qual-ps5",
@@ -9257,8 +9265,10 @@
     "tipo": "analise",
     "produtos_necessarios": 0,
     "motivo": "Google e ML; público em fase de compra de fim de ano.",
-    "status": "pendente",
-    "criada": "2026-12-11"
+    "status": "publicada",
+    "criada": "2026-12-11",
+    "viral": 3,
+    "post": "analise-playstation-slim-ou-fat-qual-ps5"
   },
   {
     "id": "gemini-para-que-serve-o-que-faz-como-usar",
@@ -9274,7 +9284,8 @@
     "produtos_necessarios": 0,
     "motivo": "Termo real de IA sem cobertura direta; atrai iniciantes.",
     "status": "pendente",
-    "criada": "2026-12-11"
+    "criada": "2026-12-11",
+    "viral": 3
   },
   {
     "id": "review-celular-samsung-galaxy-qual-linha-comprar",
@@ -9290,7 +9301,8 @@
     "produtos_necessarios": 0,
     "motivo": "Termo real de review, grande volume de marca; guia de linhas serve de porta para outros posts.",
     "status": "pendente",
-    "criada": "2026-12-11"
+    "criada": "2026-12-11",
+    "viral": 3
   },
   {
     "id": "guia-mouse-gamer-branco-como-escolher",
@@ -9329,5 +9341,142 @@
     "status": "publicada",
     "criada": "2026-12-11",
     "post": "guia-headset-gamer-usb-como-escolher"
+  },
+  {
+    "id": "playstation-wrap-up-2026-como-ver-retrospectiva-ps5-ps4",
+    "titulo": "PlayStation Wrap-Up 2026: como ver sua retrospectiva no PS5 e PS4",
+    "palavra_chave": "playstation wrap up 2026",
+    "secundarias": [],
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "PlayStation Wrap-Up (site oficial)",
+        "url": "https://wrapup.playstation.com"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/sony-libera-retrospectiva-de-2026-para-jogadores-de-ps5-e-ps4-veja-o-passo-a-passo/"
+      },
+      {
+        "nome": "Insider Gaming Brasil",
+        "url": "https://insider-gaming.com/br/playstation-wrap-up-2026-ja-esta-disponivel-veja-sua-retrospectiva/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Retrospectiva anual no ar; busca sazonal de serviço que o leitor usa (como o Spotify Wrapped). Requisito de 10 horas de jogo e prazo até janeiro: conferir o prazo exato nas fontes (Canaltech diz início de janeiro, outra fonte diz 8/1/2027).",
+    "status": "publicada",
+    "criada": "2026-12-12",
+    "viral": 4,
+    "post": "playstation-wrap-up-2026-como-ver-retrospectiva-ps5-ps4"
+  },
+  {
+    "id": "app-store-apps-mais-baixados-2026-brasil-chatgpt-lidera",
+    "titulo": "App Store 2026: ChatGPT é o app mais baixado no iPhone no Brasil de novo",
+    "palavra_chave": "apps mais baixados iphone 2026",
+    "secundarias": [],
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/apps/app-store-divulga-os-apps-mais-baixados-de-2026-com-lider-repetido/"
+      },
+      {
+        "nome": "Mundo Conectado",
+        "url": "https://www.mundoconectado.com.br/apple/20-apps-mais-baixados-iphone-brasil-2026-app-store-chatgpt/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Ranking da Apple para o Brasil, interesse de quem tem iPhone; ChatGPT 1o, WhatsApp 2o, Gemini 6o. A Apple não divulga número de downloads, só a ordem. Divergência de fontes sobre o 1o app pago (Canaltech: Real Sensi FF PRO); se não confirmar, omitir.",
+    "status": "publicada",
+    "criada": "2026-12-12",
+    "viral": 3,
+    "post": "app-store-apps-mais-baixados-2026-brasil-chatgpt-lidera"
+  },
+  {
+    "id": "inss-helo-ia-generativa-meu-inss-teste-como-participar",
+    "titulo": "Meu INSS testa IA generativa na assistente Helô: quem pode usar e o que ela faz",
+    "palavra_chave": "meu inss helô ia",
+    "secundarias": [],
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/apps/inss-comeca-a-testar-ia-generativa-na-assistente-virtual-do-meu-inss/"
+      },
+      {
+        "nome": "BP Money",
+        "url": "https://bpmoney.com.br/inovacao/inteligencia-artificial/inss-testa-ia-app-meu-inss-orientar-segurados-beneficios/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Serviço público muito usado; teste começou em 11/12 com cerca de 70 mil usuários do programa beta, só informativo, sem data para liberar geral. Tentar achar o comunicado no gov.br/inss antes de escrever.",
+    "status": "publicada",
+    "criada": "2026-12-12",
+    "viral": 4,
+    "post": "inss-helo-ia-generativa-meu-inss-teste-como-participar"
+  },
+  {
+    "id": "youtube-thumbnails-dinamicas-ate-tres-capas-por-video",
+    "titulo": "YouTube libera thumbnails dinâmicas: até três capas por vídeo",
+    "palavra_chave": "youtube thumbnails dinâmicas",
+    "secundarias": [],
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/apps/uma-capa-para-cada-pessoa-youtube-libera-thumbnails-dinamicas-para-seus-videos/"
+      },
+      {
+        "nome": "Digital Trends (post de Neal Mohan, 9/12)",
+        "url": "https://digitaltrends.com/social-media/youtube-creators-may-finally-stop-agonizing-over-picking-just-one-thumbnail"
+      },
+      {
+        "nome": "Ajuda do YouTube (Testar e comparar miniaturas)",
+        "url": "https://support.google.com/youtube/answer/13861714"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Afeta criadores brasileiros; rollout começando; sem página oficial do lançamento, tratar a seleção por espectador como informada pela imprensa e não detalhar além das fontes.",
+    "status": "publicada",
+    "criada": "2026-12-12",
+    "viral": 3,
+    "post": "youtube-thumbnails-dinamicas-ate-tres-capas-por-video"
+  },
+  {
+    "id": "quick-share-encostar-celulares-android-como-usar-quais-modelos",
+    "titulo": "Android deixa enviar arquivos encostando dois celulares: como usar o Quick Share por aproximação",
+    "palavra_chave": "quick share android aproximação",
+    "secundarias": [],
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/google-torna-quick-share-do-android-ainda-mais-parecido-com-o-airdrop/"
+      },
+      {
+        "nome": "Tecmundo",
+        "url": "https://www.tecmundo.com.br/software/415281-android-copia-iphone-e-permite-enviar-arquivos-encostando-celulares.htm"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/apps/como-usar-o-compartilhamento-de-fotos-por-aproximacao-no-android/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Recurso Android que o leitor usa todo dia; começa nos Pixels e Galaxy Z Fold8/Flip8 e expande ao fim do ano. A lista de modelos diverge entre fontes (Canaltech cita Motorola Signature 27 e Xiaomi; outras não confirmam): citar só o que Google/Tecnoblog confirmam.",
+    "status": "publicada",
+    "criada": "2026-12-12",
+    "viral": 4,
+    "post": "quick-share-encostar-celulares-android-como-usar-quais-modelos"
   }
 ]

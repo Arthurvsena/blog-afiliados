@@ -65,3 +65,7 @@ Se a ideia é aproveitar o Auracast no futuro, vale saber [como escolher um fone
 :::veredito
 Sem lista nem data, o jeito é esperar a sua fabricante se manifestar.
 :::
+
+## Leia também
+
+Veja também o [Quick Share por aproximação](/posts/quick-share-encostar-celulares-android-como-usar-quais-modelos/), outra novidade do Android.

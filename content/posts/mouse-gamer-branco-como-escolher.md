@@ -47,21 +47,25 @@ O sensor é o "olho" do mouse. É ele que lê o movimento sobre a superfície.
 
 DPI (pontos por polegada) indica quanto o cursor anda para cada centímetro que você move a mão. Para jogar, 800 a 1.600 já cobre quase tudo. Os 16.000 e 26.000 DPI das caixas são teto, não rotina.
 
-O pulo do gato é o nome do sensor. Famílias PixArt, como PAW3395 e PAW3335, aparecem em mouses bem avaliados e costumam ser sinal de leitura precisa. Se a loja não diz qual é o sensor, desconfie.
+O pulo do gato é o nome do sensor. Famílias PixArt, como PAW3395 e PAW3335, aparecem em mouses bem avaliados e costumam ser sinal de leitura precisa. Se a loja não diz qual é o sensor, desconfie. Como referência de ficha (só na cor preta), o {{link:redragon-king-pro-m916-pro-1k|Redragon King Pro M916-PRO-1K}} declara o PixArt PMW3395.
 
 ## Peso: leve cansa menos
 
 Mouse leve pede menos esforço do pulso em partida longa. É a diferença entre empurrar um carrinho vazio e um cheio.
 
-- **Até 60 g:** ultraleve, bom para FPS e movimentos rápidos.
-- **Entre 60 e 90 g:** faixa equilibrada, serve para quase todo mundo.
-- **Acima de 100 g:** mais sensação de controle, mas cansa mais.
+| Faixa de peso | Para quem é | Ponto forte |
+|---|---|---|
+| Até 60 g | FPS e movimentos rápidos | Ultraleve, cansa menos |
+| 60 a 90 g | Quase todo mundo | Faixa equilibrada |
+| Acima de 100 g | Quem gosta de firmeza | Sensação de controle |
+
+O King Pro citado acima declara 50 g.
 
 Se você nunca usou ultraleve, estranha no começo. Depois muita gente não volta atrás, segundo relatos comuns de compradores.
 
 ## Conexão: com fio, 2.4 GHz ou Bluetooth
 
-- **Com fio:** sem bateria, sem atraso e geralmente mais barato. É o caminho seguro para começar.
+- **Com fio:** sem bateria, sem atraso e geralmente mais barato. É o caminho seguro para começar: o {{link:logitech-g203-lightsync|Logitech G203 Lightsync}} é um exemplo com fio e 85 g (também só em preto no catálogo).
 - **Sem fio 2.4 GHz (receptor USB):** atraso baixo e liberdade de movimento. Bom para jogo.
 - **Bluetooth:** prático para notebook e trabalho, mas pior para jogo competitivo.
 

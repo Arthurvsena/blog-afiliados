@@ -74,3 +74,7 @@ Quem for comprar o console e quiser já separar o headset, veja os [melhores hea
 :::veredito
 Quem está decidido a comprar um PS5 não ganha nada esperando 2027: a pressão da memória aponta para cima, e a própria Microsoft avisa isso.
 :::
+
+## Leia também
+
+Comparando modelos: [PlayStation Slim ou fat, qual PS5 vale mais a pena](/posts/analise-playstation-slim-ou-fat-qual-ps5/).

@@ -129,3 +129,7 @@ Quer ir além do texto? Veja [IA grátis para criar imagens](/posts/ia-gratis-pa
 :::veredito
 Comece pelo ChatGPT ou pelo Gemini e abra o Claude ou o Perplexity para o que eles fazem melhor. Só pague se o limite atrapalhar de verdade.
 :::
+
+## Leia também
+
+O governo também testa IA: veja a [Helô com IA generativa no Meu INSS](/posts/inss-helo-ia-generativa-meu-inss-teste-como-participar/).

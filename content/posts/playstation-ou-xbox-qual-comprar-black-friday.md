@@ -160,3 +160,7 @@ Console tem golpe de Pix na Black Friday. Leia o guia de [golpes de Black Friday
 :::veredito
 PS5 é a compra segura para quem quer ligar e jogar. Xbox só vale se você já mora no Game Pass e encontrar o aparelho de loja confiável. Na dúvida, fique com o PlayStation e deixe o Xbox para a nuvem do celular.
 :::
+
+## Leia também
+
+Já escolheu o PlayStation? Veja [PlayStation Slim ou fat](/posts/analise-playstation-slim-ou-fat-qual-ps5/).

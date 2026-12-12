@@ -151,3 +151,5 @@ Android e Google: comece pelo Gemini. iPhone, imagem e GIF: comece pelo ChatGPT.
 *Na minha leitura*, a pergunta "qual o melhor" tem pouco peso. Testar os dois de graça por uma semana responde melhor do que qualquer tabela, inclusive esta.
 
 Também comparamos os planos de [Claude ou GPT: qual melhor IA](/posts/qual-melhor-ia-claude-ou-gpt/).
+
+O ChatGPT também lidera a [lista de apps mais baixados do iPhone em 2026](/posts/app-store-apps-mais-baixados-2026-brasil-chatgpt-lidera/).

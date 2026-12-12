@@ -65,3 +65,7 @@ Não apague fotos do celular achando que o backup já está rodando. A opção n
 :::veredito
 Boa ideia para quem prefere backup local à nuvem. Vale esperar, sem pressa, até o Google dar data.
 :::
+
+## Leia também
+
+Outra novidade do Quick Share: [enviar contato e foto só encostando dois celulares Android](/posts/quick-share-encostar-celulares-android-como-usar-quais-modelos/).

@@ -98,6 +98,8 @@ Muita gente paga porque "um parente pediu". Se o número foi clonado, siga o pas
 
 Na minha leitura, o MED é uma boa rede de proteção, não um seguro. Aja no mesmo dia, junte as provas e trate qualquer devolução como bônus.
 
+Foi o golpe do falso advogado? Veja [como identificar e confirmar no ConfirmADV](/posts/golpe-pix-falso-advogado-como-identificar/).
+
 Recebeu um Pix de desconhecido que pede devolução? Veja o [golpe do Pix errado e o que fazer](/posts/golpe-pix-errado-o-que-fazer/).
 
 :::veredito

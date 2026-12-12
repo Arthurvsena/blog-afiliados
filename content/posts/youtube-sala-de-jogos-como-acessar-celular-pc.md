@@ -85,3 +85,7 @@ Jogando mais no PC? Veja o [guia de acessórios gamer](/categoria/acessorios-gam
 :::veredito
 Custa zero, não ocupa memória e serve para matar tempo. Vale testar.
 :::
+
+## Leia também
+
+Também no YouTube: [thumbnails dinâmicas com até 3 capas por vídeo](/posts/youtube-thumbnails-dinamicas-ate-tres-capas-por-video/).

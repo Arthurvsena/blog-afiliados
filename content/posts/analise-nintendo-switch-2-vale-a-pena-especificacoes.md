@@ -7,7 +7,7 @@ palavras_secundarias: ["switch 2 ficha técnica", "switch 2 especificações"]
 editoria: analises
 tipo: analise
 publicado: 2026-11-01 10:00
-atualizado: 2026-11-01
+atualizado: 2026-12-12
 fontes:
   - nome: "Hardware.com.br (especificações oficiais)"
     url: "https://www.hardware.com.br/games/as-especificacoes-do-nintendo-switch-2-foram-oficialmente-reveladas-o-que-elas-significam/amp/"
@@ -22,6 +22,8 @@ fontes:
   - nome: "Tom's Hardware (GPU)"
     url: "https://www.tomshardware.com/pc-components/gpus/nintendo-switch-2-official-specs-confirm-gpu-similar-to-a-mobile-rtx-2050"
 faq:
+  - pergunta: "Nintendo Switch 2 vale a pena?"
+    resposta: "Na minha leitura, vale para quem joga bastante e quer a tela de 7,9 polegadas, os 256 GB e os jogos novos da Nintendo. Não vale se bateria longa e preço baixo vêm primeiro."
   - pergunta: "O Switch 2 roda os jogos do Switch original?"
     resposta: "Segundo o Hardware.com.br, ele é retrocompatível com a maioria dos cartuchos do original. Vale checar a lista da Nintendo."
   - pergunta: "O Switch 2 tem tela OLED?"
@@ -105,19 +107,19 @@ Não encontrei uma base de avaliações de compradores brasileiros para citar n�
 
 Esses relatos não significam que o seu aparelho vai dar problema. Mostram onde olhar ao comprar: confira o prazo de devolução da loja.
 
-## Quanto custa o Switch 2 no Brasil
+## Nintendo Switch 2: quanto custa no Brasil
 
 O preço é a parte que mais mudou. Segundo o Hardware.com.br, no lançamento, em 5 de junho de 2025, o modelo básico tinha preço sugerido de R$ 4.499,90. De acordo com o Game Over Drive, o preço sugerido do console comum subiu para R$ 4.599,90 em setembro de 2026.
 
 Preço sugerido não é preço de loja, e as lojas costumam fazer promoções, principalmente no Pix.
 
-Para quem busca a edição colecionável, veja o que aconteceu na [pré-venda esgotada do Switch 2 Zelda 40 anos](/posts/switch-2-zelda-40-anos-lancamento-esgotado-brasil/) e o [preço do remake de Ocarina of Time](/posts/zelda-ocarina-of-time-switch-2-lancamento-5-novembro-preco/), que sai no dia 5.
+Para quem busca a edição colecionável, veja o que aconteceu na [pré-venda esgotada do Switch 2 Zelda 40 anos](/posts/switch-2-zelda-40-anos-lancamento-esgotado-brasil/) e o [preço do remake de Ocarina of Time](/posts/zelda-ocarina-of-time-switch-2-lancamento-5-novembro-preco/), lançado em 5 de novembro.
 
 :::dica Antes de comprar
 Confira o valor atual e o prazo de devolução da loja. Os relatos de drift e de tela são motivo para guardar a nota fiscal.
 :::
 
-## Para quem é e para quem não é
+## Nintendo Switch 2 vale a pena? Para quem é e para quem não é
 
 **É para você se:**
 - quer jogar os lançamentos da Nintendo que não saem no Switch original;

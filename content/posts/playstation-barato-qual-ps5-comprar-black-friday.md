@@ -104,8 +104,14 @@ Cheque a edição exata, a procedência do vendedor, a garantia e o que vem na c
 
 Não abri preços de lojas, então não sei qual edição terá o melhor desconto na Black Friday. Também não sei se haverá pacotes com jogo. Essa parte só fecha na semana da promoção.
 
+Em dúvida entre o modelo antigo e o novo? Leia [PlayStation Slim ou fat: qual PS5 vale mais a pena](/posts/analise-playstation-slim-ou-fat-qual-ps5/).
+
 Já tem o console? Escolha um [headset gamer PS5](/posts/melhores-headsets-gamer-ps5/) com plugue P3.
 
 :::veredito
 Quem joga em disco e tem TV comum: PS5 com leitor. Quem compra só digital: PS5 Digital. O Pro vale se você tem TV 4K de 120 Hz e quer o máximo de desempenho.
 :::
+
+## Leia também
+
+Já tem PS5? Confira o [PlayStation Wrap-Up 2026 e como ver sua retrospectiva](/posts/playstation-wrap-up-2026-como-ver-retrospectiva-ps5-ps4/).

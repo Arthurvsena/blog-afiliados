@@ -142,3 +142,7 @@ Resumindo: PS4 Slim usado para economizar, PS5 para jogar o que vem aí. Sem rod
 :::veredito
 O PS4 vale a pena em 2026 apenas como console usado e barato para quem quer o catálogo da geração passada. Quem quer GTA 6 e os próximos lançamentos deve ir de PS5.
 :::
+
+## Leia também
+
+Jogou bastante no PS4 este ano? Veja como [ver sua retrospectiva no PlayStation Wrap-Up 2026](/posts/playstation-wrap-up-2026-como-ver-retrospectiva-ps5-ps4/).

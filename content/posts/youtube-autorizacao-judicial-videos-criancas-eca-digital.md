@@ -73,3 +73,5 @@ Se o seu canal se encaixa, fale com a Vara da Infância da sua cidade ou com um 
 **Onde se pede a autorização?** Na Vara da Infância e da Juventude, pelo responsável legal, conforme o TJSC.
 
 **O que acontece sem a autorização?** O vídeo pode ser desmonetizado e, em reincidência, o canal pode ser excluído, segundo o Olhar Digital.
+
+Outra mudança para criadores: [thumbnails dinâmicas no YouTube](/posts/youtube-thumbnails-dinamicas-ate-tres-capas-por-video/).
