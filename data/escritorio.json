@@ -83,11 +83,6 @@
   "historico": [
     {
       "data": "2026-12-01",
-      "agente": "pesquisador",
-      "texto": "Propostas: carregador turbo tipo c e fone TWS JBL"
-    },
-    {
-      "data": "2026-12-01",
       "agente": "redator",
       "texto": "Propostas: 4 listas da semana"
     },
@@ -380,6 +375,11 @@
       "data": "2026-12-12",
       "agente": "seg_narrador",
       "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-12-12",
+      "agente": "seg_publicador",
+      "texto": "Chrome indisponível"
     }
   ]
 }
