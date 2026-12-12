@@ -451,11 +451,29 @@
   },
   {
    "slug": "dr-botao-teste",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-12",
+   "release": "segura-2026-12-12",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "desafio",
+    "duracao": "curto",
+    "legenda": "curta",
+    "hashtags": "amplas"
+   }
   },
   {
    "slug": "chuveiro-chave-ligado",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-12",
+   "release": "segura-2026-12-12",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "numero",
+    "duracao": "medio",
+    "legenda": "pergunta",
+    "hashtags": "casa"
+   }
   },
   {
    "slug": "subir-caixa-armario",
@@ -465,20 +483,62 @@
    "slug": "piso-molhado-cozinha",
    "status": "pronto"
   },
-  {"slug": "puxar-plugue-pelo-fio", "status": "pronto"},
-  {"slug": "celular-carregando-banheiro", "status": "pronto"},
-  {"slug": "interruptor-mao-molhada", "status": "pronto"},
-  {"slug": "gas-teste-espuma", "status": "pronto"},
-  {"slug": "extintor-como-usar", "status": "pronto"},
-  {"slug": "botijao-troca-fogao-aceso", "status": "pronto"},
-  {"slug": "escada-carregando-caixa", "status": "pronto"},
-  {"slug": "fio-sob-tapete", "status": "pronto"},
-  {"slug": "lampada-piscando-bocal", "status": "pronto"},
-  {"slug": "incendio-cozinha-saia-193", "status": "pronto"},
-  {"slug": "lampada-quebrada-bocal", "status": "pronto"},
-  {"slug": "poca-perto-tomada", "status": "pronto"},
-  {"slug": "gas-cheiro-ligar-de-fora", "status": "pronto"},
-  {"slug": "tomada-estalo-faisca", "status": "pronto"}
+  {
+   "slug": "puxar-plugue-pelo-fio",
+   "status": "pronto"
+  },
+  {
+   "slug": "celular-carregando-banheiro",
+   "status": "pronto"
+  },
+  {
+   "slug": "interruptor-mao-molhada",
+   "status": "pronto"
+  },
+  {
+   "slug": "gas-teste-espuma",
+   "status": "pronto"
+  },
+  {
+   "slug": "extintor-como-usar",
+   "status": "pronto"
+  },
+  {
+   "slug": "botijao-troca-fogao-aceso",
+   "status": "pronto"
+  },
+  {
+   "slug": "escada-carregando-caixa",
+   "status": "pronto"
+  },
+  {
+   "slug": "fio-sob-tapete",
+   "status": "pronto"
+  },
+  {
+   "slug": "lampada-piscando-bocal",
+   "status": "pronto"
+  },
+  {
+   "slug": "incendio-cozinha-saia-193",
+   "status": "pronto"
+  },
+  {
+   "slug": "lampada-quebrada-bocal",
+   "status": "pronto"
+  },
+  {
+   "slug": "poca-perto-tomada",
+   "status": "pronto"
+  },
+  {
+   "slug": "gas-cheiro-ligar-de-fora",
+   "status": "pronto"
+  },
+  {
+   "slug": "tomada-estalo-faisca",
+   "status": "pronto"
+  }
  ],
  "ideias": []
 }

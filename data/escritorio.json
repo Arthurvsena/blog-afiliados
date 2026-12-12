@@ -51,7 +51,7 @@
     },
     "seg_animador": {
       "status": "ok",
-      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: extintor-vencido panela-pressao-abrir-forcando "
+      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: chuveiro-chave-ligado dr-botao-teste "
     },
     "seg_narrador": {
       "status": "ok",
@@ -81,6 +81,36 @@
     }
   },
   "historico": [
+    {
+      "data": "2026-12-01",
+      "agente": "pesquisador",
+      "texto": "Propostas: carregador turbo tipo c e fone TWS JBL"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "redator",
+      "texto": "Propostas: 4 listas da semana"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "atualizador",
+      "texto": "Propostas: iPhone 11, PS4 e Galaxy A07"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "seg_animador",
+      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: panela-esquecida pano-no-fogao "
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "seg_narrador",
+      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-12-01",
+      "agente": "seg_publicador",
+      "texto": "Chrome indisponível"
+    },
     {
       "data": "2026-12-01",
       "agente": "seg_testador",
@@ -343,43 +373,13 @@
     },
     {
       "data": "2026-12-12",
-      "agente": "pesquisador",
-      "texto": "Achei 5 notícias com fonte para hoje."
+      "agente": "seg_animador",
+      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: chuveiro-chave-ligado dr-botao-teste "
     },
     {
       "data": "2026-12-12",
-      "agente": "redator",
-      "texto": "Escrevi 7 posts: 5 notícias, 1 tutorial e 1 análise."
-    },
-    {
-      "data": "2026-12-12",
-      "agente": "seo",
-      "texto": "Revisei os 7 posts e pus links internos."
-    },
-    {
-      "data": "2026-12-12",
-      "agente": "viral",
-      "texto": "Escrevi os textos de rede dos 7 posts."
-    },
-    {
-      "data": "2026-12-12",
-      "agente": "vendas",
-      "texto": "Liguei posts a headsets e mouses do catálogo."
-    },
-    {
-      "data": "2026-12-12",
-      "agente": "designer",
-      "texto": "Pus foto real e capa nos posts novos."
-    },
-    {
-      "data": "2026-12-12",
-      "agente": "atualizador",
-      "texto": "Atualizei a análise do Switch 2."
-    },
-    {
-      "data": "2026-12-12",
-      "agente": "marketing",
-      "texto": "Atualizei as campanhas de Natal e Ano Novo."
+      "agente": "seg_narrador",
+      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
     }
   ]
 }
