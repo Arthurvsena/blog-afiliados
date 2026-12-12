@@ -402,11 +402,17 @@
   },
   {
    "slug": "o-mana-no-deserto",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-12",
+   "release": "biblia-2026-12-12",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "os-dez-leprosos",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-12",
+   "release": "biblia-2026-12-12",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "a-jumenta-de-balaao",
