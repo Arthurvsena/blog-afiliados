@@ -1,0 +1,111 @@
+{
+  "tipo": "short",
+  "quadro": "historias",
+  "numero": 8,
+  "slug": "2026-12-12-historias-tech-8-apple-bolsa",
+  "post": "",
+  "titulo": "IPO da Apple 1980: 4,6 milhões de ações esgotadas #shorts",
+  "titulos_opcoes": [
+    "IPO da Apple 1980: 4,6 milhões de ações esgotadas #shorts",
+    "IPO da Apple 1980: a estreia que esgotou na hora #shorts",
+    "Como a Apple estreou na bolsa | Histórias Tech #8 #shorts"
+  ],
+  "palavra_chave": "ipo da apple 1980",
+  "resumo": "O IPO da Apple aconteceu em 12 de dezembro de 1980: foram 4,6 milhões de ações, esgotadas quase na hora, na maior estreia na bolsa desde a Ford, em 1956. Mais de 40 funcionários viraram milionários. Histórias Tech #8.",
+  "hashtags": ["Apple", "HistóriasTech", "IPO", "Tecnologia"],
+  "selo": "Histórias Tech #8",
+  "fontes": [
+    {"nome": "Computer History Museum: This Day in History, 12 de dezembro", "url": "https://www.computerhistory.org/tdih/december/12/"},
+    {"nome": "TechCrunch: A look back in IPO, Apple, the early PC purveyor", "url": "https://techcrunch.com/2017/09/15/a-look-back-in-ipo-apple-the-early-pc-purveyor/"},
+    {"nome": "Engadget: 33 years ago today Apple launched its IPO", "url": "https://www.engadget.com/2013/12/12/33-years-ago-today-apple-launched-its-ipo/"},
+    {"nome": "Wikimedia Commons: Apple II IMG 4213.jpg (Rama, Musée Bolo, CC BY-SA 2.0 FR)", "url": "https://commons.wikimedia.org/wiki/File:Apple_II_IMG_4213.jpg"},
+    {"nome": "Wikimedia Commons: Apple II IMG 4214.jpg e 4216.jpg (Rama, Musée Bolo, CC BY-SA 2.0 FR)", "url": "https://commons.wikimedia.org/wiki/File:Apple_II_IMG_4214.jpg"},
+    {"nome": "Wikimedia Commons: Apple II IMG 4218-black.jpg (Rama, Musée Bolo, CC BY-SA 2.0 FR)", "url": "https://commons.wikimedia.org/wiki/File:Apple_II_IMG_4218-black.jpg"}
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "{12 de dezembro de 1980|doze de dezembro de mil novecentos e oitenta}: a Apple vendeu {4,6 milhões|quatro vírgula seis milhões} de ações e esgotou tudo em minutos.",
+      "tela": "4,6 milhões de ações. Esgotadas.",
+      "imagens": [
+        "url:https://commons.wikimedia.org/wiki/Special:FilePath/Apple_II_IMG_4213.jpg?width=1200|Wikimedia Commons/Rama, Musée Bolo (CC BY-SA 2.0 FR)"
+      ],
+      "fonte": "Computer History Museum e Engadget, 12/12/1980"
+    },
+    {
+      "tipo": "data",
+      "fala": "Foi a estreia da Apple na bolsa de valores. Naquele dia, a empresa deixou de ser só uma fabricante de computadores e virou uma companhia de capital aberto.",
+      "destaque": "12 DEZ 1980",
+      "rotulo": "a Apple estreia na bolsa",
+      "imagens": [
+        "url:https://commons.wikimedia.org/wiki/Special:FilePath/Apple_II_IMG_4218-black.jpg?width=1200|Wikimedia Commons/Rama, Musée Bolo (CC BY-SA 2.0 FR)"
+      ],
+      "fonte": "Computer History Museum, TechCrunch e Engadget"
+    },
+    {
+      "tipo": "fato",
+      "fala": "Foi a maior oferta de ações desde a Ford, em {1956|mil novecentos e cinquenta e seis}.",
+      "imagens": [
+        "tela:https://www.computerhistory.org/tdih/december/12/"
+      ],
+      "fonte": "Computer History Museum e Engadget"
+    },
+    {
+      "tipo": "comparativo",
+      "fala": "O preço previsto era de {14 dólares|catorze dólares} por ação. Ela foi lançada a {22 dólares|vinte e dois dólares}, e, segundo o Museu da História da Computação, fechou o dia a {29 dólares|vinte e nove dólares}.",
+      "itens": [
+        {"valor": "US$ 14", "rotulo": "preço previsto"},
+        {"valor": "US$ 22", "rotulo": "lançamento"},
+        {"valor": "US$ 29", "rotulo": "fechamento"}
+      ],
+      "imagens": [
+        "url:https://commons.wikimedia.org/wiki/Special:FilePath/Apple_II_IMG_4213.jpg?width=1200|Wikimedia Commons/Rama, Musée Bolo (CC BY-SA 2.0 FR)"
+      ],
+      "fonte": "Computer History Museum (US$ 14 e US$ 29), TechCrunch e Engadget (US$ 22)"
+    },
+    {
+      "tipo": "numero",
+      "fala": "No total, a Apple levantou cerca de {100 milhões de dólares|cem milhões de dólares}.",
+      "destaque": "US$ 100 milhões",
+      "rotulo": "levantados na estreia (cerca de)",
+      "imagens": [
+        "url:https://commons.wikimedia.org/wiki/Special:FilePath/Apple_II_IMG_4218-black.jpg?width=1200|Wikimedia Commons/Rama, Musée Bolo (CC BY-SA 2.0 FR)"
+      ],
+      "fonte": "TechCrunch, 15/09/2017"
+    },
+    {
+      "tipo": "fato",
+      "fala": "E a empresa passou a valer cerca de {1,7 bilhão de dólares|um vírgula sete bilhão de dólares}.",
+      "imagens": [
+        "url:https://commons.wikimedia.org/wiki/Special:FilePath/Apple_II_IMG_4214.jpg?width=1200|Wikimedia Commons/Rama, Musée Bolo (CC BY-SA 2.0 FR)"
+      ],
+      "fonte": "TechCrunch e Computer History Museum (valor de mercado aproximado)"
+    },
+    {
+      "tipo": "numero",
+      "fala": "A virada foi dentro da empresa. De cerca de {mil|mil} funcionários, mais de {40|quarenta} viraram milionários.",
+      "destaque": "mais de 40",
+      "rotulo": "funcionários viraram milionários",
+      "imagens": [
+        "url:https://commons.wikimedia.org/wiki/Special:FilePath/Apple_II_IMG_4218-black.jpg?width=1200|Wikimedia Commons/Rama, Musée Bolo (CC BY-SA 2.0 FR)"
+      ],
+      "fonte": "Computer History Museum"
+    },
+    {
+      "tipo": "fato",
+      "fala": "A lição: abrir o capital deu dinheiro à Apple e dividiu o sucesso com quem trabalhava nela.",
+      "imagens": [
+        "url:https://commons.wikimedia.org/wiki/Special:FilePath/Apple_II_IMG_4216.jpg?width=1200|Wikimedia Commons/Rama, Musée Bolo (CC BY-SA 2.0 FR)"
+      ],
+      "fonte": "Computer History Museum e TechCrunch"
+    },
+    {
+      "tipo": "cta",
+      "fala": "Se você tivesse uma ação da Apple em 1980, teria vendido no primeiro dia? Conta nos comentários. Tudo isso começou em",
+      "tela": "Venderia no primeiro dia?",
+      "imagens": [
+        "url:https://commons.wikimedia.org/wiki/Special:FilePath/Apple_II_IMG_4218-black.jpg?width=1200|Wikimedia Commons/Rama, Musée Bolo (CC BY-SA 2.0 FR)"
+      ]
+    }
+  ]
+}

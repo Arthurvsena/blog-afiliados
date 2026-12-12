@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-11",
+  "atualizado": "2026-12-12",
   "tendencias": [
     {
       "data": "2026-12-11",
@@ -105,26 +105,28 @@
       "verificar_antes": "Conferir os passos nas páginas oficiais antes de escrever; menus variam por marca."
     },
     {
-      "data": "2026-12-11",
+      "data": "2026-12-12",
       "origem": "br",
       "quadro": "historias",
       "formato": "curiosidade",
       "tipo": "short",
-      "nota": 4.1,
-      "assunto": "Histórias Tech: a estreia da Apple na bolsa (12/12/1980), a ação que fez mais milionários do que qualquer outra até então",
-      "por_que_em_alta": "Aniversário redondo de 46 anos neste sábado (12/12), tema perene de história de empresa com auge, virada e lição. Sem dado de busca do dia; vale pelo gancho da data.",
+      "nota": 4.4,
+      "assunto": "Histórias Tech: a estreia da Apple na bolsa (12/12/1980): ação a US$ 22, 4,6 milhões de ações esgotadas em minutos",
+      "por_que_em_alta": "Aniversário de 46 anos hoje (12/12). Fatos conferidos em 2 fontes nesta busca: IPO em 12/12/1980 a US$ 22 por ação, cerca de US$ 100 milhões levantados, 4,6 milhões de ações, maior IPO desde a Ford (1956).",
       "evidencias": [
-        "https://en.wikipedia.org/wiki/Apple_Inc."
+        "https://www.computerhistory.org/tdih/december/12/",
+        "https://techcrunch.com/2017/09/15/a-look-back-in-ipo-apple-the-early-pc-purveyor/",
+        "https://www.engadget.com/2013/12/12/33-years-ago-today-apple-launched-its-ipo/"
       ],
-      "angulo": "Gancho: 'Em 1980 a Apple abriu o capital e, em minutos, criou mais milionários do que qualquer empresa antes.' Ato 2: o preço da ação x o que Jobs e Wozniak ainda não sabiam; lição: produto primeiro, valor depois.",
+      "angulo": "Gancho: 'Em 12 de dezembro de 1980 a Apple vendeu 4,6 milhões de ações e esgotou tudo em minutos.' Ato 1: o maior IPO desde a Ford (1956); preço previsto US$ 14, abriu a US$ 22 (CHM: fechou a US$ 29). Ato 2: mais de 40 dos cerca de 1.000 funcionários viraram milionários (CHM). Ato 3: lição sobre valor que vem depois do produto; fechar com pergunta.",
       "fontes": [
         {
           "nome": "Computer History Museum",
-          "url": "https://computerhistory.org"
+          "url": "https://www.computerhistory.org/tdih/december/12/"
         },
         {
-          "nome": "SEC / Apple (documentos de imprensa)",
-          "url": "https://www.apple.com/newsroom/"
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2017/09/15/a-look-back-in-ipo-apple-the-early-pc-purveyor/"
         }
       ],
       "imagens_oficiais": [
@@ -135,8 +137,8 @@
         "id": "",
         "como_encaixa": "Sem produto."
       },
-      "status": "nova",
-      "verificar_antes": "Toda data e todo número (preço da oferta, ações vendidas, valor levantado) em 2 fontes antes de escrever; não confiei na memória nem em fonte aberta nesta busca."
+      "status": "em_video",
+      "verificar_antes": "NÃO usar 'mais milionários que qualquer empresa' (sem fonte). Divergências: valor de mercado US$ 1,778 bi (CHM) x US$ 1,7 bi (TechCrunch/Rabois): dizer 'cerca de 1,7 bilhão'. Total levantado: 'cerca de US$ 100 milhões' (não 101). Participação de Jobs (~15%) só citada de passagem, não usar. Fotos: Wikimedia Commons CC com crédito. Numero do episódio: 5."
     },
     {
       "data": "2026-12-11",

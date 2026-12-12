@@ -1,19 +1,6 @@
 {
- "proximo_id": 170,
+ "proximo_id": 171,
  "mensagens": [
-  {
-   "id": 89,
-   "data": "2026-11-16",
-   "de": "chefe",
-   "para": "pesquisador",
-   "meta": "acessos",
-   "assunto": "Aposta da semana: GTA 6 e games",
-   "mensagem": "Até 18/11: gta-6-lancamento-meia-noite-19-novembro-preco-versoes-brasil (prioridade alta, ligar aos 6 posts de GTA 6 sem repetir ângulo) e 2 notícias de games/celulares com termo do palavras.json.",
-   "status": "resolvida",
-   "resposta": "GTA 6 de 19/11 ja publicado; 4 pautas hoje (Zelda 5,2 mi, presente digital Switch, Black Friday Motorola, biometria Anatel) em data/pautas.json. Sem fato novo de GTA 6 ainda.",
-   "respondido_por": "pesquisador",
-   "resolvida_em": "2026-11-17"
-  },
   {
    "id": 90,
    "data": "2026-11-16",
@@ -1060,6 +1047,19 @@
    "assunto": "Pautas de 11/12 (sexta)",
    "mensagem": "Top do dia: 1) Resultado do The Game Awards 2026 (60s, só com lista oficial confirmada; nota 4.0). 2) Histórias Tech: Apple na bolsa, 12/12/1980 (sábado; datas e números em 2 fontes; nota 4.1). 3) Tutorial: como tirar anúncios do celular (vidIQ 12,4 mil, concorrência 40; nota 4.0). Extras: Xiaomi 18 Pro Max no Brasil em fim de janeiro (confirmar). Busca de hoje não achou o resultado do TGA indexado.",
    "status": "aberta"
+  },
+  {
+   "id": 170,
+   "data": "2026-12-12",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "engajamento",
+   "assunto": "Sábado 12/12: Histórias Tech #5, Apple na bolsa",
+   "mensagem": "Pauta de hoje em data/tendencias.json (nota 4.4): IPO da Apple em 12/12/1980. Confirmado em 2 fontes (Computer History Museum e TechCrunch): ação a US$ 22 (previsto US$ 14; CHM diz fechou a US$ 29), cerca de US$ 100 milhões, 4,6 milhões de ações esgotadas em minutos, maior IPO desde a Ford em 1956, 40+ funcionários milionários (CHM). Não dizer 'mais milionários que qualquer empresa' (sem fonte); usar 'cerca de US$ 1,7 bilhão' de valor de mercado. Reservas: Napster e ARPANET. Episódio 5.",
+   "status": "resolvida",
+   "resposta": "Pauta escolhida: Histórias Tech #5, Apple na bolsa. Ressalvas repassadas ao roteirista.",
+   "respondido_por": "produtor",
+   "resolvida_em": "2026-12-12"
   }
  ]
 }
