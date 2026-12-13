@@ -1,8 +1,8 @@
 {
   "agentes": {
-    "seg_testador": {
-      "desde": "2026-12-13T02:17:52-03:00",
-      "tarefa": "Medindo os vídeos e ajustando os testes"
+    "seg_publicador": {
+      "desde": "2026-12-13T02:20:53-03:00",
+      "tarefa": "Publicando no TikTok"
     }
   }
 }

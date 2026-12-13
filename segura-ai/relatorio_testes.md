@@ -1,65 +1,73 @@
 # Segura Aí 3D: relatório de testes
 
-*Agente Lab (seg_testador). Leitura de 01/12/2026, 22:19 (Brasília), no TikTok Studio da conta @seguraai3d (leitura anterior: 30/11, 22:35).*
+*Agente Lab (seg_testador). Leitura de 13/12/2026, 02:25 (Brasília), no TikTok Studio da conta @seguraai3d (leitura anterior: 01/12, 22:19).*
 
-**Fase:** testando. **Teste atual:** gancho × duração (os vídeos com essas variações ainda não foram produzidos).
-**Vencedores:** nenhum ainda.
+**Fase:** testando. **Teste atual:** gancho × duração (os primeiros vídeos com essas variações entram no ar a partir de 13/12).
+**Vencedores:** nenhum.
+
+## Prioridade 1: o canal ficou 9 dias parado
+
+O último vídeo saiu em **04/12 12:15**. De 05/12 a 12/12 nada foi agendado, enquanto a produção acumulou 21 vídeos
+prontos. Distribuição da conta está saudável (nenhum vídeo com menos de 10 views, 97–100% do tráfego vem do
+"Para você"), então o que faltou foi postar. A partir desta rodada a fila volta a ser agendada.
 
 ## Números por vídeo
 
-| Vídeo | Publicado | Horas | Views | Curtidas | Coment. | Compart. | Salvos | Tempo médio | Completo | Legenda | Hashtags | Horário |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Trocar lâmpada | 23/11 19:15 | 195 | 1 | 1 | 0 | – | – | – | – | (antes do teste) | (antes do teste) | 19:15 |
-| Panela pegando fogo | 27/11 19:15 | 99 | 122 | 20 | 0 | 0 | 2 | 15,7 s | 1,2% | completa | original | 19:15 |
-| Chuveiro elétrico | 28/11 12:15 | 82 | 118 | 2 | 0 | 0 | 0 | 13,2 s | 1,3% | curta | nicho | 12:15 |
-| Benjamim | 28/11 19:15 | 75 | 136 | 16 | 0 | 0 | 0 | 11,9 s | 0% | pergunta | amplas | 19:15 |
-| Escorregar no banheiro | 29/11 12:15 | 58 | 116 | 6 | 0 | 0 | 0 | 11,4 s | 1,3% | completa | casa | 12:15 |
-| Botijão / cheiro de gás | 29/11 19:15 | 51 | 135 | 12 | 0 | 1 | 1 | 16,4 s | 4,3% | curta | poucas | 19:15 |
-| Fio no chão | 30/11 12:15 | 34 | 126 | 7 | 0 | 0 | 0 | 12,0 s | 2,1% | pergunta | nicho | 12:15 |
-| Cabo da panela | 30/11 19:15 | 27 | 140 | 14 | 0 | 0 | 0 | 15,3 s | 2,9% | completa | amplas | 19:15 |
-| Extintor certo | 01/12 12:15 | 10 | 135 | 10 | 0 | – | – | – | – | curta | casa | 12:15 |
-| Escada | 01/12 19:15 | 3 | 122 | 8 | 0 | – | – | – | – | pergunta | poucas | 19:15 |
+| Vídeo | Publicado | Views | Curtidas | Compart. | Salvos | Tempo médio | Completo | Legenda | Hashtags | Horário |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Trocar lâmpada | 23/11 19:15 | 1 | 1 | – | – | – | – | (antes do teste) | (antes do teste) | 19:15 |
+| Panela pegando fogo | 27/11 19:15 | 128 | 20 | 0 | 2 | 15,7 s | 1,2% | completa | original | 19:15 |
+| Chuveiro elétrico | 28/11 12:15 | 122 | 2 | 0 | 0 | 13,2 s | 1,3% | curta | nicho | 12:15 |
+| Benjamim | 28/11 19:15 | 150 | 17 | 0 | 0 | 11,9 s | 0% | pergunta | amplas | 19:15 |
+| Escorregar no banheiro | 29/11 12:15 | 116 | 6 | 0 | 0 | 11,4 s | 1,3% | completa | casa | 12:15 |
+| Botijão / cheiro de gás | 29/11 19:15 | 139 | 12 | 1 | 1 | 16,4 s | 4,3% | curta | poucas | 19:15 |
+| Fio no chão | 30/11 12:15 | 131 | 7 | 0 | 0 | 12,0 s | 2,1% | pergunta | nicho | 12:15 |
+| Cabo da panela | 30/11 19:15 | 140 | 14 | 0 | 0 | 15,3 s | 2,9% | completa | amplas | 19:15 |
+| Extintor certo | 01/12 12:15 | 142 | 10 | 1 | 0 | 13,4 s | 3,2% | curta | casa | 12:15 |
+| Escada | 01/12 19:15 | 130 | 8 | 0 | 0 | 10,2 s | 1,2% | pergunta | poucas | 19:15 |
+| **Tomada e criança** | 02/12 12:15 | **225** | 14 | 0 | 1 | **18,8 s** | **4,3%** | completa | nicho | 12:15 |
+| Tomada molhada | 02/12 19:15 | 124 | 19 | 0 | 0 | 8,2 s | 1,9% | curta | amplas | 19:15 |
+| Disjuntor | 03/12 12:15 | 130 | 18 | 0 | 1 | 11,3 s | 3,6% | pergunta | casa | 12:15 |
+| Panela esquecida | 03/12 19:15 | 143 | 9 | 0 | 1 | 9,2 s | 2,2% | completa | poucas | 19:15 |
+| Pano no fogão | 04/12 12:15 | 139 | 3 | 0 | 1 | 8,9 s | 1,8% | curta | nicho | 12:15 |
 
-Os quatro primeiros e o banheiro foram lidos pela contagem da lista (não mudaram; tempo médio e % completo são da
-leitura de 30/11). Extintor (10 h) e Escada (3 h) ainda são contagem da lista. Agendados: Tomada e criança
-(02/12 12:15), Tomada molhada (02/12 19:15), Disjuntor (03/12 12:15) e, nesta rodada, Panela esquecida (03/12 19:15) e Pano no fogão (04/12 12:15).
+Os sete de 01/12 a 04/12 foram lidos na análise de cada vídeo; os anteriores pela contagem da lista (tempo médio e
+% completo da última análise). Nenhum vídeo ganhou views depois das primeiras horas, então as views de hoje valem
+como views de 48 h.
 
-## Comparação por opção (vídeos com 24 h ou mais)
+## Comparação por opção
 
 Regra: vence a opção com pelo menos 3 vídeos, 300 views somadas e mediana 25% acima da segunda.
-**Nenhuma opção venceu.**
 
 | Variável | Opção | Vídeos | Views somadas | Mediana | Completo médio | Engajamento médio |
 |---|---|---|---|---|---|---|
-| legenda | completa | 3 | 378 | 122 | 1,8% | 11,8% |
-| legenda | curta | 2 | 253 | 126,5 | 2,8% | 6,3% |
-| legenda | pergunta | 2 | 262 | 131 | 1,1% | 8,7% |
-| hashtags | original / nicho / amplas / casa / poucas | 1–2 cada | 116–140 | – | – | – |
-| horário | 19:15 | 4 | 533 | 135,5 | 2,1% | 12,3% |
-| horário | 12:15 | 3 | 360 | 118 | 1,6% | 4,3% |
+| legenda | completa | 5 | 752 | 140 | 2,4% | 9,4% |
+| legenda | curta | 5 | 666 | 139 | 2,5% | 7,6% |
+| legenda | pergunta | 4 | 541 | 130,5 | 1,7% | 9,5% |
+| hashtags | amplas | 3 | 414 | 140 | 1,6% | 12,4% |
+| hashtags | poucas | 3 | 412 | 139 | 2,6% | 7,8% |
+| hashtags | nicho | 4 | 617 | 135 | 2,4% | 4,2% |
+| hashtags | casa | 3 | 388 | 130 | 2,7% | 9,2% |
+| horário | 19:15 | 7 | 954 | 139 | 2,0% | 11,2% |
+| horário | 12:15 | 7 | 1005 | 131 | 2,5% | 6,3% |
 
-A legenda completa é a única com 3 vídeos, mas tem a menor mediana. O 19:15 segue 15% acima do 12:15 (precisa de
-25%): sinal leve a favor da noite, não vencedor.
-
-## Distribuição da conta
-
-Saudável: nenhum vídeo recente com menos de 10 views; 97–100% do tráfego vem do "Para você".
+**Nenhuma opção venceu**, e agora já há dados suficientes para dizer por quê: as diferenças são de no máximo 8%.
+Legenda, hashtags e horário não mexem nas visualizações deste canal. O 19:15 perdeu a vantagem de 15% que tinha em 01/12.
 
 ## O que os dados mostram
 
-**Os 10 vídeos recentes param entre 116 e 140 views**, e o Escada chegou a 122 em só 3 horas: é o lote inicial que o
-TikTok dá a todo vídeo, e nenhum passa dele. Em todos a maioria sai em **0:01**. Legenda, hashtags e horário não
-mexem nisso, por isso o teste é **gancho × duração**. Os dois vídeos agendados hoje ainda são do lote antigo (sem
-variação de gancho); os primeiros com `erro_chocante`/`curto` entram quando o lote de 30/11 for produzido
-(começando pelo Gás e interruptor).
+Todo vídeo recebe o lote inicial do TikTok (120–150 views) e para ali, porque a maioria sai em **0:01**. O único que
+passou foi **Tomada e criança** (225): o dobro de tempo médio (18,8 s) e o único com tráfego de busca relevante
+("protetor de tomada", "protetor de tomada de bebê"). Panela esquecida também recebeu buscas ("esqueci o fogão
+ligado"). Tema que o público pesquisa segura mais gente do que tema genérico.
 
-Melhores sinais: **Cabo da panela** (140 views, 2,9% completo, 2 seguidores novos) e **Botijão** (4,3% completo,
-16,4 s, único com compartilhamento). Os dois falam de perigo imediato na cozinha.
+O teste certo continua sendo **gancho × duração**. O lote agendado nesta rodada (Gás e interruptor em diante) já
+traz as quatro opções de gancho e as durações curto/médio.
 
 ## 3 ações para o roteirista
 
-1. **Segundo zero:** a primeira cena já mostra o perigo acontecendo (chama, faísca, gás, queda) e a primeira fala
-   tem no máximo 8 palavras. Nada de apresentação ou placar antes do perigo.
+1. **Segundo zero:** a primeira cena mostra o perigo acontecendo (faísca, chama, criança perto da tomada) e a
+   primeira fala tem no máximo 8 palavras. Nada de apresentação antes do perigo.
 2. **Duração:** manter `curto` (160–190 palavras) como padrão enquanto o tempo médio ficar abaixo de 20 s.
-3. **Temas:** cozinha, fogo e gás (cabo da panela, botijão e panela: os maiores tempos médios); chuveiro e banheiro
-   seguem com poucas curtidas (2 e 6).
+3. **Temas que o público pesquisa:** criança e tomada, esquecer o fogão ligado, protetor, "o que fazer se…".
+   Título com a dúvida exata que a pessoa digitaria (ex.: "Criança enfiou o dedo na tomada: o que fazer").

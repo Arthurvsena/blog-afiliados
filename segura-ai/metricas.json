@@ -47,6 +47,20 @@
      "novos_seguidores": null,
      "trafego": null,
      "obs": "só a contagem da lista; estável"
+    },
+    {
+     "data": "2026-12-13 02:25",
+     "horas": 463,
+     "views": 1,
+     "curtidas": 1,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista"
     }
    ]
   },
@@ -139,6 +153,20 @@
      "novos_seguidores": null,
      "trafego": null,
      "obs": "só a contagem da lista; estável"
+    },
+    {
+     "data": "2026-12-13 02:25",
+     "horas": 367,
+     "views": 128,
+     "curtidas": 20,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista"
     }
    ]
   },
@@ -218,6 +246,20 @@
      "novos_seguidores": null,
      "trafego": null,
      "obs": "só a contagem da lista; estável"
+    },
+    {
+     "data": "2026-12-13 02:25",
+     "horas": 350,
+     "views": 122,
+     "curtidas": 2,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista"
     }
    ]
   },
@@ -274,6 +316,20 @@
      "novos_seguidores": null,
      "trafego": null,
      "obs": "só a contagem da lista; estável"
+    },
+    {
+     "data": "2026-12-13 02:25",
+     "horas": 343,
+     "views": 150,
+     "curtidas": 17,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista"
     }
    ],
    "tiktok_id": "7712921225126874369",
@@ -333,6 +389,20 @@
      "novos_seguidores": null,
      "trafego": null,
      "obs": "só a contagem da lista; estável"
+    },
+    {
+     "data": "2026-12-13 02:25",
+     "horas": 326,
+     "views": 116,
+     "curtidas": 6,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista"
     }
    ],
    "tiktok_id": "7712921673699167494",
@@ -392,6 +462,20 @@
       "para_voce": 100.0
      },
      "obs": "estável (135 -> 135); maioria parou em 0:01"
+    },
+    {
+     "data": "2026-12-13 02:25",
+     "horas": 319,
+     "views": 139,
+     "curtidas": 12,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista"
     }
    ],
    "tiktok_id": "7713298692144450822",
@@ -449,6 +533,20 @@
       "outro": 0.5
      },
      "obs": "maioria parou em 0:01"
+    },
+    {
+     "data": "2026-12-13 02:25",
+     "horas": 302,
+     "views": 131,
+     "curtidas": 7,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista"
     }
    ],
    "tiktok_id": "7713299529243594036",
@@ -497,11 +595,25 @@
       "para_voce": 100.0
      },
      "obs": "maioria parou em 0:01"
+    },
+    {
+     "data": "2026-12-13 02:25",
+     "horas": 295,
+     "views": 140,
+     "curtidas": 14,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista"
     }
    ]
   },
   "escada-domestica": {
-   "tiktok_id": null,
+   "tiktok_id": "7714062778234866996",
    "publicado": "2026-12-01 19:15",
    "teste": {
     "legenda": "pergunta",
@@ -522,41 +634,109 @@
      "novos_seguidores": null,
      "trafego": null,
      "obs": "3 h; contagem da lista, já no patamar de 120"
+    },
+    {
+     "data": "2026-12-13 02:25",
+     "horas": 271,
+     "views": 130,
+     "curtidas": 8,
+     "comentarios": 0,
+     "compartilhamentos": 0,
+     "salvamentos": 0,
+     "tempo_medio_s": 10.22,
+     "completo_pct": 1.2,
+     "novos_seguidores": 0,
+     "trafego": {
+      "para_voce": 100.0
+     },
+     "obs": "maioria parou em 0:01"
     }
    ]
   },
   "tomada-crianca": {
-   "tiktok_id": null,
+   "tiktok_id": "7714066952448265473",
    "publicado": "2026-12-02 12:15",
    "teste": {
     "legenda": "completa",
     "hashtags": "nicho",
     "horario": "12:15"
    },
-   "leituras": []
+   "leituras": [
+    {
+     "data": "2026-12-13 02:25",
+     "horas": 254,
+     "views": 225,
+     "curtidas": 14,
+     "comentarios": 0,
+     "compartilhamentos": 0,
+     "salvamentos": 1,
+     "tempo_medio_s": 18.84,
+     "completo_pct": 4.3,
+     "novos_seguidores": 0,
+     "trafego": {
+      "para_voce": 97.8,
+      "pesquisa": 2.2
+     },
+     "obs": "maior do canal; buscas por protetor de tomada; maioria parou em 0:01"
+    }
+   ]
   },
   "tomada-molhada": {
-   "tiktok_id": null,
+   "tiktok_id": "7714067392413879604",
    "publicado": "2026-12-02 19:15",
    "teste": {
     "legenda": "curta",
     "hashtags": "amplas",
     "horario": "19:15"
    },
-   "leituras": []
+   "leituras": [
+    {
+     "data": "2026-12-13 02:25",
+     "horas": 247,
+     "views": 124,
+     "curtidas": 19,
+     "comentarios": 0,
+     "compartilhamentos": 0,
+     "salvamentos": 0,
+     "tempo_medio_s": 8.2,
+     "completo_pct": 1.9,
+     "novos_seguidores": 0,
+     "trafego": {
+      "para_voce": 100.0
+     },
+     "obs": "maioria parou em 0:01"
+    }
+   ]
   },
   "disjuntor-desarmando": {
-   "tiktok_id": null,
+   "tiktok_id": "7714067790428196102",
    "publicado": "2026-12-03 12:15",
    "teste": {
     "legenda": "pergunta",
     "hashtags": "casa",
     "horario": "12:15"
    },
-   "leituras": []
+   "leituras": [
+    {
+     "data": "2026-12-13 02:25",
+     "horas": 230,
+     "views": 130,
+     "curtidas": 18,
+     "comentarios": 0,
+     "compartilhamentos": 0,
+     "salvamentos": 1,
+     "tempo_medio_s": 11.31,
+     "completo_pct": 3.6,
+     "novos_seguidores": 0,
+     "trafego": {
+      "para_voce": 100.0
+     },
+     "obs": "maioria parou em 0:01"
+    }
+   ]
   },
   "extintor-certo": {
-   "tiktok_id": null,
+   "tiktok_id": "7713300444616887558",
    "publicado": "2026-12-01 12:15",
    "teste": {
     "legenda": "curta",
@@ -577,28 +757,79 @@
      "novos_seguidores": null,
      "trafego": null,
      "obs": "menos de 24 h; contagem da lista"
+    },
+    {
+     "data": "2026-12-13 02:25",
+     "horas": 278,
+     "views": 142,
+     "curtidas": 10,
+     "comentarios": 0,
+     "compartilhamentos": 1,
+     "salvamentos": 0,
+     "tempo_medio_s": 13.35,
+     "completo_pct": 3.2,
+     "novos_seguidores": 0,
+     "trafego": {
+      "para_voce": 100.0
+     },
+     "obs": "maioria parou em 0:02"
     }
    ]
   },
   "panela-esquecida": {
-   "tiktok_id": null,
+   "tiktok_id": "7714513496745987380",
    "publicado": "2026-12-03 19:15",
    "teste": {
     "legenda": "completa",
     "hashtags": "poucas",
     "horario": "19:15"
    },
-   "leituras": []
+   "leituras": [
+    {
+     "data": "2026-12-13 02:25",
+     "horas": 223,
+     "views": 143,
+     "curtidas": 9,
+     "comentarios": 0,
+     "compartilhamentos": 0,
+     "salvamentos": 1,
+     "tempo_medio_s": 9.18,
+     "completo_pct": 2.2,
+     "novos_seguidores": 1,
+     "trafego": {
+      "para_voce": 97.2,
+      "pesquisa": 2.8
+     },
+     "obs": "maioria parou em 0:01; buscas sobre esquecer o fogão ligado"
+    }
+   ]
   },
   "pano-no-fogao": {
-   "tiktok_id": null,
+   "tiktok_id": "7714514198075706630",
    "publicado": "2026-12-04 12:15",
    "teste": {
     "legenda": "curta",
     "hashtags": "nicho",
     "horario": "12:15"
    },
-   "leituras": []
+   "leituras": [
+    {
+     "data": "2026-12-13 02:25",
+     "horas": 206,
+     "views": 139,
+     "curtidas": 3,
+     "comentarios": 0,
+     "compartilhamentos": 0,
+     "salvamentos": 1,
+     "tempo_medio_s": 8.94,
+     "completo_pct": 1.8,
+     "novos_seguidores": 0,
+     "trafego": {
+      "para_voce": 100.0
+     },
+     "obs": "maioria parou em 0:01"
+    }
+   ]
   }
  },
  "historico": [
@@ -623,6 +854,10 @@
   {
    "data": "2026-12-01 22:19",
    "resumo": "11 vídeos com mais de 100 views param entre 116 e 140; cabo-da-panela 140 (maior), botijão segue com maior % completo (4,3%). Todos saem em 0:01."
+  },
+  {
+   "data": "2026-12-13 02:25",
+   "resumo": "15 vídeos publicados, nenhum desde 04/12 (fila parada). 14 param entre 116 e 150 views; tomada-crianca chegou a 225 (18,8 s de tempo médio, 4,3% completo, tráfego de busca por protetor de tomada). Todos saem em 0:01–0:02."
   }
  ]
 }

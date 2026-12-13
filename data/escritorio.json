@@ -73,7 +73,7 @@
     },
     "seg_testador": {
       "status": "ok",
-      "tarefa": "Testando gancho × duração; nenhum vencedor (vídeos param em 116–140 views)"
+      "tarefa": "Testando gancho × duração; legenda, hashtags e horário empataram (sem vencedor)"
     },
     "tendencias": {
       "status": "ok",
@@ -81,11 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-01",
-      "agente": "redator",
-      "texto": "Propostas: 4 listas da semana"
-    },
     {
       "data": "2026-12-01",
       "agente": "atualizador",
@@ -380,6 +375,11 @@
       "data": "2026-12-12",
       "agente": "seg_publicador",
       "texto": "Chrome indisponível"
+    },
+    {
+      "data": "2026-12-13",
+      "agente": "seg_testador",
+      "texto": "Testando gancho × duração; legenda, hashtags e horário empataram (sem vencedor)"
     }
   ]
 }
