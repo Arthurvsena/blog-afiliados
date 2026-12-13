@@ -579,7 +579,9 @@ def build():
         if "lateral" in lugares:
             anuncios["lateral"] = anuncios["lateral"] + promo_card(promo, caminho_base, "lateral")
     promo_artigo = promo_card(promo, caminho_base, "artigo") if promo and "artigo" in (promo.get("lugares") or []) else ""
-    glob = dict(site=cfg["site"], subnichos=subnichos, cats=cats, editorias=editorias, compras=compras,
+    import hashlib
+    versao_css = hashlib.md5(b"".join((RAIZ / "site" / "static" / f).read_bytes() for f in ("style.css", "portal.css"))).hexdigest()[:8]
+    glob = dict(versao_css=versao_css, site=cfg["site"], subnichos=subnichos, cats=cats, editorias=editorias, compras=compras,
                 b=caminho_base, ano=dt.date.today().year, css_marca=css_marca(m), fontes_url=fontes_url(m),
                 base=base, link_venda=link_venda, autor=autor, adsense=a.get("adsense_cliente", ""),
                 anuncios=anuncios, promo=promo, ultimas=lista[:6], preco_br=preco_br, milhar=milhar, estrelas=estrelas)

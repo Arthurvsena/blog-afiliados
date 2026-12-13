@@ -23,8 +23,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 {% if fontes_url %}<link href="{{ fontes_url }}" rel="stylesheet">{% endif %}
-<link rel="stylesheet" href="{{ b }}/static/style.css">
-<link rel="stylesheet" href="{{ b }}/static/portal.css">
+<link rel="stylesheet" href="{{ b }}/static/style.css?v={{ versao_css }}">
+<link rel="stylesheet" href="{{ b }}/static/portal.css?v={{ versao_css }}">
 <style>{{ css_marca | safe }}</style>
 {% block head %}{% endblock %}
 </head>
