@@ -618,19 +618,54 @@
   },
   {
    "slug": "hidreletrica-por-dentro",
-   "status": "pronto"
+   "status": "revisar",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "pergunta",
+    "duracao": "media",
+    "legenda": "completa",
+    "hashtags": "poucas"
+   },
+   "motivo": [
+    "cena 2: fala cita barragem e lago enorme, mas o quadro e um close de parede sem lago visivel",
+    "pôr objeto barragem/lago em quadro aberto ou ajustar a camera. cena 5-6: turbina so aparece como pas soltas sem peca identificavel",
+    "pôr objeto turbina com etiqueta. cena 7: fala de imas e bobinas de cobre sem nada que mostre isso",
+    "pôr bobina/imas ou trocar a fala. cena 8: fala diz agua volta pro rio, mas nao ha rio visivel",
+    "pôr rio de saida. cena 12: fala cita comportas abrindo, so o vertedouro aparece",
+    "pôr comportas. cena 13: recap cita lago, tubo, turbina, gerador, torre e casa, mas o quadro so mostra confete e o cenario inicial",
+    "mostrar os objetos em sequencia ou trocar a fala. Cenas 1, 3 e 10 repetem o mesmo enquadramento."
+   ]
   },
   {
    "slug": "subir-caixa-armario",
-   "status": "pronto"
+   "status": "revisar",
+   "motivo": [
+    "cena 2: fala cita 'panela', mas a cena não tem o objeto 'panela'",
+    "cena 3: fala cita 'panela', mas a cena não tem o objeto 'panela'"
+   ]
   },
   {
    "slug": "piso-molhado-cozinha",
-   "status": "pronto"
+   "status": "revisar",
+   "motivo": [
+    "cena 3: fala cita 'panela', mas a cena não tem o objeto 'panela'",
+    "cena 5: fala cita 'chinelo': use personagem.pes = \"chinelo\" nessa cena",
+    "cena 5: fala cita 'de meia': use personagem.pes = \"meia\" nessa cena",
+    "cena 8: fala cita 'tapete', mas a cena não tem o objeto 'tapete'"
+   ]
   },
   {
    "slug": "puxar-plugue-pelo-fio",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-13",
+   "release": "segura-2026-12-13",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "pergunta",
+    "duracao": "curto",
+    "legenda": "curta",
+    "hashtags": "nicho"
+   }
   },
   {
    "slug": "celular-carregando-banheiro",

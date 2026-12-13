@@ -879,23 +879,49 @@
    ],
    "conferido_em": "2026-12-13 02:27"
   },
-  "2026-12-13-historias-tech-9-transistor": {
-   "canal": "youtube",
+  "hidreletrica-por-dentro": {
+   "canal": "segura",
    "data": "2026-12-13",
-   "video": "2026-12-13-historias-tech-9-transistor.mp4",
-   "caminho": "_videos/2026-12-13-historias-tech-9-transistor.mp4",
-   "hash_capa": "700ce058d7b16a15f12db2d96887d0c72f28",
+   "video": "hidreletrica-por-dentro.mp4",
+   "caminho": "_segura/hidreletrica-por-dentro.mp4",
+   "hash_capa": "1a71870037db8a452337358c6c9cd3c7721f",
    "status": "reprovado",
    "automatico": {
-    "problemas": [],
+    "problemas": [
+     "cena 2: fala cita 'barragem', mas o motor 3D não tem esse objeto",
+     "cena 5: fala cita 'turbina', mas o motor 3D não tem esse objeto",
+     "cena 6: fala cita 'turbina', mas o motor 3D não tem esse objeto",
+     "cena 6: fala cita 'gerador', mas o motor 3D não tem esse objeto",
+     "cena 12: fala cita 'comporta', mas o motor 3D não tem esse objeto",
+     "cena 13: fala cita 'turbina', mas o motor 3D não tem esse objeto",
+     "cena 13: fala cita 'gerador', mas o motor 3D não tem esse objeto"
+    ],
     "avisos": []
    },
-   "folha": "_conferencia/2026-12-13-historias-tech-9-transistor-folha.jpg",
+   "folha": "_conferencia/hidreletrica-por-dentro-folha.jpg",
    "motivos": [
-    "capa: a palavra TRANSISTOR esta cortada na borda direita (aparece TRANSISTO), encurtar o texto ou reduzir a fonte para caber na tela",
-    "foto da capa agora e do transistor, ok. cena 2 (Dez 1947): so cartao de calendario sobre fundo borrado, sem foto de Bell Labs/Bardeen/Brattain, a fala cita pessoas e lugar que nao aparecem: pôr foto (c01-0/c01-1 nao estao aparecendo no quadro). cena 5 (Shockley, presente de Natal): fundo roxo borrado sem foto de Shockley ou do laboratorio, pôr foto. cena 6 (nome, junho de 1948, Nobel 1956): linha do tempo sobre fundo borrado sem foto, e a linha cita 16/12 e 23/12 que a fala nao diz nesta cena, pôr foto do Nobel/AT&T ou da imprensa de 1948. cena 7: chip aparece, ok, mas a legenda mostra so 'eletrico e a peca basica' (corte do inicio da frase), ajustar. cenas 1, 3, 4 e 8 reutilizam a mesma foto do transistor (4 de 8 cenas + capa), variar."
+    "cena 2: fala cita barragem e lago enorme, mas o quadro e um close de parede sem lago visivel",
+    "pôr objeto barragem/lago em quadro aberto ou ajustar a camera. cena 5-6: turbina so aparece como pas soltas sem peca identificavel",
+    "pôr objeto turbina com etiqueta. cena 7: fala de imas e bobinas de cobre sem nada que mostre isso",
+    "pôr bobina/imas ou trocar a fala. cena 8: fala diz agua volta pro rio, mas nao ha rio visivel",
+    "pôr rio de saida. cena 12: fala cita comportas abrindo, so o vertedouro aparece",
+    "pôr comportas. cena 13: recap cita lago, tubo, turbina, gerador, torre e casa, mas o quadro so mostra confete e o cenario inicial",
+    "mostrar os objetos em sequencia ou trocar a fala. Cenas 1, 3 e 10 repetem o mesmo enquadramento."
    ],
-   "conferido_em": "2026-12-13 10:37"
+   "conferido_em": "2026-12-13 10:49"
+  },
+  "puxar-plugue-pelo-fio": {
+   "status": "reprovado",
+   "motivos": [
+    "capa: texto termina em 'PUXANDO PELO' e corta a palavra FIO (capa_texto 'Você tira da tomada puxando pelo')",
+    "trocar para frase completa, ex. 'Puxa pelo fio?'. Cenas 3, 5, 6 e 7: camera 'perto' na tomada/benjamim mostra só um bloco azul grande, sem plugue, tomada ou benjamim reconhecivel",
+    "fala sobre fios soltos do plugue, plastico derretendo, 'segura o plugue, parte rigida' e 'plugue escurece' nao aparece desenhada. Cena 6: personagem fora do quadro (pos y -1.4) quando a fala o manda segurar e puxar o plugue",
+    "reposicionar personagem e plugue na tela. Cena 8: fala 'capa rachada/fio a mostra' mas o fio no chao e liso, sem rachadura ou fio exposto",
+    "por objeto de fio danificado ou trocar a fala. Cena 9: fala cita selo do Inmetro e nao ha selo nem objeto de plugue/cabo novo",
+    "etiqueta 'Selo do Inmetro' nao aparece no quadro",
+    "por objeto selo ou plugue com selo. Aviso: 55 s, abaixo de 1 min sem Programa de Recompensas."
+   ],
+   "conferido_em": "2026-12-13 10:49"
   }
  }
 }
