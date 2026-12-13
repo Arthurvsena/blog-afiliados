@@ -359,7 +359,8 @@
       "voz": "gemini:Fenrir",
       "segundos": 44.8,
       "publica_em": "2026-12-01 12:00",
-      "status": "programado"
+      "status": "programado",
+      "capa_propria": true
     },
     {
       "data": "2026-12-01",
@@ -387,7 +388,68 @@
       "voz": "gemini:Orus",
       "segundos": 44.0,
       "publica_em": "2026-12-02 12:00",
-      "status": "programado"
+      "status": "programado",
+      "capa_propria": true
+    },
+    {
+      "data": "2026-12-07",
+      "tipo": "short",
+      "quadro": "60s",
+      "numero": null,
+      "slug": "2026-12-07-motorola-signature-27-vendas-abertas",
+      "post": "motorola-signature-27-chega-ao-brasil-preco-versoes",
+      "titulo": "Motorola Signature 27 preço: R$ 10.999, vale? #shorts",
+      "url": "https://youtu.be/tclgHGz2eU0",
+      "voz": "gemini:Orus",
+      "segundos": 48.6,
+      "publica_em": "2026-12-13 12:00",
+      "status": "programado",
+      "capa_propria": true
+    },
+    {
+      "data": "2026-12-10",
+      "tipo": "short",
+      "quadro": "60s",
+      "numero": null,
+      "slug": "2026-12-10-microsoft-to-do-encerra-2027",
+      "post": "",
+      "titulo": "Microsoft To Do vai acabar: o que fazer até 2027 #shorts",
+      "url": "https://youtu.be/ihFDHkkd5cM",
+      "voz": "gemini:Fenrir",
+      "segundos": 47.2,
+      "publica_em": "2026-12-13 19:00",
+      "status": "programado",
+      "capa_propria": true
+    },
+    {
+      "data": "2026-12-11",
+      "tipo": "short",
+      "quadro": "60s",
+      "numero": null,
+      "slug": "2026-12-11-xiaomi-18-pro-max-brasil-janeiro",
+      "post": "xiaomi-18-pro-max-brasil-fim-de-janeiro-2027-preco-europa",
+      "titulo": "Xiaomi 18 Pro Max no Brasil: chega em janeiro, e o preço? #shorts",
+      "url": "https://youtu.be/eVjSK0zy0L8",
+      "voz": "gemini:Orus",
+      "segundos": 38.0,
+      "publica_em": "2026-12-14 19:00",
+      "status": "programado",
+      "capa_propria": true
+    },
+    {
+      "data": "2026-12-05",
+      "tipo": "short",
+      "quadro": "historias",
+      "numero": 6,
+      "slug": "2026-12-05-historias-tech-6-mother-of-all-demos",
+      "post": "",
+      "titulo": "Mother of All Demos: o dia em que o futuro ninguém entendeu #shorts",
+      "url": "https://youtu.be/9N5SDuV58VY",
+      "voz": "gemini:Fenrir",
+      "segundos": 82.9,
+      "publica_em": "2026-12-16 19:00",
+      "status": "programado",
+      "capa_propria": true
     }
   ]
 }

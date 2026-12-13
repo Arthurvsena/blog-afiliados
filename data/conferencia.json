@@ -19,19 +19,23 @@
   },
   "2026-12-12-historias-tech-8-apple-bolsa": {
    "canal": "youtube",
-   "data": "2026-12-12",
+   "data": "2026-12-13",
    "video": "2026-12-12-historias-tech-8-apple-bolsa.mp4",
-   "hash_capa": "7a50418312d12d1901483421201881c00002",
-   "status": "pendente",
+   "caminho": "_partes/2026-12-12/2026-12-12-historias-tech-8-apple-bolsa.mp4",
+   "hash_capa": "d234bb92c92c92c90c9ac9e67314b0e60c6a",
+   "status": "reprovado",
    "automatico": {
-    "problemas": [
-     "vídeo sem capa própria: o YouTube escolhe um quadro e as capas saem iguais"
-    ],
+    "problemas": [],
     "avisos": [
      "sem tempos das cenas no .json: folha com quadros a cada 4 s"
     ]
    },
-   "folha": "_conferencia/2026-12-12-historias-tech-8-apple-bolsa-folha.jpg"
+   "folha": "_conferencia/2026-12-12-historias-tech-8-apple-bolsa-folha.jpg",
+   "motivos": [
+    "cena 4: cards US$ 14/22/29 cortados nas bordas (FECHAMENT)",
+    "cena 5: US$ 100 milhões sai dos dois lados"
+   ],
+   "conferido_em": "2026-12-13 01:20"
   },
   "sony-recompra-ps5-usado-nao-chega-brasil": {
    "canal": "youtube",
@@ -80,6 +84,244 @@
   "2026-12-02-the-game-awards-2026-indicados-gta-6": {
    "canal": "youtube",
    "hash_capa": "442cc201322f4a359120f4c731a27e72c822"
+  },
+  "2026-12-03-fujifilm-x-t6-vale-esperar-x-t5-x-t30-iii": {
+   "canal": "youtube",
+   "data": "2026-12-13",
+   "video": "2026-12-03-fujifilm-x-t6-vale-esperar-x-t5-x-t30-iii.mp4",
+   "caminho": "_partes/2026-12-03/2026-12-03-fujifilm-x-t6-vale-esperar-x-t5-x-t30-iii.mp4",
+   "hash_capa": "fc2f2d72373673a73973113939d3bc53aafa",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": [
+     "sem tempos das cenas no .json: folha com quadros a cada 4 s"
+    ]
+   },
+   "folha": "_conferencia/2026-12-03-fujifilm-x-t6-vale-esperar-x-t5-x-t30-iii-folha.jpg",
+   "motivos": [
+    "cena 9: caixa 8K/30p cobre o 6.2K/30 da X-T5",
+    "cena 13: 557 g/578 g quebram e saem da caixa",
+    "cenas 11 e 20: gravação de tela vira quadro cinza vazio ~2 s"
+   ],
+   "conferido_em": "2026-12-13 01:20"
+  },
+  "2026-12-04-novo-app-caixa-senha-unica": {
+   "canal": "youtube",
+   "data": "2026-12-13",
+   "video": "2026-12-04-novo-app-caixa-senha-unica.mp4",
+   "caminho": "_partes/2026-12-04/2026-12-04-novo-app-caixa-senha-unica.mp4",
+   "hash_capa": "44a66420b30b20320b00329b56324be5892a",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": [
+     "sem tempos das cenas no .json: folha com quadros a cada 4 s"
+    ]
+   },
+   "folha": "_conferencia/2026-12-04-novo-app-caixa-senha-unica-folha.jpg",
+   "motivos": [
+    "cena 2 e cena 9: gravação do Jornal do Comércio mostra anúncio grande da rio grande seguros no lugar do app da Caixa"
+   ],
+   "conferido_em": "2026-12-13 01:20"
+  },
+  "2026-12-05-historias-tech-6-mother-of-all-demos": {
+   "canal": "youtube",
+   "data": "2026-12-13",
+   "video": "2026-12-05-historias-tech-6-mother-of-all-demos.mp4",
+   "caminho": "_partes/2026-12-05/2026-12-05-historias-tech-6-mother-of-all-demos.mp4",
+   "hash_capa": "db2c3266966543162971370358c6f0638968",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": [
+     "sem tempos das cenas no .json: folha com quadros a cada 4 s"
+    ]
+   },
+   "folha": "_conferencia/2026-12-05-historias-tech-6-mother-of-all-demos-folha.jpg",
+   "motivos": [
+    "avisos: print Smithsonian diz 8/12/1968 e a fala 9/12 (fuso)",
+    "legenda pouco legível sobre fundo claro nas cenas 5-6"
+   ],
+   "conferido_em": "2026-12-13 01:20"
+  },
+  "2026-12-07-motorola-signature-27-vendas-abertas": {
+   "canal": "youtube",
+   "data": "2026-12-13",
+   "video": "2026-12-07-motorola-signature-27-vendas-abertas.mp4",
+   "caminho": "_partes/2026-12-07/2026-12-07-motorola-signature-27-vendas-abertas.mp4",
+   "hash_capa": "6425c827341da07383c0fc5f79463307612e",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": [
+     "sem tempos das cenas no .json: folha com quadros a cada 4 s"
+    ]
+   },
+   "folha": "_conferencia/2026-12-07-motorola-signature-27-vendas-abertas-folha.jpg",
+   "motivos": [
+    "avisos: cena 3 valores 10.999/11.999 passam da borda das caixas",
+    "calendário 5 NOV sem ano"
+   ],
+   "conferido_em": "2026-12-13 01:20"
+  },
+  "2026-12-08-como-conectar-controle-no-pc-xbox-ps4-ps5": {
+   "canal": "youtube",
+   "data": "2026-12-13",
+   "video": "2026-12-08-como-conectar-controle-no-pc-xbox-ps4-ps5.mp4",
+   "caminho": "_partes/2026-12-08/2026-12-08-como-conectar-controle-no-pc-xbox-ps4-ps5.mp4",
+   "hash_capa": "f69b61342a40a40a40b40b608205b4590041",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": [
+     "sem tempos das cenas no .json: folha com quadros a cada 4 s"
+    ]
+   },
+   "folha": "_conferencia/2026-12-08-como-conectar-controle-no-pc-xbox-ps4-ps5-folha.jpg",
+   "motivos": [
+    "vídeo inteiro só com fundo escuro e frase: nenhum print tela:/video: nem lista/comparativo renderizou",
+    "tutorial não mostra controle nem telas",
+    "capa genérica"
+   ],
+   "conferido_em": "2026-12-13 01:20"
+  },
+  "2026-12-08-embraer-e195-e2-decolagem-automatica": {
+   "canal": "youtube",
+   "data": "2026-12-13",
+   "video": "2026-12-08-embraer-e195-e2-decolagem-automatica.mp4",
+   "caminho": "_partes/2026-12-08/2026-12-08-embraer-e195-e2-decolagem-automatica.mp4",
+   "hash_capa": "4e2cc83270193633c70473e35c606ea245d8",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": [
+     "sem tempos das cenas no .json: folha com quadros a cada 4 s"
+    ]
+   },
+   "folha": "_conferencia/2026-12-08-embraer-e195-e2-decolagem-automatica-folha.jpg",
+   "motivos": [
+    "cena 7 (CTA): fala cortada no roteiro, vídeo termina no meio da frase"
+   ],
+   "conferido_em": "2026-12-13 01:20"
+  },
+  "2026-12-09-lg-energy-solution-ataque-hacker": {
+   "canal": "youtube",
+   "data": "2026-12-13",
+   "video": "2026-12-09-lg-energy-solution-ataque-hacker.mp4",
+   "caminho": "_partes/2026-12-09/2026-12-09-lg-energy-solution-ataque-hacker.mp4",
+   "hash_capa": "c42dd00cb34320b32b01b89e256d180e60a6",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": [
+     "sem tempos das cenas no .json: folha com quadros a cada 4 s"
+    ]
+   },
+   "folha": "_conferencia/2026-12-09-lg-energy-solution-ataque-hacker-folha.jpg",
+   "motivos": [
+    "cenas 1,3,5,6,7: imagens estoque: não baixaram (fundo vazio",
+    "sem PEXELS_API_KEY?)",
+    "cena 7: fala cortada no meio"
+   ],
+   "conferido_em": "2026-12-13 01:20"
+  },
+  "2026-12-10-microsoft-to-do-encerra-2027": {
+   "canal": "youtube",
+   "data": "2026-12-13",
+   "video": "2026-12-10-microsoft-to-do-encerra-2027.mp4",
+   "caminho": "_partes/2026-12-10/2026-12-10-microsoft-to-do-encerra-2027.mp4",
+   "hash_capa": "4c6cc029f1a73c33cb1b36d974a26e996c92",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": [
+     "sem tempos das cenas no .json: folha com quadros a cada 4 s"
+    ]
+   },
+   "folha": "_conferencia/2026-12-10-microsoft-to-do-encerra-2027-folha.jpg",
+   "motivos": [
+    "avisos: fotos mostram o Planner (destino citado), não o To Do"
+   ],
+   "conferido_em": "2026-12-13 01:20"
+  },
+  "2026-12-10-oculos-inteligentes-google-gemini-venda-brasil": {
+   "canal": "youtube",
+   "data": "2026-12-13",
+   "video": "2026-12-10-oculos-inteligentes-google-gemini-venda-brasil.mp4",
+   "caminho": "_partes/2026-12-10/2026-12-10-oculos-inteligentes-google-gemini-venda-brasil.mp4",
+   "hash_capa": "fdcf2710f731329b835266d54495299250c2",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": [
+     "sem tempos das cenas no .json: folha com quadros a cada 4 s"
+    ]
+   },
+   "folha": "_conferencia/2026-12-10-oculos-inteligentes-google-gemini-venda-brasil-folha.jpg",
+   "motivos": [
+    "cena 28: tela da roadtovr mostra bloqueio Confirm you are human",
+    "cena 8: US$ 449 a 489 estoura a caixa e cobre GENTLE MONSTER",
+    "cena 2/descrição dizem vendidos hoje, 10/12"
+   ],
+   "conferido_em": "2026-12-13 01:20"
+  },
+  "2026-12-11-xiaomi-18-pro-max-brasil-janeiro": {
+   "canal": "youtube",
+   "data": "2026-12-13",
+   "video": "2026-12-11-xiaomi-18-pro-max-brasil-janeiro.mp4",
+   "caminho": "_partes/2026-12-11/2026-12-11-xiaomi-18-pro-max-brasil-janeiro.mp4",
+   "hash_capa": "5fe6fa57547d43947d45963115a51d3b68c8",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": [
+     "sem tempos das cenas no .json: folha com quadros a cada 4 s"
+    ]
+   },
+   "folha": "_conferencia/2026-12-11-xiaomi-18-pro-max-brasil-janeiro-folha.jpg",
+   "motivos": [
+    "avisos: logo mi repetido nas cenas 2,3,4,6",
+    "cena 6 cita o 18 Pro comum sem mostrar o aparelho",
+    "CTA termina em fundo preto"
+   ],
+   "conferido_em": "2026-12-13 01:20"
+  },
+  "2026-12-03-spotify-wrapped-2026-novidades": {
+   "canal": "youtube",
+   "data": "2026-12-13",
+   "video": "2026-12-03-spotify-wrapped-2026-novidades.mp4",
+   "caminho": "_partes/2026-12-03/2026-12-03-spotify-wrapped-2026-novidades.mp4",
+   "hash_capa": "0fe4f667863f13570561f01f7bc56b5a690e",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-03-spotify-wrapped-2026-novidades-folha.jpg",
+   "motivos": [
+    "cenas 2 e 5: gravação do Spotify Newsroom fica branca/vazia ~4 s",
+    "o Audio Twin do título nunca aparece"
+   ],
+   "conferido_em": "2026-12-13 01:20"
+  },
+  "2026-12-06-historias-tech-7-doom": {
+   "canal": "youtube",
+   "data": "2026-12-13",
+   "video": "2026-12-06-historias-tech-7-doom.mp4",
+   "caminho": "_partes/2026-12-06/2026-12-06-historias-tech-7-doom.mp4",
+   "hash_capa": "4665be49d9d59b242743e039030436c3e83a",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-06-historias-tech-7-doom-folha.jpg",
+   "motivos": [
+    "cena 8 (CTA): print da Steam pegou a página de verificação de idade, com campos de data de nascimento legíveis",
+    "trocar pela foto dos disquetes"
+   ],
+   "conferido_em": "2026-12-13 01:20"
   }
  }
 }
