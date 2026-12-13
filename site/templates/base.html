@@ -40,7 +40,7 @@
     <a class="marca" href="{{ b }}/"><img src="{{ b }}/static/marca/logo.svg" alt="{{ site.nome }}, página inicial" width="127" height="34"></a>
     <nav class="editorias" id="menu" aria-label="Editorias">
       {% for slug, c in editorias.items() %}<a href="{{ c.url }}" style="--cat:{{ c.cor }}"{% if cat_atual == slug %} aria-current="page"{% endif %}>{{ c.curto }}</a>{% endfor %}
-      {% if promo %}<a href="{{ b }}/ofertas/" class="nav-ofertas promo-tema-{{ promo.tema }}"{% if cat_atual == 'ofertas' %} aria-current="page"{% endif %}>{{ promo.nome }}</a>{% endif %}
+      {% if promo %}<a href="{{ b }}/ofertas/" class="nav-ofertas promo-tema-{{ promo.tema }}"{% if cat_atual == 'ofertas' %} aria-current="page"{% endif %}>{% if promo.tema == 'natal' %}<span class="gorro" aria-hidden="true"></span><span class="pisca" aria-hidden="true"></span>{% endif %}{{ promo.nome }}</a>{% endif %}
       <a href="{{ b }}/guia-de-compras/" class="nav-compras"{% if cat_atual == 'guia-de-compras' or cat_atual in compras %} aria-current="page"{% endif %}>Guia de compras</a>
       <a href="{{ b }}/sobre/" class="menu-extra">Sobre o site</a>
     </nav>

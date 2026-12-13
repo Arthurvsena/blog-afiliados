@@ -287,3 +287,26 @@ main > nav.vitrine { padding-top: 8px; padding-bottom: 8px; }
   .oferta-campanha { padding-inline: 12px; }
   .oferta-barra .btn-comprar { margin-left: 0; }
 }
+
+/* botão "Natal" do menu: vermelho, letra branca em negrito, gorro do Papai Noel e pisca-pisca */
+.editorias .nav-ofertas.promo-tema-natal { position: relative; background: #d71f2b; color: #fff !important; font-weight: 800;
+  margin: 6px 10px 6px 14px; padding-inline: 14px !important; overflow: visible; border-radius: 999px !important; box-shadow: 0 0 12px rgba(215,31,43,.55); }
+.nav-ofertas.promo-tema-natal:hover { filter: brightness(1.12); }
+.nav-ofertas .gorro { position: absolute; top: -13px; left: -11px; width: 26px; height: 22px; transform: rotate(-24deg); pointer-events: none; z-index: 2;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 44'%3E%3Cpath d='M8 33 C12 14 26 4 40 8 C46 10 48 16 47 24 C42 18 36 17 33 21 C30 25 30 29 31 33 Z' fill='%23d71f2b'/%3E%3Cpath d='M40 8 C46 10 48 16 47 24 L44 26 C44 19 42 14 38 12 Z' fill='%23a3121c'/%3E%3Crect x='4' y='30' width='32' height='10' rx='5' fill='%23fff'/%3E%3Ccircle cx='47' cy='27' r='5' fill='%23fff'/%3E%3C/svg%3E") no-repeat center / contain;
+  filter: drop-shadow(0 1px 1px rgba(0,0,0,.35)); }
+.nav-ofertas .pisca { position: absolute; inset: -6px; border-radius: 999px; padding: 4px; pointer-events: none;
+  background:
+    radial-gradient(circle, #ff3b3b 0 2.2px, transparent 2.8px) 0 0 / 27px 8px,
+    radial-gradient(circle, #22c55e 0 2.2px, transparent 2.8px) 9px 0 / 27px 8px,
+    radial-gradient(circle, #ffd60a 0 2.2px, transparent 2.8px) 18px 0 / 27px 8px;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  filter: drop-shadow(0 0 3px rgba(255,230,120,.9)); animation: pisca-natal 1.2s steps(1) infinite; }
+@keyframes pisca-natal {
+  0%   { background-position: 0 0, 9px 0, 18px 0; }
+  33%  { background-position: 9px 0, 18px 0, 0 0; }
+  66%  { background-position: 18px 0, 0 0, 9px 0; }
+}
+@media (prefers-reduced-motion: reduce) { .nav-ofertas .pisca { animation: none; } }
+@media (max-width: 900px) { .editorias .nav-ofertas.promo-tema-natal { margin: 14px 8px 6px; text-align: center; } }
