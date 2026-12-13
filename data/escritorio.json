@@ -62,8 +62,8 @@
       "tarefa": "Escrevi 14 roteiros novos do Segura Aí 3D"
     },
     "seg_publicador": {
-      "status": "erro",
-      "tarefa": "Chrome indisponível"
+      "status": "ok",
+      "tarefa": "Publiquei: botão T do DR (13/12 12:15); 21 vídeos reprovados pelo conferente"
     },
     "marketing": {
       "status": "ok",
@@ -81,11 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-01",
-      "agente": "atualizador",
-      "texto": "Propostas: iPhone 11, PS4 e Galaxy A07"
-    },
     {
       "data": "2026-12-01",
       "agente": "seg_animador",
@@ -380,6 +375,11 @@
       "data": "2026-12-13",
       "agente": "seg_testador",
       "texto": "Testando gancho × duração; legenda, hashtags e horário empataram (sem vencedor)"
+    },
+    {
+      "data": "2026-12-13",
+      "agente": "seg_publicador",
+      "texto": "Publiquei: botão T do DR (13/12 12:15); 21 vídeos reprovados pelo conferente"
     }
   ]
 }

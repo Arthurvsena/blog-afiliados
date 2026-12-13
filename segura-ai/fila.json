@@ -584,7 +584,7 @@
   },
   {
    "slug": "dr-botao-teste",
-   "status": "produzido",
+   "status": "publicado",
    "produzido": "2026-12-12",
    "release": "segura-2026-12-12",
    "voz": "gemini:Orus",
@@ -592,7 +592,8 @@
     "gancho": "desafio",
     "duracao": "curto",
     "legenda": "curta",
-    "hashtags": "amplas"
+    "hashtags": "amplas",
+    "horario": "12:15"
    }
   },
   {
