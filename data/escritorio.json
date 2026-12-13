@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-12T07:46",
+  "ultima_execucao": "2026-12-13T07:46",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Coordenei o dia: 5 notícias, 1 tutorial, 1 análise e uma atualização."
+      "tarefa": "Coordenei a rotina: 5 notícias, 1 tutorial e 1 análise no ar, tudo revisado."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Trouxe 5 notícias com fonte (Wrap-Up do PlayStation, Helô do Meu INSS, apps mais baixados, thumbnails do YouTube, Quick Share)."
+      "tarefa": "Achei 5 notícias de hoje com fontes: beta de Monster Hunter, alerta de golpe do WhatsApp, anúncios no ChatGPT, GPT-6.3 Astra e o DLC de Resident Evil."
     },
     "curador": {
       "status": "ocioso",
-      "tarefa": "Não fui chamado: nenhum subnicho está com menos de 3 produtos ativos."
+      "tarefa": "Não fui chamado: não houve gatilho novo e os pedidos de produto seguem em sugestoes_produtos.md."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi as 5 notícias, o tutorial do golpe do falso advogado no Pix e a análise PS5 Slim ou fat; o guia do teclado branco ficou sem produtos."
+      "tarefa": "Escrevi cinco notícias, o tutorial do golpe do Pix agendado e a análise do PlayStation VR2."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 7 posts novos e liguei cada um a posts antigos com links de volta."
+      "tarefa": "Ajustei títulos, descrições e links internos dos sete posts e tirei o valor em reais da análise do VR2."
     },
     "atualizador": {
-      "status": "ok",
-      "tarefa": "Atualizei a análise do Nintendo Switch 2 com o termo no H2 e no FAQ."
+      "status": "ocioso",
+      "tarefa": "Conferi o post de teclados mecânicos e ele já estava em ordem, sem mudança."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto real e capa nos 7 posts novos e organizei os blocos visuais."
+      "tarefa": "Coloquei foto, capa e componentes nos sete posts de hoje."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Pus headsets ativos no post do PS5 Slim e dois mouses no guia do mouse branco."
+      "tarefa": "Liguei a análise do VR2 a dois headsets do catálogo; nas notícias não forcei venda."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei nota às pautas e escrevi os textos de rede dos 7 posts."
+      "tarefa": "Dei as notas de potencial e escrevi os textos de redes dos sete posts."
     },
     "produtor": {
       "status": "ok",
@@ -81,36 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-01",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: panela-esquecida pano-no-fogao "
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "seg_publicador",
-      "texto": "Chrome indisponível"
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "seg_testador",
-      "texto": "Testando gancho × duração; nenhum vencedor (vídeos param em 116–140 views)"
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "seg_publicador",
-      "texto": "Publiquei: Panela esquecida (03/12 19:15) e Pano no fogão (04/12 12:15)"
-    },
-    {
-      "data": "2026-12-02",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: gas-cheiro-interruptor incendio-eletrico-agua "
-    },
     {
       "data": "2026-12-02",
       "agente": "seg_narrador",
@@ -380,6 +350,36 @@
       "data": "2026-12-13",
       "agente": "seg_publicador",
       "texto": "Publiquei: botão T do DR (13/12 12:15); 21 vídeos reprovados pelo conferente"
+    },
+    {
+      "data": "2026-12-13",
+      "agente": "pesquisador",
+      "texto": "Fechei as 5 notícias do dia com fontes confirmadas."
+    },
+    {
+      "data": "2026-12-13",
+      "agente": "redator",
+      "texto": "Escrevi 5 notícias, 1 tutorial e 1 análise."
+    },
+    {
+      "data": "2026-12-13",
+      "agente": "seo",
+      "texto": "Revisei os 7 posts de hoje."
+    },
+    {
+      "data": "2026-12-13",
+      "agente": "vendas",
+      "texto": "Liguei a análise do VR2 ao guia de headsets."
+    },
+    {
+      "data": "2026-12-13",
+      "agente": "designer",
+      "texto": "Fotos e capas dos 7 posts."
+    },
+    {
+      "data": "2026-12-13",
+      "agente": "viral",
+      "texto": "Notas e textos de redes dos 7 posts."
     }
   ]
 }

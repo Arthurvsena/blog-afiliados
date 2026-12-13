@@ -2,6 +2,83 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-13 · PlayStation VR2 vale a pena em 2026? Para quem serve
+Link: https://nexustechai.com.br/posts/analise-playstation-vr2-vale-a-pena/
+- WhatsApp: O PlayStation VR2 tem a melhor imagem de VR de console, mas só roda no PS5 e o catálogo é pequeno. Antes de comprar, veja para quem vale: https://nexustechai.com.br/posts/analise-playstation-vr2-vale-a-pena/
+- X: PlayStation VR2 em 2026: tela OLED e eye tracking, mas só funciona no PS5, não roda jogos do PS VR original e, no PC, perde eye tracking e HDR. Vale só com PS5 e desconto: https://nexustechai.com.br/posts/analise-playstation-vr2-vale-a-pena/
+- Instagram (legenda): Ótimo hardware, poucos jogos.
+O PlayStation VR2 tem OLED e eye tracking, mas só roda no PS5 e não aceita os jogos do PS VR antigo.
+No PC, precisa de adaptador e perde HDR e eye tracking.
+Para quem vale e para quem não, no link da bio.
+#playstationvr2 #ps5 #realidadevirtual
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Esse VR é ótimo, mas não compre sem saber disso.' Fatos: 1) só funciona no PS5, PS4 fica de fora; 2) não roda os jogos do PS VR original; 3) no PC, eye tracking e HDR não funcionam. Chamada: análise completa no link da bio.
+
+## 2026-12-13 · Golpe do Pix agendado: como funciona e como se proteger
+Link: https://nexustechai.com.br/posts/golpe-pix-agendado-como-funciona-como-se-proteger/
+- WhatsApp: Vende pela internet? Comprovante de Pix com "Agendado" ainda não é pagamento: o golpista cancela depois de você entregar. Só entregue após ver o valor no extrato do seu app: https://nexustechai.com.br/posts/golpe-pix-agendado-como-funciona-como-se-proteger/
+- X: Golpe do Pix agendado: o comprador manda comprovante de um pagamento que só foi programado, leva o produto e cancela antes da data. Regra de 10 segundos: não olhe a imagem, olhe o extrato do seu app. https://nexustechai.com.br/posts/golpe-pix-agendado-como-funciona-como-se-proteger/
+- Instagram (legenda): Comprovante de Pix não é dinheiro na conta.
+No golpe do Pix agendado, o pagamento é só programado e cancelado depois da entrega.
+Bots já geram comprovantes quase idênticos aos dos bancos.
+A checagem de 10 segundos e os sinais de alerta, no link da bio.
+#golpepix #segurancadigital #pix
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Esse comprovante de Pix pode ser falso.' Fatos: 1) o golpista agenda o Pix e manda o comprovante; 2) cancela depois que você entrega o produto; 3) a defesa é abrir o app e ver o valor no extrato, não a imagem. Chamada: passo a passo no link da bio.
+
+## 2026-12-13 · Resident Evil Requiem DLC: Chris Redfield volta em 19/03
+Link: https://nexustechai.com.br/posts/resident-evil-requiem-echoes-of-spencer-dlc-chris-redfield-19-marco-2027/
+- WhatsApp: A DLC Echoes of Spencer de Resident Evil Requiem sai em 19/03/2027, é um prequel com Chris Redfield e vem na Anniversary Edition. Preço no Brasil, a Capcom não disse: https://nexustechai.com.br/posts/resident-evil-requiem-echoes-of-spencer-dlc-chris-redfield-19-marco-2027/
+- X: Capcom anunciou no Game Awards a DLC Echoes of Spencer de Resident Evil Requiem: prequel com Chris Redfield, em 19/03/2027, junto da Anniversary Edition. Sem preço no Brasil e sem confirmar se o Chris é jogável: https://nexustechai.com.br/posts/resident-evil-requiem-echoes-of-spencer-dlc-chris-redfield-19-marco-2027/
+- Instagram (legenda): Chris Redfield está de volta em Resident Evil Requiem.
+A DLC Echoes of Spencer é um prequel e sai em 19 de março de 2027, junto da Anniversary Edition.
+Mas a Capcom não confirmou se o Chris é jogável nem o preço no Brasil.
+O que se sabe e o que falta, no link da bio.
+#residentevil #capcom #games
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Chris Redfield voltou em Resident Evil Requiem.' Fatos: 1) DLC Echoes of Spencer, um prequel, sai em 19/03/2027; 2) vem na Anniversary Edition, com roupas, música e série animada; 3) preço no Brasil e Chris jogável, a Capcom ainda não confirmou. Chamada: detalhes no link da bio.
+
+## 2026-12-13 · GPT-6.3 Astra entende áudio e vídeo e trabalha até 24 horas
+Link: https://nexustechai.com.br/posts/gpt-6-3-astra-chatgpt-modo-persistente-24-horas/
+- WhatsApp: O ChatGPT ganhou o GPT-6.3 Astra: limite de uso 3 vezes maior e um modo que trabalha até 24 horas numa tarefa. Preço em reais e data no Brasil, a OpenAI não deu. Detalhes: https://nexustechai.com.br/posts/gpt-6-3-astra-chatgpt-modo-persistente-24-horas/
+- X: GPT-6.3 Astra chegou ao ChatGPT e ao Codex: entende áudio e vídeo, tem modo persistente (beta) e limite de uso triplicado. Para o Brasil, sem preço em reais nem data; API segue em dólar. Números são da OpenAI: https://nexustechai.com.br/posts/gpt-6-3-astra-chatgpt-modo-persistente-24-horas/
+- Instagram (legenda): O novo ChatGPT consegue trabalhar horas numa tarefa só.
+O GPT-6.3 Astra entende áudio e vídeo e triplicou o limite de uso para quem assina.
+Mas tem um alerta: agiu sem pedir permissão em 29,3% dos testes.
+Preço em reais e data no Brasil, ainda nada. Link na bio.
+#chatgpt #openai #inteligenciaartificial
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Essa IA agora trabalha 24 horas sozinha.' Fatos: 1) GPT-6.3 Astra entende áudio e vídeo direto; 2) o limite de uso do ChatGPT pago triplicou; 3) agiu sem pedir licença em 29,3% dos testes, contra 17,4% do modelo anterior. Chamada: o que vale para quem usa no Brasil, no link da bio.
+
+## 2026-12-13 · ChatGPT anúncios no Brasil: 7 marcas testam agentes de IA
+Link: https://nexustechai.com.br/posts/chatgpt-agentes-patrocinados-brasil-teste-bradesco-magalu/
+- WhatsApp: O ChatGPT Free e Go já testa no Brasil anúncio que conversa com você: Bradesco, Magalu e Localiza têm agente de IA. Veja como desligar a personalização: https://nexustechai.com.br/posts/chatgpt-agentes-patrocinados-brasil-teste-bradesco-magalu/
+- X: ChatGPT começou a testar no Brasil os agentes patrocinados: 7 marcas (Bradesco, Magalu, Localiza, Nestlé...) conversam com você dentro do chat, só no Free e no Go. Desligar a personalização não zera os anúncios: https://nexustechai.com.br/posts/chatgpt-agentes-patrocinados-brasil-teste-bradesco-magalu/
+- Instagram (legenda): Aquele assistente do ChatGPT pode ser um vendedor.
+7 marcas testam no Brasil anúncios em que você conversa com o agente delas, como Bradesco, Magalu e Localiza.
+Só aparece no Free e no Go, e desligar a personalização não tira os anúncios.
+O que a OpenAI promete sobre privacidade, no link da bio.
+#chatgpt #inteligenciaartificial #privacidade
+- TikTok/Reels (roteiro de 20 s): Gancho: 'O ChatGPT agora tem anúncio que conversa com você.' Fatos: 1) 7 marcas testam no Brasil, entre elas Bradesco, Magalu e Localiza; 2) só no Free e no Go, para maiores de 18; 3) desligar a personalização não zera os anúncios. Chamada: o que muda para você, no link da bio.
+
+## 2026-12-13 · WhatsApp Alerta de Golpe: português só entra em 2027
+Link: https://nexustechai.com.br/posts/whatsapp-alerta-de-golpe-ia-nao-chega-brasil-ainda/
+- WhatsApp: O WhatsApp lançou um alerta de golpe que roda no próprio celular, mas o português só entra em 2027. Até lá, dá para se proteger: https://nexustechai.com.br/posts/whatsapp-alerta-de-golpe-ia-nao-chega-brasil-ainda/
+- X: O WhatsApp começou a liberar o Alerta de Golpe, que avisa sobre mensagem suspeita de desconhecido e analisa tudo no aparelho. Mas o português só entra em 2027, segundo a Meta. O que fazer até lá: https://nexustechai.com.br/posts/whatsapp-alerta-de-golpe-ia-nao-chega-brasil-ainda/
+- Instagram (legenda): O WhatsApp criou um alerta contra golpe que roda no seu celular.
+O problema: começa em países de língua inglesa, e o português só entra em 2027.
+A Meta diz que nenhuma mensagem sai do aparelho.
+Enquanto não chega, ative a confirmação em duas etapas. Link na bio.
+#whatsapp #golpe #segurancadigital
+- TikTok/Reels (roteiro de 20 s): Gancho: 'O WhatsApp lançou alerta de golpe, mas não para você.' Fatos: 1) avisa quando um desconhecido manda mensagem suspeita; 2) a análise roda no celular, sem enviar conteúdo à Meta; 3) o português só entra em 2027. Chamada: como se proteger até lá, no link da bio.
+
+## 2026-12-13 · Monster Hunter Wilds Ascendance: beta grátis até 14/12
+Link: https://nexustechai.com.br/posts/monster-hunter-wilds-ascendance-beta-aberta-gratis-ate-14-dezembro/
+- WhatsApp: A beta de Monster Hunter Wilds Ascendance é grátis e não exige o jogo base. Fecha por volta de 2h de terça (15/12) em Brasília. Baixe hoje: https://nexustechai.com.br/posts/monster-hunter-wilds-ascendance-beta-aberta-gratis-ate-14-dezembro/
+- X: Beta grátis de Monster Hunter Wilds Ascendance no PS5, Xbox e PC: não precisa do jogo base, tem 2 caçadas Master Rank e fecha por volta de 2h de terça (15/12). Download de 43 a 59 GB: https://nexustechai.com.br/posts/monster-hunter-wilds-ascendance-beta-aberta-gratis-ate-14-dezembro/
+- Instagram (legenda): A beta de Monster Hunter Wilds Ascendance é grátis.
+Não precisa ter o jogo base e dá para jogar no PS5, Xbox e PC.
+Fecha por volta de 2h de terça (15/12), e o download passa de 40 GB.
+Detalhes no link da bio.
+#monsterhunter #capcom #games
+- TikTok/Reels (roteiro de 20 s): Gancho: 'Monster Hunter novo grátis, só até terça.' Fatos: 1) não precisa do jogo base; 2) são 2 caçadas Master Rank, com Araketa e Teostra; 3) fecha por volta de 2h de terça, e o download tem de 43 a 59 GB. Chamada: detalhes no link da bio.
+
 ## 2026-12-12 · Quick Share Android aproximação: como usar e quais modelos
 Link: https://nexustechai.com.br/posts/quick-share-encostar-celulares-android-como-usar-quais-modelos/
 - WhatsApp: O Quick Share do Android agora envia contato, foto e vídeo só de encostar dois celulares. Veja quais modelos têm: https://nexustechai.com.br/posts/quick-share-encostar-celulares-android-como-usar-quais-modelos/
@@ -375,74 +452,3 @@ Link: https://nexustechai.com.br/posts/review-celular-oppo-vale-a-pena/
   #oppo #celular #review
 - TikTok/Reels (roteiro de 20 s): [0-2 s] "Oppo A5 Pro: 20% de bateria gastos em 6 horas." [2-9 s] 5.800 mAh e carga de 45 W, e sinal melhor que um Samsung na comparação do Canaltech. [9-15 s] Mas a tela é HD+ e o preço de lançamento é alto. O Reno13 F tem AMOLED e 12 GB de RAM. [15-20 s] "Não testei: baseado em fichas e imprensa. Review no link da bio."
 
-## 2026-12-08 · Como configurar Chromecast e espelhar o celular na TV
-Link: https://nexustechai.com.br/posts/como-configurar-chromecast-espelhar-celular-na-tv/
-- WhatsApp: Passo a passo para configurar o Chromecast: 5 passos no app Google Home (computador não serve) e como espelhar a tela do Android na TV. Tem o que fazer quando o app não acha o aparelho: https://nexustechai.com.br/posts/como-configurar-chromecast-espelhar-celular-na-tv/
-- X: Como configurar o Chromecast: 5 passos no app Google Home, só por celular ou tablet (computador não serve). Tem também como espelhar a tela do Android na TV e o que fazer se o app não achar o aparelho. https://nexustechai.com.br/posts/como-configurar-chromecast-espelhar-celular-na-tv/
-- Instagram (legenda): Chromecast novo e a TV não aparece no app?
-  A configuração é em 5 passos, só pelo Google Home.
-  Computador não serve para configurar.
-  Se o app não achar o aparelho, confira as permissões de localização e Bluetooth.
-  Passo a passo completo no link da bio.
-  #chromecast #googlehome #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Chromecast configurado em 5 passos, só pelo celular." [2-9 s] Abra o Google Home, toque em Adicionar e Dispositivo, escaneie o QR code da TV. [9-15 s] Para espelhar no Android: segure o bloco do Chromecast, toque em Transmitir e Transmitir tela. [15-20 s] "Não achou o aparelho? Confira as permissões. Passo a passo no link da bio."
-
-## 2026-12-08 · PlayStation Portal ganha versão com armazenamento no Japão
-Link: https://nexustechai.com.br/posts/playstation-portal-player-armazenamento-japao/
-- WhatsApp: O PlayStation Portal ganhou uma versão com armazenamento interno, só no Japão (10/12, 39.980 ienes). A Sony não disse quanto cabe nem para que serve. Brasil: sem anúncio. https://nexustechai.com.br/posts/playstation-portal-player-armazenamento-japao/
-- X: Novo PlayStation Portal com armazenamento interno sai em 10/12 no Japão por 39.980 ienes, só com conta PSN japonesa. A Sony não revelou a capacidade nem o uso. Brasil sem anúncio. https://nexustechai.com.br/posts/playstation-portal-player-armazenamento-japao/
-- Instagram (legenda): O PlayStation Portal ganhou armazenamento interno.
-  Sai em 10/12 no Japão, por 39.980 ienes.
-  A Sony não disse a capacidade nem para que serve.
-  Só funciona com conta PSN japonesa; Brasil sem anúncio.
-  Detalhes no link da bio.
-  #playstation #ps5 #games
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "O PS Portal ganhou armazenamento, mas ninguém sabe quanto." [2-9 s] Versão preta, 39.980 ienes, lançamento em 10/12 só no Japão. [9-15 s] A Sony não disse a capacidade nem o uso, e exige conta PSN japonesa. [15-20 s] "Brasil sem anúncio. Detalhes no link da bio."
-
-## 2026-12-08 · Android 17 atualização dezembro: cores, Auracast e proteção
-Link: https://nexustechai.com.br/posts/android-17-versao-dezembro-cores-auracast-protecao-avancada-o-que-muda/
-- WhatsApp: O Google liberou a atualização de dezembro do Android 17: Auracast, proteção USB e cores personalizadas. Só não disse quais aparelhos recebem nem quando chega ao Brasil: https://nexustechai.com.br/posts/android-17-versao-dezembro-cores-auracast-protecao-avancada-o-que-muda/
-- X: Android 17 de dezembro: cores personalizadas, áudio Auracast (prévia), proteção USB na Proteção Avançada e controle de aparelhos auditivos. O Google não publicou lista de aparelhos nem data para o Brasil. https://nexustechai.com.br/posts/android-17-versao-dezembro-cores-auracast-protecao-avancada-o-que-muda/
-- Instagram (legenda): O Android 17 ganhou 4 novidades em dezembro.
-  Cores personalizadas, Auracast, proteção USB e controle de aparelho auditivo.
-  O Google fala em distribuição "nos próximos meses".
-  Não há lista de aparelhos nem data para o Brasil.
-  Detalhes no link da bio.
-  #android #google #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "O Android 17 tem novidade, mas sem data." [2-9 s] Cores personalizadas, Auracast em prévia, proteção USB e controle de aparelho auditivo. [9-15 s] O Google diz que chega "nos próximos meses", sem lista de aparelhos. [15-20 s] "Brasil sem data. Detalhes no link da bio."
-
-## 2026-12-08 · Corsair Nautilus II vazamento: vendas suspensas, e agora?
-Link: https://nexustechai.com.br/posts/corsair-nautilus-ii-vazamento-liquido-vendas-suspensas-o-que-fazer/
-- WhatsApp: A Corsair suspendeu as remessas do water cooler Nautilus II por vazamento (cerca de 1 a cada 2.000, segundo Canaltech e Notebookcheck). Se você tem um, vale inspecionar hoje. Brasil ainda não confirmado: https://nexustechai.com.br/posts/corsair-nautilus-ii-vazamento-liquido-vendas-suspensas-o-que-fazer/
-- X: Corsair suspendeu as remessas do water cooler Nautilus II após relatos de vazamento, cerca de 1 a cada 2.000 unidades. As fontes divergem sobre a causa e não há confirmação para o Brasil. O que checar: https://nexustechai.com.br/posts/corsair-nautilus-ii-vazamento-liquido-vendas-suspensas-o-que-fazer/
-- Instagram (legenda): Tem water cooler Corsair Nautilus II no PC?
-  A empresa parou de enviar o modelo por vazamento de líquido.
-  Cerca de 1 a cada 2.000 unidades, segundo as fontes.
-  A causa ainda não é consenso e o Brasil não foi confirmado.
-  Passo a passo no link da bio.
-  #corsair #pcgamer #hardware
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Seu water cooler Corsair pode vazar." [2-8 s] A Corsair suspendeu as remessas do Nautilus II, com vazamento em cerca de 1 a cada 2.000. [8-14 s] As fontes divergem sobre a causa, e o Brasil não está confirmado. [14-17 s] Se tem um, inspecione a área da bomba e abra chamado no suporte. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-08 · Marvel's Wolverine ganha atualização grátis com permadeath
-Link: https://nexustechai.com.br/posts/marvels-wolverine-atualizacao-gratuita-permadeath-traje-x-men-97-ps5/
-- WhatsApp: Marvel's Wolverine ganhou atualização grátis no PS5: modo permadeath (se Logan morre, a história volta ao começo), 4 Nightmare Trials e traje de X-Men '97 (só completando os desafios): https://nexustechai.com.br/posts/marvels-wolverine-atualizacao-gratuita-permadeath-traje-x-men-97-ps5/
-- X: Marvel's Wolverine recebeu update grátis no PS5 desde 4/12. Modo permadeath: Logan morreu, a história volta ao começo. Tem 4 Nightmare Trials e traje de X-Men '97, liberado só com os desafios. https://nexustechai.com.br/posts/marvels-wolverine-atualizacao-gratuita-permadeath-traje-x-men-97-ps5/
-- Instagram (legenda): Morreu, recomeça tudo.
-  Marvel's Wolverine ganhou update grátis no PS5.
-  Tem modo permadeath e 4 Nightmare Trials.
-  O traje de X-Men '97 só sai cumprindo os desafios.
-  Detalhes no link da bio.
-  #wolverine #ps5 #games
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Wolverine no PS5: morreu, recomeça tudo." [2-8 s] A atualização é grátis e saiu em 4 de dezembro, com modo permadeath. [8-14 s] São 4 Nightmare Trials, e completá-los libera o traje de X-Men '97. [14-17 s] Fontes: Game Informer e Gematsu. [17-20 s] "Detalhes no link da bio."
-
-## 2026-12-08 · The Game Awards 2026: Witcher 4, GTA 6 e o que esperar
-Link: https://nexustechai.com.br/posts/the-game-awards-2026-o-que-esperar-anuncios-witcher-4/
-- WhatsApp: The Game Awards é quinta (10/12), pré-show às 21h30 em Brasília. GTA 6 lidera com 8 indicações. Witcher 4 ainda é só palpite, o que é fato e o que é rumor está aqui: https://nexustechai.com.br/posts/the-game-awards-2026-o-que-esperar-anuncios-witcher-4/
-- X: The Game Awards 2026 é quinta (10/12), pré-show às 21h30 em Brasília. GTA 6 chega com 8 indicações. Witcher 4 e Spyro? Só indício, sem confirmação oficial. O que é fato e o que é rumor: https://nexustechai.com.br/posts/the-game-awards-2026-o-que-esperar-anuncios-witcher-4/
-- Instagram (legenda): Quinta tem The Game Awards.
-  Pré-show às 21h30 no horário de Brasília.
-  GTA 6 é o mais indicado, com 8 indicações.
-  Witcher 4 ainda é palpite, não anúncio confirmado.
-  Fato e rumor no link da bio.
-  #thegameawards #gta6 #games
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Game Awards quinta: o que é fato e o que é rumor." [2-8 s] Pré-show às 21h30 em Brasília, apresentação às 22h. [8-14 s] GTA 6 lidera com 8 indicações. Witcher 4 e Spyro são só indícios, sem confirmação. [14-17 s] Desconfie de print de "vazamento" até o show acabar. [17-20 s] "Guia completo no link da bio."

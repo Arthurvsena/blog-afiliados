@@ -9207,9 +9207,10 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Variação real de busca sem post, cauda longa de segurança.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-11",
-    "viral": 4
+    "viral": 4,
+    "post": "golpe-pix-agendado-como-funciona-como-se-proteger"
   },
   {
     "id": "analise-iphone-15-vale-a-pena-em-2026",
@@ -9244,9 +9245,10 @@
     "tipo": "analise",
     "produtos_necessarios": 0,
     "motivo": "Termo no Google e no ML (compra e pesquisa) sem post.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-11",
-    "viral": 3
+    "viral": 3,
+    "post": "analise-playstation-vr2-vale-a-pena"
   },
   {
     "id": "analise-playstation-slim-ou-fat-qual-ps5",
@@ -9478,5 +9480,150 @@
     "criada": "2026-12-12",
     "viral": 4,
     "post": "quick-share-encostar-celulares-android-como-usar-quais-modelos"
+  },
+  {
+    "id": "whatsapp-alerta-de-golpe-ia-nao-chega-brasil-ainda",
+    "titulo": "WhatsApp lança Alerta de Golpe com IA, mas o Brasil ainda fica de fora",
+    "palavra_chave": "whatsapp alerta de golpe",
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/whatsapp-comeca-a-mostrar-alerta-de-mensagens-com-sinais-de-golpe/"
+      },
+      {
+        "nome": "Mobile Time",
+        "url": "https://www.mobiletime.com.br/noticias/09/12/2026/whatsapp-scam-alert/"
+      },
+      {
+        "nome": "Oficina da Net",
+        "url": "https://www.oficinadanet.com.br/whatsapp/74743-whatsapp-alerta-golpe"
+      }
+    ],
+    "motivo": "Recurso opcional, análise no aparelho, liberado em 8/12 em países de língua inglesa; Meta diz que o português entra em 2027. Ligar a tutoriais de golpe no WhatsApp.",
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "status": "publicada",
+    "prioridade": "hoje",
+    "criada": "2026-12-13",
+    "secundarias": [],
+    "viral": 4,
+    "post": "whatsapp-alerta-de-golpe-ia-nao-chega-brasil-ainda"
+  },
+  {
+    "id": "gpt-6-3-astra-chatgpt-modo-persistente-24-horas",
+    "titulo": "OpenAI lança o GPT-6.3 Astra: entende áudio e vídeo e trabalha até 24 horas",
+    "palavra_chave": "gpt-6.3 astra",
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "DataCamp",
+        "url": "https://www.datacamp.com/pt/blog/gpt-6-3-astra"
+      },
+      {
+        "nome": "Android Headlines",
+        "url": "https://www.androidheadlines.com/2026/12/openai-gpt-6-3-astra-persistent-mode-features.html"
+      },
+      {
+        "nome": "Digital Trends",
+        "url": "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/"
+      }
+    ],
+    "motivo": "Lançado em 11/12 no ChatGPT, Codex e API (Plus, Pro, Business, Edu, Enterprise). Modo persistente é beta; números de desempenho são da OpenAI. Sem data específica para o Brasil. Ligar ao post do GPT-6.2 Astra.",
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "status": "publicada",
+    "prioridade": "hoje",
+    "criada": "2026-12-13",
+    "secundarias": [],
+    "viral": 4,
+    "post": "gpt-6-3-astra-chatgpt-modo-persistente-24-horas"
+  },
+  {
+    "id": "chatgpt-agentes-patrocinados-brasil-teste-bradesco-magalu",
+    "titulo": "ChatGPT testa anúncios em que você conversa com o agente da marca no Brasil",
+    "palavra_chave": "chatgpt anúncios brasil",
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-testa-anuncios-com-chatbots-de-marcas-no-brasil/"
+      },
+      {
+        "nome": "Meio & Mensagem",
+        "url": "https://www.meioemensagem.com.br/midia/chatgpt-testa-agentes-patrocinados-com-7-marcas-no-brasil"
+      },
+      {
+        "nome": "Propmark",
+        "url": "https://propmark.com.br/digital/anunciantes-iniciam-testes-com-agentes-de-ia-no-chatgpt/"
+      }
+    ],
+    "motivo": "Teste alfa desde 7/12, 7 marcas (Bradesco, Bradesco Seguros, Electrolux, Localiza, Magazine Luiza, Nestlé, Volkswagen), planos Free e Go, 18+. Afeta muito usuário brasileiro; datas de início divergem um dia entre veículos.",
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "status": "publicada",
+    "prioridade": "hoje",
+    "criada": "2026-12-13",
+    "secundarias": [],
+    "viral": 4,
+    "post": "chatgpt-agentes-patrocinados-brasil-teste-bradesco-magalu"
+  },
+  {
+    "id": "monster-hunter-wilds-ascendance-beta-aberta-gratis-ate-14-dezembro",
+    "titulo": "Monster Hunter Wilds: Ascendance tem beta aberta grátis até 14 de dezembro",
+    "palavra_chave": "monster hunter wilds ascendance beta",
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Gematsu",
+        "url": "https://gematsu.com/2026/12/monster-hunter-wilds-expansion-ascendance-open-beta-test-now-available-for-ps5-xbox-series-and-pc"
+      },
+      {
+        "nome": "Wccftech",
+        "url": "https://wccftech.com/capcom-opens-the-doors-to-monster-hunter-wilds-ascendance-today-as-open-beta-is-announced-during-the-game-awards-for-pc-playstation-5-and-xbox/"
+      },
+      {
+        "nome": "Player.One",
+        "url": "https://www.player.one/monster-hunter-wilds-ascendance-free-beta-adds-two-hunts-new-weapon-abilities-free-rewards-164811"
+      }
+    ],
+    "motivo": "Beta no PS5, Xbox Series e PC de 11 a 14/12 (horário ET). Sem data nem preço da expansão (2027); a data de 21/01 NÃO está confirmada, não usar. Notícia urgente, expira em 14/12.",
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "status": "publicada",
+    "prioridade": "hoje",
+    "criada": "2026-12-13",
+    "secundarias": [],
+    "viral": 4,
+    "post": "monster-hunter-wilds-ascendance-beta-aberta-gratis-ate-14-dezembro"
+  },
+  {
+    "id": "resident-evil-requiem-echoes-of-spencer-dlc-chris-redfield-19-marco-2027",
+    "titulo": "Resident Evil Requiem ganha DLC com Chris Redfield em 19 de março de 2027",
+    "palavra_chave": "resident evil requiem dlc",
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/resident-evil-requiem-dlc-echoes-of-spencer-announced"
+      },
+      {
+        "nome": "Game Informer",
+        "url": "https://gameinformer.com/2026/12/10/chris-redfield-returns-in-march-resident-evil-requiem-dlc-anthology-series-to-follow"
+      },
+      {
+        "nome": "Nintendo Wire",
+        "url": "https://nintendowire.com/news/2026/12/10/chris-redfield-returns-in-resident-evil-requiems-echoes-of-spencer-dlc-coming-march-2027/"
+      }
+    ],
+    "motivo": "Anunciado no The Game Awards 2026 (10/12): Echoes of Spencer sai junto da Anniversary Edition em 19/03/2027 (PC, PS5, Xbox, Switch 2). Capcom não disse se exige o jogo base; sem preço. Ligar ao post Golden Joystick.",
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "status": "publicada",
+    "prioridade": "hoje",
+    "criada": "2026-12-13",
+    "secundarias": [],
+    "viral": 3,
+    "post": "resident-evil-requiem-echoes-of-spencer-dlc-chris-redfield-19-marco-2027"
   }
 ]
