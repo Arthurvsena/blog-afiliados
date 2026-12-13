@@ -95,6 +95,7 @@
 
   <h2>CANAL DO YOUTUBE</h2>
   <div class="stats" id="ytstats"></div>
+  <div class="yt" id="ytplacar"></div>
   <div class="yt" id="yt"></div>
 
   <h2>TIKTOK · SEGURA AÍ 3D</h2>
@@ -467,6 +468,21 @@ function paineis() {
     </table></div>
     <p class="vazio">Números do YouTube Studio, atualizados ${escY(Y.atualizado || '')}. Leitura da Luisa de ${escY(L.atualizado || '')}.</p>`
     : '<p class="vazio">&gt; Os números do canal entram na próxima rotina de visitas._</p>';
+
+  // ---- placar do canal: meta x real, dono de cada número e compromissos (data/canal_metas.json) ----
+  const PM = D.canal_metas || {}, MET = PM.metricas || {}, SEM = PM.semanas || [];
+  const ult = SEM[SEM.length - 1] || {}, apel = id => ((D.equipe || {})[id] || id);
+  document.getElementById('ytplacar').innerHTML = Object.keys(MET).length ? `
+    <h3>PLACAR DO CANAL (cada número tem um dono)</h3>
+    <div class="ytwrap"><table class="ytt"><tr><th>Métrica</th><th>Dono</th><th>Base</th><th>Meta</th><th>Última semana</th></tr>
+    ${Object.entries(MET).map(([k, m]) => { const r = (ult.real || {})[k], st = (ult.status || {})[k];
+      const cor = st === 'bateu' ? '#22b35e' : st === 'nao_bateu' ? '#ff5d73' : '#9aa0a8';
+      return `<tr><td>${escY(m.nome)}</td><td>${escY(apel(m.dono))}</td><td class="n">${num(m.base)}${escY(m.unidade === '%' ? '%' : '')}</td>
+        <td class="n">${num(m.meta)}${escY(m.unidade === '%' ? '%' : '')}</td>
+        <td class="n" style="color:${cor}">${r != null ? num(r) + (m.unidade === '%' ? '%' : '') : '—'} ${st === 'bateu' ? '✓' : st === 'nao_bateu' ? '✗' : ''}</td></tr>`; }).join('')}
+    </table></div>
+    <h3>COMPROMISSOS DA SEMANA</h3>${lista('faz', (PM.compromissos || []).slice(-6).map(c => `${apel(c.dono)} (${c.metrica}): ${c.mudanca}`))}
+    ${PM.diagnostico_inicial && !SEM.length ? `<p class="vazio">Diagnóstico de ${escY(PM.diagnostico_inicial.data)}: ${escY(PM.diagnostico_inicial.numeros)}</p>` : ''}` : '';
 
   const S = D.segura || {};
   document.getElementById('tkstats').innerHTML = [

@@ -49,6 +49,12 @@ taxa de cliques. Grave **`data/youtube.json`** (substitua o arquivo, mantendo o
  "historico": [{"dia": "AAAA-MM-DD", "visualizacoes_28d": 0, "inscritos_saldo_28d": 0}],
  "faltou": []}
 ```
+Depois abra `https://studio.youtube.com/channel/UCFFNejQflJHQNj6AAX026LQ/analytics/tab-content/period-default`
+(aba Conteúdo > Shorts) e leia com `get_page_text` o bloco **"Engajamento dos espectadores"**
+(% "Continuaram assistindo" e "Ignorado"), "Visualizações intencionais" e **"Como os espectadores acham
+seus Shorts"**; grave em `"shorts": {"continuaram_assistindo_pct": 0, "ignorado_pct": 0,
+"visualizacoes_intencionais": 0, "origens_pct": {"feed_shorts": 0, "pesquisa": 0}}`. São os números
+do placar do canal (`data/canal_metas.json`).
 `tipo` e `quadro` vêm de `data/videos.json` (case pelo título). Números
 brasileiros ("1.644", "62,1%") viram números (1644, 62.1). Acrescente o dia em
 `historico` (máximo 90). Se o Studio pedir login, registre em `faltou` e siga.

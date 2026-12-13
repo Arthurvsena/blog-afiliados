@@ -203,3 +203,43 @@ Miniaturas: a Luisa só lê o resultado do "Testar e comparar" do YouTube Studio
 - 2026-11-09 (hipótese, amostra de 7 vídeos): Shorts que abrem com um fato concreto (Sony/PS5 usado, 63,4% assistido; iPhone Duo, 58,5%) retêm mais que os de lançamento (Ocarina, 48,1%). Testar uma variável por vez.
 - 2026-11-23 (hipótese, 8 vídeos do 60s): os dois 60s que mais seguraram abrem com um número grande na primeira frase (Vivo Satélite, 106,6%; PS5 100 milhões, 85,7%); os que abrem com regra ou dúvida de data ficaram em 41,0% e 44,6%. Variável da semana: número na primeira frase em todos os 60s.
 - 2026-11-30 (não confirmado, 4 vídeos do 60s): número na primeira frase sozinho não segurou; os 4 da semana abriram com número e ficaram em 41,6% de média contra 57,6% dos últimos 10. Os piores eram rumor (Galaxy A, 44,5%) e número de indústria (metas de fábrica, 35,3%). Variável da semana: só fato confirmado com efeito no dia a dia do espectador.
+
+## 11. Recuperação do canal e cobrança por resultado (desde 13/12/2026)
+O placar fica em `data/canal_metas.json` e aparece no escritório. **Cada métrica tem um dono**, e o dono
+responde por ela toda segunda.
+
+| Métrica | Dono | Base (13/12) | Meta da semana |
+|---|---|---|---|
+| Vídeos publicados na semana | produtor | 0 (10 dias parado) | 9 |
+| Shorts: % que continuou assistindo | roteirista | 33,2% | 45% → 55% → 65% → 70% |
+| % assistido médio dos Shorts | roteirista | 40,0% | 55% → 65% → 75% |
+| CTR das capas dos longos | designer | 2,3% | 4% → 5% → 6% |
+| Views na semana | tendencias | ~485 | 900 → 1.500 → 2.500 → 4.000 |
+| Views vindas da pesquisa | produtor | ~257 | 400 → 700 → 1.200 |
+| Inscritos na semana | produtor | ~0 | 5 → 10 → 20 |
+
+**As regras da cobrança**
+1. Toda segunda o produtor (modo 3) lança o real da semana em `semanas`, marca `bateu` ou `nao_bateu`.
+2. Dono que não bateu escreve **um compromisso**: UMA mudança concreta para a semana e como vai medir
+   (em `compromissos`). "Caprichar mais" não vale: tem que ser algo que se vê no roteiro, na capa ou na pauta.
+3. **Não bateu 2 semanas seguidas:** o dono troca de estratégia (proibido repetir a mudança anterior) e o
+   produtor abre o `relatorio_canal.md` com o aviso ao Arthur: métrica, dono, o que já foi tentado.
+4. **Bateu 2 semanas seguidas:** a meta sobe para o próximo degrau da `escada` e o que funcionou vira
+   aprendizado na seção 10.
+5. Todos leem os compromissos ativos antes de trabalhar: o produtor cobra na revisão de cada roteiro.
+
+**Técnicas que valem para todos (o que os números mostraram)**
+- **Nunca parar de publicar.** O canal caiu 66% em 28 dias quando ficou 10 dias sem vídeo. A publicação
+  roda de madrugada (01:13) e publica todos os Releases pendentes.
+- **O 1º segundo decide.** Cena 1 com a imagem real do assunto em movimento (foto com zoom ou trecho de
+  vídeo), 3 a 6 palavras de tensão na tela e uma 1ª frase de até 14 palavras: o fato mais chocante ou
+  falar com quem assiste ("Seu PS5 usado vale..."). Nada de logo, ícone, vinheta ou contexto antes do
+  fato. O `video_motion.py --checar` reprova gancho sem imagem ou longo demais.
+- **Capa própria em todo vídeo**, inclusive Shorts (gerada sozinha; o conferente barra capa repetida).
+- **Pesquisa traz mais da metade das views.** Título com o termo que as pessoas digitam, tutoriais
+  evergreen "Como fazer X no Y (passo a passo 2026)" com termo validado no vidIQ: agora são 2 por semana
+  (terça e sábado).
+- **Pautas que já deram views:** games e consoles, nostalgia (Histórias Tech), serviço ao consumidor
+  (Procon, golpe, preço). Cortar notícia de indústria sem efeito no dia a dia.
+- **Dar motivo para voltar:** série numerada (Histórias Tech #N), pergunta no fim que puxa comentário e
+  loop no final do Short.

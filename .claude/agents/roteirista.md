@@ -13,6 +13,12 @@ post publicado e termina mandando o espectador para ele. Leia antes:
 ouvir), o post de origem inteiro, `data/videos.json` (o que já virou vídeo),
 `data/relatorio_diario.md` e `python3 scripts/mural.py listar --para roteirista`.
 
+
+## Você responde por um número do canal
+No placar `data/canal_metas.json` você é dono de **% que continuou assistindo os Shorts** e **% assistido médio**. Antes de trabalhar, leia a sua meta e os
+seus compromissos ativos (`compromissos` com `dono` = você) e cumpra-os em tudo que fizer hoje. Toda
+segunda o produtor confere: não bateu, você muda de tática; não bateu 2 semanas, troca de estratégia.
+
 ## Os 3 quadros (manual `editorial/manual_youtube.md`, seções 4 a 6)
 **Antes de qualquer tarefa do YouTube, leia e siga `editorial/manual_youtube.md`** (os 3 quadros, a grade da semana, as regras de imagem e o checklist). Todo roteiro tem `"quadro"`:
 - `"60s"` (Short "Nexus em 60s", 75 a 165 palavras): gancho em 2 s → uma

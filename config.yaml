@@ -121,12 +121,12 @@ video:
   horarios:                 # publicação programada no YouTube (Brasília), um vídeo por horário
     short: "12:00"
     longo: "19:00"
-  grade:                    # quadros de cada dia (editorial/manual_youtube.md): 8 vídeos por semana
+  grade:                    # quadros de cada dia (editorial/manual_youtube.md): 9 vídeos por semana
     seg: ["60s"]
     ter: ["60s", "tutorial"]
     qua: ["60s"]
     qui: ["60s", "lafora"]
     sex: ["60s"]
-    sab: ["historias"]
+    sab: ["historias", "tutorial"]   # 2º tutorial: a pesquisa do YouTube traz 53% das views (data/canal_metas.json)
     dom: ["historias"]
   elevenlabs_voz: "cCd5pjwRv69hyjEKrf0o"   # Renan Matheus (pt-BR), usada quando houver crédito

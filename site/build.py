@@ -716,7 +716,7 @@ def build():
     est = RAIZ / "data" / "estrategia.md"
     if est.exists():
         escritorio["estrategia_html"] = markdown.markdown(est.read_text(encoding="utf-8"), extensions=["tables"])
-    for nome_arq, chave in (("youtube.json", "youtube"), ("leitura_canal.json", "leitura_canal"), ("videos.json", "videos_canal")):
+    for nome_arq, chave in (("youtube.json", "youtube"), ("leitura_canal.json", "leitura_canal"), ("videos.json", "videos_canal"), ("canal_metas.json", "canal_metas")):
         arq = RAIZ / "data" / nome_arq
         if arq.exists():
             escritorio[chave] = json.loads(arq.read_text(encoding="utf-8"))

@@ -1,0 +1,40 @@
+{
+ "nota": "Placar do canal Nexus Tech IA (YouTube). Cada métrica tem um dono que responde por ela. Toda segunda o produtor (modo 3) preenche 'semanas' com o real de cada métrica, marca bateu/não bateu e cada dono que não bateu escreve um compromisso (UMA mudança concreta para a semana, com como vai medir). Não bateu 2 semanas seguidas: o dono é obrigado a trocar de estratégia (não vale repetir a mesma ideia) e o produtor avisa o Arthur no topo do relatório. Bateu 2 semanas seguidas: a meta sobe (a próxima linha de 'escada'). Regras completas: editorial/manual_youtube.md, seção 11.",
+ "diagnostico_inicial": {
+  "data": "2026-12-13",
+  "fonte": "YouTube Studio, 28 dias até 11/12",
+  "numeros": "1.941 views em 28 dias (eram 5.634 na janela lida em 02/12: queda de 66%); 7,7 h; +1 inscrito (3 no total); % assistido médio 40,0% (era 48,2%); 6.285 impressões, CTR 2,3%; nos Shorts, só 33,2% continuaram assistindo (66,8% arrastaram); origem das views: pesquisa 53%, sugeridos 19%, navegação 17%; 99% espectadores novos.",
+  "causas": [
+   "O canal ficou 10 dias sem publicar (último vídeo em 02/12): a tarefa do Chrome rodava às 11h e o computador ficou desligado. Corrigido: publicação de madrugada (01:13).",
+   "Gancho fraco: 2 de cada 3 pessoas arrastam o Short no 1º segundo. Vários Shorts abriam com cena gráfica genérica (ícone roxo), sem imagem do assunto.",
+   "Capas iguais nos Shorts (o YouTube escolhia o quadro do ícone). Corrigido: capa vertical própria em todo Short.",
+   "Ninguém volta (99% novos, 3 inscritos): não há série nem motivo para seguir.",
+   "O que funciona e não exploramos: a pesquisa do YouTube já traz 53% das views; o tutorial longo 'vários WhatsApp no iOS' teve CTR 4,7% (o dobro do canal) vindo de busca."
+  ]
+ },
+ "metricas": {
+  "publicados_semana": {"nome": "Vídeos publicados na semana", "dono": "produtor", "base": 0, "meta": 9, "unidade": "vídeos", "como_medir": "data/videos.json (status publicado/programado na semana)"},
+  "continuaram_shorts": {"nome": "Shorts: % que continuou assistindo (não arrastou)", "dono": "roteirista", "base": 33.2, "meta": 45, "unidade": "%", "como_medir": "Studio > Conteúdo > Shorts > Engajamento dos espectadores (7 dias)"},
+  "pct_assistido": {"nome": "% assistido médio dos Shorts", "dono": "roteirista", "base": 40.0, "meta": 55, "unidade": "%", "como_medir": "data/youtube.json, média dos Shorts da semana"},
+  "ctr_capas": {"nome": "CTR das capas (vídeos longos)", "dono": "designer", "base": 2.3, "meta": 4.0, "unidade": "%", "como_medir": "Studio, taxa de cliques na miniatura dos longos da semana"},
+  "views_semana": {"nome": "Views na semana", "dono": "tendencias", "base": 485, "meta": 900, "unidade": "views", "como_medir": "Studio, 7 dias (base = 1.941/4)"},
+  "views_busca": {"nome": "Views vindas da pesquisa do YouTube", "dono": "produtor", "base": 257, "meta": 400, "unidade": "views/semana", "como_medir": "Studio > Origem do tráfego > Pesquisa do YouTube (7 dias); base = 53% de 485"},
+  "inscritos_semana": {"nome": "Inscritos ganhos na semana", "dono": "produtor", "base": 0.25, "meta": 5, "unidade": "inscritos", "como_medir": "Studio, 7 dias"}
+ },
+ "escada": {
+  "continuaram_shorts": [45, 55, 65, 70],
+  "pct_assistido": [55, 65, 75, 85],
+  "ctr_capas": [4.0, 5.0, 6.0],
+  "views_semana": [900, 1500, 2500, 4000, 7000],
+  "views_busca": [400, 700, 1200],
+  "inscritos_semana": [5, 10, 20, 40]
+ },
+ "compromissos": [
+  {"semana": "2026-12-14", "dono": "roteirista", "metrica": "continuaram_shorts", "mudanca": "Todo Short abre com a imagem real do assunto em movimento + 3 a 6 palavras na tela que criam tensão (nunca cena gráfica sem foto) e uma 1ª frase de até 10 palavras que fala com quem assiste ou dá o fato mais chocante. O video_motion.py --checar passa a cobrar isso.", "como_medir": "continuaram_shorts da semana >= 45%"},
+  {"semana": "2026-12-14", "dono": "produtor", "metrica": "views_busca", "mudanca": "Segundo tutorial longo por semana (sábado 19:00) com termo de busca validado no vidIQ ou no autocompletar do YouTube, no padrão 'Como fazer X no Y (passo a passo 2026)'.", "como_medir": "views vindas de pesquisa >= 400 na semana"},
+  {"semana": "2026-12-14", "dono": "produtor", "metrica": "publicados_semana", "mudanca": "Publicação de madrugada (01:13) com todos os Releases pendentes; nenhum dia sem Short.", "como_medir": "9 vídeos publicados/programados na semana"},
+  {"semana": "2026-12-14", "dono": "designer", "metrica": "ctr_capas", "mudanca": "Capa com o rosto do produto/objeto grande + no máximo 4 palavras que não repetem o título; testar A/B quando o Studio liberar.", "como_medir": "CTR dos longos da semana >= 4%"},
+  {"semana": "2026-12-14", "dono": "tendencias", "metrica": "views_semana", "mudanca": "Priorizar pautas que já provaram views no canal (games e consoles, nostalgia/Histórias Tech, serviço ao consumidor tipo Procon) e cortar notícia de indústria sem efeito no dia a dia (metas de fábrica, vendas de PC).", "como_medir": "views da semana >= 900"}
+ ],
+ "semanas": []
+}

@@ -13,6 +13,12 @@ Leia também `editorial/canal.md`, `data/videos.json` (o que já virou
 vídeo), `data/tendencias.json` (o que já foi apontado) e
 `python3 scripts/mural.py listar --para tendencias`.
 
+
+## Você responde por um número do canal
+No placar `data/canal_metas.json` você é dono de **views na semana**. Antes de trabalhar, leia a sua meta e os
+seus compromissos ativos (`compromissos` com `dono` = você) e cumpra-os em tudo que fizer hoje. Toda
+segunda o produtor confere: não bateu, você muda de tática; não bateu 2 semanas, troca de estratégia.
+
 ## 1. Pesquise (8 a 15 buscas, sempre do dia)
 - **YouTube Brasil**: vídeos de tecnologia em alta nos últimos dias
   (WebSearch: "youtube em alta tecnologia", nomes de canais grandes de

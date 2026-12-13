@@ -709,6 +709,18 @@ def checar(rot):
         problemas.append(f"só {len(fotos)} fotos diferentes (mínimo {minimo_fotos}); use imagens oficiais do produto/jogo/empresa")
     if len(rot.get("fontes") or []) < 2 and not rot.get("post"):
         problemas.append("menos de 2 fontes no roteiro")
+    # gancho (data/canal_metas.json: 2 de cada 3 pessoas arrastavam o Short no 1º segundo)
+    if cenas and not longo:
+        c0 = cenas[0]
+        refs0 = [str(r) for r in (c0.get("imagens") or []) if r]
+        if not refs0 or c0.get("tipo") in ("info", "data", "comparativo", "lista", "barras", "linha", "citacao", "numero"):
+            problemas.append("gancho (cena 1) sem imagem real do assunto: abra com foto/trecho de vídeo do que a notícia fala, "
+                             "nunca com cena gráfica ou ícone")
+        n1 = len(falado(c0.get("fala", "")).split())
+        if n1 > 14:
+            problemas.append(f"1ª frase com {n1} palavras: o gancho tem no máximo 14 (o fato mais forte ou falar com quem assiste)")
+        if len((c0.get("tela") or "").split()) > 6:
+            problemas.append("texto do gancho na tela com mais de 6 palavras")
     if q in ("60s", "lafora") and "manchete" not in tipos and (rot.get("fontes") or rot.get("post")):
         problemas.append("falta uma cena 'manchete' (print da notícia com o trecho destacado)")
     if q == "historias" and not ({"data", "linha"} & set(tipos)):

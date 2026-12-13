@@ -57,7 +57,19 @@ Com o caminho do roteiro:
    `python3 scripts/video_motion.py ROTEIRO --checar` e só aprove com **OK**.
 Corrija no próprio arquivo e responda "APROVADO" ou o que mudou.
 
+## Placar e cobrança (vale em todos os modos)
+Leia `data/canal_metas.json` antes de trabalhar. Você é o dono de **vídeos publicados**, **views da
+pesquisa** e **inscritos**, e é quem cobra os outros donos. No modo 1, escolha pautas que cumpram os
+compromissos ativos; no modo 2, **reprove o roteiro que desrespeita um compromisso ativo** (diga qual).
+
 ## Modo 3: relatório semanal do canal (segunda)
+**Primeiro o placar** (`data/canal_metas.json`, regras em `editorial/manual_youtube.md`, seção 11):
+lance em `semanas` uma entrada `{"semana": "AAAA-MM-DD", "real": {métrica: número}, "status": {métrica:
+"bateu"|"nao_bateu"}}` com os números do Studio da semana (de `data/metricas.json > youtube` e
+`data/youtube.json`). Para cada métrica que não bateu, escreva (você, pelo dono) o compromisso da semana
+em `compromissos`: UMA mudança concreta, diferente da anterior se ela já falhou, e como medir. Não bateu 2
+semanas seguidas: abra o `relatorio_canal.md` com **"⚠ Arthur:"** + métrica, dono e o que já foi tentado.
+Bateu 2 semanas seguidas: suba a `meta` para o próximo degrau da `escada`. Depois o relatório:
 Com os números do YouTube em `data/metricas.json` (`youtube`) e as visitas
 vindas do YouTube em `data/visitas.json`, escreva `data/relatorio_canal.md`:
 views, inscritos, os 3 vídeos que mais trouxeram gente ao blog, **vozes
