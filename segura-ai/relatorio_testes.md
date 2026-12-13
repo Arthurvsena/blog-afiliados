@@ -9,7 +9,7 @@
 
 O último vídeo saiu em **04/12 12:15**. De 05/12 a 12/12 nada foi agendado, enquanto a produção acumulou 21 vídeos
 prontos. Distribuição da conta está saudável (nenhum vídeo com menos de 10 views, 97–100% do tráfego vem do
-"Para você"), então o que faltou foi postar. A partir desta rodada a fila volta a ser agendada.
+"Para você"), então o que faltou foi postar. Nesta rodada só 1 dos 22 vídeos prontos passou no conferente, então o canal segue quase parado até o lote ser refeito.
 
 ## Números por vídeo
 
@@ -61,8 +61,10 @@ passou foi **Tomada e criança** (225): o dobro de tempo médio (18,8 s) e o ún
 ("protetor de tomada", "protetor de tomada de bebê"). Panela esquecida também recebeu buscas ("esqueci o fogão
 ligado"). Tema que o público pesquisa segura mais gente do que tema genérico.
 
-O teste certo continua sendo **gancho × duração**. O lote agendado nesta rodada (Gás e interruptor em diante) já
-traz as quatro opções de gancho e as durações curto/médio.
+O teste certo continua sendo **gancho × duração**, mas ele ainda não começou: dos 22 vídeos produzidos com essas
+variações, o conferente aprovou só **DR / botão T** (agendado para 13/12 12:15, gancho `desafio`, `curto`). Os outros
+21 voltaram para o roteirista (`revisar`): objetos escondidos atrás do personagem ou fora do quadro, etiquetas
+apontando para o nada, falas citando coisas que a cena não desenha e capas iguais entre vídeos.
 
 ## 3 ações para o roteirista
 
