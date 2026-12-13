@@ -1,7 +1,7 @@
 {
-  "atualizado": "2026-12-09",
+  "atualizado": "2026-12-13",
   "fonte": "vidIQ (keyword research, perguntas em português; outliers de Shorts)",
-  "creditos_restantes": 120,
+  "creditos_restantes": 70,
   "como_ler": "volume_mensal = buscas estimadas por mês no YouTube; concorrencia 0-100 (menor = mais fácil aparecer); nota 0-100 (maior = melhor oportunidade). Prefira nota >= 60 e concorrência <= 50.",
   "palavras": [
     {
@@ -505,117 +505,169 @@
       "crescimento_pct": 73.3,
       "quadro_sugerido": "tutorial",
       "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+    },
+    {
+      "termo": "como formatar notebook",
+      "volume_mensal": 89933,
+      "concorrencia": 36,
+      "nota": 70,
+      "crescimento_pct": 40.7,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: notebook (2026-12-13)",
+      "dia": "2026-12-13"
+    },
+    {
+      "termo": "como usar o notebook",
+      "volume_mensal": 85151,
+      "concorrencia": 22,
+      "nota": 75,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: notebook (2026-12-13)",
+      "dia": "2026-12-13"
+    },
+    {
+      "termo": "como limpar o notebook",
+      "volume_mensal": 40258,
+      "concorrencia": 29,
+      "nota": 70,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: notebook (2026-12-13)",
+      "dia": "2026-12-13"
+    },
+    {
+      "termo": "como melhorar o desempenho do notebook",
+      "volume_mensal": 45016,
+      "concorrencia": 37,
+      "nota": 67,
+      "crescimento_pct": 96.9,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: notebook (2026-12-13)",
+      "dia": "2026-12-13"
+    },
+    {
+      "termo": "como formatar notebook com pendrive",
+      "volume_mensal": 23975,
+      "concorrencia": 27,
+      "nota": 69,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: notebook (2026-12-13)",
+      "dia": "2026-12-13"
+    },
+    {
+      "termo": "como gravar tela notebook",
+      "volume_mensal": 21728,
+      "concorrencia": 28,
+      "nota": 68,
+      "crescimento_pct": 38.0,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: notebook (2026-12-13)",
+      "dia": "2026-12-13"
+    },
+    {
+      "termo": "como formatar notebook samsung",
+      "volume_mensal": 21365,
+      "concorrencia": 29,
+      "nota": 67,
+      "crescimento_pct": 101.2,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: notebook (2026-12-13)",
+      "dia": "2026-12-13"
+    },
+    {
+      "termo": "como liberar espaço no notebook",
+      "volume_mensal": 18561,
+      "concorrencia": 31,
+      "nota": 66,
+      "crescimento_pct": 31.7,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: notebook (2026-12-13)",
+      "dia": "2026-12-13"
+    },
+    {
+      "termo": "como baixar o word no meu notebook gratis",
+      "volume_mensal": 17439,
+      "concorrencia": 19,
+      "nota": 70,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: notebook (2026-12-13)",
+      "dia": "2026-12-13"
+    },
+    {
+      "termo": "como conectar notebook no monitor",
+      "volume_mensal": 16574,
+      "concorrencia": 28,
+      "nota": 67,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: notebook (2026-12-13)",
+      "dia": "2026-12-13"
+    },
+    {
+      "termo": "como instalar o pacote office gratis no notebook",
+      "volume_mensal": 15935,
+      "concorrencia": 28,
+      "nota": 66,
+      "crescimento_pct": 82.2,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: notebook (2026-12-13)",
+      "dia": "2026-12-13"
+    },
+    {
+      "termo": "como formatar notebook lenovo",
+      "volume_mensal": 15022,
+      "concorrencia": 20,
+      "nota": 69,
+      "crescimento_pct": 90.6,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: notebook (2026-12-13)",
+      "dia": "2026-12-13"
+    },
+    {
+      "termo": "como formatar notebook windows 11",
+      "volume_mensal": 14209,
+      "concorrencia": 27,
+      "nota": 66,
+      "crescimento_pct": 106.8,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: notebook (2026-12-13)",
+      "dia": "2026-12-13"
+    },
+    {
+      "termo": "como usar notebook como segundo monitor",
+      "volume_mensal": 13449,
+      "concorrencia": 26,
+      "nota": 67,
+      "crescimento_pct": -31.6,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: notebook (2026-12-13)",
+      "dia": "2026-12-13"
+    },
+    {
+      "termo": "como usar notebook como monitor",
+      "volume_mensal": 37824,
+      "concorrencia": 36,
+      "nota": 67,
+      "crescimento_pct": -36.1,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: notebook (2026-12-13)",
+      "dia": "2026-12-13"
+    },
+    {
+      "termo": "como usar notebook lm",
+      "volume_mensal": 21505,
+      "concorrencia": 51,
+      "nota": 58,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions: notebook (2026-12-13)",
+      "dia": "2026-12-13"
     }
   ],
   "videos_referencia": [
-    {
-      "titulo": "QUAL PAÍS TEM MAIS TECNOLOGIA? #3continentes",
-      "canal": "dichava",
-      "url": "https://www.youtube.com/shorts/WeWVBBaL1P8",
-      "views": 208700,
-      "vph": 120,
-      "breakout": 2.1,
-      "formato": "short",
-      "assunto": "comparação entre países",
-      "angulo": "Comparativo de países em formato ranking/rua, gera debate nos comentários.",
-      "dia": "2026-11-08"
-    },
-    {
-      "titulo": "O F-39 Gripen Ficou Ainda Mais Poderoso",
-      "canal": "Força Aérea Brasileira",
-      "url": "https://www.youtube.com/shorts/8GDfMiBjSRE",
-      "views": 139100,
-      "vph": 262,
-      "breakout": 116,
-      "formato": "short",
-      "assunto": "tecnologia militar BR",
-      "angulo": "Tecnologia com orgulho nacional: o Brasil como protagonista da novidade.",
-      "dia": "2026-11-08"
-    },
-    {
-      "titulo": "Esse foguete caiu do espaço e a torre agarrou ele no ar #Shorts",
-      "canal": "Os Empresários da IA",
-      "url": "https://www.youtube.com/shorts/pq-dw7IA9jI",
-      "views": 62500,
-      "vph": 2.2,
-      "breakout": 17,
-      "formato": "short",
-      "assunto": "SpaceX",
-      "angulo": "Imagem impossível descrita no título em uma frase; canal pequeno (2,3 mil inscritos) bateu 17x a média.",
-      "dia": "2026-11-08"
-    },
-    {
-      "titulo": "Outras Tecnologias Vs A Última",
-      "canal": "CoffeezinN Dfn",
-      "url": "https://www.youtube.com/shorts/N7108x6pgQg",
-      "views": 32200,
-      "vph": 318.9,
-      "breakout": 2,
-      "formato": "short",
-      "assunto": "humor tech",
-      "angulo": "Meme de comparação 'antes x agora' de tecnologia.",
-      "dia": "2026-11-08"
-    },
-    {
-      "titulo": "AMAZON LEO x STARLINK: a guerra da internet via satélite no Brasil começou!",
-      "canal": "netadept.technology",
-      "url": "https://www.youtube.com/shorts/VAd7LHKx9tU",
-      "views": 11400,
-      "vph": 39.1,
-      "breakout": 20,
-      "formato": "short",
-      "assunto": "internet via satélite",
-      "angulo": "Duelo de gigantes com recorte Brasil: canal de 3,4 mil inscritos fez 20x a média (bom para Lá Fora, Aqui).",
-      "dia": "2026-11-08"
-    },
-    {
-      "titulo": "A ESCOVA que limpa os dentes em segundos 🪥",
-      "canal": "Jovem Curioso",
-      "url": "https://www.youtube.com/shorts/9rrIuAfSSrI",
-      "views": 5100000,
-      "vph": 8400,
-      "breakout": 5.2,
-      "formato": "short",
-      "assunto": "gadget curioso",
-      "angulo": "Objeto do dia a dia reinventado, mostrado funcionando em menos de 50 s com emoji no título.",
-      "dia": "2026-12-06"
-    },
-    {
-      "titulo": "NOVO CARREGADOR INSANO DA BYD #carros #byd",
-      "canal": "DZK Resenhas automotivas",
-      "url": "https://www.youtube.com/shorts/YJegOJp_xYs",
-      "views": 514600,
-      "vph": 279.3,
-      "breakout": 39,
-      "formato": "short",
-      "assunto": "carro elétrico/recarga",
-      "angulo": "Marca chinesa conhecida + adjetivo forte sobre uma novidade concreta; 39x a média do canal.",
-      "dia": "2026-12-06"
-    },
-    {
-      "titulo": "O TÊNIS QUE SE APERTA SOZINHO! #curiosidades",
-      "canal": "PRE7",
-      "url": "https://www.youtube.com/shorts/3sHNTM86r64",
-      "views": 380600,
-      "vph": 171.3,
-      "breakout": 11,
-      "formato": "short",
-      "assunto": "gadget curioso",
-      "angulo": "Vídeo de 8 s: a cena impossível resolvida em um corte, título descreve o efeito.",
-      "dia": "2026-12-06"
-    },
-    {
-      "titulo": "Dessa vez, a CHINA ultrapassou TODOS os LIMITES 😮",
-      "canal": "Tô Falando Sério",
-      "url": "https://www.youtube.com/shorts/0f0nxYKfpTI",
-      "views": 48500,
-      "vph": 352.6,
-      "breakout": 2.3,
-      "formato": "short",
-      "assunto": "tecnologia chinesa",
-      "angulo": "Promessa de exagero sobre a China sem dizer o quê: curiosidade pura, alto vph em 2 dias.",
-      "dia": "2026-12-06"
-    },
     {
       "titulo": "Quem travou a TV do seu pai? 📺",
       "canal": "Fatos Rápidos",
@@ -747,6 +799,114 @@
       "assunto": "PC lento/formatar",
       "angulo": "Contraria o passo óbvio (formatar) e promete solução grátis.",
       "dia": "2026-12-09"
+    },
+    {
+      "titulo": "A Tecno está muito à frente quando o assunto é tecnologia",
+      "canal": "Wesley Tech4",
+      "url": "https://www.youtube.com/shorts/VKZ7bs_c40I",
+      "views": 411400,
+      "vph": 1800,
+      "breakout": 5.9,
+      "formato": "short",
+      "assunto": "câmera de celular (marca chinesa)",
+      "angulo": "Mostra um recurso de câmera surpreendente de uma marca pouco conhecida e provoca a comparação com Samsung e iPhone.",
+      "dia": "2026-12-13"
+    },
+    {
+      "titulo": "O teste da BYD deixou as montadoras sem saída",
+      "canal": "Lincoln Fracari",
+      "url": "https://www.youtube.com/shorts/yQoRnZ3j-LA",
+      "views": 184200,
+      "vph": 658.4,
+      "breakout": 7.8,
+      "formato": "short",
+      "assunto": "carros elétricos chineses",
+      "angulo": "Um teste concreto vira tese sobre a indústria; tom de 'o mercado ficou sem resposta'.",
+      "dia": "2026-12-13"
+    },
+    {
+      "titulo": "Radar com IA: ele olha DENTRO do seu carro!",
+      "canal": "Modo do Saber",
+      "url": "https://www.youtube.com/shorts/2a1r0BQFPkk",
+      "views": 147000,
+      "vph": 247,
+      "breakout": 5.8,
+      "formato": "short",
+      "assunto": "IA e fiscalização de trânsito",
+      "angulo": "Tecnologia que afeta o bolso do motorista explicada como alerta de serviço.",
+      "dia": "2026-12-13"
+    },
+    {
+      "titulo": "IA de 744 bilhões rodando num notebook sem placa de vídeo",
+      "canal": "Maestros.mp4",
+      "url": "https://www.youtube.com/shorts/W1BYFQeNr8Y",
+      "views": 53000,
+      "vph": 2.3,
+      "breakout": 96,
+      "formato": "short",
+      "assunto": "IA local / projeto open source",
+      "angulo": "Número absurdo no título (744 bilhões) contra um hardware comum: o contraste vende o clique.",
+      "dia": "2026-12-13"
+    },
+    {
+      "titulo": "Quem travou a TV do seu pai?",
+      "canal": "Fatos Rápidos",
+      "url": "https://www.youtube.com/shorts/c5yFw112Ucc",
+      "views": 30700,
+      "vph": 0.3,
+      "breakout": 13,
+      "formato": "short",
+      "assunto": "truque de controle remoto",
+      "angulo": "Situação doméstica reconhecível em 21 s, resolvida com um truque; humor de família.",
+      "dia": "2026-12-13"
+    },
+    {
+      "titulo": "Como estudar qualquer coisa com o NotebookLM Passo a Passo",
+      "canal": "AI Kong",
+      "url": "https://www.youtube.com/watch?v=o2BRbDp0BjI",
+      "views": 71100,
+      "vph": 54.2,
+      "breakout": 127,
+      "formato": "longo",
+      "assunto": "NotebookLM / IA para estudar",
+      "angulo": "Tutorial de ferramenta grátis do Google com promessa ampla ('qualquer coisa') e passo a passo.",
+      "dia": "2026-12-13"
+    },
+    {
+      "titulo": "Finalmente um TABLET com Caneta BOM e BARATO para estudar! TCL A1 Plus",
+      "canal": "GDIN TECH",
+      "url": "https://www.youtube.com/watch?v=_bgi1sde9rM",
+      "views": 211600,
+      "vph": 143.4,
+      "breakout": 50,
+      "formato": "longo",
+      "assunto": "tablet barato para estudo",
+      "angulo": "Review curto de custo-benefício com público definido (estudante) no título.",
+      "dia": "2026-12-13"
+    },
+    {
+      "titulo": "NotebookLM: Como criar seu próprio curso interativo com IA",
+      "canal": "Sou o Sabino",
+      "url": "https://www.youtube.com/watch?v=w5e6aaBSQ4M",
+      "views": 31100,
+      "vph": 4.8,
+      "breakout": 11,
+      "formato": "longo",
+      "assunto": "NotebookLM",
+      "angulo": "Uso específico e prático de uma IA grátis ('crie um curso') em vez de apresentação geral.",
+      "dia": "2026-12-13"
+    },
+    {
+      "titulo": "O NOTEBOOK BARATO IDEAL PARA 99% DAS PESSOAS (HUMILHA OS CAROS)",
+      "canal": "Lucas Benevides",
+      "url": "https://www.youtube.com/watch?v=bLj2jJ3ujko",
+      "views": 35300,
+      "vph": 22.4,
+      "breakout": 2.4,
+      "formato": "longo",
+      "assunto": "notebook custo-benefício",
+      "angulo": "Recomendação única e direta para a maioria, contra a ideia de que caro é melhor.",
+      "dia": "2026-12-13"
     }
   ],
   "historico_consultas": [
@@ -823,6 +983,21 @@
     {
       "dia": "2026-12-09",
       "consulta": "outliers long pt 'tutorial pc' threeMonths limit 15",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-13",
+      "consulta": "keyword_research questions 'notebook' pt",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-13",
+      "consulta": "outliers short pt 'tecnologia' thisMonth limit 15",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-13",
+      "consulta": "outliers long pt 'tutorial notebook' threeMonths limit 15",
       "creditos": 5
     }
   ]

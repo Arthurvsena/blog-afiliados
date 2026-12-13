@@ -1411,6 +1411,97 @@
       ],
       "verificar_antes": "Fontes divergem (beta do iOS 27 x anúncio do iPhone 18 Pro). Abrir o Newsroom da Apple e confirmar data, modelos e disponibilidade no Brasil. Só resumo de busca. | 01/12 Produtor: confirmado em support.apple.com/pt-br/128064: iPhone 18 Pro/Pro Max, iOS 27 (lançado 14/09 segundo MacRumors), função vem desativada (Ajustes > Câmera > Imagem de Referência), não disponível na UE nem na China continental; Brasil não excluído. Já NÃO é beta. Matérias do Tecnoblog são de 11/08.",
       "criterios_gringo": "1 sim; 2 parcial (iPhone 18 Pro no BR a verificar); 3 a verificar; 4 não. 2 a 3 de 4: reserva."
+    },
+    {
+      "data": "2026-12-13",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "nova",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro; se houver post do guia de notebooks, citar no fim."
+      },
+      "origem": "brasil",
+      "tipo": "longo",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "nota": 3.5,
+      "assunto": "Como formatar notebook com Windows 11 (pelo próprio Windows e com pendrive), sem perder arquivos",
+      "por_que_em_alta": "vidIQ (data/vidiq.json, perguntas 'notebook' em 13/12): 89.933 buscas/mês, concorrência 36, nota 70, crescimento +40,7%; variações por marca também sobem (Samsung +101%, Lenovo +91%, Acer +93%, 'windows 11' +107%). Perene.",
+      "evidencias": [
+        "data/vidiq.json (termo 'como formatar notebook'): 89.933 buscas/mês, concorrência 36, nota 70, crescimento +40,7%; variações por marca também sobem (Samsung +101%, Lenovo +91%, Acer +93%, 'windows 11' +107%)"
+      ],
+      "angulo": "Resultado primeiro: notebook zerado em uma tarde. Antes de tudo, backup (o que some e o que fica). Caminho 1: 'Restaurar o PC' nas Configurações; caminho 2: pendrive com a Ferramenta de Criação de Mídia oficial. Atalho de boot por marca só se conferido na página do fabricante.",
+      "fontes": [
+        {
+          "nome": "Suporte Microsoft (a conferir)",
+          "url": "https://support.microsoft.com/windows"
+        }
+      ],
+      "palavra_chave": "como formatar notebook",
+      "verificar_antes": "Conferir cada passo no suporte da Microsoft. Não indicar ativador nem ISO de fonte não oficial. Teclas de boot variam por marca: só citar as confirmadas no site do fabricante."
+    },
+    {
+      "data": "2026-12-13",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "nova",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro; se houver post do guia de notebooks, citar no fim."
+      },
+      "origem": "brasil",
+      "tipo": "longo",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "nota": 3.5,
+      "assunto": "Como gravar a tela do notebook com som, de graça (ferramenta do Windows e OBS)",
+      "por_que_em_alta": "vidIQ (data/vidiq.json, perguntas 'notebook' em 13/12): 21.728 buscas/mês, concorrência 28, nota 68, crescimento +38%. Perene.",
+      "evidencias": [
+        "data/vidiq.json (termo 'como gravar tela notebook'): 21.728 buscas/mês, concorrência 28, nota 68, crescimento +38%"
+      ],
+      "angulo": "Resultado primeiro: um vídeo da tela com voz em 2 minutos. Ferramenta de Captura do Windows 11 (gravação de tela) para o rápido; Xbox Game Bar para jogo; OBS quando precisa de microfone e áudio do sistema juntos. Emenda com o tutorial de live do canal.",
+      "fontes": [
+        {
+          "nome": "Suporte Microsoft (a conferir)",
+          "url": "https://support.microsoft.com/windows"
+        },
+        {
+          "nome": "OBS Studio (a conferir)",
+          "url": "https://obsproject.com/"
+        }
+      ],
+      "palavra_chave": "como gravar tela notebook",
+      "verificar_antes": "Conferir atalhos e o recurso de gravação na Ferramenta de Captura no suporte da Microsoft e no site do OBS. Não mostrar conteúdo protegido sendo gravado."
+    },
+    {
+      "data": "2026-12-13",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "nova",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro; se houver post do guia de notebooks, citar no fim."
+      },
+      "origem": "brasil",
+      "tipo": "longo",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "nota": 3.5,
+      "assunto": "Como conectar o notebook no monitor (HDMI, USB-C) e usar as duas telas",
+      "por_que_em_alta": "vidIQ (data/vidiq.json, perguntas 'notebook' em 13/12): 16.574 buscas/mês, concorrência 28, nota 67; o irmão 'como usar notebook como segundo monitor' tem 13.449, concorrência 26, nota 67. Perene.",
+      "evidencias": [
+        "data/vidiq.json (termo 'como conectar notebook no monitor'): 16.574 buscas/mês, concorrência 28, nota 67; o irmão 'como usar notebook como segundo monitor' tem 13.449, concorrência 26, nota 67"
+      ],
+      "angulo": "Resultado primeiro: duas telas funcionando. Qual cabo serve (olhar as portas antes de comprar), Win+P para duplicar ou estender, organizar posição e resolução em Configurações > Tela. Para quem não serve: notebook sem saída de vídeo no USB-C.",
+      "fontes": [
+        {
+          "nome": "Suporte Microsoft (a conferir)",
+          "url": "https://support.microsoft.com/windows"
+        }
+      ],
+      "palavra_chave": "como conectar notebook no monitor",
+      "verificar_antes": "Conferir no suporte da Microsoft (várias telas) e não afirmar que todo USB-C tem saída de vídeo. Se citar cabo do catálogo, só via produto ativo."
     }
   ]
 }
