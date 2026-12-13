@@ -3,19 +3,36 @@
  "videos": {
   "meia-no-piso-liso": {
    "canal": "segura",
-   "data": "2026-12-12",
+   "data": "2026-12-13",
    "video": "meia-no-piso-liso.mp4",
+   "caminho": "_partes/meia-no-piso-liso/meia-no-piso-liso.mp4",
    "hash_capa": "00f00102fd8fd73d620ec9a9fb37f307724d",
-   "status": "pendente",
+   "status": "reprovado",
    "automatico": {
     "problemas": [
-     "cena 6: fala cita 'chinelo', mas o motor 3D não tem esse objeto",
-     "cena 9: fala cita 'tapete', mas o motor 3D não tem esse objeto",
-     "cena 11: fala cita 'chinelo', mas o motor 3D não tem esse objeto"
+     "capa parecida demais com: gas-antes-de-viajar (diferença 3)",
+     "cena 1: fala cita 'de meia': use personagem.pes = \"meia\" nessa cena",
+     "cena 1: fala cita 'so de meia': use personagem.pes = \"meia\" nessa cena",
+     "cena 2: fala cita 'telefone', mas a cena não tem o objeto 'celular'",
+     "cena 2: fala cita 'de meia': use personagem.pes = \"meia\" nessa cena",
+     "cena 6: fala cita 'chinelo': use personagem.pes = \"chinelo\" nessa cena",
+     "cena 9: fala cita 'tapete', mas a cena não tem o objeto 'tapete'",
+     "cena 11: fala cita 'chinelo': use personagem.pes = \"chinelo\" nessa cena"
     ],
     "avisos": []
    },
-   "folha": "_conferencia/meia-no-piso-liso-folha.jpg"
+   "folha": "_conferencia/meia-no-piso-liso-folha.jpg",
+   "motivos": [
+    "cenas 1 a 5: fala diz \"andar só de meia\" e o personagem está de tênis",
+    "pes = meia",
+    "cena 2: fala cita telefone tocando e não há celular",
+    "cenas 6 e 11: fala diz chinelo e ele está de tênis",
+    "pes = chinelo",
+    "cena 9: etiqueta \"Tapete fixo\" sem tapete",
+    "acrescentar tapete antiderrapante",
+    "capa quase idêntica às de gas-antes-de-viajar e extintor-onde-colocar"
+   ],
+   "conferido_em": "2026-12-13 02:27"
   },
   "2026-12-12-historias-tech-8-apple-bolsa": {
    "canal": "youtube",
@@ -322,6 +339,545 @@
     "trocar pela foto dos disquetes"
    ],
    "conferido_em": "2026-12-13 01:20"
+  },
+  "botijao-deitado-sol": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "botijao-deitado-sol.mp4",
+   "caminho": "_partes/botijao-deitado-sol/botijao-deitado-sol.mp4",
+   "hash_capa": "00f00101fd47c38c591baa54ed9dd803704d",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/botijao-deitado-sol-folha.jpg",
+   "motivos": [
+    "capa idêntica às de mangueira-gas-validade e fogao-chama-apagou",
+    "capa própria com o botijão no armário",
+    "cenas 1, 2 e 3: fala diz \"armário fechado embaixo da pia\" e o botijão está solto ao lado do fogão",
+    "pôr o botijão dentro de um armário",
+    "cena 7: fala diz \"do lado de fora\" e o botijão está na cozinha",
+    "hashtags #nr10 e #tst não combinam com gás em casa"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "botijao-perto-tomada": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "botijao-perto-tomada.mp4",
+   "caminho": "_partes/botijao-perto-tomada/botijao-perto-tomada.mp4",
+   "hash_capa": "00f00101fd47c38d591bbec29c88dc03d04f",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 7: fala cita 'interruptor', mas a cena não tem o objeto 'interruptor'",
+     "cena 11: fala cita 'botijao', mas a cena não tem o objeto 'botijao'"
+    ],
+    "avisos": [
+     "58 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
+   },
+   "folha": "_conferencia/botijao-perto-tomada-folha.jpg",
+   "motivos": [
+    "cenas 1 e 4: a tomada fica escondida atrás do botijão e do fogão",
+    "etiqueta \"Tomada colada no gás\" aponta para o fogão",
+    "tomada e benjamim em x -1.6 ou câmera perto:tomada",
+    "cena 2: o armário aparece como bloquinho em cima do fogão",
+    "caixa no x do botijão ou trocar a fala",
+    "cena 3: etiqueta \"Gás acumulado\" fora do quadro",
+    "cenas 6 e 7: botijão (x -2.0) e tomada (x 1.8) fora do quadro",
+    "usar x -1.6 e 1.4",
+    "capa parecida com a de gas-cheiro-interruptor"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "caixa-no-corredor": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "caixa-no-corredor.mp4",
+   "caminho": "_partes/caixa-no-corredor/caixa-no-corredor.mp4",
+   "hash_capa": "00f00100f0c164561600e36c00e06707609d",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 4: fala cita 'tomada', mas a cena não tem o objeto 'tomada'"
+    ],
+    "avisos": [
+     "55 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
+   },
+   "folha": "_conferencia/caixa-no-corredor-folha.jpg",
+   "motivos": [
+    "cena 8: fala e etiqueta dizem \"fio rente à parede\", mas o fio continua atravessado no tapete onde o personagem pisa",
+    "trocar fio_no_chao por fio junto da parede",
+    "cena 3: fala diz \"de noite, no escuro\" e o quadro está claro",
+    "a caixa não aparece antes da queda"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "chuveiro-chave-ligado": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "chuveiro-chave-ligado.mp4",
+   "caminho": "_partes/chuveiro-chave-ligado/chuveiro-chave-ligado.mp4",
+   "hash_capa": "01b00501f6339cf98d7b1dc978978904f25b",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 6: fala cita 'chinelo': use personagem.pes = \"chinelo\" nessa cena",
+     "cena 7: fala cita 'disjuntor', mas a cena não tem o objeto 'quadro_disjuntores'",
+     "cena 9: fala cita 'chuveiro', mas a cena não tem o objeto 'chuveiro'"
+    ],
+    "avisos": []
+   },
+   "folha": "_conferencia/chuveiro-chave-ligado-folha.jpg",
+   "motivos": [
+    "capa e cena 1: o chuveiro não aparece",
+    "cena 2: \"Chave com ele ligado\" aponta para fora do quadro, sem chuveiro nem água",
+    "cena 3: placar cobre a pílula \"ERRO 1\" e o personagem tampa a faísca",
+    "cena 4: etiqueta fora da tela",
+    "cena 6: fala cita chinelo furado e ele está sem chinelo",
+    "cena 7: câmera perto:chuveiro.registro mostra parede vazia",
+    "cena 9: fala sobre abrir a água numa cena da sala"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "chuveiro-fio-terra": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "chuveiro-fio-terra.mp4",
+   "caminho": "_partes/chuveiro-fio-terra/chuveiro-fio-terra.mp4",
+   "hash_capa": "01b00401f6479b99b953ac348b987803d05b",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 6: fala cita 'chuveiro', mas a cena não tem o objeto 'chuveiro'"
+    ],
+    "avisos": []
+   },
+   "folha": "_conferencia/chuveiro-fio-terra-folha.jpg",
+   "motivos": [
+    "capa e cenas 1, 2, 4, 7, 9 e 10: o chuveiro fica fora do quadro",
+    "etiquetas \"Sem fio terra\" e \"Fio terra ligado\" apontam para fora da tela",
+    "trazer o chuveiro para o enquadramento ou câmera perto:chuveiro.chuveiro e refazer a capa"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "chuveiro-trocar-resistencia": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "chuveiro-trocar-resistencia.mp4",
+   "caminho": "_partes/chuveiro-trocar-resistencia/chuveiro-trocar-resistencia.mp4",
+   "hash_capa": "01f00001f6439b9998538c34839a7803d05b",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 1: fala cita 'disjuntor', mas a cena não tem o objeto 'quadro_disjuntores'",
+     "cena 6: fala cita 'chuveiro', mas a cena não tem o objeto 'chuveiro'",
+     "cena 11: fala cita 'disjuntor', mas a cena não tem o objeto 'quadro_disjuntores'"
+    ],
+    "avisos": [
+     "57 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
+   },
+   "folha": "_conferencia/chuveiro-trocar-resistencia-folha.jpg",
+   "motivos": [
+    "cenas 1, 2, 4, 9 e 10: chuveiro cortado na borda direita",
+    "etiquetas \"Registro não desliga a energia\" e \"Voltagem errada\" fora da tela",
+    "personagem embaixo do chuveiro ou câmera perto:chuveiro.registro",
+    "cena 3: choque não aparece (boneco de costas, longe do chuveiro)",
+    "capa sem o chuveiro",
+    "usar o close da cena 8 como capa"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "dr-botao-teste": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "dr-botao-teste.mp4",
+   "caminho": "_partes/dr-botao-teste/dr-botao-teste.mp4",
+   "hash_capa": "00d00f00d02f0ce2ca2cd0ced9ed1e05f037",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/dr-botao-teste-folha.jpg",
+   "motivos": [
+    "aviso: o botão T não aparece separado (cenas 1, 6 e 7 mostram as alavancas)",
+    "aviso: cena 3 com personagem de costas",
+    "aviso: cena 9 corta o personagem na borda esquerda"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "extensao-enrolada-esquenta": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "extensao-enrolada-esquenta.mp4",
+   "caminho": "_partes/extensao-enrolada-esquenta/extensao-enrolada-esquenta.mp4",
+   "hash_capa": "00f00100f0c164c62c0190dd76c63e05f095",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 6: fala cita 'chuveiro', mas a cena não tem o objeto 'chuveiro'"
+    ],
+    "avisos": [
+     "56 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
+   },
+   "folha": "_conferencia/extensao-enrolada-esquenta-folha.jpg",
+   "motivos": [
+    "capa e cena 1: a extensão fica escondida atrás do personagem, cortado na borda",
+    "personagem em ~[0.2, 0.6]",
+    "cena 2: fala cita carretel e cabo enrolado que não existem e a etiqueta aponta para o peito do personagem",
+    "cena 3: câmera perto:benjamim mostra só o sofá",
+    "cena 4: fala diz \"atrás do sofá\" e a extensão está longe do sofá",
+    "cena 6: fala cita micro-ondas, ferro e chuveiro e nenhum aparece",
+    "cena 7: tirar \"de carretel\"",
+    "cena 8: \"Direto na parede\" aponta para o sofá",
+    "cena 9: personagem tampa a extensão"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "extintor-onde-colocar": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "extintor-onde-colocar.mp4",
+   "caminho": "_partes/extintor-onde-colocar/extintor-onde-colocar.mp4",
+   "hash_capa": "00f00102fd8fd73d620ecba9da29f207704d",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 4: fala cita 'panela', mas a cena não tem o objeto 'panela'"
+    ],
+    "avisos": [
+     "53 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
+   },
+   "folha": "_conferencia/extintor-onde-colocar-folha.jpg",
+   "motivos": [
+    "cenas 3 e 10: placar diz \"EXTINTOR\" e a fala diz \"fogo\"",
+    "placar_nome = FOGO",
+    "cena 3: fala diz \"o fogo cresce\" e só aparece faísca elétrica",
+    "tirar faisca:fogao.boca e mostrar panela em chamas",
+    "cena 4: fala diz \"atrás das panelas\" e não há panela",
+    "caixa cortada (x 1.4) e extintor invisível",
+    "trazer para x 0.9 e pôr panelas",
+    "cenas 7 a 10: extintor cortado na borda esquerda (x -1.5)",
+    "usar x -0.9",
+    "capa igual às de gas-antes-de-viajar e meia-no-piso-liso",
+    "usar capa_texto com o extintor"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "extintor-vencido": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "extintor-vencido.mp4",
+   "caminho": "_partes/extintor-vencido/extintor-vencido.mp4",
+   "hash_capa": "00f00102fd8fd71d621e4aad9a39f307224d",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": [
+     "57 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
+   },
+   "folha": "_conferencia/extintor-vencido-folha.jpg",
+   "motivos": [
+    "capa e cenas 1, 2, 8 e 9: extintor cortado na borda direita (x 1.4) e a panela em chamas escondida atrás do personagem",
+    "extintor em x 0.9",
+    "cena 2: fala diz \"pendurar na parede\" e o extintor está no chão",
+    "cena 3: a mão não chega no extintor e aparece raio elétrico no fogão",
+    "tirar faisca:fogao.boca",
+    "cenas 4, 6 e 7: falas citam ponteiro, etiqueta de validade e lacre, mas o extintor é um cilindro liso e as etiquetas apontam para o nada"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "fio-emenda-fita": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "fio-emenda-fita.mp4",
+   "caminho": "_partes/fio-emenda-fita/fio-emenda-fita.mp4",
+   "hash_capa": "00f0010270896716610ec0e95737f007f09d",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 4: fala cita 'caixa', mas a cena não tem o objeto 'caixa'"
+    ],
+    "avisos": [
+     "59 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
+   },
+   "folha": "_conferencia/fio-emenda-fita-folha.jpg",
+   "motivos": [
+    "cena 8: caixa de passagem escondida atrás do personagem e a etiqueta aponta para a cabeça dele",
+    "mover o personagem",
+    "cena 7: fala cita conector de mola e nenhum conector aparece",
+    "cena 4: etiqueta \"Emenda escondida\" fora do quadro",
+    "capa \"APOSTO QUE VOCÊ\" sem fio nem fita",
+    "usar capa_texto com o fio emendado"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "fogao-chama-apagou": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "fogao-chama-apagou.mp4",
+   "caminho": "_partes/fogao-chama-apagou/fogao-chama-apagou.mp4",
+   "hash_capa": "00f00101fdc7c38c591bba46ec8d9803c24f",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 2: fala cita 'celular', mas a cena não tem o objeto 'celular'"
+    ],
+    "avisos": [
+     "61 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
+   },
+   "folha": "_conferencia/fogao-chama-apagou-folha.jpg",
+   "motivos": [
+    "capa idêntica às de mangueira e botijão",
+    "cena 2: fala diz que sai para atender o celular e o leite derrama, mas não há celular nem leite derramando",
+    "cena 4: fala cita fósforo e não há fósforo",
+    "cena 7: fala manda abrir janelas e a cozinha não tem janela",
+    "cena 6: etiqueta \"Fecha o botão\" aponta para a camiseta do personagem"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "fumaca-incendio-agachar": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "fumaca-incendio-agachar.mp4",
+   "caminho": "_partes/fumaca-incendio-agachar/fumaca-incendio-agachar.mp4",
+   "hash_capa": "00f0010270896716610ec0e997317107709d",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 5: fala cita 'celular', mas a cena não tem o objeto 'celular'"
+    ],
+    "avisos": [
+     "56 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
+   },
+   "folha": "_conferencia/fumaca-incendio-agachar-folha.jpg",
+   "motivos": [
+    "vídeo inteiro: não aparece fumaça (cenas 2 e 3 mostram a sala limpa)",
+    "cenas 4 e 7: fala cita portas e não há porta",
+    "cena 6: fala diz \"fica abaixado\" e o personagem anda em pé",
+    "cena 5: fala cita celular e não há celular",
+    "cenas 8 e 9: fala diz \"fora de casa\" e o personagem está na sala",
+    "reescrever só com o que o motor desenha ou criar efeito fumaça, objeto porta e pose agachada",
+    "capa genérica (boneco acenando)"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "gas-antes-de-viajar": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "gas-antes-de-viajar.mp4",
+   "caminho": "_partes/gas-antes-de-viajar/gas-antes-de-viajar.mp4",
+   "hash_capa": "00f00102fd8fd73d620ec9a9fb17f007724d",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "capa parecida demais com: meia-no-piso-liso (diferença 3)",
+     "cena 4: fala cita 'carregador', mas a cena não tem o objeto 'celular'"
+    ],
+    "avisos": []
+   },
+   "folha": "_conferencia/gas-antes-de-viajar-folha.jpg",
+   "motivos": [
+    "capa quase idêntica às de meia-no-piso-liso e extintor-onde-colocar, sem botijão, texto cortado",
+    "usar capa_texto com botijão e registro",
+    "cenas 4 e 7: benjamim e tomada escondidos atrás do personagem e etiquetas apontam para ele",
+    "personagem em x 1.8",
+    "cena 3: fala cita mangueira vazando e só aparece o personagem deitado no escuro",
+    "enquadrar o botijão"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "gas-cheiro-interruptor": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "gas-cheiro-interruptor.mp4",
+   "caminho": "_partes/gas-cheiro-interruptor/gas-cheiro-interruptor.mp4",
+   "hash_capa": "00f00101fd67d18cdc11c8e4f8c7f8039247",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 6: fala cita 'celular', mas a cena não tem o objeto 'celular'"
+    ],
+    "avisos": [
+     "59 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
+   },
+   "folha": "_conferencia/gas-cheiro-interruptor-folha.jpg",
+   "motivos": [
+    "cena 4: fala cita exaustor e não há exaustor",
+    "trocar por \"ligar a luz ou um aparelho\"",
+    "cenas 7 e 9: o botijão não aparece e as etiquetas \"Ventila e fecha o registro\" e \"Espuma de sabão\" apontam para o forno",
+    "dar x -1.2 ao botijão e afastar o personagem do close",
+    "cena 7: fala diz \"abre janelas e portas\" e não há janela",
+    "trocar por \"ventila a cozinha\""
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "incendio-eletrico-agua": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "incendio-eletrico-agua.mp4",
+   "caminho": "_partes/incendio-eletrico-agua/incendio-eletrico-agua.mp4",
+   "hash_capa": "00f00100f0c164c62c01d15950f53e05e095",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 6: fala cita 'tomada', mas a cena não tem o objeto 'tomada'"
+    ],
+    "avisos": [
+     "55 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
+   },
+   "folha": "_conferencia/incendio-eletrico-agua-folha.jpg",
+   "motivos": [
+    "cenas 1, 2 e 4: tomada e benjamim escondidos atrás do personagem",
+    "sem aparelho, fogo, balde ou poça",
+    "etiquetas apontam para o boneco",
+    "personagem em pos [1.6, 0.8] ou tomada em x -0.3 e câmera perto:benjamim com faísca",
+    "cena 3: choque não aparece (personagem de costas)",
+    "câmera de frente",
+    "cena 5: fala diz \"sai correndo\" e o personagem está deitado",
+    "cena 9: \"Fogo controlado!\" sem fogo no vídeo",
+    "capa: boneco parado na sala, quase igual à de tomada-quente-plug-derretido",
+    "capa com close do benjamim soltando faísca"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "mangueira-gas-validade": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "mangueira-gas-validade.mp4",
+   "caminho": "_partes/mangueira-gas-validade/mangueira-gas-validade.mp4",
+   "hash_capa": "00f00101fdc7c38c591baa54ed9dc803704d",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "capa parecida demais com: botijao-deitado-sol (diferença 2)"
+    ],
+    "avisos": []
+   },
+   "folha": "_conferencia/mangueira-gas-validade-folha.jpg",
+   "motivos": [
+    "capa igual às de botijao-deitado-sol e fogao-chama-apagou",
+    "cenas 2, 3, 6, 7 e 8: a mangueira nunca aparece e as etiquetas apontam para o registro",
+    "pôr objeto mangueira do botijão ao fogão",
+    "cena 6: fala cita a data na mangueira e não aparece data",
+    "cena 4: fala cita isqueiro e não há isqueiro",
+    "cena 8: fala cita espuma e bolhas e não aparecem"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "panela-pressao-abrir-forcando": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "panela-pressao-abrir-forcando.mp4",
+   "caminho": "_partes/panela-pressao-abrir-forcando/panela-pressao-abrir-forcando.mp4",
+   "hash_capa": "00f00101fd63c58d5c1b88c2fc839c03c24f",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/panela-pressao-abrir-forcando-folha.jpg",
+   "motivos": [
+    "cena 2: fala cita garfo e não há garfo",
+    "tirar \"com o garfo\"",
+    "cenas 3 e 5: aparece raio elétrico na panela (vapor não é choque)",
+    "tirar faisca:panela",
+    "cena 4: fala cita torneira e etiqueta \"Água corrente\" aponta para a panela no fogão",
+    "trocar a fala e tirar a etiqueta"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "secador-perto-da-pia": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "secador-perto-da-pia.mp4",
+   "caminho": "_partes/secador-perto-da-pia/secador-perto-da-pia.mp4",
+   "hash_capa": "01f00405760f9f39e04ecc69d70df006b05b",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 1: fala cita 'secador', mas a cena não tem o objeto 'secador'",
+     "cena 2: fala cita 'secador', mas a cena não tem o objeto 'secador'",
+     "cena 3: fala cita 'secador', mas a cena não tem o objeto 'secador'",
+     "cena 4: fala cita 'secador', mas a cena não tem o objeto 'secador'",
+     "cena 11: fala cita 'secador', mas a cena não tem o objeto 'secador'"
+    ],
+    "avisos": []
+   },
+   "folha": "_conferencia/secador-perto-da-pia-folha.jpg",
+   "motivos": [
+    "cenas 1, 2, 3, 4 e 11: a fala cita o secador e nenhuma cena tem o objeto secador",
+    "acrescentar secador na pia com cabo na tomada",
+    "cena 3: o secador não cai na pia e a água está numa poça no chão",
+    "cena 2: fala diz \"pia cheia de água\" e a pia está seca",
+    "cena 6: só a tomada vazia, sem plugue nem personagem",
+    "capa \"APOSTO QUE VOCÊ\" sem secador"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "tomada-quente-plug-derretido": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "tomada-quente-plug-derretido.mp4",
+   "caminho": "_partes/tomada-quente-plug-derretido/tomada-quente-plug-derretido.mp4",
+   "hash_capa": "00f00100f0c164c62c01d5d982d83e05e095",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 9: fala cita 'benjamim', mas a cena não tem o objeto 'benjamim'",
+     "cena 12: fala cita 'tomada', mas a cena não tem o objeto 'tomada'"
+    ],
+    "avisos": []
+   },
+   "folha": "_conferencia/tomada-quente-plug-derretido-folha.jpg",
+   "motivos": [
+    "cenas 1, 4 e 6: tomada e benjamim escondidos atrás do personagem",
+    "etiquetas \"Sobrecarga\" e \"Desconecta os aparelhos\" apontam para a barriga do boneco",
+    "personagem em pos [1.6, 0.8] ou câmera perto:benjamim",
+    "cena 2: benjamim sem o brilho de esquenta",
+    "cenas 3 e 5: fala diz que o plugue derrete e só aparece faísca solta",
+    "capa sem tomada nem plugue, quase igual à de incendio-eletrico-agua"
+   ],
+   "conferido_em": "2026-12-13 02:27"
+  },
+  "trocar-tomada-sem-testar": {
+   "canal": "segura",
+   "data": "2026-12-13",
+   "video": "trocar-tomada-sem-testar.mp4",
+   "caminho": "_partes/trocar-tomada-sem-testar/trocar-tomada-sem-testar.mp4",
+   "hash_capa": "00f00101f0c16396310760b557967903d08d",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 4: fala cita 'tomada', mas a cena não tem o objeto 'tomada'",
+     "cena 5: fala cita 'disjuntor', mas a cena não tem o objeto 'quadro_disjuntores'"
+    ],
+    "avisos": []
+   },
+   "folha": "_conferencia/trocar-tomada-sem-testar-folha.jpg",
+   "motivos": [
+    "cenas 2 e 8: fala diz \"abrir a tomada\" e \"testa com a chave teste\", mas o quadro mostra só a tomada fechada, sem personagem nem chave teste",
+    "personagem colado na tomada (pos [0.9, -1.9]) com chave_teste",
+    "cena 1: tomada escondida atrás do personagem",
+    "cena 4: fala diz \"ficou tudo escuro\" e a cena está clara",
+    "ativar efeito noite",
+    "capa sem tomada",
+    "usar capa_texto"
+   ],
+   "conferido_em": "2026-12-13 02:27"
   }
  }
 }

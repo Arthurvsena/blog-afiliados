@@ -191,263 +191,396 @@
   },
   {
    "slug": "gas-cheiro-interruptor",
-   "status": "produzido",
-   "produzido": "2026-12-02",
-   "release": "segura-2026-12-02",
+   "status": "revisar",
    "voz": "gemini:Orus",
    "teste": {
     "gancho": "erro_chocante",
     "duracao": "curto",
     "legenda": "pergunta",
     "hashtags": "amplas"
-   }
+   },
+   "motivo": [
+    "cena 4: fala cita exaustor e não há exaustor",
+    "trocar por \"ligar a luz ou um aparelho\"",
+    "cenas 7 e 9: o botijão não aparece e as etiquetas \"Ventila e fecha o registro\" e \"Espuma de sabão\" apontam para o forno",
+    "dar x -1.2 ao botijão e afastar o personagem do close",
+    "cena 7: fala diz \"abre janelas e portas\" e não há janela",
+    "trocar por \"ventila a cozinha\""
+   ]
   },
   {
    "slug": "incendio-eletrico-agua",
-   "status": "produzido",
-   "produzido": "2026-12-02",
-   "release": "segura-2026-12-02",
+   "status": "revisar",
    "voz": "gemini:Fenrir",
    "teste": {
     "gancho": "desafio",
     "duracao": "curto",
     "legenda": "completa",
     "hashtags": "casa"
-   }
+   },
+   "motivo": [
+    "cenas 1, 2 e 4: tomada e benjamim escondidos atrás do personagem",
+    "sem aparelho, fogo, balde ou poça",
+    "etiquetas apontam para o boneco",
+    "personagem em pos [1.6, 0.8] ou tomada em x -0.3 e câmera perto:benjamim com faísca",
+    "cena 3: choque não aparece (personagem de costas)",
+    "câmera de frente",
+    "cena 5: fala diz \"sai correndo\" e o personagem está deitado",
+    "cena 9: \"Fogo controlado!\" sem fogo no vídeo",
+    "capa: boneco parado na sala, quase igual à de tomada-quente-plug-derretido",
+    "capa com close do benjamim soltando faísca"
+   ]
   },
   {
    "slug": "fumaca-incendio-agachar",
-   "status": "produzido",
-   "produzido": "2026-12-03",
-   "release": "segura-2026-12-03",
+   "status": "revisar",
    "voz": "gemini:Orus",
    "teste": {
     "gancho": "numero",
     "duracao": "curto",
     "legenda": "curta",
     "hashtags": "poucas"
-   }
+   },
+   "motivo": [
+    "vídeo inteiro: não aparece fumaça (cenas 2 e 3 mostram a sala limpa)",
+    "cenas 4 e 7: fala cita portas e não há porta",
+    "cena 6: fala diz \"fica abaixado\" e o personagem anda em pé",
+    "cena 5: fala cita celular e não há celular",
+    "cenas 8 e 9: fala diz \"fora de casa\" e o personagem está na sala",
+    "reescrever só com o que o motor desenha ou criar efeito fumaça, objeto porta e pose agachada",
+    "capa genérica (boneco acenando)"
+   ]
   },
   {
    "slug": "tomada-quente-plug-derretido",
-   "status": "produzido",
-   "produzido": "2026-12-03",
-   "release": "segura-2026-12-03",
+   "status": "revisar",
    "voz": "gemini:Fenrir",
    "teste": {
     "gancho": "erro_chocante",
     "duracao": "medio",
     "legenda": "pergunta",
     "hashtags": "nicho"
-   }
+   },
+   "motivo": [
+    "cenas 1, 4 e 6: tomada e benjamim escondidos atrás do personagem",
+    "etiquetas \"Sobrecarga\" e \"Desconecta os aparelhos\" apontam para a barriga do boneco",
+    "personagem em pos [1.6, 0.8] ou câmera perto:benjamim",
+    "cena 2: benjamim sem o brilho de esquenta",
+    "cenas 3 e 5: fala diz que o plugue derrete e só aparece faísca solta",
+    "capa sem tomada nem plugue, quase igual à de incendio-eletrico-agua"
+   ]
   },
   {
    "slug": "botijao-perto-tomada",
-   "status": "produzido",
-   "produzido": "2026-12-04",
-   "release": "segura-2026-12-04",
+   "status": "revisar",
    "voz": "gemini:Orus",
    "teste": {
     "gancho": "pergunta",
     "duracao": "curto",
     "legenda": "completa",
     "hashtags": "amplas"
-   }
+   },
+   "motivo": [
+    "cenas 1 e 4: a tomada fica escondida atrás do botijão e do fogão",
+    "etiqueta \"Tomada colada no gás\" aponta para o fogão",
+    "tomada e benjamim em x -1.6 ou câmera perto:tomada",
+    "cena 2: o armário aparece como bloquinho em cima do fogão",
+    "caixa no x do botijão ou trocar a fala",
+    "cena 3: etiqueta \"Gás acumulado\" fora do quadro",
+    "cenas 6 e 7: botijão (x -2.0) e tomada (x 1.8) fora do quadro",
+    "usar x -1.6 e 1.4",
+    "capa parecida com a de gas-cheiro-interruptor"
+   ]
   },
   {
    "slug": "chuveiro-trocar-resistencia",
-   "status": "produzido",
-   "produzido": "2026-12-04",
-   "release": "segura-2026-12-04",
+   "status": "revisar",
    "voz": "gemini:Fenrir",
    "teste": {
     "gancho": "erro_chocante",
     "duracao": "curto",
     "legenda": "curta",
     "hashtags": "casa"
-   }
+   },
+   "motivo": [
+    "cenas 1, 2, 4, 9 e 10: chuveiro cortado na borda direita",
+    "etiquetas \"Registro não desliga a energia\" e \"Voltagem errada\" fora da tela",
+    "personagem embaixo do chuveiro ou câmera perto:chuveiro.registro",
+    "cena 3: choque não aparece (boneco de costas, longe do chuveiro)",
+    "capa sem o chuveiro",
+    "usar o close da cena 8 como capa"
+   ]
   },
   {
    "slug": "extintor-onde-colocar",
-   "status": "produzido",
-   "produzido": "2026-12-05",
-   "release": "segura-2026-12-05",
+   "status": "revisar",
    "voz": "gemini:Orus",
    "teste": {
     "gancho": "numero",
     "duracao": "curto",
     "legenda": "pergunta",
     "hashtags": "poucas"
-   }
+   },
+   "motivo": [
+    "cenas 3 e 10: placar diz \"EXTINTOR\" e a fala diz \"fogo\"",
+    "placar_nome = FOGO",
+    "cena 3: fala diz \"o fogo cresce\" e só aparece faísca elétrica",
+    "tirar faisca:fogao.boca e mostrar panela em chamas",
+    "cena 4: fala diz \"atrás das panelas\" e não há panela",
+    "caixa cortada (x 1.4) e extintor invisível",
+    "trazer para x 0.9 e pôr panelas",
+    "cenas 7 a 10: extintor cortado na borda esquerda (x -1.5)",
+    "usar x -0.9",
+    "capa igual às de gas-antes-de-viajar e meia-no-piso-liso",
+    "usar capa_texto com o extintor"
+   ]
   },
   {
    "slug": "fio-emenda-fita",
-   "status": "produzido",
-   "produzido": "2026-12-05",
-   "release": "segura-2026-12-05",
+   "status": "revisar",
    "voz": "gemini:Fenrir",
    "teste": {
     "gancho": "desafio",
     "duracao": "curto",
     "legenda": "completa",
     "hashtags": "nicho"
-   }
+   },
+   "motivo": [
+    "cena 8: caixa de passagem escondida atrás do personagem e a etiqueta aponta para a cabeça dele",
+    "mover o personagem",
+    "cena 7: fala cita conector de mola e nenhum conector aparece",
+    "cena 4: etiqueta \"Emenda escondida\" fora do quadro",
+    "capa \"APOSTO QUE VOCÊ\" sem fio nem fita",
+    "usar capa_texto com o fio emendado"
+   ]
   },
   {
    "slug": "trocar-tomada-sem-testar",
-   "status": "produzido",
-   "produzido": "2026-12-06",
-   "release": "segura-2026-12-06",
+   "status": "revisar",
    "voz": "gemini:Orus",
    "teste": {
     "gancho": "pergunta",
     "duracao": "medio",
     "legenda": "curta",
     "hashtags": "amplas"
-   }
+   },
+   "motivo": [
+    "cenas 2 e 8: fala diz \"abrir a tomada\" e \"testa com a chave teste\", mas o quadro mostra só a tomada fechada, sem personagem nem chave teste",
+    "personagem colado na tomada (pos [0.9, -1.9]) com chave_teste",
+    "cena 1: tomada escondida atrás do personagem",
+    "cena 4: fala diz \"ficou tudo escuro\" e a cena está clara",
+    "ativar efeito noite",
+    "capa sem tomada",
+    "usar capa_texto"
+   ]
   },
   {
    "slug": "secador-perto-da-pia",
-   "status": "produzido",
-   "produzido": "2026-12-06",
-   "release": "segura-2026-12-06",
+   "status": "revisar",
    "voz": "gemini:Fenrir",
    "teste": {
     "gancho": "desafio",
     "duracao": "medio",
     "legenda": "pergunta",
     "hashtags": "casa"
-   }
+   },
+   "motivo": [
+    "cenas 1, 2, 3, 4 e 11: a fala cita o secador e nenhuma cena tem o objeto secador",
+    "acrescentar secador na pia com cabo na tomada",
+    "cena 3: o secador não cai na pia e a água está numa poça no chão",
+    "cena 2: fala diz \"pia cheia de água\" e a pia está seca",
+    "cena 6: só a tomada vazia, sem plugue nem personagem",
+    "capa \"APOSTO QUE VOCÊ\" sem secador"
+   ]
   },
   {
    "slug": "gas-antes-de-viajar",
-   "status": "produzido",
-   "produzido": "2026-12-07",
-   "release": "segura-2026-12-07",
+   "status": "revisar",
    "voz": "gemini:Orus",
    "teste": {
     "gancho": "numero",
     "duracao": "curto",
     "legenda": "completa",
     "hashtags": "poucas"
-   }
+   },
+   "motivo": [
+    "capa quase idêntica às de meia-no-piso-liso e extintor-onde-colocar, sem botijão, texto cortado",
+    "usar capa_texto com botijão e registro",
+    "cenas 4 e 7: benjamim e tomada escondidos atrás do personagem e etiquetas apontam para ele",
+    "personagem em x 1.8",
+    "cena 3: fala cita mangueira vazando e só aparece o personagem deitado no escuro",
+    "enquadrar o botijão"
+   ]
   },
   {
    "slug": "meia-no-piso-liso",
-   "status": "produzido",
-   "produzido": "2026-12-07",
-   "release": "segura-2026-12-07",
+   "status": "revisar",
    "voz": "gemini:Fenrir",
    "teste": {
     "gancho": "erro_chocante",
     "duracao": "curto",
     "legenda": "curta",
     "hashtags": "nicho"
-   }
+   },
+   "motivo": [
+    "cenas 1 a 5: fala diz \"andar só de meia\" e o personagem está de tênis",
+    "pes = meia",
+    "cena 2: fala cita telefone tocando e não há celular",
+    "cenas 6 e 11: fala diz chinelo e ele está de tênis",
+    "pes = chinelo",
+    "cena 9: etiqueta \"Tapete fixo\" sem tapete",
+    "acrescentar tapete antiderrapante",
+    "capa quase idêntica às de gas-antes-de-viajar e extintor-onde-colocar"
+   ]
   },
   {
    "slug": "caixa-no-corredor",
-   "status": "produzido",
-   "produzido": "2026-12-08",
-   "release": "segura-2026-12-08",
+   "status": "revisar",
    "voz": "gemini:Orus",
    "teste": {
     "gancho": "numero",
     "duracao": "curto",
     "legenda": "pergunta",
     "hashtags": "amplas"
-   }
+   },
+   "motivo": [
+    "cena 8: fala e etiqueta dizem \"fio rente à parede\", mas o fio continua atravessado no tapete onde o personagem pisa",
+    "trocar fio_no_chao por fio junto da parede",
+    "cena 3: fala diz \"de noite, no escuro\" e o quadro está claro",
+    "a caixa não aparece antes da queda"
+   ]
   },
   {
    "slug": "chuveiro-fio-terra",
-   "status": "produzido",
-   "produzido": "2026-12-08",
-   "release": "segura-2026-12-08",
+   "status": "revisar",
    "voz": "gemini:Fenrir",
    "teste": {
     "gancho": "pergunta",
     "duracao": "curto",
     "legenda": "completa",
     "hashtags": "casa"
-   }
+   },
+   "motivo": [
+    "capa e cenas 1, 2, 4, 7, 9 e 10: o chuveiro fica fora do quadro",
+    "etiquetas \"Sem fio terra\" e \"Fio terra ligado\" apontam para fora da tela",
+    "trazer o chuveiro para o enquadramento ou câmera perto:chuveiro.chuveiro e refazer a capa"
+   ]
   },
   {
    "slug": "mangueira-gas-validade",
-   "status": "produzido",
-   "produzido": "2026-12-09",
-   "release": "segura-2026-12-09",
+   "status": "revisar",
    "voz": "gemini:Orus",
    "teste": {
     "gancho": "pergunta",
     "duracao": "curto",
     "legenda": "curta",
     "hashtags": "poucas"
-   }
+   },
+   "motivo": [
+    "capa igual às de botijao-deitado-sol e fogao-chama-apagou",
+    "cenas 2, 3, 6, 7 e 8: a mangueira nunca aparece e as etiquetas apontam para o registro",
+    "pôr objeto mangueira do botijão ao fogão",
+    "cena 6: fala cita a data na mangueira e não aparece data",
+    "cena 4: fala cita isqueiro e não há isqueiro",
+    "cena 8: fala cita espuma e bolhas e não aparecem"
+   ]
   },
   {
    "slug": "botijao-deitado-sol",
-   "status": "produzido",
-   "produzido": "2026-12-09",
-   "release": "segura-2026-12-09",
+   "status": "revisar",
    "voz": "gemini:Fenrir",
    "teste": {
     "gancho": "erro_chocante",
     "duracao": "curto",
     "legenda": "pergunta",
     "hashtags": "nicho"
-   }
+   },
+   "motivo": [
+    "capa idêntica às de mangueira-gas-validade e fogao-chama-apagou",
+    "capa própria com o botijão no armário",
+    "cenas 1, 2 e 3: fala diz \"armário fechado embaixo da pia\" e o botijão está solto ao lado do fogão",
+    "pôr o botijão dentro de um armário",
+    "cena 7: fala diz \"do lado de fora\" e o botijão está na cozinha",
+    "hashtags #nr10 e #tst não combinam com gás em casa"
+   ]
   },
   {
    "slug": "fogao-chama-apagou",
-   "status": "produzido",
-   "produzido": "2026-12-10",
-   "release": "segura-2026-12-10",
+   "status": "revisar",
    "voz": "gemini:Orus",
    "teste": {
     "gancho": "desafio",
     "duracao": "curto",
     "legenda": "completa",
     "hashtags": "amplas"
-   }
+   },
+   "motivo": [
+    "capa idêntica às de mangueira e botijão",
+    "cena 2: fala diz que sai para atender o celular e o leite derrama, mas não há celular nem leite derramando",
+    "cena 4: fala cita fósforo e não há fósforo",
+    "cena 7: fala manda abrir janelas e a cozinha não tem janela",
+    "cena 6: etiqueta \"Fecha o botão\" aponta para a camiseta do personagem"
+   ]
   },
   {
    "slug": "extensao-enrolada-esquenta",
-   "status": "produzido",
-   "produzido": "2026-12-10",
-   "release": "segura-2026-12-10",
+   "status": "revisar",
    "voz": "gemini:Fenrir",
    "teste": {
     "gancho": "numero",
     "duracao": "curto",
     "legenda": "curta",
     "hashtags": "casa"
-   }
+   },
+   "motivo": [
+    "capa e cena 1: a extensão fica escondida atrás do personagem, cortado na borda",
+    "personagem em ~[0.2, 0.6]",
+    "cena 2: fala cita carretel e cabo enrolado que não existem e a etiqueta aponta para o peito do personagem",
+    "cena 3: câmera perto:benjamim mostra só o sofá",
+    "cena 4: fala diz \"atrás do sofá\" e a extensão está longe do sofá",
+    "cena 6: fala cita micro-ondas, ferro e chuveiro e nenhum aparece",
+    "cena 7: tirar \"de carretel\"",
+    "cena 8: \"Direto na parede\" aponta para o sofá",
+    "cena 9: personagem tampa a extensão"
+   ]
   },
   {
    "slug": "panela-pressao-abrir-forcando",
-   "status": "produzido",
-   "produzido": "2026-12-11",
-   "release": "segura-2026-12-11",
+   "status": "revisar",
    "voz": "gemini:Orus",
    "teste": {
     "gancho": "pergunta",
     "duracao": "medio",
     "legenda": "pergunta",
     "hashtags": "poucas"
-   }
+   },
+   "motivo": [
+    "cena 2: fala cita garfo e não há garfo",
+    "tirar \"com o garfo\"",
+    "cenas 3 e 5: aparece raio elétrico na panela (vapor não é choque)",
+    "tirar faisca:panela",
+    "cena 4: fala cita torneira e etiqueta \"Água corrente\" aponta para a panela no fogão",
+    "trocar a fala e tirar a etiqueta"
+   ]
   },
   {
    "slug": "extintor-vencido",
-   "status": "produzido",
-   "produzido": "2026-12-11",
-   "release": "segura-2026-12-11",
+   "status": "revisar",
    "voz": "gemini:Fenrir",
    "teste": {
     "gancho": "erro_chocante",
     "duracao": "curto",
     "legenda": "completa",
     "hashtags": "nicho"
-   }
+   },
+   "motivo": [
+    "capa e cenas 1, 2, 8 e 9: extintor cortado na borda direita (x 1.4) e a panela em chamas escondida atrás do personagem",
+    "extintor em x 0.9",
+    "cena 2: fala diz \"pendurar na parede\" e o extintor está no chão",
+    "cena 3: a mão não chega no extintor e aparece raio elétrico no fogão",
+    "tirar faisca:fogao.boca",
+    "cenas 4, 6 e 7: falas citam ponteiro, etiqueta de validade e lacre, mas o extintor é um cilindro liso e as etiquetas apontam para o nada"
+   ]
   },
   {
    "slug": "dr-botao-teste",
@@ -464,16 +597,23 @@
   },
   {
    "slug": "chuveiro-chave-ligado",
-   "status": "produzido",
-   "produzido": "2026-12-12",
-   "release": "segura-2026-12-12",
+   "status": "revisar",
    "voz": "gemini:Fenrir",
    "teste": {
     "gancho": "numero",
     "duracao": "medio",
     "legenda": "pergunta",
     "hashtags": "casa"
-   }
+   },
+   "motivo": [
+    "capa e cena 1: o chuveiro não aparece",
+    "cena 2: \"Chave com ele ligado\" aponta para fora do quadro, sem chuveiro nem água",
+    "cena 3: placar cobre a pílula \"ERRO 1\" e o personagem tampa a faísca",
+    "cena 4: etiqueta fora da tela",
+    "cena 6: fala cita chinelo furado e ele está sem chinelo",
+    "cena 7: câmera perto:chuveiro.registro mostra parede vazia",
+    "cena 9: fala sobre abrir a água numa cena da sala"
+   ]
   },
   {
    "slug": "hidreletrica-por-dentro",
