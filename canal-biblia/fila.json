@@ -416,11 +416,17 @@
   },
   {
    "slug": "a-jumenta-de-balaao",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-13",
+   "release": "biblia-2026-12-13",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "o-paralitico-e-o-telhado",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-13",
+   "release": "biblia-2026-12-13",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "a-escrita-na-parede",
