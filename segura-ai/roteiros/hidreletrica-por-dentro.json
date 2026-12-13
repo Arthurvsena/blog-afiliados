@@ -1,0 +1,298 @@
+{
+ "slug": "hidreletrica-por-dentro",
+ "formato": "por_dentro",
+ "titulo": "A água do rio vira a luz da sua casa. Olha o caminho que ela faz por dentro da usina",
+ "descricao": "Por dentro de uma hidrelétrica: reservatório, conduto, turbina, gerador e linha de transmissão.",
+ "placar_nome": "USINA",
+ "comenta": "ITAIPU",
+ "pergunta": "Você já visitou uma usina hidrelétrica?",
+ "hashtags": [
+  "hidreletrica",
+  "itaipu",
+  "comofunciona",
+  "energia",
+  "curiosidades",
+  "engenharia"
+ ],
+ "estilo_voz": "narrador brasileiro jovem, curioso e animado, ritmo rápido de TikTok, tom de quem revela um segredo",
+ "fontes": [
+  "Itaipu Binacional: 20 unidades geradoras de 700 MW, 14.000 MW de potência instalada; metade das unidades em 50 Hz e metade em 60 Hz (revista Itaipu Binacional, itaipu.gov.br)",
+  "Itaipu Binacional, Aspectos técnicos: turbinas tipo Francis"
+ ],
+ "teste": {
+  "gancho": "pergunta",
+  "duracao": "media"
+ },
+ "cenas": [
+  {
+   "fala": "Sabia que a luz que você acendeu hoje pode ter começado como água parada num lago?",
+   "ambiente": "hidreletrica",
+   "camera": "geral",
+   "tag": "POR DENTRO",
+   "personagem": {
+    "pos": [
+     -1.0,
+     2.4
+    ],
+    "capacete": true,
+    "acao": "apontar",
+    "olhar": 0.3
+   }
+  },
+  {
+   "fala": "Vem comigo pra dentro de uma usina hidrelétrica. Primeiro, a barragem segura o rio e forma um lago enorme.",
+   "ambiente": "hidreletrica",
+   "camera": "perto:amb.barragem",
+   "etiquetas": [
+    {
+     "texto": "1. Reservatório",
+     "tipo": "info",
+     "em": "barragem",
+     "alvo": "amb.reservatorio"
+    }
+   ],
+   "personagem": {
+    "pos": [
+     -1.0,
+     2.4
+    ],
+    "capacete": true,
+    "acao": "apontar",
+    "alvo": "amb.barragem"
+   }
+  },
+  {
+   "fala": "Quanto mais alta a água fica, mais força ela tem pra descer. Essa diferença de altura é o segredo de tudo.",
+   "ambiente": "hidreletrica",
+   "camera": "geral",
+   "etiquetas": [
+    {
+     "texto": "Desnível = força",
+     "tipo": "aviso",
+     "em": "diferenca",
+     "alvo": "amb.crista"
+    }
+   ],
+   "personagem": {
+    "pos": [
+     -1.0,
+     2.4
+    ],
+    "capacete": true,
+    "acao": "pensar"
+   }
+  },
+  {
+   "fala": "Aí a água entra por um tubo gigante, o conduto forçado, e desce acelerando lá pra baixo.",
+   "ambiente": "hidreletrica",
+   "camera": "perto:amb.conduto",
+   "etiquetas": [
+    {
+     "texto": "2. Conduto forçado",
+     "tipo": "info",
+     "em": "conduto",
+     "alvo": "amb.conduto"
+    }
+   ],
+   "seta": {
+    "alvo": "amb.conduto",
+    "em": "desce"
+   },
+   "personagem": {
+    "visivel": false
+   }
+  },
+  {
+   "fala": "Agora olha por dentro da casa de força. A água bate nas pás da turbina e faz ela girar sem parar.",
+   "ambiente": "hidreletrica",
+   "camera": "perto:amb.turbina",
+   "efeitos": [
+    "raio_x"
+   ],
+   "etiquetas": [
+    {
+     "texto": "3. Turbina",
+     "tipo": "info",
+     "em": "turbina",
+     "alvo": "amb.turbina"
+    }
+   ],
+   "personagem": {
+    "visivel": false
+   }
+  },
+  {
+   "fala": "A turbina tá presa num eixo, e lá em cima do eixo fica o gerador. Girou a turbina, girou o gerador.",
+   "ambiente": "hidreletrica",
+   "camera": "perto:amb.gerador",
+   "efeitos": [
+    "raio_x"
+   ],
+   "etiquetas": [
+    {
+     "texto": "4. Gerador",
+     "tipo": "info",
+     "em": "gerador",
+     "alvo": "amb.gerador"
+    }
+   ],
+   "personagem": {
+    "visivel": false
+   }
+  },
+  {
+   "fala": "Dentro dele, ímãs passam girando perto de bobinas de cobre, e esse movimento cria a corrente elétrica.",
+   "ambiente": "hidreletrica",
+   "camera": "perto:amb.gerador",
+   "efeitos": [
+    "raio_x"
+   ],
+   "etiquetas": [
+    {
+     "texto": "Movimento vira energia",
+     "tipo": "ok",
+     "em": "corrente",
+     "alvo": "amb.gerador"
+    }
+   ],
+   "personagem": {
+    "visivel": false
+   }
+  },
+  {
+   "fala": "E a água? Ela não some: sai por baixo e volta pro rio, do mesmo jeito que entrou.",
+   "ambiente": "hidreletrica",
+   "camera": "baixo:amb.rio",
+   "etiquetas": [
+    {
+     "texto": "Volta pro rio",
+     "tipo": "info",
+     "em": "volta",
+     "alvo": "amb.rio"
+    }
+   ],
+   "personagem": {
+    "visivel": false
+   }
+  },
+  {
+   "fala": "A energia sobe pelos cabos das torres de transmissão e viaja quilômetros até a sua cidade.",
+   "ambiente": "hidreletrica",
+   "camera": "perto:amb.linha",
+   "etiquetas": [
+    {
+     "texto": "5. Linha de transmissão",
+     "tipo": "info",
+     "em": "torres",
+     "alvo": "amb.linha"
+    }
+   ],
+   "personagem": {
+    "visivel": false
+   }
+  },
+  {
+   "fala": "Em Itaipu são vinte dessas máquinas, cada uma de setecentos megawatts. Somando, catorze mil megawatts.",
+   "ambiente": "hidreletrica",
+   "camera": "geral",
+   "tag": "ITAIPU",
+   "etiquetas": [
+    {
+     "texto": "20 × 700 MW",
+     "tipo": "aviso",
+     "em": "vinte"
+    },
+    {
+     "texto": "14.000 MW",
+     "tipo": "ok",
+     "em": "catorze"
+    }
+   ],
+   "personagem": {
+    "pos": [
+     -1.0,
+     2.4
+    ],
+    "capacete": true,
+    "acao": "parado"
+   }
+  },
+  {
+   "fala": "E tem um detalhe curioso: metade delas gera em cinquenta hertz, pro Paraguai, e metade em sessenta, pro Brasil.",
+   "ambiente": "hidreletrica",
+   "camera": "perto:amb.casa_de_forca",
+   "efeitos": [
+    "raio_x"
+   ],
+   "etiquetas": [
+    {
+     "texto": "50 Hz Paraguai",
+     "tipo": "info",
+     "em": "cinquenta"
+    },
+    {
+     "texto": "60 Hz Brasil",
+     "tipo": "ok",
+     "em": "sessenta"
+    }
+   ],
+   "personagem": {
+    "visivel": false
+   }
+  },
+  {
+   "fala": "Quando chove demais e o lago enche, as comportas abrem e o vertedouro solta o excesso com segurança.",
+   "ambiente": "hidreletrica",
+   "camera": "perto:amb.vertedouro",
+   "efeitos": [
+    "vertedouro"
+   ],
+   "etiquetas": [
+    {
+     "texto": "Vertedouro",
+     "tipo": "aviso",
+     "em": "vertedouro",
+     "alvo": "amb.vertedouro"
+    }
+   ],
+   "personagem": {
+    "visivel": false
+   }
+  },
+  {
+   "fala": "Então lembra: lago, tubo, turbina, gerador, torre e a sua casa. A água fez todo esse caminho até você.",
+   "ambiente": "hidreletrica",
+   "camera": "geral",
+   "efeitos": [
+    "confete"
+   ],
+   "personagem": {
+    "pos": [
+     -1.0,
+     2.4
+    ],
+    "capacete": true,
+    "acao": "comemorar"
+   }
+  },
+  {
+   "fala": "Segue o Segura Aí pra ver por dentro o que ninguém te mostra. Sabe qual é a usina? Comenta: ITAIPU.",
+   "ambiente": "hidreletrica",
+   "camera": "rosto",
+   "personagem": {
+    "pos": [
+     -1.0,
+     2.4
+    ],
+    "capacete": true,
+    "acao": "apontar"
+   },
+   "chamada": {
+    "nome": "SEGURA AÍ 3D",
+    "comenta": "ITAIPU",
+    "em": "comenta"
+   }
+  }
+ ],
+ "capa_texto": "A água vira luz assim"
+}

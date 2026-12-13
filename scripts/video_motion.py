@@ -627,6 +627,18 @@ def montar(rot, audio_externo=None, saida=None, voz_escolhida=None):
     finalizar(bruto, destino, trilha)
 
     capa = None
+    if tipo == "short":
+        # miniatura própria de cada Short (sem ela o YouTube escolhe um quadro e as capas saem iguais)
+        fotos = [x for c in props_cenas for x in c["imagens"] if not x.get("video")]
+        idx = int(rot.get("capa_cena", -1))
+        escolhida = (props_cenas[idx]["imagens"][0] if 0 <= idx < len(props_cenas) and props_cenas[idx]["imagens"] else None) \
+            or next((x for x in fotos if not x.get("produto") and x.get("prop", 1) >= 0.9), None) \
+            or (fotos[0] if fotos else None)
+        if escolhida:
+            import capa as gerador_capa
+            texto_capa = rot.get("capa_texto") or re.split(r"[:?!]", rot["titulo"].replace("#shorts", ""))[0]
+            capa = gerador_capa.gerar_vertical(PUBLICO / escolhida["src"], saida / rot["slug"],
+                                               " ".join(texto_capa.split()[:5]), quadro.get("nome", ""))
     if tipo == "longo":
         # 2 miniaturas (A e B) para o "Testar e comparar" do YouTube Studio
         fotos_capa = [x for c in props_cenas for x in c["imagens"] if not x.get("produto") and not x.get("video")]
@@ -655,7 +667,11 @@ def montar(rot, audio_externo=None, saida=None, voz_escolhida=None):
     if not rot["slug"].startswith("amostra"):
         registrar_voz(rot["slug"], voz)
     return {"arquivo": str(destino), "mb": round(destino.stat().st_size / 1024 / 1024, 2), "segundos": round(total, 1),
-            "voz": voz, "capa": str(capa) if capa else None, "creditos": creditos}
+            "voz": voz, "capa": str(capa) if capa else None, "creditos": creditos,
+            "cenas_tempo": [{"ini": round(pc["ini"] / fps, 2), "dur": round(pc["dur"] / fps, 2),
+                             "fala": (rc or {}).get("fala", ""), "tipo": pc.get("tipo"),
+                             "imagens": [x.get("src") for x in pc.get("imagens", [])]}
+                            for pc, rc in zip(props_cenas, rot.get("cenas", []))]}
 
 
 def checar(rot):
@@ -777,7 +793,9 @@ def main():
     res["descricao"] = str(desc)
     # resumo para a publicação (a PARTE B lê este arquivo)
     resumo = {k: rot.get(k) for k in ("slug", "tipo", "quadro", "numero", "post", "titulo", "hashtags")}
-    resumo.update({"voz": res.get("voz"), "segundos": res.get("segundos") or res.get("duracao")})
+    resumo.update({"voz": res.get("voz"), "segundos": res.get("segundos") or res.get("duracao"),
+                   "capa": Path(res["capa"]).name if res.get("capa") else None,
+                   "cenas": res.get("cenas_tempo", [])})   # o conferente tira um quadro de cada cena
     Path(res["arquivo"]).with_suffix(".json").write_text(json.dumps(resumo, ensure_ascii=False, indent=1), encoding="utf-8")
     if not a.manter:
         shutil.rmtree(PUBLICO / "run" / rot["slug"], ignore_errors=True)

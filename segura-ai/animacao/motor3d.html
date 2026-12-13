@@ -15,6 +15,7 @@ html,body{margin:0;background:#000} canvas{display:block}
   câmeras, efeitos) está documentado em segura-ai/CATALOGO.md: mude os dois juntos.
 */
 import * as THREE from 'three';
+import { criarIndustria } from './industria.js';
 
 const W = 1080, H = 1920;
 const FONT = '"SeguraFonte", "Montserrat", "Poppins", sans-serif';
@@ -116,6 +117,15 @@ function ambCozinha() {
 for (const [k, f] of Object.entries({ sala: ambSala, banheiro: ambBanheiro, cozinha: ambCozinha })) {
   const a = f(); a.g.visible = false; scene.add(a.g); AMB[k] = a;
 }
+// maquetes "POR DENTRO" (usina, mina, siderúrgica, barragem): segura-ai/animacao/industria.js
+for (const [k, f] of Object.entries(criarIndustria({ box, cyl, plane, own, mat, V }))) {
+  const a = f(); a.g.visible = false; scene.add(a.g); AMB[k] = a;
+  // maquete reduzida para caber inteira na tela em pé (9:16); âncoras acompanham a escala
+  const s = a.escala ?? 0.72; a.g.scale.setScalar(s);
+  for (const [n, v] of Object.entries(a.ancoras)) a.ancoras[n] = typeof v === 'function' ? (() => v().multiplyScalar(s)) : v.clone().multiplyScalar(s);
+  a.cam = a.cam ? { alvo: a.cam.alvo.clone().multiplyScalar(s), off: a.cam.off.clone() } : { alvo: V(0, 0.8, -0.3), off: V(0.6, 5.2, 8.8) };
+}
+let ambAtual = 'sala';
 
 // ---------------- fios (raio-x da parede) ----------------
 const fios = new THREE.Group(); scene.add(fios); fios.visible = false;
@@ -294,6 +304,41 @@ const FAB = {
     g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 40, 0.025, 6, false), own('#111')));
     return { g, ancoras: { fio: V(0, 0.05, 0) } };
   },
+  tapete(o) {
+    const g = new THREE.Group(); const w = o.largura ?? 1.4, d = o.fundo ?? 0.9;
+    if (o.antiderrapante) { const base = box(w + 0.04, 0.012, d + 0.04, '#2e7d32', 0, 0.006, 0, g); base.castShadow = false;
+      for (let x = -w / 2 + 0.1; x < w / 2; x += 0.2) for (const z of [-d / 2 - 0.01, d / 2 + 0.01]) cyl(0.03, 0.03, 0.015, '#43a047', x, 0.008, z, g, 8); }
+    const cor = o.cor ?? '#d94f4f';
+    const t = box(w, 0.02, d, cor, 0, 0.022, 0, g); t.castShadow = false;
+    for (let x = -w / 2 + 0.15; x < w / 2; x += 0.3) box(0.08, 0.004, d * 0.9, '#ffffff', x, 0.034, 0, g);
+    for (let x = -w / 2; x <= w / 2; x += 0.08) for (const z of [-d / 2 - 0.04, d / 2 + 0.04]) box(0.015, 0.004, 0.07, '#f3e3c3', x, 0.022, z, g);
+    return { g, ancoras: { tapete: V(0, 0.04, 0), borda: V(w / 2, 0.04, 0) } };
+  },
+  celular(o) {
+    const g = new THREE.Group(); const y = o.y_base ?? 0;
+    box(0.2, 0.02, 0.38, '#1b1b1f', 0, y + 0.01, 0, g);
+    box(0.18, 0.005, 0.34, own('#7cc8ff', { emissive: '#4aa8ff', emissiveIntensity: o.tela === false ? 0 : 0.9 }), 0, y + 0.024, 0, g);
+    if (o.carregando) { const fim = V((o.tomada_x ?? 1.0) - (o.x ?? 0), 0.45 - y, -2.5 - (o.z ?? 0));
+      const pts = [V(0, y + 0.02, 0.2), V(0, y + 0.02, 0.5), V(fim.x * 0.5, 0.02, fim.z * 0.5), V(fim.x, 0.02, fim.z + 0.1), fim];
+      g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 40, 0.015, 6, false), own('#f2f2f2'))); }
+    return { g, partes: {}, ancoras: { celular: V(0, y + 0.03, 0), cabo: V(0, y + 0.02, 0.4) } };
+  },
+  secador(o) {
+    const g = new THREE.Group(); const y = o.y_base ?? 1.08;
+    const m = own(o.cor ?? '#ff4f8b');
+    const corpo = cyl(0.1, 0.1, 0.32, m, 0, y + 0.22, 0, g, 12); corpo.rotation.z = Math.PI / 2;
+    cyl(0.07, 0.08, 0.12, '#333', 0.21, y + 0.22, 0, g, 10).rotation.z = Math.PI / 2;
+    box(0.07, 0.24, 0.08, m, -0.06, y + 0.06, 0, g);
+    const fio = new THREE.CatmullRomCurve3([V(-0.06, y - 0.05, 0), V(-0.3, y - 0.3, 0.1), V(-0.5, y - 0.6, -0.3), V(-0.4, 0.45, -2.45)]);
+    if (o.na_tomada !== false) g.add(new THREE.Mesh(new THREE.TubeGeometry(fio, 30, 0.012, 6, false), own('#222')));
+    return { g, ancoras: { secador: V(0, y + 0.22, 0), cabo: V(-0.06, y, 0) } };
+  },
+  toalha(o) {
+    const g = new THREE.Group();
+    if (o.pendurada) { box(0.6, 0.8, 0.03, o.cor ?? '#5fa8d3', 0, 1.3, 0, g); box(0.7, 0.04, 0.06, '#c0c6cc', 0, 1.72, 0, g); }
+    else { const t = box(0.7, 0.03, 0.5, o.cor ?? '#5fa8d3', 0, 0.02, 0, g); t.castShadow = false; }
+    return { g, ancoras: { toalha: V(0, o.pendurada ? 1.3 : 0.04, 0) } };
+  },
   bilhete(o) {
     const g = new THREE.Group(); box(0.3, 0.22, 0.01, '#fff27a', 0, 0, 0, g);
     g.position.set(-3.1, 2.3, -1.4); g.rotation.y = Math.PI / 2;
@@ -326,6 +371,7 @@ function objAncora(ref) {
   if (id === 'personagem') { person.updateMatrixWorld(true); return head.getWorldPosition(new THREE.Vector3()).add(V(0, nome === 'pe' ? -1.7 : 0.25, 0)); }
   if (id === 'fio_fase') return V(-1.3, 4.22, -1.4);
   if (id === 'fio_neutro') return V(-1.2, 2.6, -2.5);
+  if (id === 'amb') { const a = (AMB[ambAtual].ancoras || {})[nome]; return a ? (typeof a === 'function' ? a() : a.clone()) : null; }
   const o = OBJ[id]; if (!o) return null;
   const a = (nome && o.ancoras[nome]) || Object.values(o.ancoras)[0];
   if (o.fixo) return a.clone();
@@ -334,7 +380,8 @@ function objAncora(ref) {
 
 function montarCena(i) {
   const c = TL.cenas[i];
-  for (const [k, a] of Object.entries(AMB)) a.g.visible = (k === (c.ambiente || 'sala'));
+  ambAtual = AMB[c.ambiente] ? c.ambiente : 'sala';
+  for (const [k, a] of Object.entries(AMB)) a.g.visible = (k === ambAtual);
   props.clear(); for (const k in OBJ) delete OBJ[k];
   for (const o of c.objetos || []) {
     const f = FAB[o.tipo]; if (!f) { console.log('objeto desconhecido', o.tipo); continue; }
@@ -343,7 +390,7 @@ function montarCena(i) {
     if (o.em_cima && OBJ[o.em_cima]) { const base = OBJ[o.em_cima]; r.g.position.y = base.topo ?? 0.9; if (base.tipo === 'fogao') r.g.position.y = 0.95; }
     props.add(r.g); OBJ[o.id || o.tipo] = r;
   }
-  scene.background = new THREE.Color(AMB[c.ambiente || 'sala'].fundo);
+  scene.background = new THREE.Color(AMB[ambAtual].fundo);
 }
 
 // ---------------- ações do personagem ----------------
@@ -363,6 +410,8 @@ function poseCena(c, t) {
   const p = c.personagem || {};
   person.visible = p.visivel !== false;
   helmet.visible = !!p.capacete;
+  const pes = { meia: ['#eeeeee', 0.5], chinelo: ['#2f7bff', 0.35], bota: ['#5a3a1a', 1.4] }[p.pes] || ['#ffffff', 1];
+  pMats.shoe.color.set(pes[0]); for (const l of [legL, legR]) l.children[1].scale.y = pes[1];
   const u = (t - c.start) / c.dur;
   const tk = palavraT(c, p.momento, p.acao === 'subir' || p.acao === 'andar' ? 0.15 : 0.45);
   const sup = suporte(c);
@@ -479,7 +528,10 @@ function camCena(c, t) {
   let alvo, off;
   person.updateMatrixWorld(true);
   const pp = person.position.clone();
-  if (nome === 'geral') { alvo = V(0, 1.7, 0); off = V(1.6, 0.5, 6.6); }
+  const camAmb = AMB[ambAtual].cam;
+  if (nome === 'geral' && camAmb) { alvo = camAmb.alvo.clone(); off = camAmb.off.clone(); }
+  else if (nome === 'geral') { alvo = V(0, 1.7, 0); off = V(1.6, 0.5, 6.6); }
+  else if (nome === 'maquete') { alvo = (camAmb ? camAmb.alvo.clone() : V(0, 1.2, 0)); off = V(0.2, 5.2, 4.2); }
   else if (nome === 'personagem') { alvo = pp.clone().add(V(0, 1.25, 0)); off = V(0.9, 0.35, 4.9); }
   else if (nome === 'rosto') { alvo = head.getWorldPosition(new THREE.Vector3()).add(V(0, 0.0, 0)); off = V(0.6, 0.15, 2.9); }
   else if (nome === 'perto') { alvo = objAncora(ref) || pp.clone().add(V(0, 1, 0)); off = V(1.5, 0.45, 2.9); }
@@ -638,8 +690,10 @@ window.quadroJpeg = function (t, q = 0.92) {
     if (o.tipo === 'interruptor' && o.cfg.desligado) o.partes.t.rotation.x = 0.35;
     if (o.tipo === 'panela' && o.cfg.tampa_em) { const k = ease(prog(t, palavraT(c, o.cfg.tampa_em), palavraT(c, o.cfg.tampa_em) + 0.5)); o.partes.tampa.position.set(lerp(0.6, 0, k), lerp(0.9, 0.22, k), lerp(0.3, 0, k)); }
     if (o.tipo === 'panela' && o.cfg.fogo) { o.partes.fogo.visible = !o.cfg.apaga_em || t < palavraT(c, o.cfg.apaga_em); o.partes.fogo.children.forEach((f, k) => { f.scale.y = 0.7 + 0.5 * Math.abs(Math.sin(t * 9 + k)); }); }
+    if (o.tipo === 'tapete' && o.cfg.desliza_em) { const k = ease(prog(t, palavraT(c, o.cfg.desliza_em), palavraT(c, o.cfg.desliza_em) + 0.5)); o.g.position.x = (o.cfg.x ?? 0) + 0.9 * k; o.g.rotation.y = (o.cfg.giro ?? 0) + 0.25 * k; }
     if (o.tipo === 'benjamim' && o.cfg.esquenta) { const k = 0.5 + 0.5 * Math.sin(t * 8); o.partes.m.emissive.set('#ff2a00'); o.partes.m.emissiveIntensity = 0.3 + 0.5 * k; }
   }
+  if (AMB[ambAtual].anim) AMB[ambAtual].anim(t, c, fx);
   poseCena(c, t);
   if (t >= rebIni) { // rebobina: o personagem volta para a posição da cena
     const u = prog(t, rebIni, fim); person.rotation.z *= (1 - u); person.rotation.x *= (1 - u);
@@ -648,7 +702,7 @@ window.quadroJpeg = function (t, q = 0.92) {
   // raio-x da parede
   const raioX = fx.has('raio_x') || fx.has('raio_x_fase') ;
   fios.visible = raioX && (c.ambiente || 'sala') === 'sala';
-  for (const a of Object.values(AMB)) a.g.children.forEach(ch => { if (ch.userData.parede) { ch.material.opacity = raioX ? 0.22 : 1; } });
+  AMB[ambAtual].g.traverse(ch => { if (ch.userData.parede) { ch.material.opacity = raioX ? 0.22 : 1; ch.material.depthWrite = !raioX; } });
   if (fios.visible) {
     const ate = fx.has('raio_x_fase') ? 1 : 1;
     pulsos.forEach((p, k) => { const u = ((t * 0.45 + k / pulsos.length) % 1) * ate; p.position.copy(FASE.getPointAt(u)); });
@@ -662,7 +716,8 @@ window.quadroJpeg = function (t, q = 0.92) {
   if (tImpacto && t > tImpacto && t < tImpacto + 0.4) { const k = (1 - (t - tImpacto) / 0.4) * 0.12; camera.position.x += Math.sin(t * 90) * k; camera.position.y += Math.cos(t * 77) * k; }
 
   const noite = fx.has('noite') ? prog(t, tImpacto ?? c.start, (tImpacto ?? c.start) + 0.4) : 0;
-  hemi.intensity = lerp(1.25, 0.55, noite); sun.intensity = lerp(2.2, 0.7, noite);
+  const luzAmb = AMB[ambAtual].luz ?? 1;
+  hemi.intensity = lerp(1.25, 0.55, noite) * luzAmb; sun.intensity = lerp(2.2, 0.7, noite) * luzAmb;
   renderer.render(scene, camera);
   ctx.drawImage(glCanvas, 0, 0);
   if (noite > 0) { ctx.fillStyle = `rgba(20,30,90,${0.28 * noite})`; ctx.fillRect(0, 0, W, H); }
@@ -701,6 +756,26 @@ window.quadroJpeg = function (t, q = 0.92) {
   }
   const rew = c.rebobinar && vhs(t, rebIni, fim);
   if (!rew) legenda(t, c);
+  // capa: nos primeiros quadros, o título curto enorme (o TikTok usa o 1º quadro como capa; sem isso
+  // todas as capas do perfil ficam iguais: o mesmo boneco na mesma cozinha)
+  if (TL.capa_texto && t < (TL.capa_dur ?? 0.35)) {
+    const g = ctx.createLinearGradient(0, H * 0.25, 0, H * 0.75);
+    g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(0.5, 'rgba(0,0,0,0.55)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = g; ctx.fillRect(0, H * 0.25, W, H * 0.5);
+    const palavras = TL.capa_texto.toUpperCase().split(/\s+/); const linhas = []; let at = '';
+    ctx.font = `900 128px ${FONT}`;
+    for (const w of palavras) { const tt = (at + ' ' + w).trim(); if (ctx.measureText(tt).width > W - 120 && at) { linhas.push(at); at = w; } else at = tt; }
+    if (at) linhas.push(at);
+    const y0 = H / 2 - (linhas.length - 1) * 70;
+    linhas.slice(0, 4).forEach((l, k) => {
+      const y = y0 + k * 140, wd = ctx.measureText(l).width;
+      if (k === linhas.length - 1) { ctx.fillStyle = '#FFD60A'; rr(W / 2 - wd / 2 - 24, y - 78, wd + 48, 150, 26); ctx.fill(); }
+      ctx.fillStyle = k === linhas.length - 1 ? '#111' : '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.lineWidth = 10; ctx.strokeStyle = 'rgba(0,0,0,0.6)'; if (k !== linhas.length - 1) ctx.strokeText(l, W / 2, y);
+      ctx.fillText(l, W / 2, y);
+    });
+    ctx.textAlign = 'left';
+  }
   if (i === TL.cenas.length - 1) { const ef = prog(t, TL.total - 0.5, TL.total); if (ef > 0) { ctx.fillStyle = `rgba(0,0,0,${ef})`; ctx.fillRect(0, 0, W, H); } }
   return out.toDataURL('image/jpeg', q);
 };

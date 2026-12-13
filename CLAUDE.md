@@ -145,8 +145,19 @@ Produção diária: workflow `biblia-diario.yml` (vídeos num Release `biblia-AA
 `biblia-roteiros.yml`. Configuração em `canal-biblia/config.yaml`; fila em `canal-biblia/fila.json`.
 Os agentes da Nexus não mexem nessa pasta.
 
+## Conferente e horários do computador
+- **Conferente** (agente `conferente`, apelido Lupa): nenhum vídeo da Nexus (YouTube e Segura Aí 3D) vai
+  ao ar sem o ok dele. `scripts/conferir.py` tira um quadro de cada cena com a fala embaixo, compara a
+  capa com as anteriores e aponta fala que cita algo que a cena não mostra; o agente olha e grava
+  aprovado/reprovado em `data/conferencia.json`. Reprovado sai do Release (Segura Aí: o roteiro volta com
+  status `revisar`). Shorts do YouTube têm capa própria (`SLUG-capa.jpg`, vertical).
+- **O computador do dono só fica ligado das 00:00 às 08:00.** Tudo que usa o Chrome dele roda nessa janela
+  (YouTube ~01:13, Segura Aí ~02:17, visitas ~05:41, métricas e produtos ~06:13 seg/qui, vagas ~07:17).
+  O que roda no GitHub Actions não depende dele.
+
 ## Canal Segura Aí 3D (TikTok, projeto separado)
-`segura-ai/` é o canal de TikTok de segurança do dia a dia em animação 3D (three.js), conta `@seguraai3d`
+`segura-ai/` é o canal de TikTok de segurança do dia a dia **e de "como funciona por dentro"** (usinas,
+minas, siderúrgicas, barragens) em animação 3D (three.js), conta `@seguraai3d`
 (antes `@nexus_tech_ia`). **Não** usa a voz de Rafa Lins nem as regras de posts acima: segue
 `segura-ai/CATALOGO.md` e as skills `segura-roteiros` (roteiros, GitHub Actions) e `segura-publicar`
 (Chrome do dono: agenda 2 vídeos por dia no próprio TikTok) e `segura-testes` (agente Lab: mede cada vídeo no TikTok Studio e firma em `segura-ai/estrategia.json` o gancho, a legenda, as hashtags e o horário que dão mais visualizações). Produção diária: workflow `segura-diario.yml` (vídeo num Release

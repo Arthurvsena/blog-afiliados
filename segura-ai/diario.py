@@ -20,11 +20,14 @@ AQUI = Path(__file__).resolve().parent
 FILA = AQUI / "fila.json"
 CFG = yaml.safe_load((AQUI / "config.yaml").read_text(encoding="utf-8"))
 HOJE = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=3)).date().isoformat()
-AMBIENTES = {"sala", "banheiro", "cozinha"}
+AMBIENTES = {"sala", "banheiro", "cozinha", "hidreletrica", "mina", "siderurgica", "barragem"}
 OBJETOS = {"cadeira_plastico", "escada", "lampada", "interruptor", "quadro_disjuntores", "tomada", "benjamim", "chuveiro",
-           "poca", "fogao", "panela", "botijao", "extintor", "caixa", "fio_no_chao", "bilhete"}
+           "poca", "fogao", "panela", "botijao", "extintor", "caixa", "fio_no_chao", "bilhete",
+           "tapete", "celular", "secador", "toalha"}
 ACOES = {"parado", "andar", "subir", "esticar", "mexer", "choque", "cair", "escorregar", "deitado", "apontar", "comemorar", "pensar"}
-CAMERAS = {"geral", "personagem", "rosto", "perto", "baixo", "cima", "parede"}
+CAMERAS = {"geral", "personagem", "rosto", "perto", "baixo", "cima", "parede", "maquete"}
+sys.path.insert(0, str(AQUI.parent / "scripts"))
+from conferir import checar_falas_segura  # noqa: E402  (fala cita objeto que a cena não mostra)
 
 
 def ler_fila():
@@ -79,8 +82,11 @@ def legenda_tiktok(rot, est=None, teste=None):
     return "\n\n".join(x for x in partes + [" ".join("#" + h for h in hs[:8])] if x)[:2150]
 
 
-def checar_roteiro(rot):
+def checar_roteiro(rot, coerencia=True):
     erros = []
+    if coerencia:   # o que a narração diz tem que aparecer na cena (agente conferente)
+        for i, alertas in enumerate(checar_falas_segura(rot["cenas"]), 1):
+            erros += [f"cena {i}: {x}" for x in alertas if "figura de linguagem" not in x]
     falas = [c.get("fala", "") for c in rot["cenas"]]
     palavras = sum(len(f.split()) for f in falas)
     if any(not f for f in falas):
@@ -118,7 +124,7 @@ def checar():
         arq = AQUI / "roteiros" / f"{r['slug']}.json"
         if not arq.exists():
             print("FALTA", arq); erros += 1; continue
-        e, n = checar_roteiro(json.loads(arq.read_text(encoding="utf-8")))
+        e, n = checar_roteiro(json.loads(arq.read_text(encoding="utf-8")), coerencia=r.get("status") == "pronto")
         for x in e:
             print(f"{r['slug']}: {x}")
         erros += len(e)
@@ -144,9 +150,16 @@ def main():
     prontos = [r for r in fila["roteiros"] if r.get("status") == "pronto"]
     saida = Path(a.saida); saida.mkdir(parents=True, exist_ok=True)
     feitos = 0
-    for r in prontos[:a.quantos]:
+    for r in prontos:
+        if feitos >= a.quantos:
+            break
         arq = AQUI / "roteiros" / f"{r['slug']}.json"
         rot = json.loads(arq.read_text(encoding="utf-8"))
+        erros, _ = checar_roteiro(rot)
+        if erros:   # volta para o roteirista corrigir; segue para o próximo
+            r.update({"status": "revisar", "motivo": erros[:5]})
+            print(f"== {r['slug']}: volta para o roteirista ({'; '.join(erros[:3])})", flush=True)
+            continue
         voz = voz_da_vez(fila)
         print(f"== {r['slug']} ({voz})", flush=True)
         try:

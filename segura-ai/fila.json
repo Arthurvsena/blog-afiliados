@@ -476,6 +476,10 @@
    }
   },
   {
+   "slug": "hidreletrica-por-dentro",
+   "status": "pronto"
+  },
+  {
    "slug": "subir-caixa-armario",
    "status": "pronto"
   },
@@ -540,5 +544,76 @@
    "status": "pronto"
   }
  ],
- "ideias": []
+ "ideias": [
+  {
+   "slug": "mina-de-ferro-por-dentro",
+   "formato": "por_dentro",
+   "ambiente": "mina",
+   "tema": "Como o minério de ferro sai da montanha: bancadas, escavadeira, caminhão fora de estrada, britador e esteira até a pilha",
+   "fontes_sugeridas": "IBRAM, ANM, Vale (vale.com)"
+  },
+  {
+   "slug": "siderurgica-por-dentro",
+   "formato": "por_dentro",
+   "ambiente": "siderurgica",
+   "tema": "Como pedra vira aço: o alto-forno carregado por cima com minério e coque, o ar quente dos regeneradores, a corrida de gusa e o conversor",
+   "fontes_sugeridas": "Aço Brasil, World Steel Association, Usiminas/Gerdau/ArcelorMittal"
+  },
+  {
+   "slug": "barragem-monitoramento",
+   "formato": "por_dentro",
+   "ambiente": "barragem",
+   "tema": "Como uma barragem é vigiada 24 horas: piezômetros medindo a água por dentro, radar, dreno, sirene e rota de fuga (sem encenar tragédia)",
+   "fontes_sugeridas": "ANM (Política Nacional de Segurança de Barragens, Lei 12.334/2010 e Lei 14.066/2020), Defesa Civil"
+  },
+  {
+   "slug": "caminhao-fora-de-estrada",
+   "formato": "por_dentro",
+   "ambiente": "mina",
+   "tema": "O caminhão da mina: tamanho do pneu, quanto carrega numa viagem e por que o motorista não enxerga quem está perto (zona cega)",
+   "fontes_sugeridas": "Caterpillar/Komatsu (ficha técnica), NR-22 (mineração)"
+  },
+  {
+   "slug": "vertedouro-por-que-abre",
+   "formato": "por_dentro",
+   "ambiente": "hidreletrica",
+   "tema": "Por que a usina abre as comportas do vertedouro na época de chuva e por que não pode nadar perto (área de segurança)",
+   "fontes_sugeridas": "ONS, ANEEL, operadora da usina, Defesa Civil"
+  },
+  {
+   "slug": "alto-forno-nunca-desliga",
+   "formato": "por_dentro",
+   "ambiente": "siderurgica",
+   "tema": "Por que o alto-forno funciona sem parar por anos: o que acontece se ele esfria",
+   "fontes_sugeridas": "Aço Brasil, siderúrgicas"
+  },
+  {
+   "slug": "barragem-alteamento-montante",
+   "formato": "por_dentro",
+   "ambiente": "barragem",
+   "tema": "Alteamento a montante x a jusante: por que a lei proibiu um dos jeitos de subir a barragem",
+   "fontes_sugeridas": "Lei 14.066/2020, ANM"
+  },
+  {
+   "slug": "turbina-gerador-como-funciona",
+   "formato": "por_dentro",
+   "ambiente": "hidreletrica",
+   "tema": "Ímã girando perto de fio de cobre: o truque físico que acende todas as lâmpadas",
+   "fontes_sugeridas": "ANEEL, livros de física (indução de Faraday)"
+  },
+  {
+   "slug": "zona-cega-escavadeira",
+   "formato": "casa",
+   "ambiente": "mina",
+   "tema": "Passar perto da escavadeira e do caminhão na mina: zona cega e distância de segurança (NR-22), com placar",
+   "fontes_sugeridas": "NR-22"
+  },
+  {
+   "slug": "tapete-solto-escada",
+   "formato": "casa",
+   "ambiente": "sala",
+   "tema": "Tapete solto no corredor e na escada: escorrega, tropeça e o tapete antiderrapante",
+   "fontes_sugeridas": "Corpo de Bombeiros, SBGG (quedas em casa)"
+  }
+ ]
 }

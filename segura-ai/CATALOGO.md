@@ -1,7 +1,19 @@
 # Segura Aí 3D: método e catálogo do motor 3D
 
-Canal de TikTok de **segurança do dia a dia em animação 3D** (estilo low poly, personagem de blocos).
-Separado da Nexus e da Bíblia Animada: não usa a voz de Rafa Lins nem as regras de posts da Nexus.
+Canal de TikTok de **segurança e curiosidade em animação 3D** (estilo low poly, personagem de blocos):
+os perigos do dia a dia em casa **e** como funcionam por dentro os lugares que quase ninguém vê
+(usinas, minas, siderúrgicas, barragens). Separado da Nexus e da Bíblia Animada: não usa a voz de
+Rafa Lins nem as regras de posts da Nexus.
+
+## Dois formatos (alterne: no máximo 2 seguidos do mesmo)
+| Formato | Quando | Estrutura |
+| --- | --- | --- |
+| `casa` (tentativa e erro) | perigo doméstico | o método abaixo: placar, falhas cômicas, jeito certo |
+| `por_dentro` (curiosidade) | instalações gigantes e processos industriais | gancho com um número ou pergunta surpreendente → o caminho passo a passo (1., 2., 3.) seguindo o fluxo (água, minério, ferro...) → o "invisível" em corte (`raio_x`) → 1 ou 2 números com fonte → curiosidade final → chamada |
+Grave `"formato": "casa"` ou `"por_dentro"` no roteiro. O `por_dentro` não usa placar nem rebobinar
+(a não ser que conte um erro cômico do personagem, nunca um acidente real). **Nunca faça piada nem
+encene tragédias reais** (Mariana, Brumadinho, acidentes com mortos): fale de como a segurança e o
+monitoramento funcionam hoje, com fonte (ANM, Defesa Civil, empresa operadora, lei).
 
 ## O método (o que faz esse formato viralizar)
 Baseado na análise de canais como Chico Constrói, Chart Maps e Curiosidades do Dia a Dia:
@@ -32,6 +44,8 @@ Baseado na análise de canais como Chico Constrói, Chart Maps e Curiosidades do
  "slug": "trocar-lampada",
  "titulo": "Gancho do post, até 95 caracteres",
  "descricao": "Uma linha com o que a pessoa aprende",
+ "formato": "casa",                        // "casa" (tentativa e erro) ou "por_dentro" (curiosidade)
+ "capa_texto": "Cadeira não é escada",     // até 6 palavras: aparece enorme no 1º quadro (é a capa do TikTok)
  "placar_nome": "LÂMPADA",                 // o adversário do placar (curto, maiúsculo)
  "comenta": "SOBREVIVI",                   // a palavra que a pessoa comenta
  "hashtags": ["segurancadotrabalho", "..."],
@@ -64,6 +78,17 @@ Baseado na análise de canais como Chico Constrói, Chart Maps e Curiosidades do
 `banheiro` (azulejo, pia, vaso, box), `cozinha` (bancada, armários, geladeira).
 O chão vai de x -3 a 3 e de z -2.4 (parede do fundo) a 2. A lâmpada do teto fica em x 0, z 0.
 
+**Maquetes `por_dentro`** (já vêm montadas e animadas; não precisam de objetos; aponte com `amb.ÂNCORA`).
+A câmera `geral` mostra a maquete inteira de cima; `perto:amb.ÂNCORA` chega perto de uma parte;
+`maquete` é a vista de cima. O personagem é o guia gigante na frente da maquete: use `pos: [-1.0, 2.4]`,
+`capacete: true` e `apontar`, ou `visivel: false` nos closes. Mini-operários de capacete dão a escala.
+| ambiente | o que tem (anima sozinho) | âncoras (`amb.X`) | efeitos próprios |
+| --- | --- | --- | --- |
+| `hidreletrica` | lago, barragem de concreto, vertedouro em degraus, conduto forçado com água descendo, casa de força com turbina girando e gerador (corte com `raio_x`), rio, torre e linha com energia correndo | `reservatorio`, `barragem`, `crista`, `vertedouro`, `conduto`, `casa_de_forca`, `turbina`, `gerador`, `rio`, `torre`, `linha` | `vertedouro` (água descendo os degraus), `turbina_parada` |
+| `mina` | cava a céu aberto em bancadas de minério de ferro, rampa, escavadeira carregando, caminhão fora de estrada indo e voltando, britador, esteira com minério, pilha | `bancada`, `cava`, `minerio`, `escavadeira`, `cacamba`, `caminhao`, `britador`, `esteira`, `pilha` | `descarregar` (caminhão basculando), `caminhao_parado` |
+| `siderurgica` | alto-forno com corte (camadas de minério e coque descendo, cadinho incandescente), regeneradores, carregamento pelo topo (skip), corrida de gusa até a panela no carro, conversor da aciaria, fagulhas | `alto_forno`, `topo`, `camadas`, `cadinho`, `regenerador`, `skip`, `gusa`, `panela`, `conversor`, `aco` | `conversor` (tomba e despeja o aço), `sem_corrida` |
+| `barragem` | barragem em corte com camadas (alteamentos), reservatório com rejeito e lagoa, dreno de fundo pingando, 3 piezômetros com nível de água (corte com `raio_x`), radar de monitoramento, sirene, placa de rota de fuga, casas a jusante | `reservatorio`, `rejeito`, `lagoa`, `crista`, `talude`, `piezometro`, `dreno`, `radar`, `sirene`, `placa`, `cidade` | `nivel_alto` (piezômetros sobem e ficam vermelhos), `alarme` (sirene pisca) |
+
 ### Objetos (`tipo`, `id` opcional, `x`, `z`, `giro` em radianos)
 | tipo | opções | âncoras (para `alvo`) |
 | --- | --- | --- |
@@ -73,6 +98,10 @@ O chão vai de x -3 a 3 e de z -2.4 (parede do fundo) a 2. A lâmpada do teto fi
 | `interruptor` | `desligado` | `botao` (fica fixo na parede do fundo) |
 | `quadro_disjuntores` | `desligar_em` (palavra) | `disjuntor`, `quadro` (fixo, parede esquerda) |
 | `bilhete` | | `bilhete` (preso ao lado do quadro) |
+| `tapete` | `largura`, `fundo`, `cor`, `antiderrapante: true` (base verde com ventosas), `desliza_em` (palavra: o tapete corre no chão) | `tapete`, `borda` |
+| `celular` | `y_base` (altura: 0 chão, 0.95 bancada, 1.06 pia), `carregando: true` + `tomada_x` (cabo até a tomada), `tela: false` | `celular`, `cabo` |
+| `secador` | `y_base` (padrão 1.08, na pia), `na_tomada: false`, `cor` | `secador`, `cabo` |
+| `toalha` | `pendurada: true`, `cor` | `toalha` |
 | `tomada` | `x` | `tomada` (parede do fundo, baixa) |
 | `benjamim` | `x`, `esquenta: true` (brilha vermelho) | `benjamim` |
 | `chuveiro` | | `chuveiro`, `registro` (fixo, parede do fundo do banheiro) |
@@ -88,7 +117,8 @@ Para apontar para um objeto use `"id.ancora"` (ex.: `"cad.perna"`). Âncoras esp
 
 ### Personagem
 `pos: [x, z]` (no chão) ou `em_cima: "id"` (+ `degrau` na escada); `olhar` (giro em radianos);
-`capacete: true`; `segura: "chave_teste"` (+ `neon: true` acende o neon); `visivel: false`.
+`capacete: true`; `segura: "chave_teste"` (+ `neon: true` acende o neon); `visivel: false`;
+`pes: "meia" | "chinelo" | "bota"` (o que o personagem calça; a fala que fala de meia ou chinelo precisa disso).
 Ações (`acao`) e o `momento` em que acontecem:
 - `parado`, `pensar`, `apontar` (para a câmera, use no final), `comemorar` (pulando).
 - `andar` (de `de: [x,z]` até `pos`), `subir` (de `de: [x,z]` até o objeto de `em_cima`; `esticar: true` + `alvo` para já esticar o braço).
@@ -113,6 +143,12 @@ corta seco entre cenas.
 - `efeitos`: `noite` (escurece depois da queda), `raio_x` (parede transparente com fase e neutro),
   `confete` (+ `confete_em`), `faisca:id.ancora`, `estrelas`.
 - `chamada` (última cena): `{"nome": "SEGURA AÍ 3D", "comenta": "PALAVRA", "em": "comenta"}`.
+
+## A regra de ouro (o conferente reprova se faltar)
+**Tudo que a narração diz que está ali precisa aparecer na cena daquela fala.** Falou "tapete", a cena
+tem o objeto `tapete`; falou "celular carregando", tem `celular` com `carregando: true`; falou "de
+chinelo", o personagem está com `pes: "chinelo"`. Se o motor não desenha a coisa, **troque a fala**
+(não cite o que não aparece). O `segura-ai/diario.py --checar` e o agente `conferente` cobram isso.
 
 ## Estrutura típica (80 a 95 s)
 1. Gancho com o placar já contra a pessoa (+ rebobinar).

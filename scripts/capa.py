@@ -125,6 +125,37 @@ def versao_b(foto, texto, selo):
     return img.convert("RGB")
 
 
+def versao_vertical(foto, texto, selo):
+    """Miniatura dos Shorts (1080x1920): foto grande no meio, texto enorme embaixo com destaque.
+    O YouTube mostra os Shorts cortados no meio (quase quadrado), então o essencial fica no centro."""
+    VW, VH = 1080, 1920
+    img = Image.new("RGBA", (VW, VH), FUNDO + (255,))
+    fundo = ImageOps.fit(foto, (VW, VH)).filter(ImageFilter.GaussianBlur(36))
+    img.paste(Image.blend(fundo, Image.new("RGB", (VW, VH), FUNDO), 0.6), (0, 0))
+    caixa = (70, 360, VW - 70, 1180)
+    brilho(img, caixa)
+    painel = ImageOps.fit(foto, (caixa[2] - caixa[0], caixa[3] - caixa[1]))
+    mascara = Image.new("L", painel.size, 0)
+    ImageDraw.Draw(mascara).rounded_rectangle((0, 0, *painel.size), radius=36, fill=255)
+    img.paste(painel, caixa[:2], mascara)
+    d = ImageDraw.Draw(img)
+    f, linhas, tam = caber(texto, VW - 140, 560, d, maximo=170, minimo=84)
+    y = 1240 + (560 - len(linhas) * tam * 1.02) / 2
+    texto_destacado(d, linhas, f, tam, 70, y, AMARELO)
+    logo(d, 70, 150, 80)
+    if selo:
+        d.text((172, 168), selo.upper(), font=fonte(44, 800), fill=ROXO2)
+    d.rectangle((0, 0, VW - 1, VH - 1), outline=ROXO, width=14)
+    return img.convert("RGB")
+
+
+def gerar_vertical(imagem, base, texto, selo=""):
+    foto = ImageOps.exif_transpose(Image.open(imagem)).convert("RGB")
+    a = Path(f"{base}-capa.jpg")
+    versao_vertical(foto, texto, selo).save(a, quality=90)
+    return a
+
+
 def gerar(imagem, base, texto, selo="", texto_b=None):
     foto = ImageOps.exif_transpose(Image.open(imagem)).convert("RGB")
     a = Path(f"{base}-capa.jpg")

@@ -65,9 +65,24 @@ Em `data/escritorio.json`, atualize `produtor` e `roteirista` (status `ok`,
 Responda no mural o que foi resolvido. O workflow publica `_videos/` num
 Release `videos-AAAA-MM-DD` e faz o commit dos roteiros.
 
+## A4. Conferência (agente conferente, "Lupa")
+Depois de montar cada Short, chame o `conferente` com o caminho do `.mp4`. Ele confere cena por cena
+se a narração bate com a imagem e se a capa (`SLUG-capa.jpg`, gerada sozinha) é própria e diferente das
+anteriores, e grava o veredito em `data/conferencia.json`. **Reprovado:** o produtor corrige o roteiro
+(imagem certa na cena, fala que não cita o que não aparece, `capa_texto` ou `capa_cena` diferentes),
+monte de novo e chame o conferente outra vez. No máximo 2 voltas; se continuar reprovado, o vídeo fica
+de fora hoje (ele já saiu de `_videos/`). O vídeo longo é conferido pelo workflow depois de montado.
+
 # PARTE B: publicação (tarefa agendada no computador do dono)
 
 ## B1. Baixe os vídeos do dia
+**Horário:** esta parte roda de madrugada (por volta de 01:00), porque o computador do dono só fica
+ligado entre 00:00 e 08:00. Os vídeos produzidos durante o dia anterior ainda não foram publicados:
+"o Release de hoje" desta tarefa é o Release `videos-*` **mais recente que tem vídeo sem publicar**
+(normalmente o de ontem). Se houver mais de um Release com vídeos pendentes, publique todos, do mais
+antigo ao mais novo, cada um num horário livre. Liste assim:
+`gh api "repos/Arthurvsena/blog-afiliados/releases?per_page=5" --jq '.[]|.tag_name' | grep '^videos-'`
+e troque `AAAA-MM-DD` abaixo pela data do Release escolhido.
 pela API REST do GitHub (o `gh release download` usa GraphQL, que é bloqueado aqui),
 **dentro da pasta do repositório** (o envio pelo Chrome só aceita arquivos da
 pasta de trabalho desta sessão):
@@ -78,13 +93,26 @@ gh api repos/Arthurvsena/blog-afiliados/releases/tags/videos-AAAA-MM-DD --jq '.a
   while read id nome; do gh api -H "Accept: application/octet-stream" repos/Arthurvsena/blog-afiliados/releases/assets/$id > "$nome"; done
 for v in *.mp4; do split -b 9M -d -a 2 "$v" "$v.parte-"; ls -l "$v"*; done
 ```
-(data de hoje no horário de Brasília; `_partes/` está no .gitignore). Se não
-existir Release de hoje, avise o dono que a produção não rodou e termine.
+(`_partes/` está no .gitignore). Se nenhum Release recente tiver vídeo pendente, avise o dono que a
+produção não rodou e termine. Só publique vídeos com `"conferencia": "aprovado"` no registro do
+conferente (`data/conferencia.json`, chave = slug); vídeo `reprovado` fica de fora e entra no resumo ao
+Arthur com o motivo. Vídeo sem conferência (Releases de antes de 13/12/2026): rode
+`python3 scripts/conferir.py youtube _partes/AAAA-MM-DD/SLUG.mp4` e chame o subagente `conferente`; só
+publique se aprovar. Short sem `SLUG-capa.jpg` (montado antes da capa vertical): gere com
+`python3 -c "import sys;sys.path.insert(0,'scripts');import capa;capa.gerar_vertical('content/imagens/IMAGEM_DO_POST.jpg','_partes/AAAA-MM-DD/SLUG','TEXTO CURTO','Nexus em 60s')"`.
 Os vídeos vêm em **alta qualidade** (Shorts 1080×1920, longos 1920×1080, de 30
 a 300 MB). **Nunca comprima** para caber em 10 MB: isso destrói a imagem e a
 voz. O limite de 10 MB é por envio do Chrome, então o vídeo vai em partes de
 9 MB e é remontado dentro da página (passo B2.2). Pule vídeos cujo `slug` já
 esteja em `data/videos.json` com status `publicado` ou `programado`.
+
+## B1b. Capas dos Shorts antigos (até 3 por noite)
+Os Shorts publicados antes de 13/12/2026 saíram sem capa própria (todos com a mesma imagem). Rode
+`python3 scripts/conferir.py capas-antigas`: ele gera em `_capas_antigas/` a capa vertical de cada Short
+publicado sem `capa_propria` e lista `slug`, `url` e `capa`. Depois de publicar os vídeos do dia, para
+até 3 deles: abra o vídeo no Studio (Conteúdo > Shorts > o título), em **Miniatura > Enviar arquivo**
+envie a capa (o campo é `#file-loader`: dê a ele `aria-label` 'miniatura' com JS e use `file_upload`),
+clique em **Salvar** e marque `"capa_propria": true` no registro dele em `data/videos.json`.
 
 ## B2. Publique no YouTube (Chrome do dono)
 Carregue a skill `chrome-browser`. Trabalhe em aba nova e feche no fim.
@@ -127,11 +155,11 @@ Para cada vídeo:
       se ainda falhar, registre "pronto (não publicado: envio falhou)" e siga.
 3. **Detalhes**: título = `titulo`; descrição = conteúdo do `.txt` (digite com
    `computer type`; se der timeout, confira com JS se o texto entrou antes de
-   repetir); miniatura (só longos) = as capas
+   repetir); miniatura = **sempre** a capa do vídeo (Shorts também: sem ela o YouTube escolhe um quadro e as
+   capas saem todas iguais). Short: envie `SLUG-capa.jpg` (vertical) em Miniatura > "Enviar arquivo". Longo: as capas
    `-capa.jpg` e `-capa-b.jpg`: se a seção Miniatura mostrar **"Teste A/B"** e ele abrir sem pedir "verificação única" (se pedir, clique em Cancelar: isso é com o Arthur),
    use essa opção e envie as duas; se não, envie só a `-capa.jpg` (o campo é
-   `#file-loader`: dê a ele `aria-label` 'miniatura' com JS, ache com `find` e use `file_upload`) (só vídeos longos e só se o botão de miniatura estiver
-   liberado); categoria, idioma e tags padrão já vêm configurados no canal; público: **"Não, não é conteúdo para crianças"**. Em "Mostrar
+   `#file-loader`: dê a ele `aria-label` 'miniatura' com JS, ache com `find` e use `file_upload`) (se o botão de miniatura não estiver liberado, siga e avise o Arthur); categoria, idioma e tags padrão já vêm configurados no canal; público: **"Não, não é conteúdo para crianças"**. Em "Mostrar
    mais": **Conteúdo alterado: Não** (narração sintética não é conteúdo
    realista alterado); tags = `hashtags`.
 4. Avance até **Visibilidade** e escolha **Programar** (não "Público"): cada
@@ -143,9 +171,9 @@ Para cada vídeo:
 ### Horários (um vídeo por horário, nunca todos juntos)
 De `config.yaml > video.horarios`: **12:00** o Short do dia ("Nexus em 60s" ou
 "Histórias Tech") e **19:00** o vídeo longo ("Nexus Ensina" às terças, "Lá Fora, Aqui" às quintas).
-- Se o horário já passou (ou falta menos de 30 min), programe para 30 min depois
-  de agora, com pelo menos **2 horas** entre dois vídeos.
-- Se isso passar das 23:00, programe para amanhã no horário-padrão.
+- Como a tarefa roda de madrugada, os horários são os de **hoje** (12:00 e 19:00 do dia em que a
+  tarefa roda). Se já houver vídeo programado num horário, use o próximo livre (12:00, 19:00, depois
+  os de amanhã), com pelo menos **2 horas** entre dois vídeos.
 - Playlists: "Nexus em 60s" e "Lá Fora, Aqui" vão em "Notícias de tecnologia do
   dia"; guia de compras vai em "Guias de compra". Se existir uma playlist com o
   nome do quadro, use ela.

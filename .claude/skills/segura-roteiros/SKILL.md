@@ -13,10 +13,17 @@ description: Roteirista do canal Segura Aí 3D (TikTok de segurança do dia a di
 
 1. Leia `segura-ai/CATALOGO.md` inteiro, `segura-ai/config.yaml` e `segura-ai/fila.json`.
    Leia o roteiro de exemplo `segura-ai/roteiros/trocar-lampada.json` (é o padrão de qualidade).
-2. Pegue as primeiras ideias de `fila.json > ideias` até completar `producao.roteiros_por_lote`.
-   Pule ideias cujo slug já exista em `segura-ai/roteiros/`. Se acabarem, crie ideias novas de
-   acidentes domésticos comuns no Brasil (eletricidade, fogo, gás, quedas, crianças, ferramentas),
-   sempre com uma solução que caiba nos objetos do catálogo.
+2. **Primeiro conserte** os roteiros com `status: "revisar"` em `fila.json > roteiros` (o motivo está em
+   `motivo`, escrito pela produção ou pelo agente conferente): ajuste a fala ou os objetos da cena,
+   gere a prévia (passo 3d) e volte o status para `pronto`. Depois pegue as primeiras ideias de
+   `fila.json > ideias` até completar `producao.roteiros_por_lote`.
+   Pule ideias cujo slug já exista em `segura-ai/roteiros/`. **Alterne os dois formatos do catálogo**
+   (`casa` e `por_dentro`, no máximo 2 seguidos do mesmo). Se as ideias acabarem, crie novas: no `casa`,
+   acidentes domésticos comuns no Brasil (eletricidade, fogo, gás, quedas, crianças, ferramentas); no
+   `por_dentro`, lugares e processos gigantes que despertam curiosidade e cabem nas maquetes
+   (hidrelétrica, mina de ferro, siderúrgica, barragem) ou num ambiente da casa por dentro (a parede, o
+   chuveiro, o disjuntor). Peça ao dono pelo `relatorio_testes.md` maquetes novas que valham a pena
+   (ex.: usina nuclear, refinaria, plataforma de petróleo, eclusa, metrô).
    Leia também `segura-ai/estrategia.json` e `segura-ai/relatorio_testes.md` (se existir): eles dizem o que o
    público está preferindo. Para `gancho` e `duracao`: se houver vencedor, use sempre o vencedor; se não,
    distribua as opções em rodízio pelo lote (cada roteiro usa uma). Grave no roteiro
@@ -31,8 +38,13 @@ description: Roteirista do canal Segura Aí 3D (TikTok de segurança do dia a di
       erradas com placar e rebobinar, o jeito certo em passos numerados, final com recompensa e a
       chamada (segue + comenta UMA palavra). palavras conforme a `duracao` do teste (sempre entre 160 e 290), 10 a 16 cenas, frases curtas,
       humor de amigo, desastres cômicos sem sangue. Título de até 95 caracteres.
-   c. Use só ambientes, objetos, ações, câmeras e efeitos do catálogo.
-   d. Gere a prévia: `python3 segura-ai/montar.py segura-ai/roteiros/SLUG.json --folha --saida /tmp/folhas`
+   c. Use só ambientes, objetos, ações, câmeras e efeitos do catálogo. **Tudo que a fala diz que está
+      na cena tem que estar desenhado nela** (regra de ouro do catálogo): falou de tapete, celular,
+      chinelo, secador, panela, disjuntor... o objeto (ou `pes`) está na cena daquela fala. No
+      `por_dentro`, cada passo do caminho aponta para a âncora certa (`amb.turbina`, `amb.cadinho`...).
+      Números só com fonte aberta nesta execução (empresa operadora, ANM, ANEEL, ONS, Aço Brasil,
+      IBRAM, Defesa Civil, lei); escreva-os por extenso na fala ("setecentos megawatts").
+   d. Rode `python3 segura-ai/diario.py --checar` (aponta fala sem objeto) e gere a prévia: `python3 segura-ai/montar.py segura-ai/roteiros/SLUG.json --folha --saida /tmp/folhas`
       e abra `/tmp/folhas/SLUG-folha.jpg` com Read. Corrija o que estiver errado (personagem fora da
       tela, objeto escondido, câmera que não mostra o que a fala diz, etiqueta em cima do rosto) e
       gere de novo. No máximo 3 tentativas por roteiro.

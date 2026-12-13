@@ -154,6 +154,7 @@ const AG = [
   { id:'marketing',   sala:'metricas', nome:'Marketing',  cargo:'Banners, cupons e campanhas (Black Friday, Natal)', mesa:[352,56], estacao:[358,30], cam:'#FFD60A', cab:'#1a1a1a', pele:'#c98f6b', acc:'oculos', aux:'#7C5CFF' },
   { id:'tendencias',  sala:'youtube', nome:'Tendências',  cargo:'Caça o que está em alta', mesa:[428,52], estacao:[402,30], cam:'#14b8a6', cab:'#6b3b1f', pele:'#d9a074', acc:'oculos' },
   { id:'produtor',    sala:'youtube', nome:'Produtor',    cargo:'Comanda o canal no YouTube', mesa:[404,122], estacao:[456,92], cam:'#1f2937', cab:'#e8e8e8', pele:'#e8b98f', acc:'fone', aux:'#ff5d73' },
+  { id:'conferente',  sala:'youtube', nome:'Conferente',  cargo:'Confere cada vídeo antes de ir ao ar (YouTube e TikTok)', mesa:[404,86], estacao:[456,92], cam:'#0ea5e9', cab:'#151515', pele:'#f2b98a', acc:'oculos' },
   { id:'roteirista',  sala:'youtube', nome:'Roteirista',  cargo:'Escreve os roteiros dos vídeos', mesa:[452,122], estacao:[402,30], cam:'#f59e0b', cab:'#3b2416', pele:'#a86b4a', acc:'longo' },
   { id:'bib_roteirista', sala:'biblia', nome:'Roteirista bíblico', cargo:'Escreve as histórias da Bíblia', mesa:[44,236], estacao:[150,208], cam:'#a3414f', cab:'#2b1a10', pele:'#c98f6b', acc:'coque' },
   { id:'bib_animador',   sala:'biblia', nome:'Animador 2D', cargo:'Desenha e monta os vídeos da Bíblia', mesa:[110,236], estacao:[150,270], cam:'#c9a45a', cab:'#151515', pele:'#f1c29b', acc:'fone', aux:'#5a7f9c' },
@@ -174,13 +175,13 @@ const ROTINAS = {
   'palavras.yml': ['pesquisador','seo'],
   'semanal.yml': ['chefe','analista','seo','vendas','marketing'],
   'publicar.yml': ['designer'],
-  'videos.yml': ['tendencias','produtor','roteirista'],
+  'videos.yml': ['tendencias','produtor','roteirista','conferente'],
   'teste-voz.yml': ['produtor'],
   'biblia-roteiros.yml': ['bib_roteirista'],
   'biblia-diario.yml': ['bib_animador'],
   'biblia-piloto.yml': ['bib_animador'],
   'segura-roteiros.yml': ['seg_roteirista'],
-  'segura-diario.yml': ['seg_animador','seg_narrador'],
+  'segura-diario.yml': ['seg_animador','seg_narrador','conferente'],
 };
 
 const agoraSP = () => new Date(new Date().toLocaleString('en-US', { timeZone:'America/Sao_Paulo' }));

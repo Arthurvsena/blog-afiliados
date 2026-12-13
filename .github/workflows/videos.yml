@@ -47,7 +47,7 @@ jobs:
             --model sonnet
             --max-turns 300
             --disallowedTools "ScheduleWakeup,Monitor,CronCreate"
-            --allowedTools "Skill,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Task,Agent,Bash(python3 scripts/video_motion.py:*),Bash(python3 scripts/video.py:*),Bash(python3 scripts/mural.py:*),Bash(python3 -c:*),Bash(ffmpeg:*),Bash(ffprobe:*),Bash(ls:*),Bash(date:*),Bash(TZ=America/Sao_Paulo date:*)"
+            --allowedTools "Skill,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Task,Agent,Bash(python3 scripts/video_motion.py:*),Bash(python3 scripts/video.py:*),Bash(python3 scripts/mural.py:*),Bash(python3 scripts/conferir.py:*),Bash(python3 -c:*),Bash(ffmpeg:*),Bash(ffprobe:*),Bash(ls:*),Bash(date:*),Bash(TZ=America/Sao_Paulo date:*)"
 
       - name: Montar os vídeos que faltaram (longos e os que o Claude não terminou)
         # A ferramenta de comandos do Claude corta tudo que passa de 10 minutos: o vídeo longo em 1080p
@@ -69,6 +69,21 @@ jobs:
             ffprobe -v error -show_entries format=duration -of csv=p=0 "$v" >/dev/null 2>&1 || { echo "Removendo vídeo quebrado: $v"; rm -f "$v"; }
           done
           rm -f _videos/*.parcial.mp4 _videos/fila.txt
+
+      - name: Conferente (Claude) confere cada vídeo antes do Release
+        # O agente conferente (Lupa) olha cena por cena se a narração bate com a imagem e se a capa é
+        # própria e diferente das anteriores. Reprovado sai de _videos/ e não vai ao ar.
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          show_full_output: true
+          prompt: "Para cada arquivo _videos/*.mp4 cujo slug ainda não tem status aprovado ou reprovado em data/conferencia.json, chame o subagente conferente (em primeiro plano, run_in_background false) com o caminho do vídeo e o canal youtube. Ele segue .claude/agents/conferente.md e grava o veredito com python3 scripts/conferir.py. Não edite vídeos nem roteiros. Termine com uma linha por vídeo: slug, aprovado ou reprovado e o motivo."
+          claude_args: |
+            --model sonnet
+            --max-turns 120
+            --disallowedTools "ScheduleWakeup,Monitor,CronCreate"
+            --allowedTools "Read,Glob,Grep,Task,Agent,Bash(python3 scripts/conferir.py:*),Bash(ls:*)"
 
       - name: Publicar os vídeos num Release (o Chrome do dono baixa daqui)
         env:

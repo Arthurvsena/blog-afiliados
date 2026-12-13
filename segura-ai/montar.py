@@ -138,7 +138,9 @@ def linha_do_tempo(rot):
         cena.update({"start": round(t, 3), "dur": round(dur, 3), "palavras": palavras(c["fala"], t, c["falaDur"])})
         cenas.append(cena)
         t += dur
-    return {"cenas": cenas, "total": round(t, 3), "placar_nome": rot.get("placar_nome", "PERIGO"), "rebobinar": REBOBINAR}
+    capa = rot.get("capa_texto") or " ".join(re.split(r"[?.!:]", rot.get("titulo", ""))[0].split()[:6])
+    return {"cenas": cenas, "total": round(t, 3), "placar_nome": rot.get("placar_nome", "PERIGO"), "rebobinar": REBOBINAR,
+            "capa_texto": capa}
 
 
 def _norm(s):

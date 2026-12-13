@@ -1,0 +1,85 @@
+{
+ "nota": "Conferência dos vídeos (agente conferente). Só vai ao ar vídeo com status aprovado.",
+ "videos": {
+  "meia-no-piso-liso": {
+   "canal": "segura",
+   "data": "2026-12-12",
+   "video": "meia-no-piso-liso.mp4",
+   "hash_capa": "00f00102fd8fd73d620ec9a9fb37f307724d",
+   "status": "pendente",
+   "automatico": {
+    "problemas": [
+     "cena 6: fala cita 'chinelo', mas o motor 3D não tem esse objeto",
+     "cena 9: fala cita 'tapete', mas o motor 3D não tem esse objeto",
+     "cena 11: fala cita 'chinelo', mas o motor 3D não tem esse objeto"
+    ],
+    "avisos": []
+   },
+   "folha": "_conferencia/meia-no-piso-liso-folha.jpg"
+  },
+  "2026-12-12-historias-tech-8-apple-bolsa": {
+   "canal": "youtube",
+   "data": "2026-12-12",
+   "video": "2026-12-12-historias-tech-8-apple-bolsa.mp4",
+   "hash_capa": "7a50418312d12d1901483421201881c00002",
+   "status": "pendente",
+   "automatico": {
+    "problemas": [
+     "vídeo sem capa própria: o YouTube escolhe um quadro e as capas saem iguais"
+    ],
+    "avisos": [
+     "sem tempos das cenas no .json: folha com quadros a cada 4 s"
+    ]
+   },
+   "folha": "_conferencia/2026-12-12-historias-tech-8-apple-bolsa-folha.jpg"
+  },
+  "sony-recompra-ps5-usado-nao-chega-brasil": {
+   "canal": "youtube",
+   "hash_capa": "73c48e39d79a66e74ac568625d34563de9e2"
+  },
+  "2026-11-05-ocarina-of-time-switch-2-lancamento": {
+   "canal": "youtube",
+   "hash_capa": "790f802931871c51c51a17a165c653a18e78"
+  },
+  "2026-11-06-gta-6-datas-pre-carregamento-conflito": {
+   "canal": "youtube",
+   "hash_capa": "77c4ce39d79a66e74ac569420b05b31858f2"
+  },
+  "2026-11-09-black-friday-antecipada-desconto-real": {
+   "canal": "youtube",
+   "hash_capa": "442ce011b0e71c71870376896b8178890c96"
+  },
+  "2026-11-10-anatel-bloqueio-ligacao-abusiva-12-novembro": {
+   "canal": "youtube",
+   "hash_capa": "4c64c209f06f19f18706f60b7304bb4678b2"
+  },
+  "2026-11-11-gta-6-xbox-one-nuvem-limite": {
+   "canal": "youtube",
+   "hash_capa": "77c4ce39d79a66e74ac5696219e4ce1428b4"
+  },
+  "2026-11-12-ps5-100-milhoes-unidades": {
+   "canal": "youtube",
+   "hash_capa": "77c4ce39d79a66e74ac568c61ba33e3568a2"
+  },
+  "2026-11-23-samsung-galaxy-a-preco-2027": {
+   "canal": "youtube",
+   "hash_capa": "442ce011b0e71c7187037689f1855d49c902"
+  },
+  "2026-11-24-black-friday-procon-17-armadilhas": {
+   "canal": "youtube",
+   "hash_capa": "442ce011b0e71c71870376896b81f8db8b02"
+  },
+  "2026-11-30-vendas-pc-caem-20-memoria-idc": {
+   "canal": "youtube",
+   "hash_capa": "442ce011b0e71c71870377c92dc26c5314b2"
+  },
+  "2026-12-01-iphone-18-pro-imagem-referencia-foto-real-ia": {
+   "canal": "youtube",
+   "hash_capa": "c60460b06f07d03c87e8790651b61c35ab0a"
+  },
+  "2026-12-02-the-game-awards-2026-indicados-gta-6": {
+   "canal": "youtube",
+   "hash_capa": "442cc201322f4a359120f4c731a27e72c822"
+  }
+ }
+}

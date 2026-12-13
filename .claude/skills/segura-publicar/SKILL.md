@@ -24,6 +24,12 @@ próximo horário livre de `publicacao.horarios` (12:15 e 19:15, hora de Brasíl
 tiver vencedor de `horario`, use ele em um dos dois horários; se `horario` estiver em teste, alterne as opções e
 grave o horário usado em `fila.json > roteiros > teste.horario`), a partir de pelo menos
 1 hora depois de agora; o TikTok aceita agendar até 10 dias à frente. Faça as seções 2 e 3 para cada vídeo, um por vez.
+**Só agende vídeo aprovado pelo conferente** (`data/conferencia.json > videos > SLUG > status: "aprovado"`).
+Vídeo `produzido` sem conferência (os montados antes de 13/12/2026): depois de baixar, rode
+`python3 scripts/conferir.py segura _partes/SLUG/SLUG.mp4` (o `.json` do Release tem que estar ao lado) e
+chame o subagente `conferente` com esse caminho (em primeiro plano). Reprovado: não agende (o roteiro volta
+sozinho para o roteirista com status `revisar`) e siga para o próximo. Esta tarefa roda de madrugada
+(o computador do Arthur só fica ligado das 00:00 às 08:00).
 Baixe do Release (campo `release`) pela API REST para `_partes/SLUG` **dentro do repositório**:
 ```bash
 mkdir -p _partes/SLUG && cd _partes/SLUG
