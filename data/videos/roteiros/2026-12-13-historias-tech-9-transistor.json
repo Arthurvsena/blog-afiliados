@@ -1,0 +1,129 @@
+{
+ "tipo": "short",
+ "quadro": "historias",
+ "numero": 9,
+ "slug": "2026-12-13-historias-tech-9-transistor",
+ "post": "",
+ "titulo": "Transistor 1947: como nasceu a peça de todo chip #shorts",
+ "titulos_opcoes": [
+  "Transistor 1947: como nasceu a peça de todo chip #shorts",
+  "Transistor: dois fios de ouro mudaram o mundo #shorts",
+  "Como nasceu o transistor | Histórias Tech #9 #shorts"
+ ],
+ "palavra_chave": "transistor 1947",
+ "resumo": "O transistor nasceu em dezembro de 1947 nos Bell Labs, com dois contatos de ouro sobre um pedaço de germânio. Histórias Tech #9.",
+ "hashtags": [
+  "Transistor",
+  "BellLabs",
+  "HistóriasTech",
+  "Tecnologia"
+ ],
+ "selo": "Histórias Tech #9",
+ "fontes": [
+  {
+   "nome": "Computer History Museum",
+   "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+  },
+  {
+   "nome": "ETHW (IEEE): Bell Demonstrates Transistor",
+   "url": "https://ethw.org/Bell_Demonstrates_Transistor"
+  },
+  {
+   "nome": "Physics Today: Demonstration of the transistor",
+   "url": "https://physicstoday.aip.org/news/demonstration-of-the-transistor"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Dois fios de ouro e um pedaço de germânio mudaram o mundo.",
+   "tela": "Dois fios de ouro",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/0/07/A_replica_of_the_first_working_transistor.jpg|Mister rf, CC BY-SA 4.0, via Wikimedia Commons"
+   ]
+  },
+  {
+   "tipo": "data",
+   "fala": "Era dezembro de 1947, nos laboratórios Bell, em Nova Jersey. John Bardeen e Walter Brattain tentavam substituir as válvulas, grandes, caras e quentes.",
+   "destaque": "DEZ 1947",
+   "rotulo": "Bell Labs, Nova Jersey",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/9/96/Early_triode_vacuum_tube_collection.jpg|Lee De Forest, domínio público, via Wikimedia Commons",
+    "url:https://upload.wikimedia.org/wikipedia/commons/e/e0/Bell_Telephone_Laboratories%2C_Murray_Hill%2C_New_Jersey._LOC_gsc.5a08713.jpg|Gottscho-Schleisner, Library of Congress, domínio público"
+   ],
+   "fonte": "ETHW e Computer History Museum"
+  },
+  {
+   "tipo": "fato",
+   "fala": "No dia 16, eles prensaram dois contatos de ouro, bem juntinhos, sobre uma lâmina de germânio. O sinal saiu amplificado.",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/a/a5/A_replica_of_the_first_working_transistor_02.jpg|Mister rf, CC BY-SA 4.0, via Wikimedia Commons"
+   ],
+   "fonte": "Computer History Museum"
+  },
+  {
+   "tipo": "numero",
+   "fala": "Até cem vezes mais forte. Em 23 de dezembro, eles mostraram a invenção aos chefes.",
+   "destaque": "100x",
+   "rotulo": "amplificação máxima do sinal",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/b/bf/Replica-of-first-transistor.jpg|Réplica do primeiro transistor, domínio público, via Wikimedia Commons"
+   ],
+   "fonte": "ETHW e Computer History Museum"
+  },
+  {
+   "tipo": "citacao",
+   "fala": "William Shockley, chefe do grupo, chamou a demonstração de um magnífico presente de Natal.",
+   "tela": "Um magnífico presente de Natal.",
+   "autor": "William Shockley, sobre a demonstração de 23/12/1947",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/c/c2/Bardeen_Shockley_Brattain_1948.JPG|AT&T, domínio público, via Wikimedia Commons"
+   ],
+   "fonte": "Computer History Museum"
+  },
+  {
+   "tipo": "linha",
+   "fala": "O nome transistor veio depois. O anúncio público foi em junho de 1948, e em 1956 os três dividiram o Nobel de Física.",
+   "itens": [
+    {
+     "data": "16/12/1947",
+     "texto": "primeira amplificação"
+    },
+    {
+     "data": "23/12/1947",
+     "texto": "demonstração aos chefes"
+    },
+    {
+     "data": "30/6/1948",
+     "texto": "anúncio público"
+    },
+    {
+     "data": "1956",
+     "texto": "Nobel de Física"
+    }
+   ],
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/2/26/1st-Transistor.jpg|1st-Transistor, CC BY-SA 3.0, via Wikimedia Commons"
+   ],
+   "fonte": "ETHW e Computer History Museum"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Hoje, essa mesma ideia, ligar e desligar um sinal elétrico, é a peça básica de todo chip, do celular ao computador.",
+   "imagens": [
+    "video:https://upload.wikimedia.org/wikipedia/commons/a/a5/Zoom_Into_a_Microchip.webm|Vídeo: NISENet, CC BY 3.0, via Wikimedia Commons|0",
+    "url:https://upload.wikimedia.org/wikipedia/commons/8/8e/C1702A_die.jpg|Mister rf, CC BY-SA 4.0, via Wikimedia Commons"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "Qual invenção você quer ver aqui? Conta nos comentários. E lembra: dois fios de ouro e um pedaço de germânio mudaram o mundo.",
+   "tela": "Qual invenção você quer ver?",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/0/07/A_replica_of_the_first_working_transistor.jpg|Mister rf, CC BY-SA 4.0, via Wikimedia Commons"
+   ]
+  }
+ ],
+ "capa_texto": "O TRANSISTOR",
+ "capa_cena": 0
+}

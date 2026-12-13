@@ -878,6 +878,24 @@
     "usar capa_texto"
    ],
    "conferido_em": "2026-12-13 02:27"
+  },
+  "2026-12-13-historias-tech-9-transistor": {
+   "canal": "youtube",
+   "data": "2026-12-13",
+   "video": "2026-12-13-historias-tech-9-transistor.mp4",
+   "caminho": "_videos/2026-12-13-historias-tech-9-transistor.mp4",
+   "hash_capa": "700ce058d7b16a15f12db2d96887d0c72f28",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-13-historias-tech-9-transistor-folha.jpg",
+   "motivos": [
+    "capa: a palavra TRANSISTOR esta cortada na borda direita (aparece TRANSISTO), encurtar o texto ou reduzir a fonte para caber na tela",
+    "foto da capa agora e do transistor, ok. cena 2 (Dez 1947): so cartao de calendario sobre fundo borrado, sem foto de Bell Labs/Bardeen/Brattain, a fala cita pessoas e lugar que nao aparecem: pôr foto (c01-0/c01-1 nao estao aparecendo no quadro). cena 5 (Shockley, presente de Natal): fundo roxo borrado sem foto de Shockley ou do laboratorio, pôr foto. cena 6 (nome, junho de 1948, Nobel 1956): linha do tempo sobre fundo borrado sem foto, e a linha cita 16/12 e 23/12 que a fala nao diz nesta cena, pôr foto do Nobel/AT&T ou da imprensa de 1948. cena 7: chip aparece, ok, mas a legenda mostra so 'eletrico e a peca basica' (corte do inicio da frase), ajustar. cenas 1, 3, 4 e 8 reutilizam a mesma foto do transistor (4 de 8 cenas + capa), variar."
+   ],
+   "conferido_em": "2026-12-13 10:37"
   }
  }
 }

@@ -1,20 +1,87 @@
 {
-  "atualizado": "2026-12-12",
+  "atualizado": "2026-12-13",
   "tendencias": [
+    {
+      "data": "2026-12-13",
+      "origem": "br",
+      "quadro": "historias",
+      "formato": "curiosidade",
+      "tipo": "short",
+      "nota": 4.3,
+      "assunto": "Histórias Tech: o transistor (23/12/1947), o 'presente de Natal' de Bell Labs que virou a base de todo chip e celular",
+      "por_que_em_alta": "Aniversário redondo em 10 dias (79 anos). Datas: amplificação em 16/12/1947 e demonstração aos chefes em 23/12 (Computer History Museum, ETHW, Physics Today); anúncio público em 30/06/1948; Nobel de Física 1956 para Shockley, Bardeen e Brattain. Atenção: PBS data a visita em 24/12, então dizer 'dezembro de 1947' e citar 23/12 como a demonstração.",
+      "evidencias": [
+        "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+        "https://ethw.org/Bell_Demonstrates_Transistor",
+        "https://physicstoday.aip.org/news/demonstration-of-the-transistor"
+      ],
+      "angulo": "Gancho: 'Dois fios de ouro e um pedaço de germânio mudaram o mundo.' Ato 1 o laboratório, Ato 2 a briga de egos (Shockley), Ato 3 o que cabe hoje em um chip (conferir nº de transistores de chip atual em fonte oficial).",
+      "fontes": [
+        {
+          "nome": "Computer History Museum",
+          "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+        },
+        {
+          "nome": "ETHW (IEEE)",
+          "url": "https://ethw.org/Bell_Demonstrates_Transistor"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Sem produto."
+      },
+      "status": "em_video",
+      "numero": 9
+    },
+    {
+      "data": "2026-12-13",
+      "origem": "br",
+      "quadro": "historias",
+      "formato": "curiosidade",
+      "tipo": "short",
+      "nota": 3.9,
+      "assunto": "Histórias Tech: a primeira página da web (dezembro de 1990, CERN): o site que ainda está no ar em info.cern.ch",
+      "por_que_em_alta": "CERN registra dezembro de 1990 como o mês em que navegador/editor, servidor e site rodaram no CERN; abertura ao público em agosto de 1991 (CERN, History.com). Dia exato diverge (20/12 só em fonte secundária): usar só 'dezembro de 1990'. Site restaurado em 2013.",
+      "evidencias": [
+        "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+        "https://www.history.com/articles/the-worlds-first-web-site"
+      ],
+      "angulo": "Gancho: 'Esse site tem 36 anos e você ainda pode abrir.' Ato 1 Berners-Lee e o computador NeXT; Ato 2 o aviso 'não desligue' e a abertura em 1991; Ato 3 o que virou. Imagens: print de info.cern.ch e fotos do CERN com licença.",
+      "fontes": [
+        {
+          "nome": "CERN",
+          "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+        },
+        {
+          "nome": "History.com",
+          "url": "https://www.history.com/articles/the-worlds-first-web-site"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Sem produto."
+      },
+      "status": "nova"
+    },
     {
       "data": "2026-12-11",
       "origem": "br",
       "quadro": "60s",
       "formato": "noticia",
       "tipo": "short",
-      "nota": 4.0,
+      "nota": 4.4,
       "assunto": "The Game Awards 2026 aconteceu ontem (10/12): quem levou Jogo do Ano e o que GTA 6 (8 indicações) ganhou",
-      "por_que_em_alta": "Cerimônia ocorreu em 10/12 (Peacock Theater, Los Angeles); GTA 6 liderava com 8 indicações (Canaltech, Fast Company Brasil, O Povo). Cellbit concorreu a Criador de Conteúdo do Ano. Busca de hoje não achou lista de vencedores indexada ainda.",
+      "por_que_em_alta": "Vencedores confirmados em 13/12: GTA 6 e Jogo do Ano; Canaltech, Forbes Brasil, Tecnoblog, Rolling Stone Brasil e O Povo cobriram. Fontes divergem no total (Exame: 7 de 8 categorias; Rolling Stone e Epic: 8 troféus em 9 indicações). Games é pauta que já deu view no canal.",
       "evidencias": [
-        "https://canaltech.com.br/games/gta-6-e-o-jogo-mais-indicado-no-the-game-awards-2026-veja-a-lista/",
-        "https://fastcompanybrasil.com/games/gta-6-oito-categorias-the-game-awards-concorrentes/"
+        "https://canaltech.com.br/games/gta-6-vence-jogo-do-ano-the-game-awards-2026/",
+        "https://tecnoblog.net/noticias/gta-6-leva-o-premio-maximo-da-industria-dos-games/",
+        "https://store.epicgames.com/news/the-game-awards-2026-winners-nominees-list?lang=pt"
       ],
-      "angulo": "Gancho: 'GTA 6 entrou com 8 indicações no The Game Awards: quantas levou?' Só gravar com a lista oficial de vencedores confirmada em thegameawards.com e em 1 veículo.",
+      "angulo": "Gancho: 'GTA 6 ganhou Jogo do Ano antes de existir para o público.' Abrir pelo resultado; não citar total de troféus sem conferir a lista oficial em thegameawards.com (fontes divergem).",
       "fontes": [
         {
           "nome": "The Game Awards (oficial)",
@@ -34,7 +101,7 @@
         "como_encaixa": "Sem produto."
       },
       "status": "nova",
-      "verificar_antes": "NÃO confirmei vencedores nesta busca (só indicações). Se a lista oficial não estiver confirmada, descartar. Já temos roteiro de 02/12 sobre as indicações: abrir pelo resultado, não repetir."
+      "verificar_antes": "Contagem de troféus diverge entre veículos: usar só a lista oficial; não repetir o roteiro de 02/12 (indicações)."
     },
     {
       "data": "2026-12-11",
@@ -1344,83 +1411,6 @@
       ],
       "verificar_antes": "Fontes divergem (beta do iOS 27 x anúncio do iPhone 18 Pro). Abrir o Newsroom da Apple e confirmar data, modelos e disponibilidade no Brasil. Só resumo de busca. | 01/12 Produtor: confirmado em support.apple.com/pt-br/128064: iPhone 18 Pro/Pro Max, iOS 27 (lançado 14/09 segundo MacRumors), função vem desativada (Ajustes > Câmera > Imagem de Referência), não disponível na UE nem na China continental; Brasil não excluído. Já NÃO é beta. Matérias do Tecnoblog são de 11/08.",
       "criterios_gringo": "1 sim; 2 parcial (iPhone 18 Pro no BR a verificar); 3 a verificar; 4 não. 2 a 3 de 4: reserva."
-    },
-    {
-      "data": "2026-12-01",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "noticia",
-      "nota": 3,
-      "assunto": "Kojima chama de 'muito triste' o fim dos discos de jogos novos do PlayStation (Sony: produção encerra em jan/2028) e alerta que no digital você não é dono",
-      "por_que_em_alta": "Tecnoblog, TecMundo, TechRadar, GamesRadar, Dexerto e Wccftech cobrem. Sony confirmou em 1/7 o fim dos discos de novos jogos em janeiro de 2028. Petição contra a decisão com números divergentes (165 mil a 345 mil). Data da fala de Kojima não confirmada: pode ser agosto, não de hoje.",
-      "evidencias": [
-        "https://tecnoblog.net/noticias/hideo-kojima-critica-fim-da-midia-fisica-no-playstation/",
-        "https://techradar.com/gaming/gaming-industry/hideo-kojima-describes-sonys-decision-to-end-physical-games-as-scary-warns-that-you-wont-own-the-data-theres-a-server-somewhere-and-you-only-have-the-right-to-turn-on-the-tap",
-        "https://www.tecmundo.com.br/voxel/504748-hideo-kojima-estava-pistola-com-o-fim-da-midia-fisica-antes-mesmo-do-anuncio-da-sony.htm"
-      ],
-      "angulo": "Gancho: 'A Sony vai parar de fazer discos de jogos novos em 2028'. O que a Sony confirmou, o que Kojima disse, e o que muda para quem compra mídia física no Brasil. Sem tomar partido por fato; só dados.",
-      "fontes": [
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/hideo-kojima-critica-fim-da-midia-fisica-no-playstation/"
-        },
-        {
-          "nome": "TechRadar",
-          "url": "https://techradar.com/gaming/gaming-industry/hideo-kojima-describes-sonys-decision-to-end-physical-games-as-scary-warns-that-you-wont-own-the-data-theres-a-server-somewhere-and-you-only-have-the-right-to-turn-on-the-tap"
-        },
-        {
-          "nome": "Sony / PlayStation Blog (a conferir)",
-          "url": "https://blog.playstation.com/"
-        }
-      ],
-      "verificar_antes": "Conferir no comunicado da Sony o que exatamente termina em 2028 (só jogos novos?). Confirmar a data da fala do Kojima e do anúncio; pode já ter sido coberto em outro canal. Evidência fraca de 'hoje'. | 01/12 Produtor: matéria é antiga (Windows OEM: Tecnoblog 11/08/2026; Kojima/Sony: 06/07 e 01/07/2026). Não é notícia de hoje; descartada para o 60s."
-    },
-    {
-      "data": "2026-12-01",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "gringo",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "longo",
-      "quadro": "lafora",
-      "formato": "comparativo",
-      "nota": 3,
-      "assunto": "Amazon Leo x Starlink no Brasil: roteador homologado pela Anatel, serviço começa por empresas; chega para você? por quanto?",
-      "por_que_em_alta": "Canaltech e Tecnoblog cobrem Anatel e a parceria com Sky/DirecTV; vídeo de referência no vidIQ (netadept, 20x a média, 08/11). Datas das matérias inconsistentes na busca (prazo de 29/08 para início comercial, meados de 2026): status atual a verificar.",
-      "evidencias": [
-        "https://canaltech.com.br/telecom/starlink-x-amazon-leo-qual-internet-via-satelite-e-melhor/",
-        "https://canaltech.com.br/telecom/starlink-da-amazon-esta-chegando-ao-brasil-anatel-autoriza-venda-de-equipamento/",
-        "https://tecnoblog.net/noticias/amazon-renomeia-projeto-de-internet-via-satelite/"
-      ],
-      "angulo": "Resultado primeiro: quem pode contratar hoje, quanto custa e se vale trocar. Comparar Starlink (operando) com o Amazon Leo (anunciado: 400 Mbps no terminal, valor anunciado, não medido) em barras, regra da Anatel com data, e fechar com opinião baseada em fontes. Sem termo medido no vidIQ: nota menor.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/telecom/starlink-x-amazon-leo-qual-internet-via-satelite-e-melhor/"
-        },
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/amazon-renomeia-projeto-de-internet-via-satelite/"
-        },
-        {
-          "nome": "Anatel (a conferir)",
-          "url": "https://www.gov.br/anatel/pt-br"
-        }
-      ],
-      "verificar_antes": "Só resumo de busca. Confirmar na Anatel/Amazon se o serviço ao consumidor já começou, preços e número de satélites (140 a 240, divergente). Sem preço confirmado não gravar. | 03/12 Tendências: o Canaltech comparativo (Starlink R$ 236/mês, equipamento R$ 2.400, Leo com ~100 satélites) é de 03/12/2025, números de 1 ano atrás: não usar sem checar de novo. Início comercial do Leo ao consumidor continua sem confirmação.",
-      "criterios_gringo": "1 parcial; 2 sim; 3 parcial; 4 não. 2 a 3 de 4: reserva."
     }
   ]
 }

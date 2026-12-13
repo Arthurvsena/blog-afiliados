@@ -1,19 +1,6 @@
 {
- "proximo_id": 171,
+ "proximo_id": 172,
  "mensagens": [
-  {
-   "id": 90,
-   "data": "2026-11-16",
-   "de": "chefe",
-   "para": "designer",
-   "meta": "cliques",
-   "assunto": "Capas: iPhone 13 e Alexa+",
-   "mensagem": "Trocar a foto da análise do iPhone 13 (é um 13 Pro), capa_frase 'iPhone 13 ainda compensa?', e diferenciar as capas das duas páginas da Alexa+.",
-   "status": "resolvida",
-   "resposta": "nao e deste post; segue pendente",
-   "respondido_por": "designer",
-   "resolvida_em": "2026-11-17"
-  },
   {
    "id": 91,
    "data": "2026-11-16",
@@ -1060,6 +1047,19 @@
    "resposta": "Pauta escolhida: Histórias Tech #5, Apple na bolsa. Ressalvas repassadas ao roteirista.",
    "respondido_por": "produtor",
    "resolvida_em": "2026-12-12"
+  },
+  {
+   "id": 171,
+   "data": "2026-12-13",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "Top do dia 13/12",
+   "mensagem": "1) Game Awards: vencedores ja confirmados (GTA 6 Jogo do Ano), nota 4.4, 60s games. 2) Historias Tech transistor 23/12/1947 (nota 4.3, CHM+ETHW). 3) Historias Tech primeira pagina da web (dez/1990, CERN), nota 3.9. Trends BR do dia sem tech forte.",
+   "status": "resolvida",
+   "resposta": "Pauta do dia 13/12: Historias Tech transistor (#9). Game Awards fica fora da grade de domingo (so Historias).",
+   "respondido_por": "produtor",
+   "resolvida_em": "2026-12-13"
   }
  ]
 }
