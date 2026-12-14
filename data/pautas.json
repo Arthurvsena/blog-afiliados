@@ -7127,7 +7127,8 @@
     "prioridade": "media",
     "status": "pendente",
     "criada": "2026-12-01",
-    "viral": 3
+    "viral": 3,
+    "viral_motivo": "Busca estável, sem gatilho de data"
   },
   {
     "id": "tomada-inteligente-intelbras-vale-a-pena",
@@ -7140,7 +7141,8 @@
     "prioridade": "media",
     "status": "pendente",
     "criada": "2026-12-01",
-    "viral": 2
+    "viral": 2,
+    "viral_motivo": "Nicho estreito, pouco compartilhável"
   },
   {
     "id": "melhores-carregadores-turbo-tipo-c",
@@ -8329,7 +8331,8 @@
     "motivo": "Três variações reais da mesma dúvida; pouca concorrência de grandes portais.",
     "status": "pendente",
     "criada": "2026-12-07",
-    "viral": 3
+    "viral": 3,
+    "viral_motivo": "Utilidade imediata e dor comum"
   },
   {
     "id": "como-configurar-controle-universal-tv-ar",
@@ -8346,7 +8349,8 @@
     "motivo": "Dúvida de uso e ponte para casa inteligente (controle IR com Alexa).",
     "status": "pendente",
     "criada": "2026-12-07",
-    "viral": 2
+    "viral": 2,
+    "viral_motivo": "Útil, mas pouco compartilhável"
   },
   {
     "id": "como-criar-outro-email-gmail-conta-nova",
@@ -8363,7 +8367,8 @@
     "motivo": "Tutorial básico de conta; a variação 'remover conta Google do celular' pedida não existe em palavras.json, cobrir como seção do post.",
     "status": "pendente",
     "criada": "2026-12-07",
-    "viral": 3
+    "viral": 3,
+    "viral_motivo": "Dúvida de busca constante"
   },
   {
     "id": "atualizacao-android-com-problemas-o-que-fazer",
@@ -8382,7 +8387,8 @@
     "motivo": "Duas buscas reais; tutorial de solução com fonte oficial do Google/Samsung.",
     "status": "pendente",
     "criada": "2026-12-07",
-    "viral": 3
+    "viral": 3,
+    "viral_motivo": "Dor comum, pega quem atualizou"
   },
   {
     "id": "instalar-inteligencia-artificial-no-celular-passo-a-passo",
@@ -8472,9 +8478,11 @@
     "tipo": "analise",
     "produtos_necessarios": 0,
     "motivo": "Termo sem cobertura; marca de entrada com busca crescente, verificar presença no Brasil.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-07",
-    "viral": 2
+    "viral": 2,
+    "viral_motivo": "Marca de nicho, sem gatilho",
+    "post": "review-celular-infinix-vale-a-pena"
   },
   {
     "id": "review-celular-oppo-vale-a-pena",
@@ -9119,7 +9127,8 @@
     "motivo": "Termo real do Google sem post; tutorial perene de alta busca para quem troca de aparelho.",
     "status": "pendente",
     "criada": "2026-12-11",
-    "viral": 2
+    "viral": 2,
+    "viral_motivo": "Tutorial básico, baixa urgência"
   },
   {
     "id": "como-configurar-duas-telas-no-pc-windows",
@@ -9136,7 +9145,8 @@
     "motivo": "Termo real sem cobertura; tutorial perene com chance de links internos para acessórios.",
     "status": "pendente",
     "criada": "2026-12-11",
-    "viral": 2
+    "viral": 2,
+    "viral_motivo": "Tutorial evergreen sem gancho"
   },
   {
     "id": "atualizacao-android-one-ui-8-como-atualizar-galaxy",
@@ -9153,9 +9163,11 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Busca real em tecnologia; liga com os posts de One UI 9 já publicados.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-11",
-    "viral": 3
+    "viral": 3,
+    "viral_motivo": "Busca sobe quando o update chega; título com número de modelos ajuda",
+    "post": "atualizacao-android-one-ui-8-como-atualizar-galaxy"
   },
   {
     "id": "atualizacao-android-consumindo-bateria-como-resolver",
@@ -9625,5 +9637,142 @@
     "secundarias": [],
     "viral": 3,
     "post": "resident-evil-requiem-echoes-of-spencer-dlc-chris-redfield-19-marco-2027"
+  },
+  {
+    "id": "whatsapp-chatbots-ia-terceiros-14-dezembro-brasil-fica-de-fora",
+    "titulo": "WhatsApp tira chatbots de IA rivais em outros países, mas o Brasil fica de fora",
+    "palavra_chave": "whatsapp chatbot ia",
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/11/inteligencia-artificial/meta-amplia-muse-no-whatsapp-enquanto-bloqueia-agentes-de-ia-rivais/"
+      },
+      {
+        "nome": "Cade (gov.br)",
+        "url": "https://www.gov.br/cade/en/matters/news/cade-upholds-interim-measure-against-whatsapp"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/mercado/whatsapp-libera-ia-de-terceiros-novamente-no-brasil-apos-nova-decisao-do-cade/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Serviço que milhões usam: Instinct sai do WhatsApp em 14/12 em alguns mercados, mas autoridades (Cade) obrigaram a Meta a manter IAs de terceiros no Brasil. Conferir termo em palavras.json; ligar ao post meta-muse-brasil.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-14",
+    "viral": 3,
+    "viral_motivo": "Ângulo Brasil (fica de fora) e dado de hoje, mas é notícia de não-impacto: texto curto",
+    "post": "whatsapp-chatbots-ia-terceiros-14-dezembro-brasil-fica-de-fora"
+  },
+  {
+    "id": "final-fantasy-vii-revelation-requisitos-pc-ssd-abril-2027",
+    "titulo": "Final Fantasy VII Revelation: requisitos para PC e quanto de SSD o jogo pede",
+    "palavra_chave": "final fantasy 7 revelation requisitos pc",
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Steam",
+        "url": "https://store.steampowered.com/app/4354570/"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/final-fantasy-7-revelation-no-pc-veja-requisitos-para-jogar/"
+      },
+      {
+        "nome": "Adrenaline",
+        "url": "https://www.adrenaline.com.br/games/final-fantasy-vii-revelation-veja-requisitos-minimos-e-recomendados-para-rodar-o-jogo-no-pc/"
+      },
+      {
+        "nome": "RPGSite",
+        "url": "https://www.rpgsite.net/news/21932-final-fantasy-vii-revelation-pc-system-requirements-minimum-ultra-ff7-recommended-ssd"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Requisitos divulgados em 11/12 (mínimo RTX 2060/16 GB RAM/Windows 11; SSD entre 200 e 255 GB, fontes divergem: dizer 'cerca de 250 GB'). Data: Canaltech diz abril de 2027, Steam só '2027'; escrever 'previsto para 2027'.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-14",
+    "viral": 4,
+    "viral_motivo": "Requisito de PC e SSD é busca certa de gamer; número de GB vira print",
+    "post": "final-fantasy-vii-revelation-requisitos-pc-ssd-abril-2027"
+  },
+  {
+    "id": "philips-tv-qled-7811-50-polegadas-7011-58-brasil-preco",
+    "titulo": "Philips lança TVs 50 QLED (R$ 2.849) e 58 Google TV (R$ 3.449) no Brasil",
+    "palavra_chave": "philips tv qled 50 polegadas",
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/tv/nova-tv-qled-da-philips-tem-recursos-gamer-e-custa-r-2849-no-brasil/"
+      },
+      {
+        "nome": "Mundo Conectado",
+        "url": "https://www.mundoconectado.com.br/smart-tvs/philips-tv-qled-4k-50-polegadas-7811-120-hz-dlg-titan-os-preco-brasil-7011-google-tv/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Lançamento com preço em real, TV com VRR/ALLM para console. Atenção: material fala em 120 Hz DLG, ficha técnica diz 60 Hz nativos; avisar a diferença. Preço de lançamento com data (07/12).",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-14",
+    "viral": 3,
+    "viral_motivo": "Dois preços em R$ no título; TV tem busca fixa, sem polêmica",
+    "post": "philips-tv-qled-7811-50-polegadas-7011-58-brasil-preco"
+  },
+  {
+    "id": "emulador-de-games-e-crime-no-brasil-o-que-diz-a-lei",
+    "titulo": "Usar emulador de games é crime no Brasil? O que diz a lei",
+    "palavra_chave": "emulador de games é crime",
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/usar-emuladores-games-e-crime-no-brasil/"
+      },
+      {
+        "nome": "Lei 9.609/1998 (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9609.htm"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Dúvida comum do leitor gamer; ligar a post nintendo-switch-desbloqueado-riscos-garantia-ban. Sem aconselhamento jurídico; ROMs piratas ilegais, emulador em si depende. Conferir a lei no texto do Planalto antes de escrever.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-14",
+    "viral": 5,
+    "viral_motivo": "Polêmica com utilidade e ângulo 100% Brasil (lei); dúvida comum que dá compartilhamento. Cuidado: citar a lei e fontes jurídicas, sem afirmar além do confirmado",
+    "post": "emulador-de-games-e-crime-no-brasil-o-que-diz-a-lei"
+  },
+  {
+    "id": "moto-g86-256-gb-oferta-magalu-moto-buds-2-vale-a-pena",
+    "titulo": "Moto G86 de 256 GB sai por R$ 1.688 no Magalu com Moto Buds 2: vale a pena?",
+    "palavra_chave": "moto g86",
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/smartphone/moto-g86-de-256-gb-sai-por-menos-de-r-1700-com-fone-bluetooth-incluso/"
+      },
+      {
+        "nome": "Motorola Brasil",
+        "url": "https://www.motorola.com.br/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Celular com preço em real e ficha (Dimensity 7300, 5.200 mAh, IP68/IP69). Oferta de 11/12 com cupom e sem prazo: tratar como 'visto em 11/12', preço pode mudar; fonte de preço é uma só (conferir página da Motorola/Magalu antes de afirmar).",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-14",
+    "viral": 4,
+    "viral_motivo": "Oferta com preço concreto e vale a pena? puxa clique; conferir se o preço ainda vale antes de publicar",
+    "post": "moto-g86-256-gb-oferta-magalu-moto-buds-2-vale-a-pena"
   }
 ]

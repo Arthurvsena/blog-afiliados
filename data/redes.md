@@ -2,6 +2,104 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-14 · Emulador de games é crime? O que diz a lei no Brasil
+Link: https://nexustechai.com.br/posts/emulador-de-games-e-crime-no-brasil-o-que-diz-a-lei/
+- WhatsApp: Emulador de games é crime? Pela Lei 9.609, o emulador sozinho não. ROM pirata e venda de aparelho com jogos podem ser. https://nexustechai.com.br/posts/emulador-de-games-e-crime-no-brasil-o-que-diz-a-lei/
+- X: O emulador em si não é crime, segundo a Lei 9.609. O problema é ROM pirata e vender aparelho com jogos. Isto não é aconselhamento jurídico. https://nexustechai.com.br/posts/emulador-de-games-e-crime-no-brasil-o-que-diz-a-lei/
+- Instagram (legenda): Emulador de games é crime?
+Pela Lei 9.609, o emulador sozinho não é. O que pode dar problema é ROM baixada de site pirata e vender aparelho com jogos.
+Explicamos os artigos, sem juridiquês.
+#games #emulador #retrogames
+- TikTok/Reels (roteiro de 20 s): Emulador é crime? (2 s)
+1) A Lei 9.609 não proíbe o emulador em si.
+2) ROM pirata e venda de aparelho com jogos são o risco.
+3) Não é aconselhamento jurídico.
+Chamada: artigos completos no link da bio.
+
+## 2026-12-14 · Final Fantasy 7 Revelation: requisitos para PC e SSD
+Link: https://nexustechai.com.br/posts/final-fantasy-vii-revelation-requisitos-pc-ssd-abril-2027/
+- WhatsApp: Final Fantasy 7 Revelation no PC: mínimo de RTX 2060, 16 GB de RAM e SSD obrigatório com cerca de 250 GB livres. https://nexustechai.com.br/posts/final-fantasy-vii-revelation-requisitos-pc-ssd-abril-2027/
+- X: FF7 Revelation no PC: RTX 2060, 16 GB de RAM, Windows 11 e SSD com 250 GB livres, segundo a Steam. HD comum não serve. Previsto para 2027. https://nexustechai.com.br/posts/final-fantasy-vii-revelation-requisitos-pc-ssd-abril-2027/
+- Instagram (legenda): Seu PC roda Final Fantasy 7 Revelation?
+A Steam pede RTX 2060, 16 GB de RAM, Windows 11 e SSD com cerca de 250 GB livres. HD comum não serve.
+Lançamento previsto para 2027.
+#finalfantasy #pcgamer #games
+- TikTok/Reels (roteiro de 20 s): FF7 Revelation no PC (2 s: HD não roda)
+1) Mínimo: RTX 2060, 16 GB de RAM, Windows 11.
+2) SSD obrigatório, cerca de 250 GB livres.
+3) Previsto para 2027.
+Chamada: tabela completa no link da bio.
+
+## 2026-12-14 · Moto G86 256 GB com Moto Buds 2 por R$ 1.688 no Magalu
+Link: https://nexustechai.com.br/posts/moto-g86-256-gb-oferta-magalu-moto-buds-2-vale-a-pena/
+- WhatsApp: Moto G86 256 GB com fone Moto Buds 2 por R$ 1.688,20 no Pix, com cupom, no Magalu (Canaltech, 11/12). Preço pode mudar. https://nexustechai.com.br/posts/moto-g86-256-gb-oferta-magalu-moto-buds-2-vale-a-pena/
+- X: Moto G86 256 GB com Moto Buds 2 a R$ 1.688,20 no Pix, com o cupom CANALTECH200 no Magalu, segundo o Canaltech (11/12). Veja o valor no carrinho. https://nexustechai.com.br/posts/moto-g86-256-gb-oferta-magalu-moto-buds-2-vale-a-pena/
+- Instagram (legenda): Moto G86 com fone de cancelamento de ruído por R$ 1.688,20.
+É no Pix, com cupom, no Magalu (visto pelo Canaltech em 11/12). A validade não foi informada.
+Confira o preço final no carrinho.
+#motog86 #oferta #celular
+- TikTok/Reels (roteiro de 20 s): Moto G86 + fone por R$ 1.688 (2 s)
+1) Magalu, versão de 256 GB.
+2) Vem com Moto Buds 2.
+3) Só no Pix e com cupom; preço muda sem aviso.
+Chamada: detalhes no link da bio.
+
+## 2026-12-14 · WhatsApp tira chatbots de IA rivais em 14/12, mas não no Brasil
+Link: https://nexustechai.com.br/posts/whatsapp-chatbots-ia-terceiros-14-dezembro-brasil-fica-de-fora/
+- WhatsApp: WhatsApp tira chatbots de IA rivais em alguns países em 14/12. No Brasil, o acesso continua por decisão do Cade. https://nexustechai.com.br/posts/whatsapp-chatbots-ia-terceiros-14-dezembro-brasil-fica-de-fora/
+- X: WhatsApp bloqueia agentes de IA rivais em alguns países desde 14/12, mas o Brasil ficou de fora por decisão do Cade. https://nexustechai.com.br/posts/whatsapp-chatbots-ia-terceiros-14-dezembro-brasil-fica-de-fora/
+- Instagram (legenda): Seu chatbot de IA no WhatsApp vai parar? No Brasil, não por enquanto.
+A Meta tira agentes de IA rivais em alguns países desde 14/12, mas o Cade manteve o acesso aqui.
+O que ainda é incerto está no post.
+#whatsapp #ia #meta
+- TikTok/Reels (roteiro de 20 s): Chatbot de IA no WhatsApp (2 s: o Brasil escapou)
+1) Meta tira IAs rivais em alguns países em 14/12.
+2) Brasil fica de fora por decisão do Cade.
+3) Há pontos ainda incertos.
+Chamada: link da bio.
+
+## 2026-12-14 · Philips TV QLED 50 polegadas chega ao Brasil por R$ 2.849
+Link: https://nexustechai.com.br/posts/philips-tv-qled-7811-50-polegadas-7011-58-brasil-preco/
+- WhatsApp: Philips lança TV QLED 4K de 50" por R$ 2.849 e Google TV de 58" por R$ 3.449. Atenção: o 120 Hz é DLG, o painel é 60 Hz. https://nexustechai.com.br/posts/philips-tv-qled-7811-50-polegadas-7011-58-brasil-preco/
+- X: Philips QLED 4K 50" a R$ 2.849 e 58" Google TV a R$ 3.449 (preço de lançamento). O "120 Hz" é DLG: o painel é 60 Hz. https://nexustechai.com.br/posts/philips-tv-qled-7811-50-polegadas-7011-58-brasil-preco/
+- Instagram (legenda): TV QLED 4K da Philips de 50" por R$ 2.849.
+Tem VRR para console, mas o 120 Hz da divulgação é DLG: o painel é 60 Hz nativos. A de 58" Google TV sai por R$ 3.449.
+Preços de lançamento.
+#tv #philips #smarttv
+- TikTok/Reels (roteiro de 20 s): TV Philips QLED por R$ 2.849 (2 s: cuidado com o 120 Hz)
+1) 50" 4K QLED, com VRR.
+2) 120 Hz é DLG; painel 60 Hz.
+3) A de 58" custa R$ 3.449.
+Chamada: ficha completa no link da bio.
+
+## 2026-12-14 · Atualização Android One UI 8: como atualizar o Galaxy
+Link: https://nexustechai.com.br/posts/atualizacao-android-one-ui-8-como-atualizar-galaxy/
+- WhatsApp: Como atualizar o Galaxy para a One UI 8: Configurações > Atualização de software. Bateria em 20% ou mais. https://nexustechai.com.br/posts/atualizacao-android-one-ui-8-como-atualizar-galaxy/
+- X: One UI 8 no Galaxy: Configurações > Atualização de software > Procurar atualizações. Depois de atualizar, não dá para voltar. https://nexustechai.com.br/posts/atualizacao-android-one-ui-8-como-atualizar-galaxy/
+- Instagram (legenda): Como atualizar o Galaxy para a One UI 8:
+Configurações > Atualização de software. Deixe a bateria em pelo menos 20%.
+Depois de atualizar, a Samsung diz que não dá para voltar à versão anterior.
+#samsung #galaxy #oneui8
+- TikTok/Reels (roteiro de 20 s): Atualize o Galaxy sem erro (2 s)
+1) Configurações > Atualização de software.
+2) Bateria em pelo menos 20%.
+3) Não dá para voltar atrás.
+Chamada: passo a passo no link da bio.
+
+## 2026-12-14 · Review celular Infinix: vale a pena no Brasil? Análise
+Link: https://nexustechai.com.br/posts/review-celular-infinix-vale-a-pena/
+- WhatsApp: Infinix vale a pena no Brasil? A marca vende aqui com a Positivo, com bateria grande e tela boa na ficha. O risco é a marca nova. https://nexustechai.com.br/posts/review-celular-infinix-vale-a-pena/
+- X: Infinix vale a pena? Vende no Brasil com a Positivo e entrega bateria grande e tela boa na ficha. Veja para quem serve. https://nexustechai.com.br/posts/review-celular-infinix-vale-a-pena/
+- Instagram (legenda): Infinix vale a pena no Brasil?
+A marca vende aqui com a Positivo e entrega bateria grande e tela boa na ficha. O ponto fraco é ser marca nova.
+O post mostra para quem serve e quando evitar.
+#infinix #celular #review
+- TikTok/Reels (roteiro de 20 s): Infinix vale a pena? (2 s)
+1) Vende no Brasil via Positivo.
+2) Bateria grande e tela boa na ficha.
+3) Ponto fraco: marca nova.
+Chamada: análise no link da bio.
+
 ## 2026-12-13 · PlayStation VR2 vale a pena em 2026? Para quem serve
 Link: https://nexustechai.com.br/posts/analise-playstation-vr2-vale-a-pena/
 - WhatsApp: O PlayStation VR2 tem a melhor imagem de VR de console, mas só roda no PS5 e o catálogo é pequeno. Antes de comprar, veja para quem vale: https://nexustechai.com.br/posts/analise-playstation-vr2-vale-a-pena/
@@ -360,95 +458,4 @@ São preços sugeridos pela Sony desde abril.
 A Microsoft diz que a memória deve encarecer até 2027.
 #ps5 #games #preco
 - TikTok/Reels (roteiro de 20 s): Gancho: 'PS5 custa R$ 5.099,90 no Brasil.' Fatos: 1) Digital R$ 4.599,90 e Pro R$ 7.499,90; 2) preço sugerido desde abril; 3) memória cara pressiona Xbox e Switch 2. Chamada: link da bio.
-
-## 2026-12-09 · Claude IA como usar no Apple Watch: voz, grátis e requisitos
-Link: https://nexustechai.com.br/posts/claude-apple-watch-app-voz-plano-gratis/
-- WhatsApp: O Claude ganhou app para Apple Watch, com conversa por voz no pulso. Funciona até no plano grátis, com watchOS 26. https://nexustechai.com.br/posts/claude-apple-watch-app-voz-plano-gratis/
-- X: O Claude agora tem app para Apple Watch, com voz, em todos os planos (inclusive o grátis). Pede watchOS 26 e reautenticação a cada 14 dias. https://nexustechai.com.br/posts/claude-apple-watch-app-voz-plano-gratis/
-- Instagram (legenda): Claude no pulso: o app do Apple Watch chegou.
-Conversa por voz, em todos os planos, até o grátis.
-Precisa de watchOS 26 e iPhone atualizado.
-A cada 14 dias, chegue perto do iPhone para renovar o login.
-#claude #applewatch #ia
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Dá para falar com IA no relógio.' Fatos: 1) app do Claude para Apple Watch; 2) funciona no plano grátis; 3) exige watchOS 26. Chamada: passo a passo no link da bio.
-
-## 2026-12-09 · Como configurar para imprimir frente e verso no Windows
-Link: https://nexustechai.com.br/posts/como-configurar-impressora-imprimir-frente-e-verso/
-- WhatsApp: Quer gastar metade do papel? Veja como imprimir frente e verso no Windows, mesmo sem duplex automático. https://nexustechai.com.br/posts/como-configurar-impressora-imprimir-frente-e-verso/
-- X: Imprimir frente e verso no Windows: ache a opção de dois lados (duplex). Sem duplex automático, o Windows pede para virar as folhas. Passo a passo no link. https://nexustechai.com.br/posts/como-configurar-impressora-imprimir-frente-e-verso/
-- Instagram (legenda): Como imprimir frente e verso no Windows.
-Duplex é o nome técnico de dois lados.
-Sem unidade automática, dá para virar a folha à mão.
-Opção sumiu? O post mostra onde conferir o driver.
-#impressora #windows #dicas
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Você está gastando o dobro de papel.' Fatos: 1) duplex = frente e verso; 2) vale no automático ou manual; 3) opção sumiu, confira o driver. Chamada: tutorial no link da bio.
-
-## 2026-12-09 · Review celular Poco: vale a pena no Brasil? Análise da linha
-Link: https://nexustechai.com.br/posts/review-celular-poco-vale-a-pena/
-- WhatsApp: Poco vale a pena? O X8 Pro tem chip topo de linha e 6.500 mAh, mas o preço de lançamento foi alto. Só compensa em oferta. https://nexustechai.com.br/posts/review-celular-poco-vale-a-pena/
-- X: Poco vale a pena no Brasil? O X8 Pro traz Dimensity 8500 Ultra e bateria de 6.500 mAh, mas lançou caro. Sem carregamento sem fio. Compensa em oferta. https://nexustechai.com.br/posts/review-celular-poco-vale-a-pena/
-- Instagram (legenda): Poco vale a pena no Brasil?
-X8 Pro: chip Dimensity 8500 Ultra e bateria de 6.500 mAh.
-Mas o preço de lançamento foi alto e não tem carga sem fio.
-Só compensa em oferta.
-#poco #xiaomi #celular
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Poco é bom, mas por qual preço?' Fatos: 1) X8 Pro tem 6.500 mAh; 2) chip topo de linha; 3) lançamento caro. Chamada: análise no link da bio.
-
-## 2026-12-09 · Headset gamer Havit H2002d vale a pena? Review pela ficha
-Link: https://nexustechai.com.br/posts/headset-gamer-havit-h2002d-vale-a-pena/
-- WhatsApp: Havit H2002d: com fio, drivers de 53 mm, P3 e nota 4,9 em quase 30 mil avaliações. Análise pela ficha, sem teste. https://nexustechai.com.br/posts/headset-gamer-havit-h2002d-vale-a-pena/
-- X: Headset Havit H2002d vale a pena? Com fio, drivers de 53 mm e P3, nota 4,9 em quase 30 mil avaliações. Sem áudio espacial. Análise pela ficha. https://nexustechai.com.br/posts/headset-gamer-havit-h2002d-vale-a-pena/
-- Instagram (legenda): Headset gamer barato: o Havit H2002d vale?
-Drivers de 53 mm, plugue P3, microfone destacável.
-Nota 4,9 em quase 30 mil avaliações.
-Não é sem fio e não tem áudio espacial.
-#headset #gamer #havit
-- TikTok/Reels (roteiro de 20 s): Gancho: 'O headset que todo mundo compra.' Fatos: 1) 53 mm; 2) P3, funciona em PC e console; 3) nota 4,9. Chamada: link da bio.
-
-## 2026-12-09 · Câmera wifi com audio: as 3 melhores para casa em 2026
-Link: https://nexustechai.com.br/posts/melhores-cameras-wifi-com-audio/
-- WhatsApp: Câmera Wi-Fi com áudio nem sempre fala: algumas só escutam. Veja Tapo C200, C210 e Intelbras iM5 SC. https://nexustechai.com.br/posts/melhores-cameras-wifi-com-audio/
-- X: Câmera Wi-Fi com áudio nem sempre fala: algumas só têm microfone. Tapo C200 e C210 falam; a Intelbras iM5 SC só cita microfone. Comparativo no link. https://nexustechai.com.br/posts/melhores-cameras-wifi-com-audio/
-- Instagram (legenda): Câmera com áudio fala ou só escuta?
-Tapo C200 e C210: microfone e alto-falante.
-Intelbras iM5 SC: externa, mas só cita microfone.
-Sem cartão microSD, só vê ao vivo.
-#cameras #casainteligente #tapo
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Sua câmera só escuta?' Fatos: 1) áudio bidirecional é outra coisa; 2) Tapo fala, iM5 SC só escuta; 3) cartão microSD grava. Chamada: guia no link da bio.
-
-## 2026-12-08 · Melhores caixa de som Bluetooth custo benefício de presente
-Link: https://nexustechai.com.br/posts/presente-natal-caixa-som-bluetooth-ate-100-reais/
-- WhatsApp: Vai dar caixa de som de presente? 2 W e 10 W não são do mesmo mundo. A i2GO tem 10 W e nota 4,7 em 1.039 avaliações; tem opção para viagem e para bolso: https://nexustechai.com.br/posts/presente-natal-caixa-som-bluetooth-ate-100-reais/
-- X: Caixa de som Bluetooth de presente: a i2GO declara 10 W, cinco vezes a Xiaomi (2 W), e tem nota 4,7 em 1.039 avaliações. Para viagem, a QCY SP2 Mini declara até 17 h de bateria. Guia por perfil: https://nexustechai.com.br/posts/presente-natal-caixa-som-bluetooth-ate-100-reais/
-- Instagram (legenda): Caixa de som de presente sem erro.
-  i2GO: 10 W declarados e nota 4,7 em 1.039 avaliações.
-  QCY SP2 Mini: até 17 h de bateria para quem viaja.
-  Xiaomi: 2 W, de bolso, para ouvir de perto.
-  Guia completo no link da bio.
-  #presentedenatal #caixadesom #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "2 watts ou 10 watts: a caixa errada estraga o presente." [2-10 s] i2GO: 10 W declarados e nota 4,7 em 1.039 avaliações, boa para sala e quintal. [10-16 s] QCY SP2 Mini: até 17 h de bateria para viagem. Xiaomi: 2 W, só para ouvir de perto. [16-20 s] "Veja o preço atual no guia. Link na bio."
-
-## 2026-12-08 · Melhor fone TWS até 200 reais de presente de Natal
-Link: https://nexustechai.com.br/posts/presente-natal-fone-tws-ate-200-reais/
-- WhatsApp: Procurando fone de presente de Natal? O QCY T13 é a aposta segura: nota 4,8 em quase 36 mil avaliações. Tem opção para quem pega ônibus, joga no celular ou quer gastar menos: https://nexustechai.com.br/posts/presente-natal-fone-tws-ate-200-reais/
-- X: Fone TWS de presente de Natal: o QCY T13 tem nota 4,8 em quase 36 mil avaliações e até 40 h de bateria com o estojo. Guia por perfil (transporte, jogo, orçamento curto) e o prazo para chegar antes do dia 24: https://nexustechai.com.br/posts/presente-natal-fone-tws-ate-200-reais/
-- Instagram (legenda): Fone de presente sem errar.
-  QCY T13: nota 4,8 em quase 36 mil avaliações.
-  Para quem pega metrô, tem o T13 ANC com cancelamento de ruído.
-  Para quem joga, o Havit com modo gamer de 60 ms.
-  Guia completo no link da bio.
-  #presentedenatal #fonebluetooth #tecnologia
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Fone de presente que não volta para a loja." [2-10 s] QCY T13: 4,8 de nota em quase 36 mil avaliações e até 40 h de bateria com o estojo. [10-16 s] Para barulho, T13 ANC. Para jogo, Havit. Mais em conta, Redmi Buds 6 Play. [16-20 s] "Confira o prazo antes do dia 24. Guia no link da bio."
-
-## 2026-12-08 · Review celular Oppo: vale a pena? A5 Pro e Reno13 F
-Link: https://nexustechai.com.br/posts/review-celular-oppo-vale-a-pena/
-- WhatsApp: Oppo vale a pena? O A5 Pro gastou só 20% da bateria em 6h de uso (Canaltech), mas a tela é HD+ e o preço de lançamento pesa. O Reno13 F tem AMOLED e 12 GB de RAM: https://nexustechai.com.br/posts/review-celular-oppo-vale-a-pena/
-- X: Oppo A5 Pro: bateria de 5.800 mAh e 20% gastos em 6h no teste do Canaltech, mas tela HD+ e preço de lançamento alto. O Reno13 F tem AMOLED e OIS na ficha. Review com fichas lado a lado: https://nexustechai.com.br/posts/review-celular-oppo-vale-a-pena/
-- Instagram (legenda): Oppo vale a pena?
-  Bateria de 5.800 mAh e 45 W nos dois modelos.
-  O A5 Pro gastou 20% em 6h no teste do Canaltech, mas tem tela HD+.
-  O Reno13 F tem AMOLED, 12 GB de RAM e câmera com OIS.
-  Review completa no link da bio.
-  #oppo #celular #review
-- TikTok/Reels (roteiro de 20 s): [0-2 s] "Oppo A5 Pro: 20% de bateria gastos em 6 horas." [2-9 s] 5.800 mAh e carga de 45 W, e sinal melhor que um Samsung na comparação do Canaltech. [9-15 s] Mas a tela é HD+ e o preço de lançamento é alto. O Reno13 F tem AMOLED e 12 GB de RAM. [15-20 s] "Não testei: baseado em fichas e imprensa. Review no link da bio."
 

@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-12",
+  "atualizado": "2026-12-14",
   "nota": "Arquivo do agente marketing. Uma campanha só aparece no site entre inicio e fim (horário de Brasília) e com os banners gerados por scripts/banner.py. Banners e botões levam à página /ofertas/; os links de compra são os de afiliado do data/produtos.csv. link_afiliado da campanha (página de ofertas do Mercado Livre) só entra gerado no Gerador de Links pela skill cadastrar-produtos ou pelo dono.",
   "campanhas": [
     {
@@ -16,7 +16,7 @@
       "fonte": "",
       "banner": {
         "selo": "NATAL · PRESENTES",
-        "titulo": "Presentes de tecnologia que agradam",
+        "titulo": "Presentes tech que agradam",
         "chamada": "Escolhidos pela nota e pelas avaliações de quem já comprou.",
         "cta": "Ver os presentes"
       },

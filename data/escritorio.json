@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-13T07:46",
+  "ultima_execucao": "2026-12-14T07:35",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Coordenei a rotina: 5 notícias, 1 tutorial e 1 análise no ar, tudo revisado."
+      "tarefa": "Coordenei a rotina: 5 notícias, 1 tutorial e 1 análise no ar."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Achei 5 notícias de hoje com fontes: beta de Monster Hunter, alerta de golpe do WhatsApp, anúncios no ChatGPT, GPT-6.3 Astra e o DLC de Resident Evil."
+      "tarefa": "Achei 5 notícias de hoje: emulador, FF7 Revelation, Moto G86, WhatsApp e TVs Philips."
     },
     "curador": {
       "status": "ocioso",
-      "tarefa": "Não fui chamado: não houve gatilho novo e os pedidos de produto seguem em sugestoes_produtos.md."
+      "tarefa": "Não fui chamado: a fila de guias segue travada, mas as sugestões já estão registradas."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi cinco notícias, o tutorial do golpe do Pix agendado e a análise do PlayStation VR2."
+      "tarefa": "Escrevi as 5 notícias, o tutorial da One UI 8 e a análise da Infinix."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Ajustei títulos, descrições e links internos dos sete posts e tirei o valor em reais da análise do VR2."
+      "tarefa": "Revisei título, descrição e links internos dos 7 posts novos."
     },
     "atualizador": {
-      "status": "ocioso",
-      "tarefa": "Conferi o post de teclados mecânicos e ele já estava em ordem, sem mudança."
+      "status": "ok",
+      "tarefa": "Atualizei o post de verificação em duas etapas do WhatsApp com a passkey múltipla."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Coloquei foto, capa e componentes nos sete posts de hoje."
+      "tarefa": "Pus foto e componentes visuais nos 7 posts; vários ficaram com logo por falta de foto livre."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Liguei a análise do VR2 a dois headsets do catálogo; nas notícias não forcei venda."
+      "tarefa": "Liguei posts a carregador e power bank do catálogo; emulador e WhatsApp ficaram sem venda."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei as notas de potencial e escrevi os textos de redes dos sete posts."
+      "tarefa": "Dei nota viral às pautas e escrevi os textos de rede dos 7 posts."
     },
     "produtor": {
       "status": "ok",
@@ -68,8 +68,8 @@
     "marketing": {
       "status": "ok",
       "tarefa": "Troquei produtos das campanhas de Natal e Ano Novo e gerei o banner.",
-      "ultima_tarefa": "2026-12-12: sem cupom novo (cupons.md vazio); Natal com 9 produtos de mais avaliações (entraram JBL Wave Buds 2 e Galaxy Fit3), banners regerados; Ano Novo ganhou Samsung 25W no lugar do Ugreen 45W, banner a partir de 18/12",
-      "ultima_acao": "2026-12-12: sem cupom novo (cupons.md vazio); Natal com 9 produtos de mais avaliações (entraram JBL Wave Buds 2 e Galaxy Fit3), banners regerados; Ano Novo ganhou Samsung 25W no lugar do Ugreen 45W, banner a partir de 18/12"
+      "ultima_tarefa": "2026-12-14: sem cupom novo (cupons.md vazio); produtos de Natal e Ano Novo conferidos (todos ativos); título do banner de Natal encurtado e banners regerados",
+      "ultima_acao": "2026-12-14: sem cupom novo (cupons.md vazio); produtos de Natal e Ano Novo conferidos (todos ativos); título do banner de Natal encurtado e banners regerados"
     },
     "seg_testador": {
       "status": "ok",
@@ -81,41 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-01",
-      "agente": "seg_publicador",
-      "texto": "Chrome indisponível"
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "seg_testador",
-      "texto": "Testando gancho × duração; nenhum vencedor (vídeos param em 116–140 views)"
-    },
-    {
-      "data": "2026-12-01",
-      "agente": "seg_publicador",
-      "texto": "Publiquei: Panela esquecida (03/12 19:15) e Pano no fogão (04/12 12:15)"
-    },
-    {
-      "data": "2026-12-02",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: gas-cheiro-interruptor incendio-eletrico-agua "
-    },
-    {
-      "data": "2026-12-02",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
-    },
-    {
-      "data": "2026-12-02",
-      "agente": "analista",
-      "texto": "01/12: 10 visitas humanas, 0 do Google; robô da China (399) tirado; iPhone 11 na posição 1,7 sem clique"
-    },
-    {
-      "data": "2026-12-03",
-      "agente": "produtor",
-      "texto": "Short Spotify Wrapped montado; longo Fujifilm X-T6 na fila do workflow."
-    },
     {
       "data": "2026-12-03",
       "agente": "seg_publicador",
@@ -380,6 +345,41 @@
       "data": "2026-12-13",
       "agente": "seg_narrador",
       "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-12-14",
+      "agente": "pesquisador",
+      "texto": "Levantei 5 notícias de hoje com fonte."
+    },
+    {
+      "data": "2026-12-14",
+      "agente": "redator",
+      "texto": "Escrevi 5 notícias, 1 tutorial e 1 análise."
+    },
+    {
+      "data": "2026-12-14",
+      "agente": "seo",
+      "texto": "Revisei os 7 posts novos."
+    },
+    {
+      "data": "2026-12-14",
+      "agente": "viral",
+      "texto": "Gravei textos de rede dos 7 posts."
+    },
+    {
+      "data": "2026-12-14",
+      "agente": "vendas",
+      "texto": "Revisei as chamadas de compra dos 7 posts."
+    },
+    {
+      "data": "2026-12-14",
+      "agente": "designer",
+      "texto": "Fotos e visual dos 7 posts."
+    },
+    {
+      "data": "2026-12-14",
+      "agente": "atualizador",
+      "texto": "Atualizei o post de duas etapas do WhatsApp."
     }
   ]
 }

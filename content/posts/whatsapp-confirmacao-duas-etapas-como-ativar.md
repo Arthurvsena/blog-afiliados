@@ -7,7 +7,7 @@ palavras_secundarias: ["como ativar verificação em duas etapas whatsapp", "con
 editoria: tutoriais
 tipo: tutorial
 publicado: 2026-11-02 16:00
-atualizado: 2026-11-02
+atualizado: 2026-12-14
 fontes:
   - nome: "WhatsApp Blog (passkeys e novas proteções de conta)"
     url: "https://blog.whatsapp.com/one-billion-people-are-now-protected-with-passkeys-on-whatsapp-plus-more-account-security-features"
@@ -87,7 +87,7 @@ O golpe mais comum hoje nem precisa de técnica. O criminoso se passa por algué
 Regra simples: código e senha do WhatsApp não são de ninguém.
 
 :::dica Reforce com Passkeys
-A mesma página de configurações tem a opção Passkeys (Configurações > Conta > Passkeys), que deixa você entrar com digital, rosto ou bloqueio de tela, segundo o WhatsApp.
+A mesma página de configurações tem a opção Passkeys (Configurações > Conta > Passkeys), que deixa você entrar com digital, rosto ou bloqueio de tela, segundo o WhatsApp. Agora dá para cadastrar mais de uma passkey na mesma conta, útil se você usa Android e iPhone.
 :::
 
 **Na minha leitura,** é a configuração de segurança com melhor custo-benefício que existe no app: leva dois minutos e é grátis. Se ainda não fez, faça agora.
