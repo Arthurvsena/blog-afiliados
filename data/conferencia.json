@@ -923,23 +923,38 @@
    ],
    "conferido_em": "2026-12-13 10:49"
   },
-  "2026-12-14-gta-6-pc-nao-existe-ainda": {
-   "canal": "youtube",
+  "gas-teste-espuma": {
+   "canal": "segura",
    "data": "2026-12-14",
-   "video": "2026-12-14-gta-6-pc-nao-existe-ainda.mp4",
-   "caminho": "_videos/2026-12-14-gta-6-pc-nao-existe-ainda.mp4",
-   "hash_capa": "64e3cc65751367d43d37b85a4977de3e6886",
+   "video": "gas-teste-espuma.mp4",
+   "caminho": "_segura/gas-teste-espuma.mp4",
+   "hash_capa": "00f00201fe9bd6616b3cbf47ff68e211f06d",
    "status": "reprovado",
    "automatico": {
     "problemas": [],
-    "avisos": []
+    "avisos": [
+     "61 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
    },
-   "folha": "_conferencia/2026-12-14-gta-6-pc-nao-existe-ainda-folha.jpg",
+   "folha": "_conferencia/gas-teste-espuma-folha.jpg",
    "motivos": [
-    "cena 8: a fala termina cortada ('E lembra: por enquanto,') sem completar a frase",
-    "completar a fala (ex.: 'por enquanto, GTA 6 só no PS5 e Xbox') e remontar. Demais correcoes ok (cena 5 mostra 'commercial release', cena 6 lista alinhada, cena 7 calendario). Recortes shard pequenos nas cenas 5 e 8 sao so aviso, nao reprovam. Conferir tambem que a lista da cena 6 chega ao 3o item (Porte pirata) na animacao"
+    "cena 7: fala manda molhar esponja, por detergente e fazer espuma, mas o quadro so mostra o personagem apontando, sem esponja, detergente ou espuma (a etiqueta '1. Esponja com espuma' nao aparece no quadro): criar objetos esponja/espuma na cena 7. Cena 8: fala 'passa a espuma na valvula e na conexao, surgiu bolha' sem espuma nem bolha no botijao: por espuma e bolhas na valvula/regulador. Cena 10: 'sem bolha, sem susto' sem espuma no botijao e placar 2x1 pro gas contradiz o fim feliz. Cena 2: fala cita fosforo aceso e chama, nao ha fosforo nem chama no quadro (so a linha pontilhada): por objeto fosforo com chama perto do registro. Cena 4: fala cita ferramenta apertando o regulador, nao ha ferramenta (chave) na mao ou no botijao. Cena 6: fala cita sabao em pedra e cera, nenhum dos dois aparece. A solucao do titulo (espuma) nunca e desenhada. Aviso: video com 61 s, no limite do Programa de Recompensas",
+    "capa ok (texto legivel, assunto claro)."
    ],
-   "conferido_em": "2026-12-14 10:51"
+   "conferido_em": "2026-12-14 11:02"
+  },
+  "interruptor-mao-molhada": {
+   "status": "reprovado",
+   "motivos": [
+    "cena 1: placar 'INTERRUPTOR 1x0 VOCÊ' cortado na esquerda (aparece 'ERRUPTOR')",
+    "recentralizar/encurtar o rótulo. Cena 2: fala diz 'sair do box pingando e apertar com a mão molhada' mas não há box nem água na mão do personagem, só uma poça",
+    "pôr objeto box/chuveiro ou gotas na mão, ou trocar a fala. Cena 4: fala cita 'placa quebrada e fio aparecendo', mas o interruptor é minúsculo e não se vê placa rachada nem fio",
+    "ampliar a câmera no interruptor com placa quebrada e fio à mostra. Cena 5: fala diz 'água respinga lá dentro', mas só há faísca amarela, sem água",
+    "pôr respingo de água no interruptor. Cena 6: fala 'seque as mãos e os pés', mas não há toalha nem gesto de secar, e o cenário mudou para outra sala",
+    "pôr objeto toalha/ação de secar. Aviso: duração 57 s, abaixo de 1 min (sem Programa de Recompensas do TikTok)",
+    "sobrar 3 s."
+   ],
+   "conferido_em": "2026-12-14 11:02"
   }
  }
 }

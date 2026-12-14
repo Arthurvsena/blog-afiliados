@@ -669,15 +669,42 @@
   },
   {
    "slug": "celular-carregando-banheiro",
-   "status": "pronto"
+   "status": "revisar",
+   "motivo": [
+    "cena 1: fala cita 'celular', mas a cena não tem o objeto 'celular'",
+    "cena 2: fala cita 'celular', mas a cena não tem o objeto 'celular'",
+    "cena 2: fala cita 'carregador', mas a cena não tem o objeto 'celular'",
+    "cena 3: fala cita 'carregador', mas a cena não tem o objeto 'celular'",
+    "cena 4: fala cita 'celular', mas a cena não tem o objeto 'celular'"
+   ]
   },
   {
    "slug": "interruptor-mao-molhada",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-14",
+   "release": "segura-2026-12-14",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "desafio",
+    "duracao": "curto",
+    "legenda": "pergunta",
+    "hashtags": "amplas"
+   }
   },
   {
    "slug": "gas-teste-espuma",
-   "status": "pronto"
+   "status": "revisar",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "numero",
+    "duracao": "curto",
+    "legenda": "completa",
+    "hashtags": "casa"
+   },
+   "motivo": [
+    "cena 7: fala manda molhar esponja, por detergente e fazer espuma, mas o quadro so mostra o personagem apontando, sem esponja, detergente ou espuma (a etiqueta '1. Esponja com espuma' nao aparece no quadro): criar objetos esponja/espuma na cena 7. Cena 8: fala 'passa a espuma na valvula e na conexao, surgiu bolha' sem espuma nem bolha no botijao: por espuma e bolhas na valvula/regulador. Cena 10: 'sem bolha, sem susto' sem espuma no botijao e placar 2x1 pro gas contradiz o fim feliz. Cena 2: fala cita fosforo aceso e chama, nao ha fosforo nem chama no quadro (so a linha pontilhada): por objeto fosforo com chama perto do registro. Cena 4: fala cita ferramenta apertando o regulador, nao ha ferramenta (chave) na mao ou no botijao. Cena 6: fala cita sabao em pedra e cera, nenhum dos dois aparece. A solucao do titulo (espuma) nunca e desenhada. Aviso: video com 61 s, no limite do Programa de Recompensas",
+    "capa ok (texto legivel, assunto claro)."
+   ]
   },
   {
    "slug": "extintor-como-usar",
