@@ -430,11 +430,17 @@
   },
   {
    "slug": "a-escrita-na-parede",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-14",
+   "release": "biblia-2026-12-14",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "a-tentacao-de-jesus",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-14",
+   "release": "biblia-2026-12-14",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "o-vale-de-ossos-secos",
