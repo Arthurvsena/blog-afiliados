@@ -922,6 +922,24 @@
     "por objeto selo ou plugue com selo. Aviso: 55 s, abaixo de 1 min sem Programa de Recompensas."
    ],
    "conferido_em": "2026-12-13 10:49"
+  },
+  "2026-12-14-gta-6-pc-nao-existe-ainda": {
+   "canal": "youtube",
+   "data": "2026-12-14",
+   "video": "2026-12-14-gta-6-pc-nao-existe-ainda.mp4",
+   "caminho": "_videos/2026-12-14-gta-6-pc-nao-existe-ainda.mp4",
+   "hash_capa": "64e3cc65751367d43d37b85a4977de3e6886",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-14-gta-6-pc-nao-existe-ainda-folha.jpg",
+   "motivos": [
+    "cena 8: a fala termina cortada ('E lembra: por enquanto,') sem completar a frase",
+    "completar a fala (ex.: 'por enquanto, GTA 6 só no PS5 e Xbox') e remontar. Demais correcoes ok (cena 5 mostra 'commercial release', cena 6 lista alinhada, cena 7 calendario). Recortes shard pequenos nas cenas 5 e 8 sao so aviso, nao reprovam. Conferir tambem que a lista da cena 6 chega ao 3o item (Porte pirata) na animacao"
+   ],
+   "conferido_em": "2026-12-14 10:51"
   }
  }
 }

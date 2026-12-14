@@ -1,0 +1,115 @@
+{
+ "tipo": "short",
+ "quadro": "60s",
+ "slug": "2026-12-14-gta-6-pc-nao-existe-ainda",
+ "post": "",
+ "titulo": "GTA 6 no PC: 7 mil portes caíram, não é oficial #shorts",
+ "titulos_opcoes": [
+  "GTA 6 no PC: 7 mil portes caíram, não é oficial #shorts",
+  "Seu GTA 6 no PC não existe ainda #shorts",
+  "GTA 6 PC no YouTube é golpe? O que a Take-Two disse #shorts"
+ ],
+ "palavra_chave": "gta 6 pc",
+ "resumo": "GTA 6 no PC não tem anúncio oficial: a Rockstar e a Take-Two não falaram em versão para computador. O que existe são mais de 7 mil repositórios de portes não oficiais derrubados do GitHub, e a expressão \"commercial release\" nos avisos de direitos autorais não confirma PC.",
+ "hashtags": [
+  "GTA6",
+  "GTAVI",
+  "PC",
+  "RockstarGames"
+ ],
+ "selo": "Games",
+ "fontes": [
+  {
+   "nome": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html"
+  },
+  {
+   "nome": "GamesRadar",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"
+  },
+  {
+   "nome": "TweakTown",
+   "url": "https://tweaktown.com/news/115044/take-two-is-playing-whack-a-mole-with-gta-6-pc-ports-and-it-just-swung-its-biggest-hammer-yet"
+  },
+  {
+   "nome": "Mix Vale",
+   "url": "https://www.mixvale.com.br/2026/12/03/gta-6-on-pc-take-two-interactive-cites-a-commercial-release-in-github/"
+  },
+  {
+   "nome": "Rockstar Games",
+   "url": "https://www.rockstargames.com/VI"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Seu {GTA 6|Gê-Tê-Á seis} no {PC|pê-cê} não existe ainda.",
+   "tela": "GTA 6 no PC? Cuidado",
+   "imagens": [
+    "url:https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT|Divulgação/Rockstar Games",
+    "tela:https://www.rockstargames.com/VI"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "Nem a Rockstar nem a {Take-Two|Teique-Tu} anunciaram versão de {GTA 6|Gê-Tê-Á seis} para computador. Só {PlayStation 5|PlêiStêixon cinco} e Xbox.",
+   "imagens": [
+    "url:https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT|Divulgação/Rockstar Games"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "fala": "Mesmo assim, a Take-Two mandou derrubar do {GitHub|Guit-Rab} mais de sete mil repositórios de portes não oficiais.",
+   "destaque": "+7 mil",
+   "rotulo": "repositórios derrubados",
+   "imagens": [
+    "estoque:programmer typing code dark"
+   ],
+   "fonte": "Notebookcheck e GamesRadar, 12/2026"
+  },
+  {
+   "tipo": "manchete",
+   "fala": "Segundo o Notebookcheck, um dos projetos derrubados traduzia para Windows uma versão vazada do Xbox. Ou seja, é porte pirata.",
+   "manchete": {
+    "url": "https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html",
+    "trecho": "Among the affected projects is Victory, which made progress translating a leaked Xbox build for Windows."
+   }
+  },
+  {
+   "tipo": "numero",
+   "fala": "E o {commercial release|comérxal rilíz} que aparece nos avisos? Cita um lançamento futuro, mas não confirma versão para {PC|pê-cê}.",
+   "destaque": "release",
+   "rotulo": "\"commercial release\" cita o futuro, não confirma PC",
+   "fonte": "GamesRadar e TweakTown, 12/2026",
+   "imagens": [
+    "url:https://www.rockstargames.com/VI/_next/static/media/shard0.0_vm6ya9-h67x.png?akim=1&imdensity=1&imwidth=3840|Divulgação/Rockstar Games"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "fala": "Então desconfie de todo vídeo que promete {GTA 6|Gê-Tê-Á seis} no {PC|pê-cê}: pode ser golpe, vírus ou porte pirata.",
+   "titulo_lista": "GTA 6 PC no YouTube",
+   "itens": [
+    "Golpe",
+    "Vírus",
+    "Porte pirata"
+   ],
+   "imagens": [
+    "url:https://www.rockstargames.com/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg?akim=1&imdensity=1&imwidth=3840|Divulgação/Rockstar Games"
+   ]
+  },
+  {
+   "tipo": "info",
+   "fala": "O jeito de ter {GTA 6|Gê-Tê-Á seis} no computador é esperar a Rockstar falar. Esperar cansa, mas é de graça e não traz vírus.",
+   "icone": "calendario"
+  },
+  {
+   "tipo": "cta",
+   "fala": "Já caiu em algum? Conta nos comentários. E lembra: por enquanto,",
+   "tela": "Já caiu em GTA 6 PC falso?",
+   "imagens": [
+    "url:https://www.rockstargames.com/VI/_next/static/media/shard1.14.-n-5n.4nws.png?akim=1&imdensity=1&imwidth=3840|Divulgação/Rockstar Games"
+   ]
+  }
+ ]
+}

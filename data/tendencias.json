@@ -1,1507 +1,1419 @@
 {
-  "atualizado": "2026-12-13",
-  "tendencias": [
+ "atualizado": "2026-12-14",
+ "tendencias": [
+  {
+   "data": "2026-12-14",
+   "assunto": "GTA 6 no PC: a Take-Two citou um 'lançamento comercial' em pedidos ao GitHub e 7.855 repositórios de portes piratas caíram, mas não há versão oficial nem data",
+   "por_que_em_alta": "'gta vi' está entre as buscas em alta do Google Trends BR hoje (14/12); vídeo 'GTA VI NO PC' de canal pequeno fez 26 mil views (49x a média, vidIQ 09/12); 'como jogar gta no pc' tem 410 mil buscas/mês no vidIQ (concorrência 41)",
+   "evidencias": [
+    "https://www.mixvale.com.br/2026/12/03/gta-6-on-pc-take-two-interactive-cites-a-commercial-release-in-github/",
+    "https://trends.google.com/trending/rss?geo=BR",
+    "vidIQ: 'como jogar gta no pc' 410 mil buscas/mês, concorrência 41"
+   ],
+   "angulo": "'Seu GTA 6 no PC não existe ainda': o que a Take-Two disse de verdade (só cita lançamento comercial futuro, sem data), por que os 'GTA 6 PC' do YouTube são porte pirata/golpe e o que fazer hoje. ATENÇÃO: só gravar se o roteirista achar 2ª fonte confiável (só a Mix Vale foi lida) e tratar o relatório de 1T/2027 como rumor.",
+   "formato": "alerta",
+   "tipo": "short",
+   "quadro": "60s",
+   "fontes": [
     {
-      "data": "2026-12-13",
-      "origem": "br",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "nota": 4.3,
-      "assunto": "Histórias Tech: o transistor (23/12/1947), o 'presente de Natal' de Bell Labs que virou a base de todo chip e celular",
-      "por_que_em_alta": "Aniversário redondo em 10 dias (79 anos). Datas: amplificação em 16/12/1947 e demonstração aos chefes em 23/12 (Computer History Museum, ETHW, Physics Today); anúncio público em 30/06/1948; Nobel de Física 1956 para Shockley, Bardeen e Brattain. Atenção: PBS data a visita em 24/12, então dizer 'dezembro de 1947' e citar 23/12 como a demonstração.",
-      "evidencias": [
-        "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
-        "https://ethw.org/Bell_Demonstrates_Transistor",
-        "https://physicstoday.aip.org/news/demonstration-of-the-transistor"
-      ],
-      "angulo": "Gancho: 'Dois fios de ouro e um pedaço de germânio mudaram o mundo.' Ato 1 o laboratório, Ato 2 a briga de egos (Shockley), Ato 3 o que cabe hoje em um chip (conferir nº de transistores de chip atual em fonte oficial).",
-      "fontes": [
-        {
-          "nome": "Computer History Museum",
-          "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
-        },
-        {
-          "nome": "ETHW (IEEE)",
-          "url": "https://ethw.org/Bell_Demonstrates_Transistor"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto."
-      },
-      "status": "em_video",
-      "numero": 9
+     "nome": "Mix Vale (resumo dos pedidos DMCA da Take-Two ao GitHub, 01/12)",
+     "url": "https://www.mixvale.com.br/2026/12/03/gta-6-on-pc-take-two-interactive-cites-a-commercial-release-in-github/"
     },
     {
-      "data": "2026-12-13",
-      "origem": "br",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "nota": 3.9,
-      "assunto": "Histórias Tech: a primeira página da web (dezembro de 1990, CERN): o site que ainda está no ar em info.cern.ch",
-      "por_que_em_alta": "CERN registra dezembro de 1990 como o mês em que navegador/editor, servidor e site rodaram no CERN; abertura ao público em agosto de 1991 (CERN, History.com). Dia exato diverge (20/12 só em fonte secundária): usar só 'dezembro de 1990'. Site restaurado em 2013.",
-      "evidencias": [
-        "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
-        "https://www.history.com/articles/the-worlds-first-web-site"
-      ],
-      "angulo": "Gancho: 'Esse site tem 36 anos e você ainda pode abrir.' Ato 1 Berners-Lee e o computador NeXT; Ato 2 o aviso 'não desligue' e a abertura em 1991; Ato 3 o que virou. Imagens: print de info.cern.ch e fotos do CERN com licença.",
-      "fontes": [
-        {
-          "nome": "CERN",
-          "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
-        },
-        {
-          "nome": "History.com",
-          "url": "https://www.history.com/articles/the-worlds-first-web-site"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto."
-      },
-      "status": "nova"
+     "nome": "GamesRadar",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"
     },
     {
-      "data": "2026-12-11",
-      "origem": "br",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 4.4,
-      "assunto": "The Game Awards 2026 aconteceu ontem (10/12): quem levou Jogo do Ano e o que GTA 6 (8 indicações) ganhou",
-      "por_que_em_alta": "Vencedores confirmados em 13/12: GTA 6 e Jogo do Ano; Canaltech, Forbes Brasil, Tecnoblog, Rolling Stone Brasil e O Povo cobriram. Fontes divergem no total (Exame: 7 de 8 categorias; Rolling Stone e Epic: 8 troféus em 9 indicações). Games é pauta que já deu view no canal.",
-      "evidencias": [
-        "https://canaltech.com.br/games/gta-6-vence-jogo-do-ano-the-game-awards-2026/",
-        "https://tecnoblog.net/noticias/gta-6-leva-o-premio-maximo-da-industria-dos-games/",
-        "https://store.epicgames.com/news/the-game-awards-2026-winners-nominees-list?lang=pt"
-      ],
-      "angulo": "Gancho: 'GTA 6 ganhou Jogo do Ano antes de existir para o público.' Abrir pelo resultado; não citar total de troféus sem conferir a lista oficial em thegameawards.com (fontes divergem).",
-      "fontes": [
-        {
-          "nome": "The Game Awards (oficial)",
-          "url": "https://thegameawards.com"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/games/gta-6-e-o-jogo-mais-indicado-no-the-game-awards-2026-veja-a-lista/"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://thegameawards.com (crédito Divulgação/The Game Awards)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto."
-      },
-      "status": "nova",
-      "verificar_antes": "Contagem de troféus diverge entre veículos: usar só a lista oficial; não repetir o roteiro de 02/12 (indicações)."
+     "nome": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html"
     },
     {
-      "data": "2026-12-11",
-      "origem": "br",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 3.6,
-      "assunto": "Xiaomi 18 Pro Max tem previsão de chegar ao Brasil no fim de janeiro de 2027 (sem preço)",
-      "por_que_em_alta": "Showmetech diz que a Xiaomi confirmou ao site a previsão do Pro Max para o fim de janeiro de 2027; Xiaomi 18 padrão em pré-venda na China (Canaltech). Já cobrimos preço Brasil x Europa em 26/11, então o ângulo é a data.",
-      "evidencias": [
-        "https://www.showmetech.com.br/xiaomi-18-pro-pro-max-lancamento-global-brasil-janeiro-2027/",
-        "https://canaltech.com.br/smartphone/xiaomi-18-aparece-em-pre-venda-na-china-e-lancamento-pode-estar-proximo/"
-      ],
-      "angulo": "Gancho: 'O Xiaomi 18 Pro Max tem data para o Brasil: fim de janeiro.' O que já é fato (confirmação da Xiaomi) e o que é estimativa (preço).",
-      "fontes": [
-        {
-          "nome": "Showmetech",
-          "url": "https://www.showmetech.com.br/xiaomi-18-pro-pro-max-lancamento-global-brasil-janeiro-2027/"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/smartphone/oficial-xiaomi-18-pro-chega-com-bateria-gigante-e-tela-de-privacidade/"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.mi.com/br (crédito Divulgação/Xiaomi)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto; se houver Xiaomi no catálogo, citar como alternativa já à venda."
-      },
-      "status": "em_video",
-      "verificar_antes": "Confirmar a data no comunicado da Xiaomi Brasil ou em 2ª fonte (só vi resumo de busca de um site). Sem confirmação, tratar como previsão. | 11/12 Produtor: confirmado por Showmetech (Xiaomi confirmou ao site), Oficina da Net e Techload: Pro Max no fim de janeiro de 2027, sem preço e sem abertura de vendas; Xiaomi 18 Pro comum sem data. Canaltech antigo diz sem confirmação (anterior)."
-    },
-    {
-      "data": "2026-12-11",
-      "origem": "br",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.0,
-      "assunto": "Como tirar anúncios do celular (Android): notificações, pop-ups e apps que abrem propaganda, passo a passo",
-      "por_que_em_alta": "vidIQ: 12,4 mil buscas/mês, concorrência 40, nota 61. Dá para mostrar na tela do celular e conferir na ajuda oficial do Google.",
-      "evidencias": [
-        "data/vidiq.json: como tirar anuncios do celular (12436, conc 40, nota 61)"
-      ],
-      "palavra_chave": "como tirar anuncios do celular",
-      "angulo": "Resultado primeiro: celular sem propaganda no meio do app em 5 minutos; achar o app culpado, bloquear notificações do Chrome, DNS privado; erros comuns.",
-      "fontes": [
-        {
-          "nome": "Ajuda do Google Chrome",
-          "url": "https://support.google.com/chrome/answer/95472"
-        },
-        {
-          "nome": "Ajuda do Android",
-          "url": "https://support.google.com/android"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto."
-      },
-      "status": "nova",
-      "verificar_antes": "Conferir os passos nas páginas oficiais antes de escrever; menus variam por marca."
-    },
-    {
-      "data": "2026-12-12",
-      "origem": "br",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "nota": 4.4,
-      "assunto": "Histórias Tech: a estreia da Apple na bolsa (12/12/1980): ação a US$ 22, 4,6 milhões de ações esgotadas em minutos",
-      "por_que_em_alta": "Aniversário de 46 anos hoje (12/12). Fatos conferidos em 2 fontes nesta busca: IPO em 12/12/1980 a US$ 22 por ação, cerca de US$ 100 milhões levantados, 4,6 milhões de ações, maior IPO desde a Ford (1956).",
-      "evidencias": [
-        "https://www.computerhistory.org/tdih/december/12/",
-        "https://techcrunch.com/2017/09/15/a-look-back-in-ipo-apple-the-early-pc-purveyor/",
-        "https://www.engadget.com/2013/12/12/33-years-ago-today-apple-launched-its-ipo/"
-      ],
-      "angulo": "Gancho: 'Em 12 de dezembro de 1980 a Apple vendeu 4,6 milhões de ações e esgotou tudo em minutos.' Ato 1: o maior IPO desde a Ford (1956); preço previsto US$ 14, abriu a US$ 22 (CHM: fechou a US$ 29). Ato 2: mais de 40 dos cerca de 1.000 funcionários viraram milionários (CHM). Ato 3: lição sobre valor que vem depois do produto; fechar com pergunta.",
-      "fontes": [
-        {
-          "nome": "Computer History Museum",
-          "url": "https://www.computerhistory.org/tdih/december/12/"
-        },
-        {
-          "nome": "TechCrunch",
-          "url": "https://techcrunch.com/2017/09/15/a-look-back-in-ipo-apple-the-early-pc-purveyor/"
-        }
-      ],
-      "imagens_oficiais": [
-        "Wikimedia Commons (CC) com crédito"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto."
-      },
-      "status": "em_video",
-      "verificar_antes": "NÃO usar 'mais milionários que qualquer empresa' (sem fonte). Divergências: valor de mercado US$ 1,778 bi (CHM) x US$ 1,7 bi (TechCrunch/Rabois): dizer 'cerca de 1,7 bilhão'. Total levantado: 'cerca de US$ 100 milhões' (não 101). Participação de Jobs (~15%) só citada de passagem, não usar. Fotos: Wikimedia Commons CC com crédito. Numero do episódio: 5."
-    },
-    {
-      "data": "2026-12-11",
-      "origem": "gringo",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 3.2,
-      "assunto": "Android Drop de dezembro: Gemini no Android Auto, Tap to Share e Ask Family Link chegam aos celulares",
-      "por_que_em_alta": "Android Authority, Droid-Life, Tech Advisor, Fonearena e a página oficial android.com cobrem desde 01/12 (2+ fontes de fora). Chegada ao Brasil e por modelo não confirmada.",
-      "evidencias": [
-        "https://androidauthority.com/google-december-android-drop-all-new-features-3741530/",
-        "https://www.android.com/new-features-on-android/featured/december-2026/"
-      ],
-      "angulo": "Gancho: 'O Android do seu celular ganha 7 recursos novos este mês: veja quais já podem chegar.' Só o que a página oficial confirmar para o Brasil.",
-      "fontes": [
-        {
-          "nome": "Android (oficial)",
-          "url": "https://www.android.com/new-features-on-android/featured/december-2026/"
-        },
-        {
-          "nome": "Android Authority",
-          "url": "https://androidauthority.com/google-december-android-drop-all-new-features-3741530/"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.android.com/new-features-on-android/featured/december-2026/"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto."
-      },
-      "criterios_gringo": "1 sim; 2 parcial; 3 a verificar no YouTube BR; 4 não. 2 de 4 (fraca).",
-      "status": "nova",
-      "verificar_antes": "Abrir a página oficial e ver o que vale para o Brasil; se só EUA, descartar."
-    },
-    {
-      "data": "2026-12-10",
-      "origem": "gringo",
-      "quadro": "lafora",
-      "formato": "explicador",
-      "tipo": "longo",
-      "nota": 4.3,
-      "assunto": "Óculos inteligentes do Google com Samsung, Warby Parker e Gentle Monster entram à venda hoje (10/12) a partir de US$ 395: chegam ao Brasil? por quanto?",
-      "por_que_em_alta": "9to5Google (12/11), Ars Technica, Fast Company, Inc. e vr.org cobrem; venda e envio começam hoje nos EUA (Warby Parker, a partir de US$ 395) e EUA/Coreia do Sul (Gentle Monster, US$ 449 a 489). Contas Google só dos EUA e Coreia do Sul funcionam; Brasil não citado. Pergunta natural do brasileiro. Concorrência direta com Ray-Ban Meta, que já tem público aqui.",
-      "evidencias": [
-        "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/",
-        "https://fourweekmba.com/ai-google-ai-glasses-ship-dec-10-from-395-with-warby-samsung/",
-        "https://vr.org/articles/google-intelligent-eyewear-395-preorders-december-10-compatible-phones-2026"
-      ],
-      "angulo": "Gancho: 'Os óculos com Gemini do Google começam a ser vendidos hoje, mas só nos EUA e na Coreia: dá para ter um aqui?' Câmera de 12 MP, tradução em mais de 70 idiomas, 9 h de bateria, 40 a 44 g, IPX4, compatível com Android e iPhone 13 Pro+. Brasil: contas Google só EUA/Coreia, então importar tem limite; preço convertido como estimativa com cotação e data. Alternativas já à venda aqui só do catálogo, se houver.",
-      "fontes": [
-        {
-          "nome": "9to5Google",
-          "url": "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/"
-        },
-        {
-          "nome": "Warby Parker (página oficial)",
-          "url": "https://www.warbyparker.com/collections/intelligent-eyewear/sunglasses"
-        },
-        {
-          "nome": "vr.org",
-          "url": "https://vr.org/articles/google-intelligent-eyewear-395-preorders-december-10-compatible-phones-2026"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://store.google.com/magazine/warby_parker_wren?hl=en-US",
-        "https://www.warbyparker.com/collections/intelligent-eyewear/sunglasses (crédito Divulgação/Google, Warby Parker)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Alternativa de óculos/fone de áudio do catálogo, se houver; senão veredito sem produto."
-      },
-      "criterios_gringo": "1 sim; 2 sim (curiosidade e importação; contas restritas); 3 a verificar no YouTube BR; 4 parcial. 3 de 4.",
-      "status": "em_video",
-      "verificar_antes": "Li 9to5Google (via resumo) e resultados de busca; abrir página oficial do Google/Warby Parker. Restrição de conta (EUA/Coreia, 18+) vem de um só resultado: confirmar. Não dar preço no Brasil como fato. Confirmar regra de importação vigente com data. Alternativa: Huawei Pura X Max (evento hoje) só se o Brasil entrar."
-    },
-    {
-      "data": "2026-12-10",
-      "origem": "gringo",
-      "quadro": "60s",
-      "formato": "alerta",
-      "tipo": "short",
-      "nota": 3.9,
-      "assunto": "Microsoft vai encerrar o To Do em 30/06/2027 e não oferece substituto para contas pessoais: o que fazer com suas listas",
-      "por_que_em_alta": "Anúncio no Ignite (nov/2026) coberto por The Register, Windows Central, Neowin, 9to5Mac, Thurrott e, em português, Tecnoblog. Efeito direto em quem usa o app no celular e no Windows. Prazo longo (junho de 2027), então urgência baixa; serve como alerta útil.",
-      "evidencias": [
-        "https://tecnoblog.net/noticias/to-do-microsoft-vai-encerrar-aplicativo-de-organizacao/",
-        "https://thurrott.com/cloud/344071/microsoft-will-retire-its-to-do-app-on-in-june-2027",
-        "https://neowin.net/news/microsoft-is-killing-off-to-do-in-2027-leaving-personal-users-without-a-replacement"
-      ],
-      "angulo": "Gancho: 'A Microsoft vai apagar o seu app de tarefas, e não indicou nenhum outro'. Data (30/06/2027), apps e web, tarefas não migram para o Planner, exportação prometida sem detalhes. Comentário seco: o Wunderlist que o diga.",
-      "fontes": [
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/to-do-microsoft-vai-encerrar-aplicativo-de-organizacao/"
-        },
-        {
-          "nome": "Thurrott",
-          "url": "https://thurrott.com/cloud/344071/microsoft-will-retire-its-to-do-app-on-in-june-2027"
-        },
-        {
-          "nome": "Neowin",
-          "url": "https://neowin.net/news/microsoft-is-killing-off-to-do-in-2027-leaving-personal-users-without-a-replacement"
-        }
-      ],
-      "imagens_oficiais": [
-        "Página de suporte da Microsoft (print com crédito) e gráfico nosso"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "em_video",
-      "verificar_antes": "Só li resumos de busca. Abrir o comunicado da Microsoft para confirmar a data e a frase sobre contas pessoais. Não citar valor da compra do Wunderlist (US$ 200 milhões é relato de imprensa, 'reportedly')."
-    },
-    {
-      "data": "2026-12-10",
-      "origem": "gringo",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 3.5,
-      "assunto": "Huawei Pura X Max chega ao mundo hoje (Istambul, 10/12): preço e se o Brasil entra, só depois do evento",
-      "por_que_em_alta": "Android Authority, Digital Trends, Ubergizmo, Mezha e Notebookcheck confirmam o evento global 'Widen the Wow' (oito produtos) hoje; preço internacional ainda não anunciado (CNY 10.999 na China). Reserva do Lá Fora (já nova de 07/12): gravar só com preço e disponibilidade oficiais.",
-      "evidencias": [
-        "https://www.androidauthority.com/huawei-pura-x-max-global-launch-3742056/",
-        "https://digitaltrends.com/phones/huawei-pura-x-max-global-launch-december-10"
-      ],
-      "angulo": "Se o Brasil estiver na lista: 'O dobrável largo da Huawei saiu da China'. Senão, cai no Lá Fora de sexta ou quinta que vem.",
-      "fontes": [
-        {
-          "nome": "Android Authority",
-          "url": "https://www.androidauthority.com/huawei-pura-x-max-global-launch-3742056/"
-        },
-        {
-          "nome": "Digital Trends",
-          "url": "https://digitaltrends.com/phones/huawei-pura-x-max-global-launch-december-10"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://consumer.huawei.com/ (crédito Divulgação/Huawei)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Nenhum."
-      },
-      "status": "nova",
-      "verificar_antes": "Só serve depois do evento (noite de 10/12 no Brasil). Sem preço oficial, não gravar."
-    },
-    {
-      "data": "2026-12-09",
-      "origem": "vidiq",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.5,
-      "palavra_chave": "como configurar obs para live",
-      "assunto": "Como configurar o OBS Studio para live (resolução, bitrate e áudio) sem travar",
-      "por_que_em_alta": "vidIQ research BR (09/12): 'como configurar obs para live' 170.651 buscas/mês, concorrência 23, nota 78 (busca caiu 54,9%, mas segue alta). Vizinho 'como fazer live no obs' tem 638.836 buscas/mês, concorrência 29, nota 80.",
-      "evidencias": [
-        "data/vidiq.json: 'como configurar obs para live' (170.651 buscas/mês, concorrência 23, nota 78)",
-        "data/vidiq.json: 'como fazer live no obs' (638.836 buscas/mês, concorrência 29, nota 80)"
-      ],
-      "angulo": "Resultado primeiro: a tela de configuração certa para PC fraco e para PC bom. Erros comuns: live travando, sem som, tela preta. Emenda com o tutorial 'como fazer live pelo pc' e com o de celular como webcam no OBS.",
-      "fontes": [
-        {
-          "nome": "OBS Project (a conferir)",
-          "url": "https://obsproject.com/"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Webcam ou microfone do catálogo, se houver."
-      },
-      "status": "nova",
-      "verificar_antes": "Conferir a versão atual do OBS e os valores recomendados nas páginas oficiais (YouTube/Twitch) antes de citar números."
-    },
-    {
-      "data": "2026-12-09",
-      "origem": "vidiq",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.3,
-      "palavra_chave": "como formatar o pc",
-      "assunto": "Como formatar o PC com Windows 11 sem perder arquivos, passo a passo",
-      "por_que_em_alta": "vidIQ questions 'pc' (06/12): 'como formatar o pc' 270.849 buscas/mês, concorrência 39, nota 73. Outliers longos (09/12): 'ESQUEÇA FORMATAÇÃO!' (Xerife Tech, 28 mil views, 3,9x) e 'PC LENTO? 7 DICAS' (TecnoArt, 117,6 mil views) mostram que o tema PC lento está quente.",
-      "evidencias": [
-        "data/vidiq.json: 'como formatar o pc' (270.849 buscas/mês, concorrência 39, nota 73)",
-        "https://www.youtube.com/watch?v=631S8H4ksz0",
-        "https://www.youtube.com/watch?v=TU9uGbltY-s"
-      ],
-      "angulo": "Começar pelo backup (o medo de perder tudo) e mostrar o 'Restaurar o PC' do Windows antes do pendrive. Para quem não serve: quem só quer deixar o PC mais rápido (aí é limpeza).",
-      "fontes": [
-        {
-          "nome": "Suporte Microsoft (a conferir)",
-          "url": "https://support.microsoft.com/"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Pendrive ou SSD externo do catálogo, se houver."
-      },
-      "status": "nova",
-      "verificar_antes": "Conferir os passos atuais do Windows 11 na página da Microsoft."
-    },
-    {
-      "data": "2026-12-09",
-      "origem": "vidiq",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.1,
-      "palavra_chave": "como limpar pc",
-      "assunto": "Como limpar o PC e deixar mais rápido sem programa pago",
-      "por_que_em_alta": "vidIQ questions 'pc' (06/12): 'como limpar pc' 302.382 buscas/mês, concorrência 49, nota 70. Outlier 'PC LENTO? 7 DICAS' (TecnoArt, 117,6 mil views, 148 views/hora em 09/12).",
-      "evidencias": [
-        "data/vidiq.json: 'como limpar pc' (302.382 buscas/mês, concorrência 49, nota 70)",
-        "https://www.youtube.com/watch?v=TU9uGbltY-s"
-      ],
-      "angulo": "Só ferramentas do próprio Windows (Limpeza de disco, Sensor de Armazenamento, inicialização). Avisar contra 'otimizadores' milagrosos. Liga com o tutorial de formatar.",
-      "fontes": [
-        {
-          "nome": "Suporte Microsoft (a conferir)",
-          "url": "https://support.microsoft.com/"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "SSD do catálogo para quem tem HD, se houver."
-      },
-      "status": "nova",
-      "verificar_antes": "Conferir nomes das opções no Windows 11 atual."
-    },
-    {
-      "data": "2026-12-09",
-      "origem": "brasil",
-      "quadro": "60s",
-      "formato": "alerta",
-      "tipo": "short",
-      "nota": 4.2,
-      "assunto": "Ataque hacker para as 15 fábricas de baterias da LG Energy Solution (fornecedora de Tesla e GM); produção volta aos poucos",
-      "por_que_em_alta": "Showmetech, InvestNews, Investidor10, Correio 24 Horas e NC News cobrem desde 07/12; electrive (07/12) e Xataka também. Olhar Digital (07/12) destaca a LG retomando parte da produção. Fato confirmado: invasão detectada no domingo (06/12), sistemas desligados, 7 de 15 fábricas já retomadas na segunda (outra fonte diz 10). Tipo de ataque e autor NÃO confirmados (suspeita de ransomware na imprensa coreana).",
-      "evidencias": [
-        "https://electrive.com/2026/12/07/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt",
-        "https://investnews.com.br/negocios/ataque-hacker-paralisa-fabricas-da-lg-energy-no-mundo-producao-comeca-a-ser-retomada/",
-        "https://www.showmetech.com.br/ataque-hacker-lg-energy-solution/"
-      ],
-      "angulo": "Gancho com número: 'Um ataque hacker parou 15 fábricas que fazem a bateria de carros elétricos'. O que se sabe (domingo, sistemas desligados, retomada gradual), o que NÃO se sabe (tipo de ataque, atrasos a Tesla/GM, dados vazados) e o efeito para o consumidor: por ora nenhum atraso reportado. Comentário seco: a fábrica é de ponta, a segurança tem que ser também. Sem dizer 'ransomware' como fato.",
-      "fontes": [
-        {
-          "nome": "electrive",
-          "url": "https://electrive.com/2026/12/07/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt"
-        },
-        {
-          "nome": "InvestNews",
-          "url": "https://investnews.com.br/negocios/ataque-hacker-paralisa-fabricas-da-lg-energy-no-mundo-producao-comeca-a-ser-retomada/"
-        },
-        {
-          "nome": "Showmetech",
-          "url": "https://www.showmetech.com.br/ataque-hacker-lg-energy-solution/"
-        }
-      ],
-      "imagens_oficiais": [
-        "Wikimedia Commons (logo/fábrica, conferir licença) ou gráfico nosso; logo só para identificar a empresa"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "em_video",
-      "verificar_antes": "Só li resumos de busca. Abrir electrive e a nota oficial da LGES: número de fábricas retomadas diverge (7 x 10); Tesla/GM sem confirmação de linha parada; LG CNS 'possíveis invasões' não ligada ao caso. Não dar valor de prejuízo (7,66 tri de wons é receita, não perda)."
-    },
-    {
-      "data": "2026-12-09",
-      "origem": "gringo",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 3.8,
-      "assunto": "Xiaomi 18 chega amanhã (10/12, 19h na China): o executivo diz que os preços dos celulares vão continuar subindo por causa da memória",
-      "por_que_em_alta": "Gizmochina (07/12), Beebom, Notebookcheck e Root Nation confirmam a data; Lu Weibing disse que memória cara vai encarecer celulares e que a alta 'não acabou'. Já cobrimos Xiaomi 18 Pro Max Brasil em 12/11 e 26/11: ângulo novo = preço sobe. Liga à série memória cara (RAMageddon). Gravar depois do evento para ter specs e preço.",
-      "evidencias": [
-        "https://gizmochina.com/2026/12/07/xiaomi-18-confirmed-to-launch-this-week-official-says-phone-prices-will-keep-rising",
-        "https://gadgets.beebom.com/news/xiaomi-18-launch-date-china-confirmed"
-      ],
-      "angulo": "Gancho: 'O chefe da Xiaomi avisou: o seu próximo celular vai ficar mais caro'. Lançamento em 10/12, a causa (memória) e o efeito no Brasil. Só fato confirmado e citação atribuída.",
-      "fontes": [
-        {
-          "nome": "Gizmochina",
-          "url": "https://gizmochina.com/2026/12/07/xiaomi-18-confirmed-to-launch-this-week-official-says-phone-prices-will-keep-rising"
-        },
-        {
-          "nome": "Beebom",
-          "url": "https://gadgets.beebom.com/news/xiaomi-18-launch-date-china-confirmed"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.mi.com/global/ (imprensa Xiaomi, crédito Divulgação/Xiaomi)"
-      ],
-      "post_relacionado": "xiaomi-18-pro-max-brasil-fim-de-janeiro-2027-preco-europa",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Alternativas Xiaomi/Redmi do catálogo, se houver."
-      },
-      "status": "nova",
-      "criterios_gringo": "1 sim; 2 sim (preço do celular); 3 parcial (já cobrimos); 4 sim (post Xiaomi 18). 3 a 4 de 4.",
-      "verificar_antes": "Gizmochina deu 403: li só resumo de busca. Confirmar a citação de Lu Weibing em 2ª fonte e a data/hora do evento. Gravar só após 10/12 com specs e preço oficiais."
-    },
-    {
-      "data": "2026-12-09",
-      "origem": "gringo",
-      "quadro": "60s",
-      "formato": "alerta",
-      "tipo": "short",
-      "nota": 3.4,
-      "assunto": "Navegador Arc fecha em 22/12 e as contas serão desativadas; último dia para pedir cópia dos dados é 15/12",
-      "por_que_em_alta": "TechCrunch (22/10), Android Authority, Digital Trends, The Register e Canaltech cobrem. Anúncio é de outubro, mas o prazo de 15/12 (6 dias) cria urgência útil para quem usa. Engadget lista o fim de Arc em 22/12 entre as notícias recentes.",
-      "evidencias": [
-        "https://techcrunch.com/2026/10/22/arc-browser-sunsets-december-22-as-the-browser-company-doubles-down-on-dia/",
-        "https://www.androidauthority.com/arc-browser-shutting-down-december-2026-3726900/"
-      ],
-      "angulo": "Gancho: 'Se você usa o navegador Arc, tem até terça (15/12) para salvar os seus dados'. Prazos, o que acontece em 22/12, migração para o Dia. Pouco coberto em português em vídeo. Público pequeno no Brasil: só gravar se não houver notícia melhor.",
-      "fontes": [
-        {
-          "nome": "TechCrunch",
-          "url": "https://techcrunch.com/2026/10/22/arc-browser-sunsets-december-22-as-the-browser-company-doubles-down-on-dia/"
-        },
-        {
-          "nome": "Android Authority",
-          "url": "https://www.androidauthority.com/arc-browser-shutting-down-december-2026-3726900/"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/apps/navegador-arc-deixara-de-receber-novidades-e-empresa-vai-focar-em-ia/"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://arc.net/ e https://www.diabrowser.com/ (crédito Divulgação/The Browser Company)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "nova",
-      "criterios_gringo": "1 sim; 2 parcial (público de nicho); 3 sim; 4 não. 2 a 3 de 4: reserva.",
-      "verificar_antes": "Confirmar datas (15/12 e 22/12) no comunicado oficial da The Browser Company; resultados eram resumos. Não afirmar que o Arc Search iOS segue sem conferir."
-    },
-    {
-      "data": "2026-12-08",
-      "origem": "brasil",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 4.4,
-      "assunto": "Embraer E195-E2 vira o primeiro avião comercial certificado com decolagem automática (Anac, 30/11); no Google Trends BR hoje",
-      "por_que_em_alta": "'decolagem' está no Google Trends BR de hoje (200+ buscas) com manchetes sobre a decolagem automática da Embraer e a reação do sindicato de pilotos. Fato confirmado: Anac certificou o EATS no E195-E2 (Boca de 30/11 e Interesting Engineering de 01/12). Referência vidIQ: Short 'Os aviões já conseguem voar sozinhos' com 358 mil views (3,9x a média do canal).",
-      "evidencias": [
-        "https://boca.com.br/negocios/embraer-recebe-certificacao-tecnologia-decolagem-automatica",
-        "https://interestingengineering.com/transportation/worlds-first-airliner-certified-automatic-takeoff",
-        "https://trends.google.com/trending/rss?geo=BR"
-      ],
-      "angulo": "Gancho: 'O avião brasileiro que decola sozinho já tem certificado'. O piloto avança a manete e liga o sistema; o EATS faz a rotação e a subida inicial, pode encurtar a pista (Santos Dumont). Comentário seco: o piloto continua lá. Sem dizer que 'voa sozinho'.",
-      "fontes": [
-        {
-          "nome": "Boca (Embraer/Anac)",
-          "url": "https://boca.com.br/negocios/embraer-recebe-certificacao-tecnologia-decolagem-automatica"
-        },
-        {
-          "nome": "Interesting Engineering",
-          "url": "https://interestingengineering.com/transportation/worlds-first-airliner-certified-automatic-takeoff"
-        },
-        {
-          "nome": "Embraer (comunicado, a conferir)",
-          "url": "https://embraer.com/"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://embraer.com/ (imprensa/galeria do E195-E2, crédito Divulgação/Embraer)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "em_video",
-      "verificar_antes": "Li só 2 resumos; abrir o comunicado da Embraer/Anac. Prazo de entrada em serviço não informado. A reação do sindicato aparece só em manchete de busca: não afirmar sem abrir a matéria. Data 30/11 sem ano explícito no Boca (confirmar 2026)."
-    },
-    {
-      "data": "2026-12-08",
-      "origem": "vidiq",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.6,
-      "palavra_chave": "como fazer live pelo pc",
-      "assunto": "Como fazer live pelo PC (YouTube e TikTok) de graça, passo a passo com OBS",
-      "por_que_em_alta": "vidIQ (06/12): 'como fazer live pelo pc' 294.948 buscas/mês, concorrência 25, nota 79; 'como fazer live tiktok pc' 206 mil, concorrência 35, nota 74. Sugerido para a próxima terça (15/12).",
-      "evidencias": [
-        "data/vidiq.json: 'como fazer live pelo pc' (294.948 buscas/mês, concorrência 25)"
-      ],
-      "angulo": "Resultado primeiro: 'Sua live no ar em 5 minutos, sem pagar'. Gravação de tela do YouTube Studio e do OBS; erros: sem som, tela preta, travando. Liga com o tutorial de celular como webcam no OBS.",
-      "fontes": [
-        {
-          "nome": "Ajuda do YouTube (a conferir)",
-          "url": "https://support.google.com/youtube/answer/2474026"
-        },
-        {
-          "nome": "OBS Project",
-          "url": "https://obsproject.com/"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Microfone ou webcam do catálogo, se houver."
-      },
-      "status": "nova",
-      "verificar_antes": "Conferir passos nas páginas oficiais e a exigência de canal verificado/horas de espera do YouTube."
-    },
-    {
-      "data": "2026-12-08",
-      "origem": "vidiq",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.3,
-      "palavra_chave": "como gravar tela do pc",
-      "assunto": "Como gravar a tela do PC no Windows 11 sem instalar nada (Xbox Game Bar e Ferramenta de Captura)",
-      "por_que_em_alta": "vidIQ (06/12): 'como gravar tela do pc' 247.803 buscas/mês, concorrência 41, nota 72; 'como gravar a tela do pc' 209 mil, concorrência 43, nota 71.",
-      "evidencias": [
-        "data/vidiq.json: 'como gravar tela do pc' (247.803 buscas/mês, concorrência 41)"
-      ],
-      "angulo": "Resultado primeiro: 'Grave a tela com som em 30 segundos, sem programa'. Atalhos Win+G e Win+Alt+R, Ferramenta de Captura; erros: grava só um app, sem áudio.",
-      "fontes": [
-        {
-          "nome": "Suporte Microsoft (a conferir)",
-          "url": "https://support.microsoft.com/pt-br"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Nenhum."
-      },
-      "status": "nova",
-      "verificar_antes": "Conferir atalhos e menus na página oficial da Microsoft para o Windows 11."
-    },
-    {
-      "data": "2026-12-07",
-      "origem": "brasil",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "assunto": "Como conectar controle de Xbox, PlayStation e genérico no PC (Windows 11): cabo, Bluetooth e Steam, passo a passo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.7,
-      "palavra_chave": "como conectar controle no pc",
-      "por_que_em_alta": "vidIQ (06/12): 'como conectar controle no pc' tem 243 mil buscas/mês, concorrência 21, nota 80 (a melhor da lista). Dá para mostrar com gravação de tela das páginas de ajuda da Microsoft/Sony/Steam; terça 08/12 é dia de tutorial.",
-      "evidencias": [
-        "data/vidiq.json: palavra 'como conectar controle no pc' (243.419 buscas/mês, concorrência 21)"
-      ],
-      "angulo": "Gancho: 'Seu controle não aparece no PC? Em 3 minutos ele funciona, com cabo ou sem'. Passos: cabo, Bluetooth, adaptador, Steam Input; erros: não pareia, vibração, controle sem fio genérico.",
-      "fontes": [
-        {
-          "nome": "Suporte Xbox/Microsoft",
-          "url": "https://support.xbox.com/"
-        },
-        {
-          "nome": "PlayStation Suporte",
-          "url": "https://www.playstation.com/pt-br/support/"
-        }
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Controle sem fio ou adaptador Bluetooth, se houver no catálogo (curador confere)."
-      }
-    },
-    {
-      "data": "2026-12-07",
-      "origem": "brasil",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "assunto": "Como editar vídeo no CapCut para PC: baixar, instalar e fazer o primeiro corte e legenda, grátis (passo a passo)",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.1,
-      "palavra_chave": "como editar capcut pc",
-      "por_que_em_alta": "vidIQ (06/12): 'como editar capcut pc' 274 mil buscas/mês, concorrência 33, nota 76; 'como usar capcut pc' 239 mil, concorrência 30.",
-      "evidencias": [
-        "data/vidiq.json: 'como editar capcut pc' (274.852 buscas/mês, concorrência 33)"
-      ],
-      "angulo": "Gancho: 'Edite um vídeo no PC de graça em 5 minutos'. Gravação de tela do site oficial do CapCut; avisar o que é pago.",
-      "fontes": [
-        {
-          "nome": "CapCut (site oficial)",
-          "url": "https://www.capcut.com/pt-br"
-        }
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Nenhum; tutorial puro."
-      }
-    },
-    {
-      "data": "2026-12-07",
-      "origem": "brasil",
-      "imagens_oficiais": [],
-      "post_relacionado": "apple-memoria-mais-cara-2027-iphone-preco-brasil",
-      "status": "descartada",
-      "verificar_antes": "07/12 Produtor: aprovacao do conselho foi em 07/08/2026 (SiliconANGLE, Korea JoongAng Daily, TechRepublic): nao e noticia nova. Y2 Yongin (DRAM, 35,2 tri won) 1a sala limpa jun/2029; M17 Cheongju (NAND, 19,1 tri won). Fatos confirmados, mas sem gancho de hoje; so como contexto.",
-      "assunto": "SK Hynix aprova US$ 38 bilhões em duas fábricas de memória, mas elas só produzem em dez/2028 e jun/2029: o que isso diz do preço do seu celular e PC",
-      "quadro": "60s",
-      "formato": "explicador",
-      "tipo": "short",
-      "nota": 4.0,
-      "por_que_em_alta": "Engadget, TechSpot, HotHardware e TechRepublic cobrem; TecMundo destacou hoje. Atenção: o conselho aprovou em 7/ago, conferir se há anúncio novo antes de gravar. Liga com os nossos temas de memória cara (vendas de PC -20%, metas cortadas), que o público já viu.",
-      "evidencias": [
-        "https://engadget.com/2232279/sk-hynix-pledges-38-billion-to-build-dram-nand-factories",
-        "https://www.techspot.com/news/113403-sk-hynix-spending-38-billion-build-two-new.html"
-      ],
-      "angulo": "Gancho: 'A maior fabricante de memória vai gastar US$ 38 bilhões... e o seu celular não fica mais barato até 2029'. Fato confirmado + efeito no bolso (lição da semana).",
-      "fontes": [
-        {
-          "nome": "Engadget",
-          "url": "https://engadget.com/2232279/sk-hynix-pledges-38-billion-to-build-dram-nand-factories"
-        },
-        {
-          "nome": "TechSpot",
-          "url": "https://www.techspot.com/news/113403-sk-hynix-spending-38-billion-build-two-new.html"
-        }
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Nenhum."
-      }
-    },
-    {
-      "data": "2026-12-07",
-      "origem": "brasil",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "descartada",
-      "assunto": "The Game Awards 2026 é quinta (10/12), 21h30 em Brasília: como assistir de graça, a estreia no Disney+ e os brasileiros indicados (Cellbit, LOUD)",
-      "quadro": "60s",
-      "formato": "guia",
-      "tipo": "short",
-      "nota": 3.9,
-      "por_que_em_alta": "Criticalhits, PlayNews, Einerd e Showmetech confirmam horário, transmissão (YouTube, Twitch e, pela 1ª vez, Disney+) e indicados BR. Ângulo de serviço, diferente do vídeo de 02/12 (GTA 6 lidera). Publicar 09 ou 10/12.",
-      "evidencias": [
-        "https://criticalhits.com.br/games/the-game-awards-2026-comeca-as-21h30-no-brasil-em-10-de-dezembro/",
-        "https://www.einerd.com/the-game-awards-2026-indicados-gta-6/"
-      ],
-      "angulo": "Gancho: 'Quinta, 21h30: o Oscar dos games passa de graça no YouTube, e este ano também no Disney+'.",
-      "fontes": [
-        {
-          "nome": "Critical Hits",
-          "url": "https://criticalhits.com.br/games/the-game-awards-2026-comeca-as-21h30-no-brasil-em-10-de-dezembro/"
-        },
-        {
-          "nome": "Einerd",
-          "url": "https://www.einerd.com/the-game-awards-2026-indicados-gta-6/"
-        }
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Nenhum."
-      },
-      "observacao": "Evento passou em 10/12; substituída pela pauta de resultados (11/12)."
-    },
-    {
-      "data": "2026-12-07",
-      "origem": "brasil",
-      "imagens_oficiais": [],
-      "post_relacionado": "motorola-signature-27-chega-ao-brasil-preco-versoes",
-      "status": "em_video",
-      "verificar_antes": "07/12 Produtor: Tecnoblog (403, so resumo de busca) diz vendas na terca 8/12 e pre-venda ate segunda. Preco de lancamento (5/11) R$ 10.999 (256 GB) e R$ 11.999 (512 GB) em Canaltech, Oficina da Net e Bloomberg Linea; um texto do Tecnoblog cita R$ 9.890, sem confirmacao: nao usar. Esgotamento da pre-venda NAO confirmado nesta checagem: so falar se o nosso post de 26/11 tiver fonte. motorolanews.com bloqueou leitura. Dizer 'preco de lancamento'.",
-      "assunto": "Motorola Signature 27: vendas abertas dia 8 a partir de R$ 10.999 (Tecnoblog), depois de esgotar a pré-venda: vale esse preço?",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 3.7,
-      "por_que_em_alta": "Tecnoblog: vendas começam dia 8 e pré-venda até segunda (hoje). Já cobrimos o esgotamento em 26/11; ângulo novo = preço e abertura da venda. Conferir preço e versões na loja oficial da Motorola antes de gravar (Tecnoblog bloqueou leitura nesta rodada).",
-      "evidencias": [
-        "https://tecnoblog.net/noticias/vendas-do-novo-motorola-signature-27-comecam-dia-8/"
-      ],
-      "angulo": "Gancho: 'O celular de R$ 10.999 da Motorola esgotou antes de chegar à loja. Amanhã abre a venda'.",
-      "fontes": [
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/vendas-do-novo-motorola-signature-27-comecam-dia-8/"
-        }
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Só se houver Motorola ativo no catálogo (faltam, segundo o plano)."
-      }
-    },
-    {
-      "data": "2026-12-07",
-      "origem": "gringo",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "assunto": "Huawei Pura X Max chega ao mundo em 10/12 (evento 'Widen the Wow', Istambul): o dobrável 'largo' que só existia na China chega aqui? por quanto?",
-      "quadro": "lafora",
-      "formato": "explicador",
-      "tipo": "longo",
-      "nota": 3.6,
-      "por_que_em_alta": "DigitalTrends, TechRepublic, Notebookcheck e HuaweiCentral confirmam o evento global em 10/12; preço internacional ainda não anunciado (CNY 10.999 na China). Gravar só depois do evento, para ter preço e disponibilidade; checar se o Brasil entra.",
-      "evidencias": [
-        "https://digitaltrends.com/phones/huawei-pura-x-max-global-launch-december-10",
-        "https://notebookcheck.net/Official-New-ultra-premium-foldable-launching-globally-in-December.1463272.0.html"
-      ],
-      "angulo": "Gancho: 'O dobrável de tela larga da Huawei saiu da China. Chega ao Brasil? por quanto?' (usar cotação e regra de importação com data).",
-      "fontes": [
-        {
-          "nome": "Digital Trends",
-          "url": "https://digitaltrends.com/phones/huawei-pura-x-max-global-launch-december-10"
-        },
-        {
-          "nome": "Notebookcheck",
-          "url": "https://notebookcheck.net/Official-New-ultra-premium-foldable-launching-globally-in-December.1463272.0.html"
-        }
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Alternativas dobráveis do catálogo, se houver."
-      }
-    },
-    {
-      "data": "2026-12-06",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "nota": 4.6,
-      "assunto": "Histórias Tech: Doom (10/12/1993), o jogo distribuído de graça por FTP à meia-noite que lotou a rede da universidade e fez a id Software lucrar US$ 100 mil por dia",
-      "por_que_em_alta": "Aniversário de 33 anos em 10/12 (quinta). Doom Wiki, Neowin e TechRadar confirmam o lançamento do shareware em 10/12/1993 no FTP da Univ. de Wisconsin-Madison; Doomworld relata que o FTP caiu na abertura. Domingo 06/12 é o momento de publicar a semana do aniversário.",
-      "evidencias": [
-        "https://doomwiki.org/wiki/Doom_1",
-        "https://www.neowin.net/news/a-quick-look-back-at-the-creation-of-doom-on-its-30th-anniversary/",
-        "https://www.techradar.com/news/gaming/doom-20-years-of-influencing-gaming-1205980",
-        "https://www.britannica.com/topic/Doom"
-      ],
-      "angulo": "Gancho: 'Um jogo foi liberado de graça à meia-noite e derrubou a rede de uma universidade'. Auge: shareware, a id vende por correio. Virada: multiplayer e a cultura de mods mudam o PC. Lição: dar de graça pode ser o melhor marketing. Fecha com pergunta: qual foi seu primeiro Doom? Gráfico nosso e fotos Wikimedia livres.",
-      "fontes": [
-        {
-          "nome": "Doom Wiki",
-          "url": "https://doomwiki.org/wiki/Doom_1"
-        },
-        {
-          "nome": "Neowin",
-          "url": "https://www.neowin.net/news/a-quick-look-back-at-the-creation-of-doom-on-its-30th-anniversary/"
-        },
-        {
-          "nome": "Britannica",
-          "url": "https://www.britannica.com/topic/Doom"
-        }
-      ],
-      "verificar_antes": "Abrir as fontes inteiras antes de escrever. US$ 100 mil/dia vem só do IBTimes: só usar com 2ª fonte, senão omitir. 'Rede caiu' só com atribuição (relato da Doomworld/Neowin). Fotos: Wikimedia livre ou gráfico nosso; trecho de vídeo só de fonte oficial."
-    },
-    {
-      "data": "2026-12-05",
-      "quadro": "historias",
-      "assunto": "Histórias Tech: Mother of All Demos (9/12/1968), os 90 minutos em que Engelbart mostrou mouse, janelas, hipertexto e videochamada 'com 20 anos de antecedência'",
-      "por_que_em_alta": "Efeméride de 58 anos na quarta (9/12); Engadget, Smithsonian, SRI e IEEE (Milestone 2017) seguem citando a demo. Gancho de nostalgia + 'como era' que o vidIQ mostra render (referência: 'Como era a IA em 1988', 554 mil views).",
-      "evidencias": [
-        "https://en.wikipedia.org/wiki/Mother_of_All_Demos",
-        "https://www.engadget.com/2018-12-10-mother-of-all-demos-50th-anniversary.html",
-        "https://www.smithsonianmag.com/innovation/demo-man-180967498/"
-      ],
-      "angulo": "Gancho: 'Em 1968, um homem mostrou o mouse, a videochamada e o Google Docs a mil pessoas, e ninguém sabia o que fazer com isso.' Auge: a demo em São Francisco; virada: a equipe se dispersa e a Xerox PARC/Apple levam as ideias; lição: ser o primeiro não é ser o dono.",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "fontes": [
-        {
-          "nome": "Wikipedia (Mother of All Demos)",
-          "url": "https://en.wikipedia.org/wiki/Mother_of_All_Demos"
-        },
-        {
-          "nome": "Engadget, 50 anos da demo",
-          "url": "https://www.engadget.com/2018-12-10-mother-of-all-demos-50th-anniversary.html"
-        },
-        {
-          "nome": "SRI International",
-          "url": "https://sri.com/?p=6327"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.sri.com (acervo Engelbart/SRI) e Wikimedia Commons (conferir licença)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Mouse custo-benefício do catálogo, só se couber de forma natural no fim"
-      },
-      "nota": 4.5,
-      "status": "em_video",
-      "origem": "efemeride",
-      "observacao": "Data 9/12/1968 e itens mostrados confirmados em 2+ fontes. Gravar domingo 6/12 ou publicar na quarta 9/12. Conferir a licença de cada foto no Commons."
-    },
-    {
-      "data": "2026-12-05",
-      "quadro": "historias",
-      "assunto": "Histórias Tech: Napster, a lista de 'baixar música de graça' que as gravadoras processaram em dezembro de 1999 (27 anos) e que virou o iTunes",
-      "por_que_em_alta": "Efeméride: processo das gravadoras contra o Napster em 6/7 de dezembro de 1999 (fontes divergem entre 6 e 7/12; usar 'dezembro de 1999' ou conferir em fonte primária do tribunal antes de falar o dia). Tema de pirataria x streaming volta com o Spotify Wrapped em alta.",
-      "evidencias": [
-        "https://en.wikipedia.org/wiki/A%26M_Records_v._Napster",
-        "https://www.history.com/this-day-in-history/the-death-spiral-of-napster-begins",
-        "https://www.techspot.com/article/3099-napster/"
-      ],
-      "angulo": "Gancho: 'Um garoto de 18 anos fez um programa em um quarto e, em 2 anos, tinha mais usuários que muita gravadora tinha ouvintes.' Virada: processo, liminar e fechamento em julho de 2001; lição: o streaming nasceu do que o Napster provou que o público queria.",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "fontes": [
-        {
-          "nome": "Wikipedia (A&M Records v. Napster)",
-          "url": "https://en.wikipedia.org/wiki/A%26M_Records_v._Napster"
-        },
-        {
-          "nome": "History.com",
-          "url": "https://www.history.com/this-day-in-history/the-death-spiral-of-napster-begins"
-        },
-        {
-          "nome": "TechSpot, história do Napster",
-          "url": "https://www.techspot.com/article/3099-napster/"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Caixa de som/fone Bluetooth do catálogo, só se encaixar"
-      },
-      "nota": 4.2,
-      "status": "nova",
-      "origem": "efemeride",
-      "observacao": "ATENÇÃO: números de usuários divergem entre fontes (60 a 80 milhões); não usar número de pico sem 2 fontes iguais. Data do processo 6 ou 7/12/1999: confirmar."
-    },
-    {
-      "data": "2026-12-05",
-      "quadro": "historias",
-      "assunto": "Histórias Tech: ARPANET, os 4 computadores ligados em dezembro de 1969 (UCLA, SRI, UC Santa Barbara e Utah), o embrião da internet",
-      "por_que_em_alta": "Efeméride (5/12/1969, 57 anos). Cobertura recorrente de DARPA, SRI e Scientific American; pouco coberto em formato curto em português.",
-      "evidencias": [
-        "https://www.darpa.mil/news/features/arpanet",
-        "https://sri.com/?p=5417",
-        "https://www.historyofinformation.com/detail.php?id=3368"
-      ],
-      "angulo": "Gancho: 'A primeira mensagem da internet foi 'LO'... porque o sistema caiu.' (29/10/1969, DARPA). Auge: 4 nós em dez/1969; virada: e-mail e TCP/IP; lição: a rede nasceu para compartilhar computadores, não para conversar.",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "fontes": [
-        {
-          "nome": "DARPA",
-          "url": "https://www.darpa.mil/news/features/arpanet"
-        },
-        {
-          "nome": "SRI International",
-          "url": "https://sri.com/?p=5417"
-        },
-        {
-          "nome": "History of Information",
-          "url": "https://www.historyofinformation.com/detail.php?id=3368"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Roteador Wi-Fi do catálogo, só se encaixar"
-      },
-      "nota": 3.6,
-      "status": "nova",
-      "origem": "efemeride",
-      "observacao": "CUIDADO com datas: as fontes divergem se UCSB entrou em nov ou dez/1969; a primeira mensagem UCLA-SRI é de 29/10/1969 (DARPA) e o link firme é de 21/11/1969 (SRI). Dizer 'até 5 de dezembro de 1969 já eram 4 computadores'."
-    },
-    {
-      "data": "2026-12-05",
-      "quadro": "tutorial",
-      "assunto": "Como espelhar a tela do celular na TV (Android e iPhone), sem cabo e sem pagar nada: passo a passo",
-      "por_que_em_alta": "vidIQ: 'como espelhar o celular na tv' 12,9 mil buscas/mês, concorrência 44; 'como espelhar a tela do celular no pc' 41 mil/mês (concorrência 55). Natal e festas de fim de ano aumentam o uso de TV.",
-      "evidencias": [
-        "data/vidiq.json (2026-12-02)"
-      ],
-      "angulo": "Resultado primeiro: 'em 2 minutos sua TV mostra o celular, sem comprar nada'. Páginas oficiais: Google Home/Chromecast, Samsung SmartThings, AirPlay (Apple).",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "palavra_chave": "como espelhar o celular na tv",
-      "fontes": [
-        {
-          "nome": "Suporte Apple (AirPlay)",
-          "url": "https://support.apple.com/pt-br/guide/iphone/iph3c4cd0f6/ios"
-        },
-        {
-          "nome": "Ajuda Google (transmitir tela)",
-          "url": "https://support.google.com/android/answer/9082624"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Chromecast/streaming stick do catálogo, para quem tem TV sem Wi-Fi"
-      },
-      "nota": 4.2,
-      "status": "nova",
-      "origem": "vidiq",
-      "observacao": "Conferir os passos nas páginas oficiais na hora do roteiro (menus mudam por marca)."
-    },
-    {
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "data": "2026-12-04",
-      "origem": "brasil",
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "alerta",
-      "nota": 4,
-      "assunto": "Novo App Caixa: o que muda com a senha única e a biometria facial (XID), e o golpe que aproveita a troca de app",
-      "por_que_em_alta": "'novo aplicativo da caixa' está no Google Trends BR de hoje (200+ buscas). Canaltech (28/10/2026), Jornal do Comércio (nov/2026) e a página oficial da Caixa descrevem: senha única, biometria facial, análise de comportamento e reconhecimento do aparelho (Identificação Digital Caixa, XID), Pix e boletos mais simples, assistente de IA. App Caixa e Caixa Tem continuam funcionando. Efeito direto no dia a dia de milhões de brasileiros.",
-      "evidencias": [
-        "https://canaltech.com.br/apps/caixa-libera-novo-aplicativo-para-ios-com-visual-repaginado-e-seguranca-reforcada/",
-        "https://www.caixa.gov.br/atendimento/aplicativos/nova-app-caixa/Paginas/default.aspx",
-        "https://www.jornaldocomercio.com/economia/2026/11/1270358-novo-app-da-caixa-reune-pix-fgts-credito-e-beneficios-sociais-com-senha-unica-e-biometria-facial.html",
-        "https://trends.google.com/trending/rss?geo=BR"
-      ],
-      "angulo": "Gancho: 'O app da Caixa mudou, e o golpista já sabe'. O que é o novo app, o que continua igual (Caixa Tem segue funcionando, sem prazo de migração), como o XID protege o primeiro acesso e o que a Caixa nunca pede. Comentário seco no fim. Imagens: página oficial da Caixa com crédito e gravação de tela do site.",
-      "fontes": [
-        {
-          "nome": "Caixa (página oficial do Novo App)",
-          "url": "https://www.caixa.gov.br/atendimento/aplicativos/nova-app-caixa/Paginas/default.aspx"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/apps/caixa-libera-novo-aplicativo-para-ios-com-visual-repaginado-e-seguranca-reforcada/"
-        },
-        {
-          "nome": "Jornal do Comércio",
-          "url": "https://www.jornaldocomercio.com/economia/2026/11/1270358-novo-app-da-caixa-reune-pix-fgts-credito-e-beneficios-sociais-com-senha-unica-e-biometria-facial.html"
-        }
-      ],
-      "verificar_antes": "Só li o Canaltech (28/10, via resumo) e resumos de busca das demais; abrir a página oficial da Caixa. Fontes divergem: Android em beta desde julho, iOS em teste, outra diz que já está nas duas lojas. Dizer só o que a Caixa confirma. Não afirmar fim do Caixa Tem. Não citar golpe específico sem fonte (Serasa/Febraban/Caixa). Não mostrar dados de ninguém."
-    },
-    {
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "data": "2026-12-04",
-      "origem": "brasil",
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "nota": 4,
-      "assunto": "Como usar o celular como webcam no OBS (Android e iPhone): passo a passo sem pagar nada",
-      "por_que_em_alta": "vidIQ (data/vidiq.json, 02/12): 'como usar o celular como webcam no obs', 15.016 buscas/mês, concorrência 29, nota 66 (atende nota >= 60 e concorrência <= 50). Termo irmão 'como usar o celular como webcam' tem 46.579 buscas/mês, concorrência 50, nota 62. Perene e fácil de mostrar em gravação de tela.",
-      "evidencias": [
-        "data/vidiq.json (termos 'como usar o celular como webcam no obs' e 'como usar o celular como webcam')"
-      ],
-      "angulo": "Resultado primeiro: em 6 minutos o celular vira webcam no OBS. Passos com gravação de tela do site oficial do OBS e das páginas de ajuda (Windows Câmera do celular / Link to Windows, Google, Apple Câmera de Continuidade). Erros comuns (cabo só de carga, driver, permissão da câmera) e para quem não serve (PC sem Wi-Fi e sem USB). Sem app milagroso nem instalar de site desconhecido.",
-      "fontes": [
-        {
-          "nome": "OBS Project (a conferir)",
-          "url": "https://obsproject.com/"
-        },
-        {
-          "nome": "Suporte Apple (a conferir)",
-          "url": "https://support.apple.com/pt-br"
-        },
-        {
-          "nome": "Ajuda do Google (a conferir)",
-          "url": "https://support.google.com/android/"
-        }
-      ],
-      "palavra_chave": "como usar o celular como webcam no obs",
-      "verificar_antes": "Conferir cada passo nas páginas oficiais (o método nativo varia por Windows, Android e iOS). Checar autocompletar do YouTube. Escolher métodos sem app pago; não recomendar app sem fonte. Pode usar ou não o produto de catálogo (suporte de celular/tripé) só se houver item ativo=sim."
-    },
-    {
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "data": "2026-12-03",
-      "origem": "gringo",
-      "tipo": "longo",
-      "quadro": "lafora",
-      "formato": "comparativo",
-      "nota": 3,
-      "assunto": "Fujifilm X-T6: a nova câmera de 40 MP do X Summit de Paris (02/12) chega ao Brasil? por quanto?",
-      "por_que_em_alta": "The Verge (02/12, via agregador) e Engadget cobrem o anúncio do X-T6, sucessor do X-T5 depois de 4 anos, com sensor novo de 40,2 MP. PetaPixel e Phototrend confirmaram o X Summit em Paris em 02/12. Sem termo medido no vidIQ e sem item de câmera no Google Trends BR de hoje: nota menor. Único lançamento global novo e oficial que achei nas últimas 24 h.",
-      "evidencias": [
-        "https://petapixel.com/2026/11/18/fujifilm-will-host-an-x-summit-in-paris-on-december-2/",
-        "https://phototrend.fr/2026/11/fujifilm-x-summit-paris-2026/",
-        "https://canaltech.com.br/produtos/fujifilm-x-t6-pode-surpreender-com-sensor-totalmente-novo-de-40-mp/"
-      ],
-      "angulo": "Resultado primeiro: o que muda do X-T5 para o X-T6 (sensor, foco, preço de lançamento) e se vale esperar ou comprar um X-T5/X-T30 III. Preço lá fora convertido com data, Brasil como estimativa (a X-T30 III saiu aqui por R$ 8.990 na loja oficial, segundo o Hardware.com.br). Alternativas do catálogo só se houver câmera ou acessório com ativo=sim.",
-      "fontes": [
-        {
-          "nome": "Fujifilm X (comunicado oficial, a conferir)",
-          "url": "https://www.fujifilm-x.com/global/"
-        },
-        {
-          "nome": "PetaPixel",
-          "url": "https://petapixel.com/2026/11/18/fujifilm-will-host-an-x-summit-in-paris-on-december-2/"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/produtos/fujifilm-x-t6-pode-surpreender-com-sensor-totalmente-novo-de-40-mp/"
-        }
-      ],
-      "criterios_gringo": "1 sim (Verge, Engadget, PetaPixel); 2 parcial (preço BR desconhecido); 3 a verificar no YouTube BR; 4 a verificar (guia de câmeras?). 2 a 3 de 4.",
-      "verificar_antes": "NÃO li o comunicado oficial: tudo que sei do anúncio vem de resumo de busca e de um agregador. Abrir fujifilm-x.com e confirmar sensor (40,2 MP), preço US/EUR (vazamentos citavam 2.099, não confirmado), data de venda e se o Brasil é citado. Sem preço oficial, não gravar. Se não houver câmera no catálogo, fechar com 'veredito' sem produto. | 03/12 Produtor: fujifilm-x.com/global/products/cameras/x-t6 confirma 40,2 MP (pixels de fase), IBIS 8,0 stops, 8K/30p 4:2:2 10 bits, 21 simulações (nova FORTE CHROME), 2 slots SD, bateria NP-W255 (770 fotos Economy), 578 g. Página NÃO traz preço nem data de venda; Brasil não citado. Preço só se achar fonte oficial/imprensa (vazamentos 2.099 não valem)."
-    },
-    {
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "data": "2026-12-03",
-      "origem": "gringo",
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "explicador",
-      "nota": 3,
-      "assunto": "Spotify Wrapped (Retrospectiva) 2026: ainda sem data oficial; só gravar se sair hoje",
-      "por_que_em_alta": "Pelo histórico (2025 saiu em 03/12, segundo a Exame) a estreia cai entre 29/11 e 04/12. Nenhuma fonte desta busca confirma o lançamento de 2026 até agora; O Povo (27/11) e Fast Company Brasil só trazem dicas de preparação. Google Trends BR de hoje não tem 'spotify'. Reserva condicionada.",
-      "evidencias": [
-        "https://www.opovo.com.br/vidaearte/2026/11/27/spotify-wrapped-2026-saiba-como-personalizar-o-seu.html",
-        "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
-      ],
-      "angulo": "Só com anúncio no Newsroom do Spotify. Gancho: 'O Spotify liberou o seu ano em números, e dá para escolher o que mostrar'. Onde achar, o que a Retrospectiva conta e a janela de dados, e privacidade ao compartilhar. Sem exibir música de ninguém.",
-      "fontes": [
-        {
-          "nome": "Spotify Newsroom (a conferir)",
-          "url": "https://newsroom.spotify.com/tag/wrapped"
-        },
-        {
-          "nome": "O Povo",
-          "url": "https://www.opovo.com.br/vidaearte/2026/11/27/spotify-wrapped-2026-saiba-como-personalizar-o-seu.html"
-        }
-      ],
-      "verificar_antes": "Abrir o Newsroom: sem anúncio, descartar. Janela de dados de 2026 e data de estreia não confirmadas. Sem termo no vidIQ. | 03/12 Produtor: CONFIRMADO no Newsroom, 'Wrapped has arrived' em 02/12/2026 (newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/). Novidades: Sound Status (6 perfis, 18+), Listening Place (25 cenários), Audio Twin (outro país, 18+), Intro Track, Listening Receipts, Wrapped Party. Janela de dados não informada; Brasil não listado explicitamente (diz 'quase todos os mercados')."
-    },
-    {
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "data": "2026-12-03",
-      "origem": "brasil",
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "curiosidade",
-      "nota": 3.5,
-      "assunto": "60s de aniversário: o primeiro SMS da história completa 34 anos hoje (03/12/1992), 'Merry Christmas', digitado num computador",
-      "por_que_em_alta": "Data exata é hoje. Vodafone, History.com e NPR contam o episódio. Não é notícia nova: serve de 60s se nenhuma notícia confirmada de hoje passar na checagem (lição de 30/11: só fato confirmado com efeito no dia a dia). Já existe como pauta Histórias Tech de 28/11.",
-      "evidencias": [
-        "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent",
-        "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message",
-        "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
-      ],
-      "angulo": "Gancho: 'Há 34 anos, alguém digitou Merry Christmas num computador e mandou para um celular, porque o celular não tinha teclado'. Fato confirmado, comentário seco, loop. Dizer 'segundo a Vodafone' e citar a divergência do 'test'.",
-      "fontes": [
-        {
-          "nome": "Vodafone",
-          "url": "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message"
-        },
-        {
-          "nome": "History.com",
-          "url": "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
-        },
-        {
-          "nome": "NPR",
-          "url": "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
-        }
-      ],
-      "verificar_antes": "Abrir as 3 fontes inteiras (só resumo de busca). Se for gravado como 60s, tirar a pauta Histórias de 28/11 da fila para não repetir."
-    },
-    {
-      "data": "2026-12-02",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "brasil",
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "noticia",
-      "nota": 3.5,
-      "assunto": "GTA 6 lidera o The Game Awards 2026 com 8 indicações, inclusive Jogo do Ano; cerimônia em 10/12",
-      "por_que_em_alta": "VGC (17/11), Shacknews, Dot Esports e Epic Games Store listam os indicados; GTA 6 foi lançado em 19/11 e entrou na lista mesmo depois do prazo. Nossas pautas de GTA 6 já deram vídeo; pergunta do público é 'ganha?'. Não é notícia de hoje: o gancho de 02/12 é a contagem para 10/12.",
-      "evidencias": [
-        "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/",
-        "https://store.epicgames.com/news/the-game-awards-2026-nominees",
-        "https://www.shacknews.com/article/151383/gta-6-the-game-awards-2026-nominations"
-      ],
-      "angulo": "Gancho com número: 'O GTA 6 concorre a 8 prêmios no The Game Awards, e saiu 3 semanas antes'. Os 6 indicados a Jogo do Ano, a categoria de desempenho, a regra de votação (90% júri, 10% público, segundo a VGC) e a pergunta: um jogo que acabou de sair já merece? Sem torcida.",
-      "fontes": [
-        {
-          "nome": "Video Games Chronicle",
-          "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/"
-        },
-        {
-          "nome": "Epic Games Store (lista de indicados)",
-          "url": "https://store.epicgames.com/news/the-game-awards-2026-nominees"
-        },
-        {
-          "nome": "The Game Awards (a conferir)",
-          "url": "https://thegameawards.com/"
-        }
-      ],
-      "verificar_antes": "Só resumo de busca. Confirmar no site oficial a data (10/12, quinta), os 6 indicados e o 8 de indicações; a VGC traz ano 2025 por erro no texto. Pode ser guardada para 09-10/12. Imagens: página de imprensa da Rockstar com crédito."
-    },
-    {
-      "data": "2026-12-02",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "substituida",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "gringo",
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "explicador",
-      "nota": 3,
-      "assunto": "Spotify Wrapped 2026: previsto para hoje ou esta semana; como ver o seu e o que ele conta (sem data oficial confirmada)",
-      "por_que_em_alta": "Padrão histórico: estreia entre 29/11 e 4/12 (2025 foi em 3/12, segundo a Exame). Previsões apontam 2/12/2026, mas o Spotify não confirmou. Dá comentário e compartilhamento; sem termo medido no vidIQ.",
-      "evidencias": [
-        "https://www.techloy.com/spotify-wrapped-2026-release-date/",
-        "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
-      ],
-      "angulo": "Só gravar se o Spotify lançar. Gancho: 'O seu Wrapped chega hoje, mas ele só conta até meados de novembro'. Como achar no app, o que mostra, a privacidade do que compartilhar. Sem expor música de ninguém.",
-      "fontes": [
-        {
-          "nome": "Spotify Newsroom (a conferir)",
-          "url": "https://newsroom.spotify.com/tag/wrapped"
-        },
-        {
-          "nome": "Official Charts",
-          "url": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
-        }
-      ],
-      "verificar_antes": "Fontes são previsão, uma delas escrita com ajuda de IA. Abrir o newsroom: se não houver anúncio, descartar. Janela de dados de 2026 não confirmada. Reserva. | 03/12 Tendências: nova entrada de hoje.",
-      "criterios_gringo": "1 parcial; 2 sim; 3 a verificar; 4 não. Reserva."
-    },
-    {
-      "data": "2026-12-02",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "origem": "brasil",
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "nota": 3.5,
-      "assunto": "Como remover a conta Google do celular (Android) sem perder o aparelho: passo a passo pela ajuda oficial",
-      "por_que_em_alta": "vidIQ (data/vidiq.json): 'como remover conta google do celular', 24.495 buscas/mês, concorrência 46, nota 61 (crescimento -59,8%: queda de interesse, nota menor). Perene.",
-      "evidencias": [
-        "data/vidiq.json (termo 'como remover conta google do celular')"
-      ],
-      "angulo": "Resultado primeiro: em 3 minutos você tira a conta do aparelho e sabe o que some (e-mails, fotos, contatos sincronizados). Passos com gravação de tela da página oficial de ajuda do Google. Aviso do bloqueio FRP: remover a conta antes de vender; nada de 'bypass' em aparelho que não é seu.",
-      "fontes": [
-        {
-          "nome": "Ajuda do Google (a conferir)",
-          "url": "https://support.google.com/accounts"
-        },
-        {
-          "nome": "Ajuda do Android (a conferir)",
-          "url": "https://support.google.com/android/"
-        }
-      ],
-      "palavra_chave": "como remover conta google do celular",
-      "verificar_antes": "Conferir cada passo na ajuda oficial (menus variam por marca). Não ensinar contornar bloqueio. Não mostrar conta real."
-    },
-    {
-      "data": "2026-12-01",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "gringo",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "explicador",
-      "nota": 3.5,
-      "assunto": "Windows 11 mais caro para os fabricantes: licença OEM sobe 7% a 10% e pode encarecer PCs e notebooks (relato, não confirmado pela Microsoft)",
-      "por_que_em_alta": "Tecnoblog (manchete 'hoje' em 01/12), Canaltech, Hardware.com.br, TechRadar e Notebookcheck cobrem; origem é o United Daily News (Taiwan). Continua a série RAMageddon (vídeo de 30/11 sobre vendas de PC). Google Trends BR de hoje sem item de tecnologia forte.",
-      "evidencias": [
-        "https://tecnoblog.net/noticias/microsoft-teria-aumentado-preco-do-windows-11-oem-deixando-pcs-mais-caros/",
-        "https://www.hardware.com.br/noticias/pcs-windows-mais-caros-licencas-microsoft/amp/",
-        "https://techradar.com/computing/windows/microsoft-reportedly-pours-fuel-on-pc-pricing-flames-as-it-implements-a-significant-increase-for-windows-11-licenses"
-      ],
-      "angulo": "Gancho com número: 'A Microsoft teria aumentado em até 10% o que cobra dos fabricantes por cada Windows'. O que é licença OEM, por que isso não muda o preço do Windows avulso (US$ 99/199 segundo a Mezha), e o que pesa de fato no notebook (memória). Dizer 'segundo relato'.",
-      "fontes": [
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/microsoft-teria-aumentado-preco-do-windows-11-oem-deixando-pcs-mais-caros/"
-        },
-        {
-          "nome": "Hardware.com.br",
-          "url": "https://www.hardware.com.br/noticias/pcs-windows-mais-caros-licencas-microsoft/amp/"
-        },
-        {
-          "nome": "TechRadar",
-          "url": "https://techradar.com/computing/windows/microsoft-reportedly-pours-fuel-on-pc-pricing-flames-as-it-implements-a-significant-increase-for-windows-11-licenses"
-        }
-      ],
-      "verificar_antes": "Só resumo de busca. Um resultado data o relato em julho/agosto de 2026: confirmar a data da matéria do Tecnoblog antes de chamar de novidade. Fonte original é taiwanesa e a Microsoft não confirmou. Não repetir o ângulo do vídeo de 30/11. | 01/12 Produtor: matéria é antiga (Windows OEM: Tecnoblog 11/08/2026; Kojima/Sony: 06/07 e 01/07/2026). Não é notícia de hoje; descartada para o 60s.",
-      "criterios_gringo": "1 sim; 2 sim (preço de PC no BR); 3 a verificar; 4 parcial (guia de notebooks). 3 de 4."
-    },
-    {
-      "data": "2026-12-01",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "origem": "gringo",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "explicador",
-      "nota": 3.5,
-      "assunto": "Apple 'Referência': modo da câmera do iPhone 18 Pro que prova que a foto é real e não foi gerada ou alterada por IA",
-      "por_que_em_alta": "Tecnoblog e Canaltech (BR), Tom's Guide, Gizmodo, Notebookcheck e Hipertextual cobrem. Tema 'foto real x IA' dá comentário. Data do anúncio não confirmada nesta busca.",
-      "evidencias": [
-        "https://tecnoblog.net/noticias/iphone-ganhara-modo-que-prova-que-foto-e-real-e-nao-foi-gerada-por-ia/",
-        "https://www.tomsguide.com/phones/iphones/iphone-18-pro-reference-image-mode-helps-verify-if-an-image-has-been-altered-by-ai-heres-how-it-works",
-        "https://canaltech.com.br/smartphone/iphone-18-pro-ganha-recurso-para-provar-que-foto-nao-foi-criada-por-ia"
-      ],
-      "angulo": "Gancho: 'O iPhone agora consegue provar que a sua foto não é de IA'. Como funciona (modo Referência, assinatura do sensor, Private Cloud Compute, verificação no outro iPhone), o limite (não vem ativado, só nesse modo, só iPhone) e o que muda para quem recebe foto no golpe. Dizer o que está em beta e o que está confirmado.",
-      "fontes": [
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/iphone-ganhara-modo-que-prova-que-foto-e-real-e-nao-foi-gerada-por-ia/"
-        },
-        {
-          "nome": "Tom's Guide",
-          "url": "https://www.tomsguide.com/phones/iphones/iphone-18-pro-reference-image-mode-helps-verify-if-an-image-has-been-altered-by-ai-heres-how-it-works"
-        },
-        {
-          "nome": "Apple Newsroom (a conferir)",
-          "url": "https://www.apple.com/br/newsroom/"
-        }
-      ],
-      "verificar_antes": "Fontes divergem (beta do iOS 27 x anúncio do iPhone 18 Pro). Abrir o Newsroom da Apple e confirmar data, modelos e disponibilidade no Brasil. Só resumo de busca. | 01/12 Produtor: confirmado em support.apple.com/pt-br/128064: iPhone 18 Pro/Pro Max, iOS 27 (lançado 14/09 segundo MacRumors), função vem desativada (Ajustes > Câmera > Imagem de Referência), não disponível na UE nem na China continental; Brasil não excluído. Já NÃO é beta. Matérias do Tecnoblog são de 11/08.",
-      "criterios_gringo": "1 sim; 2 parcial (iPhone 18 Pro no BR a verificar); 3 a verificar; 4 não. 2 a 3 de 4: reserva."
-    },
-    {
-      "data": "2026-12-13",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro; se houver post do guia de notebooks, citar no fim."
-      },
-      "origem": "brasil",
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "nota": 3.5,
-      "assunto": "Como formatar notebook com Windows 11 (pelo próprio Windows e com pendrive), sem perder arquivos",
-      "por_que_em_alta": "vidIQ (data/vidiq.json, perguntas 'notebook' em 13/12): 89.933 buscas/mês, concorrência 36, nota 70, crescimento +40,7%; variações por marca também sobem (Samsung +101%, Lenovo +91%, Acer +93%, 'windows 11' +107%). Perene.",
-      "evidencias": [
-        "data/vidiq.json (termo 'como formatar notebook'): 89.933 buscas/mês, concorrência 36, nota 70, crescimento +40,7%; variações por marca também sobem (Samsung +101%, Lenovo +91%, Acer +93%, 'windows 11' +107%)"
-      ],
-      "angulo": "Resultado primeiro: notebook zerado em uma tarde. Antes de tudo, backup (o que some e o que fica). Caminho 1: 'Restaurar o PC' nas Configurações; caminho 2: pendrive com a Ferramenta de Criação de Mídia oficial. Atalho de boot por marca só se conferido na página do fabricante.",
-      "fontes": [
-        {
-          "nome": "Suporte Microsoft (a conferir)",
-          "url": "https://support.microsoft.com/windows"
-        }
-      ],
-      "palavra_chave": "como formatar notebook",
-      "verificar_antes": "Conferir cada passo no suporte da Microsoft. Não indicar ativador nem ISO de fonte não oficial. Teclas de boot variam por marca: só citar as confirmadas no site do fabricante."
-    },
-    {
-      "data": "2026-12-13",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro; se houver post do guia de notebooks, citar no fim."
-      },
-      "origem": "brasil",
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "nota": 3.5,
-      "assunto": "Como gravar a tela do notebook com som, de graça (ferramenta do Windows e OBS)",
-      "por_que_em_alta": "vidIQ (data/vidiq.json, perguntas 'notebook' em 13/12): 21.728 buscas/mês, concorrência 28, nota 68, crescimento +38%. Perene.",
-      "evidencias": [
-        "data/vidiq.json (termo 'como gravar tela notebook'): 21.728 buscas/mês, concorrência 28, nota 68, crescimento +38%"
-      ],
-      "angulo": "Resultado primeiro: um vídeo da tela com voz em 2 minutos. Ferramenta de Captura do Windows 11 (gravação de tela) para o rápido; Xbox Game Bar para jogo; OBS quando precisa de microfone e áudio do sistema juntos. Emenda com o tutorial de live do canal.",
-      "fontes": [
-        {
-          "nome": "Suporte Microsoft (a conferir)",
-          "url": "https://support.microsoft.com/windows"
-        },
-        {
-          "nome": "OBS Studio (a conferir)",
-          "url": "https://obsproject.com/"
-        }
-      ],
-      "palavra_chave": "como gravar tela notebook",
-      "verificar_antes": "Conferir atalhos e o recurso de gravação na Ferramenta de Captura no suporte da Microsoft e no site do OBS. Não mostrar conteúdo protegido sendo gravado."
-    },
-    {
-      "data": "2026-12-13",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro; se houver post do guia de notebooks, citar no fim."
-      },
-      "origem": "brasil",
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "nota": 3.5,
-      "assunto": "Como conectar o notebook no monitor (HDMI, USB-C) e usar as duas telas",
-      "por_que_em_alta": "vidIQ (data/vidiq.json, perguntas 'notebook' em 13/12): 16.574 buscas/mês, concorrência 28, nota 67; o irmão 'como usar notebook como segundo monitor' tem 13.449, concorrência 26, nota 67. Perene.",
-      "evidencias": [
-        "data/vidiq.json (termo 'como conectar notebook no monitor'): 16.574 buscas/mês, concorrência 28, nota 67; o irmão 'como usar notebook como segundo monitor' tem 13.449, concorrência 26, nota 67"
-      ],
-      "angulo": "Resultado primeiro: duas telas funcionando. Qual cabo serve (olhar as portas antes de comprar), Win+P para duplicar ou estender, organizar posição e resolução em Configurações > Tela. Para quem não serve: notebook sem saída de vídeo no USB-C.",
-      "fontes": [
-        {
-          "nome": "Suporte Microsoft (a conferir)",
-          "url": "https://support.microsoft.com/windows"
-        }
-      ],
-      "palavra_chave": "como conectar notebook no monitor",
-      "verificar_antes": "Conferir no suporte da Microsoft (várias telas) e não afirmar que todo USB-C tem saída de vídeo. Se citar cabo do catálogo, só via produto ativo."
+     "nome": "TweakTown",
+     "url": "https://tweaktown.com/news/115044/take-two-is-playing-whack-a-mole-with-gta-6-pc-ports-and-it-just-swung-its-biggest-hammer-yet"
     }
-  ]
+   ],
+   "imagens_oficiais": [
+    "https://www.rockstargames.com/VI"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": ""
+   },
+   "nota": 4,
+   "status": "em_video",
+   "verificar_antes": "14/12 Produtor: 2a fonte confirmada (GamesRadar, Notebookcheck, TweakTown, Hypebeast). Contagem diverge (7.855 Mix Vale; ~7.800 em 11 notificacoes TweakTown/Notebookcheck; GamesRadar 11 avisos, games.gg 10): dizer 'mais de 7 mil repositorios'. Rockstar/Take-Two NAO anunciaram PC; a frase 'commercial release' esta nos avisos, nao e confirmacao de versao PC. Relatorio de 1T/2027 = rumor, nao citar como fato."
+  },
+  {
+   "data": "2026-12-14",
+   "assunto": "Xiaomi 18 (versão base) estreou na China por 5.499 yuan: chega ao Brasil e por quanto?",
+   "por_que_em_alta": "Lançado em 10/12 na China (Gizmochina, GCN, BornCity noticiam); Xiaomi 18 Pro e Pro Max já viraram vídeo nosso, e o público BR tem procurado a linha; sem anúncio global do modelo base",
+   "evidencias": [
+    "https://gcn.com/xiaomi-18-launches-china-flagship/23906/",
+    "https://borncity.com/news/xiaomi-18-kostet-in-china-5-499-yuan-deutschlandstart-bleibt-offen/",
+    "https://gizmochina.com/2026/11/29/xiaomi-18-release-date-price-specs-and-everything-we-know/"
+   ],
+   "angulo": "O Xiaomi 18 'normal' custa 5.499 yuan na China e a Xiaomi não prometeu versão global: o que a Pro Max do Brasil (janeiro) diz sobre ele chegar. Confirmar câmeras (Leica 200 MP segundo Oficina da Net) e bateria na página oficial antes de gravar. Cotação do yuan com data, sempre 'estimativa'.",
+   "formato": "comparativo",
+   "tipo": "longo",
+   "quadro": "lafora",
+   "origem": "gringo",
+   "fontes": [
+    {
+     "nome": "Xiaomi (página oficial do produto)",
+     "url": "https://www.mi.com/global/"
+    },
+    {
+     "nome": "GCN",
+     "url": "https://gcn.com/xiaomi-18-launches-china-flagship/23906/"
+    },
+    {
+     "nome": "BornCity",
+     "url": "https://borncity.com/news/xiaomi-18-kostet-in-china-5-499-yuan-deutschlandstart-bleibt-offen/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.mi.com/global/"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "alternativas do catálogo Xiaomi/Samsung na faixa premium, se existirem"
+   },
+   "nota": 3,
+   "status": "nova",
+   "vidiq": "termo sem dado no vidIQ; nota menor"
+  },
+  {
+   "data": "2026-12-14",
+   "assunto": "Como transferir conversas do WhatsApp do Android para o iPhone (e o contrário), passo a passo 2026",
+   "por_que_em_alta": "Fim de ano é época de troca de celular e presente; vidIQ: 14,8 mil buscas/mês, concorrência 43, nota 60. Nosso tutorial de WhatsApp (vários números no iOS) teve CTR 4,7%, o dobro do canal",
+   "evidencias": [
+    "vidIQ: 'como transferir conversas do whatsapp do android para iphone' 14.821 buscas/mês, concorrência 43, nota 60"
+   ],
+   "angulo": "'Trocou de celular sem perder nenhuma conversa': mostrar o caminho oficial (Mover para iOS / página de ajuda do WhatsApp) e os 3 erros que fazem o backup falhar. Conferir passos na página oficial da Apple e do WhatsApp.",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "quadro": "tutorial",
+   "palavra_chave": "como transferir conversas do whatsapp do android para iphone",
+   "fontes": [
+    {
+     "nome": "Central de Ajuda do WhatsApp",
+     "url": "https://faq.whatsapp.com/"
+    },
+    {
+     "nome": "Suporte Apple",
+     "url": "https://support.apple.com/pt-br"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": ""
+   },
+   "nota": 3,
+   "status": "nova"
+  },
+  {
+   "data": "2026-12-13",
+   "origem": "br",
+   "quadro": "historias",
+   "formato": "curiosidade",
+   "tipo": "short",
+   "nota": 4.3,
+   "assunto": "Histórias Tech: o transistor (23/12/1947), o 'presente de Natal' de Bell Labs que virou a base de todo chip e celular",
+   "por_que_em_alta": "Aniversário redondo em 10 dias (79 anos). Datas: amplificação em 16/12/1947 e demonstração aos chefes em 23/12 (Computer History Museum, ETHW, Physics Today); anúncio público em 30/06/1948; Nobel de Física 1956 para Shockley, Bardeen e Brattain. Atenção: PBS data a visita em 24/12, então dizer 'dezembro de 1947' e citar 23/12 como a demonstração.",
+   "evidencias": [
+    "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+    "https://ethw.org/Bell_Demonstrates_Transistor",
+    "https://physicstoday.aip.org/news/demonstration-of-the-transistor"
+   ],
+   "angulo": "Gancho: 'Dois fios de ouro e um pedaço de germânio mudaram o mundo.' Ato 1 o laboratório, Ato 2 a briga de egos (Shockley), Ato 3 o que cabe hoje em um chip (conferir nº de transistores de chip atual em fonte oficial).",
+   "fontes": [
+    {
+     "nome": "Computer History Museum",
+     "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    },
+    {
+     "nome": "ETHW (IEEE)",
+     "url": "https://ethw.org/Bell_Demonstrates_Transistor"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Sem produto."
+   },
+   "status": "em_video",
+   "numero": 9
+  },
+  {
+   "data": "2026-12-13",
+   "origem": "br",
+   "quadro": "historias",
+   "formato": "curiosidade",
+   "tipo": "short",
+   "nota": 3.9,
+   "assunto": "Histórias Tech: a primeira página da web (dezembro de 1990, CERN): o site que ainda está no ar em info.cern.ch",
+   "por_que_em_alta": "CERN registra dezembro de 1990 como o mês em que navegador/editor, servidor e site rodaram no CERN; abertura ao público em agosto de 1991 (CERN, History.com). Dia exato diverge (20/12 só em fonte secundária): usar só 'dezembro de 1990'. Site restaurado em 2013.",
+   "evidencias": [
+    "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+    "https://www.history.com/articles/the-worlds-first-web-site"
+   ],
+   "angulo": "Gancho: 'Esse site tem 36 anos e você ainda pode abrir.' Ato 1 Berners-Lee e o computador NeXT; Ato 2 o aviso 'não desligue' e a abertura em 1991; Ato 3 o que virou. Imagens: print de info.cern.ch e fotos do CERN com licença.",
+   "fontes": [
+    {
+     "nome": "CERN",
+     "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+    },
+    {
+     "nome": "History.com",
+     "url": "https://www.history.com/articles/the-worlds-first-web-site"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Sem produto."
+   },
+   "status": "nova"
+  },
+  {
+   "data": "2026-12-11",
+   "origem": "br",
+   "quadro": "60s",
+   "formato": "noticia",
+   "tipo": "short",
+   "nota": 4.4,
+   "assunto": "The Game Awards 2026 aconteceu ontem (10/12): quem levou Jogo do Ano e o que GTA 6 (8 indicações) ganhou",
+   "por_que_em_alta": "Vencedores confirmados em 13/12: GTA 6 e Jogo do Ano; Canaltech, Forbes Brasil, Tecnoblog, Rolling Stone Brasil e O Povo cobriram. Fontes divergem no total (Exame: 7 de 8 categorias; Rolling Stone e Epic: 8 troféus em 9 indicações). Games é pauta que já deu view no canal.",
+   "evidencias": [
+    "https://canaltech.com.br/games/gta-6-vence-jogo-do-ano-the-game-awards-2026/",
+    "https://tecnoblog.net/noticias/gta-6-leva-o-premio-maximo-da-industria-dos-games/",
+    "https://store.epicgames.com/news/the-game-awards-2026-winners-nominees-list?lang=pt"
+   ],
+   "angulo": "Gancho: 'GTA 6 ganhou Jogo do Ano antes de existir para o público.' Abrir pelo resultado; não citar total de troféus sem conferir a lista oficial em thegameawards.com (fontes divergem).",
+   "fontes": [
+    {
+     "nome": "The Game Awards (oficial)",
+     "url": "https://thegameawards.com"
+    },
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/games/gta-6-e-o-jogo-mais-indicado-no-the-game-awards-2026-veja-a-lista/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://thegameawards.com (crédito Divulgação/The Game Awards)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Sem produto."
+   },
+   "status": "nova",
+   "verificar_antes": "Contagem de troféus diverge entre veículos: usar só a lista oficial; não repetir o roteiro de 02/12 (indicações)."
+  },
+  {
+   "data": "2026-12-11",
+   "origem": "br",
+   "quadro": "60s",
+   "formato": "noticia",
+   "tipo": "short",
+   "nota": 3.6,
+   "assunto": "Xiaomi 18 Pro Max tem previsão de chegar ao Brasil no fim de janeiro de 2027 (sem preço)",
+   "por_que_em_alta": "Showmetech diz que a Xiaomi confirmou ao site a previsão do Pro Max para o fim de janeiro de 2027; Xiaomi 18 padrão em pré-venda na China (Canaltech). Já cobrimos preço Brasil x Europa em 26/11, então o ângulo é a data.",
+   "evidencias": [
+    "https://www.showmetech.com.br/xiaomi-18-pro-pro-max-lancamento-global-brasil-janeiro-2027/",
+    "https://canaltech.com.br/smartphone/xiaomi-18-aparece-em-pre-venda-na-china-e-lancamento-pode-estar-proximo/"
+   ],
+   "angulo": "Gancho: 'O Xiaomi 18 Pro Max tem data para o Brasil: fim de janeiro.' O que já é fato (confirmação da Xiaomi) e o que é estimativa (preço).",
+   "fontes": [
+    {
+     "nome": "Showmetech",
+     "url": "https://www.showmetech.com.br/xiaomi-18-pro-pro-max-lancamento-global-brasil-janeiro-2027/"
+    },
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/smartphone/oficial-xiaomi-18-pro-chega-com-bateria-gigante-e-tela-de-privacidade/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.mi.com/br (crédito Divulgação/Xiaomi)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Sem produto; se houver Xiaomi no catálogo, citar como alternativa já à venda."
+   },
+   "status": "em_video",
+   "verificar_antes": "Confirmar a data no comunicado da Xiaomi Brasil ou em 2ª fonte (só vi resumo de busca de um site). Sem confirmação, tratar como previsão. | 11/12 Produtor: confirmado por Showmetech (Xiaomi confirmou ao site), Oficina da Net e Techload: Pro Max no fim de janeiro de 2027, sem preço e sem abertura de vendas; Xiaomi 18 Pro comum sem data. Canaltech antigo diz sem confirmação (anterior)."
+  },
+  {
+   "data": "2026-12-11",
+   "origem": "br",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "nota": 4.0,
+   "assunto": "Como tirar anúncios do celular (Android): notificações, pop-ups e apps que abrem propaganda, passo a passo",
+   "por_que_em_alta": "vidIQ: 12,4 mil buscas/mês, concorrência 40, nota 61. Dá para mostrar na tela do celular e conferir na ajuda oficial do Google.",
+   "evidencias": [
+    "data/vidiq.json: como tirar anuncios do celular (12436, conc 40, nota 61)"
+   ],
+   "palavra_chave": "como tirar anuncios do celular",
+   "angulo": "Resultado primeiro: celular sem propaganda no meio do app em 5 minutos; achar o app culpado, bloquear notificações do Chrome, DNS privado; erros comuns.",
+   "fontes": [
+    {
+     "nome": "Ajuda do Google Chrome",
+     "url": "https://support.google.com/chrome/answer/95472"
+    },
+    {
+     "nome": "Ajuda do Android",
+     "url": "https://support.google.com/android"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Sem produto."
+   },
+   "status": "nova",
+   "verificar_antes": "Conferir os passos nas páginas oficiais antes de escrever; menus variam por marca."
+  },
+  {
+   "data": "2026-12-12",
+   "origem": "br",
+   "quadro": "historias",
+   "formato": "curiosidade",
+   "tipo": "short",
+   "nota": 4.4,
+   "assunto": "Histórias Tech: a estreia da Apple na bolsa (12/12/1980): ação a US$ 22, 4,6 milhões de ações esgotadas em minutos",
+   "por_que_em_alta": "Aniversário de 46 anos hoje (12/12). Fatos conferidos em 2 fontes nesta busca: IPO em 12/12/1980 a US$ 22 por ação, cerca de US$ 100 milhões levantados, 4,6 milhões de ações, maior IPO desde a Ford (1956).",
+   "evidencias": [
+    "https://www.computerhistory.org/tdih/december/12/",
+    "https://techcrunch.com/2017/09/15/a-look-back-in-ipo-apple-the-early-pc-purveyor/",
+    "https://www.engadget.com/2013/12/12/33-years-ago-today-apple-launched-its-ipo/"
+   ],
+   "angulo": "Gancho: 'Em 12 de dezembro de 1980 a Apple vendeu 4,6 milhões de ações e esgotou tudo em minutos.' Ato 1: o maior IPO desde a Ford (1956); preço previsto US$ 14, abriu a US$ 22 (CHM: fechou a US$ 29). Ato 2: mais de 40 dos cerca de 1.000 funcionários viraram milionários (CHM). Ato 3: lição sobre valor que vem depois do produto; fechar com pergunta.",
+   "fontes": [
+    {
+     "nome": "Computer History Museum",
+     "url": "https://www.computerhistory.org/tdih/december/12/"
+    },
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2017/09/15/a-look-back-in-ipo-apple-the-early-pc-purveyor/"
+    }
+   ],
+   "imagens_oficiais": [
+    "Wikimedia Commons (CC) com crédito"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Sem produto."
+   },
+   "status": "em_video",
+   "verificar_antes": "NÃO usar 'mais milionários que qualquer empresa' (sem fonte). Divergências: valor de mercado US$ 1,778 bi (CHM) x US$ 1,7 bi (TechCrunch/Rabois): dizer 'cerca de 1,7 bilhão'. Total levantado: 'cerca de US$ 100 milhões' (não 101). Participação de Jobs (~15%) só citada de passagem, não usar. Fotos: Wikimedia Commons CC com crédito. Numero do episódio: 5."
+  },
+  {
+   "data": "2026-12-11",
+   "origem": "gringo",
+   "quadro": "60s",
+   "formato": "noticia",
+   "tipo": "short",
+   "nota": 3.2,
+   "assunto": "Android Drop de dezembro: Gemini no Android Auto, Tap to Share e Ask Family Link chegam aos celulares",
+   "por_que_em_alta": "Android Authority, Droid-Life, Tech Advisor, Fonearena e a página oficial android.com cobrem desde 01/12 (2+ fontes de fora). Chegada ao Brasil e por modelo não confirmada.",
+   "evidencias": [
+    "https://androidauthority.com/google-december-android-drop-all-new-features-3741530/",
+    "https://www.android.com/new-features-on-android/featured/december-2026/"
+   ],
+   "angulo": "Gancho: 'O Android do seu celular ganha 7 recursos novos este mês: veja quais já podem chegar.' Só o que a página oficial confirmar para o Brasil.",
+   "fontes": [
+    {
+     "nome": "Android (oficial)",
+     "url": "https://www.android.com/new-features-on-android/featured/december-2026/"
+    },
+    {
+     "nome": "Android Authority",
+     "url": "https://androidauthority.com/google-december-android-drop-all-new-features-3741530/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.android.com/new-features-on-android/featured/december-2026/"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Sem produto."
+   },
+   "criterios_gringo": "1 sim; 2 parcial; 3 a verificar no YouTube BR; 4 não. 2 de 4 (fraca).",
+   "status": "nova",
+   "verificar_antes": "Abrir a página oficial e ver o que vale para o Brasil; se só EUA, descartar."
+  },
+  {
+   "data": "2026-12-10",
+   "origem": "gringo",
+   "quadro": "lafora",
+   "formato": "explicador",
+   "tipo": "longo",
+   "nota": 4.3,
+   "assunto": "Óculos inteligentes do Google com Samsung, Warby Parker e Gentle Monster entram à venda hoje (10/12) a partir de US$ 395: chegam ao Brasil? por quanto?",
+   "por_que_em_alta": "9to5Google (12/11), Ars Technica, Fast Company, Inc. e vr.org cobrem; venda e envio começam hoje nos EUA (Warby Parker, a partir de US$ 395) e EUA/Coreia do Sul (Gentle Monster, US$ 449 a 489). Contas Google só dos EUA e Coreia do Sul funcionam; Brasil não citado. Pergunta natural do brasileiro. Concorrência direta com Ray-Ban Meta, que já tem público aqui.",
+   "evidencias": [
+    "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/",
+    "https://fourweekmba.com/ai-google-ai-glasses-ship-dec-10-from-395-with-warby-samsung/",
+    "https://vr.org/articles/google-intelligent-eyewear-395-preorders-december-10-compatible-phones-2026"
+   ],
+   "angulo": "Gancho: 'Os óculos com Gemini do Google começam a ser vendidos hoje, mas só nos EUA e na Coreia: dá para ter um aqui?' Câmera de 12 MP, tradução em mais de 70 idiomas, 9 h de bateria, 40 a 44 g, IPX4, compatível com Android e iPhone 13 Pro+. Brasil: contas Google só EUA/Coreia, então importar tem limite; preço convertido como estimativa com cotação e data. Alternativas já à venda aqui só do catálogo, se houver.",
+   "fontes": [
+    {
+     "nome": "9to5Google",
+     "url": "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/"
+    },
+    {
+     "nome": "Warby Parker (página oficial)",
+     "url": "https://www.warbyparker.com/collections/intelligent-eyewear/sunglasses"
+    },
+    {
+     "nome": "vr.org",
+     "url": "https://vr.org/articles/google-intelligent-eyewear-395-preorders-december-10-compatible-phones-2026"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://store.google.com/magazine/warby_parker_wren?hl=en-US",
+    "https://www.warbyparker.com/collections/intelligent-eyewear/sunglasses (crédito Divulgação/Google, Warby Parker)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Alternativa de óculos/fone de áudio do catálogo, se houver; senão veredito sem produto."
+   },
+   "criterios_gringo": "1 sim; 2 sim (curiosidade e importação; contas restritas); 3 a verificar no YouTube BR; 4 parcial. 3 de 4.",
+   "status": "em_video",
+   "verificar_antes": "Li 9to5Google (via resumo) e resultados de busca; abrir página oficial do Google/Warby Parker. Restrição de conta (EUA/Coreia, 18+) vem de um só resultado: confirmar. Não dar preço no Brasil como fato. Confirmar regra de importação vigente com data. Alternativa: Huawei Pura X Max (evento hoje) só se o Brasil entrar."
+  },
+  {
+   "data": "2026-12-10",
+   "origem": "gringo",
+   "quadro": "60s",
+   "formato": "alerta",
+   "tipo": "short",
+   "nota": 3.9,
+   "assunto": "Microsoft vai encerrar o To Do em 30/06/2027 e não oferece substituto para contas pessoais: o que fazer com suas listas",
+   "por_que_em_alta": "Anúncio no Ignite (nov/2026) coberto por The Register, Windows Central, Neowin, 9to5Mac, Thurrott e, em português, Tecnoblog. Efeito direto em quem usa o app no celular e no Windows. Prazo longo (junho de 2027), então urgência baixa; serve como alerta útil.",
+   "evidencias": [
+    "https://tecnoblog.net/noticias/to-do-microsoft-vai-encerrar-aplicativo-de-organizacao/",
+    "https://thurrott.com/cloud/344071/microsoft-will-retire-its-to-do-app-on-in-june-2027",
+    "https://neowin.net/news/microsoft-is-killing-off-to-do-in-2027-leaving-personal-users-without-a-replacement"
+   ],
+   "angulo": "Gancho: 'A Microsoft vai apagar o seu app de tarefas, e não indicou nenhum outro'. Data (30/06/2027), apps e web, tarefas não migram para o Planner, exportação prometida sem detalhes. Comentário seco: o Wunderlist que o diga.",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "url": "https://tecnoblog.net/noticias/to-do-microsoft-vai-encerrar-aplicativo-de-organizacao/"
+    },
+    {
+     "nome": "Thurrott",
+     "url": "https://thurrott.com/cloud/344071/microsoft-will-retire-its-to-do-app-on-in-june-2027"
+    },
+    {
+     "nome": "Neowin",
+     "url": "https://neowin.net/news/microsoft-is-killing-off-to-do-in-2027-leaving-personal-users-without-a-replacement"
+    }
+   ],
+   "imagens_oficiais": [
+    "Página de suporte da Microsoft (print com crédito) e gráfico nosso"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "status": "em_video",
+   "verificar_antes": "Só li resumos de busca. Abrir o comunicado da Microsoft para confirmar a data e a frase sobre contas pessoais. Não citar valor da compra do Wunderlist (US$ 200 milhões é relato de imprensa, 'reportedly')."
+  },
+  {
+   "data": "2026-12-10",
+   "origem": "gringo",
+   "quadro": "60s",
+   "formato": "noticia",
+   "tipo": "short",
+   "nota": 3.5,
+   "assunto": "Huawei Pura X Max chega ao mundo hoje (Istambul, 10/12): preço e se o Brasil entra, só depois do evento",
+   "por_que_em_alta": "Android Authority, Digital Trends, Ubergizmo, Mezha e Notebookcheck confirmam o evento global 'Widen the Wow' (oito produtos) hoje; preço internacional ainda não anunciado (CNY 10.999 na China). Reserva do Lá Fora (já nova de 07/12): gravar só com preço e disponibilidade oficiais.",
+   "evidencias": [
+    "https://www.androidauthority.com/huawei-pura-x-max-global-launch-3742056/",
+    "https://digitaltrends.com/phones/huawei-pura-x-max-global-launch-december-10"
+   ],
+   "angulo": "Se o Brasil estiver na lista: 'O dobrável largo da Huawei saiu da China'. Senão, cai no Lá Fora de sexta ou quinta que vem.",
+   "fontes": [
+    {
+     "nome": "Android Authority",
+     "url": "https://www.androidauthority.com/huawei-pura-x-max-global-launch-3742056/"
+    },
+    {
+     "nome": "Digital Trends",
+     "url": "https://digitaltrends.com/phones/huawei-pura-x-max-global-launch-december-10"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://consumer.huawei.com/ (crédito Divulgação/Huawei)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Nenhum."
+   },
+   "status": "nova",
+   "verificar_antes": "Só serve depois do evento (noite de 10/12 no Brasil). Sem preço oficial, não gravar."
+  },
+  {
+   "data": "2026-12-09",
+   "origem": "vidiq",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "nota": 4.5,
+   "palavra_chave": "como configurar obs para live",
+   "assunto": "Como configurar o OBS Studio para live (resolução, bitrate e áudio) sem travar",
+   "por_que_em_alta": "vidIQ research BR (09/12): 'como configurar obs para live' 170.651 buscas/mês, concorrência 23, nota 78 (busca caiu 54,9%, mas segue alta). Vizinho 'como fazer live no obs' tem 638.836 buscas/mês, concorrência 29, nota 80.",
+   "evidencias": [
+    "data/vidiq.json: 'como configurar obs para live' (170.651 buscas/mês, concorrência 23, nota 78)",
+    "data/vidiq.json: 'como fazer live no obs' (638.836 buscas/mês, concorrência 29, nota 80)"
+   ],
+   "angulo": "Resultado primeiro: a tela de configuração certa para PC fraco e para PC bom. Erros comuns: live travando, sem som, tela preta. Emenda com o tutorial 'como fazer live pelo pc' e com o de celular como webcam no OBS.",
+   "fontes": [
+    {
+     "nome": "OBS Project (a conferir)",
+     "url": "https://obsproject.com/"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Webcam ou microfone do catálogo, se houver."
+   },
+   "status": "nova",
+   "verificar_antes": "Conferir a versão atual do OBS e os valores recomendados nas páginas oficiais (YouTube/Twitch) antes de citar números."
+  },
+  {
+   "data": "2026-12-09",
+   "origem": "vidiq",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "nota": 4.3,
+   "palavra_chave": "como formatar o pc",
+   "assunto": "Como formatar o PC com Windows 11 sem perder arquivos, passo a passo",
+   "por_que_em_alta": "vidIQ questions 'pc' (06/12): 'como formatar o pc' 270.849 buscas/mês, concorrência 39, nota 73. Outliers longos (09/12): 'ESQUEÇA FORMATAÇÃO!' (Xerife Tech, 28 mil views, 3,9x) e 'PC LENTO? 7 DICAS' (TecnoArt, 117,6 mil views) mostram que o tema PC lento está quente.",
+   "evidencias": [
+    "data/vidiq.json: 'como formatar o pc' (270.849 buscas/mês, concorrência 39, nota 73)",
+    "https://www.youtube.com/watch?v=631S8H4ksz0",
+    "https://www.youtube.com/watch?v=TU9uGbltY-s"
+   ],
+   "angulo": "Começar pelo backup (o medo de perder tudo) e mostrar o 'Restaurar o PC' do Windows antes do pendrive. Para quem não serve: quem só quer deixar o PC mais rápido (aí é limpeza).",
+   "fontes": [
+    {
+     "nome": "Suporte Microsoft (a conferir)",
+     "url": "https://support.microsoft.com/"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Pendrive ou SSD externo do catálogo, se houver."
+   },
+   "status": "nova",
+   "verificar_antes": "Conferir os passos atuais do Windows 11 na página da Microsoft."
+  },
+  {
+   "data": "2026-12-09",
+   "origem": "vidiq",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "nota": 4.1,
+   "palavra_chave": "como limpar pc",
+   "assunto": "Como limpar o PC e deixar mais rápido sem programa pago",
+   "por_que_em_alta": "vidIQ questions 'pc' (06/12): 'como limpar pc' 302.382 buscas/mês, concorrência 49, nota 70. Outlier 'PC LENTO? 7 DICAS' (TecnoArt, 117,6 mil views, 148 views/hora em 09/12).",
+   "evidencias": [
+    "data/vidiq.json: 'como limpar pc' (302.382 buscas/mês, concorrência 49, nota 70)",
+    "https://www.youtube.com/watch?v=TU9uGbltY-s"
+   ],
+   "angulo": "Só ferramentas do próprio Windows (Limpeza de disco, Sensor de Armazenamento, inicialização). Avisar contra 'otimizadores' milagrosos. Liga com o tutorial de formatar.",
+   "fontes": [
+    {
+     "nome": "Suporte Microsoft (a conferir)",
+     "url": "https://support.microsoft.com/"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "SSD do catálogo para quem tem HD, se houver."
+   },
+   "status": "nova",
+   "verificar_antes": "Conferir nomes das opções no Windows 11 atual."
+  },
+  {
+   "data": "2026-12-09",
+   "origem": "brasil",
+   "quadro": "60s",
+   "formato": "alerta",
+   "tipo": "short",
+   "nota": 4.2,
+   "assunto": "Ataque hacker para as 15 fábricas de baterias da LG Energy Solution (fornecedora de Tesla e GM); produção volta aos poucos",
+   "por_que_em_alta": "Showmetech, InvestNews, Investidor10, Correio 24 Horas e NC News cobrem desde 07/12; electrive (07/12) e Xataka também. Olhar Digital (07/12) destaca a LG retomando parte da produção. Fato confirmado: invasão detectada no domingo (06/12), sistemas desligados, 7 de 15 fábricas já retomadas na segunda (outra fonte diz 10). Tipo de ataque e autor NÃO confirmados (suspeita de ransomware na imprensa coreana).",
+   "evidencias": [
+    "https://electrive.com/2026/12/07/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt",
+    "https://investnews.com.br/negocios/ataque-hacker-paralisa-fabricas-da-lg-energy-no-mundo-producao-comeca-a-ser-retomada/",
+    "https://www.showmetech.com.br/ataque-hacker-lg-energy-solution/"
+   ],
+   "angulo": "Gancho com número: 'Um ataque hacker parou 15 fábricas que fazem a bateria de carros elétricos'. O que se sabe (domingo, sistemas desligados, retomada gradual), o que NÃO se sabe (tipo de ataque, atrasos a Tesla/GM, dados vazados) e o efeito para o consumidor: por ora nenhum atraso reportado. Comentário seco: a fábrica é de ponta, a segurança tem que ser também. Sem dizer 'ransomware' como fato.",
+   "fontes": [
+    {
+     "nome": "electrive",
+     "url": "https://electrive.com/2026/12/07/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt"
+    },
+    {
+     "nome": "InvestNews",
+     "url": "https://investnews.com.br/negocios/ataque-hacker-paralisa-fabricas-da-lg-energy-no-mundo-producao-comeca-a-ser-retomada/"
+    },
+    {
+     "nome": "Showmetech",
+     "url": "https://www.showmetech.com.br/ataque-hacker-lg-energy-solution/"
+    }
+   ],
+   "imagens_oficiais": [
+    "Wikimedia Commons (logo/fábrica, conferir licença) ou gráfico nosso; logo só para identificar a empresa"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "status": "em_video",
+   "verificar_antes": "Só li resumos de busca. Abrir electrive e a nota oficial da LGES: número de fábricas retomadas diverge (7 x 10); Tesla/GM sem confirmação de linha parada; LG CNS 'possíveis invasões' não ligada ao caso. Não dar valor de prejuízo (7,66 tri de wons é receita, não perda)."
+  },
+  {
+   "data": "2026-12-09",
+   "origem": "gringo",
+   "quadro": "60s",
+   "formato": "noticia",
+   "tipo": "short",
+   "nota": 3.8,
+   "assunto": "Xiaomi 18 chega amanhã (10/12, 19h na China): o executivo diz que os preços dos celulares vão continuar subindo por causa da memória",
+   "por_que_em_alta": "Gizmochina (07/12), Beebom, Notebookcheck e Root Nation confirmam a data; Lu Weibing disse que memória cara vai encarecer celulares e que a alta 'não acabou'. Já cobrimos Xiaomi 18 Pro Max Brasil em 12/11 e 26/11: ângulo novo = preço sobe. Liga à série memória cara (RAMageddon). Gravar depois do evento para ter specs e preço.",
+   "evidencias": [
+    "https://gizmochina.com/2026/12/07/xiaomi-18-confirmed-to-launch-this-week-official-says-phone-prices-will-keep-rising",
+    "https://gadgets.beebom.com/news/xiaomi-18-launch-date-china-confirmed"
+   ],
+   "angulo": "Gancho: 'O chefe da Xiaomi avisou: o seu próximo celular vai ficar mais caro'. Lançamento em 10/12, a causa (memória) e o efeito no Brasil. Só fato confirmado e citação atribuída.",
+   "fontes": [
+    {
+     "nome": "Gizmochina",
+     "url": "https://gizmochina.com/2026/12/07/xiaomi-18-confirmed-to-launch-this-week-official-says-phone-prices-will-keep-rising"
+    },
+    {
+     "nome": "Beebom",
+     "url": "https://gadgets.beebom.com/news/xiaomi-18-launch-date-china-confirmed"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.mi.com/global/ (imprensa Xiaomi, crédito Divulgação/Xiaomi)"
+   ],
+   "post_relacionado": "xiaomi-18-pro-max-brasil-fim-de-janeiro-2027-preco-europa",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Alternativas Xiaomi/Redmi do catálogo, se houver."
+   },
+   "status": "nova",
+   "criterios_gringo": "1 sim; 2 sim (preço do celular); 3 parcial (já cobrimos); 4 sim (post Xiaomi 18). 3 a 4 de 4.",
+   "verificar_antes": "Gizmochina deu 403: li só resumo de busca. Confirmar a citação de Lu Weibing em 2ª fonte e a data/hora do evento. Gravar só após 10/12 com specs e preço oficiais."
+  },
+  {
+   "data": "2026-12-09",
+   "origem": "gringo",
+   "quadro": "60s",
+   "formato": "alerta",
+   "tipo": "short",
+   "nota": 3.4,
+   "assunto": "Navegador Arc fecha em 22/12 e as contas serão desativadas; último dia para pedir cópia dos dados é 15/12",
+   "por_que_em_alta": "TechCrunch (22/10), Android Authority, Digital Trends, The Register e Canaltech cobrem. Anúncio é de outubro, mas o prazo de 15/12 (6 dias) cria urgência útil para quem usa. Engadget lista o fim de Arc em 22/12 entre as notícias recentes.",
+   "evidencias": [
+    "https://techcrunch.com/2026/10/22/arc-browser-sunsets-december-22-as-the-browser-company-doubles-down-on-dia/",
+    "https://www.androidauthority.com/arc-browser-shutting-down-december-2026-3726900/"
+   ],
+   "angulo": "Gancho: 'Se você usa o navegador Arc, tem até terça (15/12) para salvar os seus dados'. Prazos, o que acontece em 22/12, migração para o Dia. Pouco coberto em português em vídeo. Público pequeno no Brasil: só gravar se não houver notícia melhor.",
+   "fontes": [
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/10/22/arc-browser-sunsets-december-22-as-the-browser-company-doubles-down-on-dia/"
+    },
+    {
+     "nome": "Android Authority",
+     "url": "https://www.androidauthority.com/arc-browser-shutting-down-december-2026-3726900/"
+    },
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/apps/navegador-arc-deixara-de-receber-novidades-e-empresa-vai-focar-em-ia/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://arc.net/ e https://www.diabrowser.com/ (crédito Divulgação/The Browser Company)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "status": "nova",
+   "criterios_gringo": "1 sim; 2 parcial (público de nicho); 3 sim; 4 não. 2 a 3 de 4: reserva.",
+   "verificar_antes": "Confirmar datas (15/12 e 22/12) no comunicado oficial da The Browser Company; resultados eram resumos. Não afirmar que o Arc Search iOS segue sem conferir."
+  },
+  {
+   "data": "2026-12-08",
+   "origem": "brasil",
+   "quadro": "60s",
+   "formato": "noticia",
+   "tipo": "short",
+   "nota": 4.4,
+   "assunto": "Embraer E195-E2 vira o primeiro avião comercial certificado com decolagem automática (Anac, 30/11); no Google Trends BR hoje",
+   "por_que_em_alta": "'decolagem' está no Google Trends BR de hoje (200+ buscas) com manchetes sobre a decolagem automática da Embraer e a reação do sindicato de pilotos. Fato confirmado: Anac certificou o EATS no E195-E2 (Boca de 30/11 e Interesting Engineering de 01/12). Referência vidIQ: Short 'Os aviões já conseguem voar sozinhos' com 358 mil views (3,9x a média do canal).",
+   "evidencias": [
+    "https://boca.com.br/negocios/embraer-recebe-certificacao-tecnologia-decolagem-automatica",
+    "https://interestingengineering.com/transportation/worlds-first-airliner-certified-automatic-takeoff",
+    "https://trends.google.com/trending/rss?geo=BR"
+   ],
+   "angulo": "Gancho: 'O avião brasileiro que decola sozinho já tem certificado'. O piloto avança a manete e liga o sistema; o EATS faz a rotação e a subida inicial, pode encurtar a pista (Santos Dumont). Comentário seco: o piloto continua lá. Sem dizer que 'voa sozinho'.",
+   "fontes": [
+    {
+     "nome": "Boca (Embraer/Anac)",
+     "url": "https://boca.com.br/negocios/embraer-recebe-certificacao-tecnologia-decolagem-automatica"
+    },
+    {
+     "nome": "Interesting Engineering",
+     "url": "https://interestingengineering.com/transportation/worlds-first-airliner-certified-automatic-takeoff"
+    },
+    {
+     "nome": "Embraer (comunicado, a conferir)",
+     "url": "https://embraer.com/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://embraer.com/ (imprensa/galeria do E195-E2, crédito Divulgação/Embraer)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "status": "em_video",
+   "verificar_antes": "Li só 2 resumos; abrir o comunicado da Embraer/Anac. Prazo de entrada em serviço não informado. A reação do sindicato aparece só em manchete de busca: não afirmar sem abrir a matéria. Data 30/11 sem ano explícito no Boca (confirmar 2026)."
+  },
+  {
+   "data": "2026-12-08",
+   "origem": "vidiq",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "nota": 4.6,
+   "palavra_chave": "como fazer live pelo pc",
+   "assunto": "Como fazer live pelo PC (YouTube e TikTok) de graça, passo a passo com OBS",
+   "por_que_em_alta": "vidIQ (06/12): 'como fazer live pelo pc' 294.948 buscas/mês, concorrência 25, nota 79; 'como fazer live tiktok pc' 206 mil, concorrência 35, nota 74. Sugerido para a próxima terça (15/12).",
+   "evidencias": [
+    "data/vidiq.json: 'como fazer live pelo pc' (294.948 buscas/mês, concorrência 25)"
+   ],
+   "angulo": "Resultado primeiro: 'Sua live no ar em 5 minutos, sem pagar'. Gravação de tela do YouTube Studio e do OBS; erros: sem som, tela preta, travando. Liga com o tutorial de celular como webcam no OBS.",
+   "fontes": [
+    {
+     "nome": "Ajuda do YouTube (a conferir)",
+     "url": "https://support.google.com/youtube/answer/2474026"
+    },
+    {
+     "nome": "OBS Project",
+     "url": "https://obsproject.com/"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Microfone ou webcam do catálogo, se houver."
+   },
+   "status": "nova",
+   "verificar_antes": "Conferir passos nas páginas oficiais e a exigência de canal verificado/horas de espera do YouTube."
+  },
+  {
+   "data": "2026-12-08",
+   "origem": "vidiq",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "nota": 4.3,
+   "palavra_chave": "como gravar tela do pc",
+   "assunto": "Como gravar a tela do PC no Windows 11 sem instalar nada (Xbox Game Bar e Ferramenta de Captura)",
+   "por_que_em_alta": "vidIQ (06/12): 'como gravar tela do pc' 247.803 buscas/mês, concorrência 41, nota 72; 'como gravar a tela do pc' 209 mil, concorrência 43, nota 71.",
+   "evidencias": [
+    "data/vidiq.json: 'como gravar tela do pc' (247.803 buscas/mês, concorrência 41)"
+   ],
+   "angulo": "Resultado primeiro: 'Grave a tela com som em 30 segundos, sem programa'. Atalhos Win+G e Win+Alt+R, Ferramenta de Captura; erros: grava só um app, sem áudio.",
+   "fontes": [
+    {
+     "nome": "Suporte Microsoft (a conferir)",
+     "url": "https://support.microsoft.com/pt-br"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Nenhum."
+   },
+   "status": "nova",
+   "verificar_antes": "Conferir atalhos e menus na página oficial da Microsoft para o Windows 11."
+  },
+  {
+   "data": "2026-12-07",
+   "origem": "brasil",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "assunto": "Como conectar controle de Xbox, PlayStation e genérico no PC (Windows 11): cabo, Bluetooth e Steam, passo a passo",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "nota": 4.7,
+   "palavra_chave": "como conectar controle no pc",
+   "por_que_em_alta": "vidIQ (06/12): 'como conectar controle no pc' tem 243 mil buscas/mês, concorrência 21, nota 80 (a melhor da lista). Dá para mostrar com gravação de tela das páginas de ajuda da Microsoft/Sony/Steam; terça 08/12 é dia de tutorial.",
+   "evidencias": [
+    "data/vidiq.json: palavra 'como conectar controle no pc' (243.419 buscas/mês, concorrência 21)"
+   ],
+   "angulo": "Gancho: 'Seu controle não aparece no PC? Em 3 minutos ele funciona, com cabo ou sem'. Passos: cabo, Bluetooth, adaptador, Steam Input; erros: não pareia, vibração, controle sem fio genérico.",
+   "fontes": [
+    {
+     "nome": "Suporte Xbox/Microsoft",
+     "url": "https://support.xbox.com/"
+    },
+    {
+     "nome": "PlayStation Suporte",
+     "url": "https://www.playstation.com/pt-br/support/"
+    }
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Controle sem fio ou adaptador Bluetooth, se houver no catálogo (curador confere)."
+   }
+  },
+  {
+   "data": "2026-12-07",
+   "origem": "brasil",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "assunto": "Como editar vídeo no CapCut para PC: baixar, instalar e fazer o primeiro corte e legenda, grátis (passo a passo)",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "nota": 4.1,
+   "palavra_chave": "como editar capcut pc",
+   "por_que_em_alta": "vidIQ (06/12): 'como editar capcut pc' 274 mil buscas/mês, concorrência 33, nota 76; 'como usar capcut pc' 239 mil, concorrência 30.",
+   "evidencias": [
+    "data/vidiq.json: 'como editar capcut pc' (274.852 buscas/mês, concorrência 33)"
+   ],
+   "angulo": "Gancho: 'Edite um vídeo no PC de graça em 5 minutos'. Gravação de tela do site oficial do CapCut; avisar o que é pago.",
+   "fontes": [
+    {
+     "nome": "CapCut (site oficial)",
+     "url": "https://www.capcut.com/pt-br"
+    }
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Nenhum; tutorial puro."
+   }
+  },
+  {
+   "data": "2026-12-07",
+   "origem": "brasil",
+   "imagens_oficiais": [],
+   "post_relacionado": "apple-memoria-mais-cara-2027-iphone-preco-brasil",
+   "status": "descartada",
+   "verificar_antes": "07/12 Produtor: aprovacao do conselho foi em 07/08/2026 (SiliconANGLE, Korea JoongAng Daily, TechRepublic): nao e noticia nova. Y2 Yongin (DRAM, 35,2 tri won) 1a sala limpa jun/2029; M17 Cheongju (NAND, 19,1 tri won). Fatos confirmados, mas sem gancho de hoje; so como contexto.",
+   "assunto": "SK Hynix aprova US$ 38 bilhões em duas fábricas de memória, mas elas só produzem em dez/2028 e jun/2029: o que isso diz do preço do seu celular e PC",
+   "quadro": "60s",
+   "formato": "explicador",
+   "tipo": "short",
+   "nota": 4.0,
+   "por_que_em_alta": "Engadget, TechSpot, HotHardware e TechRepublic cobrem; TecMundo destacou hoje. Atenção: o conselho aprovou em 7/ago, conferir se há anúncio novo antes de gravar. Liga com os nossos temas de memória cara (vendas de PC -20%, metas cortadas), que o público já viu.",
+   "evidencias": [
+    "https://engadget.com/2232279/sk-hynix-pledges-38-billion-to-build-dram-nand-factories",
+    "https://www.techspot.com/news/113403-sk-hynix-spending-38-billion-build-two-new.html"
+   ],
+   "angulo": "Gancho: 'A maior fabricante de memória vai gastar US$ 38 bilhões... e o seu celular não fica mais barato até 2029'. Fato confirmado + efeito no bolso (lição da semana).",
+   "fontes": [
+    {
+     "nome": "Engadget",
+     "url": "https://engadget.com/2232279/sk-hynix-pledges-38-billion-to-build-dram-nand-factories"
+    },
+    {
+     "nome": "TechSpot",
+     "url": "https://www.techspot.com/news/113403-sk-hynix-spending-38-billion-build-two-new.html"
+    }
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Nenhum."
+   }
+  },
+  {
+   "data": "2026-12-07",
+   "origem": "brasil",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "descartada",
+   "assunto": "The Game Awards 2026 é quinta (10/12), 21h30 em Brasília: como assistir de graça, a estreia no Disney+ e os brasileiros indicados (Cellbit, LOUD)",
+   "quadro": "60s",
+   "formato": "guia",
+   "tipo": "short",
+   "nota": 3.9,
+   "por_que_em_alta": "Criticalhits, PlayNews, Einerd e Showmetech confirmam horário, transmissão (YouTube, Twitch e, pela 1ª vez, Disney+) e indicados BR. Ângulo de serviço, diferente do vídeo de 02/12 (GTA 6 lidera). Publicar 09 ou 10/12.",
+   "evidencias": [
+    "https://criticalhits.com.br/games/the-game-awards-2026-comeca-as-21h30-no-brasil-em-10-de-dezembro/",
+    "https://www.einerd.com/the-game-awards-2026-indicados-gta-6/"
+   ],
+   "angulo": "Gancho: 'Quinta, 21h30: o Oscar dos games passa de graça no YouTube, e este ano também no Disney+'.",
+   "fontes": [
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/the-game-awards-2026-comeca-as-21h30-no-brasil-em-10-de-dezembro/"
+    },
+    {
+     "nome": "Einerd",
+     "url": "https://www.einerd.com/the-game-awards-2026-indicados-gta-6/"
+    }
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Nenhum."
+   },
+   "observacao": "Evento passou em 10/12; substituída pela pauta de resultados (11/12)."
+  },
+  {
+   "data": "2026-12-07",
+   "origem": "brasil",
+   "imagens_oficiais": [],
+   "post_relacionado": "motorola-signature-27-chega-ao-brasil-preco-versoes",
+   "status": "em_video",
+   "verificar_antes": "07/12 Produtor: Tecnoblog (403, so resumo de busca) diz vendas na terca 8/12 e pre-venda ate segunda. Preco de lancamento (5/11) R$ 10.999 (256 GB) e R$ 11.999 (512 GB) em Canaltech, Oficina da Net e Bloomberg Linea; um texto do Tecnoblog cita R$ 9.890, sem confirmacao: nao usar. Esgotamento da pre-venda NAO confirmado nesta checagem: so falar se o nosso post de 26/11 tiver fonte. motorolanews.com bloqueou leitura. Dizer 'preco de lancamento'.",
+   "assunto": "Motorola Signature 27: vendas abertas dia 8 a partir de R$ 10.999 (Tecnoblog), depois de esgotar a pré-venda: vale esse preço?",
+   "quadro": "60s",
+   "formato": "noticia",
+   "tipo": "short",
+   "nota": 3.7,
+   "por_que_em_alta": "Tecnoblog: vendas começam dia 8 e pré-venda até segunda (hoje). Já cobrimos o esgotamento em 26/11; ângulo novo = preço e abertura da venda. Conferir preço e versões na loja oficial da Motorola antes de gravar (Tecnoblog bloqueou leitura nesta rodada).",
+   "evidencias": [
+    "https://tecnoblog.net/noticias/vendas-do-novo-motorola-signature-27-comecam-dia-8/"
+   ],
+   "angulo": "Gancho: 'O celular de R$ 10.999 da Motorola esgotou antes de chegar à loja. Amanhã abre a venda'.",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "url": "https://tecnoblog.net/noticias/vendas-do-novo-motorola-signature-27-comecam-dia-8/"
+    }
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Só se houver Motorola ativo no catálogo (faltam, segundo o plano)."
+   }
+  },
+  {
+   "data": "2026-12-07",
+   "origem": "gringo",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "assunto": "Huawei Pura X Max chega ao mundo em 10/12 (evento 'Widen the Wow', Istambul): o dobrável 'largo' que só existia na China chega aqui? por quanto?",
+   "quadro": "lafora",
+   "formato": "explicador",
+   "tipo": "longo",
+   "nota": 3.6,
+   "por_que_em_alta": "DigitalTrends, TechRepublic, Notebookcheck e HuaweiCentral confirmam o evento global em 10/12; preço internacional ainda não anunciado (CNY 10.999 na China). Gravar só depois do evento, para ter preço e disponibilidade; checar se o Brasil entra.",
+   "evidencias": [
+    "https://digitaltrends.com/phones/huawei-pura-x-max-global-launch-december-10",
+    "https://notebookcheck.net/Official-New-ultra-premium-foldable-launching-globally-in-December.1463272.0.html"
+   ],
+   "angulo": "Gancho: 'O dobrável de tela larga da Huawei saiu da China. Chega ao Brasil? por quanto?' (usar cotação e regra de importação com data).",
+   "fontes": [
+    {
+     "nome": "Digital Trends",
+     "url": "https://digitaltrends.com/phones/huawei-pura-x-max-global-launch-december-10"
+    },
+    {
+     "nome": "Notebookcheck",
+     "url": "https://notebookcheck.net/Official-New-ultra-premium-foldable-launching-globally-in-December.1463272.0.html"
+    }
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Alternativas dobráveis do catálogo, se houver."
+   }
+  },
+  {
+   "data": "2026-12-06",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "origem": "brasil",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "tipo": "short",
+   "quadro": "historias",
+   "formato": "curiosidade",
+   "nota": 4.6,
+   "assunto": "Histórias Tech: Doom (10/12/1993), o jogo distribuído de graça por FTP à meia-noite que lotou a rede da universidade e fez a id Software lucrar US$ 100 mil por dia",
+   "por_que_em_alta": "Aniversário de 33 anos em 10/12 (quinta). Doom Wiki, Neowin e TechRadar confirmam o lançamento do shareware em 10/12/1993 no FTP da Univ. de Wisconsin-Madison; Doomworld relata que o FTP caiu na abertura. Domingo 06/12 é o momento de publicar a semana do aniversário.",
+   "evidencias": [
+    "https://doomwiki.org/wiki/Doom_1",
+    "https://www.neowin.net/news/a-quick-look-back-at-the-creation-of-doom-on-its-30th-anniversary/",
+    "https://www.techradar.com/news/gaming/doom-20-years-of-influencing-gaming-1205980",
+    "https://www.britannica.com/topic/Doom"
+   ],
+   "angulo": "Gancho: 'Um jogo foi liberado de graça à meia-noite e derrubou a rede de uma universidade'. Auge: shareware, a id vende por correio. Virada: multiplayer e a cultura de mods mudam o PC. Lição: dar de graça pode ser o melhor marketing. Fecha com pergunta: qual foi seu primeiro Doom? Gráfico nosso e fotos Wikimedia livres.",
+   "fontes": [
+    {
+     "nome": "Doom Wiki",
+     "url": "https://doomwiki.org/wiki/Doom_1"
+    },
+    {
+     "nome": "Neowin",
+     "url": "https://www.neowin.net/news/a-quick-look-back-at-the-creation-of-doom-on-its-30th-anniversary/"
+    },
+    {
+     "nome": "Britannica",
+     "url": "https://www.britannica.com/topic/Doom"
+    }
+   ],
+   "verificar_antes": "Abrir as fontes inteiras antes de escrever. US$ 100 mil/dia vem só do IBTimes: só usar com 2ª fonte, senão omitir. 'Rede caiu' só com atribuição (relato da Doomworld/Neowin). Fotos: Wikimedia livre ou gráfico nosso; trecho de vídeo só de fonte oficial."
+  },
+  {
+   "data": "2026-12-05",
+   "quadro": "historias",
+   "assunto": "Histórias Tech: Mother of All Demos (9/12/1968), os 90 minutos em que Engelbart mostrou mouse, janelas, hipertexto e videochamada 'com 20 anos de antecedência'",
+   "por_que_em_alta": "Efeméride de 58 anos na quarta (9/12); Engadget, Smithsonian, SRI e IEEE (Milestone 2017) seguem citando a demo. Gancho de nostalgia + 'como era' que o vidIQ mostra render (referência: 'Como era a IA em 1988', 554 mil views).",
+   "evidencias": [
+    "https://en.wikipedia.org/wiki/Mother_of_All_Demos",
+    "https://www.engadget.com/2018-12-10-mother-of-all-demos-50th-anniversary.html",
+    "https://www.smithsonianmag.com/innovation/demo-man-180967498/"
+   ],
+   "angulo": "Gancho: 'Em 1968, um homem mostrou o mouse, a videochamada e o Google Docs a mil pessoas, e ninguém sabia o que fazer com isso.' Auge: a demo em São Francisco; virada: a equipe se dispersa e a Xerox PARC/Apple levam as ideias; lição: ser o primeiro não é ser o dono.",
+   "formato": "curiosidade",
+   "tipo": "short",
+   "fontes": [
+    {
+     "nome": "Wikipedia (Mother of All Demos)",
+     "url": "https://en.wikipedia.org/wiki/Mother_of_All_Demos"
+    },
+    {
+     "nome": "Engadget, 50 anos da demo",
+     "url": "https://www.engadget.com/2018-12-10-mother-of-all-demos-50th-anniversary.html"
+    },
+    {
+     "nome": "SRI International",
+     "url": "https://sri.com/?p=6327"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.sri.com (acervo Engelbart/SRI) e Wikimedia Commons (conferir licença)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Mouse custo-benefício do catálogo, só se couber de forma natural no fim"
+   },
+   "nota": 4.5,
+   "status": "em_video",
+   "origem": "efemeride",
+   "observacao": "Data 9/12/1968 e itens mostrados confirmados em 2+ fontes. Gravar domingo 6/12 ou publicar na quarta 9/12. Conferir a licença de cada foto no Commons."
+  },
+  {
+   "data": "2026-12-05",
+   "quadro": "historias",
+   "assunto": "Histórias Tech: Napster, a lista de 'baixar música de graça' que as gravadoras processaram em dezembro de 1999 (27 anos) e que virou o iTunes",
+   "por_que_em_alta": "Efeméride: processo das gravadoras contra o Napster em 6/7 de dezembro de 1999 (fontes divergem entre 6 e 7/12; usar 'dezembro de 1999' ou conferir em fonte primária do tribunal antes de falar o dia). Tema de pirataria x streaming volta com o Spotify Wrapped em alta.",
+   "evidencias": [
+    "https://en.wikipedia.org/wiki/A%26M_Records_v._Napster",
+    "https://www.history.com/this-day-in-history/the-death-spiral-of-napster-begins",
+    "https://www.techspot.com/article/3099-napster/"
+   ],
+   "angulo": "Gancho: 'Um garoto de 18 anos fez um programa em um quarto e, em 2 anos, tinha mais usuários que muita gravadora tinha ouvintes.' Virada: processo, liminar e fechamento em julho de 2001; lição: o streaming nasceu do que o Napster provou que o público queria.",
+   "formato": "curiosidade",
+   "tipo": "short",
+   "fontes": [
+    {
+     "nome": "Wikipedia (A&M Records v. Napster)",
+     "url": "https://en.wikipedia.org/wiki/A%26M_Records_v._Napster"
+    },
+    {
+     "nome": "History.com",
+     "url": "https://www.history.com/this-day-in-history/the-death-spiral-of-napster-begins"
+    },
+    {
+     "nome": "TechSpot, história do Napster",
+     "url": "https://www.techspot.com/article/3099-napster/"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Caixa de som/fone Bluetooth do catálogo, só se encaixar"
+   },
+   "nota": 4.2,
+   "status": "nova",
+   "origem": "efemeride",
+   "observacao": "ATENÇÃO: números de usuários divergem entre fontes (60 a 80 milhões); não usar número de pico sem 2 fontes iguais. Data do processo 6 ou 7/12/1999: confirmar."
+  },
+  {
+   "data": "2026-12-05",
+   "quadro": "historias",
+   "assunto": "Histórias Tech: ARPANET, os 4 computadores ligados em dezembro de 1969 (UCLA, SRI, UC Santa Barbara e Utah), o embrião da internet",
+   "por_que_em_alta": "Efeméride (5/12/1969, 57 anos). Cobertura recorrente de DARPA, SRI e Scientific American; pouco coberto em formato curto em português.",
+   "evidencias": [
+    "https://www.darpa.mil/news/features/arpanet",
+    "https://sri.com/?p=5417",
+    "https://www.historyofinformation.com/detail.php?id=3368"
+   ],
+   "angulo": "Gancho: 'A primeira mensagem da internet foi 'LO'... porque o sistema caiu.' (29/10/1969, DARPA). Auge: 4 nós em dez/1969; virada: e-mail e TCP/IP; lição: a rede nasceu para compartilhar computadores, não para conversar.",
+   "formato": "curiosidade",
+   "tipo": "short",
+   "fontes": [
+    {
+     "nome": "DARPA",
+     "url": "https://www.darpa.mil/news/features/arpanet"
+    },
+    {
+     "nome": "SRI International",
+     "url": "https://sri.com/?p=5417"
+    },
+    {
+     "nome": "History of Information",
+     "url": "https://www.historyofinformation.com/detail.php?id=3368"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Roteador Wi-Fi do catálogo, só se encaixar"
+   },
+   "nota": 3.6,
+   "status": "nova",
+   "origem": "efemeride",
+   "observacao": "CUIDADO com datas: as fontes divergem se UCSB entrou em nov ou dez/1969; a primeira mensagem UCLA-SRI é de 29/10/1969 (DARPA) e o link firme é de 21/11/1969 (SRI). Dizer 'até 5 de dezembro de 1969 já eram 4 computadores'."
+  },
+  {
+   "data": "2026-12-05",
+   "quadro": "tutorial",
+   "assunto": "Como espelhar a tela do celular na TV (Android e iPhone), sem cabo e sem pagar nada: passo a passo",
+   "por_que_em_alta": "vidIQ: 'como espelhar o celular na tv' 12,9 mil buscas/mês, concorrência 44; 'como espelhar a tela do celular no pc' 41 mil/mês (concorrência 55). Natal e festas de fim de ano aumentam o uso de TV.",
+   "evidencias": [
+    "data/vidiq.json (2026-12-02)"
+   ],
+   "angulo": "Resultado primeiro: 'em 2 minutos sua TV mostra o celular, sem comprar nada'. Páginas oficiais: Google Home/Chromecast, Samsung SmartThings, AirPlay (Apple).",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "palavra_chave": "como espelhar o celular na tv",
+   "fontes": [
+    {
+     "nome": "Suporte Apple (AirPlay)",
+     "url": "https://support.apple.com/pt-br/guide/iphone/iph3c4cd0f6/ios"
+    },
+    {
+     "nome": "Ajuda Google (transmitir tela)",
+     "url": "https://support.google.com/android/answer/9082624"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Chromecast/streaming stick do catálogo, para quem tem TV sem Wi-Fi"
+   },
+   "nota": 4.2,
+   "status": "nova",
+   "origem": "vidiq",
+   "observacao": "Conferir os passos nas páginas oficiais na hora do roteiro (menus mudam por marca)."
+  },
+  {
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "data": "2026-12-04",
+   "origem": "brasil",
+   "tipo": "short",
+   "quadro": "60s",
+   "formato": "alerta",
+   "nota": 4,
+   "assunto": "Novo App Caixa: o que muda com a senha única e a biometria facial (XID), e o golpe que aproveita a troca de app",
+   "por_que_em_alta": "'novo aplicativo da caixa' está no Google Trends BR de hoje (200+ buscas). Canaltech (28/10/2026), Jornal do Comércio (nov/2026) e a página oficial da Caixa descrevem: senha única, biometria facial, análise de comportamento e reconhecimento do aparelho (Identificação Digital Caixa, XID), Pix e boletos mais simples, assistente de IA. App Caixa e Caixa Tem continuam funcionando. Efeito direto no dia a dia de milhões de brasileiros.",
+   "evidencias": [
+    "https://canaltech.com.br/apps/caixa-libera-novo-aplicativo-para-ios-com-visual-repaginado-e-seguranca-reforcada/",
+    "https://www.caixa.gov.br/atendimento/aplicativos/nova-app-caixa/Paginas/default.aspx",
+    "https://www.jornaldocomercio.com/economia/2026/11/1270358-novo-app-da-caixa-reune-pix-fgts-credito-e-beneficios-sociais-com-senha-unica-e-biometria-facial.html",
+    "https://trends.google.com/trending/rss?geo=BR"
+   ],
+   "angulo": "Gancho: 'O app da Caixa mudou, e o golpista já sabe'. O que é o novo app, o que continua igual (Caixa Tem segue funcionando, sem prazo de migração), como o XID protege o primeiro acesso e o que a Caixa nunca pede. Comentário seco no fim. Imagens: página oficial da Caixa com crédito e gravação de tela do site.",
+   "fontes": [
+    {
+     "nome": "Caixa (página oficial do Novo App)",
+     "url": "https://www.caixa.gov.br/atendimento/aplicativos/nova-app-caixa/Paginas/default.aspx"
+    },
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/apps/caixa-libera-novo-aplicativo-para-ios-com-visual-repaginado-e-seguranca-reforcada/"
+    },
+    {
+     "nome": "Jornal do Comércio",
+     "url": "https://www.jornaldocomercio.com/economia/2026/11/1270358-novo-app-da-caixa-reune-pix-fgts-credito-e-beneficios-sociais-com-senha-unica-e-biometria-facial.html"
+    }
+   ],
+   "verificar_antes": "Só li o Canaltech (28/10, via resumo) e resumos de busca das demais; abrir a página oficial da Caixa. Fontes divergem: Android em beta desde julho, iOS em teste, outra diz que já está nas duas lojas. Dizer só o que a Caixa confirma. Não afirmar fim do Caixa Tem. Não citar golpe específico sem fonte (Serasa/Febraban/Caixa). Não mostrar dados de ninguém."
+  },
+  {
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "data": "2026-12-04",
+   "origem": "brasil",
+   "tipo": "longo",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "nota": 4,
+   "assunto": "Como usar o celular como webcam no OBS (Android e iPhone): passo a passo sem pagar nada",
+   "por_que_em_alta": "vidIQ (data/vidiq.json, 02/12): 'como usar o celular como webcam no obs', 15.016 buscas/mês, concorrência 29, nota 66 (atende nota >= 60 e concorrência <= 50). Termo irmão 'como usar o celular como webcam' tem 46.579 buscas/mês, concorrência 50, nota 62. Perene e fácil de mostrar em gravação de tela.",
+   "evidencias": [
+    "data/vidiq.json (termos 'como usar o celular como webcam no obs' e 'como usar o celular como webcam')"
+   ],
+   "angulo": "Resultado primeiro: em 6 minutos o celular vira webcam no OBS. Passos com gravação de tela do site oficial do OBS e das páginas de ajuda (Windows Câmera do celular / Link to Windows, Google, Apple Câmera de Continuidade). Erros comuns (cabo só de carga, driver, permissão da câmera) e para quem não serve (PC sem Wi-Fi e sem USB). Sem app milagroso nem instalar de site desconhecido.",
+   "fontes": [
+    {
+     "nome": "OBS Project (a conferir)",
+     "url": "https://obsproject.com/"
+    },
+    {
+     "nome": "Suporte Apple (a conferir)",
+     "url": "https://support.apple.com/pt-br"
+    },
+    {
+     "nome": "Ajuda do Google (a conferir)",
+     "url": "https://support.google.com/android/"
+    }
+   ],
+   "palavra_chave": "como usar o celular como webcam no obs",
+   "verificar_antes": "Conferir cada passo nas páginas oficiais (o método nativo varia por Windows, Android e iOS). Checar autocompletar do YouTube. Escolher métodos sem app pago; não recomendar app sem fonte. Pode usar ou não o produto de catálogo (suporte de celular/tripé) só se houver item ativo=sim."
+  },
+  {
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "data": "2026-12-03",
+   "origem": "gringo",
+   "tipo": "longo",
+   "quadro": "lafora",
+   "formato": "comparativo",
+   "nota": 3,
+   "assunto": "Fujifilm X-T6: a nova câmera de 40 MP do X Summit de Paris (02/12) chega ao Brasil? por quanto?",
+   "por_que_em_alta": "The Verge (02/12, via agregador) e Engadget cobrem o anúncio do X-T6, sucessor do X-T5 depois de 4 anos, com sensor novo de 40,2 MP. PetaPixel e Phototrend confirmaram o X Summit em Paris em 02/12. Sem termo medido no vidIQ e sem item de câmera no Google Trends BR de hoje: nota menor. Único lançamento global novo e oficial que achei nas últimas 24 h.",
+   "evidencias": [
+    "https://petapixel.com/2026/11/18/fujifilm-will-host-an-x-summit-in-paris-on-december-2/",
+    "https://phototrend.fr/2026/11/fujifilm-x-summit-paris-2026/",
+    "https://canaltech.com.br/produtos/fujifilm-x-t6-pode-surpreender-com-sensor-totalmente-novo-de-40-mp/"
+   ],
+   "angulo": "Resultado primeiro: o que muda do X-T5 para o X-T6 (sensor, foco, preço de lançamento) e se vale esperar ou comprar um X-T5/X-T30 III. Preço lá fora convertido com data, Brasil como estimativa (a X-T30 III saiu aqui por R$ 8.990 na loja oficial, segundo o Hardware.com.br). Alternativas do catálogo só se houver câmera ou acessório com ativo=sim.",
+   "fontes": [
+    {
+     "nome": "Fujifilm X (comunicado oficial, a conferir)",
+     "url": "https://www.fujifilm-x.com/global/"
+    },
+    {
+     "nome": "PetaPixel",
+     "url": "https://petapixel.com/2026/11/18/fujifilm-will-host-an-x-summit-in-paris-on-december-2/"
+    },
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/produtos/fujifilm-x-t6-pode-surpreender-com-sensor-totalmente-novo-de-40-mp/"
+    }
+   ],
+   "criterios_gringo": "1 sim (Verge, Engadget, PetaPixel); 2 parcial (preço BR desconhecido); 3 a verificar no YouTube BR; 4 a verificar (guia de câmeras?). 2 a 3 de 4.",
+   "verificar_antes": "NÃO li o comunicado oficial: tudo que sei do anúncio vem de resumo de busca e de um agregador. Abrir fujifilm-x.com e confirmar sensor (40,2 MP), preço US/EUR (vazamentos citavam 2.099, não confirmado), data de venda e se o Brasil é citado. Sem preço oficial, não gravar. Se não houver câmera no catálogo, fechar com 'veredito' sem produto. | 03/12 Produtor: fujifilm-x.com/global/products/cameras/x-t6 confirma 40,2 MP (pixels de fase), IBIS 8,0 stops, 8K/30p 4:2:2 10 bits, 21 simulações (nova FORTE CHROME), 2 slots SD, bateria NP-W255 (770 fotos Economy), 578 g. Página NÃO traz preço nem data de venda; Brasil não citado. Preço só se achar fonte oficial/imprensa (vazamentos 2.099 não valem)."
+  },
+  {
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "data": "2026-12-03",
+   "origem": "gringo",
+   "tipo": "short",
+   "quadro": "60s",
+   "formato": "explicador",
+   "nota": 3,
+   "assunto": "Spotify Wrapped (Retrospectiva) 2026: ainda sem data oficial; só gravar se sair hoje",
+   "por_que_em_alta": "Pelo histórico (2025 saiu em 03/12, segundo a Exame) a estreia cai entre 29/11 e 04/12. Nenhuma fonte desta busca confirma o lançamento de 2026 até agora; O Povo (27/11) e Fast Company Brasil só trazem dicas de preparação. Google Trends BR de hoje não tem 'spotify'. Reserva condicionada.",
+   "evidencias": [
+    "https://www.opovo.com.br/vidaearte/2026/11/27/spotify-wrapped-2026-saiba-como-personalizar-o-seu.html",
+    "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
+   ],
+   "angulo": "Só com anúncio no Newsroom do Spotify. Gancho: 'O Spotify liberou o seu ano em números, e dá para escolher o que mostrar'. Onde achar, o que a Retrospectiva conta e a janela de dados, e privacidade ao compartilhar. Sem exibir música de ninguém.",
+   "fontes": [
+    {
+     "nome": "Spotify Newsroom (a conferir)",
+     "url": "https://newsroom.spotify.com/tag/wrapped"
+    },
+    {
+     "nome": "O Povo",
+     "url": "https://www.opovo.com.br/vidaearte/2026/11/27/spotify-wrapped-2026-saiba-como-personalizar-o-seu.html"
+    }
+   ],
+   "verificar_antes": "Abrir o Newsroom: sem anúncio, descartar. Janela de dados de 2026 e data de estreia não confirmadas. Sem termo no vidIQ. | 03/12 Produtor: CONFIRMADO no Newsroom, 'Wrapped has arrived' em 02/12/2026 (newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/). Novidades: Sound Status (6 perfis, 18+), Listening Place (25 cenários), Audio Twin (outro país, 18+), Intro Track, Listening Receipts, Wrapped Party. Janela de dados não informada; Brasil não listado explicitamente (diz 'quase todos os mercados')."
+  },
+  {
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "nova",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "data": "2026-12-03",
+   "origem": "brasil",
+   "tipo": "short",
+   "quadro": "60s",
+   "formato": "curiosidade",
+   "nota": 3.5,
+   "assunto": "60s de aniversário: o primeiro SMS da história completa 34 anos hoje (03/12/1992), 'Merry Christmas', digitado num computador",
+   "por_que_em_alta": "Data exata é hoje. Vodafone, History.com e NPR contam o episódio. Não é notícia nova: serve de 60s se nenhuma notícia confirmada de hoje passar na checagem (lição de 30/11: só fato confirmado com efeito no dia a dia). Já existe como pauta Histórias Tech de 28/11.",
+   "evidencias": [
+    "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent",
+    "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message",
+    "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
+   ],
+   "angulo": "Gancho: 'Há 34 anos, alguém digitou Merry Christmas num computador e mandou para um celular, porque o celular não tinha teclado'. Fato confirmado, comentário seco, loop. Dizer 'segundo a Vodafone' e citar a divergência do 'test'.",
+   "fontes": [
+    {
+     "nome": "Vodafone",
+     "url": "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message"
+    },
+    {
+     "nome": "History.com",
+     "url": "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
+    },
+    {
+     "nome": "NPR",
+     "url": "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
+    }
+   ],
+   "verificar_antes": "Abrir as 3 fontes inteiras (só resumo de busca). Se for gravado como 60s, tirar a pauta Histórias de 28/11 da fila para não repetir."
+  },
+  {
+   "data": "2026-12-02",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "em_video",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "origem": "brasil",
+   "tipo": "short",
+   "quadro": "60s",
+   "formato": "noticia",
+   "nota": 3.5,
+   "assunto": "GTA 6 lidera o The Game Awards 2026 com 8 indicações, inclusive Jogo do Ano; cerimônia em 10/12",
+   "por_que_em_alta": "VGC (17/11), Shacknews, Dot Esports e Epic Games Store listam os indicados; GTA 6 foi lançado em 19/11 e entrou na lista mesmo depois do prazo. Nossas pautas de GTA 6 já deram vídeo; pergunta do público é 'ganha?'. Não é notícia de hoje: o gancho de 02/12 é a contagem para 10/12.",
+   "evidencias": [
+    "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/",
+    "https://store.epicgames.com/news/the-game-awards-2026-nominees",
+    "https://www.shacknews.com/article/151383/gta-6-the-game-awards-2026-nominations"
+   ],
+   "angulo": "Gancho com número: 'O GTA 6 concorre a 8 prêmios no The Game Awards, e saiu 3 semanas antes'. Os 6 indicados a Jogo do Ano, a categoria de desempenho, a regra de votação (90% júri, 10% público, segundo a VGC) e a pergunta: um jogo que acabou de sair já merece? Sem torcida.",
+   "fontes": [
+    {
+     "nome": "Video Games Chronicle",
+     "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/"
+    },
+    {
+     "nome": "Epic Games Store (lista de indicados)",
+     "url": "https://store.epicgames.com/news/the-game-awards-2026-nominees"
+    },
+    {
+     "nome": "The Game Awards (a conferir)",
+     "url": "https://thegameawards.com/"
+    }
+   ],
+   "verificar_antes": "Só resumo de busca. Confirmar no site oficial a data (10/12, quinta), os 6 indicados e o 8 de indicações; a VGC traz ano 2025 por erro no texto. Pode ser guardada para 09-10/12. Imagens: página de imprensa da Rockstar com crédito."
+  },
+  {
+   "data": "2026-12-02",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "status": "substituida",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "origem": "gringo",
+   "tipo": "short",
+   "quadro": "60s",
+   "formato": "explicador",
+   "nota": 3,
+   "assunto": "Spotify Wrapped 2026: previsto para hoje ou esta semana; como ver o seu e o que ele conta (sem data oficial confirmada)",
+   "por_que_em_alta": "Padrão histórico: estreia entre 29/11 e 4/12 (2025 foi em 3/12, segundo a Exame). Previsões apontam 2/12/2026, mas o Spotify não confirmou. Dá comentário e compartilhamento; sem termo medido no vidIQ.",
+   "evidencias": [
+    "https://www.techloy.com/spotify-wrapped-2026-release-date/",
+    "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
+   ],
+   "angulo": "Só gravar se o Spotify lançar. Gancho: 'O seu Wrapped chega hoje, mas ele só conta até meados de novembro'. Como achar no app, o que mostra, a privacidade do que compartilhar. Sem expor música de ninguém.",
+   "fontes": [
+    {
+     "nome": "Spotify Newsroom (a conferir)",
+     "url": "https://newsroom.spotify.com/tag/wrapped"
+    },
+    {
+     "nome": "Official Charts",
+     "url": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
+    }
+   ],
+   "verificar_antes": "Fontes são previsão, uma delas escrita com ajuda de IA. Abrir o newsroom: se não houver anúncio, descartar. Janela de dados de 2026 não confirmada. Reserva. | 03/12 Tendências: nova entrada de hoje.",
+   "criterios_gringo": "1 parcial; 2 sim; 3 a verificar; 4 não. Reserva."
+  }
+ ]
 }
