@@ -63,7 +63,7 @@
     },
     "seg_publicador": {
       "status": "ok",
-      "tarefa": "Publiquei: botão T do DR (13/12 12:15); 21 vídeos reprovados pelo conferente"
+      "tarefa": "Publiquei: Aposto que você nunca usou um extintor (16/12 12:15)"
     },
     "marketing": {
       "status": "ok",
@@ -81,11 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-04",
-      "agente": "pesquisador",
-      "texto": "5 notícias de hoje e 6 pautas novas na fila."
-    },
     {
       "data": "2026-12-04",
       "agente": "redator",
@@ -380,6 +375,11 @@
       "data": "2026-12-15",
       "agente": "seg_testador",
       "texto": "Testando gancho × duração: 1 vídeo medido (DR, 132 views), sem vencedor ainda"
+    },
+    {
+      "data": "2026-12-15",
+      "agente": "seg_publicador",
+      "texto": "Publiquei: Aposto que você nunca usou um extintor (16/12 12:15)"
     }
   ]
 }

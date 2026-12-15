@@ -708,7 +708,7 @@
   },
   {
    "slug": "extintor-como-usar",
-   "status": "produzido",
+   "status": "publicado",
    "produzido": "2026-12-15",
    "release": "segura-2026-12-15",
    "voz": "gemini:Orus",
@@ -716,7 +716,8 @@
     "gancho": "desafio",
     "duracao": "medio",
     "legenda": "curta",
-    "hashtags": "poucas"
+    "hashtags": "poucas",
+    "horario": "12:15"
    }
   },
   {
