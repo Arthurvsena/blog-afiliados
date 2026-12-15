@@ -708,11 +708,32 @@
   },
   {
    "slug": "extintor-como-usar",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-15",
+   "release": "segura-2026-12-15",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "desafio",
+    "duracao": "medio",
+    "legenda": "curta",
+    "hashtags": "poucas"
+   }
   },
   {
    "slug": "botijao-troca-fogao-aceso",
-   "status": "pronto"
+   "status": "revisar",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "erro_chocante",
+    "duracao": "curto",
+    "legenda": "pergunta",
+    "hashtags": "nicho"
+   },
+   "motivo": [
+    "cenas 4, 5, 7 e 10: a fala cita mangueira e regulador (tema central e do CTA), mas nenhuma cena desenha mangueira ou regulador",
+    "só há botijão e fogão. Na cena 7 a etiqueta '2. Mangueira e regulador' aponta para o corpo do botijão, sem peça nenhuma. Na cena 5 a fala diz que o gás escapa e o quadro não mostra vazamento de mangueira nem regulador, só o personagem caído. Conserto: pôr objeto mangueira/regulador ligado ao botijão (cenas 4, 5, 7, 8) e apontar a etiqueta da cena 7 e o alvo da cena 4 para essa peça",
+    "mostrar o vazamento na cena 5. Aviso: 55 s, abaixo de 1 min (sem Recompensas)."
+   ]
   },
   {
    "slug": "escada-carregando-caixa",
