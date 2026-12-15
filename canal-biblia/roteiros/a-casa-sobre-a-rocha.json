@@ -1,0 +1,166 @@
+{
+ "slug": "a-casa-sobre-a-rocha",
+ "titulo": "Duas casas, a mesma tempestade… só uma ficou de pé",
+ "referencia": "Mateus 7",
+ "heroi": {
+  "nome": "Jesus",
+  "cores": [
+   "#e8dcc0",
+   "#3f7f9c",
+   "#c9a45a",
+   "#7a5a3c"
+  ]
+ },
+ "hashtags": [
+  "jesus",
+  "historiasdabiblia",
+  "biblia",
+  "fe",
+  "shorts"
+ ],
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {
+   "fala": "Duas casas. A mesma tempestade. Só uma ficou de pé.",
+   "cenario": "campo",
+   "hora": "dia",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "pedra",
+     "x": 300,
+     "escala": 2
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 760,
+     "olhar": -1,
+     "cor": "#3a2a22"
+    }
+   ]
+  },
+  {
+   "fala": "Jesus ensinava a multidão numa montanha. E contou uma história simples sobre duas casas.",
+   "cenario": "monte",
+   "hora": "dia",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 420,
+     "veste": "branca",
+     "olhar": 1,
+     "pose": "apontando"
+    },
+    {
+     "tipo": "multidao",
+     "x": 780,
+     "plano": "fundo",
+     "n": 8,
+     "olhar": -1,
+     "pose": "sentado"
+    }
+   ]
+  },
+  {
+   "fala": "Um homem prudente construiu a sua casa sobre a rocha. Era um trabalho duro e lento.",
+   "cenario": "monte",
+   "hora": "dia",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 540,
+     "pose": "andando"
+    }
+   ]
+  },
+  {
+   "fala": "Outro homem construiu a sua casa sobre a areia. Era mais fácil e mais rápido.",
+   "cenario": "deserto",
+   "hora": "dia",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 540,
+     "pose": "andando"
+    }
+   ]
+  },
+  {
+   "fala": "Então veio a chuva. Vieram as enchentes. E os ventos sopraram com toda a força.",
+   "cenario": "mar",
+   "hora": "noite",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "barco",
+     "x": 540,
+     "plano": "fundo"
+    }
+   ],
+   "tempestade": true,
+   "tremor": true,
+   "efeitos": [
+    "raios"
+   ]
+  },
+  {
+   "fala": "A casa sobre a areia caiu. E foi grande a sua queda.",
+   "cenario": "deserto",
+   "hora": "noite",
+   "camera": "zoom_forte",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 540,
+     "pose": "ajoelhado",
+     "olhar": 1
+    }
+   ],
+   "tempestade": true,
+   "tremor": true
+  },
+  {
+   "fala": "Mas a casa sobre a rocha não caiu. Ficou firme, porque estava fundada na rocha.",
+   "cenario": "monte",
+   "hora": "amanhecer",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "veste": "branca",
+     "pose": "bracos_erguidos"
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Quem ouve estas minhas palavras e as pratica é como um homem prudente que construiu a sua casa sobre a rocha.",
+   "versiculo": true,
+   "texto_tela": "Mateus 7:24",
+   "cenario": "ceu",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "plano": "fundo",
+     "x": 540,
+     "dy": 260,
+     "escala": 1.4,
+     "pose": "bracos_erguidos",
+     "veste": "branca"
+    }
+   ]
+  }
+ ],
+ "descricao": "Duas casas, a mesma tempestade… só uma ficou de pé. Mateus 7 em menos de 1 minuto.\n\n\"Quem ouve estas minhas palavras e as pratica é como um homem prudente que construiu a sua casa sobre a rocha.\" (Mateus 7:24)"
+}

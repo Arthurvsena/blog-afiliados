@@ -1,0 +1,184 @@
+{
+ "slug": "jaco-e-esau-o-prato-de-lentilhas",
+ "titulo": "Ele vendeu a coisa mais valiosa que tinha… por um prato de comida",
+ "referencia": "Gênesis 25",
+ "heroi": {
+  "nome": "Jacó",
+  "cores": [
+   "#2f5f7a",
+   "#d9a441",
+   "#8a3b3b",
+   "#efe2c0"
+  ]
+ },
+ "hashtags": [
+  "jaco",
+  "historiasdabiblia",
+  "biblia",
+  "fe",
+  "shorts"
+ ],
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {
+   "fala": "Ele vendeu a coisa mais valiosa que tinha por um prato de comida.",
+   "cenario": "campo",
+   "hora": "por_do_sol",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 300,
+     "olhar": 1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 760,
+     "olhar": -1,
+     "cor": "#3a2a22"
+    }
+   ]
+  },
+  {
+   "fala": "Isaque tinha dois filhos gêmeos: Esaú e Jacó. E o mais velho tinha a primogenitura, o direito de herdeiro.",
+   "cenario": "campo",
+   "hora": "dia",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 300,
+     "olhar": 1
+    },
+    {
+     "tipo": "heroi",
+     "x": 760,
+     "olhar": -1
+    }
+   ]
+  },
+  {
+   "fala": "Um dia, Jacó estava cozinhando um guisado. Esaú chegou do campo, cansado e com muita fome.",
+   "cenario": "interior",
+   "hora": "por_do_sol",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 300,
+     "olhar": 1
+    },
+    {
+     "tipo": "fogo",
+     "x": 560,
+     "plano": "fundo"
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 800,
+     "olhar": -1,
+     "pose": "andando"
+    }
+   ]
+  },
+  {
+   "fala": "Dá-me um pouco desse guisado vermelho, pediu Esaú. E Jacó respondeu: primeiro, vende-me a tua primogenitura.",
+   "cenario": "interior",
+   "hora": "por_do_sol",
+   "camera": "zoom_forte",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 320,
+     "olhar": 1,
+     "pose": "apontando"
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 760,
+     "olhar": -1
+    }
+   ]
+  },
+  {
+   "fala": "Esaú disse: estou quase morrendo. De que me serve a primogenitura?",
+   "cenario": "interior",
+   "hora": "noite",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 540,
+     "pose": "ajoelhado",
+     "olhar": 1
+    }
+   ]
+  },
+  {
+   "fala": "Ele jurou. Vendeu tudo por um prato de lentilhas, pão e uma bebida.",
+   "cenario": "interior",
+   "hora": "por_do_sol",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 300,
+     "olhar": 1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 760,
+     "olhar": -1,
+     "pose": "sentado"
+    },
+    {
+     "tipo": "mesa",
+     "x": 540,
+     "plano": "fundo"
+    }
+   ],
+   "texto_tela": "1 prato",
+   "contar": false
+  },
+  {
+   "fala": "Esaú comeu, bebeu, levantou-se e foi embora. Pela fome de um momento, perdeu o que era para a vida inteira.",
+   "cenario": "deserto",
+   "hora": "noite",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 300,
+     "anda_ate": 800,
+     "pose": "andando",
+     "olhar": 1
+    }
+   ]
+  },
+  {
+   "fala": "Assim, Esaú desprezou a sua primogenitura.",
+   "versiculo": true,
+   "texto_tela": "Gênesis 25:34",
+   "cenario": "ceu",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "plano": "fundo",
+     "x": 540,
+     "dy": 260,
+     "escala": 1.4,
+     "pose": "bracos_erguidos"
+    }
+   ]
+  }
+ ],
+ "descricao": "Ele vendeu a coisa mais valiosa que tinha… por um prato de comida. Gênesis 25 em menos de 1 minuto.\n\n\"Assim, Esaú desprezou a sua primogenitura.\" (Gênesis 25:34)"
+}

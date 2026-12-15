@@ -1,0 +1,180 @@
+{
+ "slug": "a-agua-que-saiu-da-rocha",
+ "titulo": "O povo estava morrendo de sede no deserto… e Deus mandou ele bater numa rocha",
+ "referencia": "Êxodo 17",
+ "heroi": {
+  "nome": "Moisés",
+  "cores": [
+   "#3a5f8a",
+   "#d9a441",
+   "#8a4a2e",
+   "#efe2c0"
+  ]
+ },
+ "hashtags": [
+  "moises",
+  "historiasdabiblia",
+  "biblia",
+  "fe",
+  "shorts"
+ ],
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {
+   "fala": "O povo estava morrendo de sede. E Deus mandou Moisés bater numa rocha.",
+   "cenario": "deserto",
+   "hora": "dia",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 300,
+     "olhar": 1,
+     "pose": "apontando"
+    },
+    {
+     "tipo": "pedra",
+     "x": 760,
+     "escala": 3
+    }
+   ]
+  },
+  {
+   "fala": "Israel acampou em Refidim, no deserto. E ali não havia água para o povo beber.",
+   "cenario": "deserto",
+   "hora": "dia",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "multidao",
+     "x": 300,
+     "n": 9,
+     "pose": "ajoelhado"
+    }
+   ],
+   "efeitos": [
+    "sem_poeira"
+   ]
+  },
+  {
+   "fala": "O povo reclamou de Moisés: nos trouxe aqui para morrermos de sede, nós, os nossos filhos e os nossos animais!",
+   "cenario": "deserto",
+   "hora": "dia",
+   "camera": "zoom_forte",
+   "elementos": [
+    {
+     "tipo": "multidao",
+     "x": 300,
+     "n": 8,
+     "olhar": 1,
+     "pose": "apontando"
+    },
+    {
+     "tipo": "heroi",
+     "x": 800,
+     "olhar": -1
+    }
+   ],
+   "tremor": true
+  },
+  {
+   "fala": "Moisés clamou ao Senhor: o que vou fazer com este povo? Eles estão quase me apedrejando.",
+   "cenario": "deserto",
+   "hora": "por_do_sol",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "pose": "orando"
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "O Senhor respondeu: leve alguns líderes, pegue o seu cajado e bata na rocha em Horebe. Eu estarei ali.",
+   "cenario": "monte",
+   "hora": "por_do_sol",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 300,
+     "olhar": 1,
+     "pose": "andando",
+     "anda_ate": 520
+    },
+    {
+     "tipo": "pedra",
+     "x": 800,
+     "escala": 3
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Moisés bateu na rocha diante dos líderes de Israel.",
+   "cenario": "monte",
+   "hora": "dia",
+   "camera": "zoom_forte",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 330,
+     "olhar": 1,
+     "pose": "bracos_erguidos"
+    },
+    {
+     "tipo": "pedra",
+     "x": 760,
+     "escala": 3
+    }
+   ],
+   "tremor": true
+  },
+  {
+   "fala": "E da rocha saiu água. O povo bebeu, e a sede acabou.",
+   "cenario": "deserto",
+   "hora": "amanhecer",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "multidao",
+     "x": 400,
+     "n": 10,
+     "pose": "bracos_erguidos"
+    },
+    {
+     "tipo": "heroi",
+     "x": 820,
+     "olhar": -1
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Ferirás a rocha, e dela sairá água, e o povo beberá.",
+   "versiculo": true,
+   "texto_tela": "Êxodo 17:6",
+   "cenario": "ceu",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "plano": "fundo",
+     "x": 540,
+     "dy": 260,
+     "escala": 1.4,
+     "pose": "bracos_erguidos"
+    }
+   ]
+  }
+ ],
+ "descricao": "O povo estava morrendo de sede no deserto… e Deus mandou ele bater numa rocha. Êxodo 17 em menos de 1 minuto.\n\n\"Ferirás a rocha, e dela sairá água, e o povo beberá.\" (Êxodo 17:6)"
+}

@@ -1,0 +1,222 @@
+{
+ "slug": "eliseu-e-o-azeite-da-viuva",
+ "titulo": "Ela só tinha uma botija de azeite… e o azeite não acabava",
+ "referencia": "2 Reis 4",
+ "heroi": {
+  "nome": "Eliseu",
+  "cores": [
+   "#3f6a5a",
+   "#d9a441",
+   "#8a4a3a",
+   "#efe4c8"
+  ]
+ },
+ "hashtags": [
+  "eliseu",
+  "historiasdabiblia",
+  "biblia",
+  "fe",
+  "shorts"
+ ],
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {
+   "fala": "Ela só tinha uma botija de azeite. E o azeite não parava de sair.",
+   "cenario": "interior",
+   "hora": "por_do_sol",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "mulher",
+     "x": 330,
+     "olhar": 1,
+     "pose": "apontando"
+    },
+    {
+     "tipo": "cesto",
+     "x": 760,
+     "escala": 1.2
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Uma viúva estava desesperada. Ela devia dinheiro, e o credor ia levar os seus dois filhos como escravos.",
+   "cenario": "interior",
+   "hora": "noite",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "mulher",
+     "x": 330,
+     "olhar": 1,
+     "pose": "ajoelhado"
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "crianca",
+     "x": 700,
+     "olhar": -1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "crianca",
+     "x": 860,
+     "olhar": -1
+    }
+   ]
+  },
+  {
+   "fala": "Ela pediu ajuda ao profeta Eliseu. O que você tem em casa?, ele perguntou. Nada, só uma botija de azeite.",
+   "cenario": "interior",
+   "hora": "dia",
+   "camera": "zoom_forte",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "mulher",
+     "x": 330,
+     "olhar": 1
+    },
+    {
+     "tipo": "heroi",
+     "x": 760,
+     "olhar": -1,
+     "pose": "apontando"
+    }
+   ]
+  },
+  {
+   "fala": "Vá pedir emprestadas aos vizinhos muitas vasilhas vazias, disse Eliseu. E não peça poucas.",
+   "cenario": "cidade",
+   "hora": "dia",
+   "camera": "direita",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "mulher",
+     "x": 200,
+     "pose": "andando",
+     "anda_ate": 600,
+     "olhar": 1
+    },
+    {
+     "tipo": "multidao",
+     "x": 820,
+     "plano": "fundo",
+     "n": 4,
+     "olhar": -1
+    }
+   ]
+  },
+  {
+   "fala": "Depois, entre em casa, feche a porta e comece a encher todas elas.",
+   "cenario": "interior",
+   "hora": "noite",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "mulher",
+     "x": 330,
+     "olhar": 1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "crianca",
+     "x": 700,
+     "olhar": -1
+    },
+    {
+     "tipo": "cesto",
+     "x": 860
+    }
+   ]
+  },
+  {
+   "fala": "Ela derramou o azeite. Uma vasilha encheu. Depois outra. E mais outra. Até que não havia mais nenhuma vazia.",
+   "cenario": "interior",
+   "hora": "por_do_sol",
+   "camera": "zoom_forte",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "mulher",
+     "x": 330,
+     "olhar": 1,
+     "pose": "apontando"
+    },
+    {
+     "tipo": "cesto",
+     "x": 640,
+     "escala": 1.2
+    },
+    {
+     "tipo": "cesto",
+     "x": 860,
+     "escala": 1.2
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Só então o azeite parou. Ela vendeu tudo, pagou a dívida e os filhos ficaram com ela.",
+   "cenario": "interior",
+   "hora": "amanhecer",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "mulher",
+     "x": 330,
+     "olhar": 1,
+     "pose": "bracos_erguidos"
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "crianca",
+     "x": 620,
+     "olhar": 1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "crianca",
+     "x": 760,
+     "olhar": 1
+    },
+    {
+     "tipo": "heroi",
+     "x": 900,
+     "olhar": -1
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Vai, vende o azeite e paga a tua dívida; e tu e teus filhos vivei do resto.",
+   "versiculo": true,
+   "texto_tela": "2 Reis 4:7",
+   "cenario": "ceu",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "plano": "fundo",
+     "x": 540,
+     "dy": 260,
+     "escala": 1.4,
+     "pose": "bracos_erguidos"
+    }
+   ]
+  }
+ ],
+ "descricao": "Ela só tinha uma botija de azeite… e o azeite não acabava. 2 Reis 4 em menos de 1 minuto.\n\n\"Vai, vende o azeite e paga a tua dívida; e tu e teus filhos vivei do resto.\" (2 Reis 4:7)"
+}

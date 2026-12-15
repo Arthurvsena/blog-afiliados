@@ -1,0 +1,178 @@
+{
+ "slug": "calebe-e-o-monte-aos-85-anos",
+ "titulo": "Aos 85 anos, ele pediu o monte mais difícil de conquistar",
+ "referencia": "Josué 14",
+ "heroi": {
+  "nome": "Calebe",
+  "cores": [
+   "#7a3f2e",
+   "#d8a840",
+   "#3a6a5a",
+   "#eee0be"
+  ]
+ },
+ "hashtags": [
+  "calebe",
+  "historiasdabiblia",
+  "biblia",
+  "fe",
+  "shorts"
+ ],
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {
+   "fala": "Aos 85 anos, ele pediu a montanha mais difícil de conquistar.",
+   "cenario": "monte",
+   "hora": "dia",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "variante": "idoso",
+     "olhar": 1,
+     "pose": "apontando"
+    }
+   ],
+   "texto_tela": "85 anos"
+  },
+  {
+   "fala": "Quarenta e cinco anos antes, Moisés tinha enviado doze homens para espiar a terra prometida.",
+   "cenario": "deserto",
+   "hora": "dia",
+   "camera": "direita",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 160,
+     "pose": "andando",
+     "anda_ate": 500,
+     "olhar": 1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 320,
+     "pose": "andando",
+     "anda_ate": 660,
+     "olhar": 1
+    }
+   ]
+  },
+  {
+   "fala": "Dez espiões voltaram com medo e fizeram o povo desanimar. Mas Calebe seguiu o Senhor de todo o coração.",
+   "cenario": "deserto",
+   "hora": "por_do_sol",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 300,
+     "olhar": 1,
+     "pose": "ajoelhado"
+    },
+    {
+     "tipo": "heroi",
+     "x": 780,
+     "olhar": -1,
+     "pose": "bracos_erguidos"
+    }
+   ]
+  },
+  {
+   "fala": "Moisés prometeu a Calebe: a terra que seus pés pisaram será sua e dos seus filhos.",
+   "cenario": "monte",
+   "hora": "por_do_sol",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "idoso",
+     "x": 320,
+     "olhar": 1,
+     "pose": "apontando"
+    },
+    {
+     "tipo": "heroi",
+     "x": 760,
+     "olhar": -1
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Os anos passaram. O povo foi conquistando a terra. E Calebe esperou todo esse tempo.",
+   "cenario": "campo",
+   "hora": "dia",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "variante": "idoso",
+     "olhar": 1
+    }
+   ]
+  },
+  {
+   "fala": "Então ele foi até Josué e disse: o Senhor me manteve vivo. Estou tão forte hoje como quando Moisés me enviou.",
+   "cenario": "campo",
+   "hora": "por_do_sol",
+   "camera": "zoom_forte",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 330,
+     "variante": "idoso",
+     "olhar": 1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "idoso",
+     "x": 760,
+     "olhar": -1
+    }
+   ]
+  },
+  {
+   "fala": "Agora me dê este monte, onde vivem gigantes. Se o Senhor estiver comigo, eu os expulsarei.",
+   "cenario": "monte",
+   "hora": "amanhecer",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "variante": "idoso",
+     "pose": "bracos_erguidos"
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Dá-me, pois, este monte de que o Senhor falou naquele dia.",
+   "versiculo": true,
+   "texto_tela": "Josué 14:12",
+   "cenario": "ceu",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "plano": "fundo",
+     "x": 540,
+     "dy": 260,
+     "escala": 1.4,
+     "pose": "bracos_erguidos",
+     "variante": "idoso"
+    }
+   ]
+  }
+ ],
+ "descricao": "Aos 85 anos, ele pediu o monte mais difícil de conquistar. Josué 14 em menos de 1 minuto.\n\n\"Dá-me, pois, este monte de que o Senhor falou naquele dia.\" (Josué 14:12)"
+}

@@ -1,0 +1,192 @@
+{
+ "slug": "elias-e-a-viuva-de-sarepta",
+ "titulo": "Ela ia preparar a última refeição… e um profeta pediu que ela servisse ele primeiro",
+ "referencia": "1 Reis 17",
+ "heroi": {
+  "nome": "Elias",
+  "cores": [
+   "#6b4a2e",
+   "#d9a441",
+   "#3f6f7a",
+   "#efe2c0"
+  ]
+ },
+ "hashtags": [
+  "elias",
+  "historiasdabiblia",
+  "biblia",
+  "fe",
+  "shorts"
+ ],
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {
+   "fala": "Ela ia preparar a última refeição da vida dela. E um desconhecido pediu que ela servisse ele primeiro.",
+   "cenario": "deserto",
+   "hora": "por_do_sol",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 300,
+     "olhar": 1,
+     "pose": "apontando"
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "mulher",
+     "x": 760,
+     "olhar": -1
+    }
+   ]
+  },
+  {
+   "fala": "Havia uma grande seca na terra. O Senhor mandou Elias para uma cidade chamada Sarepta.",
+   "cenario": "deserto",
+   "hora": "dia",
+   "camera": "direita",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 160,
+     "pose": "andando",
+     "anda_ate": 600,
+     "olhar": 1
+    }
+   ],
+   "efeitos": [
+    "sem_poeira"
+   ]
+  },
+  {
+   "fala": "Na porta da cidade, ele encontrou uma viúva juntando gravetos. Elias pediu água e um pedaço de pão.",
+   "cenario": "cidade",
+   "hora": "dia",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 300,
+     "olhar": 1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "mulher",
+     "x": 760,
+     "olhar": -1,
+     "pose": "andando"
+    }
+   ]
+  },
+  {
+   "fala": "Ela respondeu: só tenho um punhado de farinha e um pouco de azeite. Depois, eu e meu filho vamos morrer.",
+   "cenario": "interior",
+   "hora": "noite",
+   "camera": "zoom_forte",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "mulher",
+     "x": 330,
+     "olhar": 1,
+     "pose": "ajoelhado"
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "crianca",
+     "x": 760,
+     "olhar": -1
+    }
+   ]
+  },
+  {
+   "fala": "Não tenha medo, disse Elias. Faça primeiro um pãozinho para mim. A farinha não vai acabar.",
+   "cenario": "interior",
+   "hora": "por_do_sol",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 300,
+     "olhar": 1,
+     "pose": "apontando"
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "mulher",
+     "x": 760,
+     "olhar": -1
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Ela obedeceu. Deu o que tinha, sem saber o que vinha depois.",
+   "cenario": "interior",
+   "hora": "por_do_sol",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "mulher",
+     "x": 540,
+     "olhar": 1
+    },
+    {
+     "tipo": "fogo",
+     "x": 760,
+     "plano": "fundo"
+    }
+   ]
+  },
+  {
+   "fala": "E a farinha e o azeite duraram muitos dias. Nunca faltou comida naquela casa.",
+   "cenario": "interior",
+   "hora": "amanhecer",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "mulher",
+     "x": 300,
+     "olhar": 1,
+     "pose": "bracos_erguidos"
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "crianca",
+     "x": 560,
+     "olhar": 1
+    },
+    {
+     "tipo": "heroi",
+     "x": 800,
+     "olhar": -1
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "A farinha da panela não se acabou, e o azeite da botija não faltou, segundo a palavra do Senhor.",
+   "versiculo": true,
+   "texto_tela": "1 Reis 17:16",
+   "cenario": "ceu",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "plano": "fundo",
+     "x": 540,
+     "dy": 260,
+     "escala": 1.4,
+     "pose": "bracos_erguidos"
+    }
+   ]
+  }
+ ],
+ "descricao": "Ela ia preparar a última refeição… e um profeta pediu que ela servisse ele primeiro. 1 Reis 17 em menos de 1 minuto.\n\n\"A farinha da panela não se acabou, e o azeite da botija não faltou, segundo a palavra do Senhor.\" (1 Reis 17:16)"
+}

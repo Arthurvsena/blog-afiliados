@@ -1,0 +1,182 @@
+{
+ "slug": "maria-e-o-anjo-gabriel",
+ "titulo": "Uma jovem de Nazaré recebeu uma notícia que nenhuma mulher esperava",
+ "referencia": "Lucas 1",
+ "heroi": {
+  "nome": "Maria",
+  "cores": [
+   "#3a6f9a",
+   "#e8d08a",
+   "#8a4a6a",
+   "#f3ead2"
+  ]
+ },
+ "hashtags": [
+  "maria",
+  "historiasdabiblia",
+  "biblia",
+  "fe",
+  "shorts"
+ ],
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {
+   "fala": "Uma jovem de Nazaré recebeu a notícia mais impossível da história.",
+   "cenario": "interior",
+   "hora": "dia",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 330,
+     "variante": "mulher",
+     "olhar": 1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "anjo",
+     "x": 760,
+     "olhar": -1
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Maria era uma jovem simples de Nazaré, prometida em casamento a um homem chamado José.",
+   "cenario": "cidade",
+   "hora": "dia",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "variante": "mulher",
+     "olhar": 1,
+     "pose": "andando"
+    }
+   ]
+  },
+  {
+   "fala": "Um dia, o anjo Gabriel apareceu e disse: Salve, Maria! O Senhor está contigo. Ela ficou muito perturbada.",
+   "cenario": "interior",
+   "hora": "dia",
+   "camera": "zoom_forte",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 330,
+     "variante": "mulher",
+     "olhar": 1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "anjo",
+     "x": 760,
+     "olhar": -1
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Não tenha medo, disse o anjo. Você vai dar à luz um filho e vai chamá-lo de Jesus. Ele será grande.",
+   "cenario": "interior",
+   "hora": "dia",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "anjo",
+     "x": 700,
+     "olhar": -1,
+     "pose": "apontando"
+    },
+    {
+     "tipo": "heroi",
+     "x": 300,
+     "variante": "mulher",
+     "olhar": 1
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Como isso vai acontecer?, perguntou Maria. O Espírito Santo virá sobre você, respondeu o anjo.",
+   "cenario": "interior",
+   "hora": "noite",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 330,
+     "variante": "mulher",
+     "olhar": 1,
+     "pose": "ajoelhado"
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "anjo",
+     "x": 760,
+     "olhar": -1
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Maria poderia ter dito não. Mas ela respondeu: eis aqui a serva do Senhor. Que aconteça como o senhor disse.",
+   "cenario": "interior",
+   "hora": "amanhecer",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "variante": "mulher",
+     "pose": "orando"
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "E o anjo se foi. A história do mundo nunca mais seria a mesma.",
+   "cenario": "ceu",
+   "hora": "noite",
+   "camera": "sobe",
+   "elementos": [
+    {
+     "tipo": "estrela",
+     "x": 540,
+     "altura": 500
+    }
+   ]
+  },
+  {
+   "fala": "Porque para Deus nada é impossível.",
+   "versiculo": true,
+   "texto_tela": "Lucas 1:37",
+   "cenario": "ceu",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "plano": "fundo",
+     "x": 540,
+     "dy": 260,
+     "escala": 1.4,
+     "pose": "bracos_erguidos",
+     "variante": "mulher"
+    }
+   ]
+  }
+ ],
+ "descricao": "Uma jovem de Nazaré recebeu uma notícia que nenhuma mulher esperava. Lucas 1 em menos de 1 minuto.\n\n\"Porque para Deus nada é impossível.\" (Lucas 1:37)"
+}

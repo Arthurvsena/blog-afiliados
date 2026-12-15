@@ -1,0 +1,194 @@
+{
+ "slug": "raabe-e-os-espias",
+ "titulo": "Dois espiões estavam sendo caçados… e uma mulher escondeu eles no telhado",
+ "referencia": "Josué 2",
+ "heroi": {
+  "nome": "Raabe",
+  "cores": [
+   "#a8403a",
+   "#e0b24a",
+   "#3b6f8a",
+   "#f0e4c4"
+  ]
+ },
+ "hashtags": [
+  "raabe",
+  "historiasdabiblia",
+  "biblia",
+  "fe",
+  "shorts"
+ ],
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {
+   "fala": "Dois espiões estavam sendo caçados em Jericó. E uma mulher escondeu eles no telhado.",
+   "cenario": "cidade",
+   "hora": "noite",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "variante": "mulher",
+     "olhar": 1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 800,
+     "plano": "fundo",
+     "olhar": -1,
+     "cor": "#2a2a3a"
+    }
+   ]
+  },
+  {
+   "fala": "Josué enviou dois homens para espiar a terra. Eles entraram na casa de uma mulher chamada Raabe.",
+   "cenario": "cidade",
+   "hora": "noite",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 300,
+     "pose": "andando",
+     "anda_ate": 420,
+     "olhar": 1
+    },
+    {
+     "tipo": "heroi",
+     "x": 760,
+     "variante": "mulher",
+     "olhar": -1
+    }
+   ]
+  },
+  {
+   "fala": "O rei de Jericó descobriu e mandou soldados atrás deles. Os soldados bateram na porta dela.",
+   "cenario": "cidade",
+   "hora": "noite",
+   "camera": "zoom_forte",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "soldado",
+     "x": 300,
+     "olhar": 1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "soldado",
+     "x": 460,
+     "olhar": 1
+    },
+    {
+     "tipo": "heroi",
+     "x": 780,
+     "variante": "mulher",
+     "olhar": -1
+    }
+   ],
+   "tremor": true
+  },
+  {
+   "fala": "Raabe mentiu para proteger os dois. Eles já foram embora, disse. E escondeu os espiões entre talos de linho, no terraço.",
+   "cenario": "cidade",
+   "hora": "noite",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "variante": "mulher",
+     "pose": "apontando"
+    }
+   ]
+  },
+  {
+   "fala": "Ela disse: eu sei que o Senhor deu esta terra a vocês. Jericó inteira está com medo.",
+   "cenario": "interior",
+   "hora": "noite",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 330,
+     "variante": "mulher",
+     "olhar": 1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 760,
+     "olhar": -1
+    }
+   ]
+  },
+  {
+   "fala": "Em troca, pediu uma coisa: poupem a minha família quando vocês voltarem.",
+   "cenario": "interior",
+   "hora": "amanhecer",
+   "camera": "zoom_forte",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 330,
+     "variante": "mulher",
+     "olhar": 1,
+     "pose": "ajoelhado"
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 760,
+     "olhar": -1
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Eles prometeram. E ela amarrou um cordão vermelho na janela. Aquela casa ia ser salva.",
+   "cenario": "cidade",
+   "hora": "amanhecer",
+   "camera": "sobe",
+   "elementos": [
+    {
+     "tipo": "muralha",
+     "x": 540
+    },
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "variante": "mulher",
+     "dy": -40,
+     "plano": "fundo",
+     "escala": 0.9
+    }
+   ],
+   "texto_tela": "Cordão vermelho",
+   "contar": false
+  },
+  {
+   "fala": "O Senhor, vosso Deus, é Deus em cima nos céus e embaixo na terra.",
+   "versiculo": true,
+   "texto_tela": "Josué 2:11",
+   "cenario": "ceu",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "plano": "fundo",
+     "x": 540,
+     "dy": 260,
+     "escala": 1.4,
+     "pose": "bracos_erguidos",
+     "variante": "mulher"
+    }
+   ]
+  }
+ ],
+ "descricao": "Dois espiões estavam sendo caçados… e uma mulher escondeu eles no telhado. Josué 2 em menos de 1 minuto.\n\n\"O Senhor, vosso Deus, é Deus em cima nos céus e embaixo na terra.\" (Josué 2:11)"
+}

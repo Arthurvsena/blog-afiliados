@@ -1,0 +1,177 @@
+{
+ "slug": "josue-e-o-sol-parado",
+ "titulo": "Ele deu uma ordem ao sol… e o sol obedeceu",
+ "referencia": "Josué 10",
+ "heroi": {
+  "nome": "Josué",
+  "cores": [
+   "#6a3a2e",
+   "#e0b040",
+   "#2e6a7a",
+   "#efe0b8"
+  ]
+ },
+ "hashtags": [
+  "josue",
+  "historiasdabiblia",
+  "biblia",
+  "fe",
+  "shorts"
+ ],
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {
+   "fala": "Ele deu uma ordem ao sol. E o sol obedeceu.",
+   "cenario": "deserto",
+   "hora": "dia",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "pose": "bracos_erguidos"
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Cinco reis inimigos atacaram Gibeão, que tinha feito paz com Israel. Os gibeonitas pediram socorro a Josué.",
+   "cenario": "cidade",
+   "hora": "dia",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "muralha",
+     "x": 540
+    },
+    {
+     "tipo": "multidao",
+     "x": 300,
+     "plano": "fundo",
+     "n": 6,
+     "olhar": 1,
+     "pose": "bracos_erguidos"
+    }
+   ]
+  },
+  {
+   "fala": "Josué marchou a noite inteira com o seu exército e caiu de surpresa sobre os inimigos.",
+   "cenario": "deserto",
+   "hora": "noite",
+   "camera": "direita",
+   "elementos": [
+    {
+     "tipo": "multidao",
+     "x": 300,
+     "n": 8,
+     "variante": "soldado",
+     "pose": "andando",
+     "anda_ate": 700
+    },
+    {
+     "tipo": "heroi",
+     "x": 180,
+     "pose": "andando",
+     "anda_ate": 560
+    }
+   ]
+  },
+  {
+   "fala": "O Senhor fez cair do céu grandes pedras de gelo sobre os inimigos. Mas o dia estava acabando.",
+   "cenario": "deserto",
+   "hora": "por_do_sol",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "multidao",
+     "x": 540,
+     "plano": "fundo",
+     "n": 7,
+     "variante": "soldado",
+     "treme": true
+    }
+   ],
+   "efeitos": [
+    "fogo_do_ceu"
+   ],
+   "tremor": true
+  },
+  {
+   "fala": "Josué precisava de mais luz para vencer. Então, diante de todo o povo, ele disse: sol, para em Gibeão!",
+   "cenario": "deserto",
+   "hora": "por_do_sol",
+   "camera": "zoom_forte",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "pose": "bracos_erguidos"
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "E o sol parou no meio do céu. Quase um dia inteiro sem se pôr.",
+   "cenario": "ceu",
+   "hora": "dia",
+   "camera": "fixa",
+   "elementos": [
+    {
+     "tipo": "multidao",
+     "x": 540,
+     "plano": "fundo",
+     "n": 8,
+     "olhar": 1,
+     "pose": "bracos_erguidos"
+    }
+   ],
+   "texto_tela": "1 dia",
+   "contar": false
+  },
+  {
+   "fala": "Israel venceu a batalha. Porque o próprio Senhor lutava por eles.",
+   "cenario": "deserto",
+   "hora": "amanhecer",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "pose": "bracos_erguidos"
+    },
+    {
+     "tipo": "multidao",
+     "x": 780,
+     "plano": "fundo",
+     "n": 7,
+     "pose": "bracos_erguidos"
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Nunca houve dia como aquele, nem antes nem depois, em que o Senhor atendesse à voz de um homem.",
+   "versiculo": true,
+   "texto_tela": "Josué 10:14",
+   "cenario": "ceu",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "plano": "fundo",
+     "x": 540,
+     "dy": 260,
+     "escala": 1.4,
+     "pose": "bracos_erguidos"
+    }
+   ]
+  }
+ ],
+ "descricao": "Ele deu uma ordem ao sol… e o sol obedeceu. Josué 10 em menos de 1 minuto.\n\n\"Nunca houve dia como aquele, nem antes nem depois, em que o Senhor atendesse à voz de um homem.\" (Josué 10:14)"
+}

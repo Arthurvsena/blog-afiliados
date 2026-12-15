@@ -1,0 +1,197 @@
+{
+ "slug": "jesus-lava-os-pes-dos-discipulos",
+ "titulo": "O Mestre se ajoelhou… e fez o trabalho do servo mais humilde da casa",
+ "referencia": "João 13",
+ "heroi": {
+  "nome": "Jesus",
+  "cores": [
+   "#e8dcc0",
+   "#3f7f9c",
+   "#c9a45a",
+   "#7a5a3c"
+  ]
+ },
+ "hashtags": [
+  "jesus",
+  "historiasdabiblia",
+  "biblia",
+  "fe",
+  "shorts"
+ ],
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {
+   "fala": "O Mestre se ajoelhou diante dos discípulos. E fez o trabalho do último servo da casa.",
+   "cenario": "interior",
+   "hora": "noite",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 300,
+     "veste": "branca",
+     "pose": "ajoelhado",
+     "olhar": 1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 760,
+     "olhar": -1,
+     "pose": "sentado"
+    }
+   ]
+  },
+  {
+   "fala": "Era a noite antes da Páscoa. Jesus amou os seus até o fim.",
+   "cenario": "interior",
+   "hora": "noite",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "veste": "branca"
+    },
+    {
+     "tipo": "mesa",
+     "x": 540,
+     "plano": "fundo"
+    }
+   ]
+  },
+  {
+   "fala": "Durante a ceia, ele se levantou, pôs uma toalha na cintura e colocou água numa bacia.",
+   "cenario": "interior",
+   "hora": "noite",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "veste": "branca",
+     "pose": "andando"
+    }
+   ]
+  },
+  {
+   "fala": "E começou a lavar os pés dos discípulos, um por um, e a enxugá-los com a toalha.",
+   "cenario": "interior",
+   "hora": "noite",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 300,
+     "veste": "branca",
+     "pose": "ajoelhado",
+     "olhar": 1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 640,
+     "olhar": -1,
+     "pose": "sentado"
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 860,
+     "olhar": -1,
+     "pose": "sentado"
+    }
+   ]
+  },
+  {
+   "fala": "Quando chegou a vez de Pedro, ele recusou: o senhor nunca vai lavar os meus pés!",
+   "cenario": "interior",
+   "hora": "noite",
+   "camera": "zoom_forte",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 700,
+     "olhar": -1,
+     "pose": "apontando"
+    },
+    {
+     "tipo": "heroi",
+     "x": 300,
+     "veste": "branca",
+     "pose": "ajoelhado",
+     "olhar": 1
+    }
+   ]
+  },
+  {
+   "fala": "Jesus respondeu: se eu não lavar, você não tem parte comigo. Então Pedro deixou.",
+   "cenario": "interior",
+   "hora": "noite",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 300,
+     "veste": "branca",
+     "pose": "ajoelhado",
+     "olhar": 1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "homem",
+     "x": 700,
+     "olhar": -1,
+     "pose": "sentado"
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Eu dei o exemplo, disse Jesus, para que vocês também façam como eu fiz.",
+   "cenario": "interior",
+   "hora": "amanhecer",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "veste": "branca",
+     "pose": "bracos_erguidos"
+    },
+    {
+     "tipo": "multidao",
+     "x": 760,
+     "plano": "fundo",
+     "n": 5,
+     "olhar": -1
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Se eu, o Senhor e Mestre, lavei os vossos pés, também vós deveis lavar os pés uns dos outros.",
+   "versiculo": true,
+   "texto_tela": "João 13:14",
+   "cenario": "ceu",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "plano": "fundo",
+     "x": 540,
+     "dy": 260,
+     "escala": 1.4,
+     "pose": "bracos_erguidos",
+     "veste": "branca"
+    }
+   ]
+  }
+ ],
+ "descricao": "O Mestre se ajoelhou… e fez o trabalho do servo mais humilde da casa. João 13 em menos de 1 minuto.\n\n\"Se eu, o Senhor e Mestre, lavei os vossos pés, também vós deveis lavar os pés uns dos outros.\" (João 13:14)"
+}

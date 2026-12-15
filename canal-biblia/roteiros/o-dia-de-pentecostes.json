@@ -1,0 +1,186 @@
+{
+ "slug": "o-dia-de-pentecostes",
+ "titulo": "Um vento forte entrou na casa… e cada pessoa ouviu na sua própria língua",
+ "referencia": "Atos 2",
+ "heroi": {
+  "nome": "Pedro",
+  "cores": [
+   "#b0522e",
+   "#e8b84a",
+   "#2f6a8a",
+   "#f3e6c8"
+  ]
+ },
+ "hashtags": [
+  "pentecostes",
+  "historiasdabiblia",
+  "biblia",
+  "fe",
+  "shorts"
+ ],
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {
+   "fala": "Um vento forte entrou na casa. E línguas de fogo pousaram sobre cada um.",
+   "cenario": "interior",
+   "hora": "dia",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "multidao",
+     "x": 540,
+     "n": 7,
+     "pose": "orando"
+    }
+   ],
+   "efeitos": [
+    "fogo_do_ceu",
+    "luz_divina"
+   ],
+   "tremor": true
+  },
+  {
+   "fala": "Jesus tinha subido ao céu. E os discípulos estavam reunidos num só lugar, esperando.",
+   "cenario": "interior",
+   "hora": "dia",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 300,
+     "olhar": 1,
+     "pose": "orando"
+    },
+    {
+     "tipo": "multidao",
+     "x": 700,
+     "n": 5,
+     "pose": "orando"
+    }
+   ]
+  },
+  {
+   "fala": "De repente, veio do céu um barulho, como o de um vento muito forte. E encheu a casa toda.",
+   "cenario": "interior",
+   "hora": "dia",
+   "camera": "zoom_forte",
+   "elementos": [
+    {
+     "tipo": "multidao",
+     "x": 540,
+     "n": 7,
+     "pose": "orando",
+     "treme": true
+    }
+   ],
+   "tremor": true,
+   "efeitos": [
+    "brasas"
+   ]
+  },
+  {
+   "fala": "Todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas.",
+   "cenario": "interior",
+   "hora": "dia",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "pose": "bracos_erguidos"
+    },
+    {
+     "tipo": "multidao",
+     "x": 300,
+     "plano": "fundo",
+     "n": 3,
+     "pose": "bracos_erguidos"
+    }
+   ],
+   "efeitos": [
+    "fogo_do_ceu",
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Gente de muitos países estava em Jerusalém. E cada um ouvia os discípulos falando na sua própria língua.",
+   "cenario": "cidade",
+   "hora": "dia",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "multidao",
+     "x": 300,
+     "n": 8,
+     "olhar": 1
+    },
+    {
+     "tipo": "multidao",
+     "x": 800,
+     "plano": "fundo",
+     "n": 8,
+     "olhar": -1
+    }
+   ]
+  },
+  {
+   "fala": "Então Pedro se levantou e falou com coragem a toda aquela gente sobre Jesus.",
+   "cenario": "cidade",
+   "hora": "por_do_sol",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 540,
+     "pose": "bracos_erguidos"
+    },
+    {
+     "tipo": "multidao",
+     "x": 300,
+     "plano": "fundo",
+     "n": 6,
+     "olhar": 1
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Naquele dia, cerca de três mil pessoas creram e foram batizadas. Ali nascia a Igreja.",
+   "cenario": "cidade",
+   "hora": "amanhecer",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "multidao",
+     "x": 540,
+     "n": 12,
+     "pose": "bracos_erguidos"
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ],
+   "texto_tela": "3.000"
+  },
+  {
+   "fala": "Todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas.",
+   "versiculo": true,
+   "texto_tela": "Atos 2:4",
+   "cenario": "ceu",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "plano": "fundo",
+     "x": 540,
+     "dy": 260,
+     "escala": 1.4,
+     "pose": "bracos_erguidos"
+    }
+   ]
+  }
+ ],
+ "descricao": "Um vento forte entrou na casa… e cada pessoa ouviu na sua própria língua. Atos 2 em menos de 1 minuto.\n\n\"Todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas.\" (Atos 2:4)"
+}

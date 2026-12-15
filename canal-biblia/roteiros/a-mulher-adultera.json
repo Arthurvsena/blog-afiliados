@@ -1,0 +1,207 @@
+{
+ "slug": "a-mulher-adultera",
+ "titulo": "Uma multidão queria apedrejar ela… e Jesus escreveu no chão",
+ "referencia": "João 8",
+ "heroi": {
+  "nome": "A mulher",
+  "cores": [
+   "#7a3a5c",
+   "#e3b858",
+   "#3f7a8a",
+   "#f1e6cc"
+  ]
+ },
+ "hashtags": [
+  "jesus",
+  "historiasdabiblia",
+  "biblia",
+  "fe",
+  "shorts"
+ ],
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {
+   "fala": "Uma multidão queria apedrejar uma mulher. E Jesus se abaixou e escreveu no chão.",
+   "cenario": "templo",
+   "hora": "dia",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 300,
+     "variante": "mulher",
+     "pose": "ajoelhado",
+     "olhar": 1
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "jesus",
+     "x": 760,
+     "olhar": -1,
+     "pose": "ajoelhado"
+    },
+    {
+     "tipo": "multidao",
+     "x": 560,
+     "plano": "fundo",
+     "n": 6,
+     "olhar": -1
+    }
+   ]
+  },
+  {
+   "fala": "Era de manhã, no templo. Os fariseus trouxeram uma mulher apanhada em pecado e a colocaram no meio de todos.",
+   "cenario": "templo",
+   "hora": "amanhecer",
+   "camera": "afasta",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 300,
+     "variante": "mulher",
+     "olhar": 1,
+     "pose": "ajoelhado"
+    },
+    {
+     "tipo": "multidao",
+     "x": 780,
+     "plano": "fundo",
+     "n": 7,
+     "olhar": -1
+    }
+   ]
+  },
+  {
+   "fala": "Segundo a lei, ela devia ser apedrejada. E eles perguntaram a Jesus: o que o senhor diz?",
+   "cenario": "templo",
+   "hora": "dia",
+   "camera": "zoom_forte",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "sacerdote",
+     "x": 300,
+     "olhar": 1,
+     "pose": "apontando"
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "jesus",
+     "x": 760,
+     "olhar": -1
+    }
+   ]
+  },
+  {
+   "fala": "Jesus não respondeu. Só se inclinou e escreveu no chão com o dedo.",
+   "cenario": "templo",
+   "hora": "dia",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "jesus",
+     "x": 540,
+     "pose": "ajoelhado"
+    }
+   ]
+  },
+  {
+   "fala": "Eles insistiram. Então Jesus se levantou e disse: quem não tiver pecado, atire a primeira pedra.",
+   "cenario": "templo",
+   "hora": "por_do_sol",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "pessoa",
+     "variante": "jesus",
+     "x": 660,
+     "olhar": -1,
+     "pose": "apontando"
+    },
+    {
+     "tipo": "multidao",
+     "x": 260,
+     "plano": "fundo",
+     "n": 5,
+     "olhar": 1
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Ouvindo isso, foram saindo um por um, começando pelos mais velhos. Ficaram só Jesus e a mulher.",
+   "cenario": "templo",
+   "hora": "por_do_sol",
+   "camera": "direita",
+   "elementos": [
+    {
+     "tipo": "multidao",
+     "x": 300,
+     "n": 5,
+     "pose": "andando",
+     "olhar": -1,
+     "anda_ate": 80
+    },
+    {
+     "tipo": "heroi",
+     "x": 560,
+     "variante": "mulher",
+     "olhar": 1,
+     "pose": "ajoelhado"
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "jesus",
+     "x": 820,
+     "olhar": -1
+    }
+   ]
+  },
+  {
+   "fala": "Mulher, ninguém te condenou?, perguntou Jesus. Ninguém, Senhor. Então eu também não te condeno. Vai, e não peques mais.",
+   "cenario": "templo",
+   "hora": "amanhecer",
+   "camera": "zoom_forte",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "x": 330,
+     "variante": "mulher",
+     "olhar": 1,
+     "pose": "bracos_erguidos"
+    },
+    {
+     "tipo": "pessoa",
+     "variante": "jesus",
+     "x": 760,
+     "olhar": -1
+    }
+   ],
+   "efeitos": [
+    "luz_divina"
+   ]
+  },
+  {
+   "fala": "Aquele que estiver sem pecado, seja o primeiro a atirar uma pedra nela.",
+   "versiculo": true,
+   "texto_tela": "João 8:7",
+   "cenario": "ceu",
+   "camera": "aproxima",
+   "elementos": [
+    {
+     "tipo": "heroi",
+     "plano": "fundo",
+     "x": 540,
+     "dy": 260,
+     "escala": 1.4,
+     "pose": "bracos_erguidos",
+     "variante": "mulher"
+    }
+   ]
+  }
+ ],
+ "descricao": "Uma multidão queria apedrejar ela… e Jesus escreveu no chão. João 8 em menos de 1 minuto.\n\n\"Aquele que estiver sem pecado, seja o primeiro a atirar uma pedra nela.\" (João 8:7)"
+}
