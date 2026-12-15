@@ -741,6 +741,9 @@ def build():
         hist = json.loads(met.read_text(encoding="utf-8")).get("semanas", [])
         if hist:
             escritorio["metricas"]["semana"] = hist[-1]
+        escritorio["metricas"]["acumulado"] = json.loads(met.read_text(encoding="utf-8")).get("acumulado", {})
+    if (RAIZ / "data" / "tiktok.json").exists():
+        escritorio["tiktok"] = json.loads((RAIZ / "data" / "tiktok.json").read_text(encoding="utf-8"))
     # O escritório é privado: só é publicado criptografado com a senha do dono
     # (secret ESCRITORIO_SENHA no GitHub). Sem senha configurada, não é publicado.
     senha = os.environ.get("ESCRITORIO_SENHA", "").strip()

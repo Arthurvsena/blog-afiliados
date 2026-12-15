@@ -439,6 +439,7 @@ function paineis() {
     [m.posts ?? 0, 'posts publicados'], [m.produtos ?? 0, 'produtos com link'],
     [(m.semana || {}).visitas ?? '—', 'visitas na semana'], [(m.semana || {}).cliques_ml ?? '—', 'cliques no Mercado Livre'],
     [(m.semana || {}).pedidos ?? '—', 'pedidos na semana'], [m.fila ?? 0, 'pautas na fila'],
+    [(m.acumulado || {}).cliques_ml ?? '—', 'cliques no ML (desde out)'], [(m.acumulado || {}).pedidos ?? '—', 'vendas no ML (desde out)'],
   ].map(([n, r]) => `<div class="stat"><b>${n}</b>${r}</div>`).join('');
 
   // ---- canal do YouTube: números do Studio + a leitura da Luisa ----
@@ -484,8 +485,9 @@ function paineis() {
     <h3>COMPROMISSOS DA SEMANA</h3>${lista('faz', (PM.compromissos || []).slice(-6).map(c => `${apel(c.dono)} (${c.metrica}): ${c.mudanca}`))}
     ${PM.diagnostico_inicial && !SEM.length ? `<p class="vazio">Diagnóstico de ${escY(PM.diagnostico_inicial.data)}: ${escY(PM.diagnostico_inicial.numeros)}</p>` : ''}` : '';
 
-  const S = D.segura || {};
+  const S = D.segura || {}, TK = D.tiktok || {};
   document.getElementById('tkstats').innerHTML = [
+    [TK.seguidores ?? '—', 'seguidores'], [num(TK.views_total), 'visualizações (total)'], [TK.curtidas ?? '—', 'curtidas'],
     [S.publicados ?? 0, 'vídeos publicados'], [S.produzidos ?? 0, 'prontos para postar'], [S.fila ?? 0, 'roteiros na fila'],
     [S.ideias ?? 0, 'ideias guardadas'], [S.ultimo || '—', 'último publicado'],
   ].map(([n, r]) => `<div class="stat"><b style="font-size:${String(n).length > 6 ? 11 : 20}px">${escY(n)}</b>${r}</div>`).join('');

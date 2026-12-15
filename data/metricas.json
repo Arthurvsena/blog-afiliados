@@ -1,846 +1,899 @@
 {
-  "semanas": [
+ "semanas": [
+  {
+   "semana": "2026-10-26",
+   "visitas": 14,
+   "visualizacoes": 50,
+   "cliques_ml": 2,
+   "pedidos": 0,
+   "google": {
+    "cliques": 0,
+    "impressoes": 0,
+    "ctr": 0.0,
+    "posicao": null
+   },
+   "paginas": [
     {
-      "semana": "2026-10-26",
-      "visitas": 14,
-      "visualizacoes": 50,
-      "cliques_ml": 2,
-      "pedidos": 0,
-      "google": {
-        "cliques": 0,
-        "impressoes": 0,
-        "ctr": 0.0,
-        "posicao": null
-      },
-      "paginas": [
-        {
-          "url": "/blog-afiliados/",
-          "visitas": 22,
-          "cliques_google": null,
-          "impressoes": null,
-          "posicao": null
-        },
-        {
-          "url": "/",
-          "visitas": 8,
-          "cliques_google": null,
-          "impressoes": null,
-          "posicao": null
-        },
-        {
-          "url": "/blog-afiliados/guia-de-compras/",
-          "visitas": 3,
-          "cliques_google": null,
-          "impressoes": null,
-          "posicao": null
-        },
-        {
-          "url": "/editoria/analises/",
-          "visitas": 2,
-          "cliques_google": null,
-          "impressoes": null,
-          "posicao": null
-        },
-        {
-          "url": "/blog-afiliados/editoria/games/",
-          "visitas": 2,
-          "cliques_google": null,
-          "impressoes": null,
-          "posicao": null
-        }
-      ],
-      "consultas": [],
-      "produtos": [],
-      "origens": [
-        {
-          "origem": "direto",
-          "visitas": 13
-        },
-        {
-          "origem": "google",
-          "visitas": 1
-        }
-      ],
-      "adsense": {
-        "visualizacoes": null,
-        "impressoes": null,
-        "ctr": null
-      },
-      "celular_pct": 14,
-      "faltou": [
-        "Cloudflare: período 'Last 7 days' rolante (BRT, ~09h de 26/10 a ~09h de 02/11), não a semana fechada; 'visitas' em paginas são visualizações por caminho (o painel lista views por path); 35 das 50 visualizações vieram do host antigo arthurvsena.github.io (Chrome/Windows, provável navegação do próprio dono); só 15 views e 6 visitas em nexustechai.com.br",
-        "Mercado Livre: período 26/out a 1/nov; 2 cliques, 0 compradores, 0 pedidos; o painel não mostrou cliques por produto (0 vendas, sem detalhe por link)",
-        "Search Console: propriedade de prefixo https://nexustechai.com.br/ com 0 cliques e 0 impressões nos últimos 7 dias (dado mais recente: 31/10); sem consultas nem páginas; posição média indefinida. A propriedade de domínio sc-domain:nexustechai.com.br não existe nesta conta",
-        "AdSense: sem dado (a conta Google logada no Chrome não tem AdSense associado; não troquei de conta)"
-      ]
+     "url": "/blog-afiliados/",
+     "visitas": 22,
+     "cliques_google": null,
+     "impressoes": null,
+     "posicao": null
     },
     {
-      "semana": "2026-11-02",
-      "visitas": 34,
-      "visualizacoes": 61,
-      "cliques_ml": 11,
-      "pedidos": 0,
-      "google": {
-        "cliques": 14,
-        "impressoes": 923,
-        "ctr": 1.5,
-        "posicao": 10.9
-      },
-      "paginas": [
-        {
-          "url": "/",
-          "visitas": 12,
-          "cliques_google": null,
-          "impressoes": null,
-          "posicao": null
-        },
-        {
-          "url": "/posts/switch-2-zelda-40-anos-lancamento-esgotado-brasil/",
-          "visitas": 8,
-          "cliques_google": 8,
-          "impressoes": 191,
-          "posicao": 7.4
-        },
-        {
-          "url": "/posts/zelda-ocarina-of-time-switch-2-lancamento-5-novembro-preco/",
-          "visitas": 5,
-          "cliques_google": 1,
-          "impressoes": 117,
-          "posicao": 9.9
-        },
-        {
-          "url": "/posts/motorola-signature-27-brasil-pre-registro-data/",
-          "visitas": 3,
-          "cliques_google": 3,
-          "impressoes": 22,
-          "posicao": 8.1
-        },
-        {
-          "url": "/posts/xbox-series-fsr-4-1-gta-6-o-que-muda/",
-          "visitas": 2,
-          "cliques_google": null,
-          "impressoes": null,
-          "posicao": null
-        },
-        {
-          "url": "/posts/melhores-power-banks/",
-          "visitas": null,
-          "cliques_google": 1,
-          "impressoes": 70,
-          "posicao": 20.6
-        },
-        {
-          "url": "/posts/fone-tws-so-funciona-um-lado/",
-          "visitas": null,
-          "cliques_google": 1,
-          "impressoes": 61,
-          "posicao": 7.5
-        },
-        {
-          "url": "/posts/analise-iphone-13-vale-a-pena-em-2026/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 117,
-          "posicao": 8.3
-        },
-        {
-          "url": "/posts/melhores-power-banks-20000mah/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 51,
-          "posicao": 17.7
-        },
-        {
-          "url": "/posts/alexa-plus-brasil-acesso-gratis-prorrogado-fevereiro-2027/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 40,
-          "posicao": 5.8
-        },
-        {
-          "url": "/posts/whatsapp-confirmacao-duas-etapas-como-ativar/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 21,
-          "posicao": 10.4
-        },
-        {
-          "url": "/posts/melhores-lampadas-inteligentes-alexa/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 20,
-          "posicao": 20.2
-        }
-      ],
-      "consultas": [
-        {
-          "termo": "alexa 2027",
-          "cliques": 0,
-          "impressoes": 8,
-          "posicao": 5.2
-        },
-        {
-          "termo": "iphone 13 compensa em 2026",
-          "cliques": 0,
-          "impressoes": 8,
-          "posicao": 7.5
-        },
-        {
-          "termo": "iphone 13 vale a pena em 2026",
-          "cliques": 0,
-          "impressoes": 8,
-          "posicao": 9.6
-        },
-        {
-          "termo": "vale a pena comprar o iphone 13 em 2026",
-          "cliques": 0,
-          "impressoes": 6,
-          "posicao": 8.5
-        },
-        {
-          "termo": "compensa comprar o iphone 13 em 2026",
-          "cliques": 0,
-          "impressoes": 6,
-          "posicao": 9.8
-        },
-        {
-          "termo": "vale a pena iphone 13 em 2026",
-          "cliques": 0,
-          "impressoes": 4,
-          "posicao": 8.0
-        },
-        {
-          "termo": "iphone 13 em 2026 vale a pena",
-          "cliques": 0,
-          "impressoes": 4,
-          "posicao": 9.2
-        },
-        {
-          "termo": "compensa comprar iphone 13 em 2026",
-          "cliques": 0,
-          "impressoes": 2,
-          "posicao": 5.0
-        },
-        {
-          "termo": "iphone 13 compensa em 2027",
-          "cliques": 0,
-          "impressoes": 2,
-          "posicao": 5.5
-        },
-        {
-          "termo": "ugreen pb311",
-          "cliques": 0,
-          "impressoes": 2,
-          "posicao": 7.0
-        }
-      ],
-      "produtos": [],
-      "origens": [
-        {
-          "origem": "direto",
-          "visitas": 19
-        },
-        {
-          "origem": "google",
-          "visitas": 15
-        }
-      ],
-      "adsense": {
-        "visualizacoes": null,
-        "impressoes": null,
-        "ctr": null
-      },
-      "celular_pct": 35,
-      "youtube": {
-        "views": 2483,
-        "horas": 8.7,
-        "inscritos": 1,
-        "impressoes": 1549,
-        "ctr": 1.4,
-        "videos": [
-          {
-            "slug": "sony-recompra-ps5-usado-nao-chega-brasil",
-            "views": 1130,
-            "retencao_pct": 63.4,
-            "ctr": 5.5,
-            "voz": "gemini:Fenrir"
-          },
-          {
-            "slug": "2026-11-05-ocarina-of-time-switch-2-lancamento",
-            "views": 474,
-            "retencao_pct": 48.1,
-            "ctr": 0.0,
-            "voz": "gemini:Fenrir"
-          },
-          {
-            "slug": "iphone-duo-234-mil-dobras-tela-inteira",
-            "views": 374,
-            "retencao_pct": 58.5,
-            "ctr": 1.2,
-            "voz": "gemini:Fenrir"
-          },
-          {
-            "slug": "2026-11-07-historias-tech-1-orkut",
-            "views": 332,
-            "retencao_pct": 49.3,
-            "ctr": 1.6,
-            "voz": "gemini:Fenrir"
-          },
-          {
-            "slug": "gta-6-212-gb-pre-download (sem registro em videos.json)",
-            "views": 92,
-            "retencao_pct": 40.8,
-            "ctr": 10.5,
-            "voz": null
-          },
-          {
-            "slug": "2026-11-06-gta-6-datas-pre-carregamento-conflito",
-            "views": 53,
-            "retencao_pct": 44.6,
-            "ctr": 0.0,
-            "voz": "gemini:Orus"
-          },
-          {
-            "slug": "black-friday-3-sinais-oferta-falsa (sem registro em videos.json)",
-            "views": 15,
-            "retencao_pct": 48.7,
-            "ctr": 7.4,
-            "voz": null
-          },
-          {
-            "slug": "2026-11-05-chromagraph-camera-app-rian-johnson-iphone",
-            "views": 7,
-            "retencao_pct": 24.6,
-            "ctr": 0.5,
-            "voz": "gemini:Fenrir"
-          },
-          {
-            "slug": "smartband-ou-smartwatch-qual-escolher-2026",
-            "views": 6,
-            "retencao_pct": 72.3,
-            "ctr": 1.5,
-            "voz": "gemini:Orus",
-            "obs": "2 uploads com o mesmo título (5 + 1 views)"
-          }
-        ]
-      },
-      "faltou": [
-        "Mercado Livre: período 2 a 8/nov; 11 cliques, 0 compradores, 0 pedidos; o painel não mostrou cliques por produto (0 vendas)",
-        "Search Console: consultas com cliques ficaram anônimas; as 10 principais por impressões têm 0 cliques; 'paginas.visitas' vem do Cloudflare (visitas por caminho), cliques/impressões/posição do Search Console",
-        "Cloudflare: período fechado 2/11 00:00 a 8/11 23:59 (BRT); 34 visitas, 100% no host nexustechai.com.br; Cloudflare só lista as 5 páginas principais",
-        "AdSense: sem dado (a página redirecionou para login; não fiz login)",
-        "YouTube: 2 Shorts (GTA 6 212 GB e Black Friday) não estão em data/videos.json, voz desconhecida"
-      ]
+     "url": "/",
+     "visitas": 8,
+     "cliques_google": null,
+     "impressoes": null,
+     "posicao": null
     },
     {
-      "semana": "2026-11-09",
-      "visitas": null,
-      "visualizacoes": null,
-      "cliques_ml": 16,
-      "pedidos": 0,
-      "google": null,
-      "paginas": [],
-      "consultas": [],
-      "produtos": [],
-      "origens": [],
-      "adsense": null,
-      "celular_pct": null,
-      "faltou": [
-        "Coletada retroativamente em 23/11 só no painel do ML (cliques e pedidos de 09 a 15/11)",
-        "Cloudflare, Search Console e YouTube desta semana não foram salvos (Cloudflare pedia login)"
-      ]
+     "url": "/blog-afiliados/guia-de-compras/",
+     "visitas": 3,
+     "cliques_google": null,
+     "impressoes": null,
+     "posicao": null
     },
     {
-      "semana": "2026-11-16",
-      "visitas": 44,
-      "visualizacoes": 44,
-      "cliques_ml": 12,
-      "pedidos": 1,
-      "google": {
-        "cliques": 3,
-        "impressoes": 1230,
-        "ctr": 0.2,
-        "posicao": 11.5
-      },
-      "paginas": [
-        {
-          "url": "/",
-          "visitas": 16,
-          "cliques_google": null,
-          "impressoes": null,
-          "posicao": null
-        },
-        {
-          "url": "/posts/melhores-power-banks-20000mah/",
-          "visitas": 5,
-          "cliques_google": null,
-          "impressoes": null,
-          "posicao": null
-        },
-        {
-          "url": "/posts/claro-multi-friday-iphone-17-21x-139-galaxy-s26-condicoes/",
-          "visitas": 3,
-          "cliques_google": 1,
-          "impressoes": 17,
-          "posicao": 10.9
-        },
-        {
-          "url": "/posts/carregador-usb-c-apple-qual-comprar/",
-          "visitas": 3,
-          "cliques_google": null,
-          "impressoes": null,
-          "posicao": null
-        },
-        {
-          "url": "/posts/carregador-turbo-iphone-usb-c-pd-qual-escolher/",
-          "visitas": 3,
-          "cliques_google": null,
-          "impressoes": null,
-          "posicao": null
-        },
-        {
-          "url": "/posts/xiaomi-hyperos-4-liberacao-lista-poco-x8-pro-brasil/",
-          "visitas": null,
-          "cliques_google": 1,
-          "impressoes": 92,
-          "posicao": 10.1
-        },
-        {
-          "url": "/posts/analise-ps4-vale-a-pena-em-2026/",
-          "visitas": null,
-          "cliques_google": 1,
-          "impressoes": 88,
-          "posicao": 5.0
-        },
-        {
-          "url": "/posts/melhores-power-banks/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 188,
-          "posicao": 6.3
-        },
-        {
-          "url": "/posts/analise-iphone-11-vale-a-pena-em-2026/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 132,
-          "posicao": 8.0
-        },
-        {
-          "url": "/posts/como-configurar-alexa-echo-dot-primeira-vez/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 117,
-          "posicao": 12.8
-        },
-        {
-          "url": "/posts/melhores-lampadas-inteligentes-alexa/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 87,
-          "posicao": 14.0
-        },
-        {
-          "url": "/posts/analise-alexa-plus-brasil-vale-a-pena-assinar/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 57,
-          "posicao": 16.6
-        },
-        {
-          "url": "/posts/como-desativar-ia-celular-samsung-android/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 29,
-          "posicao": 4.9
-        },
-        {
-          "url": "/posts/fone-tws-so-funciona-um-lado/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 28,
-          "posicao": 11.9
-        }
-      ],
-      "consultas": [
-        {
-          "termo": "what is the best power bank",
-          "cliques": 0,
-          "impressoes": 81,
-          "posicao": 5.3
-        },
-        {
-          "termo": "como configurar alexa echo dot",
-          "cliques": 0,
-          "impressoes": 42,
-          "posicao": 11.0
-        },
-        {
-          "termo": "lampada alexa",
-          "cliques": 0,
-          "impressoes": 33,
-          "posicao": 11.9
-        },
-        {
-          "termo": "best high end power bank",
-          "cliques": 0,
-          "impressoes": 17,
-          "posicao": 5.9
-        },
-        {
-          "termo": "iphone 11 compensa em 2026",
-          "cliques": 0,
-          "impressoes": 16,
-          "posicao": 8.6
-        },
-        {
-          "termo": "best trending power bank",
-          "cliques": 0,
-          "impressoes": 13,
-          "posicao": 5.1
-        },
-        {
-          "termo": "compensa comprar iphone 11 em 2026",
-          "cliques": 0,
-          "impressoes": 13,
-          "posicao": 7.5
-        },
-        {
-          "termo": "best most popular power bank",
-          "cliques": 0,
-          "impressoes": 12,
-          "posicao": 5.2
-        },
-        {
-          "termo": "best advanced power bank",
-          "cliques": 0,
-          "impressoes": 12,
-          "posicao": 5.3
-        },
-        {
-          "termo": "lampada inteligente alexa",
-          "cliques": 0,
-          "impressoes": 12,
-          "posicao": 14.2
-        }
-      ],
-      "produtos": [
-        {
-          "id": null,
-          "nome": "Balança de precisão digital de cozinha 5 kg (venda indireta, fora do catálogo)",
-          "cliques": null,
-          "pedidos": 1
-        }
-      ],
-      "origens": [
-        {
-          "origem": "direto",
-          "visitas": 37
-        },
-        {
-          "origem": "google",
-          "visitas": 4
-        },
-        {
-          "origem": "facebook",
-          "visitas": 2
-        },
-        {
-          "origem": "whatsapp (l.wl.co)",
-          "visitas": 1
-        }
-      ],
-      "adsense": null,
-      "celular_pct": 39,
-      "youtube": {
-        "views": 168,
-        "horas": 1.1,
-        "inscritos": 0,
-        "videos": [
-          {
-            "slug": "2026-11-13-vivo-satelite-starlink-celular",
-            "views": 43,
-            "retencao_pct": null,
-            "ctr": null,
-            "voz": null
-          },
-          {
-            "slug": "2026-11-16-cnh-digital-blitz-print-nao-vale",
-            "views": 35,
-            "retencao_pct": null,
-            "ctr": null,
-            "voz": "gemini:Fenrir"
-          },
-          {
-            "slug": "2026-11-15-historias-tech-2-xbox",
-            "views": 4,
-            "retencao_pct": null,
-            "ctr": null,
-            "voz": null
-          }
-        ]
-      },
-      "faltou": [
-        "Search Console mostra 15 a 21/11 (atraso de 2 dias do Google); só há propriedade de prefixo https://nexustechai.com.br/, a de domínio não está verificada",
-        "Consultas: as 3 com clique são anônimas; top 10 por impressões",
-        "Cloudflare: só as 5 páginas mais vistas; visualizações = visitas (44)",
-        "AdSense: sem dado (site ainda não aprovado; painel pede para corrigir dados do site)",
-        "ML: sem clique por produto; o pedido foi venda indireta de produto fora do catálogo",
-        "YouTube: retenção e CTR por vídeo não coletados (views da lista de Shorts, total desde a publicação)"
-      ]
+     "url": "/editoria/analises/",
+     "visitas": 2,
+     "cliques_google": null,
+     "impressoes": null,
+     "posicao": null
     },
     {
-      "semana": "2026-11-23",
-      "visitas": 91,
-      "visualizacoes": 114,
-      "cliques_ml": 13,
-      "pedidos": 0,
-      "google": {
-        "cliques": 4,
-        "impressoes": 1570,
-        "ctr": 0.3,
-        "posicao": 14.3
-      },
-      "paginas": [
-        {
-          "url": "/",
-          "visitas": 21,
-          "cliques_google": null,
-          "impressoes": null,
-          "posicao": null
-        },
-        {
-          "url": "/posts/fone-tws-so-funciona-um-lado/",
-          "visitas": 10,
-          "cliques_google": 0,
-          "impressoes": 47,
-          "posicao": 9.5
-        },
-        {
-          "url": "/posts/melhores-power-banks-20000mah/",
-          "visitas": 9,
-          "cliques_google": null,
-          "impressoes": null,
-          "posicao": null
-        },
-        {
-          "url": "/posts/cabo-usb-c-lightning-qual-comprar-iphone/",
-          "visitas": 9,
-          "cliques_google": null,
-          "impressoes": null,
-          "posicao": null
-        },
-        {
-          "url": "/posts/melhores-power-banks-iphone/",
-          "visitas": 6,
-          "cliques_google": null,
-          "impressoes": null,
-          "posicao": null
-        },
-        {
-          "url": "/posts/gemini-google-ai-plus-vale-a-pena/",
-          "visitas": null,
-          "cliques_google": 1,
-          "impressoes": 86,
-          "posicao": 14.3
-        },
-        {
-          "url": "/posts/fone-tws-nao-conecta/",
-          "visitas": null,
-          "cliques_google": 1,
-          "impressoes": 52,
-          "posicao": 13.9
-        },
-        {
-          "url": "/posts/vivo-purple-friday-galaxy-a57-s26-fe-ate-30-novembro-plano-exigido/",
-          "visitas": null,
-          "cliques_google": 1,
-          "impressoes": 35,
-          "posicao": 7.7
-        },
-        {
-          "url": "/posts/switch-2-zelda-40-anos-vale-a-pena-vs-comum-reposicao/",
-          "visitas": null,
-          "cliques_google": 1,
-          "impressoes": 10,
-          "posicao": 7.0
-        },
-        {
-          "url": "/posts/analise-iphone-11-vale-a-pena-em-2026/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 224,
-          "posicao": 8.6
-        },
-        {
-          "url": "/posts/xbox-game-pass-ou-ps-plus-qual-assinar/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 198,
-          "posicao": 11.1
-        },
-        {
-          "url": "/posts/galaxy-a07-vale-a-pena-review/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 126,
-          "posicao": 18.5
-        },
-        {
-          "url": "/posts/analise-ps4-vale-a-pena-em-2026/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 121,
-          "posicao": 6.7
-        },
-        {
-          "url": "/posts/analise-iphone-12-vale-a-pena-em-2026/",
-          "visitas": null,
-          "cliques_google": 0,
-          "impressoes": 70,
-          "posicao": 11.2
-        }
-      ],
-      "consultas": [
-        {
-          "termo": "ps plus vs epic games",
-          "cliques": 0,
-          "impressoes": 42,
-          "posicao": 8.2
-        },
-        {
-          "termo": "xbox game pass vs sling tv",
-          "cliques": 0,
-          "impressoes": 40,
-          "posicao": 10.0
-        },
-        {
-          "termo": "iphone 11 compensa em 2026",
-          "cliques": 0,
-          "impressoes": 30,
-          "posicao": 9.8
-        },
-        {
-          "termo": "compensa comprar o iphone 11 em 2026",
-          "cliques": 0,
-          "impressoes": 24,
-          "posicao": 8.5
-        },
-        {
-          "termo": "compensa comprar iphone 11 em 2026",
-          "cliques": 0,
-          "impressoes": 21,
-          "posicao": 8.4
-        },
-        {
-          "termo": "iphone 12 pro max compensa em 2026",
-          "cliques": 0,
-          "impressoes": 18,
-          "posicao": 6.3
-        },
-        {
-          "termo": "vale a pena comprar o iphone 11 em 2026",
-          "cliques": 0,
-          "impressoes": 17,
-          "posicao": 9.6
-        },
-        {
-          "termo": "xbox game pass vs audible",
-          "cliques": 0,
-          "impressoes": 17,
-          "posicao": 10.6
-        },
-        {
-          "termo": "ps plus vs netflix",
-          "cliques": 0,
-          "impressoes": 13,
-          "posicao": 10.5
-        },
-        {
-          "termo": "code review",
-          "cliques": 0,
-          "impressoes": 13,
-          "posicao": 10.8
-        }
-      ],
-      "produtos": [],
-      "origens": [
-        {
-          "origem": "direto",
-          "visitas": 80
-        },
-        {
-          "origem": "google",
-          "visitas": 6
-        },
-        {
-          "origem": "chatgpt.com",
-          "visitas": 4
-        },
-        {
-          "origem": "youtube",
-          "visitas": 1
-        }
-      ],
-      "adsense": null,
-      "celular_pct": 58,
-      "youtube": {
-        "views": 1100,
-        "horas": 3.1,
-        "inscritos": 1,
-        "videos": [
-          {
-            "slug": "2026-11-28-historias-tech-4-dreamcast",
-            "views": 259,
-            "retencao_pct": 46,
-            "ctr": null,
-            "voz": "gemini:Orus"
-          },
-          {
-            "slug": "2026-11-27-fabricantes-cortam-metas-celulares-2027",
-            "views": 83,
-            "retencao_pct": null,
-            "ctr": null,
-            "voz": "gemini:Fenrir"
-          },
-          {
-            "slug": "2026-11-26-whatsapp-agendar-mensagens",
-            "views": 115,
-            "retencao_pct": null,
-            "ctr": null,
-            "voz": "gemini:Fenrir"
-          },
-          {
-            "slug": "2026-11-24-black-friday-procon-17-armadilhas",
-            "views": 414,
-            "retencao_pct": null,
-            "ctr": null,
-            "voz": "gemini:Fenrir"
-          },
-          {
-            "slug": "2026-11-23-samsung-galaxy-a-preco-2027",
-            "views": 126,
-            "retencao_pct": null,
-            "ctr": null,
-            "voz": "gemini:Fenrir"
-          },
-          {
-            "slug": "2026-11-22-historias-tech-3-tamagotchi",
-            "views": 120,
-            "retencao_pct": null,
-            "ctr": null,
-            "voz": "gemini:Orus"
-          }
-        ]
-      },
-      "faltou": [
-        "Search Console: 'últimos 7 dias' do painel (atraso de ~2 dias do Google); só a propriedade de prefixo https://nexustechai.com.br/ tem acesso",
-        "Consultas: as 4 com clique são anônimas; top 10 por impressões",
-        "Cloudflare: só as 5 páginas mais vistas (por visitas); 23 a 29/11 em horário de Brasília",
-        "AdSense: sem dado (nenhuma das contas logadas tem acesso ao AdSense)",
-        "ML: 0 pedidos e nenhum clique por produto disponível no painel",
-        "YouTube: views por vídeo são o total desde a publicação; retenção só do Dreamcast (46%, primeiros 2 dias); CTR da miniatura não coletado; views do canal = 1,1 mil (arredondado pelo Studio)"
-      ]
+     "url": "/blog-afiliados/editoria/games/",
+     "visitas": 2,
+     "cliques_google": null,
+     "impressoes": null,
+     "posicao": null
     }
-  ]
+   ],
+   "consultas": [],
+   "produtos": [],
+   "origens": [
+    {
+     "origem": "direto",
+     "visitas": 13
+    },
+    {
+     "origem": "google",
+     "visitas": 1
+    }
+   ],
+   "adsense": {
+    "visualizacoes": null,
+    "impressoes": null,
+    "ctr": null
+   },
+   "celular_pct": 14,
+   "faltou": [
+    "Cloudflare: período 'Last 7 days' rolante (BRT, ~09h de 26/10 a ~09h de 02/11), não a semana fechada; 'visitas' em paginas são visualizações por caminho (o painel lista views por path); 35 das 50 visualizações vieram do host antigo arthurvsena.github.io (Chrome/Windows, provável navegação do próprio dono); só 15 views e 6 visitas em nexustechai.com.br",
+    "Mercado Livre: período 26/out a 1/nov; 2 cliques, 0 compradores, 0 pedidos; o painel não mostrou cliques por produto (0 vendas, sem detalhe por link)",
+    "Search Console: propriedade de prefixo https://nexustechai.com.br/ com 0 cliques e 0 impressões nos últimos 7 dias (dado mais recente: 31/10); sem consultas nem páginas; posição média indefinida. A propriedade de domínio sc-domain:nexustechai.com.br não existe nesta conta",
+    "AdSense: sem dado (a conta Google logada no Chrome não tem AdSense associado; não troquei de conta)"
+   ]
+  },
+  {
+   "semana": "2026-11-02",
+   "visitas": 34,
+   "visualizacoes": 61,
+   "cliques_ml": 11,
+   "pedidos": 0,
+   "google": {
+    "cliques": 14,
+    "impressoes": 923,
+    "ctr": 1.5,
+    "posicao": 10.9
+   },
+   "paginas": [
+    {
+     "url": "/",
+     "visitas": 12,
+     "cliques_google": null,
+     "impressoes": null,
+     "posicao": null
+    },
+    {
+     "url": "/posts/switch-2-zelda-40-anos-lancamento-esgotado-brasil/",
+     "visitas": 8,
+     "cliques_google": 8,
+     "impressoes": 191,
+     "posicao": 7.4
+    },
+    {
+     "url": "/posts/zelda-ocarina-of-time-switch-2-lancamento-5-novembro-preco/",
+     "visitas": 5,
+     "cliques_google": 1,
+     "impressoes": 117,
+     "posicao": 9.9
+    },
+    {
+     "url": "/posts/motorola-signature-27-brasil-pre-registro-data/",
+     "visitas": 3,
+     "cliques_google": 3,
+     "impressoes": 22,
+     "posicao": 8.1
+    },
+    {
+     "url": "/posts/xbox-series-fsr-4-1-gta-6-o-que-muda/",
+     "visitas": 2,
+     "cliques_google": null,
+     "impressoes": null,
+     "posicao": null
+    },
+    {
+     "url": "/posts/melhores-power-banks/",
+     "visitas": null,
+     "cliques_google": 1,
+     "impressoes": 70,
+     "posicao": 20.6
+    },
+    {
+     "url": "/posts/fone-tws-so-funciona-um-lado/",
+     "visitas": null,
+     "cliques_google": 1,
+     "impressoes": 61,
+     "posicao": 7.5
+    },
+    {
+     "url": "/posts/analise-iphone-13-vale-a-pena-em-2026/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 117,
+     "posicao": 8.3
+    },
+    {
+     "url": "/posts/melhores-power-banks-20000mah/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 51,
+     "posicao": 17.7
+    },
+    {
+     "url": "/posts/alexa-plus-brasil-acesso-gratis-prorrogado-fevereiro-2027/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 40,
+     "posicao": 5.8
+    },
+    {
+     "url": "/posts/whatsapp-confirmacao-duas-etapas-como-ativar/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 21,
+     "posicao": 10.4
+    },
+    {
+     "url": "/posts/melhores-lampadas-inteligentes-alexa/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 20,
+     "posicao": 20.2
+    }
+   ],
+   "consultas": [
+    {
+     "termo": "alexa 2027",
+     "cliques": 0,
+     "impressoes": 8,
+     "posicao": 5.2
+    },
+    {
+     "termo": "iphone 13 compensa em 2026",
+     "cliques": 0,
+     "impressoes": 8,
+     "posicao": 7.5
+    },
+    {
+     "termo": "iphone 13 vale a pena em 2026",
+     "cliques": 0,
+     "impressoes": 8,
+     "posicao": 9.6
+    },
+    {
+     "termo": "vale a pena comprar o iphone 13 em 2026",
+     "cliques": 0,
+     "impressoes": 6,
+     "posicao": 8.5
+    },
+    {
+     "termo": "compensa comprar o iphone 13 em 2026",
+     "cliques": 0,
+     "impressoes": 6,
+     "posicao": 9.8
+    },
+    {
+     "termo": "vale a pena iphone 13 em 2026",
+     "cliques": 0,
+     "impressoes": 4,
+     "posicao": 8.0
+    },
+    {
+     "termo": "iphone 13 em 2026 vale a pena",
+     "cliques": 0,
+     "impressoes": 4,
+     "posicao": 9.2
+    },
+    {
+     "termo": "compensa comprar iphone 13 em 2026",
+     "cliques": 0,
+     "impressoes": 2,
+     "posicao": 5.0
+    },
+    {
+     "termo": "iphone 13 compensa em 2027",
+     "cliques": 0,
+     "impressoes": 2,
+     "posicao": 5.5
+    },
+    {
+     "termo": "ugreen pb311",
+     "cliques": 0,
+     "impressoes": 2,
+     "posicao": 7.0
+    }
+   ],
+   "produtos": [],
+   "origens": [
+    {
+     "origem": "direto",
+     "visitas": 19
+    },
+    {
+     "origem": "google",
+     "visitas": 15
+    }
+   ],
+   "adsense": {
+    "visualizacoes": null,
+    "impressoes": null,
+    "ctr": null
+   },
+   "celular_pct": 35,
+   "youtube": {
+    "views": 2483,
+    "horas": 8.7,
+    "inscritos": 1,
+    "impressoes": 1549,
+    "ctr": 1.4,
+    "videos": [
+     {
+      "slug": "sony-recompra-ps5-usado-nao-chega-brasil",
+      "views": 1130,
+      "retencao_pct": 63.4,
+      "ctr": 5.5,
+      "voz": "gemini:Fenrir"
+     },
+     {
+      "slug": "2026-11-05-ocarina-of-time-switch-2-lancamento",
+      "views": 474,
+      "retencao_pct": 48.1,
+      "ctr": 0.0,
+      "voz": "gemini:Fenrir"
+     },
+     {
+      "slug": "iphone-duo-234-mil-dobras-tela-inteira",
+      "views": 374,
+      "retencao_pct": 58.5,
+      "ctr": 1.2,
+      "voz": "gemini:Fenrir"
+     },
+     {
+      "slug": "2026-11-07-historias-tech-1-orkut",
+      "views": 332,
+      "retencao_pct": 49.3,
+      "ctr": 1.6,
+      "voz": "gemini:Fenrir"
+     },
+     {
+      "slug": "gta-6-212-gb-pre-download (sem registro em videos.json)",
+      "views": 92,
+      "retencao_pct": 40.8,
+      "ctr": 10.5,
+      "voz": null
+     },
+     {
+      "slug": "2026-11-06-gta-6-datas-pre-carregamento-conflito",
+      "views": 53,
+      "retencao_pct": 44.6,
+      "ctr": 0.0,
+      "voz": "gemini:Orus"
+     },
+     {
+      "slug": "black-friday-3-sinais-oferta-falsa (sem registro em videos.json)",
+      "views": 15,
+      "retencao_pct": 48.7,
+      "ctr": 7.4,
+      "voz": null
+     },
+     {
+      "slug": "2026-11-05-chromagraph-camera-app-rian-johnson-iphone",
+      "views": 7,
+      "retencao_pct": 24.6,
+      "ctr": 0.5,
+      "voz": "gemini:Fenrir"
+     },
+     {
+      "slug": "smartband-ou-smartwatch-qual-escolher-2026",
+      "views": 6,
+      "retencao_pct": 72.3,
+      "ctr": 1.5,
+      "voz": "gemini:Orus",
+      "obs": "2 uploads com o mesmo título (5 + 1 views)"
+     }
+    ]
+   },
+   "faltou": [
+    "Mercado Livre: período 2 a 8/nov; 11 cliques, 0 compradores, 0 pedidos; o painel não mostrou cliques por produto (0 vendas)",
+    "Search Console: consultas com cliques ficaram anônimas; as 10 principais por impressões têm 0 cliques; 'paginas.visitas' vem do Cloudflare (visitas por caminho), cliques/impressões/posição do Search Console",
+    "Cloudflare: período fechado 2/11 00:00 a 8/11 23:59 (BRT); 34 visitas, 100% no host nexustechai.com.br; Cloudflare só lista as 5 páginas principais",
+    "AdSense: sem dado (a página redirecionou para login; não fiz login)",
+    "YouTube: 2 Shorts (GTA 6 212 GB e Black Friday) não estão em data/videos.json, voz desconhecida"
+   ]
+  },
+  {
+   "semana": "2026-11-09",
+   "visitas": null,
+   "visualizacoes": null,
+   "cliques_ml": 16,
+   "pedidos": 0,
+   "google": null,
+   "paginas": [],
+   "consultas": [],
+   "produtos": [],
+   "origens": [],
+   "adsense": null,
+   "celular_pct": null,
+   "faltou": [
+    "Coletada retroativamente em 23/11 só no painel do ML (cliques e pedidos de 09 a 15/11)",
+    "Cloudflare, Search Console e YouTube desta semana não foram salvos (Cloudflare pedia login)"
+   ]
+  },
+  {
+   "semana": "2026-11-16",
+   "visitas": 44,
+   "visualizacoes": 44,
+   "cliques_ml": 12,
+   "pedidos": 1,
+   "google": {
+    "cliques": 3,
+    "impressoes": 1230,
+    "ctr": 0.2,
+    "posicao": 11.5
+   },
+   "paginas": [
+    {
+     "url": "/",
+     "visitas": 16,
+     "cliques_google": null,
+     "impressoes": null,
+     "posicao": null
+    },
+    {
+     "url": "/posts/melhores-power-banks-20000mah/",
+     "visitas": 5,
+     "cliques_google": null,
+     "impressoes": null,
+     "posicao": null
+    },
+    {
+     "url": "/posts/claro-multi-friday-iphone-17-21x-139-galaxy-s26-condicoes/",
+     "visitas": 3,
+     "cliques_google": 1,
+     "impressoes": 17,
+     "posicao": 10.9
+    },
+    {
+     "url": "/posts/carregador-usb-c-apple-qual-comprar/",
+     "visitas": 3,
+     "cliques_google": null,
+     "impressoes": null,
+     "posicao": null
+    },
+    {
+     "url": "/posts/carregador-turbo-iphone-usb-c-pd-qual-escolher/",
+     "visitas": 3,
+     "cliques_google": null,
+     "impressoes": null,
+     "posicao": null
+    },
+    {
+     "url": "/posts/xiaomi-hyperos-4-liberacao-lista-poco-x8-pro-brasil/",
+     "visitas": null,
+     "cliques_google": 1,
+     "impressoes": 92,
+     "posicao": 10.1
+    },
+    {
+     "url": "/posts/analise-ps4-vale-a-pena-em-2026/",
+     "visitas": null,
+     "cliques_google": 1,
+     "impressoes": 88,
+     "posicao": 5.0
+    },
+    {
+     "url": "/posts/melhores-power-banks/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 188,
+     "posicao": 6.3
+    },
+    {
+     "url": "/posts/analise-iphone-11-vale-a-pena-em-2026/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 132,
+     "posicao": 8.0
+    },
+    {
+     "url": "/posts/como-configurar-alexa-echo-dot-primeira-vez/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 117,
+     "posicao": 12.8
+    },
+    {
+     "url": "/posts/melhores-lampadas-inteligentes-alexa/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 87,
+     "posicao": 14.0
+    },
+    {
+     "url": "/posts/analise-alexa-plus-brasil-vale-a-pena-assinar/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 57,
+     "posicao": 16.6
+    },
+    {
+     "url": "/posts/como-desativar-ia-celular-samsung-android/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 29,
+     "posicao": 4.9
+    },
+    {
+     "url": "/posts/fone-tws-so-funciona-um-lado/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 28,
+     "posicao": 11.9
+    }
+   ],
+   "consultas": [
+    {
+     "termo": "what is the best power bank",
+     "cliques": 0,
+     "impressoes": 81,
+     "posicao": 5.3
+    },
+    {
+     "termo": "como configurar alexa echo dot",
+     "cliques": 0,
+     "impressoes": 42,
+     "posicao": 11.0
+    },
+    {
+     "termo": "lampada alexa",
+     "cliques": 0,
+     "impressoes": 33,
+     "posicao": 11.9
+    },
+    {
+     "termo": "best high end power bank",
+     "cliques": 0,
+     "impressoes": 17,
+     "posicao": 5.9
+    },
+    {
+     "termo": "iphone 11 compensa em 2026",
+     "cliques": 0,
+     "impressoes": 16,
+     "posicao": 8.6
+    },
+    {
+     "termo": "best trending power bank",
+     "cliques": 0,
+     "impressoes": 13,
+     "posicao": 5.1
+    },
+    {
+     "termo": "compensa comprar iphone 11 em 2026",
+     "cliques": 0,
+     "impressoes": 13,
+     "posicao": 7.5
+    },
+    {
+     "termo": "best most popular power bank",
+     "cliques": 0,
+     "impressoes": 12,
+     "posicao": 5.2
+    },
+    {
+     "termo": "best advanced power bank",
+     "cliques": 0,
+     "impressoes": 12,
+     "posicao": 5.3
+    },
+    {
+     "termo": "lampada inteligente alexa",
+     "cliques": 0,
+     "impressoes": 12,
+     "posicao": 14.2
+    }
+   ],
+   "produtos": [
+    {
+     "id": null,
+     "nome": "Balança de precisão digital de cozinha 5 kg (venda indireta, fora do catálogo)",
+     "cliques": null,
+     "pedidos": 1
+    }
+   ],
+   "origens": [
+    {
+     "origem": "direto",
+     "visitas": 37
+    },
+    {
+     "origem": "google",
+     "visitas": 4
+    },
+    {
+     "origem": "facebook",
+     "visitas": 2
+    },
+    {
+     "origem": "whatsapp (l.wl.co)",
+     "visitas": 1
+    }
+   ],
+   "adsense": null,
+   "celular_pct": 39,
+   "youtube": {
+    "views": 168,
+    "horas": 1.1,
+    "inscritos": 0,
+    "videos": [
+     {
+      "slug": "2026-11-13-vivo-satelite-starlink-celular",
+      "views": 43,
+      "retencao_pct": null,
+      "ctr": null,
+      "voz": null
+     },
+     {
+      "slug": "2026-11-16-cnh-digital-blitz-print-nao-vale",
+      "views": 35,
+      "retencao_pct": null,
+      "ctr": null,
+      "voz": "gemini:Fenrir"
+     },
+     {
+      "slug": "2026-11-15-historias-tech-2-xbox",
+      "views": 4,
+      "retencao_pct": null,
+      "ctr": null,
+      "voz": null
+     }
+    ]
+   },
+   "faltou": [
+    "Search Console mostra 15 a 21/11 (atraso de 2 dias do Google); só há propriedade de prefixo https://nexustechai.com.br/, a de domínio não está verificada",
+    "Consultas: as 3 com clique são anônimas; top 10 por impressões",
+    "Cloudflare: só as 5 páginas mais vistas; visualizações = visitas (44)",
+    "AdSense: sem dado (site ainda não aprovado; painel pede para corrigir dados do site)",
+    "ML: sem clique por produto; o pedido foi venda indireta de produto fora do catálogo",
+    "YouTube: retenção e CTR por vídeo não coletados (views da lista de Shorts, total desde a publicação)"
+   ]
+  },
+  {
+   "semana": "2026-11-23",
+   "visitas": 91,
+   "visualizacoes": 114,
+   "cliques_ml": 13,
+   "pedidos": 0,
+   "google": {
+    "cliques": 4,
+    "impressoes": 1570,
+    "ctr": 0.3,
+    "posicao": 14.3
+   },
+   "paginas": [
+    {
+     "url": "/",
+     "visitas": 21,
+     "cliques_google": null,
+     "impressoes": null,
+     "posicao": null
+    },
+    {
+     "url": "/posts/fone-tws-so-funciona-um-lado/",
+     "visitas": 10,
+     "cliques_google": 0,
+     "impressoes": 47,
+     "posicao": 9.5
+    },
+    {
+     "url": "/posts/melhores-power-banks-20000mah/",
+     "visitas": 9,
+     "cliques_google": null,
+     "impressoes": null,
+     "posicao": null
+    },
+    {
+     "url": "/posts/cabo-usb-c-lightning-qual-comprar-iphone/",
+     "visitas": 9,
+     "cliques_google": null,
+     "impressoes": null,
+     "posicao": null
+    },
+    {
+     "url": "/posts/melhores-power-banks-iphone/",
+     "visitas": 6,
+     "cliques_google": null,
+     "impressoes": null,
+     "posicao": null
+    },
+    {
+     "url": "/posts/gemini-google-ai-plus-vale-a-pena/",
+     "visitas": null,
+     "cliques_google": 1,
+     "impressoes": 86,
+     "posicao": 14.3
+    },
+    {
+     "url": "/posts/fone-tws-nao-conecta/",
+     "visitas": null,
+     "cliques_google": 1,
+     "impressoes": 52,
+     "posicao": 13.9
+    },
+    {
+     "url": "/posts/vivo-purple-friday-galaxy-a57-s26-fe-ate-30-novembro-plano-exigido/",
+     "visitas": null,
+     "cliques_google": 1,
+     "impressoes": 35,
+     "posicao": 7.7
+    },
+    {
+     "url": "/posts/switch-2-zelda-40-anos-vale-a-pena-vs-comum-reposicao/",
+     "visitas": null,
+     "cliques_google": 1,
+     "impressoes": 10,
+     "posicao": 7.0
+    },
+    {
+     "url": "/posts/analise-iphone-11-vale-a-pena-em-2026/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 224,
+     "posicao": 8.6
+    },
+    {
+     "url": "/posts/xbox-game-pass-ou-ps-plus-qual-assinar/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 198,
+     "posicao": 11.1
+    },
+    {
+     "url": "/posts/galaxy-a07-vale-a-pena-review/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 126,
+     "posicao": 18.5
+    },
+    {
+     "url": "/posts/analise-ps4-vale-a-pena-em-2026/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 121,
+     "posicao": 6.7
+    },
+    {
+     "url": "/posts/analise-iphone-12-vale-a-pena-em-2026/",
+     "visitas": null,
+     "cliques_google": 0,
+     "impressoes": 70,
+     "posicao": 11.2
+    }
+   ],
+   "consultas": [
+    {
+     "termo": "ps plus vs epic games",
+     "cliques": 0,
+     "impressoes": 42,
+     "posicao": 8.2
+    },
+    {
+     "termo": "xbox game pass vs sling tv",
+     "cliques": 0,
+     "impressoes": 40,
+     "posicao": 10.0
+    },
+    {
+     "termo": "iphone 11 compensa em 2026",
+     "cliques": 0,
+     "impressoes": 30,
+     "posicao": 9.8
+    },
+    {
+     "termo": "compensa comprar o iphone 11 em 2026",
+     "cliques": 0,
+     "impressoes": 24,
+     "posicao": 8.5
+    },
+    {
+     "termo": "compensa comprar iphone 11 em 2026",
+     "cliques": 0,
+     "impressoes": 21,
+     "posicao": 8.4
+    },
+    {
+     "termo": "iphone 12 pro max compensa em 2026",
+     "cliques": 0,
+     "impressoes": 18,
+     "posicao": 6.3
+    },
+    {
+     "termo": "vale a pena comprar o iphone 11 em 2026",
+     "cliques": 0,
+     "impressoes": 17,
+     "posicao": 9.6
+    },
+    {
+     "termo": "xbox game pass vs audible",
+     "cliques": 0,
+     "impressoes": 17,
+     "posicao": 10.6
+    },
+    {
+     "termo": "ps plus vs netflix",
+     "cliques": 0,
+     "impressoes": 13,
+     "posicao": 10.5
+    },
+    {
+     "termo": "code review",
+     "cliques": 0,
+     "impressoes": 13,
+     "posicao": 10.8
+    }
+   ],
+   "produtos": [],
+   "origens": [
+    {
+     "origem": "direto",
+     "visitas": 80
+    },
+    {
+     "origem": "google",
+     "visitas": 6
+    },
+    {
+     "origem": "chatgpt.com",
+     "visitas": 4
+    },
+    {
+     "origem": "youtube",
+     "visitas": 1
+    }
+   ],
+   "adsense": null,
+   "celular_pct": 58,
+   "youtube": {
+    "views": 1100,
+    "horas": 3.1,
+    "inscritos": 1,
+    "videos": [
+     {
+      "slug": "2026-11-28-historias-tech-4-dreamcast",
+      "views": 259,
+      "retencao_pct": 46,
+      "ctr": null,
+      "voz": "gemini:Orus"
+     },
+     {
+      "slug": "2026-11-27-fabricantes-cortam-metas-celulares-2027",
+      "views": 83,
+      "retencao_pct": null,
+      "ctr": null,
+      "voz": "gemini:Fenrir"
+     },
+     {
+      "slug": "2026-11-26-whatsapp-agendar-mensagens",
+      "views": 115,
+      "retencao_pct": null,
+      "ctr": null,
+      "voz": "gemini:Fenrir"
+     },
+     {
+      "slug": "2026-11-24-black-friday-procon-17-armadilhas",
+      "views": 414,
+      "retencao_pct": null,
+      "ctr": null,
+      "voz": "gemini:Fenrir"
+     },
+     {
+      "slug": "2026-11-23-samsung-galaxy-a-preco-2027",
+      "views": 126,
+      "retencao_pct": null,
+      "ctr": null,
+      "voz": "gemini:Fenrir"
+     },
+     {
+      "slug": "2026-11-22-historias-tech-3-tamagotchi",
+      "views": 120,
+      "retencao_pct": null,
+      "ctr": null,
+      "voz": "gemini:Orus"
+     }
+    ]
+   },
+   "faltou": [
+    "Search Console: 'últimos 7 dias' do painel (atraso de ~2 dias do Google); só a propriedade de prefixo https://nexustechai.com.br/ tem acesso",
+    "Consultas: as 4 com clique são anônimas; top 10 por impressões",
+    "Cloudflare: só as 5 páginas mais vistas (por visitas); 23 a 29/11 em horário de Brasília",
+    "AdSense: sem dado (nenhuma das contas logadas tem acesso ao AdSense)",
+    "ML: 0 pedidos e nenhum clique por produto disponível no painel",
+    "YouTube: views por vídeo são o total desde a publicação; retenção só do Dreamcast (46%, primeiros 2 dias); CTR da miniatura não coletado; views do canal = 1,1 mil (arredondado pelo Studio)"
+   ]
+  },
+  {
+   "semana": "2026-11-30",
+   "visitas": null,
+   "visualizacoes": null,
+   "cliques_ml": 17,
+   "pedidos": 2,
+   "google": {
+    "cliques": null,
+    "impressoes": null,
+    "ctr": null,
+    "posicao": null
+   },
+   "paginas": [],
+   "consultas": [],
+   "produtos": [],
+   "origens": [],
+   "faltou": [
+    "Lido em 15/12 no painel de afiliados (1 a 7/12). Cloudflare pediu login; Google só no acumulado de 90 dias."
+   ]
+  },
+  {
+   "semana": "2026-12-07",
+   "visitas": null,
+   "visualizacoes": null,
+   "cliques_ml": 35,
+   "pedidos": 3,
+   "google": {
+    "cliques": null,
+    "impressoes": null,
+    "ctr": null,
+    "posicao": null
+   },
+   "paginas": [],
+   "consultas": [],
+   "produtos": [],
+   "origens": [],
+   "faltou": [
+    "Lido em 15/12 no painel de afiliados (8 a 14/12). Cloudflare pediu login."
+   ]
+  }
+ ],
+ "acumulado": {
+  "atualizado": "2026-12-15",
+  "desde": "2026-10-01",
+  "cliques_ml": 112,
+  "pedidos": 6,
+  "produtos_vendidos": 7,
+  "google_90d": {
+   "cliques": 37,
+   "impressoes": 8610,
+   "ctr": 0.4,
+   "posicao": 13
+  }
+ }
 }
