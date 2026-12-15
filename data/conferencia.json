@@ -985,6 +985,48 @@
     "cena 11 sem extintor na tela quando fala do rótulo"
    ],
    "conferido_em": "2026-12-15 10:53"
+  },
+  "2026-12-15-anatel-protege-bloquear-linha-cpf": {
+   "canal": "youtube",
+   "data": "2026-12-15",
+   "video": "2026-12-15-anatel-protege-bloquear-linha-cpf.mp4",
+   "caminho": "_partes/2026-12-15/2026-12-15-anatel-protege-bloquear-linha-cpf.mp4",
+   "hash_capa": "7d24d120b28b29325323ba7b18e5df641ab6",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-15-anatel-protege-bloquear-linha-cpf-folha.jpg",
+   "motivos": [
+    "cenas 4 e 5 só com ícone (cadeado, calendário)",
+    "resto com gravação de tela e print da matéria"
+   ],
+   "conferido_em": "2026-12-15 19:49"
+  },
+  "2026-12-15-como-limpar-pc-windows-11": {
+   "canal": "youtube",
+   "data": "2026-12-15",
+   "video": "2026-12-15-como-limpar-pc-windows-11.mp4",
+   "caminho": "_partes/2026-12-15/2026-12-15-como-limpar-pc-windows-11.mp4",
+   "hash_capa": "f69b61342a40a40a40b40b608205b4790001",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "capa parecida demais com: 2026-12-08-como-conectar-controle-no-pc-xbox-ps4-ps5 (diferença 2)"
+    ],
+    "avisos": [
+     "sem tempos das cenas no .json: folha com quadros a cada 4 s"
+    ]
+   },
+   "folha": "_conferencia/2026-12-15-como-limpar-pc-windows-11-folha.jpg",
+   "motivos": [
+    "vídeo inteiro (3:54, 59 cenas) só com fundo escuro e arcos violeta: nenhuma gravação de tela, imagem ou trecho de vídeo (o manual pede 4+ trechos e passos com tela:)",
+    "gancho sem imagem",
+    "capa 'PC MAIS LEVE' sem imagem e parecida demais com a de 2026-12-08-como-conectar-controle (diferença 2)",
+    "Release sem .json de cenas e sem capa B. Montar de novo com as gravações de tela"
+   ],
+   "conferido_em": "2026-12-15 19:49"
   }
  }
 }
