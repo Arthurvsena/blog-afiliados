@@ -955,6 +955,35 @@
     "sobrar 3 s."
    ],
    "conferido_em": "2026-12-14 11:02"
+  },
+  "2026-12-15-anatel-protege-bloquear-linha-cpf": {
+   "canal": "youtube",
+   "data": "2026-12-15",
+   "video": "2026-12-15-anatel-protege-bloquear-linha-cpf.mp4",
+   "caminho": "_videos/2026-12-15-anatel-protege-bloquear-linha-cpf.mp4",
+   "hash_capa": "7d24d120b28b29325323ba7b18e5df641ab6",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-15-anatel-protege-bloquear-linha-cpf-folha.jpg",
+   "motivos": [
+    "Avisos: print da cena 3 mostra data 04/09/26 (a fala nao cita data",
+    "cena 5 cita Mobile Time 04/12), fala diz 'proposta/em estudo' sem afirmar que e de dezembro",
+    "cenas 1 e 6 usam fundos de gov.br genericos",
+    "capa vertical gerada por conferente a partir do quadro da cena 3, texto CPF TRAVADO?"
+   ],
+   "conferido_em": "2026-12-15 10:34"
+  },
+  "2026-12-15-como-limpar-pc-windows-11": {
+   "status": "reprovado",
+   "motivos": [
+    "pacote incompleto: falta _videos/SLUG.json ao lado do mp4 (conferir.py quebra e não dá para checar cenas/falas",
+    "só existem mp4, txt e capa), refazer a exportação com o json de metadados. Capa genérica: só círculos roxos e o texto PC MAIS LEVE, sem Windows 11, tela, PC ou limpeza",
+    "refazer a capa mostrando o assunto (ex.: tela do Sensor de Armazenamento/Limpeza de Disco do Windows 11) com texto curto legível. Cena a cena não conferido."
+   ],
+   "conferido_em": "2026-12-15 10:48"
   }
  }
 }

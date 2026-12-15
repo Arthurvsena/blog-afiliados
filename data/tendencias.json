@@ -1,6 +1,74 @@
 {
- "atualizado": "2026-12-14",
+ "atualizado": "2026-12-15",
  "tendencias": [
+  {
+   "data": "2026-12-15",
+   "origem": "brasil",
+   "quadro": "60s",
+   "formato": "alerta",
+   "tipo": "short",
+   "nota": 3.8,
+   "assunto": "Anatel Protege: você vai poder bloquear novas linhas de celular no seu CPF pelo gov.br (minuta circula entre as operadoras, regulamento previsto para janeiro de 2027)",
+   "palavra_chave": "bloquear linha de celular no cpf",
+   "por_que_em_alta": "Mobile Time (04/12) revelou a minuta; Anatel debateu com as operadoras em 11/12. Cai na pauta de serviço ao consumidor/golpe que mais deu view no canal; irmão do BC Protege+ (bloqueio de contas, dez/2025). Sem dado vidIQ direto: nota menor.",
+   "evidencias": [
+    "https://mobiletime.com.br/noticias/04/12/2026/anatel-protege-90-dias",
+    "https://teletime.com.br/04/09/2026/anatel-protege-cpf/"
+   ],
+   "angulo": "Gancho: 'Dá para abrir uma linha de celular no seu nome sem você saber. A Anatel quer um botão para travar isso.' O que é, login gov.br prata/ouro, 90 dias para as operadoras, e o que fazer HOJE (BC Protege+). Tratar como proposta, nunca como regra em vigor.",
+   "fontes": [
+    {
+     "nome": "Mobile Time",
+     "url": "https://mobiletime.com.br/noticias/04/12/2026/anatel-protege-90-dias"
+    },
+    {
+     "nome": "TeleTime",
+     "url": "https://teletime.com.br/04/09/2026/anatel-protege-cpf/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.gov.br/anatel (crédito Divulgação/Anatel)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "status": "em_video",
+   "verificar_antes": "Confirmar na Anatel/Mobile Time se a minuta mudou após a reunião de 11/12; não afirmar data de vigência."
+  },
+  {
+   "data": "2026-12-15",
+   "origem": "brasil",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "nota": 4.3,
+   "assunto": "Como formatar celular Samsung (restaurar o padrão de fábrica) sem perder fotos e contas, passo a passo 2026",
+   "palavra_chave": "como formatar celular samsung",
+   "por_que_em_alta": "vidIQ: 12 mil buscas/mês, concorrência 36, nota 62. Tutorial de celular, evergreen, que dá para mostrar na página oficial de ajuda da Samsung. Alternativa à pauta 'limpar PC' (mais buscas, mas concorrência 49).",
+   "evidencias": [
+    "data/vidiq.json: como formatar celular samsung",
+    "https://www.samsung.com/br/support/"
+   ],
+   "angulo": "Resultado primeiro: 'Em 5 minutos seu Galaxy volta ao zero, e você não perde nada se fizer o backup antes.' Backup (Samsung Cloud/Google), reset em Configurações > Gerenciamento geral, remover contas antes (FRP), erros comuns.",
+   "fontes": [
+    {
+     "nome": "Suporte Samsung Brasil",
+     "url": "https://www.samsung.com/br/support/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.samsung.com/br/support/ (gravação de tela, crédito Samsung)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "status": "nova",
+   "verificar_antes": "Conferir caminhos do menu na página oficial (One UI atual) antes de escrever os passos."
+  },
   {
    "data": "2026-12-14",
    "assunto": "GTA 6 no PC: a Take-Two citou um 'lançamento comercial' em pedidos ao GitHub e 7.855 repositórios de portes piratas caíram, mas não há versão oficial nem data",
@@ -562,7 +630,7 @@
     "id": "",
     "como_encaixa": "SSD do catálogo para quem tem HD, se houver."
    },
-   "status": "nova",
+   "status": "em_video",
    "verificar_antes": "Conferir nomes das opções no Windows 11 atual."
   },
   {
@@ -1342,78 +1410,6 @@
     }
    ],
    "verificar_antes": "Abrir as 3 fontes inteiras (só resumo de busca). Se for gravado como 60s, tirar a pauta Histórias de 28/11 da fila para não repetir."
-  },
-  {
-   "data": "2026-12-02",
-   "imagens_oficiais": [],
-   "post_relacionado": "",
-   "status": "em_video",
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "origem": "brasil",
-   "tipo": "short",
-   "quadro": "60s",
-   "formato": "noticia",
-   "nota": 3.5,
-   "assunto": "GTA 6 lidera o The Game Awards 2026 com 8 indicações, inclusive Jogo do Ano; cerimônia em 10/12",
-   "por_que_em_alta": "VGC (17/11), Shacknews, Dot Esports e Epic Games Store listam os indicados; GTA 6 foi lançado em 19/11 e entrou na lista mesmo depois do prazo. Nossas pautas de GTA 6 já deram vídeo; pergunta do público é 'ganha?'. Não é notícia de hoje: o gancho de 02/12 é a contagem para 10/12.",
-   "evidencias": [
-    "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/",
-    "https://store.epicgames.com/news/the-game-awards-2026-nominees",
-    "https://www.shacknews.com/article/151383/gta-6-the-game-awards-2026-nominations"
-   ],
-   "angulo": "Gancho com número: 'O GTA 6 concorre a 8 prêmios no The Game Awards, e saiu 3 semanas antes'. Os 6 indicados a Jogo do Ano, a categoria de desempenho, a regra de votação (90% júri, 10% público, segundo a VGC) e a pergunta: um jogo que acabou de sair já merece? Sem torcida.",
-   "fontes": [
-    {
-     "nome": "Video Games Chronicle",
-     "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-nominations/"
-    },
-    {
-     "nome": "Epic Games Store (lista de indicados)",
-     "url": "https://store.epicgames.com/news/the-game-awards-2026-nominees"
-    },
-    {
-     "nome": "The Game Awards (a conferir)",
-     "url": "https://thegameawards.com/"
-    }
-   ],
-   "verificar_antes": "Só resumo de busca. Confirmar no site oficial a data (10/12, quinta), os 6 indicados e o 8 de indicações; a VGC traz ano 2025 por erro no texto. Pode ser guardada para 09-10/12. Imagens: página de imprensa da Rockstar com crédito."
-  },
-  {
-   "data": "2026-12-02",
-   "imagens_oficiais": [],
-   "post_relacionado": "",
-   "status": "substituida",
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "origem": "gringo",
-   "tipo": "short",
-   "quadro": "60s",
-   "formato": "explicador",
-   "nota": 3,
-   "assunto": "Spotify Wrapped 2026: previsto para hoje ou esta semana; como ver o seu e o que ele conta (sem data oficial confirmada)",
-   "por_que_em_alta": "Padrão histórico: estreia entre 29/11 e 4/12 (2025 foi em 3/12, segundo a Exame). Previsões apontam 2/12/2026, mas o Spotify não confirmou. Dá comentário e compartilhamento; sem termo medido no vidIQ.",
-   "evidencias": [
-    "https://www.techloy.com/spotify-wrapped-2026-release-date/",
-    "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
-   ],
-   "angulo": "Só gravar se o Spotify lançar. Gancho: 'O seu Wrapped chega hoje, mas ele só conta até meados de novembro'. Como achar no app, o que mostra, a privacidade do que compartilhar. Sem expor música de ninguém.",
-   "fontes": [
-    {
-     "nome": "Spotify Newsroom (a conferir)",
-     "url": "https://newsroom.spotify.com/tag/wrapped"
-    },
-    {
-     "nome": "Official Charts",
-     "url": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/"
-    }
-   ],
-   "verificar_antes": "Fontes são previsão, uma delas escrita com ajuda de IA. Abrir o newsroom: se não houver anúncio, descartar. Janela de dados de 2026 não confirmada. Reserva. | 03/12 Tendências: nova entrada de hoje.",
-   "criterios_gringo": "1 parcial; 2 sim; 3 a verificar; 4 não. Reserva."
   }
  ]
 }

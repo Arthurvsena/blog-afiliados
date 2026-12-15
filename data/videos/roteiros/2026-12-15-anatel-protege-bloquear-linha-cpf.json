@@ -1,0 +1,86 @@
+{
+ "tipo": "short",
+ "quadro": "60s",
+ "slug": "2026-12-15-anatel-protege-bloquear-linha-cpf",
+ "post": "",
+ "titulo": "Bloquear linha de celular no CPF: Anatel quer botão #shorts",
+ "titulos_opcoes": [
+  "Bloquear linha de celular no CPF: Anatel quer botão #shorts",
+  "Bloquear linha de celular no CPF: a Anatel estuda #shorts",
+  "Alguém abre linha no seu CPF? A Anatel quer travar #shorts"
+ ],
+ "palavra_chave": "bloquear linha de celular no cpf",
+ "resumo": "Bloquear linha de celular no CPF pode virar um botão no gov.br: a Anatel estuda o Anatel Protege, ainda sem data para valer. A ideia é gratuita e as operadoras teriam de consultar a lista antes de ativar uma linha nova.",
+ "hashtags": [
+  "Anatel",
+  "AnatelProtege",
+  "golpe",
+  "CPF"
+ ],
+ "selo": "Tecnologia",
+ "fontes": [
+  {
+   "nome": "TeleTime",
+   "url": "https://teletime.com.br/04/09/2026/anatel-protege-cpf/"
+  },
+  {
+   "nome": "Mobile Time",
+   "url": "https://mobiletime.com.br/noticias/04/12/2026/anatel-protege-90-dias"
+  },
+  {
+   "nome": "Anatel",
+   "url": "https://www.gov.br/anatel/pt-br"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Abrem linha de celular no seu CPF? A {Anatel|Anatél} quer um botão.",
+   "tela": "Botão para travar linhas no CPF",
+   "imagens": [
+    "tela:https://www.gov.br/anatel/pt-br"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "Chama {Anatel Protege|Anatél Protéje}. É uma proposta: ainda está em estudo dentro da agência.",
+   "imagens": [
+    "tela:https://www.gov.br/pt-br"
+   ]
+  },
+  {
+   "tipo": "manchete",
+   "fala": "Pela ideia, você entra com o {gov.br|gov ponto bê-érre}, com biometria facial, e o serviço seria gratuito.",
+   "manchete": {
+    "url": "https://teletime.com.br/04/09/2026/anatel-protege-cpf/",
+    "trecho": "A autenticação será feita via Gov.br, com biometria facial, e a funcionalidade será totalmente gratuita."
+   }
+  },
+  {
+   "tipo": "info",
+   "fala": "As operadoras teriam de consultar a lista de {CPFs|cê-pê-éfes} travados antes de ativar qualquer linha nova.",
+   "icone": "cadeado"
+  },
+  {
+   "tipo": "info",
+   "fala": "Uma minuta já circula entre as teles. Mas não tem data para valer, então nada de botão hoje.",
+   "icone": "calendario",
+   "fonte": "Mobile Time, 04/12"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Golpista agradece quando ninguém olha o próprio CPF. Pelo menos desta vez, o governo tenta chegar antes.",
+   "imagens": [
+    "tela:https://www.gov.br/pt-br/servicos"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "Você usaria esse botão? Conta nos comentários. Abrir linha no seu CPF sem você saber? A Anatel quer um botão contra isso.",
+   "tela": "Você travaria seu CPF?",
+   "imagens": [
+    "tela:https://www.gov.br/anatel/pt-br/assuntos/noticias"
+   ]
+  }
+ ]
+}

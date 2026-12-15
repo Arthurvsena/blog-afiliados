@@ -1,0 +1,281 @@
+{
+ "tipo": "longo",
+ "quadro": "tutorial",
+ "slug": "2026-12-15-como-limpar-pc-windows-11",
+ "post": "",
+ "titulo": "Como limpar PC no Windows 11 sem programa (passo a passo)",
+ "titulo_opcoes": [
+  "Como limpar PC no Windows 11 sem programa (passo a passo)",
+  "Como limpar PC: 5 passos do Windows 11, sem pagar nada",
+  "Como limpar PC lento sem programa pago (passo a passo 2026)"
+ ],
+ "palavra_chave": "como limpar pc",
+ "resumo": "Como limpar PC com Windows 11 sem programa pago: use o Sensor de Armazenamento, a Limpeza de Disco, os aplicativos de inicialização do Gerenciador de Tarefas, a desinstalação de apps e as recomendações de limpeza. Todos os passos foram conferidos nas páginas de suporte da Microsoft.",
+ "hashtags": [
+  "ComoLimparPC",
+  "Windows11",
+  "Tutorial",
+  "PCLento",
+  "NexusEnsina"
+ ],
+ "selo": "Nexus Ensina",
+ "capa_texto": "PC MAIS LEVE",
+ "capa_texto_b": "SEM PAGAR NADA?",
+ "capa_cena": 1,
+ "fontes": [
+  {
+   "nome": "Microsoft: Gerenciar espaço de unidade com o Sensor de Armazenamento",
+   "url": "https://support.microsoft.com/pt-BR/windows/experience/storage-filemanagement/manage-drive-space-with-storage-sense"
+  },
+  {
+   "nome": "Microsoft: Libere espaço em disco no Windows (Limpeza de Disco e Recomendações de limpeza)",
+   "url": "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/free-up-drive-space-in-windows"
+  },
+  {
+   "nome": "Microsoft: Configurar aplicativos de inicialização no Windows",
+   "url": "https://support.microsoft.com/pt-BR/windows/experience/startup-boot/configure-startup-applications-in-windows"
+  },
+  {
+   "nome": "Microsoft: Desinstalar ou remover aplicativos e programas no Windows",
+   "url": "https://support.microsoft.com/pt-br/windows/apps/uninstall-or-remove-apps-and-programs-in-windows"
+  },
+  {
+   "nome": "Microsoft: Dicas para melhorar o desempenho do PC no Windows",
+   "url": "https://support.microsoft.com/pt-br/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Seu PC está cheio e lento? O Windows já traz a limpeza de graça.",
+   "tela": "PC lento? Limpe de graça",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "capitulo": "O resultado",
+   "fala": "Neste vídeo você vai liberar espaço e tirar peso da inicialização do Windows onze, em cerca de quinze minutos, só com ferramentas da própria Microsoft. Sem programa pago e sem baixar nada.",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/free-up-drive-space-in-windows"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "info",
+   "capitulo": "O que você precisa",
+   "icone": "tela",
+   "fala": "O que você precisa. Um computador com Windows onze e acesso de administrador, caso o sistema peça. Se o PC for novo e já estiver rápido, talvez não ganhe muito.",
+   "tela": "Windows 11 + conta administradora"
+  },
+  {
+   "tipo": "info",
+   "icone": "alerta",
+   "fala": "Para quem não serve. Se o problema for peça velha, como pouca memória ou HD muito antigo, limpar ajuda, mas não faz milagre. E antes de apagar qualquer coisa, guarde o que for importante.",
+   "tela": "Limpeza não conserta peça velha"
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "OS 5 PASSOS",
+   "fala": "São cinco passos. Um, Sensor de Armazenamento. Dois, Limpeza de Disco. Três, programas de inicialização. Quatro, desinstalar apps. Cinco, arquivos temporários.",
+   "itens": [
+    "Sensor de Armazenamento",
+    "Limpeza de Disco",
+    "Programas de inicialização",
+    "Desinstalar apps",
+    "Arquivos temporários"
+   ],
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/manage-drive-space-with-storage-sense"
+   ]
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Passo 1: Sensor de Armazenamento",
+   "fala": "Passo um, o Sensor de Armazenamento. Abra o Iniciar, vá em Configurações, depois em Armazenamento, e deixe o Sensor de Armazenamento em Ativado. Com as configurações padrão, ele roda quando o espaço está baixo e apaga arquivos temporários que não servem mais.",
+   "tela": "Configurações > Armazenamento > Sensor de Armazenamento: Ativado",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-BR/windows/experience/storage-filemanagement/manage-drive-space-with-storage-sense"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Dentro do Sensor de Armazenamento, em Executar Sensor de Armazenamento, você escolhe a frequência. Há também opções para esvaziar a Lixeira depois de um tempo. A pasta Downloads, por padrão, ele não mexe.",
+   "tela": "Escolha a frequência da limpeza",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/free-up-drive-space-in-windows"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "info",
+   "icone": "cadeado",
+   "fala": "Um cuidado. A Microsoft avisa que, a partir do Windows onze, versão vinte e dois H dois, arquivos do OneDrive que você não abre por trinta dias ficam só online. Eles não são apagados, mas saem do computador.",
+   "tela": "OneDrive: arquivos ficam só online",
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Passo 2: Limpeza de Disco",
+   "fala": "Passo dois, a Limpeza de Disco. Na busca da barra de tarefas, digite limpeza de disco e abra o resultado. Escolha a unidade e clique em OK.",
+   "tela": "Busque: limpeza de disco",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-pt/windows/limpeza-do-disco-no-windows-8a96ff42-5751-39ad-23d6-434b4d5b9a68"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Marque os tipos de arquivo que quer excluir e clique em OK. Para liberar mais, clique em Limpar arquivos do sistema, escolha a unidade, confirme e selecione os tipos. No fim, clique em Excluir arquivos.",
+   "tela": "OK > Limpar arquivos do sistema > Excluir arquivos",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/free-up-drive-space-in-windows"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "info",
+   "icone": "alerta",
+   "fala": "Atenção. Se você atualizou o Windows há menos de dez dias, a versão anterior aparece como arquivo que pode ser apagado. Essa exclusão não dá para desfazer, e você não volta mais à versão antiga.",
+   "tela": "Versão anterior: exclusão sem volta",
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Passo 3: Inicialização",
+   "fala": "Passo três, o que abre junto com o Windows. Clique com o botão direito no Iniciar e escolha Gerenciador de Tarefas. Abra a guia Aplicativos de inicialização.",
+   "tela": "Botão direito no Iniciar > Gerenciador de Tarefas",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-BR/windows/experience/startup-boot/configure-startup-applications-in-windows"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Selecione um app que você não precisa logo ao ligar o PC e clique em Desabilitar. Ele continua instalado, só deixa de abrir sozinho.",
+   "tela": "Selecione o app > Desabilitar",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "barras",
+   "fala": "O Gerenciador mostra o impacto de cada app. Alto impacto é quando o app usa mais de um segundo de processador, ou mais de três megabytes de disco, na inicialização. Comece por esses.",
+   "itens": [
+    {
+     "rotulo": "Médio: mais de 0,3 s",
+     "valor": 0.3,
+     "unidade": "s"
+    },
+    {
+     "rotulo": "Alto: mais de 1 s",
+     "valor": 1,
+     "unidade": "s"
+    }
+   ],
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-BR/windows/experience/startup-boot/configure-startup-applications-in-windows"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "info",
+   "icone": "check",
+   "fala": "Também dá para fazer isso nas Configurações, em Aplicativos, Inicialização, usando a chave de cada app. O resultado é o mesmo.",
+   "tela": "Configurações > Aplicativos > Inicialização",
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Passo 4: Desinstalar apps",
+   "fala": "Passo quatro, desinstalar o que você não usa. Abra o Iniciar, depois Configurações, Aplicativos e Aplicativos instalados. Ache o app, clique em Mais, o ícone de três pontinhos, e em Desinstalar.",
+   "tela": "Aplicativos instalados > Mais > Desinstalar",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/apps/uninstall-or-remove-apps-and-programs-in-windows"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Se o app não sair pelas Configurações, use o Painel de Controle, em Programas e Funcionalidades. E apps que já vêm no Windows não podem ser removidos.",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/free-up-drive-space-in-windows"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Passo 5: Arquivos temporários",
+   "fala": "Passo cinco, os arquivos temporários. Em Configurações, Armazenamento, abra Recomendações de limpeza. Veja a categoria Arquivos temporários, marque o que quer tirar e clique em Limpar.",
+   "tela": "Recomendações de limpeza > Arquivos temporários > Limpar",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/free-up-drive-space-in-windows"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "A mesma tela traz outras categorias: arquivos grandes ou não utilizados, arquivos sincronizados com a nuvem e aplicativos não utilizados. Olhe cada uma e só limpe o que reconhece.",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "lista",
+   "capitulo": "Se não funcionou",
+   "titulo_lista": "SE NÃO FUNCIONOU",
+   "fala": "Se não funcionou, três coisas comuns. Um app que não desinstala. Pouco espaço liberado. Ou o PC continua lento.",
+   "itens": [
+    "App não desinstala",
+    "Pouco espaço liberado",
+    "PC continua lento"
+   ],
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/apps/uninstall-or-remove-apps-and-programs-in-windows"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "App que não desinstala? Use o Painel de Controle. Se aparecer um erro, a Microsoft indica a solução de problemas de instalação e desinstalação de programas. E se desconfiar de vírus, faça uma verificação na Segurança do Windows.",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/deployment/install-upgrade/fix-problems-that-block-programs-from-being-installed-or-removed"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Liberou pouco espaço ou o PC segue lento? Eu não encontrei um número oficial de quanto cada passo ganha, porque depende do seu computador. Nesse caso, a limpeza chegou ao limite, e o gargalo pode ser a peça.",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "RESUMO",
+   "fala": "Resumindo. Ative o Sensor de Armazenamento. Rode a Limpeza de Disco. Desabilite apps de inicialização no Gerenciador de Tarefas. Desinstale o que não usa. E limpe os arquivos temporários nas Recomendações de limpeza.",
+   "itens": [
+    "Sensor de Armazenamento",
+    "Limpeza de Disco",
+    "Desabilitar na inicialização",
+    "Desinstalar apps",
+    "Arquivos temporários"
+   ],
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/free-up-drive-space-in-windows"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "As páginas oficiais da Microsoft estão no link na descrição. E me conta: que tutorial você quer no próximo? Se inscreve no canal pra não perder.",
+   "tela": "Que tutorial você quer no próximo?",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-BR/windows/experience/storage-filemanagement/manage-drive-space-with-storage-sense"
+   ]
+  }
+ ]
+}
