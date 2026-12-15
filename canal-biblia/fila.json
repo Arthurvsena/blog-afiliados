@@ -444,11 +444,17 @@
   },
   {
    "slug": "o-vale-de-ossos-secos",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-15",
+   "release": "biblia-2026-12-15",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "jesus-abencoa-as-criancas",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-15",
+   "release": "biblia-2026-12-15",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "davi-e-ungido-rei",
