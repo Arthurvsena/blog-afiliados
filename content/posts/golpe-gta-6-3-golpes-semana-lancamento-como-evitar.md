@@ -75,3 +75,7 @@ Na minha leitura, o golpe de loja fake tende a ser o mais caro, porque o Pix nã
 :::veredito
 GTA 6 só tem PS5 e Xbox Series X|S: compre na loja oficial ou em varejista conhecido.
 :::
+
+## Leia também
+
+Veja também: [GTA 6 PC: tem versão oficial? O que a Take-Two disse](/posts/gta-6-pc-existe-versao-oficial-rockstar-take-two/).

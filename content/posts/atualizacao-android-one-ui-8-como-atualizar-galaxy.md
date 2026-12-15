@@ -98,3 +98,7 @@ Vale. Atualização traz correção de segurança, e adiar demais é como deixar
 :::dica Atualize em casa
 Deixe o celular no carregador (um {{link:ugreen-nexode-30w-cd226|carregador GaN de 30 W como o Ugreen Nexode}} serve de exemplo), no Wi-Fi, e comece a atualização à noite. Quando você acordar, o pior já passou.
 :::
+
+## Leia também
+
+A bateria acabando rápido depois de atualizar? Veja [o que fazer com a atualização do Android consumindo bateria](/posts/atualizacao-android-consumindo-bateria-como-resolver/).

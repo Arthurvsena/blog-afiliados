@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-14T07:35",
+  "ultima_execucao": "2026-12-15T07:42",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Coordenei a rotina: 5 notícias, 1 tutorial e 1 análise no ar."
+      "tarefa": "Coordenei a rotina: 5 notícias, 1 tutorial e 1 análise no ar, e corrigi quatro posts antigos que o verificador reprovava."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Achei 5 notícias de hoje: emulador, FF7 Revelation, Moto G86, WhatsApp e TVs Philips."
+      "tarefa": "Achei 5 notícias de hoje: GTA 6 no PC, Moto Buds 2 Ultra, atualização do S25, Gemini Agent e jogos da semana."
     },
     "curador": {
       "status": "ocioso",
-      "tarefa": "Não fui chamado: a fila de guias segue travada, mas as sugestões já estão registradas."
+      "tarefa": "Não fui chamado: só 2 pautas de guia travadas e as sugestões de produtos já estão registradas."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi as 5 notícias, o tutorial da One UI 8 e a análise da Infinix."
+      "tarefa": "Escrevi as 5 notícias, o tutorial de bateria depois da atualização do Android e a análise das linhas Galaxy."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei título, descrição e links internos dos 7 posts novos."
+      "tarefa": "Ajustei títulos, descrições e links internos dos 7 posts; troquei o título do S25 porque a conta de correções não batia."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Atualizei o post de verificação em duas etapas do WhatsApp com a passkey múltipla."
+      "tarefa": "Conferi o guia de teclados mecânicos: produtos ativos e dados batem, nada para mudar hoje."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto e componentes visuais nos 7 posts; vários ficaram com logo por falta de foto livre."
+      "tarefa": "Pus foto real e componentes visuais nos 7 posts; descartei logos quando achei foto melhor."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Liguei posts a carregador e power bank do catálogo; emulador e WhatsApp ficaram sem venda."
+      "tarefa": "Liguei os posts aos guias e pus links de carregador e power bank só onde cabiam, sem forçar venda."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei nota viral às pautas e escrevi os textos de rede dos 7 posts."
+      "tarefa": "Dei nota às pautas e escrevi os textos de WhatsApp, X, Instagram e TikTok dos 7 posts."
     },
     "produtor": {
       "status": "ok",
@@ -68,8 +68,8 @@
     "marketing": {
       "status": "ok",
       "tarefa": "Troquei produtos das campanhas de Natal e Ano Novo e gerei o banner.",
-      "ultima_tarefa": "2026-12-14: sem cupom novo (cupons.md vazio); produtos de Natal e Ano Novo conferidos (todos ativos); título do banner de Natal encurtado e banners regerados",
-      "ultima_acao": "2026-12-14: sem cupom novo (cupons.md vazio); produtos de Natal e Ano Novo conferidos (todos ativos); título do banner de Natal encurtado e banners regerados"
+      "ultima_tarefa": "2026-12-15: sem cupom novo; produtos de Natal e Ano Novo conferidos (todos ativos); banners do Natal regerados",
+      "ultima_acao": "2026-12-15: sem cupom novo; produtos de Natal e Ano Novo conferidos (todos ativos); banners do Natal regerados"
     },
     "seg_testador": {
       "status": "ok",
@@ -81,41 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-01",
-      "agente": "seg_publicador",
-      "texto": "Publiquei: Panela esquecida (03/12 19:15) e Pano no fogão (04/12 12:15)"
-    },
-    {
-      "data": "2026-12-02",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: gas-cheiro-interruptor incendio-eletrico-agua "
-    },
-    {
-      "data": "2026-12-02",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
-    },
-    {
-      "data": "2026-12-02",
-      "agente": "analista",
-      "texto": "01/12: 10 visitas humanas, 0 do Google; robô da China (399) tirado; iPhone 11 na posição 1,7 sem clique"
-    },
-    {
-      "data": "2026-12-03",
-      "agente": "produtor",
-      "texto": "Short Spotify Wrapped montado; longo Fujifilm X-T6 na fila do workflow."
-    },
-    {
-      "data": "2026-12-03",
-      "agente": "seg_publicador",
-      "texto": "Chrome indisponível"
-    },
-    {
-      "data": "2026-12-04",
-      "agente": "chefe",
-      "texto": "Dia fechado: 8 posts novos e 1 atualizado."
-    },
     {
       "data": "2026-12-04",
       "agente": "pesquisador",
@@ -380,6 +345,41 @@
       "data": "2026-12-14",
       "agente": "seg_narrador",
       "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-12-15",
+      "agente": "pesquisador",
+      "texto": "Trouxe 5 notícias confirmadas, incluindo a dúvida sobre GTA 6 no PC."
+    },
+    {
+      "data": "2026-12-15",
+      "agente": "redator",
+      "texto": "Escrevi 7 posts: 5 notícias, 1 tutorial e 1 análise."
+    },
+    {
+      "data": "2026-12-15",
+      "agente": "seo",
+      "texto": "Revisei o SEO dos 7 posts de hoje."
+    },
+    {
+      "data": "2026-12-15",
+      "agente": "viral",
+      "texto": "Gravei os textos para as redes dos 7 posts."
+    },
+    {
+      "data": "2026-12-15",
+      "agente": "vendas",
+      "texto": "Revisei as chamadas de compra dos 7 posts."
+    },
+    {
+      "data": "2026-12-15",
+      "agente": "designer",
+      "texto": "Coloquei foto e diagramação nos 7 posts."
+    },
+    {
+      "data": "2026-12-15",
+      "agente": "atualizador",
+      "texto": "Conferi o guia de teclados mecânicos e não precisou mudar."
     }
   ]
 }

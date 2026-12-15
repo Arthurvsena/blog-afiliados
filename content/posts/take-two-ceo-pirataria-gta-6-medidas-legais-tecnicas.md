@@ -67,3 +67,7 @@ Ainda em dúvida de console? Veja [PlayStation ou Xbox: qual comprar](/posts/pla
 :::veredito
 Sem detalhe técnico, não há o que comemorar nem temer. Até 19/11, a fala de Zelnick é postura, não plano.
 :::
+
+## Leia também
+
+Veja também: [GTA 6 PC: tem versão oficial? O que a Take-Two disse](/posts/gta-6-pc-existe-versao-oficial-rockstar-take-two/).

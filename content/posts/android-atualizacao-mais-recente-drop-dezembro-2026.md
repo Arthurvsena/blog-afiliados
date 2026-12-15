@@ -76,3 +76,7 @@ Abra Configurações e o Google Fotos nos próximos dias para ver o que já apar
 :::veredito
 O Drop é útil, mas desigual: Fotos e Grupo Familiar chegam a quase todos; o Tap to Share depende de Android 17 e do fabricante.
 :::
+
+## Leia também
+
+Notou a bateria durando menos após atualizar? Veja [como resolver a atualização do Android consumindo bateria](/posts/atualizacao-android-consumindo-bateria-como-resolver/).

@@ -2,6 +2,107 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-15 · Lançamentos de jogos da semana (14 a 20/12): o que chega
+Link: https://nexustechai.com.br/posts/lancamentos-jogos-semana-14-a-20-dezembro-2026/
+- WhatsApp: Jogos da semana: Silver Palace é grátis (PS5, PC e celular) e The Precinct chega ao Switch 2 dia 17. https://nexustechai.com.br/posts/lancamentos-jogos-semana-14-a-20-dezembro-2026/
+- X: Última semana cheia antes do Natal: Silver Palace grátis dia 14, Yooka-Laylee Definitive Edition dia 15, DLC de Fire Emblem dia 16 e The Precinct no Switch 2 dia 17. https://nexustechai.com.br/posts/lancamentos-jogos-semana-14-a-20-dezembro-2026/
+- Instagram (legenda): Os jogos da semana antes do Natal
+Silver Palace é grátis no PS5, PC e celular.
+Yooka-Laylee Definitive Edition sai dia 15.
+Fire Emblem ganha DLC dia 16 e The Precinct chega ao Switch 2 dia 17.
+#games #lancamentos #switch2
+- TikTok/Reels (roteiro de 20 s): Um RPG grátis e mais 3 lançamentos nesta semana (2 s)
+1) Silver Palace, grátis, 14/12.
+2) Yooka-Laylee Definitive Edition, 15/12.
+3) The Precinct no Switch 2, 17/12.
+Chamada: lista completa no link da bio.
+
+## 2026-12-15 · Gemini Agent: Google lança aba de agente grátis, sem o Brasil
+Link: https://nexustechai.com.br/posts/gemini-agent-google-aba-agente-gratis-brasil-fica-de-fora/
+- WhatsApp: O Google lançou o Gemini Agent, grátis em 4 países. O Brasil ficou de fora e só deve ver novidade em 2027. https://nexustechai.com.br/posts/gemini-agent-google-aba-agente-gratis-brasil-fica-de-fora/
+- X: Google lança a aba Agent no Gemini: resume o dia, rascunha e-mails e faz tarefas. Grátis só em EUA, Canadá, Austrália e Coreia do Sul. Brasil não está na lista. https://nexustechai.com.br/posts/gemini-agent-google-aba-agente-gratis-brasil-fica-de-fora/
+- Instagram (legenda): O Gemini ganhou um agente, mas o Brasil ficou de fora.
+A aba Agent é grátis em EUA, Canadá, Austrália e Coreia do Sul.
+O Google fala em mais países no início de 2027, sem citar quais.
+#gemini #ia #google
+- TikTok/Reels (roteiro de 20 s): Agente do Google grátis, mas não aqui (2 s)
+1) Gemini Agent junta conversa e tarefas.
+2) Grátis em 4 países.
+3) Brasil fora, mais países só em 2027.
+Chamada: detalhes no link da bio.
+
+## 2026-12-15 · Atualização Android do S25 Ultra: patch de dezembro, 582 MB
+Link: https://nexustechai.com.br/posts/samsung-atualizacao-dezembro-galaxy-s25-brasil-97-correcoes/
+- WhatsApp: Chegou o patch de dezembro no S25 Ultra: 582,85 MB e nenhum recurso novo, só segurança. https://nexustechai.com.br/posts/samsung-atualizacao-dezembro-galaxy-s25-brasil-97-correcoes/
+- X: Galaxy S25 Ultra recebe o patch de dezembro no Brasil: 582,85 MB, segurança de 5/12 e nenhum recurso novo. S25 e S25+ também entram. https://nexustechai.com.br/posts/samsung-atualizacao-dezembro-galaxy-s25-brasil-97-correcoes/
+- Instagram (legenda): Update do S25 Ultra chegando no Brasil.
+São 582,85 MB, patch de 5 de dezembro.
+Nenhum recurso novo, só correções de segurança.
+#samsung #galaxys25 #android
+- TikTok/Reels (roteiro de 20 s): Seu S25 Ultra tem update novo (2 s)
+1) 582,85 MB.
+2) Patch de segurança de 5/12.
+3) Sem novidade visual.
+Chamada: como instalar no link da bio.
+
+## 2026-12-15 · Atualização Android consumindo bateria: como resolver
+Link: https://nexustechai.com.br/posts/atualizacao-android-consumindo-bateria-como-resolver/
+- WhatsApp: Atualizou o Android e a bateria derrete? Nos primeiros dias é normal. Se passar disso, tem passo a passo. https://nexustechai.com.br/posts/atualizacao-android-consumindo-bateria-como-resolver/
+- X: Bateria acabando depois de atualizar o Android? Segundo o Google, alguns dias de consumo maior são normais. Passou disso, dá para achar o app culpado no Pixel e no Galaxy. https://nexustechai.com.br/posts/atualizacao-android-consumindo-bateria-como-resolver/
+- Instagram (legenda): Atualizou e a bateria sumiu?
+Nos primeiros dias o celular se ajusta e gasta mais.
+Se passou disso, ache o app culpado em minutos.
+#android #bateria #dicas
+- TikTok/Reels (roteiro de 20 s): Bateria caindo depois do update? (2 s)
+1) Alguns dias de gasto extra são normais.
+2) Atualize os apps.
+3) Ache o app culpado no Pixel ou Galaxy.
+Chamada: passo a passo no link da bio.
+
+## 2026-12-15 · Review celular Samsung: qual linha Galaxy (A, S, Z) comprar
+Link: https://nexustechai.com.br/posts/review-celular-samsung-qual-linha-galaxy-comprar/
+- WhatsApp: Galaxy A, S ou Z? Para a maioria, a linha A é a que mais rende. Guia de quem deve fugir de cada uma. https://nexustechai.com.br/posts/review-celular-samsung-qual-linha-galaxy-comprar/
+- X: Qual Galaxy comprar? A é o custo-benefício, S é o topo e Z é para quem quer dobrável. Guia das 3 linhas, sem enrolação. https://nexustechai.com.br/posts/review-celular-samsung-qual-linha-galaxy-comprar/
+- Instagram (legenda): Galaxy A, S ou Z: qual comprar?
+A é o custo-benefício da Samsung.
+S é para quem quer câmera e desempenho de topo.
+Z é para quem quer o formato dobrável.
+#samsung #galaxy #celular
+- TikTok/Reels (roteiro de 20 s): Qual Galaxy comprar? (2 s)
+1) A: custo-benefício.
+2) S: topo de linha.
+3) Z: dobráveis, para quem quer o formato.
+Chamada: guia no link da bio.
+
+## 2026-12-15 · Moto Buds 2 Ultra no Brasil: R$ 1.999 com ANC Bose de 55 dB
+Link: https://nexustechai.com.br/posts/moto-buds-2-ultra-brasil-preco-bose-anc-55-db/
+- WhatsApp: Moto Buds 2 Ultra chegou por R$ 1.999, mas áudio espacial e tradução só funcionam com celular Motorola. https://nexustechai.com.br/posts/moto-buds-2-ultra-brasil-preco-bose-anc-55-db/
+- X: Moto Buds 2 Ultra no Brasil: R$ 1.999 (preço segundo o Oficina da Net), ANC Bose de até 55 dB e IP57. Só que áudio espacial e tradução ao vivo exigem celular Motorola compatível. https://nexustechai.com.br/posts/moto-buds-2-ultra-brasil-preco-bose-anc-55-db/
+- Instagram (legenda): Moto Buds 2 Ultra por R$ 1.999: vale?
+Som da Bose, ANC de até 55 dB e proteção IP57.
+Mas áudio espacial e tradução ao vivo só rodam em celular Motorola compatível.
+O Plus, também com Bose, sai por R$ 899 segundo o Oficina da Net.
+#motorola #fonebluetooth #tecnologia
+- TikTok/Reels (roteiro de 20 s): Fone de R$ 1.999 que só funciona inteiro com Motorola (2 s)
+1) Moto Buds 2 Ultra: som Bose, ANC de até 55 dB, IP57.
+2) Áudio espacial e tradução exigem celular Motorola.
+3) O Plus, com Bose, custa R$ 899.
+Chamada: análise completa no link da bio.
+
+## 2026-12-15 · GTA 6 PC: tem versão oficial? O que a Take-Two disse
+Link: https://nexustechai.com.br/posts/gta-6-pc-existe-versao-oficial-rockstar-take-two/
+- WhatsApp: GTA 6 não tem versão para PC: nem anúncio, nem data da Rockstar. Quem vende "GTA 6 PC download" está aplicando golpe. https://nexustechai.com.br/posts/gta-6-pc-existe-versao-oficial-rockstar-take-two/
+- X: Não existe GTA 6 para PC. Rockstar e Take-Two não anunciaram versão nem data; "2027" e "2028" são palpite. Qualquer "download" ou "launcher" é isca de golpe ou malware. https://nexustechai.com.br/posts/gta-6-pc-existe-versao-oficial-rockstar-take-two/
+- Instagram (legenda): GTA 6 no PC? Ainda não.
+A Rockstar e a Take-Two não anunciaram versão nem data. O jogo saiu só para PS5 e Xbox Series.
+Quem oferece "GTA 6 PC download" quer sua senha ou seu Pix.
+#gta6 #games #golpe
+- TikTok/Reels (roteiro de 20 s): GTA 6 no PC? Ainda não existe (2 s)
+1) Rockstar e Take-Two não anunciaram versão para PC nem data.
+2) O jogo saiu só para PS5 e Xbox Series.
+3) "GTA 6 PC download" é golpe ou malware.
+Chamada: detalhes no link da bio.
+
 ## 2026-12-14 · Emulador de games é crime? O que diz a lei no Brasil
 Link: https://nexustechai.com.br/posts/emulador-de-games-e-crime-no-brasil-o-que-diz-a-lei/
 - WhatsApp: Emulador de games é crime? Pela Lei 9.609, o emulador sozinho não. ROM pirata e venda de aparelho com jogos podem ser. https://nexustechai.com.br/posts/emulador-de-games-e-crime-no-brasil-o-que-diz-a-lei/
@@ -380,82 +481,3 @@ Todas têm plano grátis, mas cada uma limita de um jeito.
 Veja qual cobre o seu uso.
 #ia #chatgpt #gemini
 - TikTok/Reels (roteiro de 20 s): Gancho: 'IA grátis tem pegadinha?' Fatos: 1) 5 opções com plano grátis; 2) Gemini e Claude renovam o limite em janelas de 5 horas; 3) cada uma serve melhor a um uso. Chamada: comparação no link da bio.
-
-## 2026-12-10 · Instalar inteligência artificial no celular: passo a passo
-Link: https://nexustechai.com.br/posts/instalar-inteligencia-artificial-no-celular-passo-a-passo/
-- WhatsApp: Quer IA no celular? Dá para instalar o Gemini ou o ChatGPT de graça, no Android e no iPhone. Passo a passo e como não cair em app falso: https://nexustechai.com.br/posts/instalar-inteligencia-artificial-no-celular-passo-a-passo/
-- X: Como instalar IA grátis no celular: Gemini e ChatGPT, no Android e no iPhone. Confira o desenvolvedor na loja para não baixar app falso que cobra assinatura. https://nexustechai.com.br/posts/instalar-inteligencia-artificial-no-celular-passo-a-passo/
-- Instagram (legenda): IA no celular em 5 minutos.
-Baixe o Gemini ou o ChatGPT na loja, entre com a conta e pronto.
-Confira o desenvolvedor para não cair em app falso.
-Passo a passo no link.
-#ia #gemini #chatgpt
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Instalar IA no celular é de graça.' Fatos: 1) Gemini e ChatGPT são grátis nas lojas; 2) precisa de conta e internet; 3) confira o desenvolvedor para evitar app falso. Chamada: passo a passo no link da bio.
-
-## 2026-12-10 · Carregador turbo Motorola: qual comprar e quantos watts
-Link: https://nexustechai.com.br/posts/carregador-turbo-motorola-qual-comprar/
-- WhatsApp: Carregador de outra marca serve no seu Moto? Se for USB-C com Power Delivery, em geral sim. Quem manda é o teto do celular. Guia com 4 opções: https://nexustechai.com.br/posts/carregador-turbo-motorola-qual-comprar/
-- X: Carregador turbo Motorola: um USB-C com Power Delivery de outra marca costuma servir no seu Moto. A velocidade é limitada pelo celular, não pela caixa. Guia: https://nexustechai.com.br/posts/carregador-turbo-motorola-qual-comprar/
-- Instagram (legenda): Carregador turbo Motorola original é a única saída?
-Não: USB-C com Power Delivery de marca séria costuma servir.
-O teto é o do seu Moto, então veja a ficha antes.
-Guia com 4 opções no link.
-#motorola #carregador #celulares
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Seu Moto precisa do carregador original?' Fatos: 1) USB-C com Power Delivery costuma servir; 2) o celular define o máximo de watts; 3) exija selo da Anatel. Chamada: guia no link da bio.
-
-## 2026-12-10 · PL das Big Techs passa na Câmara: o que muda para o usuário
-Link: https://nexustechai.com.br/posts/pl-das-big-techs-camara-aprova-senado-o-que-muda-usuario/
-- WhatsApp: O PL das Big Techs passou na Câmara por 311 a 160. No seu celular nada muda hoje: falta o Senado e a sanção. Explico o que está em jogo: https://nexustechai.com.br/posts/pl-das-big-techs-camara-aprova-senado-o-que-muda-usuario/
-- X: PL das Big Techs aprovado na Câmara por 311 a 160 e agora vai ao Senado. Dá ao Cade poder sobre plataformas gigantes. Não trata de moderação nem de imposto. Nada muda no seu celular ainda. https://nexustechai.com.br/posts/pl-das-big-techs-camara-aprova-senado-o-que-muda-usuario/
-- Instagram (legenda): PL das Big Techs passou na Câmara por 311 a 160.
-Ele dá ao Cade poder para impor regras a plataformas gigantes.
-Não mexe em moderação de conteúdo nem em imposto.
-Para o usuário, nada muda hoje: falta o Senado e a sanção.
-#bigtechs #cade #tecnologia
-- TikTok/Reels (roteiro de 20 s): Gancho: 'A Câmara aprovou o PL das Big Techs. E o seu celular?' Fatos: 1) aprovado por 311 a 160, agora vai ao Senado; 2) dá ao Cade poder sobre plataformas gigantes; 3) não trata de moderação nem de imposto, e nada muda hoje. Chamada: explicação completa no link da bio.
-
-## 2026-12-09 · Golpe Pix falso dos Correios: taxa de pacote retido no Natal
-Link: https://nexustechai.com.br/posts/golpe-pacote-retido-correios-taxa-pix-natal-como-identificar/
-- WhatsApp: Recebeu aviso dos Correios cobrando taxa por Pix? É golpe: a empresa não manda link de pagamento. Se já pagou, peça o MED ao banco em até 80 dias. https://nexustechai.com.br/posts/golpe-pacote-retido-correios-taxa-pix-natal-como-identificar/
-- X: Correios não cobram taxa de pacote retido por link de Pix. Golpe dá 15 min para pagar R$ 67,69. Se pagou, peça o MED em até 80 dias. https://nexustechai.com.br/posts/golpe-pacote-retido-correios-taxa-pix-natal-como-identificar/
-- Instagram (legenda): Pacote retido nos Correios com taxa por Pix?
-A mensagem dá 15 minutos para pagar. É golpe.
-Os Correios dizem que não mandam link de pagamento.
-Se já pagou, ligue para o banco e peça o MED (até 80 dias).
-Confira só em correios.com.br. Mande para quem está esperando presente.
-#golpedopix #correios #seguranca
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Chegou mensagem dos Correios cobrando taxa? Pare.' Fatos: 1) a taxa por Pix com link é golpe, os Correios dizem que não enviam link de pagamento; 2) a página falsa dá 15 minutos e cobra R$ 67,69; 3) se pagou, peça o MED ao banco em até 80 dias. Chamada: guia completo no link da bio.
-
-## 2026-12-09 · Hollow Knight Silksong Sea of Sorrow chega dia 11, grátis
-Link: https://nexustechai.com.br/posts/hollow-knight-silksong-sea-of-sorrow-11-dezembro-expansao-gratis/
-- WhatsApp: Silksong ganha expansão grátis sexta (11/12): Sea of Sorrow leva você ao oceano de Pharloom. Quem tem o jogo não paga nada. https://nexustechai.com.br/posts/hollow-knight-silksong-sea-of-sorrow-11-dezembro-expansao-gratis/
-- X: A expansão Sea of Sorrow, de Hollow Knight Silksong, sai sexta (11/12) e é grátis para quem tem o jogo. Ilhas, chefes e músicas novas. Horário ainda não confirmado. https://nexustechai.com.br/posts/hollow-knight-silksong-sea-of-sorrow-11-dezembro-expansao-gratis/
-- Instagram (legenda): Silksong ganha expansão grátis nesta sexta.
-Sea of Sorrow leva ao oceano esquecido de Pharloom, com ilhas, fortes e chefes novos.
-Quem já tem o jogo não paga nada.
-Horário e plataformas do dia 1 ainda não foram confirmados.
-#silksong #hollowknight #games
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Silksong ganha expansão grátis sexta.' Fatos: 1) Sea of Sorrow sai dia 11; 2) é grátis para quem tem o jogo; 3) traz ilhas, chefes e músicas novas de Christopher Larkin. Chamada: detalhes no link da bio.
-
-## 2026-12-09 · Celular mais caro em 2026: remessas caem 22% no Brasil
-Link: https://nexustechai.com.br/posts/celular-mais-caro-2026-remessas-caem-22-brasil-memoria/
-- WhatsApp: Brasil recebeu 22% menos celulares no 3º tri. A culpa é do chip de memória, e a pressão no preço pode ir até 2027. https://nexustechai.com.br/posts/celular-mais-caro-2026-remessas-caem-22-brasil-memoria/
-- X: O Brasil recebeu 22% menos celulares no 3º trimestre, diz a Counterpoint. Motivo: memória cara e escassa. Pressão no preço deve durar até 2027. Mede remessas, não vendas. https://nexustechai.com.br/posts/celular-mais-caro-2026-remessas-caem-22-brasil-memoria/
-- Instagram (legenda): Celular mais caro em 2026 não é impressão.
-Brasil recebeu 22% menos aparelhos no 3º tri (Counterpoint).
-Causa: chips de memória escassos e caros.
-Pensa em trocar? Pesquise preço antes.
-#celular #tecnologia #preco
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Seu próximo celular pode custar mais.' Fatos: 1) remessas ao Brasil caíram 22% no 3º tri; 2) a causa é a memória; 3) alívio só em 2027. Chamada: matéria no link da bio.
-
-## 2026-12-09 · Preço PS5 Brasil: R$ 5.099,90 e o que vem em Xbox e Switch 2
-Link: https://nexustechai.com.br/posts/preco-ps5-brasil-memoria-ia-xbox-switch-2-o-que-esperar/
-- WhatsApp: PS5 com leitor: R$ 5.099,90 (preço sugerido pela Sony desde abril). A Microsoft avisa que a memória vai encarecer mais. https://nexustechai.com.br/posts/preco-ps5-brasil-memoria-ia-xbox-switch-2-o-que-esperar/
-- X: PS5 no Brasil: R$ 5.099,90 (com leitor), R$ 4.599,90 (Digital), R$ 7.499,90 (Pro), preços sugeridos desde abril. Xbox e Switch 2 também subiram lá fora. https://nexustechai.com.br/posts/preco-ps5-brasil-memoria-ia-xbox-switch-2-o-que-esperar/
-- Instagram (legenda): Quanto custa o PS5 no Brasil?
-Com leitor: R$ 5.099,90. Digital: R$ 4.599,90. Pro: R$ 7.499,90.
-São preços sugeridos pela Sony desde abril.
-A Microsoft diz que a memória deve encarecer até 2027.
-#ps5 #games #preco
-- TikTok/Reels (roteiro de 20 s): Gancho: 'PS5 custa R$ 5.099,90 no Brasil.' Fatos: 1) Digital R$ 4.599,90 e Pro R$ 7.499,90; 2) preço sugerido desde abril; 3) memória cara pressiona Xbox e Switch 2. Chamada: link da bio.
-

@@ -9182,9 +9182,10 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Dor comum pós-atualização; complementa a pauta atualização android com problemas.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-11",
-    "viral": 3
+    "viral": 3,
+    "post": "atualizacao-android-consumindo-bateria-como-resolver"
   },
   {
     "id": "golpe-pix-falso-advogado-como-identificar",
@@ -9314,9 +9315,10 @@
     "tipo": "analise",
     "produtos_necessarios": 0,
     "motivo": "Termo real de review, grande volume de marca; guia de linhas serve de porta para outros posts.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-11",
-    "viral": 3
+    "viral": 3,
+    "post": "review-celular-samsung-qual-linha-galaxy-comprar"
   },
   {
     "id": "guia-mouse-gamer-branco-como-escolher",
@@ -9774,5 +9776,135 @@
     "viral": 4,
     "viral_motivo": "Oferta com preço concreto e vale a pena? puxa clique; conferir se o preço ainda vale antes de publicar",
     "post": "moto-g86-256-gb-oferta-magalu-moto-buds-2-vale-a-pena"
+  },
+  {
+    "id": "gta-6-pc-existe-versao-oficial-rockstar-take-two",
+    "titulo": "GTA 6 no PC: existe versão oficial? O que Rockstar e Take-Two já disseram",
+    "palavra_chave": "gta 6 pc",
+    "secundarias": [
+      "como jogar gta 6 no pc",
+      "gta 6 pc data"
+    ],
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "PC Gamer",
+        "url": "https://pcgamer.com/gaming-industry/pc-players-arent-grand-theft-auto-6s-core-audience-take-two-ceo-says-and-thats-why-we-have-to-wait-for-it"
+      },
+      {
+        "nome": "TechRadar",
+        "url": "https://www.techradar.com/gaming/take-two-ceo-says-gta-6-isnt-coming-to-pc-day-one-because-console-players-are-the-core-consumer-but-the-real-reason-is-obvious"
+      },
+      {
+        "nome": "GamesRadar",
+        "url": "https://gamesradar.com/games/grand-theft-auto/gta-6s-fate-on-pc-isnt-set-in-stone-says-ceo-of-rockstar-games-owner-but-the-right-strategy-for-our-business-is-to-be-where-the-consumer-is"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Mural #174 (Tendências). Fato confirmado: GTA 6 saiu só para PS5 e Xbox Series, sem anúncio oficial de PC nem data; Zelnick diz que console é o 'core' e que PC é cada vez mais importante. Datas (2027/2028) são palpite: tratar como especulação. Alertar para 'GTA 6 PC' pirata/golpe e linkar post de golpe de GTA 6. Cuidado: conferir datas das matérias antes de citar.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-15",
+    "viral": 5,
+    "post": "gta-6-pc-existe-versao-oficial-rockstar-take-two"
+  },
+  {
+    "id": "moto-buds-2-ultra-brasil-preco-bose-anc-55-db",
+    "titulo": "Moto Buds 2 Ultra chega ao Brasil: ANC de 55 dB, som da Bose e preço de R$ 1.999",
+    "palavra_chave": "moto buds 2 ultra",
+    "secundarias": [],
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Motorola Brasil",
+        "url": "https://www.motorola.com.br/fone-de-ouvido-sem-fio-bluetooth-motorola-moto-buds-2-ultra-sound-by-bose/p"
+      },
+      {
+        "nome": "Oficina da Net",
+        "url": "https://www.oficinadanet.com.br/motorola/74899-moto-buds-2-ultra-chega-brasil"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Lançamento com preço em real (R$ 1.999; R$ 1.799,10 à vista; Moto Buds 2 Plus R$ 899), a venda já no Brasil em 14/12. Recursos como áudio espacial, tradução e compartilhamento exigem celular Motorola compatível: dizer isso. Já temos post de Moto G86 com Moto Buds 2, linkar. Preço com data.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-15",
+    "viral": 4,
+    "post": "moto-buds-2-ultra-brasil-preco-bose-anc-55-db"
+  },
+  {
+    "id": "samsung-atualizacao-dezembro-galaxy-s25-brasil-97-correcoes",
+    "titulo": "Samsung libera atualização de dezembro para o Galaxy S25 no Brasil: 97 correções e sem novidades",
+    "palavra_chave": "atualização android s25 ultra",
+    "secundarias": [
+      "atualização android s25 ultra"
+    ],
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Samsung Brasil (changelog Galaxy S25 Ultra)",
+        "url": "https://www.samsung.com/br/support/"
+      },
+      {
+        "nome": "Oficina da Net",
+        "url": "https://www.oficinadanet.com.br/samsung/74863-samsung-atualiza-galaxy-s25-brasil"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Termo real do palavras.json (forca 1,42). Patch de segurança de 5/12/2026, firmware S938BXXSEDZL1 (582,85 MB), Android 17 e One UI 9.0, liberação gradual; S25, S25+ e Ultra. Incluir como instalar. A Samsung é primária, mas a URL é genérica: o redator deve abrir o changelog oficial ou atribuir ao Oficina da Net se não achar.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-15",
+    "viral": 3,
+    "post": "samsung-atualizacao-dezembro-galaxy-s25-brasil-97-correcoes"
+  },
+  {
+    "id": "gemini-agent-google-aba-agente-gratis-brasil-fica-de-fora",
+    "titulo": "Gemini Agent: Google lança agente gratuito em 4 países e o Brasil fica de fora por enquanto",
+    "palavra_chave": "gemini agent",
+    "secundarias": [],
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/14/inteligencia-artificial/gemini-ganha-agente-que-faz-compras-e-organiza-tarefas-sozinho"
+      },
+      {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/gemini-repete-chatgpt-e-integra-agente-de-ia-para-trabalhar-sozinho/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Anunciado em 14/12: unifica Spark e Tasks numa aba, grátis só em EUA, Canadá, Austrália e Coreia do Sul; expansão a outros países prevista para início de 2027. Ligar com o post existente de Gemini Tasks no Brasil (grátis com 10 agendamentos). Duas fontes concordam; buscar blog.google como primária.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-15",
+    "viral": 3,
+    "post": "gemini-agent-google-aba-agente-gratis-brasil-fica-de-fora"
+  },
+  {
+    "id": "lancamentos-jogos-semana-14-a-20-dezembro-2026",
+    "titulo": "Jogos da semana (14 a 20 de dezembro): o que chega ao PS5, Xbox, Switch 2 e PC",
+    "palavra_chave": "lançamentos jogos semana",
+    "secundarias": [],
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Oficina da Net",
+        "url": "https://www.oficinadanet.com.br/games/74878-lancamentos-jogos-semana-14-a-20-dezembro-2026"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Serviço semanal: Silver Palace (grátis, PS5/PC/mobile), Stardust: Wish of Witch (pré-venda R$ 74,99), Yooka-Laylee Definitive Edition (15/12), Sanitarium Enhanced, Fire Emblem: Fortune's Weave Onda 2 (16/12), The Precinct (Switch 2, 17/12). Fonte única de agregação: conferir datas de 3 a 4 jogos nas lojas/páginas oficiais antes de afirmar.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-15",
+    "viral": 4,
+    "post": "lancamentos-jogos-semana-14-a-20-dezembro-2026"
   }
 ]
