@@ -73,7 +73,7 @@
     },
     "seg_testador": {
       "status": "ok",
-      "tarefa": "Testando gancho × duração; legenda, hashtags e horário empataram (sem vencedor)"
+      "tarefa": "Testando gancho × duração: 1 vídeo medido (DR, 132 views), sem vencedor ainda"
     },
     "tendencias": {
       "status": "ok",
@@ -81,11 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-04",
-      "agente": "chefe",
-      "texto": "Dia fechado: 8 posts novos e 1 atualizado."
-    },
     {
       "data": "2026-12-04",
       "agente": "pesquisador",
@@ -380,6 +375,11 @@
       "data": "2026-12-15",
       "agente": "analista",
       "texto": "Resumo de métricas: dados parados desde 23/11"
+    },
+    {
+      "data": "2026-12-15",
+      "agente": "seg_testador",
+      "texto": "Testando gancho × duração: 1 vídeo medido (DR, 132 views), sem vencedor ainda"
     }
   ]
 }
