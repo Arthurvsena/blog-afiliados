@@ -75,6 +75,10 @@ dias mais recentes e sem repetir o mesmo dia:
 ```
 Use `null` para dado que faltou, nunca zero inventado.
 
+## 3b. Painel Nexus
+Atualize o painel privado do Arthur seguindo `editorial/painel.md`: `kpis/youtube`, `yt_dias` de ontem,
+`kpis/blog` e `blog_dias` de ontem. Se a ferramenta não existir, pule e avise.
+
 ## 4. Leitura do dia
 Chame o subagente `analista` em primeiro plano (`run_in_background: false`) em
 **modo diário**. Ele escreve `data/relatorio_diario.md`, posta as ações do dia

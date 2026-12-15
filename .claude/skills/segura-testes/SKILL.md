@@ -37,5 +37,7 @@ description: Agente de testes (Lab) do canal Segura Aí 3D. Pelo Chrome do Arthu
 6. **Relatório.** Escreva `segura-ai/relatorio_testes.md`: fase, o que está sendo testado, a tabela por
    opção, os vencedores e 3 ações para o roteirista (tipo de gancho, duração, temas que mais deram view).
    Atualize `estrategia.json > atualizado`.
+6b. **Painel Nexus.** Atualize `kpis/tiktok` e um `tk_videos` por vídeo medido, seguindo
+   `editorial/painel.md`. Se a ferramenta não existir, pule e avise.
 7. `python3 scripts/escritorio.py feito seg_testador "<uma frase: fase, o que venceu ou o que está testando>"`.
    Não grave valores em R$ em arquivo nenhum (o repositório é público).

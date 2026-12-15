@@ -83,6 +83,11 @@ Acrescente a semana em `data/metricas.json` (crie se não existir), mantendo as
 ```
 Use `null` para dado que faltou, nunca zero inventado.
 
+## 4b. Painel Nexus
+Atualize no painel privado do Arthur (`editorial/painel.md`) `kpis/mercadolivre` com os totais desde
+01/10/2026 (incluindo os R$ do painel de afiliados: só lá, nunca em arquivo), a `ml_semanas` da semana e
+cada venda em `ml_vendas`. Se a ferramenta não existir, pule e avise.
+
 ## 5. Análise
 Chame o subagente `analista` em primeiro plano (`run_in_background: false`)
 para escrever `data/relatorio_metricas.md`.
