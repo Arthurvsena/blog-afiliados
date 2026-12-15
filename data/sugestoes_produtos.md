@@ -2,6 +2,10 @@
 
 O curador escreve aqui os produtos que vale cadastrar em data/produtos.csv.
 
+## Sugestões de 2026-12-15 (reunião semanal; sem verificação nova)
+
+Nesta execução não abri anúncio do ML nem página de fabricante; nada novo foi confirmado, então não há linha de CSV nova. Valem as linhas de 12-11, 12-08, 12-04 e 12-01 abaixo (teclado branco, tomada Intelbras, Motorola, roteador/repetidor, controle universal, 8BitDo). Nota, avaliações e preço do ML seguem NÃO conferidos. Guias de presente (até R$ 150 e gamer): usar só produtos `ativo=sim` já no CSV (fones TWS, caixas, power banks, mouses e headsets gamer); não falta produto novo para escrevê-los.
+
 ## Sugestões de 2026-12-11 (travadas: teclado branco, tomada Intelbras, roteador/repetidor, Motorola, controle universal)
 
 **Aviso:** o ML segue sem leitura aqui. Nota, avaliações e preço do ML NÃO foram conferidos; só registrei o que abri em páginas de loja (KaBuM, Pichau, TP-Link). Critério no cadastro: 4,5+ e 200+ avaliações, loja oficial ou MercadoLíder, Anatel. Teclado branco, tomada Intelbras e Motorola: **sem novidade**, valem as linhas de 12-04 e 12-01 abaixo (não repito). Mural: nenhuma mensagem para o curador.

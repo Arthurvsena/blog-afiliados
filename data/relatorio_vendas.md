@@ -1,29 +1,24 @@
-# Relatório de vendas: reunião de 2026-12-08
+# Relatório de vendas: reunião de 2026-12-15
 
-## Onde estamos (última semana fechada com dado: 23 a 29/11, `data/relatorio_metricas.md`)
-- 91 visitas, 13 cliques no ML (14,3%; semana anterior 27,3%), 0 pedidos. Menos de 100 visitas: direção, não prova.
-- Google: 1.570 impressões, 4 cliques (CTR 0,25%). 88% das visitas são diretas. Sem clique por post ou produto (falta sub-ID).
-- Catálogo: 73 linhas no CSV com `ativo=sim` em 58 produtos segundo o plano; não há iPhone 11 no catálogo, só acessórios.
-
-## O que mudou hoje
-- `analise-iphone-11-vale-a-pena-em-2026` (224 impressões, posição 8,6, 0 cliques) ganhou o card do cabo Anker 322 (ativo) junto do parágrafo do cabo MFi. Antes tinha só 2 links de texto e 0 cards. Total: 2 links + 1 card. Sem preço no texto.
-- Fones TWS (QCY T13, Havit TW969 Lite, JBL Wave Buds 2), Galaxy A07 (carregador Samsung 25 W, card + link) e iPhone 12 (Anker MagGo, card + link) já tinham oferta da semana passada.
+## Onde estamos
+- Último dado lido segue sendo 23 a 29/11 (`data/relatorio_metricas.md`): 91 visitas, 13 cliques no ML (14,3%), 0 pedidos, Google com CTR 0,25%. Sem dado novo desde 23/11, então tudo abaixo é direção, não prova.
+- Catálogo: 73 produtos com `ativo=sim` (fones/caixas, power banks, casa inteligente, smartwatches, acessórios gamer).
+- Os guias de presente do plano anterior já saíram e têm oferta completa (escolha na 1ª tela, tabela com botão, link de texto e ficha): `presente-natal-fone-tws-ate-200-reais` (QCY T13, T13 ANC, Redmi Buds 6 Play, Havit TW969 Lite) e `presente-natal-caixa-som-bluetooth-ate-100-reais` (Xiaomi Compact Speaker 2, QCY SP2 Mini, Lenovo K3 Pro, i2GO Essential Sound GO). Nada a reforçar neles.
 
 ## Onde perdemos cliques e vendas
-1. **Análises com impressão e sem oferta forte**: iPhone 11 (acessório só; o leitor quer o aparelho e não temos), PS4 (121 impressões, posição 6,7, só 1 link de acessório Havit, 0 cards), Game Pass x PS Plus (198, sem produto). Sem aparelho no catálogo, a oferta é só de acessório: expectativa baixa, melhor ganho é CTR/título (seo).
-2. **Visitas diretas sem intenção de compra** (88% diretas, parte suspeita de robô/exterior): taxa de clique caiu de 27,3% para 14,3% com o dobro de visitas. Não adianta mais botão; falta leitor com intenção.
-3. **Listas de energia (24 visitas, 10 a 19 chamadas cada)**: sobra botão, falta clique; problema é leitura. Não somar mais chamadas.
-4. **Sem sub-ID**: não sabemos qual post ou produto clica, então não dá para dizer produto com clique e zero pedido por 2 semanas. Nada a repassar ao curador por produto.
-5. **Buscas em inglês/"vs" de assinatura** não compram: sem oferta ali.
+1. **Falta de intenção de compra**: 88% das visitas são diretas (parte robô); mais botões não resolvem. O ganho está em atrair quem busca "melhor X até R$ N" e "presente".
+2. **Análises de aparelho sem aparelho no catálogo** (iPhone 11, 12 e 14, PS4, Game Pass): só oferecemos acessório. Impressões altas, 0 cliques; o problema é CTR e título (seo/atualizador), não oferta.
+3. **Sem sub-ID**: não sabemos qual post ou produto clica. Impossível apontar produto com clique e zero pedido por 2 semanas; nada a repassar ao curador por produto.
+4. **Natal sem ligação interna**: os guias de presente precisam ser achados a partir de posts com tráfego.
 
 ## O que testar na semana
-- Taxa de clique do iPhone 11 e do PS4 depois do título novo (seo) e do card (soma semanal).
-- Escolha principal em 1 linha no começo dos tutoriais de TWS.
+- Link interno dos guias de presente a partir de posts de fone, caixa e power bank com mais visitas (seo).
+- Escolha principal em 1 linha no começo de cada post de presente.
 
-## 3 apostas de venda da semana
-1. **Acessório certo nas análises de aparelho antigo**: iPhone 11, 12 e PS4 com 1 card + 1 link de produto ativo (cabo MFi, power bank MagGo, controle/acessório ativo do PS4 se houver). Pedir ao curador aparelho ou capa/película do iPhone 11 só se tiver link real do dono.
-2. **Tutorial de TWS -> lista de TWS**: manter QCY T13, Havit e JBL e ligar a `melhores-fones-tws-bluetooth`; é o único tráfego do Google com clique.
-3. **Pautas com produto ativo e termo real**: carregador turbo tipo C e fone TWS JBL (termos de `palavras.json`), cada uma com escolha principal na 1ª tela.
+## 3 apostas de venda para o Natal (só produtos ativos)
+1. **Presente de fone até R$ 200**: QCY T13 como escolha principal (nota 4,8, 35.983 avaliações), Redmi Buds 6 Play e JBL Wave Buds 2 como alternativas. Ligar de `melhores-fones-tws-ate-200-reais` e `melhores-fones-tws-bluetooth`.
+2. **Presente de caixa e pequenos gadgets**: JBL Go 4 (4,9, 20.883 avaliações) e JBL Go Essential 2 como marca conhecida, mais Echo Dot 5 (4,8, 196.381) para casa inteligente; pedir ao redator um guia "presente de Natal até R$ 150" cruzando caixa, smartband (Xiaomi Smart Band 10, Redmi Watch 5 Lite) e Echo Dot.
+3. **Presente gamer**: Havit H2002d (4,9, 29.072 avaliações) e mouse Logitech G203 (4,9, 60.450) em um guia "presente para gamer até R$ 200", com link para o review do Havit.
 
 ## Pedido ao dono
-Ativar sub-ID por post no gerador de links do ML; sem isso a análise de venda segue às cegas.
+Ativar sub-ID por post no gerador de links do ML e rodar `metricas-semanais` para termos dado novo.

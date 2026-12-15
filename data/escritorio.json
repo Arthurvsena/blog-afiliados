@@ -3,27 +3,27 @@
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Coordenei a rotina: 5 notícias, 1 tutorial e 1 análise no ar, e corrigi quatro posts antigos que o verificador reprovava."
+      "tarefa": "Reunião: foco em snippet do Google (iPhone, Game Pass), guias de presente de Natal e links internos."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Achei 5 notícias de hoje: GTA 6 no PC, Moto Buds 2 Ultra, atualização do S25, Gemini Agent e jogos da semana."
+      "tarefa": "Propus notícias com termo, tutorial de fone TWS e cabo USB-C."
     },
     "curador": {
-      "status": "ocioso",
-      "tarefa": "Não fui chamado: só 2 pautas de guia travadas e as sugestões de produtos já estão registradas."
+      "status": "ok",
+      "tarefa": "Listei o que falta no catálogo: teclado branco, Intelbras, Motorola, controle, 8BitDo."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi as 5 notícias, o tutorial de bateria depois da atualização do Android e a análise das linhas Galaxy."
+      "tarefa": "Propus os guias de presente gamer e por perfil e o hub do iPhone usado."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Ajustei títulos, descrições e links internos dos 7 posts; troquei o título do S25 porque a conta de correções não batia."
+      "tarefa": "Achei o problema de snippet no iPhone 11 e 14 e propus hub e links internos."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Conferi o guia de teclados mecânicos: produtos ativos e dados batem, nada para mudar hoje."
+      "tarefa": "Propus reescrever título do iPhone 11 e 14, Game Pass e Galaxy A07."
     },
     "designer": {
       "status": "ok",
@@ -31,7 +31,7 @@
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Liguei os posts aos guias e pus links de carregador e power bank só onde cabiam, sem forçar venda."
+      "tarefa": "Mostrei que guias de fone e caixa já têm oferta; faltam presente gamer e por perfil."
     },
     "viral": {
       "status": "ok",
@@ -47,7 +47,7 @@
     },
     "analista": {
       "status": "ok",
-      "tarefa": "Sem dado novo desde 23/11 (visitas até 01/12); avisou do robô na China e do login do Cloudflare."
+      "tarefa": "Confirmei que métricas e visitas estão paradas desde 23/11 e 01/12; só o dono destrava."
     },
     "seg_animador": {
       "status": "ok",
@@ -81,26 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-02",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
-    },
-    {
-      "data": "2026-12-02",
-      "agente": "analista",
-      "texto": "01/12: 10 visitas humanas, 0 do Google; robô da China (399) tirado; iPhone 11 na posição 1,7 sem clique"
-    },
-    {
-      "data": "2026-12-03",
-      "agente": "produtor",
-      "texto": "Short Spotify Wrapped montado; longo Fujifilm X-T6 na fila do workflow."
-    },
-    {
-      "data": "2026-12-03",
-      "agente": "seg_publicador",
-      "texto": "Chrome indisponível"
-    },
     {
       "data": "2026-12-04",
       "agente": "chefe",
@@ -380,6 +360,26 @@
       "data": "2026-12-15",
       "agente": "seg_narrador",
       "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-12-15",
+      "agente": "chefe",
+      "texto": "Reunião semanal: 4 apostas (snippet, presentes de Natal, notícias com termo, links internos)"
+    },
+    {
+      "data": "2026-12-15",
+      "agente": "seo",
+      "texto": "Relatório SEO de 15/12 com hub do iPhone usado"
+    },
+    {
+      "data": "2026-12-15",
+      "agente": "vendas",
+      "texto": "Relatório de vendas de 15/12"
+    },
+    {
+      "data": "2026-12-15",
+      "agente": "analista",
+      "texto": "Resumo de métricas: dados parados desde 23/11"
     }
   ]
 }

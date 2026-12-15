@@ -1,5 +1,9 @@
 # Relatório de métricas: semana de 23 a 29/11/2026 (Luisa)
 
+> **AVISO (reunião de 15/12): dados parados.** `data/metricas.json` não mudou: a última semana lida é 23/11. `data/visitas.json` termina em 01/12 (25 dias). Há 2 semanas sem leitura de ML, Search Console semanal e Cloudflare; os números abaixo são da semana de 23/11, sem atualização. Quem precisa agir: o dono rodar `metricas-semanais` (Chrome, janela 00:00 a 08:00) e conferir o login do Cloudflare.
+>
+> **O que olhar no Search Console de 01/12** (preliminar): 432 impressões, 0 cliques, posição 10,4. iPhone 11 com 136 impressões na posição 1,7 e 0 cliques (problema de título/descrição, não de posição); iPhone 14 com 49 impressões, posição 6,6; Game Pass Ultimate 12 meses e Galaxy A07 entre as posições 13 e 14. Site: 10 visitas reais em 01/12 (399 de 409 brutas eram robô da China, 164 em `/busca/`). Conferir se o CTR subiu depois da reescrita do iPhone 11 e se a posição se manteve.
+
 Aviso: 91 visitas, ainda menos de 100. Os números mostram direção, não prova estatística. Foco único de crescimento para a semana de 30/11 a 6/12: **pedir indexação e subir para a 1ª página os posts que já aparecem no Google** (1.570 impressões e só 4 cliques), começando pelos que têm oferta.
 
 Fontes: `data/metricas.json` (semana 23/11) e `data/visitas.json`. O registro diário do Cloudflare ficou sem dado de 24 a 29/11 (login), mas a semana fechada foi lida em 30/11.

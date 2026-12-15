@@ -9906,5 +9906,51 @@
     "criada": "2026-12-15",
     "viral": 4,
     "post": "lancamentos-jogos-semana-14-a-20-dezembro-2026"
+  },
+  {
+    "id": "qual-iphone-usado-comprar-2026",
+    "titulo": "Qual iPhone usado comprar em 2026: 11, 12, 13 ou 14",
+    "palavra_chave": "qual iphone comprar em 2026",
+    "secundarias": [
+      "iphone 11 ou 12",
+      "iphone 12 ou 13",
+      "iphone 13 ou 14"
+    ],
+    "editoria": null,
+    "subnicho": null,
+    "tipo": "guia",
+    "produtos_necessarios": 0,
+    "motivo": "Hub que liga as 4 análises de iPhone (hoje a maior fonte de impressões) e evita canibalização; conferir a palavra-chave em palavras.json antes de escrever.",
+    "prioridade": "alta"
+  },
+  {
+    "id": "presente-natal-gamer-ate-200-reais",
+    "titulo": "Presente de Natal gamer até R$ 200: headset e mouse que valem o dinheiro",
+    "palavra_chave": "headset gamer havit",
+    "secundarias": [
+      "mouse gamer logitech"
+    ],
+    "subnicho": "acessorios-gamer",
+    "tipo": "lista",
+    "produtos_necessarios": 2,
+    "prioridade": "alta",
+    "motivo": "Natal em 10 dias; Havit H2002d (força 4,03) e Logitech G203 ativos no CSV. Linkar o review do Havit e os guias de presente já publicados. Sem preço no texto; conferir a faixa do card contra o título.",
+    "status": "pendente",
+    "criada": "2026-12-15"
+  },
+  {
+    "id": "presente-natal-tecnologia-por-perfil",
+    "titulo": "Presente de tecnologia no Natal: caixa, assistente e smartband por perfil",
+    "palavra_chave": "caixa de som bluetooth",
+    "secundarias": [
+      "echo dot"
+    ],
+    "subnicho": "fones-caixas-bluetooth",
+    "tipo": "guia",
+    "produtos_necessarios": 3,
+    "prioridade": "alta",
+    "motivo": "Mural #177 pedia 'até R$ 150', mas JBL Go 4, Echo Dot 5 e Smart Band 10 custam acima disso no CSV: NÃO usar teto de R$ 150; organizar por perfil (música, casa, esporte). Confirmar a palavra-chave em palavras.json antes de escrever. Linkar os 2 guias de presente já publicados.",
+    "status": "pendente",
+    "criada": "2026-12-15"
   }
 ]

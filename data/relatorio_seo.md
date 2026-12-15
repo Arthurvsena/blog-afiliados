@@ -1,6 +1,14 @@
-# Relatório SEO: 2026-12-08 (Popo)
+# Relatório SEO: 2026-12-15 (Popo)
 
 Base: `data/metricas.json` (última semana fechada: 23/11, com 1.570 impressões, 4 cliques, CTR 0,3%, posição 14,3), `data/visitas.json` (diário até 01/12; 02 a 07/12 ainda sem dado de Search Console no arquivo), `data/palavras.json` (atualizado 08/12), `data/pautas.json` e os posts. Volume pequeno (menos de 100 visitas por semana): é direção, não prova. Dados de 01/12 estão marcados como preliminares.
+
+## Atualização da reunião de 15/12 (Search Console de 01/12 é o último dado)
+Sem dado novo desde 01/12: tudo abaixo é direção, não prova.
+1. **iPhone 11 com 0 cliques na posição 1,7** (136 impressões; "iphone 11 vale a pena em 2026" na posição 1,0). Posição 1 sem clique é problema de snippet: o título atual ("Vale a pena comprar o iPhone 11 em 2026? Só com bateria boa") não bate com a consulta exata ("vale a pena em 2026", "compensa em 2026"). Trocar para começar pela consulta real e pela decisão, ex.: "iPhone 11 vale a pena em 2026? Só com bateria boa" (e manter "compensa" na descrição e num H2). O `slug` já tem a forma buscada. Mesmo ajuste no iPhone 14 (49 impressões, posição 6,6): título pode usar "iPhone 14 vale a pena em 2026".
+2. **Game Pass Ultimate 12 meses** (posição 12 a 13, 83 impressões em 30/11): post já foi reescrito em 08/12; agora o ganho é link interno. Linkar a partir de `xbox-game-pass-ou-ps-plus-qual-assinar` (6,5 de posição) e dos posts de dezembro, com âncora "xbox game pass ultimate 12 meses".
+3. **Hub de iPhone usado** (pauta `qual-iphone-usado-comprar-2026` criada): resolve a canibalização entre as 4 análises, que hoje disputam "vale a pena comprar o iphone X em 2026" sem ligação entre si. Cada análise linka para as outras 3 e para o hub.
+4. **Galaxy A07** (posição 13,1, 22 impressões): falta H2 com "review celular samsung galaxy a07".
+Canibalização Game Pass: posts mensais (novembro, 15/11, dezembro) usam "xbox game pass" genérico; o guia de assinatura deve ser o único a mirar "xbox game pass ultimate" e "xbox game pass ou ps plus". Os posts mensais linkam para ele e não para si.
 
 ## Oportunidades de palavras (sem `coberto_por`, por força)
 Ignorei notícias de WhatsApp (efêmeras). Entre os 1.219 termos sem post, os mais fortes:
