@@ -1,11 +1,25 @@
 # Segura Aí 3D: relatório de testes
 
-*Agente Lab (seg_testador). Leitura de 13/12/2026, 02:25 (Brasília), no TikTok Studio da conta @seguraai3d (leitura anterior: 01/12, 22:19).*
+*Agente Lab (seg_testador). Leitura de 15/12/2026, 19:50 (Brasília), no TikTok Studio da conta @seguraai3d (leitura anterior: 13/12, 02:25).*
 
-**Fase:** testando. **Teste atual:** gancho × duração (os primeiros vídeos com essas variações entram no ar a partir de 13/12).
-**Vencedores:** nenhum.
+**Fase:** testando. **Teste atual:** gancho × duração. **Vencedores:** nenhum.
 
-## Prioridade 1: o canal ficou 9 dias parado
+## Atualização de 15/12
+
+- **Só 1 vídeo novo no ar desde 04/12:** DR / botão T (13/12 12:15, gancho `desafio`, duração `curto`, legenda `curta`,
+  hashtags `amplas`). Em 55 h: **132 views**, 16 curtidas, 1 salvamento, 0 compartilhamentos, tempo médio **11,1 s**,
+  **4,5% completo** (o maior % completo do canal, empatado com tomada-crianca/botijão), 100% do tráfego do "Para você",
+  maioria sai em 0:01.
+- Os antigos não se mexeram: tomada-crianca 226, os demais entre 124 e 144.
+- **Gancho × duração tem 1 vídeo só:** nenhuma conclusão. O `desafio` caiu no mesmo teto de 120–150 views dos ganchos
+  em pergunta dos vídeos antigos.
+- Distribuição da conta segue normal (nenhum vídeo abaixo de 10 views).
+- **O gargalo continua sendo o conferente, não o TikTok:** dos 3 vídeos produzidos de 13 a 15/12, só *Extintor: como usar*
+  foi aprovado; *Puxar o plugue pelo fio* e *Interruptor com a mão molhada* foram reprovados (objetos que a fala cita e
+  a cena não mostra, placar e capa cortados) e voltaram para `revisar`. Com 1 vídeo aprovado a cada 2–3 dias o teste
+  gancho × duração leva semanas para ter 3 vídeos por opção.
+
+## Leitura anterior (13/12): o canal ficou 9 dias parado
 
 O último vídeo saiu em **04/12 12:15**. De 05/12 a 12/12 nada foi agendado, enquanto a produção acumulou 21 vídeos
 prontos. Distribuição da conta está saudável (nenhum vídeo com menos de 10 views, 97–100% do tráfego vem do
@@ -25,11 +39,12 @@ prontos. Distribuição da conta está saudável (nenhum vídeo com menos de 10 
 | Cabo da panela | 30/11 19:15 | 140 | 14 | 0 | 0 | 15,3 s | 2,9% | completa | amplas | 19:15 |
 | Extintor certo | 01/12 12:15 | 142 | 10 | 1 | 0 | 13,4 s | 3,2% | curta | casa | 12:15 |
 | Escada | 01/12 19:15 | 130 | 8 | 0 | 0 | 10,2 s | 1,2% | pergunta | poucas | 19:15 |
-| **Tomada e criança** | 02/12 12:15 | **225** | 14 | 0 | 1 | **18,8 s** | **4,3%** | completa | nicho | 12:15 |
+| **Tomada e criança** | 02/12 12:15 | **226** | 14 | 0 | 1 | **18,8 s** | **4,3%** | completa | nicho | 12:15 |
 | Tomada molhada | 02/12 19:15 | 124 | 19 | 0 | 0 | 8,2 s | 1,9% | curta | amplas | 19:15 |
 | Disjuntor | 03/12 12:15 | 130 | 18 | 0 | 1 | 11,3 s | 3,6% | pergunta | casa | 12:15 |
-| Panela esquecida | 03/12 19:15 | 143 | 9 | 0 | 1 | 9,2 s | 2,2% | completa | poucas | 19:15 |
+| Panela esquecida | 03/12 19:15 | 144 | 9 | 0 | 1 | 9,2 s | 2,2% | completa | poucas | 19:15 |
 | Pano no fogão | 04/12 12:15 | 139 | 3 | 0 | 1 | 8,9 s | 1,8% | curta | nicho | 12:15 |
+| DR / botão T | 13/12 12:15 | 132 | 16 | 0 | 1 | 11,1 s | 4,5% | curta | amplas | 12:15 |
 
 Os sete de 01/12 a 04/12 foram lidos na análise de cada vídeo; os anteriores pela contagem da lista (tempo médio e
 % completo da última análise). Nenhum vídeo ganhou views depois das primeiras horas, então as views de hoje valem
@@ -73,3 +88,7 @@ apontando para o nada, falas citando coisas que a cena não desenha e capas igua
 2. **Duração:** manter `curto` (160–190 palavras) como padrão enquanto o tempo médio ficar abaixo de 20 s.
 3. **Temas que o público pesquisa:** criança e tomada, esquecer o fogão ligado, protetor, "o que fazer se…".
    Título com a dúvida exata que a pessoa digitaria (ex.: "Criança enfiou o dedo na tomada: o que fazer").
+
+4. **(15/12) Passar no conferente de primeira:** cada objeto que a fala cita (box, plugue, placa quebrada, fio) precisa
+   estar desenhado e grande na cena em que é citado, e o texto da capa e do placar não pode passar da largura da tela.
+   É isso que está segurando o canal: o teste só anda com vídeo aprovado.

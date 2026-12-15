@@ -656,7 +656,7 @@
   },
   {
    "slug": "puxar-plugue-pelo-fio",
-   "status": "produzido",
+   "status": "revisar",
    "produzido": "2026-12-13",
    "release": "segura-2026-12-13",
    "voz": "gemini:Fenrir",
@@ -680,7 +680,7 @@
   },
   {
    "slug": "interruptor-mao-molhada",
-   "status": "produzido",
+   "status": "revisar",
    "produzido": "2026-12-14",
    "release": "segura-2026-12-14",
    "voz": "gemini:Orus",

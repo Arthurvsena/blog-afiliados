@@ -650,6 +650,20 @@
       "para_voce": 100.0
      },
      "obs": "maioria parou em 0:01"
+    },
+    {
+     "data": "2026-12-15 19:50",
+     "horas": 336,
+     "views": 130,
+     "curtidas": 8,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista"
     }
    ]
   },
@@ -678,6 +692,20 @@
       "pesquisa": 2.2
      },
      "obs": "maior do canal; buscas por protetor de tomada; maioria parou em 0:01"
+    },
+    {
+     "data": "2026-12-15 19:50",
+     "horas": 319,
+     "views": 226,
+     "curtidas": 14,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista"
     }
    ]
   },
@@ -705,6 +733,20 @@
       "para_voce": 100.0
      },
      "obs": "maioria parou em 0:01"
+    },
+    {
+     "data": "2026-12-15 19:50",
+     "horas": 312,
+     "views": 124,
+     "curtidas": 19,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista"
     }
    ]
   },
@@ -732,6 +774,20 @@
       "para_voce": 100.0
      },
      "obs": "maioria parou em 0:01"
+    },
+    {
+     "data": "2026-12-15 19:50",
+     "horas": 295,
+     "views": 130,
+     "curtidas": 18,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista"
     }
    ]
   },
@@ -773,6 +829,20 @@
       "para_voce": 100.0
      },
      "obs": "maioria parou em 0:02"
+    },
+    {
+     "data": "2026-12-15 19:50",
+     "horas": 343,
+     "views": 142,
+     "curtidas": 10,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista"
     }
    ]
   },
@@ -801,6 +871,20 @@
       "pesquisa": 2.8
      },
      "obs": "maioria parou em 0:01; buscas sobre esquecer o fogão ligado"
+    },
+    {
+     "data": "2026-12-15 19:50",
+     "horas": 288,
+     "views": 144,
+     "curtidas": 9,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista"
     }
    ]
   },
@@ -828,6 +912,49 @@
       "para_voce": 100.0
      },
      "obs": "maioria parou em 0:01"
+    },
+    {
+     "data": "2026-12-15 19:50",
+     "horas": 271,
+     "views": 139,
+     "curtidas": 3,
+     "comentarios": 0,
+     "compartilhamentos": null,
+     "salvamentos": null,
+     "tempo_medio_s": null,
+     "completo_pct": null,
+     "novos_seguidores": null,
+     "trafego": null,
+     "obs": "só a contagem da lista"
+    }
+   ]
+  },
+  "dr-botao-teste": {
+   "tiktok_id": "7718656520468139316",
+   "publicado": "2026-12-13 12:15",
+   "teste": {
+    "gancho": "desafio",
+    "duracao": "curto",
+    "legenda": "curta",
+    "hashtags": "amplas",
+    "horario": "12:15"
+   },
+   "leituras": [
+    {
+     "data": "2026-12-15 19:50",
+     "horas": 55,
+     "views": 132,
+     "curtidas": 16,
+     "comentarios": 0,
+     "compartilhamentos": 0,
+     "salvamentos": 1,
+     "tempo_medio_s": 11.07,
+     "completo_pct": 4.5,
+     "novos_seguidores": 0,
+     "trafego": {
+      "para_voce": 100.0
+     },
+     "obs": "primeiro vídeo do teste gancho × duração; maioria parou em 0:01; tempo total 24m43s"
     }
    ]
   }
@@ -858,6 +985,10 @@
   {
    "data": "2026-12-13 02:25",
    "resumo": "15 vídeos publicados, nenhum desde 04/12 (fila parada). 14 param entre 116 e 150 views; tomada-crianca chegou a 225 (18,8 s de tempo médio, 4,3% completo, tráfego de busca por protetor de tomada). Todos saem em 0:01–0:02."
+  },
+  {
+   "data": "2026-12-15 19:50",
+   "resumo": "16 vídeos publicados; só 1 novo desde 04/12 (dr-botao-teste, 13/12: 132 views em 55 h, 11,1 s de tempo médio, 4,5% completo, 100% Para você, maioria sai em 0:01). Os antigos não se mexeram (tomada-crianca 226, demais 124–144). Teste gancho × duração com 1 vídeo só: sem conclusão."
   }
  ]
 }
