@@ -46,8 +46,8 @@
       "tarefa": "Escrevi o Short do Xiaomi 18 Pro Max no Brasil (previsão de fim de janeiro)."
     },
     "analista": {
-      "status": "ok",
-      "tarefa": "Confirmei que métricas e visitas estão paradas desde 23/11 e 01/12; só o dono destrava."
+      "status": "erro",
+      "tarefa": "Cloudflare pediu login (sessão expirada): sem visitas de 14/12; o dono precisa entrar de novo das 00:00 às 08:00. Google 7 dias: 5 cliques, CTR 0,5%."
     },
     "seg_animador": {
       "status": "ok",
@@ -81,16 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-04",
-      "agente": "redator",
-      "texto": "8 posts escritos, de notícias a guias."
-    },
-    {
-      "data": "2026-12-04",
-      "agente": "seo",
-      "texto": "Separei os dois guias de carregador Samsung."
-    },
     {
       "data": "2026-12-04",
       "agente": "vendas",
@@ -380,6 +370,16 @@
       "data": "2026-12-15",
       "agente": "seg_publicador",
       "texto": "Publiquei: Aposto que você nunca usou um extintor (16/12 12:15)"
+    },
+    {
+      "data": "2026-12-04",
+      "agente": "pesquisador",
+      "texto": "5 notícias de hoje e 6 pautas novas na fila."
+    },
+    {
+      "data": "2026-12-15",
+      "agente": "analista",
+      "texto": "Leitura diária de 14/12: sem visitas (Cloudflare pediu login); Google 70 impressões, 0 cliques"
     }
   ]
 }

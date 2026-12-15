@@ -1,51 +1,43 @@
 {
-  "atualizado": "2026-12-02",
+  "atualizado": "2026-12-15",
   "autora": "Luisa",
-  "resumo": "O canal tem 5.634 visualizações em 28 dias (até 02/12), com 48,2% assistido e CTR de capa de 2,3%; o número caiu 21 porque dias antigos saíram da janela, não por perda. O maior problema segue o mesmo: views sem inscrito (saldo parado em 2) e 0 visitas do YouTube no blog em 01/12.",
+  "resumo": "Em 28 dias até 14/12 o canal tem 2.083 views, 34,0% assistido e 2,5% de cliques na capa; caiu contra 02/12 porque o pico de novembro saiu da janela. O maior problema continua a inscrição: saldo de 1 inscrito no período, e 67,4% de quem vê um Short passa direto.",
   "funcionando": [
-    "Tutorial procurado cresce sozinho: 'Como ter vários WhatsApp no iOS' foi de 133 para 144 views em 1 dia, com 6,1% de cliques em 984 impressões, 26,9% assistido e 1 inscrito.",
-    "Quadro 60s prende: 14 vídeos com média de 54,3% assistido e 218 views; PS5 100 milhões tem 85,7% e Vivo Satélite 106,6%, curtos e com um número só.",
-    "Ângulo Brasil segue o maior: 'Sony quer comprar seu PS5 usado, mas não no Brasil' tem 1.131 views, 63,4% assistido e 1 inscrito.",
-    "Regra com data no título faz clicar: 'Anatel bloqueio de ligações' tem 5,0% de cliques e 62,2% assistido; 'História do Dreamcast' tem 4,3% de cliques."
+    "Quadro 60s prende quando é curto e tem um número só: 16 vídeos com média de 54,0% assistido; Vivo Satélite 106,6%, Microsoft To Do 88,1% e Vendas de PC 71,5%.",
+    "Tutorial com busca real faz clicar: 'Vários WhatsApp no iOS' tem 4,7% de cliques em 1.208 impressões e 123 views; 'Desbloquear o celular' 7,7% e 'Celular como webcam' 6,5% (poucas impressões).",
+    "Pesquisa traz público: 53% das views do canal e 26,8% das views de Shorts vêm da pesquisa."
   ],
   "nao_funcionando": [
-    "Inscrição: 5.634 views para saldo de 2 inscritos; os 14 vídeos do 60s somam 3.052 views e só 1 inscrito.",
-    "Short da Black Friday (Procon): 1.033 impressões e só 0,7% de cliques; o tema apareceu muito, mas o título não fez clicar.",
-    "Histórias Tech: o Xbox prende (69,0% assistido), mas tem 4 views e 0% de cliques em 62 impressões; o Tamagotchi segue em 24,7% assistido.",
-    "Lá Fora, Aqui sem alcance: 3 vídeos com média de 7 views e 14,5% assistido; o tutorial novo 'Como desbloquear o celular' tem 3 views e 13,6% assistido em 11 impressões (cedo para julgar)."
+    "Inscrição: 2.083 views para saldo de 1 inscrito; os 16 vídeos do 60s têm 1 inscrito (Galaxy A, rumor de preço).",
+    "Capa sem clique: Black Friday Procon com 0,7% em 1.039 impressões; Motorola Signature 27 e Game Awards com 0,0% em 105 e 219 impressões.",
+    "Tutoriais longos seguram pouco: média de 19,6% assistido nos 3 vídeos; 'Desbloquear o celular' 16,6% e 'Webcam no OBS' 17,2%.",
+    "Lá Fora, Aqui sem alcance: 2 vídeos, média de 4 views."
   ],
   "acoes": [
-    "Todo Short termina com chamada para seguir o canal e um motivo concreto ('amanhã tem o próximo') e leva ao post do blog no comentário fixado: 0 visitas do YouTube no blog em 01/12.",
-    "Longo: repetir a fórmula do WhatsApp no iOS (tutorial 'como fazer' com busca real, resposta nos primeiros 15 segundos) no lugar do Lá Fora, Aqui; mudar uma variável por semana.",
-    "60s entre 30 e 40 segundos com um número só na 1ª frase; preferir tema que o espectador sente no bolso (preço, regra, data) a número de indústria.",
-    "Histórias Tech: o Xbox prendeu, então o problema é capa e título; no próximo, testar título com pergunta e número, mudando só isso."
+    "Todo Short termina com chamada para seguir o canal e um motivo concreto ('amanhã tem o próximo'), e leva ao post do blog no comentário fixado.",
+    "Tutorial longo: resposta nos primeiros 15 segundos e passos na tela, mudando só isso no próximo, para subir dos 19,6% assistidos.",
+    "60s entre 30 e 40 segundos com um número só na 1ª frase; título com o termo que a pessoa busca, já que a pesquisa traz 26,8% das views de Shorts."
   ],
   "por_quadro": {
     "60s": {
-      "videos": 14,
-      "media_views": 218,
-      "media_pct": 54.3
+      "videos": 16,
+      "media_views": 89,
+      "media_pct": 54.0
     },
     "historias": {
       "videos": 4,
-      "media_views": 185,
+      "media_views": 110,
       "media_pct": 47.5
     },
     "lafora": {
-      "videos": 3,
-      "media_views": 7,
-      "media_pct": 14.5
+      "videos": 2,
+      "media_views": 4,
+      "media_pct": 34.2
     },
     "tutorial": {
       "videos": 3,
-      "media_views": 52,
-      "media_pct": 19.2
-    },
-    "antes_dos_quadros": {
-      "videos": 5,
-      "media_views": 333,
-      "media_pct": 56.4,
-      "obs": "sem a 2ª linha do Smartband (1 view), que é registro duplicado"
+      "media_views": 50,
+      "media_pct": 19.6
     }
   }
 }

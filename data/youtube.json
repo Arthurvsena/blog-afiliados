@@ -1,512 +1,476 @@
 {
- "atualizado": "2026-12-13",
- "periodo": "últimos 28 dias (até 11/12, lido em 13/12)",
- "canal": {
-  "visualizacoes": 1941,
-  "horas": 7.7,
-  "inscritos_saldo": 1,
-  "inscritos_total": 3,
-  "impressoes": 6285,
-  "ctr": 2.3,
-  "pct_media": 40.0,
-  "duracao_media": "0:38"
- },
- "videos": [
-  {
-   "titulo": "Sony quer comprar seu PS5 usado, mas não no Brasil #shorts",
-   "tipo": "short",
-   "quadro": null,
-   "duracao": "0:39",
-   "views": 1131,
-   "horas": 4.5,
-   "inscritos": 1,
-   "duracao_media": "0:24",
-   "pct_media": 63.4,
-   "impressoes": 172,
-   "ctr": 4.1
+  "atualizado": "2026-12-15",
+  "periodo": "últimos 28 dias (até 14/12)",
+  "canal": {
+    "visualizacoes": 2083,
+    "horas": 6.4,
+    "inscritos_saldo": 1,
+    "inscritos_total": 3,
+    "impressoes": 5668,
+    "ctr": 2.5,
+    "pct_media": 34.0,
+    "duracao_media": "0:29"
   },
-  {
-   "titulo": "GTA 6 no Xbox One: só pela nuvem, e tem porém #shorts",
-   "tipo": "short",
-   "quadro": "60s",
-   "duracao": "0:47",
-   "views": 910,
-   "horas": 3.8,
-   "inscritos": 0,
-   "duracao_media": "0:26",
-   "pct_media": 57.1,
-   "impressoes": 101,
-   "ctr": 1.0
+  "videos": [
+    {
+      "titulo": "Black Friday 2026: 17 armadilhas que o Procon listou #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:42",
+      "views": 414,
+      "horas": 0.4,
+      "inscritos": 0,
+      "duracao_media": "0:19",
+      "pct_media": 46.7,
+      "impressoes": 1039,
+      "ctr": 0.7
+    },
+    {
+      "titulo": "História do Dreamcast: o console da Sega que durou 3 anos #shorts",
+      "tipo": "short",
+      "quadro": "historias",
+      "duracao": "1:17",
+      "views": 274,
+      "horas": 1.3,
+      "inscritos": 0,
+      "duracao_media": "0:36",
+      "pct_media": 47.1,
+      "impressoes": 207,
+      "ctr": 3.4
+    },
+    {
+      "titulo": "Imagem de referência iPhone: prova que a foto não é IA #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:45",
+      "views": 185,
+      "horas": 0.3,
+      "inscritos": 0,
+      "duracao_media": "0:10",
+      "pct_media": 24.2,
+      "impressoes": 102,
+      "ctr": 2.0
+    },
+    {
+      "titulo": "Motorola Signature 27 preço: R$ 10.999, vale? #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:49",
+      "views": 181,
+      "horas": 0.4,
+      "inscritos": 0,
+      "duracao_media": "0:20",
+      "pct_media": 41.2,
+      "impressoes": 105,
+      "ctr": 0.0
+    },
+    {
+      "titulo": "História do Tamagotchi: 30 anos do bichinho virtual #shorts",
+      "tipo": "short",
+      "quadro": "historias",
+      "duracao": "1:07",
+      "views": 152,
+      "horas": 0.4,
+      "inscritos": 0,
+      "duracao_media": "0:20",
+      "pct_media": 30.2,
+      "impressoes": 662,
+      "ctr": 3.0
+    },
+    {
+      "titulo": "Galaxy A: preço pode subir até 19% em 2027 (rumor) #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:49",
+      "views": 129,
+      "horas": 0.3,
+      "inscritos": 1,
+      "duracao_media": "0:21",
+      "pct_media": 44.6,
+      "impressoes": 104,
+      "ctr": 3.9
+    },
+    {
+      "titulo": "Como ter vários WhatsApp no iOS (passo a passo 2026)",
+      "tipo": "longo",
+      "quadro": "tutorial",
+      "duracao": "4:04",
+      "views": 123,
+      "horas": 1.3,
+      "inscritos": 0,
+      "duracao_media": "1:01",
+      "pct_media": 25.0,
+      "impressoes": 1208,
+      "ctr": 4.7
+    },
+    {
+      "titulo": "The Game Awards 2026 indicados: GTA 6 tem 8 #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:45",
+      "views": 116,
+      "horas": 0.1,
+      "inscritos": 0,
+      "duracao_media": "0:17",
+      "pct_media": 38.7,
+      "impressoes": 219,
+      "ctr": 0.0
+    },
+    {
+      "titulo": "WhatsApp agendar mensagem: até 14 dias #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:37",
+      "views": 115,
+      "horas": 0.1,
+      "inscritos": 0,
+      "duracao_media": "0:14",
+      "pct_media": 38.5,
+      "impressoes": 207,
+      "ctr": 0.5
+    },
+    {
+      "titulo": "Metas de celulares 2027: Xiaomi corta 30 milhões #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:48",
+      "views": 86,
+      "horas": 0.2,
+      "inscritos": 0,
+      "duracao_media": "0:15",
+      "pct_media": 32.5,
+      "impressoes": 109,
+      "ctr": 2.8
+    },
+    {
+      "titulo": "Smartband ou smartwatch: qual vale para o seu dia a dia?",
+      "tipo": "longo",
+      "quadro": null,
+      "duracao": "3:59",
+      "views": 56,
+      "horas": 0.7,
+      "inscritos": 0,
+      "duracao_media": "1:31",
+      "pct_media": 38.3,
+      "impressoes": 562,
+      "ctr": 3.2
+    },
+    {
+      "titulo": "Xiaomi 18 Pro Max no Brasil: chega em janeiro, e o preço? #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:39",
+      "views": 50,
+      "horas": 0.1,
+      "inscritos": 0,
+      "duracao_media": "0:12",
+      "pct_media": 31.9,
+      "impressoes": 31,
+      "ctr": 6.5
+    },
+    {
+      "titulo": "Vivo Satélite: 10 milhões já usaram e vem cobrança #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:32",
+      "views": 46,
+      "horas": 0.1,
+      "inscritos": 0,
+      "duracao_media": "0:34",
+      "pct_media": 106.6,
+      "impressoes": 386,
+      "ctr": 1.0
+    },
+    {
+      "titulo": "Vendas de PC caem 20% em um ano: a culpa é da memória #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:45",
+      "views": 34,
+      "horas": 0.0,
+      "inscritos": 0,
+      "duracao_media": "0:32",
+      "pct_media": 71.5,
+      "impressoes": 6,
+      "ctr": 0.0
+    },
+    {
+      "titulo": "Microsoft To Do vai acabar: o que fazer até 2027 #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:48",
+      "views": 31,
+      "horas": 0.1,
+      "inscritos": 0,
+      "duracao_media": "0:42",
+      "pct_media": 88.1,
+      "impressoes": 13,
+      "ctr": 0.0
+    },
+    {
+      "titulo": "CNH digital na blitz: print não vale #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:39",
+      "views": 28,
+      "horas": 0.0,
+      "inscritos": 0,
+      "duracao_media": "0:24",
+      "pct_media": 62.9,
+      "impressoes": 140,
+      "ctr": 2.1
+    },
+    {
+      "titulo": "Como desbloquear o celular quando esquece a senha (2026)",
+      "tipo": "longo",
+      "quadro": "tutorial",
+      "duracao": "5:07",
+      "views": 18,
+      "horas": 0.1,
+      "inscritos": 0,
+      "duracao_media": "0:50",
+      "pct_media": 16.6,
+      "impressoes": 39,
+      "ctr": 7.7
+    },
+    {
+      "titulo": "História do Orkut: por que o Google desligou? #shorts",
+      "tipo": "short",
+      "quadro": "historias",
+      "duracao": "1:01",
+      "views": 13,
+      "horas": 0.0,
+      "inscritos": 0,
+      "duracao_media": "0:26",
+      "pct_media": 43.6,
+      "impressoes": 170,
+      "ctr": 1.8
+    },
+    {
+      "titulo": "Como usar o celular como webcam no OBS (passo a passo 2026)",
+      "tipo": "longo",
+      "quadro": "tutorial",
+      "duracao": "4:39",
+      "views": 8,
+      "horas": 0.1,
+      "inscritos": 0,
+      "duracao_media": "0:47",
+      "pct_media": 17.2,
+      "impressoes": 31,
+      "ctr": 6.5
+    },
+    {
+      "titulo": "Xiaomi 18 Pro preço Brasil: €1.399 na Europa e bateria menor",
+      "tipo": "longo",
+      "quadro": "lafora",
+      "duracao": "5:16",
+      "views": 8,
+      "horas": 0.2,
+      "inscritos": 0,
+      "duracao_media": "1:48",
+      "pct_media": 34.2,
+      "impressoes": 18,
+      "ctr": 0.0
+    },
+    {
+      "titulo": "Anatel bloqueio de ligações: regra vale dia 12 #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:41",
+      "views": 5,
+      "horas": 0.0,
+      "inscritos": 0,
+      "duracao_media": "0:53",
+      "pct_media": 129.4,
+      "impressoes": 33,
+      "ctr": 6.1
+    },
+    {
+      "titulo": "História do Xbox: o console que dava prejuízo #shorts",
+      "tipo": "short",
+      "quadro": "historias",
+      "duracao": "1:02",
+      "views": 3,
+      "horas": 0.0,
+      "inscritos": 0,
+      "duracao_media": "0:42",
+      "pct_media": 69.0,
+      "impressoes": 75,
+      "ctr": 0.0
+    },
+    {
+      "titulo": "Sony quer comprar seu PS5 usado, mas não no Brasil #shorts",
+      "tipo": "short",
+      "quadro": null,
+      "duracao": "0:39",
+      "views": 3,
+      "horas": 0.0,
+      "inscritos": 0,
+      "duracao_media": null,
+      "pct_media": null,
+      "impressoes": 21,
+      "ctr": 0.0
+    },
+    {
+      "titulo": "Black Friday antecipada: 3 regras contra preço falso #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:37",
+      "views": 2,
+      "horas": 0.0,
+      "inscritos": 0,
+      "duracao_media": "0:16",
+      "pct_media": 44.1,
+      "impressoes": 13,
+      "ctr": 7.7
+    },
+    {
+      "titulo": "Xiaomi 18 Pro Max Brasil: 8.500 mAh, chega e por quanto?",
+      "tipo": "longo",
+      "quadro": "lafora",
+      "duracao": "5:46",
+      "views": 1,
+      "horas": 0.0,
+      "inscritos": 0,
+      "duracao_media": null,
+      "pct_media": null,
+      "impressoes": 46,
+      "ctr": 0.0
+    },
+    {
+      "titulo": "GTA 6 no Xbox One: só pela nuvem, e tem porém #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:47",
+      "views": 1,
+      "horas": 0.0,
+      "inscritos": 0,
+      "duracao_media": "0:04",
+      "pct_media": 9.8,
+      "impressoes": 29,
+      "ctr": 0.0
+    },
+    {
+      "titulo": "PS5 100 milhões: 2,1 milhões em 40 dias #shorts",
+      "tipo": "short",
+      "quadro": "60s",
+      "duracao": "0:39",
+      "views": 1,
+      "horas": 0.0,
+      "inscritos": 0,
+      "duracao_media": null,
+      "pct_media": null,
+      "impressoes": 28,
+      "ctr": 0.0
+    }
+  ],
+  "historico": [
+    {
+      "dia": "2026-11-05",
+      "visualizacoes_28d": 1644,
+      "inscritos_saldo_28d": 1
+    },
+    {
+      "dia": "2026-11-06",
+      "visualizacoes_28d": 2077,
+      "inscritos_saldo_28d": 1
+    },
+    {
+      "dia": "2026-11-08",
+      "visualizacoes_28d": 2398,
+      "inscritos_saldo_28d": 1
+    },
+    {
+      "dia": "2026-11-09",
+      "visualizacoes_28d": 2483,
+      "inscritos_saldo_28d": 1
+    },
+    {
+      "dia": "2026-11-10",
+      "visualizacoes_28d": 2516,
+      "inscritos_saldo_28d": 1
+    },
+    {
+      "dia": "2026-11-11",
+      "visualizacoes_28d": 2599,
+      "inscritos_saldo_28d": 1
+    },
+    {
+      "dia": "2026-11-12",
+      "visualizacoes_28d": 2645,
+      "inscritos_saldo_28d": 1
+    },
+    {
+      "dia": "2026-11-16",
+      "visualizacoes_28d": 4250,
+      "inscritos_saldo_28d": 2
+    },
+    {
+      "dia": "2026-11-23",
+      "visualizacoes_28d": 4395,
+      "inscritos_saldo_28d": 2
+    },
+    {
+      "dia": "2026-11-24",
+      "visualizacoes_28d": 4572,
+      "inscritos_saldo_28d": 3
+    },
+    {
+      "dia": "2026-11-26",
+      "visualizacoes_28d": 5058,
+      "inscritos_saldo_28d": 3
+    },
+    {
+      "dia": "2026-11-27",
+      "visualizacoes_28d": 5197,
+      "inscritos_saldo_28d": 3
+    },
+    {
+      "dia": "2026-11-28",
+      "visualizacoes_28d": 5273,
+      "inscritos_saldo_28d": 3
+    },
+    {
+      "dia": "2026-11-30",
+      "visualizacoes_28d": 5594,
+      "inscritos_saldo_28d": 3
+    },
+    {
+      "dia": "2026-12-01",
+      "visualizacoes_28d": 5655,
+      "inscritos_saldo_28d": 2
+    },
+    {
+      "dia": "2026-12-02",
+      "visualizacoes_28d": 5634,
+      "inscritos_saldo_28d": 2
+    },
+    {
+      "dia": "2026-12-13",
+      "visualizacoes_28d": 1941,
+      "inscritos_saldo_28d": 1
+    },
+    {
+      "dia": "2026-12-15",
+      "visualizacoes_28d": 2083,
+      "inscritos_saldo_28d": 1
+    }
+  ],
+  "faltou": [],
+  "shorts": {
+    "continuaram_assistindo_pct": 32.6,
+    "ignorado_pct": 67.4,
+    "visualizacoes_intencionais": 572,
+    "origens_pct": {
+      "feed_shorts": 72.0,
+      "pesquisa": 26.8,
+      "navegacao": 0.6
+    }
   },
-  {
-   "titulo": "PS5 100 milhões: 2,1 milhões em 40 dias #shorts",
-   "tipo": "short",
-   "quadro": "60s",
-   "duracao": "0:39",
-   "views": 572,
-   "horas": 2.2,
-   "inscritos": 0,
-   "duracao_media": "0:33",
-   "pct_media": 85.7,
-   "impressoes": 75,
-   "ctr": 1.3
+  "origens_canal_pct": {
+    "pesquisa": 53,
+    "sugeridos": 19,
+    "navegacao": 17
   },
-  {
-   "titulo": "Ocarina of Time no Switch 2 saiu: R$ 329,90 #shorts",
-   "tipo": "short",
-   "quadro": "60s",
-   "duracao": "0:46",
-   "views": 474,
-   "horas": 1.2,
-   "inscritos": 0,
-   "duracao_media": "0:22",
-   "pct_media": 48.1,
-   "impressoes": 188,
-   "ctr": 0
-  },
-  {
-   "titulo": "Black Friday 2026: 17 armadilhas que o Procon listou #shorts",
-   "tipo": "short",
-   "quadro": "60s",
-   "duracao": "0:42",
-   "views": 414,
-   "horas": 0.4,
-   "inscritos": 0,
-   "duracao_media": "0:19",
-   "pct_media": 46.7,
-   "impressoes": 1033,
-   "ctr": 0.7
-  },
-  {
-   "titulo": "iPhone Duo: 234 mil dobras e a tela segue inteira #shorts",
-   "tipo": "short",
-   "quadro": null,
-   "duracao": "0:50",
-   "views": 375,
-   "horas": 1.2,
-   "inscritos": 1,
-   "duracao_media": "0:29",
-   "pct_media": 58.5,
-   "impressoes": 205,
-   "ctr": 1.0
-  },
-  {
-   "titulo": "História do Orkut: por que o Google desligou? #shorts",
-   "tipo": "short",
-   "quadro": "historias",
-   "duracao": "1:01",
-   "views": 350,
-   "horas": 1.3,
-   "inscritos": 0,
-   "duracao_media": "0:30",
-   "pct_media": 49.5,
-   "impressoes": 308,
-   "ctr": 1.0
-  },
-  {
-   "titulo": "História do Dreamcast: o console da Sega que durou 3 anos #shorts",
-   "tipo": "short",
-   "quadro": "historias",
-   "duracao": "1:17",
-   "views": 262,
-   "horas": 1.3,
-   "inscritos": 0,
-   "duracao_media": "0:36",
-   "pct_media": 47.0,
-   "impressoes": 116,
-   "ctr": 4.3
-  },
-  {
-   "titulo": "Como ter vários WhatsApp no iOS (passo a passo 2026)",
-   "tipo": "longo",
-   "quadro": "tutorial",
-   "duracao": "4:04",
-   "views": 144,
-   "horas": 1.4,
-   "inscritos": 1,
-   "duracao_media": "1:05",
-   "pct_media": 26.9,
-   "impressoes": 984,
-   "ctr": 6.1
-  },
-  {
-   "titulo": "Smartband ou smartwatch: qual vale para o seu dia a dia?",
-   "tipo": "longo",
-   "quadro": null,
-   "duracao": "3:59",
-   "views": 142,
-   "horas": 1.8,
-   "inscritos": 0,
-   "duracao_media": "1:17",
-   "pct_media": 32.5,
-   "impressoes": 1901,
-   "ctr": 2.4
-  },
-  {
-   "titulo": "Galaxy A: preço pode subir até 19% em 2027 (rumor) #shorts",
-   "tipo": "short",
-   "quadro": "60s",
-   "duracao": "0:49",
-   "views": 126,
-   "horas": 0.3,
-   "inscritos": 1,
-   "duracao_media": "0:21",
-   "pct_media": 44.5,
-   "impressoes": 101,
-   "ctr": 4.0
-  },
-  {
-   "titulo": "História do Tamagotchi: 30 anos do bichinho virtual #shorts",
-   "tipo": "short",
-   "quadro": "historias",
-   "duracao": "1:07",
-   "views": 123,
-   "horas": 0.3,
-   "inscritos": 0,
-   "duracao_media": "0:16",
-   "pct_media": 24.7,
-   "impressoes": 334,
-   "ctr": 3.0
-  },
-  {
-   "titulo": "WhatsApp agendar mensagem: até 14 dias #shorts",
-   "tipo": "short",
-   "quadro": "60s",
-   "duracao": "0:37",
-   "views": 115,
-   "horas": 0.1,
-   "inscritos": 0,
-   "duracao_media": "0:14",
-   "pct_media": 38.5,
-   "impressoes": 196,
-   "ctr": 0.5
-  },
-  {
-   "titulo": "Anatel bloqueio de ligações: regra vale dia 12 #shorts",
-   "tipo": "short",
-   "quadro": "60s",
-   "duracao": "0:41",
-   "views": 110,
-   "horas": 0.3,
-   "inscritos": 0,
-   "duracao_media": "0:25",
-   "pct_media": 62.2,
-   "impressoes": 119,
-   "ctr": 5.0
-  },
-  {
-   "titulo": "Metas de celulares 2027: Xiaomi corta 30 milhões #shorts",
-   "tipo": "short",
-   "quadro": "60s",
-   "duracao": "0:48",
-   "views": 85,
-   "horas": 0.2,
-   "inscritos": 0,
-   "duracao_media": "0:15",
-   "pct_media": 33.1,
-   "impressoes": 91,
-   "ctr": 2.2
-  },
-  {
-   "titulo": "GTA 6 pré-carregamento: 10 ou 12/11? Datas divergem #shorts",
-   "tipo": "short",
-   "quadro": "60s",
-   "duracao": "0:50",
-   "views": 53,
-   "horas": 0.1,
-   "inscritos": 0,
-   "duracao_media": "0:22",
-   "pct_media": 44.6,
-   "impressoes": 18,
-   "ctr": 0
-  },
-  {
-   "titulo": "Imagem de referência iPhone: prova que a foto não é IA #shorts",
-   "tipo": "short",
-   "quadro": "60s",
-   "duracao": "0:45",
-   "views": 51,
-   "horas": 0.1,
-   "inscritos": null,
-   "duracao_media": "0:12",
-   "pct_media": 26.8,
-   "impressoes": 22,
-   "ctr": 0
-  },
-  {
-   "titulo": "Vivo Satélite: 10 milhões já usaram e vem cobrança #shorts",
-   "tipo": "short",
-   "quadro": "60s",
-   "duracao": "0:32",
-   "views": 45,
-   "horas": 0.1,
-   "inscritos": 0,
-   "duracao_media": "0:34",
-   "pct_media": 106.6,
-   "impressoes": 371,
-   "ctr": 1.1
-  },
-  {
-   "titulo": "CNH digital na blitz: print não vale #shorts",
-   "tipo": "short",
-   "quadro": "60s",
-   "duracao": "0:39",
-   "views": 38,
-   "horas": 0.0,
-   "inscritos": 0,
-   "duracao_media": "0:16",
-   "pct_media": 41.0,
-   "impressoes": 181,
-   "ctr": 1.7
-  },
-  {
-   "titulo": "Vendas de PC caem 20% em um ano: a culpa é da memória #shorts",
-   "tipo": "short",
-   "quadro": "60s",
-   "duracao": "0:45",
-   "views": 31,
-   "horas": 0.0,
-   "inscritos": 0,
-   "duracao_media": "0:31",
-   "pct_media": 69.1,
-   "impressoes": 3,
-   "ctr": 0
-  },
-  {
-   "titulo": "Black Friday antecipada: 3 regras contra preço falso #shorts",
-   "tipo": "short",
-   "quadro": "60s",
-   "duracao": "0:37",
-   "views": 28,
-   "horas": 0.1,
-   "inscritos": 0,
-   "duracao_media": "0:21",
-   "pct_media": 56.8,
-   "impressoes": 99,
-   "ctr": 3.0
-  },
-  {
-   "titulo": "GTA 6 ocupa até 212 GB e dá para baixar antes #shorts",
-   "tipo": "short",
-   "quadro": null,
-   "duracao": "0:38",
-   "views": 10,
-   "horas": 0.0,
-   "inscritos": 0,
-   "duracao_media": "0:28",
-   "pct_media": 75.0,
-   "impressoes": 30,
-   "ctr": 6.7
-  },
-  {
-   "titulo": "Chromagraph Camera já está no Brasil: vale R$ 34,90?",
-   "tipo": "longo",
-   "quadro": "lafora",
-   "duracao": "4:18",
-   "views": 10,
-   "horas": 0.1,
-   "inscritos": 0,
-   "duracao_media": "1:03",
-   "pct_media": 24.6,
-   "impressoes": 833,
-   "ctr": 0.5
-  },
-  {
-   "titulo": "Como usar o celular como webcam no OBS (passo a passo 2026)",
-   "tipo": "longo",
-   "quadro": "tutorial",
-   "duracao": "4:39",
-   "views": 9,
-   "horas": 0.1,
-   "inscritos": 0,
-   "duracao_media": "0:47",
-   "pct_media": 17.2,
-   "impressoes": 27,
-   "ctr": 7.4
-  },
-  {
-   "titulo": "Xiaomi 18 Pro Max Brasil: 8.500 mAh, chega e por quanto?",
-   "tipo": "longo",
-   "quadro": "lafora",
-   "duracao": "5:46",
-   "views": 7,
-   "horas": 0.1,
-   "inscritos": 0,
-   "duracao_media": "0:50",
-   "pct_media": 14.5,
-   "impressoes": 82,
-   "ctr": 1.2
-  },
-  {
-   "titulo": "Black Friday: 3 sinais de oferta falsa para não cair #shorts",
-   "tipo": "short",
-   "quadro": null,
-   "duracao": "0:40",
-   "views": 6,
-   "horas": 0.0,
-   "inscritos": 0,
-   "duracao_media": "0:21",
-   "pct_media": 52.6,
-   "impressoes": 30,
-   "ctr": 3.3
-  },
-  {
-   "titulo": "Xiaomi 18 Pro preço Brasil: €1.399 na Europa e bateria menor",
-   "tipo": "longo",
-   "quadro": "lafora",
-   "duracao": "5:16",
-   "views": 5,
-   "horas": 0.0,
-   "inscritos": 0,
-   "duracao_media": "0:14",
-   "pct_media": 4.5,
-   "impressoes": 10,
-   "ctr": 0
-  },
-  {
-   "titulo": "História do Xbox: o console que dava prejuízo #shorts",
-   "tipo": "short",
-   "quadro": "historias",
-   "duracao": "1:02",
-   "views": 4,
-   "horas": 0.0,
-   "inscritos": 0,
-   "duracao_media": "0:42",
-   "pct_media": 69.0,
-   "impressoes": 62,
-   "ctr": 0
-  },
-  {
-   "titulo": "Como desbloquear o celular quando esquece a senha (2026)",
-   "tipo": "longo",
-   "quadro": "tutorial",
-   "duracao": "5:07",
-   "views": 3,
-   "horas": 0.0,
-   "inscritos": null,
-   "duracao_media": "0:41",
-   "pct_media": 13.6,
-   "impressoes": 11,
-   "ctr": 18.2
-  },
-  {
-   "titulo": "Smartband ou smartwatch: qual vale para o seu dia a dia?",
-   "tipo": "longo",
-   "quadro": null,
-   "duracao": "4:07",
-   "views": 1,
-   "horas": 0.0,
-   "inscritos": 0,
-   "duracao_media": "0:55",
-   "pct_media": 22.4,
-   "impressoes": 0,
-   "ctr": null
-  }
- ],
- "historico": [
-  {
-   "dia": "2026-11-05",
-   "visualizacoes_28d": 1644,
-   "inscritos_saldo_28d": 1
-  },
-  {
-   "dia": "2026-11-06",
-   "visualizacoes_28d": 2077,
-   "inscritos_saldo_28d": 1
-  },
-  {
-   "dia": "2026-11-08",
-   "visualizacoes_28d": 2398,
-   "inscritos_saldo_28d": 1
-  },
-  {
-   "dia": "2026-11-09",
-   "visualizacoes_28d": 2483,
-   "inscritos_saldo_28d": 1
-  },
-  {
-   "dia": "2026-11-10",
-   "visualizacoes_28d": 2516,
-   "inscritos_saldo_28d": 1
-  },
-  {
-   "dia": "2026-11-11",
-   "visualizacoes_28d": 2599,
-   "inscritos_saldo_28d": 1
-  },
-  {
-   "dia": "2026-11-12",
-   "visualizacoes_28d": 2645,
-   "inscritos_saldo_28d": 1
-  },
-  {
-   "dia": "2026-11-16",
-   "visualizacoes_28d": 4250,
-   "inscritos_saldo_28d": 2
-  },
-  {
-   "dia": "2026-11-23",
-   "visualizacoes_28d": 4395,
-   "inscritos_saldo_28d": 2
-  },
-  {
-   "dia": "2026-11-24",
-   "visualizacoes_28d": 4572,
-   "inscritos_saldo_28d": 3
-  },
-  {
-   "dia": "2026-11-26",
-   "visualizacoes_28d": 5058,
-   "inscritos_saldo_28d": 3
-  },
-  {
-   "dia": "2026-11-27",
-   "visualizacoes_28d": 5197,
-   "inscritos_saldo_28d": 3
-  },
-  {
-   "dia": "2026-11-28",
-   "visualizacoes_28d": 5273,
-   "inscritos_saldo_28d": 3
-  },
-  {
-   "dia": "2026-11-30",
-   "visualizacoes_28d": 5594,
-   "inscritos_saldo_28d": 3
-  },
-  {
-   "dia": "2026-12-01",
-   "visualizacoes_28d": 5655,
-   "inscritos_saldo_28d": 2
-  },
-  {
-   "dia": "2026-12-02",
-   "visualizacoes_28d": 5634,
-   "inscritos_saldo_28d": 2
-  },
-  {
-   "dia": "2026-12-13",
-   "visualizacoes_28d": 1941,
-   "inscritos_saldo_28d": 1
-  }
- ],
- "faltou": [
-  "inscritos_total (não aparece na tabela)"
- ],
- "shorts": {
-  "continuaram_assistindo_pct": 33.2,
-  "ignorado_pct": 66.8,
-  "visualizacoes_intencionais": 522,
-  "origens_pct": {
-   "feed_shorts": 70.6,
-   "pesquisa": 28.1,
-   "navegacao": 0.5
-  }
- },
- "origens_canal_pct": {
-  "pesquisa": 53,
-  "sugeridos": 19,
-  "navegacao": 17
- },
- "espectadores_novos_pct": 99
+  "espectadores_novos_pct": 99
 }
