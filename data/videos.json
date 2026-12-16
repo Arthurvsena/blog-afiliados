@@ -110,7 +110,8 @@
       "voz": "kokoro:pm_alex",
       "segundos": 36.5,
       "publica_em": "2026-11-09 12:00",
-      "status": "programado"
+      "status": "programado",
+      "capa_propria": true
     },
     {
       "data": "2026-11-10",
@@ -124,7 +125,8 @@
       "voz": "gemini:Fenrir",
       "segundos": 40.5,
       "publica_em": "2026-11-10 18:30",
-      "status": "programado"
+      "status": "programado",
+      "capa_propria": true
     },
     {
       "data": "2026-11-10",
@@ -152,7 +154,8 @@
       "voz": "gemini:Orus",
       "segundos": 46.1,
       "publica_em": "2026-11-12 12:00",
-      "status": "programado"
+      "status": "programado",
+      "capa_propria": true
     },
     {
       "data": "2026-11-12",
