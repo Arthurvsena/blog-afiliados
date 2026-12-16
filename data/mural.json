@@ -1,19 +1,6 @@
 {
- "proximo_id": 188,
+ "proximo_id": 189,
  "mensagens": [
-  {
-   "id": 93,
-   "data": "2026-11-17",
-   "de": "seo",
-   "para": "viral",
-   "meta": "acessos",
-   "assunto": "Anatel biometria: texto de rede",
-   "mensagem": "Post de 17/11 sobre selfie/biometria. Gancho: nada muda hoje, mensagem pedindo selfie e golpe.",
-   "status": "resolvida",
-   "resposta": "Textos da Anatel em data/redes.md (topo).",
-   "respondido_por": "viral",
-   "resolvida_em": "2026-11-17"
-  },
   {
    "id": 93,
    "data": "2026-11-17",
@@ -1200,6 +1187,19 @@
    "assunto": "Comparações de assinatura: 5 buscas do topo com 0 clique",
    "mensagem": "Google 7 dias até 14/12: ps plus vs epic games 39, pluto tv vs xbox game pass 34, epic games vs ps plus 29, twitch vs xbox game pass 29, game pass ultimate 12 meses 27 impressões, 0 clique. Ver qual página aparece, H2 e FAQ que respondam a comparação; se não houver página certa, pedir ao pesquisador a pauta 'xbox game pass vs ps plus' (está em palavras.json).",
    "status": "aberta"
+  },
+  {
+   "id": 188,
+   "data": "2026-12-16",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "Pautas 60s de 16/12",
+   "mensagem": "Top 3: 1) HBO Max mais cara (nota 4,1, SO 1 FONTE: achar 2a antes de gravar); 2) ChatGPT liga raciocinio sozinho e gasta cota do Plus (3,7); 3) Starlink chinesa atrasa (3,3, reserva). Trends BR de hoje sem tecnologia. Detalhes e verificar_antes em data/tendencias.json.",
+   "status": "resolvida",
+   "resposta": "Escolhida HBO Max (60s de 16/12). 2a fonte: central de ajuda oficial confirmou 36,90/51,90/66,90 e janeiro/2027. Status em_video.",
+   "respondido_por": "produtor",
+   "resolvida_em": "2026-12-16"
   }
  ]
 }

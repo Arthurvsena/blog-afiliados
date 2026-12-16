@@ -1,0 +1,121 @@
+{
+ "tipo": "short",
+ "quadro": "60s",
+ "slug": "2026-12-16-hbo-max-mais-cara-brasil",
+ "post": "",
+ "titulo": "HBO Max aumento de preço: Básico vai a R$ 36,90 #shorts",
+ "resumo": "O aumento de preço da HBO Max no Brasil leva o plano Básico de R$ 29,90 a R$ 36,90, o Standard a R$ 51,90 e o Platinum a R$ 66,90. Novas assinaturas pagam o novo valor desde 15/12; quem já assina sente a partir da primeira cobrança em 14/01/2027.",
+ "hashtags": [
+  "HBOMax",
+  "Streaming",
+  "Assinatura",
+  "Preço"
+ ],
+ "fontes": [
+  {
+   "nome": "Canaltech",
+   "url": "https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/"
+  },
+  {
+   "nome": "Central de ajuda HBO Max Brasil",
+   "url": "https://help.hbomax.com/br-pt/Answer/Detail/000002547"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Sua HBO Max vai ficar até R$ 11 mais cara em janeiro.",
+   "tela": "HBO Max ficou mais cara",
+   "imagens": [
+    "tela:https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/"
+   ]
+  },
+  {
+   "tipo": "manchete",
+   "fala": "O Canaltech confirma: os três planos subiram no Brasil.",
+   "manchete": {
+    "url": "https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/",
+    "trecho": "para assinantes recorrentes, a mudança ocorre a partir de janeiro de 2027"
+   }
+  },
+  {
+   "tipo": "barras",
+   "fala": "O Básico com anúncios vai de {R$ 29,90|vinte e nove e noventa} para {R$ 36,90|trinta e seis e noventa}. O Standard, de {R$ 44,90|quarenta e quatro e noventa} para {R$ 51,90|cinquenta e um e noventa}.",
+   "titulo_lista": "Mensal: antes e agora",
+   "itens": [
+    {
+     "rotulo": "Básico antes",
+     "valor": 29.9,
+     "unidade": "R$"
+    },
+    {
+     "rotulo": "Básico agora",
+     "valor": 36.9,
+     "unidade": "R$"
+    },
+    {
+     "rotulo": "Standard antes",
+     "valor": 44.9,
+     "unidade": "R$"
+    },
+    {
+     "rotulo": "Standard agora",
+     "valor": 51.9,
+     "unidade": "R$"
+    }
+   ],
+   "fonte": "Canaltech, 15/12"
+  },
+  {
+   "tipo": "numero",
+   "fala": "E o Platinum, o mais completo, sai de {R$ 55,90|cinquenta e cinco e noventa} para {R$ 66,90|sessenta e seis e noventa}.",
+   "destaque": "R$ 66,90",
+   "rotulo": "Platinum, antes R$ 55,90",
+   "fonte": "Canaltech e Central de ajuda HBO Max, 16/12"
+  },
+  {
+   "tipo": "data",
+   "fala": "Nova assinatura já paga o valor novo, desde quinze de dezembro. Quem já assina sente na primeira cobrança a partir de {14/01|catorze de janeiro}.",
+   "destaque": "14 JAN 2027",
+   "rotulo": "reajuste para quem já assina",
+   "fonte": "Central de ajuda HBO Max, 16/12",
+   "imagens": [
+    "tela:https://help.hbomax.com/br-pt/Answer/Detail/000002547"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "fala": "O que fazer: confira seu plano e compare o anual com o mensal. Se você tem promoção, a central diz que o preço só sobe quando ela acaba.",
+   "titulo_lista": "O QUE FAZER",
+   "itens": [
+    "Confira seu plano",
+    "Compare anual x mensal",
+    "Promoção: veja a regra"
+   ],
+   "fonte": "Central de ajuda HBO Max, 16/12",
+   "imagens": [
+    "tela:https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/"
+   ]
+  },
+  {
+   "tipo": "info",
+   "fala": "O anual do Básico sai por {R$ 334,80|trezentos e trinta e quatro e oitenta}, uns R$ 27,90 por mês. Leia as regras antes.",
+   "icone": "dinheiro",
+   "fonte": "Central de ajuda HBO Max, 16/12",
+   "imagens": [
+    "tela:https://www.hbomax.com/br/pt"
+   ],
+   "tela": "Anual do Básico: R$ 334,80",
+   "destaque": "R$ 334,80"
+  },
+  {
+   "tipo": "cta",
+   "fala": "Vai manter a assinatura? Conta aqui nos comentários.",
+   "tela": "Você vai manter a HBO Max?",
+   "imagens": [
+    "url:https://beam-images.warnermediacdn.com/2025-07/Splash%20Screen%20HD%20720x480.jpg?host=wbd-dotcom-drupal-prd-us-east-1.s3.amazonaws.com|Divulgação/HBO Max"
+   ]
+  }
+ ],
+ "palavra_chave": "hbo max aumento de preço"
+}

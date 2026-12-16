@@ -1027,6 +1027,25 @@
     "Release sem .json de cenas e sem capa B. Montar de novo com as gravações de tela"
    ],
    "conferido_em": "2026-12-15 19:49"
+  },
+  "2026-12-16-hbo-max-mais-cara-brasil": {
+   "canal": "youtube",
+   "data": "2026-12-16",
+   "video": "2026-12-16-hbo-max-mais-cara-brasil.mp4",
+   "caminho": "_videos/2026-12-16-hbo-max-mais-cara-brasil.mp4",
+   "hash_capa": "c424c6a8a86ec7e92c91ea643a645b34a3c6",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-16-hbo-max-mais-cara-brasil-folha.jpg",
+   "motivos": [
+    "2a volta ok: logos removidos das cenas 1 e 4, CTA completo, 334,80 na legenda da cena 7. Avisos: cena 3 barras mostram valores arredondados (30/37/45/52 R$) enquanto a fala diz 29,90/36,90/44,90/51,90",
+    "cena 1 print do Canaltech mostra anuncio Asana no topo",
+    "cena 7 so icone generico com legenda."
+   ],
+   "conferido_em": "2026-12-16 10:38"
   }
  }
 }
