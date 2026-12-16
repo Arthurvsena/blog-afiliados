@@ -1406,6 +1406,93 @@
       ],
       "palavra_chave": "como usar o celular como webcam no obs",
       "verificar_antes": "Conferir cada passo nas páginas oficiais (o método nativo varia por Windows, Android e iOS). Checar autocompletar do YouTube. Escolher métodos sem app pago; não recomendar app sem fonte. Pode usar ou não o produto de catálogo (suporte de celular/tripé) só se houver item ativo=sim."
+    },
+    {
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "nova",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "data": "2026-12-16",
+      "origem": "brasil",
+      "tipo": "longo",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "nota": 4,
+      "assunto": "Como usar o notebook como monitor (segundo tela) do PC ou de outro notebook, sem pagar nada",
+      "por_que_em_alta": "vidIQ (data/vidiq.json. questions: notebook. 13/12): 'como usar notebook como monitor'. 37.824 buscas/mês. concorrência 36. nota 67 (atende nota >= 60 e concorrência <= 50). Ainda não virou pauta nem vídeo.",
+      "evidencias": [
+        "vidIQ: 'como usar notebook como monitor' volume_mensal 37824, concorrencia 36, nota 67 (questions: notebook, 13/12)"
+      ],
+      "angulo": "Resultado primeiro: duas telas funcionando. Explicar logo de cara que a entrada HDMI do notebook quase sempre é só de saída (o erro mais comum), e mostrar o caminho que funciona: 'Projetar neste computador' (Miracast) do Windows, com passos gravados da tela. Para quem não serve: notebook sem Wi-Fi compatível com Miracast.",
+      "fontes": [
+        {
+          "nome": "Suporte Microsoft (a conferir)",
+          "url": "https://support.microsoft.com/pt-br"
+        }
+      ],
+      "palavra_chave": "como usar notebook como monitor",
+      "verificar_antes": "Conferir no suporte da Microsoft os passos atuais de 'Projetar neste computador' no Windows 11 (recurso opcional a instalar). Não recomendar app de terceiros sem fonte. Checar autocompletar do YouTube."
+    },
+    {
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "nova",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "data": "2026-12-16",
+      "origem": "brasil",
+      "tipo": "longo",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "nota": 4,
+      "assunto": "Como liberar espaço no notebook com Windows 11 sem apagar o que importa (Sensor de Armazenamento, Limpeza de Disco e apps esquecidos)",
+      "por_que_em_alta": "vidIQ (data/vidiq.json. questions: notebook. 13/12): 'como liberar espaço no notebook'. 18.561 buscas/mês. concorrência 31. nota 66 (atende nota >= 60 e concorrência <= 50). Ainda não virou pauta nem vídeo.",
+      "evidencias": [
+        "vidIQ: 'como liberar espaço no notebook' volume_mensal 18561, concorrencia 31, nota 66 (questions: notebook, 13/12)"
+      ],
+      "angulo": "Mostrar o antes e depois do espaço livre. Só ferramentas nativas do Windows (Configurações > Armazenamento, Sensor de Armazenamento, recomendações de limpeza), passo a passo em gravação de tela. Erros comuns: apagar pasta do sistema, 'limpador milagroso'. Para quem não serve: SSD realmente cheio de arquivos pessoais (aí é HD externo ou nuvem).",
+      "fontes": [
+        {
+          "nome": "Suporte Microsoft (a conferir)",
+          "url": "https://support.microsoft.com/pt-br"
+        }
+      ],
+      "palavra_chave": "como liberar espaço no notebook",
+      "verificar_antes": "Conferir os nomes atuais dos menus no suporte da Microsoft (Windows 11). Não recomendar programas de limpeza de terceiros. Se houver SSD/HD externo ativo=sim no catálogo, pode entrar como opção no fim."
+    },
+    {
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "nova",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "data": "2026-12-16",
+      "origem": "brasil",
+      "tipo": "longo",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "nota": 4,
+      "assunto": "Como colocar película no celular sem bolha e sem poeira, passo a passo",
+      "por_que_em_alta": "vidIQ (data/vidiq.json. questions: celular): 'como colocar pelicula no celular'. 22.382 buscas/mês. concorrência 37. nota 64 (atende nota >= 60 e concorrência <= 50). Ainda não virou pauta nem vídeo.",
+      "evidencias": [
+        "vidIQ: 'como colocar pelicula no celular' volume_mensal 22382, concorrencia 37, nota 64 (questions: celular)"
+      ],
+      "angulo": "Resultado primeiro: tela sem bolha. Passos práticos (limpar, tirar poeira, alinhar antes de soltar, tirar bolha do meio para a borda) e quando a película de vidro não serve (tela curva, capinha que levanta a borda). Mostrar com imagens de divulgação ou animação, sem afirmar teste pessoal.",
+      "fontes": [
+        {
+          "nome": "Instruções do fabricante da película (a conferir)",
+          "url": ""
+        }
+      ],
+      "palavra_chave": "como colocar pelicula no celular",
+      "verificar_antes": "Basear os passos em instruções de fabricantes de películas (abrir a página nesta execução). Sem produto de catálogo hoje; se entrar película ativo=sim, citar no fim."
     }
   ]
 }

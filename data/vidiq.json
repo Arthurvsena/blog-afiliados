@@ -1,7 +1,7 @@
 {
-  "atualizado": "2026-12-13",
+  "atualizado": "2026-12-16",
   "fonte": "vidIQ (keyword research, perguntas em português; outliers de Shorts)",
-  "creditos_restantes": 70,
+  "creditos_restantes": 55,
   "como_ler": "volume_mensal = buscas estimadas por mês no YouTube; concorrencia 0-100 (menor = mais fácil aparecer); nota 0-100 (maior = melhor oportunidade). Prefira nota >= 60 e concorrência <= 50.",
   "palavras": [
     {
@@ -665,93 +665,29 @@
       "quadro_sugerido": "tutorial",
       "pesquisa": "questions: notebook (2026-12-13)",
       "dia": "2026-12-13"
+    },
+    {
+      "termo": "huawei pura x max",
+      "volume_mensal": 77349,
+      "concorrencia": 60,
+      "nota": 60,
+      "crescimento_pct": 66.6,
+      "quadro_sugerido": "lafora",
+      "pesquisa": "research BR: huawei pura x max (2026-12-16); busca concentrada em VN/BD/US, volume no Brasil não informado",
+      "dia": "2026-12-16"
+    },
+    {
+      "termo": "huawei pura x",
+      "volume_mensal": 223072,
+      "concorrencia": 60,
+      "nota": 64,
+      "crescimento_pct": 59.4,
+      "quadro_sugerido": "lafora",
+      "pesquisa": "research BR: huawei pura x max (2026-12-16); 2.594 buscas/mês no Brasil",
+      "dia": "2026-12-16"
     }
   ],
   "videos_referencia": [
-    {
-      "titulo": "Quem travou a TV do seu pai? 📺",
-      "canal": "Fatos Rápidos",
-      "url": "https://www.youtube.com/shorts/c5yFw112Ucc",
-      "views": 30100,
-      "vph": 3.7,
-      "breakout": 13,
-      "formato": "short",
-      "assunto": "TV/controle remoto",
-      "angulo": "Situação doméstica reconhecível (TV travada) em 21 s; canal de 8 mil inscritos fez 13x.",
-      "dia": "2026-12-06"
-    },
-    {
-      "titulo": "A Disney criou um chão onde você anda sem sair do lugar!",
-      "canal": "Lucas Rocha",
-      "url": "https://www.youtube.com/shorts/hBfBxRo81Q0",
-      "views": 17200,
-      "vph": 1100,
-      "breakout": 6.5,
-      "formato": "short",
-      "assunto": "invenção/realidade virtual",
-      "angulo": "Invenção de marca famosa explicada numa frase de efeito; 1,1 mil views/hora no 1º dia.",
-      "dia": "2026-12-06"
-    },
-    {
-      "titulo": "EMULANDO TUDO NO XBOX! TUTORIAL DEFINITIVO DE ATIVAÇÃO DO DEV MODE",
-      "canal": "VGA Games",
-      "url": "https://www.youtube.com/watch?v=6Eb8aLlFpwQ",
-      "views": 9100,
-      "vph": 8.3,
-      "breakout": 4.4,
-      "formato": "longo",
-      "assunto": "tutorial de console",
-      "angulo": "Tutorial longo 'definitivo' com resolução de problemas; canal de 1,1 mil inscritos fez 4,4x.",
-      "dia": "2026-12-06"
-    },
-    {
-      "titulo": "LightCraft: Tutorial Completo do Lightroom Alternativo Grátis!",
-      "canal": "COISAS DE DESIGNER",
-      "url": "https://www.youtube.com/watch?v=mipLw4DJnEY",
-      "views": 5000,
-      "vph": 9.5,
-      "breakout": 1.6,
-      "formato": "longo",
-      "assunto": "software grátis",
-      "angulo": "Alternativa grátis a programa pago famoso, ensinada do zero.",
-      "dia": "2026-12-06"
-    },
-    {
-      "titulo": "Por que o radar sabe sua velocidade se nem encosta no seu carro?",
-      "canal": "Aprenda Montando",
-      "url": "https://www.youtube.com/shorts/Sl5y40AiSRw",
-      "views": 178500,
-      "vph": 4.2,
-      "breakout": 26,
-      "formato": "short",
-      "assunto": "como funciona (tecnologia do dia a dia)",
-      "angulo": "Pergunta curiosa sobre um aparelho que todo motorista conhece, respondida com explicação simples.",
-      "dia": "2026-12-09"
-    },
-    {
-      "titulo": "IA de 744 bilhões rodando num notebook sem placa de vídeo: o colibri (52 mil estrelas no GitHub)",
-      "canal": "Maestros.mp4",
-      "url": "https://www.youtube.com/shorts/W1BYFQeNr8Y",
-      "views": 52900,
-      "vph": 3.2,
-      "breakout": 67,
-      "formato": "short",
-      "assunto": "IA local no notebook",
-      "angulo": "Número gigante (744 bilhões) contra hardware comum, com prova social do GitHub no título.",
-      "dia": "2026-12-09"
-    },
-    {
-      "titulo": "Drones FPV estão mudando as regras da guerra",
-      "canal": "Mercado Binário",
-      "url": "https://www.youtube.com/shorts/oo8NAjJ8iCQ",
-      "views": 16600,
-      "vph": 389.1,
-      "breakout": 2.1,
-      "formato": "short",
-      "assunto": "drones/tecnologia militar",
-      "angulo": "Tecnologia barata mudando algo grande; publicado ontem e ainda subindo rápido.",
-      "dia": "2026-12-09"
-    },
     {
       "titulo": "Montando meu primeiro PC: peças, montagem e resultado final",
       "canal": "Yasmin Ranzi",
@@ -907,6 +843,90 @@
       "assunto": "notebook custo-benefício",
       "angulo": "Recomendação única e direta para a maioria, contra a ideia de que caro é melhor.",
       "dia": "2026-12-13"
+    },
+    {
+      "titulo": "Apenas uma empresa no planeta fabrica as máquinas de litografia ultravioleta extrema",
+      "canal": "EngenheiraMente",
+      "url": "https://www.youtube.com/shorts/H42nYTOxBvI",
+      "views": 217300,
+      "vph": 1500,
+      "breakout": 68,
+      "formato": "short",
+      "assunto": "chips/ASML",
+      "angulo": "'Só uma empresa no mundo faz isso': monopólio tecnológico explicado em 3 min; canal de 5,9 mil inscritos fez 68x.",
+      "dia": "2026-12-16"
+    },
+    {
+      "titulo": "A máquina holandesa da ASML que EUA e China não conseguem copiar",
+      "canal": "Izabela Anholett",
+      "url": "https://www.youtube.com/shorts/Urq23tBSuOk",
+      "views": 449100,
+      "vph": 17,
+      "breakout": 2.2,
+      "formato": "short",
+      "assunto": "chips/ASML",
+      "angulo": "Mesmo assunto da ASML em outro canal: o tema (máquina que ninguém copia) se repete com sucesso, sinal de pauta forte para Histórias Tech.",
+      "dia": "2026-12-16"
+    },
+    {
+      "titulo": "NOVO CARREGADOR INSANO DA BYD #carros #byd",
+      "canal": "DZK Resenhas automotivas",
+      "url": "https://www.youtube.com/shorts/YJegOJp_xYs",
+      "views": 548800,
+      "vph": 21.6,
+      "breakout": 43,
+      "formato": "short",
+      "assunto": "carro elétrico/recarga",
+      "angulo": "Número absurdo de recarga em 42 s; BYD segue puxando views em tecnologia no Brasil.",
+      "dia": "2026-12-16"
+    },
+    {
+      "titulo": "Você vai querer comprar esse carro #dica #curiosidade #carro #tecnologia #byd",
+      "canal": "FranciscoDicas",
+      "url": "https://www.youtube.com/shorts/dBYI82tC-IM",
+      "views": 330200,
+      "vph": 1100,
+      "breakout": 39,
+      "formato": "short",
+      "assunto": "carro elétrico/BYD",
+      "angulo": "Recurso tecnológico de carro mostrado como 'você vai querer': desejo de consumo + curiosidade.",
+      "dia": "2026-12-16"
+    },
+    {
+      "titulo": "Drones FPV estão mudando as regras da guerra",
+      "canal": "Mercado Binário",
+      "url": "https://www.youtube.com/shorts/oo8NAjJ8iCQ",
+      "views": 52600,
+      "vph": 182.4,
+      "breakout": 2.9,
+      "formato": "short",
+      "assunto": "drones",
+      "angulo": "Tecnologia vista pela consequência no mundo real, em 43 s.",
+      "dia": "2026-12-16"
+    },
+    {
+      "titulo": "Como fazer LIVES INTERATIVAS no TIktok apenas com CELULAR - Tutorial",
+      "canal": "InteractiveLive",
+      "url": "https://www.youtube.com/watch?v=u6LiFUcOEmA",
+      "views": 78700,
+      "vph": 41.6,
+      "breakout": 9.6,
+      "formato": "longo",
+      "assunto": "live no TikTok",
+      "angulo": "Tutorial de live só com celular, canal de menos de mil inscritos fez 9,6x: confirma a demanda de 'como fazer live no tiktok'.",
+      "dia": "2026-12-16"
+    },
+    {
+      "titulo": "Guia definitivo para fazer vídeos PROFISSIONAIS com o celular",
+      "canal": "Brendo Rannov",
+      "url": "https://www.youtube.com/watch?v=wbtRbpOdh6s",
+      "views": 29300,
+      "vph": 71.6,
+      "breakout": 2.8,
+      "formato": "longo",
+      "assunto": "gravar vídeo com celular",
+      "angulo": "Guia longo e completo ('definitivo') com resultado mostrado antes; ainda ganhando views uma semana depois.",
+      "dia": "2026-12-16"
     }
   ],
   "historico_consultas": [
@@ -998,6 +1018,21 @@
     {
       "dia": "2026-12-13",
       "consulta": "outliers long pt 'tutorial notebook' threeMonths limit 15",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-16",
+      "consulta": "keyword_research research BR 'huawei pura x max'",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-16",
+      "consulta": "outliers short pt 'tecnologia' thisMonth limit 15",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-16",
+      "consulta": "outliers long pt 'tutorial celular' threeMonths limit 15",
       "creditos": 5
     }
   ]
