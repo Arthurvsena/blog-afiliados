@@ -58,8 +58,8 @@
       "tarefa": "Narrei com a voz do Gemini e mixei efeitos e trilha"
     },
     "seg_roteirista": {
-      "status": "ok",
-      "tarefa": "Escrevi 14 roteiros novos do Segura Aí 3D"
+      "status": "erro",
+      "tarefa": "O lote de roteiros não saiu (veja o log do Actions)"
     },
     "seg_publicador": {
       "status": "ok",
@@ -81,11 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-04",
-      "agente": "seg_publicador",
-      "texto": "Chrome indisponível"
-    },
     {
       "data": "2026-12-05",
       "agente": "seg_animador",
@@ -380,6 +375,11 @@
       "data": "2026-12-16",
       "agente": "seg_narrador",
       "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-12-16",
+      "agente": "seg_roteirista",
+      "texto": "O lote de roteiros não saiu (veja o log do Actions)"
     }
   ]
 }
