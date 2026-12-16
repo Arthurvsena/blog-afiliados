@@ -1,13 +1,13 @@
 ---
-titulo: "Review celular Samsung Galaxy A07: vale a pena?"
+titulo: "Review celular Samsung Galaxy A07: vale a pena? Sem NFC"
 slug: galaxy-a07-vale-a-pena-review
-descricao: "Review celular Samsung Galaxy A07: tem 6 anos de atualizações e bateria de 5.000 mAh, mas sem NFC. Veja se vale a pena."
+descricao: "Review celular Samsung Galaxy A07: vale se você quer básico que dure, com 6 anos de atualizações e bateria de 5.000 mAh. Sem NFC."
 palavra_chave: "review celular samsung galaxy a07"
 produtos: [samsung-ep-ta800-25w]
 editoria: analises
 tipo: analise
 publicado: 2026-11-19 10:00
-atualizado: 2026-12-10
+atualizado: 2026-12-16
 fontes:
   - nome: "Samsung Brasil (página do Galaxy A07)"
     url: "https://shop.samsung.com/br/galaxy-a07/p"
@@ -58,7 +58,7 @@ A Samsung lançou o A07 no Brasil em setembro de 2025, segundo o Tecnoblog. Abai
 
 A Samsung promete até 6 atualizações de sistema e 6 anos de patches de segurança. Na prática, é suporte de celular caro num aparelho de entrada.
 
-## Pontos fortes
+## Review celular Samsung Galaxy A07: pontos fortes
 
 :::pros
 - Suporte longo: 6 anos de segurança e 6 versões do Android, segundo a Samsung.

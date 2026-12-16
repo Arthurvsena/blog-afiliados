@@ -2,6 +2,110 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-16 · Como configurar controle de portão: passo a passo
+Link: https://nexustechai.com.br/posts/como-configurar-controle-de-portao-eletronico/
+- WhatsApp: Controle novo do portão não abre? Quase sempre é só cadastrar na central do motor, em 1 minuto e sem técnico. Passo a passo: https://nexustechai.com.br/posts/como-configurar-controle-de-portao-eletronico/
+- X: Controle novo do portão não funciona? Em geral falta cadastrar na central do motor: botão da placa, botão do controle, confirmar. Roteiro Garen e o que muda em PPA, Intelbras e Nice. https://nexustechai.com.br/posts/como-configurar-controle-de-portao-eletronico/
+- Instagram (legenda): Comprou controle novo e o portão não abre?
+Quase sempre ele só não foi cadastrado na central do motor.
+O passo a passo leva menos de 1 minuto, com o que muda em Garen, PPA, Intelbras e Nice.
+Link na bio.
+#portaoeletronico #controleremoto #tutorial
+- TikTok/Reels (roteiro de 20 s): Controle novo e o portão não abre? (2 s)
+1) Abra a central do motor e ache o botão de gravação e o LED.
+2) Aperte o botão da placa, depois o do controle, e confirme.
+3) Cada marca tem sua sequência: confira o manual do seu modelo.
+Chamada: passo a passo completo no link da bio.
+
+## 2026-12-16 · Caixa de som bluetooth de presente: 5 ideias de Natal por perfil
+Link: https://nexustechai.com.br/posts/presente-natal-tecnologia-por-perfil/
+- WhatsApp: Sem ideia de presente de tecnologia? Caixa JBL Go 4 (nota 4,9 em 20 mil avaliações) para música, Echo Dot 5 para a casa, smartband para quem treina: https://nexustechai.com.br/posts/presente-natal-tecnologia-por-perfil/
+- X: Presente de Natal de tecnologia por perfil: JBL Go 4 (4,9 em 20 mil avaliações), Echo Dot 5 (4,8 em 196 mil), Smart Band 10 e mais 2. https://nexustechai.com.br/posts/presente-natal-tecnologia-por-perfil/
+- Instagram (legenda): Quem vai ganhar o quê neste Natal?
+5 presentes de tecnologia, um por perfil: música, casa, treino e casa inteligente.
+O Echo Dot 5 tem nota 4,8 em mais de 196 mil avaliações.
+Veja o preço atual no link da bio.
+#presentedenatal #tecnologia #caixadesom
+- TikTok/Reels (roteiro de 20 s): Presente de tecnologia sem errar (2 s)
+1) Ama música: JBL Go 4, nota 4,9 em 20 mil avaliações.
+2) Casa prática: Echo Dot 5, Alexa em português.
+3) Treina: Smart Band 10, bateria de até 3 semanas.
+Chamada: lista completa no link da bio.
+
+## 2026-12-16 · Headset gamer Havit de Natal: 5 presentes gamer até R$ 200
+Link: https://nexustechai.com.br/posts/presente-natal-gamer-ate-200-reais/
+- WhatsApp: Presente gamer até R$ 200: o headset Havit H2002d tem nota 4,9 em 29 mil avaliações e o mouse Logitech G203, 4,9 em 60 mil. Lista por perfil: https://nexustechai.com.br/posts/presente-natal-gamer-ate-200-reais/
+- X: Presente de Natal gamer até R$ 200: headset Havit H2002d (4,9 em 29 mil avaliações), mouse Logitech G203 (4,9 em 60 mil) e mais 3 opções, por perfil. https://nexustechai.com.br/posts/presente-natal-gamer-ate-200-reais/
+- Instagram (legenda): Ainda sem presente para o gamer da família?
+Cinco opções até R$ 200: 2 headsets e 3 mouses, por perfil.
+O Havit H2002d tem nota 4,9 em mais de 29 mil avaliações.
+Veja o preço atual no link da bio.
+#presentegamer #natal #headsetgamer
+- TikTok/Reels (roteiro de 20 s): Presente gamer até R$ 200 sem errar (2 s)
+1) Headset Havit H2002d: nota 4,9 em 29 mil avaliações, serve em PC e console.
+2) Mouse Logitech G203: nota 4,9 em 60 mil avaliações.
+3) Para começar barato: Fortrek Crusader.
+Chamada: lista completa no link da bio.
+
+## 2026-12-16 · Android nova atualização: Gemini no carro, Brasil não citado
+Link: https://nexustechai.com.br/posts/android-drop-dezembro-2026-gemini-android-auto-tocar-para-compartilhar/
+- WhatsApp: O Google lançou o Gemini no Android Auto (resume e-mail por voz), mas a página não cita o Brasil. Veja o que vale aqui: https://nexustechai.com.br/posts/android-drop-dezembro-2026-gemini-android-auto-tocar-para-compartilhar/
+- X: Android Drop de dezembro: Gemini no Android Auto lê e resume e-mails por voz. Family Hub e criador de vídeos do Fotos são globais; o Google não cita o Brasil em nenhum recurso. https://nexustechai.com.br/posts/android-drop-dezembro-2026-gemini-android-auto-tocar-para-compartilhar/
+- Instagram (legenda): O Gemini chegou ao Android Auto, mas o Brasil não aparece na página do Google.
+Ele resume e-mails por voz enquanto você dirige (Android 11 ou superior).
+Family Hub e criador de vídeos do Fotos são globais; o Ask Family Link começa só nos EUA.
+Detalhes no link da bio.
+#android #gemini #google
+- TikTok/Reels (roteiro de 20 s): O Gemini vai ler seu e-mail no carro. Mas e no Brasil? (2 s)
+1) Android Drop de dezembro traz o Gemini ao Android Auto: resume e-mails por voz.
+2) Tocar para compartilhar: encostar dois celulares para enviar fotos.
+3) A página do Google não cita o Brasil em nenhum recurso.
+Chamada: detalhes no link da bio.
+
+## 2026-12-16 · Windows 11 update KB5135566: 4 problemas antes de instalar
+Link: https://nexustechai.com.br/posts/windows-11-atualizacao-dezembro-kb5135566/
+- WhatsApp: A atualização de dezembro do Windows 11 (KB5135566) tem 4 problemas conhecidos, como o erro 0x800f081f na instalação. Veja antes de atualizar: https://nexustechai.com.br/posts/windows-11-atualizacao-dezembro-kb5135566/
+- X: Windows 11 KB5135566: a Microsoft lista 4 problemas conhecidos, incluindo o erro 0x800f081f e falha em chamadas de voz por Bluetooth. Corrige Secure Boot e a tecla Copilot. Leia antes de instalar. https://nexustechai.com.br/posts/windows-11-atualizacao-dezembro-kb5135566/
+- Instagram (legenda): Antes de instalar a atualização de dezembro do Windows 11, leia isto.
+O KB5135566 corrige Secure Boot e a tecla Copilot, mas a Microsoft lista 4 problemas conhecidos.
+Um deles é o erro 0x800f081f, que trava a instalação em alguns PCs.
+Faça backup e deixe o Windows Update oferecer sozinho.
+#windows11 #microsoft #tecnologia
+- TikTok/Reels (roteiro de 20 s): Não instale essa atualização do Windows sem ver isto (2 s)
+1) KB5135566 saiu em 8/12 e corrige Secure Boot e a tecla Copilot.
+2) A Microsoft lista 4 problemas, como o erro 0x800f081f.
+3) Faça backup e espere o Windows Update oferecer.
+Chamada: detalhes no link da bio.
+
+## 2026-12-16 · Claude IA: Duet sai da prévia, mas sem citar o Brasil
+Link: https://nexustechai.com.br/posts/claude-duet-sai-da-previa-agente-proativo-planos-brasil/
+- WhatsApp: O Claude Duet, agente que age sozinho no seu e-mail e agenda, saiu da prévia e não tem mais fila. A Anthropic não diz se vale no Brasil. https://nexustechai.com.br/posts/claude-duet-sai-da-previa-agente-proativo-planos-brasil/
+- X: Claude Duet saiu da prévia: agente que revisa e-mail e agenda e começa tarefas sem pedido, sem lista de espera em Pro, Max, Ultra e Team. O changelog não cita Brasil nem preço. https://nexustechai.com.br/posts/claude-duet-sai-da-previa-agente-proativo-planos-brasil/
+- Instagram (legenda): O Claude agora toma a iniciativa.
+O Duet revisa seu e-mail e sua agenda e adianta tarefas sozinho.
+Saiu da prévia, sem fila, nos planos Pro, Max, Ultra e Team.
+Brasil e preço? A Anthropic não confirmou.
+#claude #inteligenciaartificial #anthropic
+- TikTok/Reels (roteiro de 20 s): A IA que trabalha sem você pedir (2 s)
+1) Claude Duet revisa e-mail e agenda sozinho.
+2) Saiu da prévia, sem lista de espera.
+3) Brasil e preço: a Anthropic não confirmou.
+Chamada: detalhes no link da bio.
+
+## 2026-12-16 · Promoção de Inverno da Steam 2026 começa 17/12 às 15h
+Link: https://nexustechai.com.br/posts/steam-promocao-de-inverno-2026-datas-17-dezembro-4-janeiro/
+- WhatsApp: A Promoção de Inverno da Steam começa amanhã, 17/12, às 15h e acaba 4/1 às 15h (não à meia-noite). https://nexustechai.com.br/posts/steam-promocao-de-inverno-2026-datas-17-dezembro-4-janeiro/
+- X: Promoção de Inverno da Steam 2026: começa 17/12 às 15h (Brasília) e vai até 4/1 às 15h. São 18 dias, mas o último dia fecha cedo. A Valve ainda não divulgou os jogos em oferta. https://nexustechai.com.br/posts/steam-promocao-de-inverno-2026-datas-17-dezembro-4-janeiro/
+- Instagram (legenda): A Promoção de Inverno da Steam começa amanhã, às 15h.
+Dura 18 dias, até 4 de janeiro, e fecha às 15h, não à meia-noite.
+Revise a lista de desejos e defina um teto de gasto antes de abrir a loja.
+#steam #games #pcgamer
+- TikTok/Reels (roteiro de 20 s): A Steam entra em promoção amanhã (2 s)
+1) Começa 17/12 às 15h, horário de Brasília.
+2) Dura 18 dias, até 4/1.
+3) Acaba às 15h, não à meia-noite.
+Chamada: dicas para se preparar no link da bio.
+
 ## 2026-12-15 · Lançamentos de jogos da semana (14 a 20/12): o que chega
 Link: https://nexustechai.com.br/posts/lancamentos-jogos-semana-14-a-20-dezembro-2026/
 - WhatsApp: Jogos da semana: Silver Palace é grátis (PS5, PC e celular) e The Precinct chega ao Switch 2 dia 17. https://nexustechai.com.br/posts/lancamentos-jogos-semana-14-a-20-dezembro-2026/
@@ -408,76 +512,3 @@ São números da própria OpenAI.
 O treinamento do modelo fica de fora.
 #chatgpt #openai #ia
 - TikTok/Reels (roteiro de 20 s): Gancho: 'Quanto gasta uma pergunta ao ChatGPT?' Fatos: 1) mediana de 0,33 Wh; 2) média de 2,9 Wh; 3) dados da OpenAI, sem auditoria independente. Chamada: relatório explicado no link da bio.
-
-## 2026-12-11 · Como configurar a impressora Epson L3250 no Wi-Fi
-Link: https://nexustechai.com.br/posts/como-configurar-impressora-epson-l3250-wifi/
-- WhatsApp: Passo a passo para ligar a Epson L3250 no Wi-Fi, pelo app ou pelo botão WPS: https://nexustechai.com.br/posts/como-configurar-impressora-epson-l3250-wifi/
-- X: Como ligar a Epson L3250 no Wi-Fi: use o app Epson Smart Panel ou o WPS do roteador, sem digitar senha. Luzes piscando? Tem solução no guia. https://nexustechai.com.br/posts/como-configurar-impressora-epson-l3250-wifi/
-- Instagram (legenda): A Epson L3250 não tem tela para digitar a senha do Wi-Fi.
-Dois jeitos de resolver: app Epson Smart Panel ou botão WPS.
-Luzes piscando tem passo a passo no guia.
-#epson #l3250 #impressora
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Sua Epson L3250 não conecta no Wi-Fi?' Fatos: 1) use o app Epson Smart Panel; 2) ou o WPS do roteador; 3) luz piscando é erro de conexão. Chamada: passo a passo no link da bio.
-
-## 2026-12-11 · Vale a pena comprar o iPhone 15 em 2026? Só até R$ 3.600
-Link: https://nexustechai.com.br/posts/analise-iphone-15-vale-a-pena-em-2026/
-- WhatsApp: O iPhone 15 ainda vale a pena em 2026? Só perto de R$ 3.600, e sem Apple Intelligence: https://nexustechai.com.br/posts/analise-iphone-15-vale-a-pena-em-2026/
-- X: iPhone 15 em 2026: tem USB-C, câmera de 48 MP e iOS 27, mas não tem Apple Intelligence. Só vale perto de R$ 3.600 (128 GB). Análise: https://nexustechai.com.br/posts/analise-iphone-15-vale-a-pena-em-2026/
-- Instagram (legenda): O iPhone 15 ainda compensa?
-Só perto de R$ 3.600, no modelo de 128 GB.
-Tem USB-C e câmera de 48 MP, mas não tem Apple Intelligence.
-#iphone15 #apple #celulares
-- TikTok/Reels (roteiro de 20 s): Gancho: 'iPhone 15 ainda vale a pena?' Fatos: 1) USB-C e câmera de 48 MP; 2) recebe o iOS 27; 3) sem Apple Intelligence, só vale perto de R$ 3.600. Chamada: análise no link da bio.
-
-## 2026-12-11 · Mouse gamer branco: como escolher sensor, peso e conexão
-Link: https://nexustechai.com.br/posts/mouse-gamer-branco-como-escolher/
-- WhatsApp: Vai comprar mouse gamer branco? Olhe sensor, peso e conexão antes da cor: https://nexustechai.com.br/posts/mouse-gamer-branco-como-escolher/
-- X: Mouse gamer branco: a cor é o último critério. Olhe sensor, peso e conexão (2.4 GHz serve melhor para jogo que Bluetooth). Guia: https://nexustechai.com.br/posts/mouse-gamer-branco-como-escolher/
-- Instagram (legenda): Mouse gamer branco bonito, mas o sensor manda.
-Olhe sensor, peso e conexão antes da cor.
-Para jogar, 800 a 1.600 DPI cobre a maioria.
-#mousegamer #setup #games
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Mouse branco bonito pode ser ruim.' Fatos: 1) sensor vem primeiro; 2) 2.4 GHz serve melhor que Bluetooth para jogo; 3) 800 a 1.600 DPI basta. Chamada: guia no link da bio.
-
-## 2026-12-11 · Headset gamer USB: como escolher som 7.1, microfone e conforto
-Link: https://nexustechai.com.br/posts/guia-headset-gamer-usb-como-escolher/
-- WhatsApp: Headset gamer USB vale a pena? O 7.1 quase sempre é software. O que pesa é microfone e conforto: https://nexustechai.com.br/posts/guia-headset-gamer-usb-como-escolher/
-- X: Headset gamer USB: o 7.1 costuma ser virtual, com só dois drivers. Microfone e conforto pesam mais. O USB ajuda se o áudio do PC é fraco. Guia: https://nexustechai.com.br/posts/guia-headset-gamer-usb-como-escolher/
-- Instagram (legenda): O 7.1 do headset gamer quase sempre é virtual.
-Microfone e conforto pesam mais na hora de comprar.
-USB ajuda quando o áudio do PC é fraco.
-#headsetgamer #setup #games
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Headset 7.1 é mesmo 7.1?' Fatos: 1) na maioria é virtual; 2) microfone e conforto pesam mais; 3) USB ajuda se o áudio do PC é fraco. Chamada: guia no link da bio.
-
-## 2026-12-10 · Xiaomi 18 chega hoje à China: ficha e quando vem ao Brasil
-Link: https://nexustechai.com.br/posts/xiaomi-18-lancamento-china-10-dezembro-preco-brasil/
-- WhatsApp: O Xiaomi 18 padrão sai hoje na China, às 8h de Brasília, com 2 câmeras Leica de 200 MP. Brasil e preço: nada confirmado ainda. https://nexustechai.com.br/posts/xiaomi-18-lancamento-china-10-dezembro-preco-brasil/
-- X: Xiaomi 18 padrão é lançado hoje na China (8h em Brasília): 2 câmeras de 200 MP e tela de 6,4". Chip e bateria ainda são vazamento. Brasil e preço: sem confirmação. https://nexustechai.com.br/posts/xiaomi-18-lancamento-china-10-dezembro-preco-brasil/
-- Instagram (legenda): Xiaomi 18 chega hoje à China.
-São 2 câmeras Leica de 200 MP e tela de 6,4 polegadas, segundo os teasers.
-Chip e bateria ainda são vazamento.
-Brasil e preço em reais: nada confirmado.
-#xiaomi #xiaomi18 #celulares
-- TikTok/Reels (roteiro de 20 s): Gancho: 'O Xiaomi 18 sai hoje. Vem ao Brasil?' Fatos: 1) apresentação às 8h de Brasília; 2) duas câmeras Leica de 200 MP, uma periscópica; 3) Brasil e preço não confirmados, só o 18 Pro Max tem data. Chamada: ficha completa no link da bio.
-
-## 2026-12-10 · Stage Tour, sucessor de Guitar Hero, sai hoje em 4 plataformas
-Link: https://nexustechai.com.br/posts/stage-tour-guitar-hero-sucessor-lanca-hoje-ps5-xbox-switch-2-pc/
-- WhatsApp: O sucessor de Guitar Hero sai hoje: Stage Tour no PS5, Xbox, Switch 2 e PC. Jogo a US$ 39,99 lá fora. Aqui, preço ainda não saiu. https://nexustechai.com.br/posts/stage-tour-guitar-hero-sucessor-lanca-hoje-ps5-xbox-switch-2-pc/
-- X: Stage Tour, sucessor espiritual de Guitar Hero, sai hoje no PS5, Xbox Series, Switch 2 e PC. Jogo: US$ 39,99. Kit com instrumentos: US$ 299,99. Preço no Brasil não confirmado. https://nexustechai.com.br/posts/stage-tour-guitar-hero-sucessor-lanca-hoje-ps5-xbox-switch-2-pc/
-- Instagram (legenda): O Guitar Hero voltou, com outro nome.
-Stage Tour sai hoje no PS5, Xbox, Switch 2 e PC.
-São mais de 90 músicas e até 4 jogadores em casa.
-Jogo a US$ 39,99; preço no Brasil não saiu.
-#stagetour #guitarhero #games
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Guitar Hero voltou, e sai hoje.' Fatos: 1) Stage Tour em PS5, Xbox, Switch 2 e PC; 2) mais de 90 músicas, 4 jogadores locais; 3) jogo a US$ 39,99, kit completo a US$ 299,99, Brasil sem preço. Chamada: detalhes no link da bio.
-
-## 2026-12-10 · IA grátis em português: 5 opções para usar hoje
-Link: https://nexustechai.com.br/posts/ia-gratis-em-portugues-quais-usar/
-- WhatsApp: Qual IA grátis em português vale mais? Comparei ChatGPT, Gemini, Claude, Copilot e Perplexity pelas páginas oficiais e mostrei onde o limite aperta. https://nexustechai.com.br/posts/ia-gratis-em-portugues-quais-usar/
-- X: 5 IAs grátis em português: ChatGPT, Gemini, Claude, Copilot e Perplexity. Todas têm plano sem cartão, mas o limite aperta em lugares diferentes. Qual escolher: https://nexustechai.com.br/posts/ia-gratis-em-portugues-quais-usar/
-- Instagram (legenda): Qual IA grátis usar?
-Comparei ChatGPT, Gemini, Claude, Copilot e Perplexity.
-Todas têm plano grátis, mas cada uma limita de um jeito.
-Veja qual cobre o seu uso.
-#ia #chatgpt #gemini
-- TikTok/Reels (roteiro de 20 s): Gancho: 'IA grátis tem pegadinha?' Fatos: 1) 5 opções com plano grátis; 2) Gemini e Claude renovam o limite em janelas de 5 horas; 3) cada uma serve melhor a um uso. Chamada: comparação no link da bio.

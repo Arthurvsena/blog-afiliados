@@ -1,14 +1,14 @@
 ---
 titulo: "Vale a pena comprar o iPhone 11 em 2026? Só com bateria boa"
 slug: analise-iphone-11-vale-a-pena-em-2026
-descricao: "Vale a pena comprar o iPhone 11 em 2026? Recebe o iOS 27, mas tem tela LCD e fica sem Apple Intelligence. Veja o que checar antes de comprar usado."
+descricao: "Vale a pena comprar o iPhone 11 em 2026? Só com bateria boa e garantia. Ele recebe o iOS 27, mas tem tela LCD e sem Apple Intelligence."
 palavra_chave: "vale a pena comprar o iphone 11 em 2026"
 produtos: [anker-322-usbc-lightning-1m, ugreen-us171-usbc-lightning-1m]
 palavras_secundarias: ["vale a pena comprar o iphone 11 em 2026", "iphone 11 em 2026", "iphone 11 ainda vale a pena", "iphone 11 recebe ios 27"]
 editoria: analises
 tipo: analise
 publicado: 2026-11-09 10:00
-atualizado: 2026-12-01
+atualizado: 2026-12-16
 fontes:
   - nome: "Apple Brasil (iOS: aparelhos compatíveis com o iOS 27)"
     url: "https://www.apple.com/br/ios/"
@@ -47,6 +47,10 @@ Não tive o aparelho nas mãos. Esta análise parte da página da Apple, da impr
 :::veredito
 Bom e barato só como porta de entrada. Com bateria saudável e preço de usado antigo, ele ainda entrega. Pagando perto de um iPhone mais novo, escolha o mais novo.
 :::
+
+**Se fechar a compra:** o iPhone 11 usa Lightning. Um cabo USB-C para Lightning certificado resolve o carregamento num carregador moderno:
+
+{{produto:anker-322-usbc-lightning-1m}}
 
 ## Vale a pena comprar o iPhone 11 em 2026? Ele recebe o iOS 27
 
@@ -152,7 +156,4 @@ Vai comprar na Black Friday? Antes, leia [como não cair em preço falso em elet
 
 :::dica Se for ficar com o iPhone 11
 O iPhone 11 usa Lightning, não USB-C. Para carregar rápido num carregador moderno, vale um cabo USB-C para Lightning certificado MFi, como o {{link:anker-322-usbc-lightning-1m|Anker 322}} ou o {{link:ugreen-us171-usbc-lightning-1m|Ugreen US171}}. Cabo sem certificação pode falhar ou nem carregar.
-
 :::
-
-{{produto:anker-322-usbc-lightning-1m}}

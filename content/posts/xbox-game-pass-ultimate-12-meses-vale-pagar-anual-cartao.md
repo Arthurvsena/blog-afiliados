@@ -1,13 +1,13 @@
 ---
-titulo: "Xbox Game Pass Ultimate 12 meses: cartão ou mensal?"
+titulo: "Xbox Game Pass Ultimate 12 meses: vale a pena o cartão?"
 slug: xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao
-descricao: "Compre o cartão de Xbox Game Pass Ultimate 12 meses só se ele custar menos que 12 mensalidades e você jogar o ano todo. Veja a conta e as exceções."
+descricao: "Xbox Game Pass Ultimate 12 meses só vale se o cartão custar menos que 12 mensalidades e você jogar o ano todo. Veja a conta e quando ficar na mensal."
 palavra_chave: "xbox game pass ultimate 12 meses"
 palavras_secundarias: ["xbox game pass ultimate 12", "xbox game pass barato", "xbox game pass valor", "xbox game pass ultimate digital"]
 editoria: analises
 tipo: analise
 publicado: 2026-11-28 11:00
-atualizado: 2026-12-08
+atualizado: 2026-12-16
 fontes:
   - nome: "Xbox Wire Brasil: Atualização no preço do Xbox Game Pass Ultimate"
     url: "https://news.xbox.com/pt-br/?p=24685"

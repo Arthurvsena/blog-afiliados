@@ -168,6 +168,8 @@ Guarde a nota fiscal e veja a política de troca da loja.
 
 Caixa de som some rápido com a bateria. Um power bank de brinde resolve: veja a lista de [melhores power banks](/posts/melhores-power-banks/). Quem prefere ouvir sem incomodar pode ganhar um fone, e o guia de [fone TWS até 200 reais para presente de Natal](/posts/presente-natal-fone-tws-ate-200-reais/) separa por perfil, como este.
 
+Quer ir além da caixa? Veja o [guia de presente de tecnologia por perfil](/posts/presente-natal-tecnologia-por-perfil/), com Echo Dot, smartband e lâmpada inteligente.
+
 ## Qual comprar?
 
 - Se a pessoa gosta de volume e recebe visitas, vá de {{link:i2go-essential-sound-go|i2GO Essential Sound GO}}.

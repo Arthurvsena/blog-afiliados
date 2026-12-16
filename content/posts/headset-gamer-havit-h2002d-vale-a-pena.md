@@ -114,6 +114,8 @@ Se o fio incomoda, veja nossa comparação [headset gamer Bluetooth ou com fio](
 
 ## Vale a pena o Havit H2002d?
 
+Quer dar de presente? Veja o [guia de Natal gamer até R$ 200](/posts/presente-natal-gamer-ate-200-reais/).
+
 :::veredito
 Vale, se você aceita o fio e quer um headset gamer simples, com drivers grandes e nota alta. Não vale para quem precisa de sem fio ou de microfone para criar conteúdo.
 :::

@@ -1,13 +1,13 @@
 ---
-titulo: "Review celular Poco: vale a pena no Brasil? Análise da linha"
+titulo: "Celular da marca Poco é bom? Review da linha no Brasil"
 slug: review-celular-poco-vale-a-pena
-descricao: "Review celular Poco: o X8 Pro tem chip topo de linha e bateria de 6.500 mAh, mas o preço de lançamento foi alto. Veja para quem a linha faz sentido."
+descricao: "Sim, celular da marca Poco é bom em desempenho e bateria, mas só compensa em oferta. Veja o review do X8 Pro e para quem a linha faz sentido."
 palavra_chave: "review celular poco"
-palavras_secundarias: ["xiaomi brasil poco x8 pro", "lançamento celular poco 2026", "review celular poco x7 pro"]
+palavras_secundarias: ["celular da marca poco é bom", "xiaomi brasil poco x8 pro", "lançamento celular poco 2026", "review celular poco x7 pro"]
 editoria: analises
 tipo: analise
 publicado: 2026-12-09 10:00
-atualizado: 2026-12-09
+atualizado: 2026-12-16
 fontes:
   - nome: "Canaltech: Poco X8 Pro chega ao Brasil (preço e ficha)"
     url: "https://canaltech.com.br/smartphone/celular-poderoso-da-xiaomi-chega-ao-brasil-veja-preco-do-poco-x8-pro/"
@@ -23,6 +23,8 @@ tags: ["Poco", "Xiaomi", "Poco X8 Pro", "Poco F8 Pro", "review", "celular"]
 capa_frase: "Poco: potência, mas por qual preço?"
 compartilhar: "Poco vale a pena no Brasil? O X8 Pro tem chip topo de linha e bateria de 6.500 mAh, mas o preço de lançamento foi alto. Só compensa em oferta."
 faq:
+  - pergunta: "Celular da marca Poco é bom?"
+    resposta: "É bom em desempenho e bateria: o X8 Pro traz chip Dimensity 8500 Ultra, tela de 120 Hz e bateria de 6.500 mAh. Os pontos fracos são câmera mediana e preço de lançamento alto. Só compensa em oferta, de vendedor oficial."
   - pergunta: "Quais celulares Poco são vendidos no Brasil?"
     resposta: "Segundo o MobileTime, em 25/03/2026 a marca vendia aqui os modelos C71, C85, M8, M8 Pro, F8 Pro e X8 Pro, este último lançado naquela data. O catálogo muda rápido, então confira a loja oficial."
   - pergunta: "Poco é uma marca da Xiaomi?"
@@ -40,7 +42,7 @@ imagem:
   fonte: https://commons.wikimedia.org/wiki/File:Poco_Smartphone_Company_logo.png
 ---
 
-Nesta review celular Poco, a pergunta é se a linha vale a pena. Pela ficha, o Poco X8 Pro entrega chip de topo, bateria de 6.500 mAh e carregamento de 100 W. O problema é o preço de lançamento no Brasil, bem acima do que a marca costuma prometer (na casa dos sete mil reais em março, segundo o Canaltech). Só faz sentido se você achar o aparelho bem mais barato.
+Celular da marca Poco é bom? Sim, em desempenho e bateria, mas só vale a pena em oferta. Nesta review celular Poco, olhei a linha pela ficha: o Poco X8 Pro entrega chip de topo, bateria de 6.500 mAh e carregamento de 100 W. O problema é o preço de lançamento no Brasil, bem acima do que a marca costuma prometer, segundo o Canaltech. Só faz sentido se você achar o aparelho bem mais barato.
 
 Antes de continuar, um aviso: **não testei nenhum Poco.** O que vem a seguir sai de ficha técnica, de matérias de sites que cobrem o assunto e da leitura do que o mercado diz.
 
@@ -66,7 +68,7 @@ Para esta análise, o foco é o X8 Pro, o lançamento Poco de 2026 mais recente 
 | Resistência | IP68 (a Xiaomi cita também IP66, IP69 e IP69K) |
 | Software | HyperOS 3 com Android 16; 4 anos de sistema e 6 de segurança |
 | Ausências | Sem carregamento sem fio, sem microSD, sem e-SIM |
-| Preço de lançamento | Muito acima da média da marca (valor de março citado no início do texto) |
+| Preço de lançamento | Muito acima da média da marca (março de 2026, segundo o Canaltech) |
 
 Fontes: Canaltech e Oficina da Net. A Oficina da Net lista 8 GB e 256 GB como opção global; o Canaltech cita só a versão 12/512 GB aqui.
 
@@ -132,7 +134,7 @@ Ou seja, é mais caro e mais completo em câmera. Mas a conta é a mesma: chip d
 
 Se você já tem um Poco, vale conferir quando chega a atualização. Preparei [a lista do HyperOS 4](/posts/xiaomi-hyperos-4-liberacao-lista-poco-x8-pro-brasil/).
 
-## Veredito: Poco vale a pena?
+## Celular da marca Poco é bom? O veredito
 
 :::veredito
 Vale, mas só pelo preço certo. O Poco X8 Pro é um ótimo celular de desempenho e bateria, com câmera mediana. Pelo preço de lançamento, não. Em oferta bem mais baixa, passa a ser uma das melhores opções de potência por real.

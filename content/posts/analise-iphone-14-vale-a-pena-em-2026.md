@@ -1,13 +1,13 @@
 ---
-titulo: "Vale a pena comprar o iPhone 14 em 2026? Só até R$ 3.000"
+titulo: "Vale a pena comprar o iPhone 14 em 2026? Só com preço baixo"
 slug: analise-iphone-14-vale-a-pena-em-2026
-descricao: "Vale a pena comprar o iPhone 14 em 2026? Só se o preço estiver bem abaixo dos novos: tem iOS 27, OLED e IP68, mas Lightning, 60 Hz e sem Apple Intelligence."
+descricao: "Vale a pena comprar o iPhone 14 em 2026? Só com preço bem abaixo dos novos: tem iOS 27 e OLED, mas Lightning, 60 Hz e sem Apple Intelligence."
 palavra_chave: "vale a pena comprar o iphone 14 em 2026"
 palavras_secundarias: ["iphone 14 vale a pena em 2026"]
 editoria: analises
 tipo: analise
 publicado: 2026-11-27 10:00
-atualizado: 2026-12-09
+atualizado: 2026-12-16
 fontes:
   - nome: "Canaltech (iPhones compatíveis com o iOS 27)"
     url: "https://canaltech.com.br/apps/apple-divulga-quais-iphones-terao-suporte-ao-ios-27-veja-se-o-seu-esta-na-lista/"
@@ -19,7 +19,7 @@ fontes:
     url: "https://www.apple.com/br/apple-intelligence/"
 tags: ["Apple", "iPhone 14", "análise", "iOS 27", "Black Friday"]
 capa_frase: "iPhone 14: o preço decide tudo"
-compartilhar: "iPhone 14 em 2026 só vale abaixo de R$ 3.000: tem Lightning, 60 Hz e não tem Apple Intelligence."
+compartilhar: "iPhone 14 em 2026 só vale com preço baixo: tem Lightning, 60 Hz e não tem Apple Intelligence."
 produtos: [anker-322-usbc-lightning-1m, samsung-ep-ta800-25w]
 faq:
   - pergunta: "Vale a pena comprar o iPhone 14 em 2026?"
@@ -38,17 +38,17 @@ imagem:
   licenca: CC BY-SA 4.0
   fonte: https://commons.wikimedia.org/wiki/File:Back_view_of_iPhone_14_Blue.jpg
 ---
-O iPhone 14 ainda vale a pena em 2026, mas só abaixo de uns R$ 3.000 e se você aceitar tela de 60 Hz, porta Lightning e nenhuma função de Apple Intelligence. Ele está na lista do iOS 27, então o software não é o problema: o preço é. Passou disso, vá de iPhone mais novo.
+O iPhone 14 ainda vale a pena em 2026, mas só com preço bem abaixo dos modelos novos e se você aceitar tela de 60 Hz, porta Lightning e nenhuma função de Apple Intelligence. Ele está na lista do iOS 27, então o software não é o problema: o preço é. Passou disso, vá de iPhone mais novo.
 
 Não tive o aparelho nas mãos. Esta análise parte da ficha técnica, da lista de compatibilidade do iOS 27 e do que a imprensa especializada publicou.
 
-Se fechar, o iPhone 14 usa Lightning e usado quase nunca vem com cabo. Vale já deixar separado um cabo USB-C para Lightning certificado, como o {{link:anker-322-usbc-lightning-1m|Anker 322}}, e ver o preço dele abaixo:
+:::veredito
+Bom celular, preço é que decide. Com preço bem abaixo dos novos e com garantia, o iPhone 14 ainda entrega. Pagando o que se pede em muita loja, não compensa.
+:::
+
+**Se fechar a compra:** o iPhone 14 usa Lightning e usado quase nunca vem com cabo. Vale já deixar separado um cabo USB-C para Lightning certificado:
 
 {{produto:anker-322-usbc-lightning-1m}}
-
-:::veredito
-Bom celular, preço é que decide. Perto de R$ 3.000 e com garantia, o iPhone 14 ainda entrega. Pagando o que se pede em muita loja, não compensa.
-:::
 
 ## Ficha técnica do iPhone 14
 
@@ -76,7 +76,7 @@ A tela OLED é boa e o IP68 protege contra respingos e poeira. As duas câmeras 
 
 Na prática, é um celular que não dá motivo de reclamação para o uso básico.
 
-## O que pesa contra
+## O que pesa contra no iPhone 14 em 2026
 
 O primeiro corte é a porta. O iPhone 14 usa Lightning, enquanto a linha atual da Apple já migrou para USB-C. Se você carrega tudo com um cabo só, vai precisar de um cabo extra para ele.
 
@@ -97,7 +97,7 @@ Preço muda toda semana, então confira o valor do dia. Duas referências com da
 - Em análise de 2 de janeiro de 2026, o Canaltech considerava bom negócio de R$ 2.450 a R$ 2.600 pelo modelo de 128 GB, e de R$ 2.900 a R$ 3.100 pelo de 256 GB.
 - A Oficina da Net registra como menor preço do 14 R$ 3.239,10, em 4 de novembro de 2025 (a página também mostra o preço de lançamento: R$ 7.599,99, em 2022).
 
-As duas fontes usam recortes diferentes, então não dá para cravar um número único. Na minha leitura, abaixo de R$ 3.000 com nota fiscal já é um preço bom. Acima disso, compare com o iPhone 15 e o 16 antes de pagar.
+As duas fontes usam recortes diferentes, então não dá para cravar um número único. Na minha leitura, perto da faixa que o Canaltech chamou de bom negócio, com nota fiscal, já é um preço bom. Acima disso, compare com o iPhone 15 e o 16 antes de pagar.
 
 Para não cair em preço inflado na Black Friday, leia [como não cair em preço falso](/posts/black-friday-2026-eletronicos-como-nao-cair-em-preco-falso/). Para ver até onde vão os modelos novos, veja [quanto pagar nos iPhone 15, 16 e 17 na Black Friday](/posts/iphone-15-16-17-black-friday-2026-quanto-pagar-amazon-prime/).
 
@@ -145,4 +145,4 @@ Não vale para quem quer guardar o aparelho por muitos anos, usar a IA da Apple 
 
 ## Veredito
 
-O iPhone 14 virou compra de oportunidade. Com preço abaixo de uns R$ 3.000, bateria boa, nota fiscal e garantia, vale. Pagando perto de um iPhone mais novo, espere ou vá de 15 ou 16.
+O iPhone 14 virou compra de oportunidade. Com preço bem abaixo dos novos, bateria boa, nota fiscal e garantia, vale. Pagando perto de um iPhone mais novo, espere ou vá de 15 ou 16.

@@ -206,3 +206,5 @@ Smart Band 10 para bateria e tela, Galaxy Fit3 para quem quer o histórico de co
 Veja também a [análise da Mi Band 10: vale a pena?](/posts/xiaomi-smart-band-10-vale-a-pena/).
 
 Já tem a pulseira? Veja [Mi Band: como conectar ao celular](/posts/mi-band-como-conectar-celular/).
+
+Para dar de presente, veja o [guia de Natal de tecnologia por perfil](/posts/presente-natal-tecnologia-por-perfil/).

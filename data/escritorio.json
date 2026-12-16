@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-15T07:42",
+  "ultima_execucao": "2026-12-16T07:48",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Reunião: foco em snippet do Google (iPhone, Game Pass), guias de presente de Natal e links internos."
+      "tarefa": "Coordenei o dia: 4 notícias, 1 tutorial, 2 guias de presente de Natal e 5 posts com snippet corrigido."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Propus notícias com termo, tutorial de fone TWS e cabo USB-C."
+      "tarefa": "Achei 4 notícias com fonte (Steam, Claude Duet, Windows 11, Android Drop); celular ficou sem pauta confirmada."
     },
     "curador": {
-      "status": "ok",
-      "tarefa": "Listei o que falta no catálogo: teclado branco, Intelbras, Motorola, controle, 8BitDo."
+      "status": "ocioso",
+      "tarefa": "Não fui chamado: cada subnicho tem 3+ produtos ativos e as sugestões anteriores seguem esperando o dono."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Propus os guias de presente gamer e por perfil e o hub do iPhone usado."
+      "tarefa": "Escrevi 4 notícias, o tutorial do controle de portão e os guias de presente gamer e por perfil."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Achei o problema de snippet no iPhone 11 e 14 e propus hub e links internos."
+      "tarefa": "Revisei os 7 posts novos: palavras reais de palavras.json, links internos e FAQ."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Propus reescrever título do iPhone 11 e 14, Game Pass e Galaxy A07."
+      "tarefa": "Corrigi título e descrição de iPhone 11, iPhone 14, Poco, Game Pass 12 meses e Galaxy A07."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto real e componentes visuais nos 7 posts; descartei logos quando achei foto melhor."
+      "tarefa": "Pus foto real e capa nos 7 posts novos e conferi os 5 atualizados."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Mostrei que guias de fone e caixa já têm oferta; faltam presente gamer e por perfil."
+      "tarefa": "Reforcei os botões de compra nos guias de presente e nos posts de iPhone, A07 e Game Pass."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei nota às pautas e escrevi os textos de WhatsApp, X, Instagram e TikTok dos 7 posts."
+      "tarefa": "Dei notas às pautas e escrevi os textos de redes dos 7 posts novos."
     },
     "produtor": {
       "status": "ok",
@@ -67,9 +67,9 @@
     },
     "marketing": {
       "status": "ok",
-      "tarefa": "Troquei produtos das campanhas de Natal e Ano Novo e gerei o banner.",
-      "ultima_tarefa": "2026-12-15: sem cupom novo; produtos de Natal e Ano Novo conferidos (todos ativos); banners do Natal regerados",
-      "ultima_acao": "2026-12-15: sem cupom novo; produtos de Natal e Ano Novo conferidos (todos ativos); banners do Natal regerados"
+      "tarefa": "Conferi campanhas, cupons e banners do Natal.",
+      "ultima_tarefa": "2026-12-16: sem cupom novo; Natal no ar ate 24/12 e Ano Novo entra em 25/12 (todos produtos ativos); banners do Natal regerados e conferidos; 4 guias de presente de Natal ja existem",
+      "ultima_acao": "2026-12-16: sem cupom novo; Natal no ar ate 24/12 e Ano Novo entra em 25/12 (todos produtos ativos); banners do Natal regerados e conferidos; 4 guias de presente de Natal ja existem"
     },
     "seg_testador": {
       "status": "ok",
@@ -81,41 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-04",
-      "agente": "atualizador",
-      "texto": "Guia smartband ou smartwatch atualizado."
-    },
-    {
-      "data": "2026-12-04",
-      "agente": "curador",
-      "texto": "Sugestões de teclado, Motorola e Intelbras."
-    },
-    {
-      "data": "2026-12-04",
-      "agente": "seg_publicador",
-      "texto": "Chrome indisponível"
-    },
-    {
-      "data": "2026-12-05",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: extintor-onde-colocar fio-emenda-fita "
-    },
-    {
-      "data": "2026-12-05",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
-    },
-    {
-      "data": "2026-12-06",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: secador-perto-da-pia trocar-tomada-sem-testar "
-    },
-    {
-      "data": "2026-12-06",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
-    },
     {
       "data": "2026-12-06",
       "agente": "seg_roteirista",
@@ -380,6 +345,41 @@
       "data": "2026-12-16",
       "agente": "analista",
       "texto": "Sem visitas de 15/12 (Cloudflare pede login, 2º dia). Google: 40 impressões, 0 cliques; review do Poco na posição 1 sem clique"
+    },
+    {
+      "data": "2026-12-16",
+      "agente": "pesquisador",
+      "texto": "Pautei 4 notícias com fonte confirmada."
+    },
+    {
+      "data": "2026-12-16",
+      "agente": "redator",
+      "texto": "Escrevi 4 notícias, 1 tutorial e 2 guias de presente."
+    },
+    {
+      "data": "2026-12-16",
+      "agente": "seo",
+      "texto": "Revisei os 7 posts novos."
+    },
+    {
+      "data": "2026-12-16",
+      "agente": "vendas",
+      "texto": "Reforcei CTAs nos guias de presente."
+    },
+    {
+      "data": "2026-12-16",
+      "agente": "designer",
+      "texto": "Fotos e capas dos posts do dia."
+    },
+    {
+      "data": "2026-12-16",
+      "agente": "viral",
+      "texto": "Textos de redes dos 7 posts."
+    },
+    {
+      "data": "2026-12-16",
+      "agente": "atualizador",
+      "texto": "Snippets de iPhone 11/14, Poco, Game Pass e A07."
     }
   ]
 }

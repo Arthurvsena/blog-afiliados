@@ -110,7 +110,7 @@ Para acompanhar a empresa por trás dele, leia [o pedido de IPO da Anthropic na 
 Use o grátis por uma semana com tarefas reais, como resumir um texto ou revisar um e-mail, e só então decida pelo Pro. Veja a conta completa em [Claude AI vale a pena pagar? Análise do plano Pro](/posts/claude-ai-vale-a-pena-pagar-review/).
 :::
 
-**Leia também:** em dúvida entre assistentes, veja [qual melhor IA, Claude ou GPT](/posts/qual-melhor-ia-claude-ou-gpt/).
+**Leia também:** em dúvida entre assistentes, veja [qual melhor IA, Claude ou GPT](/posts/qual-melhor-ia-claude-ou-gpt/). Novidade: o [Claude Duet, agente que age sem pedido, saiu da prévia](/posts/claude-duet-sai-da-previa-agente-proativo-planos-brasil/).
 
 :::veredito
 Comece pelo grátis e só assine o Pro quando bater no limite toda semana.

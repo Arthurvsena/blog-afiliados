@@ -166,6 +166,8 @@ Na minha leitura, quem está começando deve ir de G203 e investir o que sobrar 
 - Se você usa atalhos e quer botões extras, vá de {{link:redragon-griffin-m607|Redragon Griffin M607}}.
 - Se o objetivo é gastar o mínimo ou você é canhoto, vá de {{link:fortrek-crusader-preto|Fortrek Crusader}}.
 
+Procurando presente? Veja o [guia de Natal gamer até R$ 200](/posts/presente-natal-gamer-ate-200-reais/).
+
 :::veredito
 O Logitech G203 é o mais seguro, o Crusader é o mais em conta e os Redragon servem a quem quer botões ou peso extra.
 :::

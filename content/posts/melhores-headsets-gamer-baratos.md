@@ -184,6 +184,8 @@ Todos usam P3 de 3,5 mm. Antes de fechar, veja no anúncio se a entrada do seu P
 
 Joga no console? Veja os [headsets gamer para PS5 com entrada P3](/posts/melhores-headsets-gamer-ps5/).
 
+Procurando presente? Veja o [guia de Natal gamer até R$ 200](/posts/presente-natal-gamer-ate-200-reais/).
+
 :::veredito
 O HyperX Cloud Stinger 2 é o mais completo para jogar tiro. Se o orçamento aperta, o Havit H2002d é o mais versátil, e o Zeus Lite é o melhor para quem quer cabo trocável.
 :::
