@@ -1028,24 +1028,37 @@
    ],
    "conferido_em": "2026-12-15 19:49"
   },
-  "2026-12-16-hbo-max-mais-cara-brasil": {
-   "canal": "youtube",
+  "tomada-estalo-faisca": {
+   "canal": "segura",
    "data": "2026-12-16",
-   "video": "2026-12-16-hbo-max-mais-cara-brasil.mp4",
-   "caminho": "_videos/2026-12-16-hbo-max-mais-cara-brasil.mp4",
-   "hash_capa": "c424c6a8a86ec7e92c91ea643a645b34a3c6",
+   "video": "tomada-estalo-faisca.mp4",
+   "caminho": "_segura/tomada-estalo-faisca.mp4",
+   "hash_capa": "00f0020172a92510bb8ae9d776376105709d",
    "status": "aprovado",
    "automatico": {
     "problemas": [],
-    "avisos": []
+    "avisos": [
+     "60 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
    },
-   "folha": "_conferencia/2026-12-16-hbo-max-mais-cara-brasil-folha.jpg",
+   "folha": "_conferencia/tomada-estalo-faisca-folha.jpg",
    "motivos": [
-    "2a volta ok: logos removidos das cenas 1 e 4, CTA completo, 334,80 na legenda da cena 7. Avisos: cena 3 barras mostram valores arredondados (30/37/45/52 R$) enquanto a fala diz 29,90/36,90/44,90/51,90",
-    "cena 1 print do Canaltech mostra anuncio Asana no topo",
-    "cena 7 so icone generico com legenda."
+    "avisos: capa com texto cortado ('3 SINAIS DE QUE A TOMADA' sem fechar a frase) e em cima do rosto do personagem",
+    "cena 6 (fala de contato frouxo/esquenta mais) personagem fora de quadro",
+    "cena 9 fala cita eletricista e so ha etiqueta, sem figura",
+    "duracao 60,07 s no limite do Programa de Recompensas"
    ],
-   "conferido_em": "2026-12-16 10:38"
+   "conferido_em": "2026-12-16 10:52"
+  },
+  "lampada-piscando-bocal": {
+   "status": "aprovado",
+   "motivos": [
+    "Avisos: 53 s (abaixo de 1 min, sem Recompensas)",
+    "cena 3 enquadra o personagem e a lampada/bocal fica quase fora do quadro (so faisca no topo, nada derrete)",
+    "cena 6 diz 'outro ponto da casa' mas mostra a mesma sala",
+    "cena 7 fala 'chave teste' sem o objeto."
+   ],
+   "conferido_em": "2026-12-16 10:52"
   }
  }
 }

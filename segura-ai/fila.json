@@ -738,35 +738,78 @@
   },
   {
    "slug": "escada-carregando-caixa",
-   "status": "pronto"
+   "status": "revisar",
+   "motivo": [
+    "cena 9: fala cita 'caixa', mas a cena não tem o objeto 'caixa'"
+   ]
   },
   {
    "slug": "fio-sob-tapete",
-   "status": "pronto"
+   "status": "revisar",
+   "motivo": [
+    "cena 1: fala cita 'tapete', mas a cena não tem o objeto 'tapete'",
+    "cena 3: fala cita 'tapete', mas a cena não tem o objeto 'tapete'",
+    "cena 5: fala cita 'tapete', mas a cena não tem o objeto 'tapete'",
+    "cena 10: fala cita 'tapete', mas a cena não tem o objeto 'tapete'",
+    "cena 11: fala cita 'tapete', mas a cena não tem o objeto 'tapete'"
+   ]
   },
   {
    "slug": "lampada-piscando-bocal",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-16",
+   "release": "segura-2026-12-16",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "desafio",
+    "duracao": "curto",
+    "legenda": "completa",
+    "hashtags": "amplas"
+   }
   },
   {
    "slug": "incendio-cozinha-saia-193",
-   "status": "pronto"
+   "status": "revisar",
+   "motivo": [
+    "cena 4: fala cita 'telefone', mas a cena não tem o objeto 'celular'",
+    "cena 10: fala cita 'celular', mas a cena não tem o objeto 'celular'"
+   ]
   },
   {
    "slug": "lampada-quebrada-bocal",
-   "status": "pronto"
+   "status": "revisar",
+   "motivo": [
+    "cena 6: fala cita 'escada', mas a cena não tem o objeto 'escada'",
+    "cena 11: fala cita 'disjuntor', mas a cena não tem o objeto 'quadro_disjuntores'"
+   ]
   },
   {
    "slug": "poca-perto-tomada",
-   "status": "pronto"
+   "status": "revisar",
+   "motivo": [
+    "cena 10: fala cita 'poca', mas a cena não tem o objeto 'poca'",
+    "cena 11: fala cita 'disjuntor', mas a cena não tem o objeto 'quadro_disjuntores'"
+   ]
   },
   {
    "slug": "gas-cheiro-ligar-de-fora",
-   "status": "pronto"
+   "status": "revisar",
+   "motivo": [
+    "cena 4: fala cita 'celular', mas a cena não tem o objeto 'celular'"
+   ]
   },
   {
    "slug": "tomada-estalo-faisca",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-16",
+   "release": "segura-2026-12-16",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "numero",
+    "duracao": "curto",
+    "legenda": "curta",
+    "hashtags": "casa"
+   }
   }
  ],
  "ideias": [
