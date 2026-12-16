@@ -458,11 +458,17 @@
   },
   {
    "slug": "davi-e-ungido-rei",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-16",
+   "release": "biblia-2026-12-16",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "a-entrada-em-jerusalem",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-16",
+   "release": "biblia-2026-12-16",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "a-escada-de-jaco",
