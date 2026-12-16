@@ -63,7 +63,7 @@
     },
     "seg_publicador": {
       "status": "ok",
-      "tarefa": "Publiquei: Aposto que você nunca usou um extintor (16/12 12:15)"
+      "tarefa": "Nenhum vídeo do Segura Aí para agendar (fila sem produzido; extintor-como-usar já agendado 16/12 12:15)"
     },
     "marketing": {
       "status": "ok",
@@ -73,7 +73,7 @@
     },
     "seg_testador": {
       "status": "ok",
-      "tarefa": "Testando gancho × duração: 1 vídeo medido (DR, 132 views), sem vencedor ainda"
+      "tarefa": "Testando gancho × duração: sem vídeo novo para medir; 20,6% das views da semana vieram da Pesquisa"
     },
     "tendencias": {
       "status": "ok",
@@ -81,16 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-04",
-      "agente": "vendas",
-      "texto": "Escolha principal nos guias e card leve no iPhone 17."
-    },
-    {
-      "data": "2026-12-04",
-      "agente": "designer",
-      "texto": "Fotos e capas dos 8 posts."
-    },
     {
       "data": "2026-12-04",
       "agente": "viral",
@@ -380,6 +370,16 @@
       "data": "2026-12-15",
       "agente": "analista",
       "texto": "Leitura diária de 14/12: sem visitas (Cloudflare pediu login); Google 70 impressões, 0 cliques"
+    },
+    {
+      "data": "2026-12-16",
+      "agente": "seg_testador",
+      "texto": "Testando gancho × duração: sem vídeo novo para medir; 20,6% das views da semana vieram da Pesquisa"
+    },
+    {
+      "data": "2026-12-16",
+      "agente": "seg_publicador",
+      "texto": "Nenhum vídeo do Segura Aí para agendar (fila sem produzido; extintor-como-usar já agendado 16/12 12:15)"
     }
   ]
 }

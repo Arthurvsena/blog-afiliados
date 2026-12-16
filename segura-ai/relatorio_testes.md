@@ -1,8 +1,21 @@
 # Segura Aí 3D: relatório de testes
 
-*Agente Lab (seg_testador). Leitura de 15/12/2026, 19:50 (Brasília), no TikTok Studio da conta @seguraai3d (leitura anterior: 13/12, 02:25).*
+*Agente Lab (seg_testador). Leitura de 16/12/2026, 02:35 (Brasília), no TikTok Studio da conta @seguraai3d (leitura anterior: 15/12, 19:50).*
 
 **Fase:** testando. **Teste atual:** gancho × duração. **Vencedores:** nenhum.
+
+## Atualização de 16/12
+
+- **Nenhum vídeo novo para medir.** *Extintor: como usar* (gancho `desafio`, duração `medio`) entra hoje às 12:15; DR / botão T
+  segue igual (132 views, 11,07 s, 4,5% completo, 100% "Para você", maioria sai em 0:01).
+- Antigos quase parados: Benjamim subiu de 150 para **166**; os demais ganharam 0 ou 1 view.
+- **Conta (últimos 7 dias):** 237 views (−83,9% contra a semana anterior, porque só 1 vídeo saiu), 19 curtidas, 1 visita ao
+  perfil, 6 seguidores no total. **20,6% das views vieram da Pesquisa**, com buscas como "será que esqueci o fogão ligado",
+  "tomada proteção infantil" e "geladeira pode pôr em qualquer tomada?". Os vídeos que respondem a uma dúvida que a pessoa
+  digita continuam sendo achados dias depois; os genéricos param no lote inicial.
+- Distribuição normal (nenhum vídeo abaixo de 10 views). Gancho × duração continua com 1 vídeo por opção: sem conclusão.
+- **Fila vazia depois de hoje:** nenhum vídeo `produzido`; 8 roteiros `pronto` esperando a produção e 29 em `revisar`.
+  Sem vídeo aprovado no conferente, o canal volta a ficar parado a partir de amanhã.
 
 ## Atualização de 15/12
 
@@ -30,11 +43,11 @@ prontos. Distribuição da conta está saudável (nenhum vídeo com menos de 10 
 | Vídeo | Publicado | Views | Curtidas | Compart. | Salvos | Tempo médio | Completo | Legenda | Hashtags | Horário |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Trocar lâmpada | 23/11 19:15 | 1 | 1 | – | – | – | – | (antes do teste) | (antes do teste) | 19:15 |
-| Panela pegando fogo | 27/11 19:15 | 128 | 20 | 0 | 2 | 15,7 s | 1,2% | completa | original | 19:15 |
-| Chuveiro elétrico | 28/11 12:15 | 122 | 2 | 0 | 0 | 13,2 s | 1,3% | curta | nicho | 12:15 |
-| Benjamim | 28/11 19:15 | 150 | 17 | 0 | 0 | 11,9 s | 0% | pergunta | amplas | 19:15 |
-| Escorregar no banheiro | 29/11 12:15 | 116 | 6 | 0 | 0 | 11,4 s | 1,3% | completa | casa | 12:15 |
-| Botijão / cheiro de gás | 29/11 19:15 | 139 | 12 | 1 | 1 | 16,4 s | 4,3% | curta | poucas | 19:15 |
+| Panela pegando fogo | 27/11 19:15 | 129 | 20 | 0 | 2 | 15,7 s | 1,2% | completa | original | 19:15 |
+| Chuveiro elétrico | 28/11 12:15 | 123 | 2 | 0 | 0 | 13,2 s | 1,3% | curta | nicho | 12:15 |
+| Benjamim | 28/11 19:15 | 166 | 17 | 0 | 0 | 11,9 s | 0% | pergunta | amplas | 19:15 |
+| Escorregar no banheiro | 29/11 12:15 | 117 | 6 | 0 | 0 | 11,4 s | 1,3% | completa | casa | 12:15 |
+| Botijão / cheiro de gás | 29/11 19:15 | 140 | 12 | 1 | 1 | 16,4 s | 4,3% | curta | poucas | 19:15 |
 | Fio no chão | 30/11 12:15 | 131 | 7 | 0 | 0 | 12,0 s | 2,1% | pergunta | nicho | 12:15 |
 | Cabo da panela | 30/11 19:15 | 140 | 14 | 0 | 0 | 15,3 s | 2,9% | completa | amplas | 19:15 |
 | Extintor certo | 01/12 12:15 | 142 | 10 | 1 | 0 | 13,4 s | 3,2% | curta | casa | 12:15 |

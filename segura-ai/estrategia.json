@@ -1,7 +1,7 @@
 {
  "_como_funciona": "Mantido pelo agente seg_testador (skill segura-testes). fase 'testando': cada variável é testada em rodízio; quando uma opção vence com dados suficientes, ela vai para 'vencedores' e passa a ser usada sempre. fase 'firmado': tudo usa os vencedores; se as visualizações médias caírem 30% ou mais em relação à média de referência por 4 vídeos seguidos, volta para 'testando'. O roteirista, a produção e o publicador leem este arquivo.",
  "fase": "testando",
- "atualizado": "2026-12-15",
+ "atualizado": "2026-12-16",
  "minimo_views_por_opcao": 300,
  "minimo_videos_por_opcao": 3,
  "media_referencia_views": null,
@@ -76,5 +76,5 @@
   "gancho": "erro_chocante",
   "duracao": "curto"
  },
- "nota_teste": "13/12: com 14 vídeos, legenda (completa 140 × curta 139 × pergunta 130,5), hashtags (130 a 140) e horário (19:15 139 × 12:15 131) ficaram a menos de 8% uma da outra: nenhuma mexe nas views. Todos param em 116–150 views e saem em 0:01; a exceção é tomada-crianca (225 views, 18,8 s, busca por 'protetor de tomada'). O canal ficou sem vídeo novo de 05/12 a 12/12. O teste que vale agora é gancho × duração, que começa com o lote agendado em 13/12. 15/12: dr-botao-teste (desafio, curto) fez 132 views em 55 h, 11,1 s, 4,5% completo: mesmo teto. Gancho × duração com 1 vídeo só, sem conclusão; o que trava o teste é a taxa de aprovação no conferente (1 de 3 vídeos de 13–15/12)."
+ "nota_teste": "13/12: com 14 vídeos, legenda (completa 140 × curta 139 × pergunta 130,5), hashtags (130 a 140) e horário (19:15 139 × 12:15 131) ficaram a menos de 8% uma da outra: nenhuma mexe nas views. Todos param em 116–150 views e saem em 0:01; a exceção é tomada-crianca (225 views, 18,8 s, busca por 'protetor de tomada'). O canal ficou sem vídeo novo de 05/12 a 12/12. O teste que vale agora é gancho × duração, que começa com o lote agendado em 13/12. 15/12: dr-botao-teste (desafio, curto) fez 132 views em 55 h, 11,1 s, 4,5% completo: mesmo teto. Gancho × duração com 1 vídeo só, sem conclusão; o que trava o teste é a taxa de aprovação no conferente (1 de 3 vídeos de 13–15/12). 16/12: nada novo para medir (extintor-como-usar entra hoje 12:15). Nos últimos 7 dias 20,6% das views vieram da Pesquisa (fogão esquecido ligado, protetor de tomada, geladeira em qualquer tomada): os vídeos antigos seguem sendo achados por busca. Não há nenhum vídeo 'produzido' na fila depois de hoje."
 }
