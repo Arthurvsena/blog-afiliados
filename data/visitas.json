@@ -2421,6 +2421,115 @@
         "Cloudflare Web Analytics: o painel abriu na tela de login (sessão expirada); não entrei. Sem visitas, páginas, origens, celular e YouTube do dia.",
         "Search Console: 14/12 ainda preliminar (atualização de 3 h atrás)."
       ]
+    },
+    {
+      "dia": "2026-12-15",
+      "visitas": null,
+      "visualizacoes": null,
+      "celular_pct": null,
+      "youtube": null,
+      "paginas": [],
+      "origens": [],
+      "google": {
+        "dia": "2026-12-15",
+        "cliques": 0,
+        "impressoes": 40,
+        "ctr": 0.0,
+        "posicao": 15.1,
+        "preliminar": true,
+        "consultas": [
+          {
+            "termo": "poco celular é bom",
+            "cliques": 0,
+            "impressoes": 3,
+            "posicao": 11.0
+          },
+          {
+            "termo": "celular da marca poco é bom",
+            "cliques": 0,
+            "impressoes": 2,
+            "posicao": 1.0
+          },
+          {
+            "termo": "celular da marca poco é bom?",
+            "cliques": 0,
+            "impressoes": 1,
+            "posicao": 1.0
+          },
+          {
+            "termo": "hyperx smartphone review",
+            "cliques": 0,
+            "impressoes": 1,
+            "posicao": 8.0
+          },
+          {
+            "termo": "nzxt smartphone review 2026",
+            "cliques": 0,
+            "impressoes": 1,
+            "posicao": 8.0
+          }
+        ],
+        "paginas": [
+          {
+            "url": "/posts/review-celular-poco-vale-a-pena/",
+            "cliques": 0,
+            "impressoes": 11
+          },
+          {
+            "url": "/posts/fone-tws-nao-conecta/",
+            "cliques": 0,
+            "impressoes": 6
+          },
+          {
+            "url": "/posts/melhores-power-banks-20000mah/",
+            "cliques": 0,
+            "impressoes": 3
+          },
+          {
+            "url": "/posts/melhores-carregadores-turbo/",
+            "cliques": 0,
+            "impressoes": 3
+          },
+          {
+            "url": "/posts/fone-tws-so-funciona-um-lado/",
+            "cliques": 0,
+            "impressoes": 3
+          }
+        ],
+        "semana_7d": {
+          "ate": "2026-12-14",
+          "cliques": 5,
+          "impressoes": 927,
+          "ctr": 0.5,
+          "posicao": 12.4
+        },
+        "top_consultas_7d": [
+          {
+            "termo": "ps plus vs epic games",
+            "impressoes": 39
+          },
+          {
+            "termo": "pluto tv vs xbox game pass",
+            "impressoes": 34
+          },
+          {
+            "termo": "epic games vs ps plus",
+            "impressoes": 29
+          },
+          {
+            "termo": "twitch vs xbox game pass",
+            "impressoes": 29
+          },
+          {
+            "termo": "xbox game pass ultimate 12 meses",
+            "impressoes": 27
+          }
+        ]
+      },
+      "faltou": [
+        "Cloudflare Web Analytics: o painel abriu na tela de login de novo (sessão expirada); sem visitas, páginas, origens e celular de 15/12. O dono precisa entrar no Cloudflare no Chrome (00:00 a 08:00).",
+        "Search Console: dado de 15/12 é preliminar (dados recentes)."
+      ]
     }
   ]
 }

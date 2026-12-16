@@ -1,12 +1,12 @@
 {
- "atualizado": "2026-12-15",
+ "atualizado": "2026-12-16",
  "periodo": "últimos 28 dias (até 14/12)",
  "canal": {
   "visualizacoes": 2083,
   "horas": 6.4,
   "inscritos_saldo": 1,
   "inscritos_total": 3,
-  "impressoes": 5668,
+  "impressoes": 5671,
   "ctr": 2.5,
   "pct_media": 34.0,
   "duracao_media": "0:29"
@@ -74,7 +74,7 @@
    "inscritos": 0,
    "duracao_media": "0:20",
    "pct_media": 30.2,
-   "impressoes": 662,
+   "impressoes": 664,
    "ctr": 3.0
   },
   {
@@ -100,7 +100,7 @@
    "inscritos": 0,
    "duracao_media": "1:01",
    "pct_media": 25.0,
-   "impressoes": 1208,
+   "impressoes": 1209,
    "ctr": 4.7
   },
   {
@@ -454,9 +454,16 @@
    "dia": "2026-12-15",
    "visualizacoes_28d": 2083,
    "inscritos_saldo_28d": 1
+  },
+  {
+   "dia": "2026-12-16",
+   "visualizacoes_28d": 2083,
+   "inscritos_saldo_28d": 1
   }
  ],
- "faltou": [],
+ "faltou": [
+  "YouTube Studio ainda sem dados de 15/12 (tabela vai até 14/12; 14/12: 78 views, 13/12: 195)"
+ ],
  "shorts": {
   "continuaram_assistindo_pct": 32.6,
   "ignorado_pct": 67.4,
