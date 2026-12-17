@@ -1,0 +1,335 @@
+{
+ "tipo": "longo",
+ "quadro": "lafora",
+ "slug": "2026-12-17-bateria-carrega-36-segundos-eve-energy-100c",
+ "post": "",
+ "palavra_chave": "bateria carrega em 36 segundos",
+ "titulo": "Bateria carrega em 36 segundos: por que não vai ao seu carro",
+ "titulos_opcoes": [
+  "Bateria carrega em 36 segundos: por que não vai ao seu carro",
+  "Bateria carrega em 36 segundos? O que é verdade",
+  "Bateria que carrega em 36 segundos chega no Brasil?"
+ ],
+ "resumo": "A bateria que carrega em 36 segundos é uma célula de corrida da chinesa Eve Energy, e o número é uma conta teórica, sem teste independente. Veja o que a empresa disse, o que ficou de fora e por que ela não chega ao carro do brasileiro.",
+ "hashtags": [
+  "bateria",
+  "carroelétrico",
+  "EveEnergy",
+  "BMW"
+ ],
+ "selo": "Lá Fora, Aqui",
+ "capa_texto": "SÓ NA PISTA",
+ "capa_texto_b": "10,9 MW?",
+ "capa_cena": 0,
+ "fontes": [
+  {
+   "nome": "Electrek: Eve claims insane 100C battery cell (09/12/2026)",
+   "url": "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/"
+  },
+  {
+   "nome": "electrive: Eve Energy unveils 100C cell for motorsports (10/12/2026)",
+   "url": "https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/"
+  },
+  {
+   "nome": "CarNewsChina (09/12/2026)",
+   "url": "https://carnewschina.com/2026/12/09/bmw-supplier-eve-energy-reveals-the-impossible-100c-battery-that-can-be-fully-charged-in-36-seconds/"
+  },
+  {
+   "nome": "Canaltech (16/12/2026)",
+   "url": "https://canaltech.com.br/carros/fabricante-chinesa-cria-bateria-que-recarrega-carro-eletrico-em-menos-de-1-minuto/"
+  }
+ ],
+ "produtos": [],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "capitulo": "A promessa",
+   "tela": "36 segundos pra carregar?",
+   "fala": "Bateria que carrega em {36 segundos|trinta e seis segundos}. Chega no seu carro?",
+   "imagens": [
+    "tela:https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/",
+    "estoque:electric car charging station"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "alerta",
+   "fala": "Uma fabricante chinesa, a {Eve Energy|Íve Énergui}, disse que fez uma célula de bateria que enche por completo em cerca de trinta e seis segundos. A pergunta de todo brasileiro é: dá pra ter isso no carro? Já adianto que não, e o motivo é mais interessante que o número."
+  },
+  {
+   "tipo": "fato",
+   "fala": "Neste vídeo eu separo o que é verdade, o que é promessa e o que ficou de fora. Os links das matérias estão na descrição.",
+   "imagens": [
+    "estoque:engineer reading data on screen"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "capitulo": "Por que bombou",
+   "fonte": "Electrek, 09/12",
+   "fala": "Segundo o Electrek, a {Eve|Íve} é a empresa chinesa que faz as grandes células cilíndricas do novo {BMW iX3|bê ême dáblio i ix três}. Em nove de dezembro, ela mostrou uma célula de corrida num post na conta oficial dela no {WeChat|Uí Tchéti}.",
+   "imagens": [
+    "tela:https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/",
+    "estoque:race car on track"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "destaque": "36 s",
+   "rotulo": "carga completa, segundo a Eve",
+   "fonte": "Electrek, 09/12",
+   "fala": "A promessa: carga completa em trinta e seis segundos ou menos, numa taxa acima de cem {C|cê}."
+  },
+  {
+   "tipo": "manchete",
+   "fonte": "Canaltech, 16/12",
+   "fala": "O Canaltech noticiou assim: as novas baterias prometem recarregar completamente os veículos em apenas trinta e seis segundos. É essa frase que está rodando por aí.",
+   "manchete": {
+    "url": "https://canaltech.com.br/carros/fabricante-chinesa-cria-bateria-que-recarrega-carro-eletrico-em-menos-de-1-minuto/",
+    "trecho": "prometem recarregar completamente os veículos em apenas 36 segundos"
+   }
+  },
+  {
+   "tipo": "info",
+   "icone": "alerta",
+   "fala": "Só que tem uma palavra que quase ninguém repete. É uma célula de corrida. O electrive diz que ela foi desenvolvida especificamente para o automobilismo."
+  },
+  {
+   "tipo": "info",
+   "icone": "relogio",
+   "capitulo": "Como funciona",
+   "fala": "Primeiro, o que é esse tal de {C|cê}. Um {C|cê} é a velocidade de carga de uma bateria: um {C|cê} enche tudo em uma hora."
+  },
+  {
+   "tipo": "comparativo",
+   "fonte": "Electrek, 09/12 (10C é conta nossa)",
+   "itens": [
+    {
+     "valor": "1C",
+     "rotulo": "1 hora"
+    },
+    {
+     "valor": "10C",
+     "rotulo": "6 minutos"
+    },
+    {
+     "valor": "100C",
+     "rotulo": "36 segundos"
+    }
+   ],
+   "fala": "Um {C|cê}, uma hora. Dez {C|cê}, seis minutos. Cem {C|cê} é um centésimo de hora: trinta e seis segundos. É uma conta feita a partir da taxa, não um cronômetro."
+  },
+  {
+   "tipo": "manchete",
+   "fonte": "electrive, 10/12",
+   "fala": "O electrive deixa isso claro: em teoria, a célula poderia ser carregada por completo em apenas trinta e seis segundos.",
+   "manchete": {
+    "url": "https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/",
+    "trecho": "Theoretically, this would allow the cell to be fully charged in just 36 seconds."
+   }
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Electrek, 09/12",
+   "fala": "E como a {Eve|Íve} chega nisso? Segundo a empresa, com eletrodos sessenta por cento mais finos que os de células comuns, feitas para potência.",
+   "imagens": [
+    "estoque:lithium battery cells factory",
+    "tela:https://carnewschina.com/2026/12/09/bmw-supplier-eve-energy-reveals-the-impossible-100c-battery-that-can-be-fully-charged-in-36-seconds/"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "destaque": "60%",
+   "rotulo": "eletrodos mais finos, segundo a Eve",
+   "fonte": "Electrek, 09/12",
+   "fala": "Sessenta por cento mais finos. Íons percorrem um caminho curto, e a energia entra e sai muito mais rápido."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Electrek, 09/12",
+   "fala": "Além disso, um eletrólito próprio, que a empresa chama de ultra rápido, e materiais de eletrodo de baixa polarização.",
+   "imagens": [
+    "estoque:battery laboratory research"
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "fonte": "Eve (afirmações da empresa), via Electrek, 09/12",
+   "itens": [
+    {
+     "valor": "30x",
+     "rotulo": "descarga mais rápida que um carro elétrico comum"
+    },
+    {
+     "valor": "+40 °C",
+     "rotulo": "limite de temperatura de operação"
+    }
+   ],
+   "fala": "A empresa diz que a descarga é uns trinta vezes mais rápida que a de um carro elétrico comum, acelerando forte. E que o limite de temperatura subiu quarenta graus. Tudo isso é afirmação da própria empresa."
+  },
+  {
+   "tipo": "fato",
+   "fala": "Uma comparação: pensa numa esponja fina. Ela encharca e seca rapidinho, mas guarda pouca água. É uma imagem simples, mas ajuda a entender o que vem a seguir.",
+   "imagens": [
+    "estoque:sponge water absorbing"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "cadeado",
+   "capitulo": "O que a Eve não contou",
+   "fala": "Agora, o que a {Eve|Íve} não contou. Os números que dizem quanta energia a célula guarda."
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "NÃO DIVULGADO",
+   "fonte": "Electrek, 09/12",
+   "itens": [
+    "Capacidade",
+    "Química",
+    "Tensão",
+    "Densidade de energia"
+   ],
+   "fala": "Capacidade, química, tensão e densidade de energia. Nenhum desses quatro dados foi divulgado."
+  },
+  {
+   "tipo": "manchete",
+   "fonte": "Electrek, 09/12",
+   "fala": "O Electrek resume: a empresa deixou de fora justamente os números que diriam quanta energia a célula guarda.",
+   "manchete": {
+    "url": "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/",
+    "trecho": "But the company left out the numbers that would tell us how much energy the cell holds."
+   }
+  },
+  {
+   "tipo": "fato",
+   "fonte": "electrive, 10/12",
+   "fala": "O electrive acrescenta duas coisas: não está claro se a célula segura essa taxa durante toda a carga, e a confirmação independente dos números ainda está pendente.",
+   "imagens": [
+    "tela:https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "dinheiro",
+   "capitulo": "E no Brasil?",
+   "fala": "E no Brasil? Nas matérias que eu li, não aparece carro de rua com essa célula, nem preço, nem previsão."
+  },
+  {
+   "tipo": "numero",
+   "destaque": "10,9 MW",
+   "rotulo": "potência para carregar 108,7 kWh a 100C",
+   "fonte": "Electrek, 09/12 (estimativa)",
+   "fala": "Faz a conta com o {BMW iX3|bê ême dáblio i ix três} 50 {xDrive|ex dráive}, que tem bateria de cento e oito vírgula sete {quilowatts-hora|quilowatts-hora}. A cem {C|cê}, o carregador precisaria entregar uns dez vírgula nove megawatts."
+  },
+  {
+   "tipo": "barras",
+   "titulo_lista": "POTÊNCIA DE CARGA",
+   "fonte": "Electrek, 09/12 (estimativa)",
+   "itens": [
+    {
+     "rotulo": "BMW iX3 (pico)",
+     "valor": 400,
+     "unidade": "kW"
+    },
+    {
+     "rotulo": "Mais rápidos dos EUA",
+     "valor": 500,
+     "unidade": "kW"
+    },
+    {
+     "rotulo": "BYD, China",
+     "valor": 1500,
+     "unidade": "kW"
+    },
+    {
+     "rotulo": "Necessário a 100C",
+     "valor": 10900,
+     "unidade": "kW"
+    }
+   ],
+   "fala": "Pra comparar: o iX3 aceita até quatrocentos quilowatts. Os carregadores mais rápidos dos Estados Unidos ficam perto de quinhentos. O mais forte anunciado, da {BYD|bê i dê} na China, chega a mil e quinhentos. Falta uma montanha."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Electrek, 09/12",
+   "fala": "E o iX3 de verdade, com células da própria {Eve|Íve}? Vai de dez a oitenta por cento em cerca de vinte e um minutos, segundo a {BMW|bê ême dáblio}.",
+   "imagens": [
+    "estoque:electric car driving highway"
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "fonte": "Electrek, 09/12",
+   "itens": [
+    {
+     "valor": "21 min",
+     "rotulo": "iX3, de 10% a 80%"
+    },
+    {
+     "valor": "6C",
+     "rotulo": "linha de rua da Eve"
+    },
+    {
+     "valor": "100C+",
+     "rotulo": "célula de corrida"
+    }
+   ],
+   "fala": "A linha de rua da {Eve|Íve}, chamada {Omnicell|Ômni-cel}, é de seis {C|cê}. Seis, não cem."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Electrek, 09/12",
+   "fala": "E tem a troca. Eletrodo fino guarda menos energia por peso, então a célula provavelmente leva menos autonomia. Pra pista, tudo bem. Pra viajar, nem tanto.",
+   "imagens": [
+    "estoque:electric car range road trip"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "carrinho",
+   "fala": "Resumo pro brasileiro: sem carro, sem previsão e, hoje, sem carregador capaz de usar uma carga dessas. Não é só a bateria que limita."
+  },
+  {
+   "tipo": "lista",
+   "capitulo": "Como ler esse tipo de notícia",
+   "titulo_lista": "ANTES DE ACREDITAR",
+   "itens": [
+    "Qual é a capacidade?",
+    "Alguém testou fora da empresa?",
+    "Serve para carro de rua?"
+   ],
+   "fala": "Quando aparecer outra bateria milagrosa, faz três perguntas. Qual é a capacidade? Alguém de fora testou? E serve para carro de rua?"
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Electrek, 09/12",
+   "fala": "Nesse caso, as respostas hoje são: não divulgada, ninguém testou de forma independente e, pelo que as fontes mostram, é célula de corrida.",
+   "imagens": [
+    "estoque:race car pit stop"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "capitulo": "Veredito Nexus",
+   "titulo_lista": "VEREDITO NEXUS",
+   "itens": [
+    "Engenharia impressionante",
+    "36 s é conta teórica",
+    "Célula de corrida",
+    "Sem previsão no Brasil"
+   ],
+   "fala": "Meu veredito, baseado nas fontes: a engenharia é impressionante, mas os trinta e seis segundos são uma conta teórica de uma célula de corrida. Não vai pro seu carro tão cedo."
+  },
+  {
+   "tipo": "info",
+   "icone": "check",
+   "fala": "Vale lembrar: eu não testei essa bateria, e as fontes dizem que ninguém de fora testou também. Quando houver teste independente, a gente volta ao assunto."
+  },
+  {
+   "tipo": "cta",
+   "tela": "Você pagaria mais por carga em 5 min?",
+   "fala": "E você, trocaria autonomia por uma carga bem mais rápida? Responde nos comentários. Se inscreve no canal pra não perder o próximo Lá Fora, Aqui, e os links das matérias estão na descrição."
+  }
+ ]
+}

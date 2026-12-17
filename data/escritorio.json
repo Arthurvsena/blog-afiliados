@@ -39,11 +39,11 @@
     },
     "produtor": {
       "status": "ok",
-      "tarefa": "Revisei o Short do Xiaomi 18 Pro Max: fatos conferidos, título novo."
+      "tarefa": "Aprovei o Short do ChatGPT Plus e o longo da bateria de 36 segundos, com fontes conferidas."
     },
     "roteirista": {
       "status": "ok",
-      "tarefa": "Escrevi o Short do Xiaomi 18 Pro Max no Brasil (previsão de fim de janeiro)."
+      "tarefa": "Escrevi o Short do ChatGPT Plus e o longo da bateria Eve 100C, sem afirmar o que ninguém testou."
     },
     "analista": {
       "status": "erro",
@@ -363,23 +363,13 @@
     },
     {
       "data": "2026-12-17",
-      "agente": "redator",
-      "texto": "Escrevi 4 notícias, 1 tutorial e 2 guias de compra."
+      "agente": "produtor",
+      "texto": "Aprovei o Short do ChatGPT Plus e o longo da bateria de 36 segundos, com fontes conferidas."
     },
     {
       "data": "2026-12-17",
-      "agente": "seo",
-      "texto": "Revisei 7 posts e ajustei links internos dos tutoriais de fone TWS."
-    },
-    {
-      "data": "2026-12-17",
-      "agente": "atualizador",
-      "texto": "Atualizei o guia de smartbands."
-    },
-    {
-      "data": "2026-12-17",
-      "agente": "pesquisador",
-      "texto": "Pautei 4 notícias e 2 tutoriais de defeito."
+      "agente": "roteirista",
+      "texto": "Escrevi o Short do ChatGPT Plus e o longo da bateria Eve 100C, sem afirmar o que ninguém testou."
     }
   ]
 }

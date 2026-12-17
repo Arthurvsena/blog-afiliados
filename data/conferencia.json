@@ -1078,6 +1078,36 @@
     "avisos: cena 6 lista só 2 itens e não mostra a dica da promoção; capa própria, legível e diferente das anteriores"
    ],
    "conferido_em": "2026-12-17 01:14"
+  },
+  "2026-12-17-chatgpt-plus-limite-raciocinio-avancado": {
+   "canal": "youtube",
+   "data": "2026-12-17",
+   "video": "2026-12-17-chatgpt-plus-limite-raciocinio-avancado.mp4",
+   "caminho": "_videos/2026-12-17-chatgpt-plus-limite-raciocinio-avancado.mp4",
+   "hash_capa": "4ea4c67bb7fd14f1cf7f17674ce6da556e5e",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-17-chatgpt-plus-limite-raciocinio-avancado-folha.jpg",
+   "motivos": [
+    "avisos: cena 3 grifo destaca ativacao automatica (fala da cota compartilhada, frase final cortada no rodape do print, mesma materia)",
+    "cena 4 fundo borrado com anuncio Slack/Calendar quase ilegivel sob icone de relogio",
+    "cenas 2 e 8 fundo com prompt ChatGPT cortado 'Add two 4x8 b'",
+    "cena 7 legenda 'SUGERIR A COTA AGRADECE' pouco contrastada no quadro amostrado (provavel fade)"
+   ],
+   "conferido_em": "2026-12-17 10:36"
+  },
+  "2026-12-17-bateria-carrega-36-segundos-eve-energy-100c": {
+   "status": "reprovado",
+   "motivos": [
+    "Capa (SLUG-capa.jpg): so fundo escuro com arcos roxos e o texto 'SO NA PISTA'",
+    "nao mostra o assunto (bateria/celula Eve Energy/carga em 36 s), e generica e nao combina com o titulo",
+    "refazer com imagem da celula/bateria e frase que cite o 36 segundos ou 100C. Pacote incompleto: falta _videos/2026-12-17-bateria-carrega-36-segundos-eve-energy-100c.json (so existe .mp4, .txt e capa), entao conferir.py youtube quebra com FileNotFoundError e a conferencia cena a cena nao pode ser feita",
+    "o produtor deve regerar o .json (metadados com cenas) junto com a nova capa e reenviar para nova conferencia."
+   ],
+   "conferido_em": "2026-12-17 10:51"
   }
  }
 }

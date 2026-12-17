@@ -1,0 +1,69 @@
+{
+ "tipo": "short",
+ "quadro": "60s",
+ "slug": "2026-12-17-chatgpt-plus-limite-raciocinio-avancado",
+ "post": "",
+ "titulo": "ChatGPT Plus limite: ele gasta sua cota sozinho #shorts",
+ "resumo": "O ChatGPT Plus pode ligar o raciocínio avançado sozinho e gastar o seu limite sem você pedir, segundo reportagens. Dá para desligar em Configurações > Geral e acompanhar o uso em Configurações > Uso.",
+ "hashtags": ["ChatGPT", "OpenAI", "InteligenciaArtificial", "ChatGPTPlus"],
+ "selo": "Inteligência Artificial",
+ "palavra_chave": "chatgpt plus limite",
+ "fontes": [
+  {"nome": "Canaltech", "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-volta-a-ativar-raciocinio-avancado-sozinho-e-consome-limite-do-plano-plus/"},
+  {"nome": "Spacemoney", "url": "https://www.spacemoney.com.br/tecnologia/chatgpt-ativa-raciocinio-avancado-sozinho-cota-plus/"}
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Seu ChatGPT pode estar gastando seu limite sem você pedir.",
+   "tela": "Ele gasta seu limite sozinho",
+   "imagens": ["url:https://images.ctfassets.net/8su2tbn87fck/3zHMnm0g5zLyUcUM8AjukJ/59ee866a65eb0787d098fbcafc2529a7/1.png?w=966&q=80&fm=webp|Divulgação/OpenAI"]
+  },
+  {
+   "tipo": "fato",
+   "fala": "Segundo reportagens, o ChatGPT pode ligar o raciocínio avançado sozinho quando acha a tarefa complexa. Ou só sugerir a troca.",
+   "imagens": ["url:https://images.ctfassets.net/8su2tbn87fck/RxMGRiWpKmbr5NFJ6I0Xv/f1c04231afe3b5f81e6d21f814d71d82/Bring_your_creative_ideas_tolife_faster.png?w=966&q=80&fm=webp|Divulgação/OpenAI"],
+   "fonte": "Canaltech, 15/12"
+  },
+  {
+   "tipo": "manchete",
+   "fala": "E isso consome a cota compartilhada do plano, junto com imagens, voz e outros modelos mais sofisticados.",
+   "manchete": {
+    "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-volta-a-ativar-raciocinio-avancado-sozinho-e-consome-limite-do-plano-plus/",
+    "trecho": "pode voltar a ativar automaticamente níveis mais altos de raciocínio quando identifica tarefas complexas"
+   }
+  },
+  {
+   "tipo": "info",
+   "fala": "O Plus tem dois limites: um de cinco horas e outro semanal. Já o chat Instant não consome essa cota.",
+   "icone": "relogio",
+   "imagens": ["url:https://images.ctfassets.net/8su2tbn87fck/26pGN4MGzJajI8w1AQKZPs/a2de8d0485bfb254363adbb05fc70a79/2.png?w=1760&q=80&fm=webp|Divulgação/OpenAI"],
+   "fonte": "Canaltech e Spacemoney, 15/12"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Usuários relatam que a cota está acabando mais rápido. A OpenAI diz que a maioria não deve sentir diferença.",
+   "imagens": ["tela:https://chatgpt.com/pt-BR/plans/plus/"],
+   "fonte": "Canaltech, 15/12"
+  },
+  {
+   "tipo": "lista",
+   "fala": "Para segurar: em Configurações, Geral, desligue a opção {Higher Intelligence|Háier Inteligens}. Para ver o gasto, abra Configurações, Uso.",
+   "titulo_lista": "COMO SEGURAR A COTA",
+   "itens": ["Configurações > Geral", "Desligue Higher Intelligence", "Configurações > Uso"],
+   "imagens": ["url:https://cdn.openai.com/chatgpt/share-og.png|Divulgação/OpenAI"],
+   "fonte": "Canaltech, 15/12"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Desligado, ele não começa sozinho no raciocínio avançado. Mas ainda pode sugerir. A cota agradece. Seu orgulho, nem tanto.",
+   "imagens": ["url:https://images.ctfassets.net/8su2tbn87fck/3zHMnm0g5zLyUcUM8AjukJ/59ee866a65eb0787d098fbcafc2529a7/1.png?w=966&q=80&fm=webp|Divulgação/OpenAI"]
+  },
+  {
+   "tipo": "cta",
+   "fala": "Seu ChatGPT pode estar gastando seu limite sem você pedir.",
+   "tela": "Sua cota já acabou antes da hora?",
+   "imagens": ["url:https://images.ctfassets.net/8su2tbn87fck/RxMGRiWpKmbr5NFJ6I0Xv/f1c04231afe3b5f81e6d21f814d71d82/Bring_your_creative_ideas_tolife_faster.png?w=966&q=80&fm=webp|Divulgação/OpenAI"]
+  }
+ ]
+}

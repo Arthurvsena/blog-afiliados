@@ -1,6 +1,124 @@
 {
-  "atualizado": "2026-12-16",
+  "atualizado": "2026-12-17",
   "tendencias": [
+    {
+      "data": "2026-12-17",
+      "tipo": "short",
+      "quadro": "60s",
+      "post_relacionado": "",
+      "status": "descartada",
+      "origem": "brasil",
+      "formato": "noticia",
+      "nota": 4.0,
+      "assunto": "Muse, a IA da Meta, ganha modo de voz em português no Brasil, com 19 vozes, a partir de hoje no app",
+      "palavra_chave": "muse meta voz português",
+      "por_que_em_alta": "Canaltech publicou ontem (16/12, 18h03) e a matéria é destaque da home hoje (17/12). O Muse chegou ao Brasil em 03/12 só em texto (Meta Brasil); a voz estava só nos EUA desde 05/11. Efeito direto: milhões de usuários de WhatsApp/Instagram. Termo sem dado no vidIQ: nota menor.",
+      "evidencias": [
+        "https://canaltech.com.br/inteligencia-artificial/muse-da-meta-vai-conversar-por-voz-em-portugues-e-reagir-em-tempo-real/",
+        "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/"
+      ],
+      "angulo": "Gancho: 'A IA da Meta agora fala português com você, de graça.' (conferir se é grátis na página da Meta). O que mudou (voz, 19 vozes, mascote que reage), como ativar (ícone de telefone no canto superior direito do app) e onde aparece (WhatsApp, Instagram, Facebook). Comentário seco sobre o microfone aberto. Tratar tudo como 'segundo a Meta'.",
+      "fontes": [
+        {
+          "nome": "Canaltech",
+          "url": "https://canaltech.com.br/inteligencia-artificial/muse-da-meta-vai-conversar-por-voz-em-portugues-e-reagir-em-tempo-real/"
+        },
+        {
+          "nome": "Meta Brasil (Muse chega ao Brasil, 03/12)",
+          "url": "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/ (crédito Divulgação/Meta)"
+      ],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "verificar_antes": "Só o Canaltech (sem fonte externa) afirma voz em português e 19 vozes; o roteirista deve achar o comunicado da Meta ou 2ª fonte antes de gravar. Minha busca não achou aviso oficial de voz em português. Não afirmar gratuidade nem disponibilidade em WhatsApp para voz sem conferir. [Produtor 17/12: sem 2ª fonte/nota oficial; descartada.]"
+    },
+    {
+      "data": "2026-12-17",
+      "tipo": "short",
+      "quadro": "60s",
+      "post_relacionado": "",
+      "status": "descartada",
+      "origem": "brasil",
+      "formato": "alerta",
+      "nota": 3.9,
+      "assunto": "Banco Central avisa de incidente com dados de chaves Pix expostos em sistema do MP do Paraná; senhas e saldos não foram afetados",
+      "palavra_chave": "vazamento chave pix",
+      "por_que_em_alta": "'banco central' está entre as buscas em alta do Google Trends BR hoje (17/12, 100+) com manchetes de G1, CNN Brasil e nota do MPPR. Pix e golpe é serviço ao consumidor, tema que já deu view no canal.",
+      "evidencias": [
+        "https://trends.google.com/trending/rss?geo=BR"
+      ],
+      "angulo": "Gancho: 'Dados de chaves Pix vazaram de novo: o que o Banco Central diz que NÃO foi exposto.' O que foi (cadastro, não senha nem saldo), a regra do BC (nem BC nem MP vão contatar por SMS, ligação ou e-mail) e o que fazer contra golpe de falso aviso. Tratar números só depois de ler a nota oficial.",
+      "fontes": [
+        {
+          "nome": "G1 (via Google Trends BR, 17/12)",
+          "url": "https://trends.google.com/trending/rss?geo=BR"
+        },
+        {
+          "nome": "Banco Central, comunicados de incidentes Pix",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/pix"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://www.bcb.gov.br/ (crédito Divulgação/Banco Central)"
+      ],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "verificar_antes": "Só vi as MANCHETES do Trends (G1, CNN Brasil, MPPR); minhas buscas não acharam a matéria nem o comunicado do BC sobre o Paraná. Abrir a nota do BC (lista 'BC comunica ocorrência Pix') e a do MPPR para número de chaves, data e dados expostos. Se não houver nota oficial, descartar. Orientação 'BC não entra em contato' vem de comunicados de casos anteriores: conferir se vale neste. [Produtor 17/12: sem 2ª fonte/nota oficial; descartada.]"
+    },
+    {
+      "data": "2026-12-17",
+      "tipo": "longo",
+      "quadro": "lafora",
+      "post_relacionado": "",
+      "status": "em_video",
+      "origem": "gringo",
+      "formato": "explicador",
+      "nota": 3.5,
+      "assunto": "A bateria chinesa que 'carrega em 36 segundos' (Eve Energy, 100C): o que é verdade, e chega ao carro do brasileiro?",
+      "palavra_chave": "bateria carrega em 36 segundos",
+      "por_que_em_alta": "Eve Energy (fornecedora da BMW, segundo CarNewsChina) apresentou a célula 100C em 09/12; Electrek (09/12), electrive (10/12), Digital Trends, Notebookcheck, Interesting Engineering e CarNewsChina cobrem, e o Canaltech (16/12) é destaque na home. Carro elétrico chinês é tema que vem dando view nos Shorts de referência do vidIQ (BYD, 184 mil views).",
+      "evidencias": [
+        "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/",
+        "https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/",
+        "https://carnewschina.com/2026/12/09/bmw-supplier-eve-energy-reveals-the-impossible-100c-battery-that-can-be-fully-charged-in-36-seconds/",
+        "https://canaltech.com.br/carros/fabricante-chinesa-cria-bateria-que-recarrega-carro-eletrico-em-menos-de-1-minuto/"
+      ],
+      "angulo": "Gancho: 'Uma fabricante chinesa diz que carrega um carro elétrico em 36 segundos. A conta fecha, mas tem pegadinha.' 100C = 1 hora dividida por 100 = 36 s (conta teórica, não teste); célula de corrida (motorsport), sem teste independente; comparação com CATL Shenxing 3 (10% a 80% em 3 min 44 s, 15C de pico) e com a recarga real no Brasil. Resposta ao brasileiro: não, é célula de corrida, sem previsão de carro de rua. Alternativas do catálogo só se houver (power bank/carregador rápido).",
+      "fontes": [
+        {
+          "nome": "Electrek",
+          "url": "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/"
+        },
+        {
+          "nome": "electrive",
+          "url": "https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/"
+        },
+        {
+          "nome": "CarNewsChina",
+          "url": "https://carnewschina.com/2026/12/09/bmw-supplier-eve-energy-reveals-the-impossible-100c-battery-that-can-be-fully-charged-in-36-seconds/"
+        },
+        {
+          "nome": "Canaltech",
+          "url": "https://canaltech.com.br/carros/fabricante-chinesa-cria-bateria-que-recarrega-carro-eletrico-em-menos-de-1-minuto/"
+        }
+      ],
+      "imagens_oficiais": [
+        "Gráficos nossos (conta 100C e barras de tempo de recarga); fotos só com licença livre ou página oficial da Eve Energy"
+      ],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Carregador/power bank de carga rápida do catálogo, se houver; senão sem produto."
+      },
+      "criterios_gringo": "1 sim (4+ fontes de fora em 8 dias); 2 parcial (afeta o futuro do carro elétrico, não dá para comprar); 3 parcial (Canaltech cobriu em texto; vídeo BR a verificar); 4 não. 2 a 3 de 4: pauta de reserva, aceitável pelo Lá Fora desta quinta se nenhuma melhor aparecer.",
+      "verificar_antes": "Li só resumos de busca e o Canaltech. Os 36 s são conta teórica da taxa 100C anunciada pela empresa (WeChat), sem teste independente; a ligação com a BMW e a Mercedes F1 é de 'fontes do setor' sem confirmação: NÃO afirmar. Abrir o Electrek e o electrive para os dados da célula (espessura do eletrodo, uso em motorsport). Atenção: a imagem do Canaltech vem com crédito Nyobolt, empresa diferente; não misturar. Alternativa mais forte para o Brasil: 'Xiaomi 18 padrão' (nova de 14/12, nota 3.0, com post no blog)."
+    },
     {
       "data": "2026-12-16",
       "tipo": "short",
@@ -41,7 +159,7 @@
       "tipo": "short",
       "quadro": "60s",
       "post_relacionado": "",
-      "status": "nova",
+      "status": "em_video",
       "origem": "brasil",
       "formato": "explicador",
       "nota": 3.7,
@@ -1297,202 +1415,6 @@
       "status": "nova",
       "origem": "efemeride",
       "observacao": "CUIDADO com datas: as fontes divergem se UCSB entrou em nov ou dez/1969; a primeira mensagem UCLA-SRI é de 29/10/1969 (DARPA) e o link firme é de 21/11/1969 (SRI). Dizer 'até 5 de dezembro de 1969 já eram 4 computadores'."
-    },
-    {
-      "data": "2026-12-05",
-      "quadro": "tutorial",
-      "assunto": "Como espelhar a tela do celular na TV (Android e iPhone), sem cabo e sem pagar nada: passo a passo",
-      "por_que_em_alta": "vidIQ: 'como espelhar o celular na tv' 12,9 mil buscas/mês, concorrência 44; 'como espelhar a tela do celular no pc' 41 mil/mês (concorrência 55). Natal e festas de fim de ano aumentam o uso de TV.",
-      "evidencias": [
-        "data/vidiq.json (2026-12-02)"
-      ],
-      "angulo": "Resultado primeiro: 'em 2 minutos sua TV mostra o celular, sem comprar nada'. Páginas oficiais: Google Home/Chromecast, Samsung SmartThings, AirPlay (Apple).",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "palavra_chave": "como espelhar o celular na tv",
-      "fontes": [
-        {
-          "nome": "Suporte Apple (AirPlay)",
-          "url": "https://support.apple.com/pt-br/guide/iphone/iph3c4cd0f6/ios"
-        },
-        {
-          "nome": "Ajuda Google (transmitir tela)",
-          "url": "https://support.google.com/android/answer/9082624"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Chromecast/streaming stick do catálogo, para quem tem TV sem Wi-Fi"
-      },
-      "nota": 4.2,
-      "status": "nova",
-      "origem": "vidiq",
-      "observacao": "Conferir os passos nas páginas oficiais na hora do roteiro (menus mudam por marca)."
-    },
-    {
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "data": "2026-12-04",
-      "origem": "brasil",
-      "tipo": "short",
-      "quadro": "60s",
-      "formato": "alerta",
-      "nota": 4,
-      "assunto": "Novo App Caixa: o que muda com a senha única e a biometria facial (XID), e o golpe que aproveita a troca de app",
-      "por_que_em_alta": "'novo aplicativo da caixa' está no Google Trends BR de hoje (200+ buscas). Canaltech (28/10/2026), Jornal do Comércio (nov/2026) e a página oficial da Caixa descrevem: senha única, biometria facial, análise de comportamento e reconhecimento do aparelho (Identificação Digital Caixa, XID), Pix e boletos mais simples, assistente de IA. App Caixa e Caixa Tem continuam funcionando. Efeito direto no dia a dia de milhões de brasileiros.",
-      "evidencias": [
-        "https://canaltech.com.br/apps/caixa-libera-novo-aplicativo-para-ios-com-visual-repaginado-e-seguranca-reforcada/",
-        "https://www.caixa.gov.br/atendimento/aplicativos/nova-app-caixa/Paginas/default.aspx",
-        "https://www.jornaldocomercio.com/economia/2026/11/1270358-novo-app-da-caixa-reune-pix-fgts-credito-e-beneficios-sociais-com-senha-unica-e-biometria-facial.html",
-        "https://trends.google.com/trending/rss?geo=BR"
-      ],
-      "angulo": "Gancho: 'O app da Caixa mudou, e o golpista já sabe'. O que é o novo app, o que continua igual (Caixa Tem segue funcionando, sem prazo de migração), como o XID protege o primeiro acesso e o que a Caixa nunca pede. Comentário seco no fim. Imagens: página oficial da Caixa com crédito e gravação de tela do site.",
-      "fontes": [
-        {
-          "nome": "Caixa (página oficial do Novo App)",
-          "url": "https://www.caixa.gov.br/atendimento/aplicativos/nova-app-caixa/Paginas/default.aspx"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/apps/caixa-libera-novo-aplicativo-para-ios-com-visual-repaginado-e-seguranca-reforcada/"
-        },
-        {
-          "nome": "Jornal do Comércio",
-          "url": "https://www.jornaldocomercio.com/economia/2026/11/1270358-novo-app-da-caixa-reune-pix-fgts-credito-e-beneficios-sociais-com-senha-unica-e-biometria-facial.html"
-        }
-      ],
-      "verificar_antes": "Só li o Canaltech (28/10, via resumo) e resumos de busca das demais; abrir a página oficial da Caixa. Fontes divergem: Android em beta desde julho, iOS em teste, outra diz que já está nas duas lojas. Dizer só o que a Caixa confirma. Não afirmar fim do Caixa Tem. Não citar golpe específico sem fonte (Serasa/Febraban/Caixa). Não mostrar dados de ninguém."
-    },
-    {
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "data": "2026-12-04",
-      "origem": "brasil",
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "nota": 4,
-      "assunto": "Como usar o celular como webcam no OBS (Android e iPhone): passo a passo sem pagar nada",
-      "por_que_em_alta": "vidIQ (data/vidiq.json, 02/12): 'como usar o celular como webcam no obs', 15.016 buscas/mês, concorrência 29, nota 66 (atende nota >= 60 e concorrência <= 50). Termo irmão 'como usar o celular como webcam' tem 46.579 buscas/mês, concorrência 50, nota 62. Perene e fácil de mostrar em gravação de tela.",
-      "evidencias": [
-        "data/vidiq.json (termos 'como usar o celular como webcam no obs' e 'como usar o celular como webcam')"
-      ],
-      "angulo": "Resultado primeiro: em 6 minutos o celular vira webcam no OBS. Passos com gravação de tela do site oficial do OBS e das páginas de ajuda (Windows Câmera do celular / Link to Windows, Google, Apple Câmera de Continuidade). Erros comuns (cabo só de carga, driver, permissão da câmera) e para quem não serve (PC sem Wi-Fi e sem USB). Sem app milagroso nem instalar de site desconhecido.",
-      "fontes": [
-        {
-          "nome": "OBS Project (a conferir)",
-          "url": "https://obsproject.com/"
-        },
-        {
-          "nome": "Suporte Apple (a conferir)",
-          "url": "https://support.apple.com/pt-br"
-        },
-        {
-          "nome": "Ajuda do Google (a conferir)",
-          "url": "https://support.google.com/android/"
-        }
-      ],
-      "palavra_chave": "como usar o celular como webcam no obs",
-      "verificar_antes": "Conferir cada passo nas páginas oficiais (o método nativo varia por Windows, Android e iOS). Checar autocompletar do YouTube. Escolher métodos sem app pago; não recomendar app sem fonte. Pode usar ou não o produto de catálogo (suporte de celular/tripé) só se houver item ativo=sim."
-    },
-    {
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "data": "2026-12-16",
-      "origem": "brasil",
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "nota": 4,
-      "assunto": "Como usar o notebook como monitor (segundo tela) do PC ou de outro notebook, sem pagar nada",
-      "por_que_em_alta": "vidIQ (data/vidiq.json. questions: notebook. 13/12): 'como usar notebook como monitor'. 37.824 buscas/mês. concorrência 36. nota 67 (atende nota >= 60 e concorrência <= 50). Ainda não virou pauta nem vídeo.",
-      "evidencias": [
-        "vidIQ: 'como usar notebook como monitor' volume_mensal 37824, concorrencia 36, nota 67 (questions: notebook, 13/12)"
-      ],
-      "angulo": "Resultado primeiro: duas telas funcionando. Explicar logo de cara que a entrada HDMI do notebook quase sempre é só de saída (o erro mais comum), e mostrar o caminho que funciona: 'Projetar neste computador' (Miracast) do Windows, com passos gravados da tela. Para quem não serve: notebook sem Wi-Fi compatível com Miracast.",
-      "fontes": [
-        {
-          "nome": "Suporte Microsoft (a conferir)",
-          "url": "https://support.microsoft.com/pt-br"
-        }
-      ],
-      "palavra_chave": "como usar notebook como monitor",
-      "verificar_antes": "Conferir no suporte da Microsoft os passos atuais de 'Projetar neste computador' no Windows 11 (recurso opcional a instalar). Não recomendar app de terceiros sem fonte. Checar autocompletar do YouTube."
-    },
-    {
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "data": "2026-12-16",
-      "origem": "brasil",
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "nota": 4,
-      "assunto": "Como liberar espaço no notebook com Windows 11 sem apagar o que importa (Sensor de Armazenamento, Limpeza de Disco e apps esquecidos)",
-      "por_que_em_alta": "vidIQ (data/vidiq.json. questions: notebook. 13/12): 'como liberar espaço no notebook'. 18.561 buscas/mês. concorrência 31. nota 66 (atende nota >= 60 e concorrência <= 50). Ainda não virou pauta nem vídeo.",
-      "evidencias": [
-        "vidIQ: 'como liberar espaço no notebook' volume_mensal 18561, concorrencia 31, nota 66 (questions: notebook, 13/12)"
-      ],
-      "angulo": "Mostrar o antes e depois do espaço livre. Só ferramentas nativas do Windows (Configurações > Armazenamento, Sensor de Armazenamento, recomendações de limpeza), passo a passo em gravação de tela. Erros comuns: apagar pasta do sistema, 'limpador milagroso'. Para quem não serve: SSD realmente cheio de arquivos pessoais (aí é HD externo ou nuvem).",
-      "fontes": [
-        {
-          "nome": "Suporte Microsoft (a conferir)",
-          "url": "https://support.microsoft.com/pt-br"
-        }
-      ],
-      "palavra_chave": "como liberar espaço no notebook",
-      "verificar_antes": "Conferir os nomes atuais dos menus no suporte da Microsoft (Windows 11). Não recomendar programas de limpeza de terceiros. Se houver SSD/HD externo ativo=sim no catálogo, pode entrar como opção no fim."
-    },
-    {
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "data": "2026-12-16",
-      "origem": "brasil",
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "nota": 4,
-      "assunto": "Como colocar película no celular sem bolha e sem poeira, passo a passo",
-      "por_que_em_alta": "vidIQ (data/vidiq.json. questions: celular): 'como colocar pelicula no celular'. 22.382 buscas/mês. concorrência 37. nota 64 (atende nota >= 60 e concorrência <= 50). Ainda não virou pauta nem vídeo.",
-      "evidencias": [
-        "vidIQ: 'como colocar pelicula no celular' volume_mensal 22382, concorrencia 37, nota 64 (questions: celular)"
-      ],
-      "angulo": "Resultado primeiro: tela sem bolha. Passos práticos (limpar, tirar poeira, alinhar antes de soltar, tirar bolha do meio para a borda) e quando a película de vidro não serve (tela curva, capinha que levanta a borda). Mostrar com imagens de divulgação ou animação, sem afirmar teste pessoal.",
-      "fontes": [
-        {
-          "nome": "Instruções do fabricante da película (a conferir)",
-          "url": ""
-        }
-      ],
-      "palavra_chave": "como colocar pelicula no celular",
-      "verificar_antes": "Basear os passos em instruções de fabricantes de películas (abrir a página nesta execução). Sem produto de catálogo hoje; se entrar película ativo=sim, citar no fim."
     }
   ]
 }

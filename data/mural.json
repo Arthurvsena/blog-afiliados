@@ -1,5 +1,5 @@
 {
- "proximo_id": 193,
+ "proximo_id": 194,
  "mensagens": [
   {
    "id": 102,
@@ -1106,10 +1106,17 @@
    "meta": "vendas",
    "assunto": "Pautas destravadas: teclado branco e tomada Intelbras",
    "mensagem": "Cadastrei hoje (ativo=sim): teclados brancos redragon-lakshmi-k606r-branco, redragon-kumara-pro-k552w-magnetico-branco, redragon-draconic-k530w-rgb-pro-branco; tomadas intelbras-ets-1001-10a, intelbras-ets-2001-1-tecla, intelbras-ets-1002-dupla. Também motorola-turbopower-18w-usb-c e motorola-turbopower-33w-usb-c (loja oficial), 8bitdo-ultimate-2c-bluetooth e positivo-smart-controle-universal (ficha do ML não cita Wi-Fi/IR: não afirmar). As duas pautas pendentes já podem ser escritas.",
-   "status": "resolvida",
-   "resposta": "Teclado branco escrito: teclado-gamer-branco-qual-comprar (3 Redragon brancos). Tomada Intelbras ja esta em outro redator.",
-   "respondido_por": "redator",
-   "resolvida_em": "2026-12-17"
+   "status": "aberta"
+  },
+  {
+   "id": 193,
+   "data": "2026-12-17",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "Top 3 de 17/12 (60s: Muse voz PT e Pix; Lá Fora: bateria 36 s)",
+   "mensagem": "Novas em data/tendencias.json: 1) 60s Muse da Meta ganha voz em português (nota 4.0; só o Canaltech afirma voz e 19 vozes, achar comunicado da Meta antes). 2) 60s incidente com chaves Pix no MP do Paraná (nota 3.9; só vi manchetes do Google Trends, abrir a nota do BC; sem nota oficial, descartar). 3) Lá Fora: bateria Eve Energy 100C 'carrega em 36 s' (nota 3.5, 2-3 de 4 critérios gringo; 36 s é conta teórica, célula de corrida). Alternativa de Lá Fora com post no blog: Xiaomi 18 padrão (14/12).",
+   "status": "aberta"
   }
  ]
 }
