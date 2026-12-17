@@ -485,6 +485,20 @@
       "segundos": 234.0,
       "publica_em": "",
       "status": "pronto (não publicado: reprovado na conferência, vídeo montado sem nenhuma imagem ou gravação de tela)"
+    },
+    {
+      "data": "2026-12-16",
+      "tipo": "short",
+      "quadro": "60s",
+      "numero": null,
+      "slug": "2026-12-16-hbo-max-mais-cara-brasil",
+      "post": "",
+      "titulo": "HBO Max aumento de preço: Básico vai a R$ 36,90 #shorts",
+      "url": "",
+      "voz": "gemini:Orus",
+      "segundos": 43.5,
+      "publica_em": "",
+      "status": "pronto (não publicado: reprovado na conferência, preços arredondados nas barras da cena 3 não batem com a fala e o título; cena 7 não mostra o valor do anual)"
     }
   ]
 }

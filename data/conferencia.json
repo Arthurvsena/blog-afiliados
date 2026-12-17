@@ -1059,6 +1059,25 @@
     "cena 7 fala 'chave teste' sem o objeto."
    ],
    "conferido_em": "2026-12-16 10:52"
+  },
+  "2026-12-16-hbo-max-mais-cara-brasil": {
+   "canal": "youtube",
+   "data": "2026-12-17",
+   "video": "2026-12-16-hbo-max-mais-cara-brasil.mp4",
+   "caminho": "_partes/2026-12-16/2026-12-16-hbo-max-mais-cara-brasil.mp4",
+   "hash_capa": "c424c6a8a86ec7e92c91ea643a645b34a3c6",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-16-hbo-max-mais-cara-brasil-folha.jpg",
+   "motivos": [
+    "cena 3: barras mostram 30/37/45/52 R$ arredondados, mas a fala e o título dizem R$ 29,90 → R$ 36,90 e R$ 44,90 → R$ 51,90; escrever os valores exatos (R$ 29,90, R$ 36,90 etc.) nas barras",
+    "cena 7: fala cita o anual de R$ 334,80 (~R$ 27,90/mês) e a tela só mostra um ícone de nota; pôr o número R$ 334,80/ano na cena",
+    "avisos: cena 6 lista só 2 itens e não mostra a dica da promoção; capa própria, legível e diferente das anteriores"
+   ],
+   "conferido_em": "2026-12-17 01:14"
   }
  }
 }
