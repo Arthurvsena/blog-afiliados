@@ -472,11 +472,17 @@
   },
   {
    "slug": "a-escada-de-jaco",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-17",
+   "release": "biblia-2026-12-17",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "jaco-e-esau-o-prato-de-lentilhas",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-17",
+   "release": "biblia-2026-12-17",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "a-casa-sobre-a-rocha",
