@@ -63,7 +63,7 @@
     },
     "seg_publicador": {
       "status": "ok",
-      "tarefa": "Nenhum vídeo do Segura Aí para agendar (fila sem produzido; extintor-como-usar já agendado 16/12 12:15)"
+      "tarefa": "Publiquei: Lâmpada piscando (17/12 12:15) e 3 sinais da tomada (17/12 19:15)"
     },
     "marketing": {
       "status": "ok",
@@ -73,7 +73,7 @@
     },
     "seg_testador": {
       "status": "ok",
-      "tarefa": "Testando gancho × duração: sem vídeo novo para medir; 20,6% das views da semana vieram da Pesquisa"
+      "tarefa": "Testando gancho × duração; extintor 106 views em 14 h, sem vencedor ainda"
     },
     "tendencias": {
       "status": "ok",
@@ -81,16 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-05",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: extintor-onde-colocar fio-emenda-fita "
-    },
-    {
-      "data": "2026-12-05",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
-    },
     {
       "data": "2026-12-06",
       "agente": "seg_animador",
@@ -380,6 +370,16 @@
       "data": "2026-12-16",
       "agente": "seg_roteirista",
       "texto": "O lote de roteiros não saiu (veja o log do Actions)"
+    },
+    {
+      "data": "2026-12-17",
+      "agente": "seg_testador",
+      "texto": "Testando gancho × duração; extintor 106 views em 14 h, sem vencedor ainda"
+    },
+    {
+      "data": "2026-12-17",
+      "agente": "seg_publicador",
+      "texto": "Publiquei: Lâmpada piscando (17/12 12:15) e 3 sinais da tomada (17/12 19:15)"
     }
   ]
 }

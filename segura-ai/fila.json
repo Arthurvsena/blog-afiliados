@@ -756,7 +756,7 @@
   },
   {
    "slug": "lampada-piscando-bocal",
-   "status": "produzido",
+   "status": "publicado",
    "produzido": "2026-12-16",
    "release": "segura-2026-12-16",
    "voz": "gemini:Orus",
@@ -764,7 +764,8 @@
     "gancho": "desafio",
     "duracao": "curto",
     "legenda": "completa",
-    "hashtags": "amplas"
+    "hashtags": "amplas",
+    "horario": "12:15"
    }
   },
   {
@@ -800,7 +801,7 @@
   },
   {
    "slug": "tomada-estalo-faisca",
-   "status": "produzido",
+   "status": "publicado",
    "produzido": "2026-12-16",
    "release": "segura-2026-12-16",
    "voz": "gemini:Fenrir",
@@ -808,7 +809,8 @@
     "gancho": "numero",
     "duracao": "curto",
     "legenda": "curta",
-    "hashtags": "casa"
+    "hashtags": "casa",
+    "horario": "19:15"
    }
   }
  ],

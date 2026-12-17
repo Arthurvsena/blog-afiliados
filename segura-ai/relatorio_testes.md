@@ -1,8 +1,30 @@
 # Segura Aí 3D: relatório de testes
 
-*Agente Lab (seg_testador). Leitura de 16/12/2026, 02:35 (Brasília), no TikTok Studio da conta @seguraai3d (leitura anterior: 15/12, 19:50).*
+*Agente Lab (seg_testador). Leitura de 17/12/2026, 02:50 (Brasília), no TikTok Studio da conta @seguraai3d (leitura anterior: 16/12, 02:35).*
 
 **Fase:** testando. **Teste atual:** gancho × duração. **Vencedores:** nenhum.
+
+## Atualização de 17/12
+
+- **Vídeo novo no ar:** *Extintor: como usar* (16/12 12:15, gancho `desafio`, duração `medio`, legenda `curta`, hashtags
+  `poucas`): **106 views em 14 h** pela lista, 6 curtidas. Ainda não tem 24 h: a análise completa (tempo médio, % completo)
+  entra na próxima leitura. Está no mesmo ritmo dos outros, que fecham em 120–150.
+- Antigos quase parados: tomada-crianca 226 → **228**, Benjamim 166 → 168, chuveiro 123 → 125, escada 130 → 132,
+  fio no chão 131 → 132, tomada molhada 124 → 125. DR / botão T segue em 132.
+- **Conta (últimos 7 dias):** 231 views (−79,4%), 19 curtidas, 1 visita ao perfil, 6 seguidores. Tráfego: 78,6% "Para você",
+  **20,5% Pesquisa** (buscas: "pode usar tomada sem a proteção", "Benjamin de geladeira", "como saber se o fogão ainda tá
+  ligado", "geladeira pode pôr em qualquer tomada?").
+- Distribuição normal (nenhum vídeo abaixo de 10 views). Gancho × duração ainda sem 3 vídeos por opção: sem conclusão.
+- **Agendados hoje:** *Lâmpada piscando* (17/12 12:15: `desafio`, `curto`) e *3 sinais da tomada* (17/12 19:15: primeiro
+  vídeo com gancho `numero`, `curto`). Com eles, `desafio` passa a 3 vídeos (DR, extintor, lâmpada) e `curto` a 3 (DR,
+  lâmpada, tomada): a primeira comparação justa sai em 19/12, quando os três tiverem 48 h.
+
+### 3 ações para o roteirista
+1. Títulos que respondem a uma busca real ("tomada pode…?", "como saber se…"): é a única fonte de views que continua
+   depois do primeiro dia (20% do total).
+2. Manter `curto` (160–190 palavras) até o teste fechar: quase todo mundo sai nos primeiros segundos, então o vídeo longo
+   não ganha nada.
+3. Mais ganchos `numero` e `erro_chocante` no próximo lote: são as opções sem nenhum dado.
 
 ## Atualização de 16/12
 
