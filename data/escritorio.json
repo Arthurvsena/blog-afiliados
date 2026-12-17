@@ -47,7 +47,7 @@
     },
     "analista": {
       "status": "erro",
-      "tarefa": "Cloudflare pede login (2º dia): sem visitas de 15/12; o dono precisa entrar em dash.cloudflare.com no Chrome do computador entre 00:00 e 08:00. Google 15/12: 0 cliques, 40 impressões; Poco na posição 1 sem clique."
+      "tarefa": "Visitas do blog de 16/12 não lidas: o Cloudflare pediu login no Chrome do dono (3º dia). Ele precisa entrar em dash.cloudflare.com entre 00:00 e 08:00. Google 15/12: 1 clique em 44 impressões (tutorial de toque fantasma); canal: 2.122 views em 28 dias."
     },
     "seg_animador": {
       "status": "ok",
@@ -81,11 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-06",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: secador-perto-da-pia trocar-tomada-sem-testar "
-    },
     {
       "data": "2026-12-06",
       "agente": "seg_narrador",
@@ -380,6 +375,11 @@
       "data": "2026-12-17",
       "agente": "seg_publicador",
       "texto": "Publiquei: Lâmpada piscando (17/12 12:15) e 3 sinais da tomada (17/12 19:15)"
+    },
+    {
+      "data": "2026-12-17",
+      "agente": "analista",
+      "texto": "Sem visitas de 16/12 (Cloudflare pede login, 3º dia). Google 15/12: 1 clique, 44 impressões; 7 dias: 4 cliques"
     }
   ]
 }

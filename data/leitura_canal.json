@@ -1,43 +1,44 @@
 {
-  "atualizado": "2026-12-16",
+  "atualizado": "2026-12-17",
   "autora": "Luisa",
-  "resumo": "Em 28 dias até 14/12 o canal tem 2.083 views, 34,0% assistido e 2,5% de cliques na capa; caiu contra 02/12 porque o pico de novembro saiu da janela. O maior problema continua a inscrição: saldo de 1 inscrito no período, e 67,4% de quem vê um Short passa direto.",
+  "resumo": "Em 28 dias até 15/12 o canal tem 2.122 views, 41,2% assistido e 2,5% de cliques na capa, um pouco acima da leitura até 14/12 (2.083 views). O maior problema continua a inscrição: saldo de 2 inscritos no período, e 67,2% de quem vê um Short passa direto.",
   "funcionando": [
-    "Quadro 60s prende quando é curto e tem um número só: 16 vídeos com média de 54,0% assistido; Vivo Satélite 106,6%, Microsoft To Do 88,1% e Vendas de PC 71,5%.",
-    "Tutorial com busca real faz clicar: 'Vários WhatsApp no iOS' tem 4,7% de cliques em 1.208 impressões e 123 views; 'Desbloquear o celular' 7,7% e 'Celular como webcam' 6,5% (poucas impressões).",
-    "Pesquisa traz público: 53% das views do canal e 26,8% das views de Shorts vêm da pesquisa."
+    "Quadro 60s prende quando é curto e tem um número só: 15 vídeos com média de 55,4% assistido (sem contar o Xiaomi 18 Pro Max, 312,9%, gente revendo); Vivo Satélite 111,1%, Microsoft To Do 88,1% e Vendas de PC 71,5%.",
+    "Os 2 inscritos do período vieram de Shorts do 60s com número e preço: Galaxy A (até 19% em 2027) e Xiaomi 18 Pro Max no Brasil, 1 cada.",
+    "Tutorial com busca real faz clicar: 'Vários WhatsApp no iOS' tem 5,0% de cliques em 1.188 impressões e 126 views; 'Desbloquear o celular' 7,3% e 'Celular como webcam' 6,1% (poucas impressões).",
+    "Pesquisa traz público: 53% das views do canal e 26% das views de Shorts vêm da pesquisa."
   ],
   "nao_funcionando": [
-    "Inscrição: 2.083 views para saldo de 1 inscrito; os 16 vídeos do 60s têm 1 inscrito (Galaxy A, rumor de preço).",
-    "Capa sem clique: Black Friday Procon com 0,7% em 1.039 impressões; Motorola Signature 27 e Game Awards com 0,0% em 105 e 219 impressões.",
-    "Tutoriais longos seguram pouco: média de 19,6% assistido nos 3 vídeos; 'Desbloquear o celular' 16,6% e 'Webcam no OBS' 17,2%.",
-    "Lá Fora, Aqui sem alcance: 2 vídeos, média de 4 views."
+    "Inscrição: 2.122 views para saldo de 2 inscritos; 99% dos espectadores são novos.",
+    "Capa sem clique: Black Friday Procon com 0,7% em 1.039 impressões; Motorola Signature 27 e Game Awards com 0% em 126 e 219 impressões.",
+    "Tutoriais longos seguram pouco: média de 19,5% assistido nos 3 vídeos; 'Desbloquear o celular' 16,6% e 'Webcam no OBS' 17,2%.",
+    "Lá Fora, Aqui sem alcance: o único vídeo na janela (Xiaomi 18 Pro na Europa) tem 8 views."
   ],
   "acoes": [
     "Todo Short termina com chamada para seguir o canal e um motivo concreto ('amanhã tem o próximo'), e leva ao post do blog no comentário fixado.",
-    "Tutorial longo: resposta nos primeiros 15 segundos e passos na tela, mudando só isso no próximo, para subir dos 19,6% assistidos.",
-    "60s entre 30 e 40 segundos com um número só na 1ª frase; título com o termo que a pessoa busca, já que a pesquisa traz 26,8% das views de Shorts."
+    "Tutorial longo: resposta nos primeiros 15 segundos e passos na tela, mudando só isso no próximo, para subir dos 19,5% assistidos.",
+    "60s entre 30 e 40 segundos com um número só na 1ª frase; título com o termo que a pessoa busca, já que a pesquisa traz 26% das views de Shorts."
   ],
   "por_quadro": {
     "60s": {
-      "videos": 16,
-      "media_views": 89,
-      "media_pct": 54.0
+      "videos": 15,
+      "media_views": 98,
+      "media_pct": 55.4
     },
     "historias": {
       "videos": 4,
-      "media_views": 110,
-      "media_pct": 47.5
+      "media_views": 112,
+      "media_pct": 47.3
     },
     "lafora": {
-      "videos": 2,
-      "media_views": 4,
+      "videos": 1,
+      "media_views": 8,
       "media_pct": 34.2
     },
     "tutorial": {
       "videos": 3,
-      "media_views": 50,
-      "media_pct": 19.6
+      "media_views": 51,
+      "media_pct": 19.5
     }
   }
 }
