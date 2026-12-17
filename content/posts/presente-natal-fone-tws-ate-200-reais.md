@@ -154,6 +154,8 @@ Vai comprar para você e não de presente? A lista com o [comparativo dos melhor
 
 Para quem vive com o celular descarregado, vale olhar os [melhores power banks](/posts/melhores-power-banks/). E se a pessoa prefere som alto, as [caixas de som Bluetooth até 100 reais](/posts/melhores-caixas-de-som-bluetooth-ate-100/) completam o kit.
 
+Se o presente der problema, três tutoriais ajudam quem ganhou: [como ligar e parear o fone TWS](/posts/fone-tws-como-usar-ligar-parear/), [fone TWS não conecta](/posts/fone-tws-nao-conecta/) e [fone TWS só funciona um lado](/posts/fone-tws-so-funciona-um-lado/).
+
 ## Perguntas frequentes
 
 **Qual o melhor fone TWS até 200 reais para dar de presente?**

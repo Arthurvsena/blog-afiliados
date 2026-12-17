@@ -102,6 +102,8 @@ Foi o golpe do falso advogado? Veja [como identificar e confirmar no ConfirmADV]
 
 Recebeu um Pix de desconhecido que pede devolução? Veja o [golpe do Pix errado e o que fazer](/posts/golpe-pix-errado-o-que-fazer/).
 
+Golpe em alta: [taxa de embarque falsa da Gol no WhatsApp](/posts/gol-vazamento-dados-golpe-whatsapp-taxa-embarque/).
+
 :::veredito
 Caiu no golpe: app do banco, MED e BO hoje. Dá para tentar, mas não conte com o dinheiro de volta.
 :::

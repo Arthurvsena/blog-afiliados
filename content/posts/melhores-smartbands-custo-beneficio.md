@@ -8,7 +8,7 @@ subnicho: smartwatches-smartbands
 tipo: lista
 produtos: [xiaomi-smart-band-10, samsung-galaxy-fit3, xiaomi-smart-band-9-active, xiaomi-redmi-watch-5-active, amazfit-bip-6]
 publicado: 2026-11-03
-atualizado: 2026-11-03
+atualizado: 2026-12-17
 capa_frase: "Bateria de semanas"
 compartilhar: "Comparei 5 smartbands: bateria de 13 dias a 3 semanas, só 1 com GPS e todas com nota 4,8 ou 4,9."
 faq:
@@ -20,6 +20,8 @@ faq:
     resposta: "O Redmi Watch 5 Active informa chamadas Bluetooth pelo relógio. Nos demais, a ficha não cita esse recurso, então não conte com ele."
   - pergunta: "Essas smartbands aguentam água?"
     resposta: "Pela ficha, Smart Band 10 e Galaxy Fit3 resistem à água até 50 m. Smart Band 9 Active e Redmi Watch 5 Active informam 5 ATM, equivalente a 50 m. O Amazfit Bip 6 informa só resistência à água, sem número. Para natação ou mergulho, confirme na página do produto."
+  - pergunta: "Vale esperar a Xiaomi Smart Band 11?"
+    resposta: "A Smart Band 11 foi lançada fora do Brasil, e a versão padrão ainda não tem data oficial por aqui. Se você precisa de uma pulseira agora, a Smart Band 10 já tem bateria de até 3 semanas pela ficha. Se pode esperar, acompanhe o anúncio da Xiaomi Brasil."
   - pergunta: "Smartband mede saúde como um aparelho médico?"
     resposta: "Não. Frequência cardíaca, sono e demais métricas são estimativas úteis para acompanhar tendência. Qualquer sintoma merece conversa com um médico."
 imagem:
@@ -31,6 +33,8 @@ imagem:
 **Smartband custo-benefício em 2026**: nos cinco modelos que comparei, quatro informam bateria de 13 dias a 3 semanas e todos têm nota 4,8 ou 4,9 entre compradores do Mercado Livre. A Xiaomi Smart Band 10 lidera em autonomia, o Samsung Galaxy Fit3 em avaliações e só o Amazfit Bip 6 traz GPS na ficha.
 
 Sem rodeio: para passos, sono e notificação, qualquer um dos cinco resolve. A escolha depende do que você não quer abrir mão. Se está em dúvida entre pulseira e relógio, comece pelo guia de [smartband ou smartwatch](/posts/smartband-ou-smartwatch-qual-escolher/).
+
+Atualização de dezembro: a Xiaomi já lançou a Smart Band 11 lá fora, com tela AMOLED de 1,72 polegada e até 21 dias de bateria segundo a imprensa, mas a versão padrão ainda não tem lançamento oficial confirmado no Brasil. Por isso a Band 10 segue como a Xiaomi mais fácil de achar aqui. Se quiser outra pulseira com bateria de até 14 dias e tela AMOLED, olhe a {{link:huawei-band-11|Huawei Band 11}}.
 
 Vale lembrar: não testei nenhum deles. Tudo aqui vem da ficha dos anúncios e das notas de compradores. Preço muda toda semana, então veja o valor atual em cada botão.
 

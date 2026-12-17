@@ -81,6 +81,8 @@ Na minha leitura, para quem já paga AI Pro ou Ultra, vale abrir o seletor de mo
 
 Se está em dúvida entre assistentes, vale olhar o comparativo [ChatGPT ou Gemini: qual o melhor](/posts/chatgpt-ou-gemini-qual-o-melhor/) antes de assinar qualquer coisa.
 
+Outro modelo da família, restrito a parceiros: [Gemini Titanium, a IA do Google que caça falhas](/posts/gemini-titanium-google-ia-falhas-seguranca-nao-chega-ao-publico/).
+
 :::veredito
 Relevante para assinantes Pro e Ultra e desenvolvedores; para o usuário grátis, ainda não muda nada.
 :::

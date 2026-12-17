@@ -2,6 +2,112 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-17 · Golpe Gol no WhatsApp: taxa de embarque falsa após vazamento
+Link: https://nexustechai.com.br/posts/gol-vazamento-dados-golpe-whatsapp-taxa-embarque/
+- WhatsApp: ATENÇÃO quem vai viajar de Gol: está circulando cobrança falsa de "taxa de embarque" no WhatsApp, com seus dados reais de voo. A Gol diz que NÃO cobra isso por WhatsApp nem SMS. Não clique no link e confira a reserva só no site ou app oficial. Manda para quem tem passagem marcada: https://nexustechai.com.br/posts/gol-vazamento-dados-golpe-whatsapp-taxa-embarque/
+- X: Golpe da Gol: passageiros recebem no WhatsApp cobrança de "taxa de embarque" com dados reais do voo, após vazamento. A Gol diz que não cobra isso por WhatsApp nem SMS. Não clique. https://nexustechai.com.br/posts/gol-vazamento-dados-golpe-whatsapp-taxa-embarque/
+- Instagram (legenda): Recebeu cobrança de taxa de embarque da Gol no WhatsApp?
+É golpe, e a mensagem traz dados reais do seu voo.
+A Gol não cobra isso por WhatsApp nem SMS.
+Confira a reserva só no site ou app oficial.
+#golpe #gol #segurancadigital
+Link na bio.
+- TikTok/Reels (roteiro de 20 s): Chegou taxa de embarque da Gol no WhatsApp? (2 s)
+1) A mensagem traz seu destino e data de verdade, por causa de um vazamento.
+2) A Gol diz que não cobra taxa por WhatsApp nem SMS.
+3) Não clique: confira a reserva só no site ou app oficial.
+Chamada: detalhes e o que fazer no link da bio.
+
+## 2026-12-17 · PlayStation ofertas Natal: PS VR2 e jogos até 24/12
+Link: https://nexustechai.com.br/posts/playstation-ofertas-natal-ate-24-dezembro-ps-vr2-dualsense-jogos/
+- WhatsApp: Ofertas de Natal do PlayStation valem só até 24/12: PS VR2 por R$ 2.799,90 (era R$ 3.499,90), DualSense por R$ 399,90 e jogos de PS5 em mídia física desde R$ 59,90. São preços sugeridos e variam por loja. Tabela completa: https://nexustechai.com.br/posts/playstation-ofertas-natal-ate-24-dezembro-ps-vr2-dualsense-jogos/
+- X: Ofertas de Natal do PlayStation até 24/12: PS VR2 a R$ 2.799,90 (era R$ 3.499,90), DualSense a R$ 399,90, jogos físicos de PS5 desde R$ 59,90. Preços sugeridos. https://nexustechai.com.br/posts/playstation-ofertas-natal-ate-24-dezembro-ps-vr2-dualsense-jogos/
+- Instagram (legenda): PS VR2 com R$ 700 de desconto até 24/12.
+DualSense a R$ 399,90 e jogos físicos de PS5 desde R$ 59,90.
+São preços sugeridos: compare entre as lojas antes de comprar.
+#playstation #ps5 #ofertas
+Link na bio.
+- TikTok/Reels (roteiro de 20 s): PlayStation em oferta até 24/12! (2 s)
+1) PS VR2 por R$ 2.799,90, R$ 700 a menos.
+2) DualSense por R$ 399,90.
+3) Jogos físicos de PS5 desde R$ 59,90 (preços sugeridos).
+Chamada: tabela completa no link da bio.
+
+## 2026-12-17 · Muse Meta voz português: 19 vozes chegam ao Brasil
+Link: https://nexustechai.com.br/posts/muse-meta-voz-portugues-brasil-19-vozes/
+- WhatsApp: O Muse, a IA da Meta, agora conversa por voz em português: são 19 vozes e dá para interromper a resposta no meio. É grátis para a maioria dos usos, segundo a Meta: https://nexustechai.com.br/posts/muse-meta-voz-portugues-brasil-19-vozes/
+- X: O Muse, IA da Meta, ganhou voz em português no Brasil: 19 vozes e dá para interromper a resposta. Uso gratuito para a maioria das necessidades, diz a Meta. https://nexustechai.com.br/posts/muse-meta-voz-portugues-brasil-19-vozes/
+- Instagram (legenda): A IA da Meta agora fala português.
+O Muse tem 19 vozes e deixa você interromper a resposta, como numa conversa.
+O uso é gratuito para o dia a dia, segundo a Meta.
+#meta #muse #ia
+Link na bio.
+- TikTok/Reels (roteiro de 20 s): O Muse da Meta agora fala português! (2 s)
+1) São 19 vozes para escolher.
+2) Dá para interromper a resposta no meio.
+3) Gratuito para a maioria dos usos, diz a Meta.
+Chamada: o que ainda não é confirmado, no link da bio.
+
+## 2026-12-17 · Gemini Titanium: IA do Google caça falhas, mas é restrita
+Link: https://nexustechai.com.br/posts/gemini-titanium-google-ia-falhas-seguranca-nao-chega-ao-publico/
+- WhatsApp: O Google criou uma IA que, segundo a própria empresa, achou mais de 100 falhas de segurança em 48 horas. O detalhe: só parceiros aprovados usam, não está no app Gemini: https://nexustechai.com.br/posts/gemini-titanium-google-ia-falhas-seguranca-nao-chega-ao-publico/
+- X: Google apresenta o Gemini Titanium, IA que caça falhas de segurança: mais de 100 zero-days em 48 h, segundo a empresa. Acesso só para parceiros aprovados. https://nexustechai.com.br/posts/gemini-titanium-google-ia-falhas-seguranca-nao-chega-ao-publico/
+- Instagram (legenda): O Google fez uma IA que caça falhas de segurança.
+Segundo a empresa, foram mais de 100 em 48 horas.
+Mas só parceiros aprovados usam: não está no app Gemini.
+#google #gemini #ciberseguranca
+Link na bio.
+- TikTok/Reels (roteiro de 20 s): O Google tem uma IA que caça falhas! (2 s)
+1) O Gemini Titanium achou mais de 100 zero-days em 48 h, diz o Google.
+2) Só parceiros aprovados têm acesso.
+3) Para você, o efeito é indireto: correções mais cedo.
+Chamada: detalhes no link da bio.
+
+## 2026-12-17 · Cabo USB-C do iPhone carrega devagar? Como saber qual usar
+Link: https://nexustechai.com.br/posts/cabo-usb-c-iphone-carrega-devagar-como-saber-qual-usar/
+- WhatsApp: iPhone carregando devagar? Para carga rápida a Apple pede cabo USB-C e carregador de 18 W ou mais. Olha a potência impressa no seu carregador. Passo a passo: https://nexustechai.com.br/posts/cabo-usb-c-iphone-carrega-devagar-como-saber-qual-usar/
+- X: iPhone 15 carrega devagar? Segundo a Apple, carga rápida pede cabo USB-C e adaptador de 18 W ou mais. O gargalo costuma ser um de três elos. Passo a passo: https://nexustechai.com.br/posts/cabo-usb-c-iphone-carrega-devagar-como-saber-qual-usar/
+- Instagram (legenda): Seu iPhone demora para carregar?
+A Apple pede cabo USB-C e carregador de 18 W ou mais para carga rápida.
+O problema quase sempre é um de três elos: carregador, cabo ou temperatura.
+#iphone #carregador #dicas
+Link na bio.
+- TikTok/Reels (roteiro de 20 s): iPhone carregando devagar? (2 s)
+1) Veja os W impressos no carregador: precisa de 18 W ou mais.
+2) Troque o cabo e o carregador para achar o gargalo.
+3) Calor ou frio demais também atrasam a carga.
+Chamada: passo a passo no link da bio.
+
+## 2026-12-17 · Teclado gamer branco: 3 Redragon para setup claro
+Link: https://nexustechai.com.br/posts/teclado-gamer-branco-qual-comprar/
+- WhatsApp: Quer teclado gamer branco? Compare 3 Redragon: Lakshmi (compacto), Kumara Pro (sem teclado numérico, switch magnético) e Draconic (60%). O formato pesa mais que a cor: https://nexustechai.com.br/posts/teclado-gamer-branco-qual-comprar/
+- X: Teclado gamer branco: 3 Redragon comparados (compacto, TKL e 60%). O formato importa mais que a cor. https://nexustechai.com.br/posts/teclado-gamer-branco-qual-comprar/
+- Instagram (legenda): Setup branco pede teclado branco, mas escolha o formato primeiro.
+Comparamos 3 Redragon: Lakshmi, Kumara Pro e Draconic.
+Cada um serve para um tipo de jogador.
+#tecladogamer #setup #redragon
+Link na bio.
+- TikTok/Reels (roteiro de 20 s): Teclado gamer branco: qual escolher? (2 s)
+1) Lakshmi: o compacto mais simples.
+2) Kumara Pro: mantém setas, switch magnético.
+3) Draconic: o menor, formato 60%.
+Chamada: comparativo no link da bio.
+
+## 2026-12-17 · Tomada inteligente Intelbras: vale a pena e tem Alexa?
+Link: https://nexustechai.com.br/posts/tomada-inteligente-intelbras-vale-a-pena/
+- WhatsApp: Tomada inteligente Intelbras vale a pena? Funciona com Alexa e Wi-Fi sem hub, mas o limite é 10 A: não serve para ar-condicionado. Veja para quem compensa: https://nexustechai.com.br/posts/tomada-inteligente-intelbras-vale-a-pena/
+- X: Tomada inteligente Intelbras: Wi-Fi sem hub, funciona com Alexa, limite de 10 A. Boa para abajur e ventilador, errada para ar-condicionado. https://nexustechai.com.br/posts/tomada-inteligente-intelbras-vale-a-pena/
+- Instagram (legenda): Tomada inteligente Intelbras: vale a pena?
+Wi-Fi sem hub e funciona com Alexa.
+O limite é 10 A: serve para abajur e ventilador, não para ar-condicionado.
+#casainteligente #intelbras #alexa
+Link na bio.
+- TikTok/Reels (roteiro de 20 s): Tomada inteligente Intelbras vale a pena? (2 s)
+1) Wi-Fi, sem hub, com Alexa.
+2) Limite de 10 A.
+3) Não serve para ar-condicionado.
+Chamada: análise no link da bio.
+
 ## 2026-12-16 · Como configurar controle de portão: passo a passo
 Link: https://nexustechai.com.br/posts/como-configurar-controle-de-portao-eletronico/
 - WhatsApp: Controle novo do portão não abre? Quase sempre é só cadastrar na central do motor, em 1 minuto e sem técnico. Passo a passo: https://nexustechai.com.br/posts/como-configurar-controle-de-portao-eletronico/
@@ -435,80 +541,3 @@ WhatsApp ficou em 2º, gov.br entrou no top 5 e o Gemini é o 6º.
 A lista completa dos 20 está no link da bio.
 #iphone #chatgpt #appstore
 - TikTok/Reels (roteiro de 20 s): Gancho: 'Esse foi o app mais baixado do iPhone no Brasil.' Fatos: 1) ChatGPT em 1º pelo 2º ano; 2) WhatsApp em 2º e gov.br no top 5; 3) Gemini em 6º, e a lista vale só para App Store. Chamada: top 20 no link da bio.
-
-## 2026-12-12 · Meu INSS Helô ganha IA generativa em teste: quem pode usar
-Link: https://nexustechai.com.br/posts/inss-helo-ia-generativa-meu-inss-teste-como-participar/
-- WhatsApp: A Helô, assistente do Meu INSS, ganhou IA generativa em teste, mas só para cerca de 70 mil usuários do beta. Quem pode usar: https://nexustechai.com.br/posts/inss-helo-ia-generativa-meu-inss-teste-como-participar/
-- X: INSS testa IA generativa na Helô, do Meu INSS. Só ~70 mil usuários do beta têm acesso; ela orienta, mas não faz pedidos nem vê seus dados. Sem data para todos: https://nexustechai.com.br/posts/inss-helo-ia-generativa-meu-inss-teste-como-participar/
-- Instagram (legenda): O Meu INSS está testando IA na Helô.
-Você escreve a dúvida do seu jeito e ela indica o serviço certo.
-Por ora, só cerca de 70 mil usuários do beta. Sem data para os demais.
-Detalhes no link da bio.
-#inss #meuinss #ia
-- TikTok/Reels (roteiro de 20 s): Gancho: 'A Helô do Meu INSS agora tem IA.' Fatos: 1) teste começou em 11 de dezembro; 2) só cerca de 70 mil usuários do beta; 3) ela orienta, não faz pedidos. Chamada: quem pode usar no link da bio.
-
-## 2026-12-12 · PlayStation Wrap-Up 2026: veja até 8 de janeiro (exige 10 h)
-Link: https://nexustechai.com.br/posts/playstation-wrap-up-2026-como-ver-retrospectiva-ps5-ps4/
-- WhatsApp: A retrospectiva do PlayStation 2026 já está no ar, mas só para quem jogou 10 horas no ano. Vale até 8 de janeiro: https://nexustechai.com.br/posts/playstation-wrap-up-2026-como-ver-retrospectiva-ps5-ps4/
-- X: PlayStation Wrap-Up 2026 já saiu para PS5 e PS4. Prazo: 8 de janeiro. Exige 10 horas de jogo em 2026 e a coleta de dados ativada no console. Como ver: https://nexustechai.com.br/posts/playstation-wrap-up-2026-como-ver-retrospectiva-ps5-ps4/
-- Instagram (legenda): Sua retrospectiva do PlayStation 2026 já saiu.
-Dá para ver até 8 de janeiro, pelo navegador.
-Só entra quem jogou 10 horas no ano e liberou a coleta de dados.
-Passo a passo no link da bio.
-#playstation #ps5 #wrapup
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Seu Wrap-Up do PlayStation já saiu.' Fatos: 1) vale até 8 de janeiro; 2) precisa de 10 horas de jogo em 2026; 3) tem que autorizar a coleta de dados no console. Chamada: passo a passo no link da bio.
-
-## 2026-12-11 · The Game Awards 2026 vencedores: GTA 6 é Jogo do Ano
-Link: https://nexustechai.com.br/posts/the-game-awards-2026-vencedores-gta-6-jogo-do-ano/
-- WhatsApp: GTA 6 é o Jogo do Ano no The Game Awards 2026 e levou 7 de 8 indicações. Lista completa: https://nexustechai.com.br/posts/the-game-awards-2026-vencedores-gta-6-jogo-do-ano/
-- X: GTA 6 é o Jogo do Ano no The Game Awards 2026 e levou 7 das 8 indicações. Só perdeu Direção de Arte. The Witcher 4 foi o Mais Aguardado. Lista: https://nexustechai.com.br/posts/the-game-awards-2026-vencedores-gta-6-jogo-do-ano/
-- Instagram (legenda): GTA 6 é o Jogo do Ano.
-Levou 7 das 8 categorias em que era indicado.
-The Witcher 4 ficou com Jogo Mais Aguardado.
-Lista completa no link da bio.
-#gta6 #thegameawards #games
-- TikTok/Reels (roteiro de 20 s): Gancho: 'GTA 6 ganhou quase tudo no TGA.' Fatos: 1) Jogo do Ano; 2) 7 de 8 indicações; 3) The Witcher 4 foi o Mais Aguardado. Chamada: lista completa no link da bio.
-
-## 2026-12-11 · Vivo Natal: iPhone 15 por R$ 3.249 exige plano Família
-Link: https://nexustechai.com.br/posts/vivo-natal-iphone-15-oferta-3249-galaxy-a37-plano/
-- WhatsApp: A Vivo vende o iPhone 15 de 256 GB por R$ 3.249, mas só para quem tem plano Família 4 ou 5. Veja os outros preços: https://nexustechai.com.br/posts/vivo-natal-iphone-15-oferta-3249-galaxy-a37-plano/
-- X: Vivo Natal: iPhone 15 (256 GB) por R$ 3.249, só com plano Vivo Família 4 ou 5. Galaxy A37 por R$ 1.849 exige outro plano. Prazo não informado. https://nexustechai.com.br/posts/vivo-natal-iphone-15-oferta-3249-galaxy-a37-plano/
-- Instagram (legenda): iPhone 15 por R$ 3.249 na Vivo.
-A pegadinha: só com plano Família 4 ou 5.
-Galaxy A37 5G sai por R$ 1.849 com o Total Família 2.
-Prazo não informado.
-#vivo #iphone15 #oferta
-- TikTok/Reels (roteiro de 20 s): Gancho: 'iPhone 15 a R$ 3.249, mas tem pegadinha.' Fatos: 1) precisa do plano Família 4 ou 5; 2) Galaxy A37 por R$ 1.849 com outro plano; 3) prazo não informado. Chamada: tabela completa no link da bio.
-
-## 2026-12-11 · Star Wars Knights of the Old Republic Remake: trailer e Game Pass
-Link: https://nexustechai.com.br/posts/star-wars-kotor-remake-tga-2026-trailer-elenco-game-pass-plataformas/
-- WhatsApp: O remake de Star Wars KOTOR voltou no TGA, com protagonista dublado e Game Pass no lançamento. Data ainda não saiu: https://nexustechai.com.br/posts/star-wars-kotor-remake-tga-2026-trailer-elenco-game-pass-plataformas/
-- X: O remake de Star Wars KOTOR ganhou trailer no TGA 2026: protagonista dublado (Ben Starr e Alix Wilton Regan), elenco original de volta e Game Pass no dia 1. Data oficial: nenhuma. https://nexustechai.com.br/posts/star-wars-kotor-remake-tga-2026-trailer-elenco-game-pass-plataformas/
-- Instagram (legenda): O remake de KOTOR está vivo.
-O protagonista agora fala, com Ben Starr e Alix Wilton Regan.
-Chega ao Game Pass no lançamento.
-Data oficial ainda não saiu.
-#starwars #kotor #gamepass
-- TikTok/Reels (roteiro de 20 s): Gancho: 'O remake de KOTOR voltou.' Fatos: 1) trailer no TGA 2026; 2) protagonista dublado; 3) Game Pass no lançamento, sem data. Chamada: detalhes no link da bio.
-
-## 2026-12-11 · God of War Laufey: data de lançamento é 20 de maio de 2027
-Link: https://nexustechai.com.br/posts/god-of-war-laufey-data-de-lancamento-20-maio-2027/
-- WhatsApp: God of War Laufey foi adiado: sai em 20 de maio de 2027, só no PS5. https://nexustechai.com.br/posts/god-of-war-laufey-data-de-lancamento-20-maio-2027/
-- X: God of War Laufey agora tem data: 20 de maio de 2027, exclusivo do PS5. Era 16 de fevereiro. Preço no Brasil e pré-venda: nada informado. https://nexustechai.com.br/posts/god-of-war-laufey-data-de-lancamento-20-maio-2027/
-- Instagram (legenda): God of War Laufey mudou de data.
-Sai em 20 de maio de 2027, só no PS5.
-Antes era 16 de fevereiro.
-Preço no Brasil ainda não saiu.
-#godofwar #ps5 #games
-- TikTok/Reels (roteiro de 20 s): Gancho: 'God of War Laufey foi adiado.' Fatos: 1) era 16 de fevereiro; 2) agora é 20 de maio de 2027; 3) só no PS5. Chamada: detalhes no link da bio.
-
-## 2026-12-11 · ChatGPT: consumo de energia e água por pergunta, segundo a OpenAI
-Link: https://nexustechai.com.br/posts/chatgpt-consumo-energia-agua-pergunta-openai-numeros/
-- WhatsApp: Quanto uma pergunta ao ChatGPT gasta? Mediana de 0,33 Wh, média de 2,9 Wh, segundo a OpenAI: https://nexustechai.com.br/posts/chatgpt-consumo-energia-agua-pergunta-openai-numeros/
-- X: A OpenAI abriu o consumo por pergunta: mediana de 0,33 Wh e 0,002 mL de água; média de 2,9 Wh e 0,97 mL. Dados da própria empresa, de julho de 2026, sem treinamento. https://nexustechai.com.br/posts/chatgpt-consumo-energia-agua-pergunta-openai-numeros/
-- Instagram (legenda): Quanto uma pergunta ao ChatGPT gasta?
-Mediana: 0,33 Wh. Média: 2,9 Wh.
-São números da própria OpenAI.
-O treinamento do modelo fica de fora.
-#chatgpt #openai #ia
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Quanto gasta uma pergunta ao ChatGPT?' Fatos: 1) mediana de 0,33 Wh; 2) média de 2,9 Wh; 3) dados da OpenAI, sem auditoria independente. Chamada: relatório explicado no link da bio.

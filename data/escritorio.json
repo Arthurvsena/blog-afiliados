@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-16T07:48",
+  "ultima_execucao": "2026-12-17T07:38",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Coordenei o dia: 4 notícias, 1 tutorial, 2 guias de presente de Natal e 5 posts com snippet corrigido."
+      "tarefa": "Coordenei o dia: 7 posts novos, 1 atualização e a checagem final; deixei o aviso do Cloudflare para o dono."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Achei 4 notícias com fonte (Steam, Claude Duet, Windows 11, Android Drop); celular ficou sem pauta confirmada."
+      "tarefa": "Trouxe 4 notícias com fonte (Gol, Muse, PlayStation, Gemini Titanium) e 2 tutoriais de defeito com termo real."
     },
     "curador": {
-      "status": "ok",
-      "tarefa": "Cadastrei 10 produtos com link: 3 teclados brancos Redragon e 1 controle 8BitDo (gamer), 3 tomadas Intelbras e 1 controle Positivo (casa) e 2 carregadores Motorola."
+      "status": "ocioso",
+      "tarefa": "Hoje não precisei chamar: os produtos de teclado e tomada já tinham sido cadastrados."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi 4 notícias, o tutorial do controle de portão e os guias de presente gamer e por perfil."
+      "tarefa": "Escrevi 4 notícias, o tutorial do cabo USB-C do iPhone e os guias de teclado gamer branco e tomada Intelbras."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 7 posts novos: palavras reais de palavras.json, links internos e FAQ."
+      "tarefa": "Revisei os 7 posts, liguei os tutoriais de fone TWS entre si e pus o H2 \"por que meu fone bluetooth não conecta\"."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Corrigi título e descrição de iPhone 11, iPhone 14, Poco, Game Pass 12 meses e Galaxy A07."
+      "tarefa": "Atualizei o guia de smartbands com a Xiaomi Smart Band 11 e a Huawei Band 11."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto real e capa nos 7 posts novos e conferi os 5 atualizados."
+      "tarefa": "Pus foto real em 6 posts e blocos de destaque nas notícias."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Reforcei os botões de compra nos guias de presente e nos posts de iPhone, A07 e Game Pass."
+      "tarefa": "Pus 3 links de oferta no tutorial do cabo USB-C e conferi os guias de teclado e tomada."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei notas às pautas e escrevi os textos de redes dos 7 posts novos."
+      "tarefa": "Dei nota às pautas e escrevi os textos de rede dos 7 posts, com o golpe da Gol em primeiro."
     },
     "produtor": {
       "status": "ok",
@@ -67,9 +67,9 @@
     },
     "marketing": {
       "status": "ok",
-      "tarefa": "Conferi campanhas, cupons e banners do Natal.",
-      "ultima_tarefa": "2026-12-16: sem cupom novo; Natal no ar ate 24/12 e Ano Novo entra em 25/12 (todos produtos ativos); banners do Natal regerados e conferidos; 4 guias de presente de Natal ja existem",
-      "ultima_acao": "2026-12-16: sem cupom novo; Natal no ar ate 24/12 e Ano Novo entra em 25/12 (todos produtos ativos); banners do Natal regerados e conferidos; 4 guias de presente de Natal ja existem"
+      "tarefa": "Conferi campanhas, cupons e banners.",
+      "ultima_tarefa": "2026-12-17: sem cupom novo; Natal no ar ate 24/12, Ano Novo entra em 25/12 (produtos ativos); banners do Natal regerados; nada a trocar na campanha",
+      "ultima_acao": "2026-12-17: sem cupom novo; Natal no ar ate 24/12, Ano Novo entra em 25/12 (produtos ativos); banners do Natal regerados; nada a trocar na campanha"
     },
     "seg_testador": {
       "status": "ok",
@@ -81,16 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-07",
-      "agente": "redator",
-      "texto": "Escrevi Discord 18+, Path of Exile 2, Anatel, One UI 9.5 e ChatGPT Dots, mais roteador, bateria do iPhone, Alexa com ar e smartwatch GPS."
-    },
-    {
-      "data": "2026-12-07",
-      "agente": "pesquisador",
-      "texto": "Trouxe 4 notícias novas e 13 pautas para a fila."
-    },
     {
       "data": "2026-12-07",
       "agente": "seo",
@@ -373,13 +363,23 @@
     },
     {
       "data": "2026-12-17",
-      "agente": "seg_animador",
-      "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
+      "agente": "redator",
+      "texto": "Escrevi 4 notícias, 1 tutorial e 2 guias de compra."
     },
     {
       "data": "2026-12-17",
-      "agente": "seg_roteirista",
-      "texto": "O lote de roteiros não saiu (veja o log do Actions)"
+      "agente": "seo",
+      "texto": "Revisei 7 posts e ajustei links internos dos tutoriais de fone TWS."
+    },
+    {
+      "data": "2026-12-17",
+      "agente": "atualizador",
+      "texto": "Atualizei o guia de smartbands."
+    },
+    {
+      "data": "2026-12-17",
+      "agente": "pesquisador",
+      "texto": "Pautei 4 notícias e 2 tutoriais de defeito."
     }
   ]
 }

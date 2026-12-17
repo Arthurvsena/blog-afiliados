@@ -181,6 +181,8 @@ Em dúvida entre os dois tipos? Veja [teclado mecânico ou membrana](/posts/tecl
 
 Curioso com o que vem depois do mecânico? Leia [teclado mecânico ou magnético](/posts/teclado-mecanico-ou-magnetico-qual-escolher/).
 
+Prefere o setup claro? Veja o [teclado gamer branco](/posts/teclado-gamer-branco-qual-comprar/).
+
 :::veredito
 Na minha leitura, o Kumara K552 é o ponto de partida para a maioria. Quer sem fio, o Kumara Pro. Mesa apertada, o Fizz. Gosta de clique, o Dark Avenger.
 :::

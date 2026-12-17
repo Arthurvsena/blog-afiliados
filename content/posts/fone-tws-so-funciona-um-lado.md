@@ -85,4 +85,7 @@ Se acontecer toda semana, desconfie do aparelho e não do seu jeito de usar. Fon
 
 ## Veja também
 
+O fone nem conecta? Siga [fone TWS não conecta: 7 passos](/posts/fone-tws-nao-conecta/). Vai trocar de fone? Veja o [presente de Natal: fone TWS até 200 reais](/posts/presente-natal-fone-tws-ate-200-reais/).
+
+
 Desconfia da procedência? Veja [como saber se um fone TWS é original](/posts/fone-tws-e-bom-original-como-identificar/).

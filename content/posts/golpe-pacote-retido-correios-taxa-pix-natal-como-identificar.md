@@ -81,3 +81,5 @@ Cobrança por link de mensagem, com prazo de minutos, é golpe até prova em con
 ## Leia também
 
 Outro golpe com Pix e pressa: o do [falso advogado](/posts/golpe-pix-falso-advogado-como-identificar/).
+
+Mesma tática com companhia aérea: [golpe da Gol no WhatsApp](/posts/gol-vazamento-dados-golpe-whatsapp-taxa-embarque/).

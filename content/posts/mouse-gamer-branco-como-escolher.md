@@ -117,6 +117,8 @@ Na minha leitura, vale esperar o modelo certo em branco em vez de levar um preto
 
 ## Veredito
 
+Montando setup claro? Veja o [teclado gamer branco: 3 Redragon para comparar](/posts/teclado-gamer-branco-qual-comprar/).
+
 :::veredito
 Sensor PixArt conhecido, peso entre 50 e 90 g e conexão que combine com o seu uso. Se os três batem e ainda vem em branco, é bônus.
 :::

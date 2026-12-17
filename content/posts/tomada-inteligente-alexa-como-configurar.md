@@ -145,3 +145,5 @@ Configure no app da marca, confirme que está online e só então ative a skill 
 Tem TV Samsung? Veja [como conectar a Alexa à TV Samsung](/posts/alexa-compativel-tv-samsung-como-conectar/).
 
 Sem tomada ainda? Compare [3 modelos de tomada inteligente compatível com Alexa](/posts/melhores-tomadas-inteligentes-alexa/).
+
+Quer uma tomada de embutir? Veja a [tomada inteligente Intelbras: vale a pena e tem Alexa](/posts/tomada-inteligente-intelbras-vale-a-pena/).

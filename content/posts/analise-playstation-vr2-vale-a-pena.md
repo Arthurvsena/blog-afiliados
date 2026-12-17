@@ -155,6 +155,8 @@ Quem quer VR sem console tem os headsets independentes, como o Quest, com catál
 
 Na minha leitura, é um bom produto num momento esquisito: hardware de primeira, catálogo que ainda não acompanha. Se o seu gosto é Horizon, Resident Evil e simulador de corrida, vale. Se você espera um lançamento novo toda semana, não vale agora.
 
+O PS VR2 está em oferta até 24/12: veja as [ofertas de Natal da PlayStation](/posts/playstation-ofertas-natal-ate-24-dezembro-ps-vr2-dualsense-jogos/).
+
 :::veredito
 O PlayStation VR2 é o melhor VR de console pela ficha e pelos reviews, mas só compensa para quem já tem PS5 e acha o aparelho em promoção. Sem isso, espere.
 :::

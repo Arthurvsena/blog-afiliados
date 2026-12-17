@@ -164,6 +164,8 @@ Quer completar a ceia tecnológica? Veja os guias de presente de [fone TWS até 
 
 Na minha leitura, o Havit H2002d é o melhor presente do grupo por juntar nota alta e versatilidade. Se quiser gastar menos, o Logitech G203 resolve com sobra. Natal está perto, então confirme o prazo de entrega na loja antes de fechar.
 
+Para quem quer console e jogos, veja as [ofertas de Natal da PlayStation até 24/12](/posts/playstation-ofertas-natal-ate-24-dezembro-ps-vr2-dualsense-jogos/).
+
 :::veredito
 Havit para quem precisa de áudio, Logitech G203 para quem precisa de mouse. Os dois acertam.
 :::

@@ -19,6 +19,8 @@ tags: ["fone TWS", "Bluetooth", "pareamento", "resetar fone", "Android"]
 capa_frase: "Não conecta? Comece pela bateria"
 compartilhar: "Fone TWS não conecta? Quase nunca é defeito: 7 passos resolvem em 10 minutos, no Android e no iPhone."
 faq:
+  - pergunta: "Por que meu fone bluetooth não conecta?"
+    resposta: "Quase sempre é bateria baixa no fone ou no estojo, Bluetooth desligado, fone ainda ligado a outro aparelho ou pareamento antigo corrompido. Carregue tudo, desligue o Bluetooth dos outros aparelhos, esqueça o fone no celular e pareie de novo. Se continuar, resete o fone."
   - pergunta: "Por que meu fone TWS não conecta no celular?"
     resposta: "As causas mais comuns são bateria baixa no fone ou no estojo, Bluetooth desligado, pareamento antigo corrompido e fone ainda ligado a outro aparelho. Resolver nessa ordem costuma bastar."
   - pergunta: "Como colocar o fone TWS em modo de pareamento?"
@@ -45,7 +47,9 @@ Pense numa chave que parou de abrir a porta. Antes de trocar a fechadura, você 
 - O celular com o Bluetooth ao alcance.
 - Uns 10 minutos. O manual da marca ajuda no reset, porque o gesto muda de modelo para modelo.
 
-## Fone TWS não conecta: o passo a passo
+## Por que meu fone bluetooth não conecta? O passo a passo
+
+Se a pergunta é "por que meu fone bluetooth não conecta", a resposta curta é: bateria baixa, pareamento antigo ou fone preso a outro aparelho. Siga os passos nesta ordem, valem para qualquer fone Bluetooth, não só TWS.
 
 1. **Carregue o fone e o estojo.** Bateria vazia é a causa número um. Segundo o Canaltech, vale conferir também se o estojo está carregando de verdade. Deixe tudo na tomada por alguns minutos antes de testar.
 2. **Ligue o Bluetooth e aproxime o celular.** Desative e ative de novo. Fones com Bluetooth 5.0 ou superior chegam a cerca de 10 metros, mas parede no meio derruba esse alcance.
@@ -87,5 +91,8 @@ Se o fone ainda está na garantia, tente a assistência primeiro. Reset e paream
 :::
 
 ## Veja também
+
+Ainda não escolheu o fone? A lista de [presente de Natal: fone TWS até 200 reais](/posts/presente-natal-fone-tws-ate-200-reais/) mostra quatro opções bem avaliadas.
+
 
 Desconfia da procedência? Veja [como saber se um fone TWS é original](/posts/fone-tws-e-bom-original-como-identificar/).

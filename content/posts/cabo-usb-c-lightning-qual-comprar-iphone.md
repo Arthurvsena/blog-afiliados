@@ -150,6 +150,8 @@ Sim. O Ugreen US171 informa até 480 Mbps, o padrão da Lightning.
 - Se você quer um segundo cabo para casa e trabalho, ou usa o cabo também para sincronizar fotos, vá de {{link:ugreen-us171-usbc-lightning-1m|Ugreen US171}}.
 - Se seu iPhone já é USB-C, nenhum dos dois serve: veja o guia de carregador turbo linkado acima.
 
+Seu iPhone já é USB-C e carrega devagar? Veja [cabo USB-C do iPhone carrega devagar: como saber qual usar](/posts/cabo-usb-c-iphone-carrega-devagar-como-saber-qual-usar/).
+
 :::veredito
 Se o seu iPhone é Lightning, compre qualquer um dos dois: ambos são MFi, de 1 metro e bem avaliados. Só não economize no selo.
 :::

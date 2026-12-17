@@ -7125,10 +7125,11 @@
     "produtos_necessarios": 2,
     "motivo": "Termo real, força 3,78, sem post. Há 5 teclados no CSV; checar quais são brancos antes de escrever.",
     "prioridade": "media",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-01",
     "viral": 3,
-    "viral_motivo": "Busca estável, sem gatilho de data"
+    "viral_motivo": "Busca estável, sem gatilho de data",
+    "post": "teclado-gamer-branco-qual-comprar"
   },
   {
     "id": "tomada-inteligente-intelbras-vale-a-pena",
@@ -7139,10 +7140,11 @@
     "produtos_necessarios": 2,
     "motivo": "Termo real, força 3,78, sem post. Há 2 produtos Intelbras no CSV; linkar tomada-inteligente-alexa-como-configurar.",
     "prioridade": "media",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-01",
     "viral": 2,
-    "viral_motivo": "Nicho estreito, pouco compartilhável"
+    "viral_motivo": "Nicho estreito, pouco compartilhável",
+    "post": "tomada-inteligente-intelbras-vale-a-pena"
   },
   {
     "id": "melhores-carregadores-turbo-tipo-c",
@@ -10072,5 +10074,175 @@
     "criada": "2026-12-16",
     "viral": 3,
     "post": "android-drop-dezembro-2026-gemini-android-auto-tocar-para-compartilhar"
+  },
+  {
+    "id": "muse-meta-voz-portugues-brasil-19-vozes",
+    "titulo": "Muse, da Meta, passa a falar português no Brasil: como usar a voz",
+    "palavra_chave": "muse meta voz português",
+    "secundarias": [
+      "vale a pena usar o muse"
+    ],
+    "fontes_termo": [],
+    "forca": 0.0,
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "Meta (about.fb.com/br) - Muse chega ao Brasil, seção Voz, atualizada em 16/12/2026",
+        "url": "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil"
+      },
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/meta-muse-ganha-voz-em-portugues-no-brasil/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Termo 'vale a pena usar o muse' existe em palavras.json (analises). ATENÇÃO: a página oficial da Meta diz 19 vozes e voz dentro do app, sem chamadas telefônicas e sem citar Nubank/Shopee; o Olhar Digital diz 20 vozes, ligações e Nubank/Shopee 'em breve'. Escrever só o que a Meta diz; tratar o resto como divergência não confirmada. Já existe post da chegada (meta-muse-brasil-agente-ia-gratis-whatsapp): linkar, não repetir.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-17",
+    "viral": 4,
+    "post": "muse-meta-voz-portugues-brasil-19-vozes"
+  },
+  {
+    "id": "gol-vazamento-dados-golpe-whatsapp-taxa-embarque",
+    "titulo": "Gol confirma vazamento e passageiros recebem golpe de falsa taxa de embarque no WhatsApp",
+    "palavra_chave": "golpe gol whatsapp taxa de embarque",
+    "secundarias": [
+      "vazamento de dados gol"
+    ],
+    "fontes_termo": [],
+    "forca": 0.0,
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Gol - Aviso aos clientes: golpe no WhatsApp",
+        "url": "https://www.voegol.com.br/w/sobre-a-gol/imprensa/golpe-whatsapp-aviso-aos-clientes"
+      },
+      {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/gol-sofre-ataque-cibernetico-hacker-acessou-cpf-de-clientes/"
+      },
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/15/seguranca/passageiros-da-gol-recebem-cobrancas-falsas-pelo-whatsapp-apos-vazamento-de-dados/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Assunto de golpe/WhatsApp afeta muita gente em época de viagem de fim de ano. Fatos: acesso não autorizado identificado em 10/12 (Olhar), dados expostos (nome, CPF, nascimento, telefone, e-mail, localizador), Gol diz que não cobra taxa por WhatsApp/SMS, sem dados bancários afetados. Não afirmar quantos foram atingidos (Gol não informou). Termo livre (sem termo em palavras.json). Já há posts de golpe de Pix: linkar.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-17",
+    "viral": 5,
+    "post": "gol-vazamento-dados-golpe-whatsapp-taxa-embarque"
+  },
+  {
+    "id": "gemini-titanium-google-ia-falhas-seguranca-nao-chega-ao-publico",
+    "titulo": "Gemini Titanium: IA do Google acha falhas de segurança, mas não é para o público",
+    "palavra_chave": "gemini titanium",
+    "secundarias": [
+      "google ia seguranca falhas"
+    ],
+    "fontes_termo": [],
+    "forca": 0.0,
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "Google (blog) - Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      },
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/google-lanca-gemini-titanium-ia-especializada-em-encontrar-falhas-de-seguranca/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Lançamento do dia, fonte primária. Acesso restrito a organizações aprovadas (programa Fairwind Beacon), não está no app Gemini; Brasil não citado. Números (100+ zero-days em 48h, 140 falhas no Chromium, benchmarks) são do próprio Google: atribuir. Já há posts Gemini 4 Neon/Carbon: linkar. Confirmar o blog do Google antes de publicar (abrir a página).",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-17",
+    "viral": 3,
+    "post": "gemini-titanium-google-ia-falhas-seguranca-nao-chega-ao-publico"
+  },
+  {
+    "id": "playstation-ofertas-natal-ate-24-dezembro-ps-vr2-dualsense-jogos",
+    "titulo": "PlayStation: ofertas de Natal valem até 24/12, com PS VR2 e jogos físicos em desconto",
+    "palavra_chave": "playstation ofertas natal",
+    "secundarias": [
+      "playstation jogos",
+      "playstation vr2"
+    ],
+    "fontes_termo": [],
+    "forca": 0.0,
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Olhar Digital - ofertas de Natal PlayStation (16/12/2026)",
+        "url": "https://olhardigital.com.br/2026/12/16/games-e-consoles/playstation-ofertas-natal-2026-jogos-ps5-ps4-acessorios/"
+      },
+      {
+        "nome": "Omelete - campanha PlayStation, descontos em jogos e acessórios",
+        "url": "https://www.omelete.com.br/games/playstation-anuncia-ofertar-black-friday-com-descontos-de-ate-74-jogos-e-acessorios"
+      },
+      {
+        "nome": "Critical Hits - campanha até 24 de dezembro",
+        "url": "https://criticalhits.com.br/ofertas/playstation-anuncia-ofertas-de-black-friday-no-brasil-ate-24-de-dezembro/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Termos 'playstation' (2,22) e 'playstation vr2' (2,19) em palavras.json. Fonte primária (blog PlayStation Brasil) NÃO localizada: o redator deve abrir o blog/página de ofertas da PlayStation Brasil antes de publicar; sem confirmar, escrever com preços como 'sugeridos pela fabricante, variam por loja'. Campanha é a mesma da Black Friday estendida até 24/12 (VR2 R$ 3.499,90 -> R$ 2.799,90 segundo Olhar e Omelete). Só mídia física. Prazo curto: publicar hoje e linkar o guia de presente gamer.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-17",
+    "viral": 4,
+    "post": "playstation-ofertas-natal-ate-24-dezembro-ps-vr2-dualsense-jogos"
+  },
+  {
+    "id": "cabo-usb-c-iphone-carrega-devagar-como-saber-qual-usar",
+    "titulo": "Cabo USB-C do iPhone: qual serve, como saber se carrega rápido e o que fazer se não carrega",
+    "palavra_chave": "cabo usb c iphone",
+    "secundarias": [
+      "cabo usb c iphone 15",
+      "cabo usb c apple"
+    ],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 4.14,
+    "editoria": "tutoriais",
+    "fontes": [],
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Termo com Google e Mercado Livre, força 4,14, sem post próprio (só o guia cabo-usb-c-lightning). Aposta 3 da semana e mural #191 (tutorial de defeito). Passo a passo: conferir porta, cabo certo, selo, teste com outro cabo/carregador, limpar a porta. Linkar cabo-usb-c-lightning-qual-comprar-iphone e carregador-usb-c-apple-qual-comprar; sem preço no texto.",
+    "status": "publicada",
+    "prioridade": "hoje",
+    "criada": "2026-12-17",
+    "viral": 3,
+    "post": "cabo-usb-c-iphone-carrega-devagar-como-saber-qual-usar"
+  },
+  {
+    "id": "fone-tws-um-lado-mais-baixo-que-o-outro-como-resolver",
+    "titulo": "Fone TWS com um lado mais baixo que o outro: como resolver",
+    "palavra_chave": "fone tws um lado mais baixo que o outro",
+    "secundarias": [
+      "fone tws só conecta um lado"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.58,
+    "editoria": "tutoriais",
+    "fontes": [],
+    "tipo": "tutorial",
+    "produtos_necessarios": 0,
+    "motivo": "Termo real do Google (1,58) sem post. Mural #191 e aposta 3: tutorial de defeito de fone (fone TWS foi a maior página fora da home). Passos: limpar, redefinir/reparear, balanço de áudio do celular, atualizar app/firmware, quando é defeito ou falsificado. Linkar fone-tws-nao-conecta, fone-tws-so-funciona-um-lado e fone-tws-e-bom-original-como-identificar.",
+    "status": "pendente",
+    "prioridade": "hoje",
+    "criada": "2026-12-17",
+    "viral": 3
   }
 ]

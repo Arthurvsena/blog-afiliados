@@ -137,3 +137,5 @@ Vale para abajur, ventilador pequeno e rotinas simples, desde que a amperagem es
 ## Para decidir
 
 Decidiu comprar? Veja [quais tomadas inteligentes compatíveis com Alexa escolher](/posts/melhores-tomadas-inteligentes-alexa/).
+
+Quer um modelo nacional? Veja a [tomada inteligente Intelbras ETS 1001](/posts/tomada-inteligente-intelbras-vale-a-pena/).

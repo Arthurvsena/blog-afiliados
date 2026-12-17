@@ -78,6 +78,8 @@ A Meta fala em planos de assinatura para recursos extras, mas não detalhou aqui
 
 Eu não conectaria conta bancária nem e-mail de trabalho de cara. Veja se o agente acerta o básico antes de liberar mais.
 
+Novidade de 16/12: [Muse ganha voz em português, com 19 vozes](/posts/muse-meta-voz-portugues-brasil-19-vozes/).
+
 :::veredito
 Vale experimentar, mas com a mão no freio: é grátis e o risco é baixo se a aprovação manual ficar ligada.
 :::
