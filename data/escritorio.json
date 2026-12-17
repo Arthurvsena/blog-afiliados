@@ -10,8 +10,8 @@
       "tarefa": "Achei 4 notícias com fonte (Steam, Claude Duet, Windows 11, Android Drop); celular ficou sem pauta confirmada."
     },
     "curador": {
-      "status": "ocioso",
-      "tarefa": "Não fui chamado: cada subnicho tem 3+ produtos ativos e as sugestões anteriores seguem esperando o dono."
+      "status": "ok",
+      "tarefa": "Cadastrei 10 produtos com link: 3 teclados brancos Redragon e 1 controle 8BitDo (gamer), 3 tomadas Intelbras e 1 controle Positivo (casa) e 2 carregadores Motorola."
     },
     "redator": {
       "status": "ok",
@@ -81,11 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-06",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
-    },
     {
       "data": "2026-12-06",
       "agente": "seg_roteirista",
@@ -380,6 +375,11 @@
       "data": "2026-12-17",
       "agente": "analista",
       "texto": "Sem visitas de 16/12 (Cloudflare pede login, 3º dia). Google 15/12: 1 clique, 44 impressões; 7 dias: 4 cliques"
+    },
+    {
+      "data": "2026-12-17",
+      "agente": "curador",
+      "texto": "Cadastrei 10 produtos com link: 3 teclados brancos Redragon e 1 controle 8BitDo (gamer), 3 tomadas Intelbras e 1 controle Positivo (casa) e 2 carregadores Motorola."
     }
   ]
 }

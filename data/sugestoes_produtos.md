@@ -2,6 +2,16 @@
 
 O curador escreve aqui os produtos que vale cadastrar em data/produtos.csv.
 
+## Cadastro de 2026-12-17 (Chrome, ML conferido)
+
+Lido no ML hoje (nota, avaliações e loja na página do produto). Preço só no CSV.
+- ✅ Teclado branco: Redragon Lakshmi K606R branco (4,9 com 2.803, loja Redragon), Redragon Kumara Pro magnético branco K552W-RGB-PRO (4,8 com 769) e Redragon Draconic K530W-RGB-PRO 60% branco (4,9 com 387). Destrava "teclado gamer branco".
+- ✅ Tomada Intelbras: ETS 1001 Izy 10 A (4,9 com 250, antes 106), ETS 2001 com 1 tecla (4,9 com 732, vendido pelo Mercado Livre) e ETS 1002 dupla (4,9 com 297). Destrava "tomada inteligente Intelbras". ❌ ETW 1001 (5,0 com 6), ETW 1001+ 20 A (5,0 com 5) e ETW 1011 (4,9 com 125): abaixo de 200.
+- ✅ Motorola (loja oficial): TurboPower 18 W com cabo USB-C (4,8 com 548) e TurboPower 33 W USB-C (4,8 com 246), ambos com Anatel. ❌ 68 W (173), 30 W G75 (56), 20 W (63).
+- ✅ Controle 8BitDo Ultimate 2C Bluetooth (4,9 com 3.474; vendedor Good Vision; Windows e Android, com vibração). Xbox segue não confirmado.
+- ✅ Smart Controle Positivo Casa Inteligente (4,8 com 814, loja oficial Positivo, Anatel, universal com comando de voz). A ficha do ML não cita Wi-Fi nem infravermelho: confira antes de afirmar no texto. O "Smart Controle Universal Wi-Fi" de R$ 119 de outro vendedor tem 2 avaliações.
+- Pendentes: Pollux branco, roteador/repetidor TP-Link (sem subnicho), EWS 301.
+
 ## Sugestões de 2026-12-15 (reunião semanal; sem verificação nova)
 
 Nesta execução não abri anúncio do ML nem página de fabricante; nada novo foi confirmado, então não há linha de CSV nova. Valem as linhas de 12-11, 12-08, 12-04 e 12-01 abaixo (teclado branco, tomada Intelbras, Motorola, roteador/repetidor, controle universal, 8BitDo). Nota, avaliações e preço do ML seguem NÃO conferidos. Guias de presente (até R$ 150 e gamer): usar só produtos `ativo=sim` já no CSV (fones TWS, caixas, power banks, mouses e headsets gamer); não falta produto novo para escrevê-los.

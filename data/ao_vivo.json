@@ -1,8 +1,3 @@
 {
-  "agentes": {
-    "curador": {
-      "desde": "2026-12-17T06:14:06-03:00",
-      "tarefa": "Cadastrando produtos no ML"
-    }
-  }
+  "agentes": {}
 }
