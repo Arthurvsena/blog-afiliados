@@ -50,12 +50,12 @@
       "tarefa": "Visitas do blog de 16/12 não lidas: o Cloudflare pediu login no Chrome do dono (3º dia). Ele precisa entrar em dash.cloudflare.com entre 00:00 e 08:00. Google 15/12: 1 clique em 44 impressões (tutorial de toque fantasma); canal: 2.122 views em 28 dias."
     },
     "seg_animador": {
-      "status": "ok",
-      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: lampada-piscando-bocal tomada-estalo-faisca "
+      "status": "erro",
+      "tarefa": "Não consegui montar o vídeo hoje (veja o log do Actions)"
     },
     "seg_narrador": {
-      "status": "ok",
-      "tarefa": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+      "status": "ocioso",
+      "tarefa": "Sem vídeo para narrar hoje"
     },
     "seg_roteirista": {
       "status": "erro",
@@ -81,11 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-06",
-      "agente": "seg_roteirista",
-      "texto": "Escrevi 10 roteiros novos do Segura Aí 3D"
-    },
     {
       "data": "2026-12-06",
       "agente": "seg_publicador",
@@ -380,6 +375,11 @@
       "data": "2026-12-17",
       "agente": "curador",
       "texto": "Cadastrei 10 produtos com link: 3 teclados brancos Redragon e 1 controle 8BitDo (gamer), 3 tomadas Intelbras e 1 controle Positivo (casa) e 2 carregadores Motorola."
+    },
+    {
+      "data": "2026-12-17",
+      "agente": "seg_animador",
+      "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
     }
   ]
 }
