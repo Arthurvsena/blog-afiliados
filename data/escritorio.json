@@ -370,6 +370,11 @@
       "data": "2026-12-17",
       "agente": "roteirista",
       "texto": "Escrevi o Short do ChatGPT Plus e o longo da bateria Eve 100C, sem afirmar o que ninguém testou."
+    },
+    {
+      "data": "2026-12-18",
+      "agente": "seg_animador",
+      "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
     }
   ]
 }
