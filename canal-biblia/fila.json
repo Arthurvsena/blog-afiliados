@@ -486,11 +486,17 @@
   },
   {
    "slug": "a-casa-sobre-a-rocha",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-18",
+   "release": "biblia-2026-12-18",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "raabe-e-os-espias",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-18",
+   "release": "biblia-2026-12-18",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "a-mulher-adultera",
