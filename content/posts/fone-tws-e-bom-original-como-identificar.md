@@ -112,6 +112,8 @@ Antes de abrir devolução, tente o passo a passo de [fone TWS não conecta](/po
 - Milhares de avaliações, e as ruins lidas.
 - Nada de promessa que o preço não sustenta.
 
+Um lado mais baixo que o outro não prova falsificação; antes, siga [o passo a passo para equilibrar o som do fone TWS](/posts/fone-tws-um-lado-mais-baixo-que-o-outro-como-resolver/).
+
 :::veredito
 Fone TWS é bom quando a marca é real e o vendedor também. Na dúvida, o QCY T13 é a compra mais segura pela ficha e pelas avaliações.
 :::

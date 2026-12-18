@@ -89,3 +89,5 @@ O fone nem conecta? Siga [fone TWS não conecta: 7 passos](/posts/fone-tws-nao-c
 
 
 Desconfia da procedência? Veja [como saber se um fone TWS é original](/posts/fone-tws-e-bom-original-como-identificar/).
+
+Um lado soa mais baixo que o outro? Veja [fone TWS um lado mais baixo que o outro: como resolver](/posts/fone-tws-um-lado-mais-baixo-que-o-outro-como-resolver/).

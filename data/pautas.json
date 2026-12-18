@@ -10240,9 +10240,320 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Termo real do Google (1,58) sem post. Mural #191 e aposta 3: tutorial de defeito de fone (fone TWS foi a maior página fora da home). Passos: limpar, redefinir/reparear, balanço de áudio do celular, atualizar app/firmware, quando é defeito ou falsificado. Linkar fone-tws-nao-conecta, fone-tws-so-funciona-um-lado e fone-tws-e-bom-original-como-identificar.",
-    "status": "pendente",
+    "status": "publicada",
     "prioridade": "hoje",
     "criada": "2026-12-17",
-    "viral": 3
+    "viral": 3,
+    "post": "fone-tws-um-lado-mais-baixo-que-o-outro-como-resolver"
+  },
+  {
+    "id": "xbox-app-pc-rust-abre-1-7-segundo-xbox-labs-como-testar",
+    "titulo": "Novo app do Xbox para PC abre em 1,7 segundo: como testar o Xbox Labs",
+    "palavra_chave": "app xbox pc",
+    "secundarias": [],
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/"
+      },
+      {
+        "nome": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/it-boots-in-under-two-seconds-xbox-ceo-applauds-new-rust-powered-xbox-pc-app"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/novo-app-do-xbox-para-pc-abre-em-17s-e-usa-70-menos-memoria-veja-como-testar/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Prévia para Insiders (Xbox Insider Hub > Xbox Labs); inclui passo a passo e aviso de que 1,7 s é abertura do app, não de jogos. Anúncio de Asha Sharma em 14/12.",
+    "status": "publicada",
+    "prioridade": "hoje",
+    "criada": "2026-12-18",
+    "viral": 2,
+    "post": "xbox-app-pc-rust-abre-1-7-segundo-xbox-labs-como-testar"
+  },
+  {
+    "id": "lg-ultragear-ai-25g590b-monitor-1000hz-brasil",
+    "titulo": "LG lança no Brasil monitor gamer Full HD de 1000 Hz: o que é o UltraGear AI 25G590B",
+    "palavra_chave": "monitor 1000hz",
+    "secundarias": [
+      "monitor gamer lg ultragear"
+    ],
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "LG Brasil (página do produto)",
+        "url": "https://www.lg.com/br/monitores/monitores-ultragear/25g590b-b/"
+      },
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/17/games-e-consoles/lg-ultragear-monitor-gamer-1000hz-brasil/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Lançamento no Brasil (17/12): 24,5 pol., IPS, 1 ms, G-SYNC/FreeSync, DP 2.1. Preço não divulgado; explicar para quem 1000 Hz faz sentido. Citar 'primeiro do mundo' como afirmação da LG.",
+    "status": "publicada",
+    "prioridade": "hoje",
+    "criada": "2026-12-18",
+    "viral": 3,
+    "post": "lg-ultragear-ai-25g590b-monitor-1000hz-brasil"
+  },
+  {
+    "id": "google-anuncios-respostas-ia-busca-brasil-ai-overviews-modo-ia",
+    "titulo": "Google vai mostrar anúncios nas respostas de IA da Busca no Brasil: o que muda",
+    "palavra_chave": "anúncios google modo ia",
+    "secundarias": [
+      "ai overviews brasil anúncios"
+    ],
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "Google (blog Brasil, anúncios no Modo IA)",
+        "url": "https://blog.google/intl/pt-br/produtos/estamos-expandindo-os-anuncios-no-modo-ia-para-novos-mercados/"
+      },
+      {
+        "nome": "Search Engine Roundtable",
+        "url": "https://seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html"
+      },
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/17/internet-e-redes-sociais/google-levara-anuncios-para-respostas-de-ia-na-busca-do-brasil/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Anunciado por Dan Taylor (Google Ads) em 16/12: AI Overviews e Modo IA no Brasil e México; previsto para o 4º tri. Afeta todo usuário e quem tem site. Datas de início e idioma não confirmados; não afirmar além disso.",
+    "status": "publicada",
+    "prioridade": "hoje",
+    "criada": "2026-12-18",
+    "viral": 3,
+    "post": "google-anuncios-respostas-ia-busca-brasil-ai-overviews-modo-ia"
+  },
+  {
+    "id": "youtube-premium-feeds-personalizados-modo-rua-ask-music-brasil",
+    "titulo": "YouTube Premium ganha feeds personalizados, Modo Rua no iPhone e Ask Music: o que chega ao Brasil",
+    "palavra_chave": "youtube premium novidades",
+    "secundarias": [
+      "youtube feeds personalizados"
+    ],
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/apps/youtube-premium-ganha-feeds-personalizados-modo-rua-no-iphone-e-mais-recursos/"
+      },
+      {
+        "nome": "Windows Report",
+        "url": "https://windowsreport.com/youtube-premium-gets-six-new-features-across-devices-including-custom-app-icons-tv-queues-and-ask-music/"
+      },
+      {
+        "nome": "Ajuda do YouTube (feeds personalizados)",
+        "url": "https://support.google.com/youtube/answer/17081258?hl=en"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Seis novidades anunciadas em 15/12 (feeds com até 8, Modo Rua no iOS, ícones, fila na TV, velocidade automática, Ask Music). Ajuda do YouTube ainda diz feeds só em inglês nos EUA: deixar claro o que não está confirmado no Brasil.",
+    "status": "publicada",
+    "prioridade": "hoje",
+    "criada": "2026-12-18",
+    "viral": 4,
+    "post": "youtube-premium-novidades-feeds-modo-rua-ask-music-brasil"
+  },
+  {
+    "id": "samsung-ufs-5-0-memoria-celular-10-8-gbs-galaxy-s27-o-que-e",
+    "titulo": "Samsung UFS 5.0: o que é a nova memória de celular com até 10,8 GB/s e quando chega",
+    "palavra_chave": "ufs 5.0",
+    "secundarias": [
+      "armazenamento celular ufs"
+    ],
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Samsung Newsroom (CES Innovation Awards 2027)",
+        "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai"
+      },
+      {
+        "nome": "CES (CTA)",
+        "url": "https://www.ces.tech/ces-innovation-awards/2027/ufs-50/"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/smartphone/samsung-e-premiada-por-invencao-que-vai-deixar-celulares-mais-rapidos-em-2027/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Samsung cita leitura de até 10,8 GB/s, escrita 9,5 GB/s, 40% menos consumo, até 1 TB. Samsung não confirmou quais celulares usarão nem quando; Galaxy S27 é só rumor, não afirmar.",
+    "status": "pendente",
+    "prioridade": "normal",
+    "criada": "2026-12-18",
+    "viral": 2
+  },
+  {
+    "id": "fone-tws-anc-cancelamento-de-ruido-vale-a-pena-qual-escolher",
+    "titulo": "Fone TWS com ANC: o que o cancelamento de ruído faz de verdade e qual escolher",
+    "palavra_chave": "fone tws anc",
+    "secundarias": [],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 3.17,
+    "subnicho": "fones-caixas-bluetooth",
+    "tipo": "guia",
+    "produtos_necessarios": 0,
+    "motivo": "Google e ML, força 3,17, sem post próprio para 'anc'. Ligar ao post de cancelamento de ruído e aos cards qcy-t13-anc e jbl-tune-buds-2 só se o CSV confirmar ANC.",
+    "status": "pendente",
+    "criada": "2026-12-18"
+  },
+  {
+    "id": "review-power-bank-baseus-bipow2-pro-20000",
+    "titulo": "Power bank Baseus 20.000 mAh (Bipow 2 Pro): vale a pena?",
+    "palavra_chave": "power bank baseus",
+    "secundarias": [],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 3.26,
+    "subnicho": "power-banks-carregadores",
+    "tipo": "review",
+    "produtos_necessarios": 1,
+    "motivo": "Marca com força 3,26 nos dois buscadores, nenhum post. Produto baseus-bipow2-pro-20000 ativo.",
+    "status": "publicada",
+    "criada": "2026-12-18",
+    "post": "review-power-bank-baseus-bipow2-pro-20000"
+  },
+  {
+    "id": "ugreen-nexode-30w-ou-45w-qual-comprar",
+    "titulo": "Carregador USB-C Ugreen Nexode: 30W ou 45W, qual comprar",
+    "palavra_chave": "carregador usb c ugreen",
+    "secundarias": [
+      "carregador usb c baseus"
+    ],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 2.73,
+    "subnicho": "power-banks-carregadores",
+    "tipo": "comparativo",
+    "produtos_necessarios": 2,
+    "motivo": "Cauda longa de marca, força 2,73. ugreen-nexode-30w-cd226 e ugreen-nexode-45w-2c ativos. Não afirmar compatibilidade sem checar o CSV.",
+    "status": "publicada",
+    "criada": "2026-12-18",
+    "post": "ugreen-nexode-30w-ou-45w-qual-comprar"
+  },
+  {
+    "id": "power-bank-inducao-sem-fio-vale-a-pena",
+    "titulo": "Power bank por indução: carrega sem cabo e vale a pena?",
+    "palavra_chave": "power bank inducao",
+    "secundarias": [],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 2.87,
+    "subnicho": "power-banks-carregadores",
+    "tipo": "guia",
+    "produtos_necessarios": 0,
+    "motivo": "Termo sem cobertura, força 2,87 em Google e ML. Guia de decisão (velocidade, aquecimento, quando prefere cabo) levando aos posts de power bank.",
+    "status": "pendente",
+    "criada": "2026-12-18"
+  },
+  {
+    "id": "controle-nintendo-switch-pc-celular-8bitdo-qual-comprar",
+    "titulo": "Controle para Nintendo Switch, PC e celular: quando o 8BitDo Ultimate 2C vale a pena",
+    "palavra_chave": "nintendo switch controle",
+    "secundarias": [],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 2.19,
+    "subnicho": "acessorios-gamer",
+    "tipo": "guia",
+    "produtos_necessarios": 0,
+    "motivo": "Termo sem post. Cadastrado em 17/12: 8bitdo-ultimate-2c-bluetooth. Conferir no CSV e na página oficial a compatibilidade antes de afirmar.",
+    "status": "pendente",
+    "criada": "2026-12-18"
+  },
+  {
+    "id": "review-tomada-inteligente-positivo-smart-plug-max-16a",
+    "titulo": "Tomada inteligente Positivo Smart Plug Max 16A: vale a pena?",
+    "palavra_chave": "tomada inteligente positivo",
+    "secundarias": [
+      "tomada inteligente alexa positivo"
+    ],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 2.8,
+    "subnicho": "casa-inteligente",
+    "tipo": "review",
+    "produtos_necessarios": 1,
+    "motivo": "Força 2,8, sem post próprio. Produto positivo-smart-plug-max-16a ativo.",
+    "status": "pendente",
+    "criada": "2026-12-18"
+  },
+  {
+    "id": "fone-bluetooth-esportivo-corrida-academia-o-que-olhar",
+    "titulo": "Fone bluetooth esportivo: o que olhar para corrida e academia",
+    "palavra_chave": "fone bluetooth esportivo",
+    "secundarias": [],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 2.3,
+    "subnicho": "fones-caixas-bluetooth",
+    "tipo": "guia",
+    "produtos_necessarios": 0,
+    "motivo": "Termo sem cobertura nos dois buscadores. Foco em IPX, encaixe e bateria, sem inventar especificação de produto.",
+    "status": "pendente",
+    "criada": "2026-12-18"
+  },
+  {
+    "id": "mi-band-tem-gps-qual-modelo-xiaomi",
+    "titulo": "Mi Band tem GPS? Quais modelos usam o do celular e quais têm o próprio",
+    "palavra_chave": "mi band gps",
+    "secundarias": [
+      "mi band com gps"
+    ],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 2.3,
+    "subnicho": "smartwatches-smartbands",
+    "tipo": "guia",
+    "produtos_necessarios": 0,
+    "motivo": "Pergunta direta de busca. Checar a página oficial da Xiaomi de cada modelo antes de escrever; ligar ao Smart Band 10 e ao smartwatch com GPS.",
+    "status": "pendente",
+    "criada": "2026-12-18"
+  },
+  {
+    "id": "mi-band-original-como-identificar-falsa",
+    "titulo": "Mi Band original: como identificar uma falsificada",
+    "palavra_chave": "mi band original",
+    "secundarias": [
+      "mi band global"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 2.0,
+    "subnicho": "smartwatches-smartbands",
+    "tipo": "guia",
+    "produtos_necessarios": 0,
+    "motivo": "Intenção de compra, dá segurança antes do clique no ML. Só dicas verificáveis em fonte oficial (app, selo, vendedor oficial).",
+    "status": "pendente",
+    "criada": "2026-12-18"
   }
 ]

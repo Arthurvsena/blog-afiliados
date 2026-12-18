@@ -138,6 +138,8 @@ Veja o preço atual de cada um no Mercado Livre: ele muda bastante na semana da 
 - Se você fala muito ao telefone e quer bateria longa, vá de {{link:qcy-t13|ver o preço do QCY T13 ENC}}.
 - Se você joga no celular, vá de {{link:havit-tw969-lite|ver o preço do Havit TW969 Lite}}.
 
+Som desigual entre os lados? Veja [fone TWS um lado mais baixo que o outro](/posts/fone-tws-um-lado-mais-baixo-que-o-outro-como-resolver/).
+
 Quer comprar o primeiro? Veja o [melhor fone TWS até 200 reais para presente de Natal](/posts/presente-natal-fone-tws-ate-200-reais/).
 
 :::veredito

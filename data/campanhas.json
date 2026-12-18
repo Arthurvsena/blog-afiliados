@@ -85,7 +85,13 @@
         "lista",
         "fim_post",
         "ofertas"
-      ]
+      ],
+      "banners": {
+        "faixa": "banners/ano-novo-2026-faixa.jpg",
+        "faixa-m": "banners/ano-novo-2026-faixa-m.jpg",
+        "card": "banners/ano-novo-2026-card.jpg",
+        "quadrado": "banners/ano-novo-2026-quadrado.jpg"
+      }
     }
   ],
   "cupons_avulsos": []

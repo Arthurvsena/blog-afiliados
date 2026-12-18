@@ -2,6 +2,118 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-18 · YouTube Premium novidades: feeds, Modo Rua e Ask Music
+Link: https://nexustechai.com.br/posts/youtube-premium-novidades-feeds-modo-rua-ask-music-brasil/
+- WhatsApp: O YouTube Premium ganhou 6 novidades, mas os feeds personalizados, por enquanto, só funcionam em inglês nos EUA. O resto ainda não tem data no Brasil. Antes de procurar o botão: https://nexustechai.com.br/posts/youtube-premium-novidades-feeds-modo-rua-ask-music-brasil/
+- X: YouTube Premium ganhou 6 novidades (feeds, Modo Rua no iPhone, Ask Music). Só os feeds têm limite oficial: inglês nos EUA. Para o Brasil, ainda sem data. https://nexustechai.com.br/posts/youtube-premium-novidades-feeds-modo-rua-ask-music-brasil/
+- Instagram (legenda): O YouTube Premium ganhou 6 novidades.
+Mas o botão pode não aparecer no seu app.
+Os feeds personalizados, por ora, só em inglês nos EUA.
+Veja o que está confirmado e o que é dúvida no Brasil.
+#youtubepremium #youtube #tecnologia
+Link na bio.
+- TikTok/Reels (roteiro de 20 s): Seu YouTube Premium ganhou novidade, mas talvez você não veja. (2 s)
+1) São 6 recursos: feeds, Modo Rua no iPhone, ícones, fila na TV, velocidade automática e Ask Music.
+2) Os feeds personalizados, por enquanto, só em inglês nos EUA.
+3) O YouTube diz que a liberação é gradual, sem data para o Brasil.
+Chamada: lista completa no link da bio.
+
+## 2026-12-18 · Monitor 1000hz da LG chega ao Brasil: UltraGear AI 25G590B
+Link: https://nexustechai.com.br/posts/lg-ultragear-ai-25g590b-monitor-1000hz-brasil/
+- WhatsApp: A LG colocou no Brasil um monitor de 1000 Hz (UltraGear AI 25G590B). O preço não saiu, e seu PC precisa entregar 1000 quadros por segundo para aproveitar: https://nexustechai.com.br/posts/lg-ultragear-ai-25g590b-monitor-1000hz-brasil/
+- X: A LG tem página no Brasil para o UltraGear AI 25G590B: Full HD, IPS, 1000 Hz nativos. Preço não divulgado. Seu PC precisa render 1000 quadros por segundo para aproveitar. https://nexustechai.com.br/posts/lg-ultragear-ai-25g590b-monitor-1000hz-brasil/
+- Instagram (legenda): 1000 quadros por segundo numa tela só.
+A LG lançou no Brasil o UltraGear AI 25G590B, Full HD, IPS e 1 ms.
+O preço não foi divulgado.
+E o seu PC precisa acompanhar para valer a pena.
+#monitorgamer #lg #games
+Link na bio.
+- TikTok/Reels (roteiro de 20 s): Um monitor de 1000 Hz chegou ao Brasil. (2 s)
+1) É o LG UltraGear AI 25G590B: Full HD, IPS, 1 ms.
+2) O "primeiro do mundo" é afirmação da LG, e o preço não saiu.
+3) Seu PC precisa entregar 1000 quadros por segundo para aproveitar.
+Chamada: ficha completa no link da bio.
+
+## 2026-12-18 · Anúncios Google Modo IA no Brasil: o que muda na busca
+Link: https://nexustechai.com.br/posts/google-anuncios-respostas-ia-busca-brasil-ai-overviews-modo-ia/
+- WhatsApp: O Google vai pôr anúncios dentro das respostas de IA da busca no Brasil (Modo IA e AI Overviews). A data de início ainda não foi confirmada. O que muda para quem pesquisa: https://nexustechai.com.br/posts/google-anuncios-respostas-ia-busca-brasil-ai-overviews-modo-ia/
+- X: O Google confirmou anúncios no Modo IA e nos AI Overviews para o Brasil e o México. Data de início e idioma ainda não foram confirmados. https://nexustechai.com.br/posts/google-anuncios-respostas-ia-busca-brasil-ai-overviews-modo-ia/
+- Instagram (legenda): A resposta da IA do Google vai ter anúncio no Brasil.
+Vale para o Modo IA e para os AI Overviews.
+Quem avisou foi o vice-presidente de anúncios do Google, em 16 de dezembro.
+A data de início ainda não saiu.
+#google #inteligenciaartificial #busca
+Link na bio.
+- TikTok/Reels (roteiro de 20 s): A IA do Google vai passar a mostrar anúncio na resposta. (2 s)
+1) O Google confirmou anúncios no Modo IA e nos AI Overviews no Brasil.
+2) Formatos em teste incluem quadros patrocinados e recomendações de produtos.
+3) Data de início e idioma ainda não foram confirmados.
+Chamada: o que muda na sua busca no link da bio.
+
+## 2026-12-18 · App Xbox PC abre em 1,7 s com Rust: veja como testar
+Link: https://nexustechai.com.br/posts/xbox-app-pc-rust-abre-1-7-segundo-xbox-labs-como-testar/
+- WhatsApp: A Microsoft reescreveu o app do Xbox para PC em Rust e diz que ele abre em 1,7 s. Atenção: é o app, não os jogos, e a prévia é só para Insiders: https://nexustechai.com.br/posts/xbox-app-pc-rust-abre-1-7-segundo-xbox-labs-como-testar/
+- X: O app Xbox PC em Rust abre em 1,7 s e usa até 70% menos memória, segundo a Microsoft. É medição da empresa, e só Insiders testam por enquanto. https://nexustechai.com.br/posts/xbox-app-pc-rust-abre-1-7-segundo-xbox-labs-como-testar/
+- Instagram (legenda): O app do Xbox para PC agora abre em 1,7 segundo.
+Mas o tempo é de abertura do app, não dos jogos.
+A medição é da Microsoft, num ASUS ROG Ally X20.
+A prévia é só para quem é Xbox Insider.
+#xbox #pcgamer #games
+Link na bio.
+- TikTok/Reels (roteiro de 20 s): O app do Xbox no PC ficou muito mais rápido? (2 s)
+1) Reescrito em Rust, abre em 1,7 s, segundo a Microsoft.
+2) A empresa fala em até 70% menos memória, mas são testes internos.
+3) Só abre o app mais rápido: o jogo continua dependendo de SSD e placa de vídeo.
+Chamada: como testar no link da bio.
+
+## 2026-12-18 · Fone TWS um lado mais baixo que o outro: como resolver
+Link: https://nexustechai.com.br/posts/fone-tws-um-lado-mais-baixo-que-o-outro-como-resolver/
+- WhatsApp: Seu fone Bluetooth está com um lado mais baixo que o outro? Quase sempre não é defeito: é sujeira na grade ou balanço de áudio do celular. São 6 passos: https://nexustechai.com.br/posts/fone-tws-um-lado-mais-baixo-que-o-outro-como-resolver/
+- X: Fone TWS com um lado mais baixo? Quase sempre é sujeira na grade, balanço de áudio torto no celular ou fones dessincronizados, não defeito. 6 passos: https://nexustechai.com.br/posts/fone-tws-um-lado-mais-baixo-que-o-outro-como-resolver/
+- Instagram (legenda): Um lado do fone mais baixo que o outro?
+Antes de culpar o fone, limpe a grade e confira o balanço de áudio do celular.
+Se não resolver, reseta o par.
+São 6 passos, e o post mostra como saber se é defeito.
+#fonebluetooth #tws #dicasdetecnologia
+Link na bio.
+- TikTok/Reels (roteiro de 20 s): Fone com um lado mais baixo? Talvez não seja defeito. (2 s)
+1) Limpe a grade com cotonete seco e escova macia.
+2) Deixe o balanço de áudio do celular no meio.
+3) Resete o par de fones.
+Chamada: os 6 passos completos no link da bio.
+
+## 2026-12-18 · Power bank Baseus 20.000 mAh (Bipow 2 Pro): vale a pena?
+Link: https://nexustechai.com.br/posts/review-power-bank-baseus-bipow2-pro-20000/
+- WhatsApp: Power bank Baseus Bipow 2 Pro: 20.000 mAh com cabo USB-C na própria carcaça e visor digital. Bom para celular e fones, fraco para notebook (22,5 W): https://nexustechai.com.br/posts/review-power-bank-baseus-bipow2-pro-20000/
+- X: Baseus Bipow 2 Pro: 20.000 mAh, cabo USB-C integrado, visor digital e 22,5 W. Serve para celular e tablet, não para notebook. Para quem é, no post: https://nexustechai.com.br/posts/review-power-bank-baseus-bipow2-pro-20000/
+- Instagram (legenda): Power bank sem cabo solto na mochila.
+O Baseus Bipow 2 Pro tem 20.000 mAh e cabo USB-C na carcaça.
+Carrega até 3 aparelhos, mas a saída é de 22,5 W: notebook fica fora.
+Veja para quem vale.
+#powerbank #baseus #tecnologia
+Link na bio.
+- TikTok/Reels (roteiro de 20 s): Power bank que já vem com cabo. (2 s)
+1) Baseus Bipow 2 Pro: 20.000 mAh e cabo USB-C na carcaça.
+2) Visor digital e até 3 aparelhos, segundo o anúncio.
+3) Só 22,5 W: bom para celular, fraco para notebook.
+Chamada: análise completa no link da bio.
+
+## 2026-12-18 · Carregador USB-C Ugreen Nexode: 30W ou 45W, qual comprar
+Link: https://nexustechai.com.br/posts/ugreen-nexode-30w-ou-45w-qual-comprar/
+- WhatsApp: Carregador Ugreen Nexode, 30 W ou 45 W? O de 45 W tem 2 portas USB-C e Anatel na ficha. O de 30 W tem 1 porta e mais avaliações. Comparação: https://nexustechai.com.br/posts/ugreen-nexode-30w-ou-45w-qual-comprar/
+- X: Ugreen Nexode 30 W ou 45 W? Um aparelho por vez: 30 W resolve. Duas portas USB-C ou notebook leve com o celular: 45 W. Comparação pela ficha: https://nexustechai.com.br/posts/ugreen-nexode-30w-ou-45w-qual-comprar/
+- Instagram (legenda): 30 W ou 45 W: qual carregador Ugreen Nexode comprar?
+A diferença é simples: 1 porta contra 2.
+O de 45 W informa homologação da Anatel na ficha.
+Comparamos pela ficha e pelas notas dos compradores.
+#ugreen #carregador #tecnologia
+Link na bio.
+- TikTok/Reels (roteiro de 20 s): Carregador de 30 W ou de 45 W? (2 s)
+1) Ugreen Nexode 30 W: 1 porta USB-C, mais avaliações.
+2) Ugreen Nexode 45 W: 2 portas USB-C e Anatel na ficha.
+3) Um aparelho por vez, 30 W; dois, 45 W.
+Chamada: comparativo no link da bio.
+
 ## 2026-12-17 · Golpe Gol no WhatsApp: taxa de embarque falsa após vazamento
 Link: https://nexustechai.com.br/posts/gol-vazamento-dados-golpe-whatsapp-taxa-embarque/
 - WhatsApp: ATENÇÃO quem vai viajar de Gol: está circulando cobrança falsa de "taxa de embarque" no WhatsApp, com seus dados reais de voo. A Gol diz que NÃO cobra isso por WhatsApp nem SMS. Não clique no link e confira a reserva só no site ou app oficial. Manda para quem tem passagem marcada: https://nexustechai.com.br/posts/gol-vazamento-dados-golpe-whatsapp-taxa-embarque/
@@ -466,78 +578,3 @@ O que a OpenAI promete sobre privacidade, no link da bio.
 #chatgpt #inteligenciaartificial #privacidade
 - TikTok/Reels (roteiro de 20 s): Gancho: 'O ChatGPT agora tem anúncio que conversa com você.' Fatos: 1) 7 marcas testam no Brasil, entre elas Bradesco, Magalu e Localiza; 2) só no Free e no Go, para maiores de 18; 3) desligar a personalização não zera os anúncios. Chamada: o que muda para você, no link da bio.
 
-## 2026-12-13 · WhatsApp Alerta de Golpe: português só entra em 2027
-Link: https://nexustechai.com.br/posts/whatsapp-alerta-de-golpe-ia-nao-chega-brasil-ainda/
-- WhatsApp: O WhatsApp lançou um alerta de golpe que roda no próprio celular, mas o português só entra em 2027. Até lá, dá para se proteger: https://nexustechai.com.br/posts/whatsapp-alerta-de-golpe-ia-nao-chega-brasil-ainda/
-- X: O WhatsApp começou a liberar o Alerta de Golpe, que avisa sobre mensagem suspeita de desconhecido e analisa tudo no aparelho. Mas o português só entra em 2027, segundo a Meta. O que fazer até lá: https://nexustechai.com.br/posts/whatsapp-alerta-de-golpe-ia-nao-chega-brasil-ainda/
-- Instagram (legenda): O WhatsApp criou um alerta contra golpe que roda no seu celular.
-O problema: começa em países de língua inglesa, e o português só entra em 2027.
-A Meta diz que nenhuma mensagem sai do aparelho.
-Enquanto não chega, ative a confirmação em duas etapas. Link na bio.
-#whatsapp #golpe #segurancadigital
-- TikTok/Reels (roteiro de 20 s): Gancho: 'O WhatsApp lançou alerta de golpe, mas não para você.' Fatos: 1) avisa quando um desconhecido manda mensagem suspeita; 2) a análise roda no celular, sem enviar conteúdo à Meta; 3) o português só entra em 2027. Chamada: como se proteger até lá, no link da bio.
-
-## 2026-12-13 · Monster Hunter Wilds Ascendance: beta grátis até 14/12
-Link: https://nexustechai.com.br/posts/monster-hunter-wilds-ascendance-beta-aberta-gratis-ate-14-dezembro/
-- WhatsApp: A beta de Monster Hunter Wilds Ascendance é grátis e não exige o jogo base. Fecha por volta de 2h de terça (15/12) em Brasília. Baixe hoje: https://nexustechai.com.br/posts/monster-hunter-wilds-ascendance-beta-aberta-gratis-ate-14-dezembro/
-- X: Beta grátis de Monster Hunter Wilds Ascendance no PS5, Xbox e PC: não precisa do jogo base, tem 2 caçadas Master Rank e fecha por volta de 2h de terça (15/12). Download de 43 a 59 GB: https://nexustechai.com.br/posts/monster-hunter-wilds-ascendance-beta-aberta-gratis-ate-14-dezembro/
-- Instagram (legenda): A beta de Monster Hunter Wilds Ascendance é grátis.
-Não precisa ter o jogo base e dá para jogar no PS5, Xbox e PC.
-Fecha por volta de 2h de terça (15/12), e o download passa de 40 GB.
-Detalhes no link da bio.
-#monsterhunter #capcom #games
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Monster Hunter novo grátis, só até terça.' Fatos: 1) não precisa do jogo base; 2) são 2 caçadas Master Rank, com Araketa e Teostra; 3) fecha por volta de 2h de terça, e o download tem de 43 a 59 GB. Chamada: detalhes no link da bio.
-
-## 2026-12-12 · Quick Share Android aproximação: como usar e quais modelos
-Link: https://nexustechai.com.br/posts/quick-share-encostar-celulares-android-como-usar-quais-modelos/
-- WhatsApp: O Quick Share do Android agora envia contato, foto e vídeo só de encostar dois celulares. Veja quais modelos têm: https://nexustechai.com.br/posts/quick-share-encostar-celulares-android-como-usar-quais-modelos/
-- X: Quick Share do Android ganhou o 'tap to share': encostou um celular no outro, enviou contato, foto ou vídeo. Google confirma Pixel 6 em diante; Xiaomi, Oppo e Motorola também constam. Modelos: https://nexustechai.com.br/posts/quick-share-encostar-celulares-android-como-usar-quais-modelos/
-- Instagram (legenda): Android agora tem o 'AirDrop de encostar'.
-Encostou um celular no outro, enviou foto, vídeo ou contato.
-O Google confirma Pixel 6 em diante, e a lista inclui Xiaomi, Oppo e Motorola.
-Modelos no link da bio.
-#android #quickshare #pixel
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Android agora envia arquivo só de encostar.' Fatos: 1) vale para contato, foto e vídeo; 2) Google confirma Pixel 6 e mais novos; 3) Xiaomi, Oppo e Motorola aparecem na ajuda do Google. Chamada: lista de modelos no link da bio.
-
-## 2026-12-12 · Golpe Pix falso advogado: como identificar e o que fazer
-Link: https://nexustechai.com.br/posts/golpe-pix-falso-advogado-como-identificar/
-- WhatsApp: Se um 'advogado' pedir Pix para liberar dinheiro de processo, não pague. Confirme no ConfirmADV da OAB. Já pagou? Peça o MED ao banco em até 80 dias: https://nexustechai.com.br/posts/golpe-pix-falso-advogado-como-identificar/
-- X: Golpe do falso advogado: dizem que há dinheiro a liberar, mas só depois de um Pix. Confirme no ConfirmADV (OAB). Se já pagou, peça o MED ao banco em até 80 dias. Passo a passo: https://nexustechai.com.br/posts/golpe-pix-falso-advogado-como-identificar/
-- Instagram (legenda): Um 'advogado' disse que há dinheiro de processo para você, mas pede um Pix antes?
-É golpe. A OAB tem o ConfirmADV para checar o profissional.
-Já pagou? Peça o MED ao banco em até 80 dias.
-Mande para quem pode cair.
-#golpepix #seguranca #oab
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Advogado pedindo Pix para liberar dinheiro? É golpe.' Fatos: 1) o golpista usa nome e dados de processos reais; 2) confirme no ConfirmADV, da OAB; 3) se pagou, peça o MED ao banco em até 80 dias. Chamada: passo a passo no link da bio.
-
-## 2026-12-12 · PlayStation Slim ou fat: qual PS5 vale mais a pena
-Link: https://nexustechai.com.br/posts/analise-playstation-slim-ou-fat-qual-ps5/
-- WhatsApp: PlayStation Slim ou fat? O desempenho é o mesmo. O que muda é tamanho, peso, USB e base vertical. Antes de comprar: https://nexustechai.com.br/posts/analise-playstation-slim-ou-fat-qual-ps5/
-- X: PS5 Slim ou o antigo? Para jogar, é igual. Muda tamanho, peso, USB e base vertical (no Slim, vendida à parte). Veja qual levar: https://nexustechai.com.br/posts/analise-playstation-slim-ou-fat-qual-ps5/
-- Instagram (legenda): PS5 Slim ou fat: qual comprar?
-Nos jogos, nenhuma diferença.
-Muda o tamanho, o peso, a USB e a base vertical.
-O que conferir antes de pagar, no link da bio.
-#ps5 #playstation #games
-- TikTok/Reels (roteiro de 20 s): Gancho: 'PS5 Slim ou antigo: qual vale mais?' Fatos: 1) o desempenho em jogos é o mesmo; 2) muda tamanho, peso, USB e base vertical; 3) confira a ficha da loja, porque o SSD varia. Chamada: análise no link da bio.
-
-## 2026-12-12 · YouTube thumbnails dinâmicas: até 3 capas por vídeo
-Link: https://nexustechai.com.br/posts/youtube-thumbnails-dinamicas-ate-tres-capas-por-video/
-- WhatsApp: O YouTube começou a liberar thumbnails dinâmicas: o criador envia até 3 capas e a plataforma escolhe qual mostrar: https://nexustechai.com.br/posts/youtube-thumbnails-dinamicas-ate-tres-capas-por-video/
-- X: YouTube começou a liberar thumbnails dinâmicas: até 3 capas por vídeo, e a plataforma escolhe qual cada pessoa vê. Sem data para todos os canais. Como funciona: https://nexustechai.com.br/posts/youtube-thumbnails-dinamicas-ate-tres-capas-por-video/
-- Instagram (legenda): Cada pessoa pode ver uma capa diferente do mesmo vídeo no YouTube.
-O criador sobe até 3 thumbnails e a plataforma escolhe.
-O lançamento começou, mas sem data para todos os canais.
-Detalhes no link da bio.
-#youtube #criadores #thumbnail
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Seu vídeo do YouTube pode ter 3 capas.' Fatos: 1) o criador sobe até 3 thumbnails; 2) a plataforma escolhe qual cada pessoa vê; 3) ainda sem data para todos os canais. Chamada: explicação no link da bio.
-
-## 2026-12-12 · Apps mais baixados do iPhone em 2026: ChatGPT lidera de novo
-Link: https://nexustechai.com.br/posts/app-store-apps-mais-baixados-2026-brasil-chatgpt-lidera/
-- WhatsApp: ChatGPT é o app mais baixado do iPhone no Brasil em 2026, pelo 2º ano. WhatsApp é 2º e o gov.br entrou no top 5: https://nexustechai.com.br/posts/app-store-apps-mais-baixados-2026-brasil-chatgpt-lidera/
-- X: Apple divulgou os apps mais baixados de 2026 no Brasil: ChatGPT em 1º pelo 2º ano, WhatsApp em 2º, gov.br no top 5, Gemini em 6º. Os 20 (só iPhone e iPad): https://nexustechai.com.br/posts/app-store-apps-mais-baixados-2026-brasil-chatgpt-lidera/
-- Instagram (legenda): O app mais baixado do iPhone no Brasil em 2026 é o ChatGPT, de novo.
-WhatsApp ficou em 2º, gov.br entrou no top 5 e o Gemini é o 6º.
-A lista completa dos 20 está no link da bio.
-#iphone #chatgpt #appstore
-- TikTok/Reels (roteiro de 20 s): Gancho: 'Esse foi o app mais baixado do iPhone no Brasil.' Fatos: 1) ChatGPT em 1º pelo 2º ano; 2) WhatsApp em 2º e gov.br no top 5; 3) Gemini em 6º, e a lista vale só para App Store. Chamada: top 20 no link da bio.

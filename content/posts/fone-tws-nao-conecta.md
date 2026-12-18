@@ -96,3 +96,5 @@ Ainda não escolheu o fone? A lista de [presente de Natal: fone TWS até 200 rea
 
 
 Desconfia da procedência? Veja [como saber se um fone TWS é original](/posts/fone-tws-e-bom-original-como-identificar/).
+
+Um lado soa mais baixo que o outro? Veja [fone TWS um lado mais baixo que o outro: como resolver](/posts/fone-tws-um-lado-mais-baixo-que-o-outro-como-resolver/).

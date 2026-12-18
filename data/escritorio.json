@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-17T07:38",
+  "ultima_execucao": "2026-12-18T07:45",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Coordenei o dia: 7 posts novos, 1 atualização e a checagem final; deixei o aviso do Cloudflare para o dono."
+      "tarefa": "Coordenei o dia: 7 posts novos, 1 atualização, marketing e a checagem final; deixei o aviso do Cloudflare para o dono."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Trouxe 4 notícias com fonte (Gol, Muse, PlayStation, Gemini Titanium) e 2 tutoriais de defeito com termo real."
+      "tarefa": "Trouxe 5 notícias com fonte (YouTube Premium, LG 1000 Hz, anúncios na IA do Google, app Xbox, UFS 5.0) e encheu a fila com 9 pautas de termo real."
     },
     "curador": {
       "status": "ocioso",
-      "tarefa": "Hoje não precisei chamar: os produtos de teclado e tomada já tinham sido cadastrados."
+      "tarefa": "Não precisei chamar: todo subnicho tem 3 ou mais produtos ativos."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi 4 notícias, o tutorial do cabo USB-C do iPhone e os guias de teclado gamer branco e tomada Intelbras."
+      "tarefa": "Escrevi 4 notícias, o tutorial de fone TWS com um lado baixo, o review do power bank Baseus e o comparativo Ugreen 30W x 45W."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 7 posts, liguei os tutoriais de fone TWS entre si e pus o H2 \"por que meu fone bluetooth não conecta\"."
+      "tarefa": "Revisei os 7 posts e liguei os tutoriais de fone TWS entre si."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Atualizei o guia de smartbands com a Xiaomi Smart Band 11 e a Huawei Band 11."
+      "tarefa": "Atualizei os smartwatches baratos com o Redmi Watch 5 Lite e corrigi as afirmações de GPS."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto real em 6 posts e blocos de destaque nas notícias."
+      "tarefa": "Pus foto e componentes visuais nos 7 posts novos."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Pus 3 links de oferta no tutorial do cabo USB-C e conferi os guias de teclado e tomada."
+      "tarefa": "Conferi botões e CTA dos guias e do smartwatch atualizado, sem forçar venda nas notícias."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei nota às pautas e escrevi os textos de rede dos 7 posts, com o golpe da Gol em primeiro."
+      "tarefa": "Dei nota às pautas, escrevi as frases de compartilhar e os textos de redes dos 7 posts."
     },
     "produtor": {
       "status": "ok",
@@ -68,8 +68,8 @@
     "marketing": {
       "status": "ok",
       "tarefa": "Conferi campanhas, cupons e banners.",
-      "ultima_tarefa": "2026-12-17: sem cupom novo; Natal no ar ate 24/12, Ano Novo entra em 25/12 (produtos ativos); banners do Natal regerados; nada a trocar na campanha",
-      "ultima_acao": "2026-12-17: sem cupom novo; Natal no ar ate 24/12, Ano Novo entra em 25/12 (produtos ativos); banners do Natal regerados; nada a trocar na campanha"
+      "ultima_tarefa": "2026-12-18: sem cupom novo; Natal no ar ate 24/12, Ano Novo entra em 25/12 (8 produtos ativos); banners regerados; sem data nova no calendario",
+      "ultima_acao": "2026-12-18: sem cupom novo; Natal no ar ate 24/12, Ano Novo entra em 25/12 (8 produtos ativos); banners regerados; sem data nova no calendario"
     },
     "seg_testador": {
       "status": "ok",
@@ -81,31 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-07",
-      "agente": "seo",
-      "texto": "Revisei os 9 posts do dia e tirei uma fonte que não consegui abrir."
-    },
-    {
-      "data": "2026-12-07",
-      "agente": "vendas",
-      "texto": "Reforcei os botões de compra nos guias de Alexa e smartwatch."
-    },
-    {
-      "data": "2026-12-07",
-      "agente": "designer",
-      "texto": "Fotos e blocos visuais nos 9 posts."
-    },
-    {
-      "data": "2026-12-07",
-      "agente": "viral",
-      "texto": "Textos de rede dos 9 posts."
-    },
-    {
-      "data": "2026-12-07",
-      "agente": "atualizador",
-      "texto": "Teclados mecânicos conferidos, sem mudança."
-    },
     {
       "data": "2026-12-07",
       "agente": "seg_publicador",
@@ -373,13 +348,38 @@
     },
     {
       "data": "2026-12-18",
-      "agente": "seg_animador",
-      "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
+      "agente": "pesquisador",
+      "texto": "Achei 5 notícias com fonte e abasteci a fila com 9 pautas."
     },
     {
       "data": "2026-12-18",
-      "agente": "seg_roteirista",
-      "texto": "O lote de roteiros não saiu (veja o log do Actions)"
+      "agente": "redator",
+      "texto": "Escrevi 7 posts: 4 notícias, 1 tutorial e 2 guias de compra."
+    },
+    {
+      "data": "2026-12-18",
+      "agente": "seo",
+      "texto": "Revisei os 7 posts e liguei os tutoriais de fone TWS."
+    },
+    {
+      "data": "2026-12-18",
+      "agente": "vendas",
+      "texto": "Conferi as chamadas de compra dos guias e do smartwatch."
+    },
+    {
+      "data": "2026-12-18",
+      "agente": "designer",
+      "texto": "Coloquei foto e componentes nos 7 posts novos."
+    },
+    {
+      "data": "2026-12-18",
+      "agente": "viral",
+      "texto": "Escrevi os textos de redes dos 7 posts."
+    },
+    {
+      "data": "2026-12-18",
+      "agente": "atualizador",
+      "texto": "Atualizei os smartwatches baratos com o Redmi Watch 5 Lite."
     }
   ]
 }
