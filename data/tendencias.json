@@ -1,6 +1,163 @@
 {
-  "atualizado": "2026-12-17",
+  "atualizado": "2026-12-18",
   "tendencias": [
+    {
+      "data": "2026-12-18",
+      "origem": "brasil",
+      "tipo": "short",
+      "quadro": "60s",
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "status": "nova",
+      "imagens_oficiais": [
+        "https://store.steampowered.com (print/gravação de tela da loja, crédito Valve/Steam)"
+      ],
+      "formato": "noticia",
+      "nota": 4.3,
+      "palavra_chave": "steam winter sale 2026",
+      "assunto": "Steam Winter Sale 2026 começou ontem (17/12) e vai até 4/01: o que já está barato em reais",
+      "por_que_em_alta": "Oficina da Net (17/12) lista 5 jogos abaixo de R$ 25 (Astroneer R$ 8,89, Icarus R$ 10,99, AC Valhalla R$ 19,99); datas confirmadas por SteamDB, ComicBook e calendário Steamworks (17/12 a 04/01/2027). Games e preço é pauta que já deu view; sem dado vidIQ (nota menor). Prazo de 18 dias: serve hoje ou no fim de semana.",
+      "evidencias": [
+        "https://www.oficinadanet.com.br/steam/74974-steam-winter-sale-comeca-hoje",
+        "https://steamdb.com/en/steam/steam-winter-sale-2026"
+      ],
+      "angulo": "Gancho: 'A Steam abriu a liquidação de fim de ano e tem jogo por menos de R$ 10.' Abrir com a barra de preços (de/por), 3 jogos mais baratos, aviso para conferir o preço na loja (muda por região e hora) e o prazo (até 4/01, 15h de Brasília). Comentário seco: a pilha de jogos não jogados agradece.",
+      "fontes": [
+        {
+          "nome": "Steam (loja oficial, ofertas)",
+          "url": "https://store.steampowered.com/specials"
+        },
+        {
+          "nome": "Oficina da Net",
+          "url": "https://www.oficinadanet.com.br/steam/74974-steam-winter-sale-comeca-hoje"
+        },
+        {
+          "nome": "SteamDB",
+          "url": "https://steamdb.com/en/steam/steam-winter-sale-2026"
+        }
+      ],
+      "verificar_antes": "Preços do Oficina eram das ofertas ANTES da abertura (acabavam às 15h do dia 17): abrir a loja Steam e usar só preços lidos hoje, com data e hora. Não citar preço sem conferir."
+    },
+    {
+      "data": "2026-12-18",
+      "origem": "brasil",
+      "tipo": "short",
+      "quadro": "60s",
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "status": "em_video",
+      "imagens_oficiais": [
+        "https://www.rockstargames.com/VI (crédito Divulgação/Rockstar Games)"
+      ],
+      "formato": "curiosidade",
+      "nota": 4.1,
+      "palavra_chave": "gta 6 speedrun recorde",
+      "assunto": "GTA 6 zerado em 21h38 no PS5: o recorde de speedrun contra as 80 horas que a Rockstar levou",
+      "por_que_em_alta": "Oficina da Net (17/12), Critical Hits, EGW e VGTimes noticiam o recorde Any% de EBen, registrado em 16/12. GTA 6 é o assunto que mais deu view no canal e nas buscas do Brasil; o jogo saiu em 19/11.",
+      "evidencias": [
+        "https://www.oficinadanet.com.br/games/74982-gta6-zerado-21horas",
+        "https://criticalhits.com.br/games/speedrun-de-gta-6-termina-em-21-horas-e-38-minutos/"
+      ],
+      "angulo": "Gancho: 'Zeraram o GTA 6 em menos de 22 horas, e a Rockstar levou 80.' Barras 21h38 x 24h41 (recorde anterior) x 80 h (chefe da Rockstar North ao NYT), em PS5 base. Um fato, sem ensinar glitch. Comentário seco: o sono é opcional.",
+      "fontes": [
+        {
+          "nome": "Oficina da Net",
+          "url": "https://www.oficinadanet.com.br/games/74982-gta6-zerado-21horas"
+        },
+        {
+          "nome": "Critical Hits",
+          "url": "https://criticalhits.com.br/games/speedrun-de-gta-6-termina-em-21-horas-e-38-minutos/"
+        },
+        {
+          "nome": "Speedrun.com (placar oficial)",
+          "url": "https://www.speedrun.com/"
+        }
+      ],
+      "verificar_antes": "Fontes divergem nos segundos (21:38:06 Oficina/VGTimes x 21:38:14 EGW): dizer '21 horas e 38 minutos'. Abrir o placar no Speedrun.com para confirmar tempo e data. Um relato diz que o site ainda definia regras de submissão: checar. A frase das 80 h vem do NYT via Oficina: confirmar ou atribuir ('segundo o NYT'). Ignorar a corrida de 39 h não reconhecida."
+    },
+    {
+      "data": "2026-12-18",
+      "origem": "brasil",
+      "tipo": "short",
+      "quadro": "60s",
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "status": "nova",
+      "imagens_oficiais": [
+        "https://www.gov.br/receitafederal (crédito Divulgação/Receita Federal)"
+      ],
+      "formato": "alerta",
+      "nota": 4.0,
+      "palavra_chave": "pix taxado 2027",
+      "assunto": "'Pix vai ser taxado em 2027?' O boato voltou: o que a Receita realmente disse e o golpe que vem junto",
+      "por_que_em_alta": "'pix' é o termo de tecnologia em alta no Google Trends BR hoje (18/12, 10 mil+), com reportagem sobre a fake news da taxação em 2027 (A Gazeta) e o iG sobre regras do BC para 2027. Receita nega (TecMundo, Canaltech, Aos Fatos). Serviço ao consumidor/golpe é tema que já deu view.",
+      "evidencias": [
+        "https://trends.google.com/trending/rss?geo=BR",
+        "https://www.tecmundo.com.br/mercado/409887-receita-federal-desmente-novos-boatos-sobre-taxacao-do-pix.htm",
+        "https://www.aosfatos.org/noticias/nao-e-verdade-que-nova-norma-da-receita-federal-abre-brecha-para-taxacao-do-pix/"
+      ],
+      "angulo": "Gancho: 'Dizem que o Pix vai ser taxado em 2027. A Receita já respondeu.' O que é o boato (leitura errada da IN 2.278/2025, dados acima de R$ 5 mil), o que a Receita diz (Pix não gera tributo sozinho, não recebe dados individuais), e o golpe do falso 'imposto do Pix' (nunca pague boleto ou link recebido por mensagem).",
+      "fontes": [
+        {
+          "nome": "Receita Federal (gov.br)",
+          "url": "https://www.gov.br/receitafederal/pt-br"
+        },
+        {
+          "nome": "TecMundo",
+          "url": "https://www.tecmundo.com.br/mercado/409887-receita-federal-desmente-novos-boatos-sobre-taxacao-do-pix.htm"
+        },
+        {
+          "nome": "Aos Fatos",
+          "url": "https://www.aosfatos.org/noticias/nao-e-verdade-que-nova-norma-da-receita-federal-abre-brecha-para-taxacao-do-pix/"
+        }
+      ],
+      "verificar_antes": "Não achei nota oficial da Receita/BC datada de dezembro/2026: abrir a nota no gov.br e a matéria da Gazeta citada no Trends. Sem nota oficial, tratar como 'desmentido recorrente' com data da nota. Não afirmar mudanças do Pix em 2027 sem ler o BC. Pauta diferente da do vazamento de chaves (17/12, descartada)."
+    },
+    {
+      "data": "2026-12-18",
+      "origem": "brasil",
+      "tipo": "short",
+      "quadro": "60s",
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "status": "nova",
+      "imagens_oficiais": [
+        "https://www.apple.com/br/ios/ (crédito Divulgação/Apple)"
+      ],
+      "formato": "alerta",
+      "nota": 3.8,
+      "palavra_chave": "atualizar iphone ios 27.3",
+      "assunto": "Atualize o iPhone: o iOS 27.3 corrige falha que deixava outro app ver o que você digita em campo de senha",
+      "por_que_em_alta": "Oficina da Net (17/12) cobre a correção da Apple (CVE-2026-145401, componente BackBoardServices, mais de 100 falhas no pacote); vale para iPhone 11 em diante. Alerta de segurança com ação clara, tipo serviço ao consumidor.",
+      "evidencias": [
+        "https://www.oficinadanet.com.br/apple/74958-apple-corrige-falha-poderia-expor-senhas",
+        "https://support.apple.com/en-ca/150141"
+      ],
+      "angulo": "Gancho: 'Seu iPhone podia entregar a senha que você digita. A Apple já corrigiu.' O que era (app sem permissão especial gravando toques em campo de senha), como atualizar (Ajustes > Geral > Atualização de Software) e por que trocar senhas salvas. Sem dizer que alguém foi atacado (a Apple não disse).",
+      "fontes": [
+        {
+          "nome": "Apple (notas de segurança do iOS 27.3)",
+          "url": "https://support.apple.com/en-ca/150141"
+        },
+        {
+          "nome": "Oficina da Net",
+          "url": "https://www.oficinadanet.com.br/apple/74958-apple-corrige-falha-poderia-expor-senhas"
+        }
+      ],
+      "verificar_antes": "Só uma matéria lida (Oficina da Net): abrir a página de segurança da Apple e conferir CVE, versão (iOS 27.3), aparelhos compatíveis e se há exploração conhecida. Sem 2ª fonte ou nota Apple, descartar."
+    },
     {
       "data": "2026-12-17",
       "tipo": "short",
@@ -1260,161 +1417,6 @@
         "id": "",
         "como_encaixa": "Alternativas dobráveis do catálogo, se houver."
       }
-    },
-    {
-      "data": "2026-12-06",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "origem": "brasil",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "tipo": "short",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "nota": 4.6,
-      "assunto": "Histórias Tech: Doom (10/12/1993), o jogo distribuído de graça por FTP à meia-noite que lotou a rede da universidade e fez a id Software lucrar US$ 100 mil por dia",
-      "por_que_em_alta": "Aniversário de 33 anos em 10/12 (quinta). Doom Wiki, Neowin e TechRadar confirmam o lançamento do shareware em 10/12/1993 no FTP da Univ. de Wisconsin-Madison; Doomworld relata que o FTP caiu na abertura. Domingo 06/12 é o momento de publicar a semana do aniversário.",
-      "evidencias": [
-        "https://doomwiki.org/wiki/Doom_1",
-        "https://www.neowin.net/news/a-quick-look-back-at-the-creation-of-doom-on-its-30th-anniversary/",
-        "https://www.techradar.com/news/gaming/doom-20-years-of-influencing-gaming-1205980",
-        "https://www.britannica.com/topic/Doom"
-      ],
-      "angulo": "Gancho: 'Um jogo foi liberado de graça à meia-noite e derrubou a rede de uma universidade'. Auge: shareware, a id vende por correio. Virada: multiplayer e a cultura de mods mudam o PC. Lição: dar de graça pode ser o melhor marketing. Fecha com pergunta: qual foi seu primeiro Doom? Gráfico nosso e fotos Wikimedia livres.",
-      "fontes": [
-        {
-          "nome": "Doom Wiki",
-          "url": "https://doomwiki.org/wiki/Doom_1"
-        },
-        {
-          "nome": "Neowin",
-          "url": "https://www.neowin.net/news/a-quick-look-back-at-the-creation-of-doom-on-its-30th-anniversary/"
-        },
-        {
-          "nome": "Britannica",
-          "url": "https://www.britannica.com/topic/Doom"
-        }
-      ],
-      "verificar_antes": "Abrir as fontes inteiras antes de escrever. US$ 100 mil/dia vem só do IBTimes: só usar com 2ª fonte, senão omitir. 'Rede caiu' só com atribuição (relato da Doomworld/Neowin). Fotos: Wikimedia livre ou gráfico nosso; trecho de vídeo só de fonte oficial."
-    },
-    {
-      "data": "2026-12-05",
-      "quadro": "historias",
-      "assunto": "Histórias Tech: Mother of All Demos (9/12/1968), os 90 minutos em que Engelbart mostrou mouse, janelas, hipertexto e videochamada 'com 20 anos de antecedência'",
-      "por_que_em_alta": "Efeméride de 58 anos na quarta (9/12); Engadget, Smithsonian, SRI e IEEE (Milestone 2017) seguem citando a demo. Gancho de nostalgia + 'como era' que o vidIQ mostra render (referência: 'Como era a IA em 1988', 554 mil views).",
-      "evidencias": [
-        "https://en.wikipedia.org/wiki/Mother_of_All_Demos",
-        "https://www.engadget.com/2018-12-10-mother-of-all-demos-50th-anniversary.html",
-        "https://www.smithsonianmag.com/innovation/demo-man-180967498/"
-      ],
-      "angulo": "Gancho: 'Em 1968, um homem mostrou o mouse, a videochamada e o Google Docs a mil pessoas, e ninguém sabia o que fazer com isso.' Auge: a demo em São Francisco; virada: a equipe se dispersa e a Xerox PARC/Apple levam as ideias; lição: ser o primeiro não é ser o dono.",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "fontes": [
-        {
-          "nome": "Wikipedia (Mother of All Demos)",
-          "url": "https://en.wikipedia.org/wiki/Mother_of_All_Demos"
-        },
-        {
-          "nome": "Engadget, 50 anos da demo",
-          "url": "https://www.engadget.com/2018-12-10-mother-of-all-demos-50th-anniversary.html"
-        },
-        {
-          "nome": "SRI International",
-          "url": "https://sri.com/?p=6327"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.sri.com (acervo Engelbart/SRI) e Wikimedia Commons (conferir licença)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Mouse custo-benefício do catálogo, só se couber de forma natural no fim"
-      },
-      "nota": 4.5,
-      "status": "em_video",
-      "origem": "efemeride",
-      "observacao": "Data 9/12/1968 e itens mostrados confirmados em 2+ fontes. Gravar domingo 6/12 ou publicar na quarta 9/12. Conferir a licença de cada foto no Commons."
-    },
-    {
-      "data": "2026-12-05",
-      "quadro": "historias",
-      "assunto": "Histórias Tech: Napster, a lista de 'baixar música de graça' que as gravadoras processaram em dezembro de 1999 (27 anos) e que virou o iTunes",
-      "por_que_em_alta": "Efeméride: processo das gravadoras contra o Napster em 6/7 de dezembro de 1999 (fontes divergem entre 6 e 7/12; usar 'dezembro de 1999' ou conferir em fonte primária do tribunal antes de falar o dia). Tema de pirataria x streaming volta com o Spotify Wrapped em alta.",
-      "evidencias": [
-        "https://en.wikipedia.org/wiki/A%26M_Records_v._Napster",
-        "https://www.history.com/this-day-in-history/the-death-spiral-of-napster-begins",
-        "https://www.techspot.com/article/3099-napster/"
-      ],
-      "angulo": "Gancho: 'Um garoto de 18 anos fez um programa em um quarto e, em 2 anos, tinha mais usuários que muita gravadora tinha ouvintes.' Virada: processo, liminar e fechamento em julho de 2001; lição: o streaming nasceu do que o Napster provou que o público queria.",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "fontes": [
-        {
-          "nome": "Wikipedia (A&M Records v. Napster)",
-          "url": "https://en.wikipedia.org/wiki/A%26M_Records_v._Napster"
-        },
-        {
-          "nome": "History.com",
-          "url": "https://www.history.com/this-day-in-history/the-death-spiral-of-napster-begins"
-        },
-        {
-          "nome": "TechSpot, história do Napster",
-          "url": "https://www.techspot.com/article/3099-napster/"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Caixa de som/fone Bluetooth do catálogo, só se encaixar"
-      },
-      "nota": 4.2,
-      "status": "nova",
-      "origem": "efemeride",
-      "observacao": "ATENÇÃO: números de usuários divergem entre fontes (60 a 80 milhões); não usar número de pico sem 2 fontes iguais. Data do processo 6 ou 7/12/1999: confirmar."
-    },
-    {
-      "data": "2026-12-05",
-      "quadro": "historias",
-      "assunto": "Histórias Tech: ARPANET, os 4 computadores ligados em dezembro de 1969 (UCLA, SRI, UC Santa Barbara e Utah), o embrião da internet",
-      "por_que_em_alta": "Efeméride (5/12/1969, 57 anos). Cobertura recorrente de DARPA, SRI e Scientific American; pouco coberto em formato curto em português.",
-      "evidencias": [
-        "https://www.darpa.mil/news/features/arpanet",
-        "https://sri.com/?p=5417",
-        "https://www.historyofinformation.com/detail.php?id=3368"
-      ],
-      "angulo": "Gancho: 'A primeira mensagem da internet foi 'LO'... porque o sistema caiu.' (29/10/1969, DARPA). Auge: 4 nós em dez/1969; virada: e-mail e TCP/IP; lição: a rede nasceu para compartilhar computadores, não para conversar.",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "fontes": [
-        {
-          "nome": "DARPA",
-          "url": "https://www.darpa.mil/news/features/arpanet"
-        },
-        {
-          "nome": "SRI International",
-          "url": "https://sri.com/?p=5417"
-        },
-        {
-          "nome": "History of Information",
-          "url": "https://www.historyofinformation.com/detail.php?id=3368"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Roteador Wi-Fi do catálogo, só se encaixar"
-      },
-      "nota": 3.6,
-      "status": "nova",
-      "origem": "efemeride",
-      "observacao": "CUIDADO com datas: as fontes divergem se UCSB entrou em nov ou dez/1969; a primeira mensagem UCLA-SRI é de 29/10/1969 (DARPA) e o link firme é de 21/11/1969 (SRI). Dizer 'até 5 de dezembro de 1969 já eram 4 computadores'."
     }
   ]
 }

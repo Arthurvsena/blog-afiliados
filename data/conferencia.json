@@ -1108,6 +1108,25 @@
     "o produtor deve regerar o .json (metadados com cenas) junto com a nova capa e reenviar para nova conferencia."
    ],
    "conferido_em": "2026-12-17 10:51"
+  },
+  "2026-12-18-gta-6-speedrun-recorde": {
+   "canal": "youtube",
+   "data": "2026-12-18",
+   "video": "2026-12-18-gta-6-speedrun-recorde.mp4",
+   "caminho": "_videos/2026-12-18-gta-6-speedrun-recorde.mp4",
+   "hash_capa": "3ce1d825f43367d43d373c3c4f34db696086",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-18-gta-6-speedrun-recorde-folha.jpg",
+   "motivos": [
+    "avisos menores: cena 1 legenda cobre parte do logo e 'sem dormir' nao e dito na fala",
+    "cena 7 usa controle generico para a piada do dia de folga",
+    "cenas 2 e 6 repetem a mesma gravacao da materia"
+   ],
+   "conferido_em": "2026-12-18 10:52"
   }
  }
 }

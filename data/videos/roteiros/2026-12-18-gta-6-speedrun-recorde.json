@@ -1,0 +1,112 @@
+{
+ "tipo": "short",
+ "quadro": "60s",
+ "slug": "2026-12-18-gta-6-speedrun-recorde",
+ "post": "",
+ "titulo": "GTA 6 speedrun recorde: zerado em 21h38 no PS5 #shorts",
+ "resumo": "O recorde de speedrun do GTA 6 caiu em 16/12: EBen zerou o jogo em 21 horas e 38 minutos no PS5, na categoria Any%. Um dos chefes da Rockstar North disse ao New York Times que levou 80 horas.",
+ "hashtags": [
+  "GTA6",
+  "Speedrun",
+  "PS5",
+  "RockstarGames"
+ ],
+ "palavra_chave": "gta 6 speedrun recorde",
+ "selo": "Games",
+ "fontes": [
+  {
+   "nome": "Speedrun.com (placar oficial)",
+   "url": "https://www.speedrun.com/gtavi"
+  },
+  {
+   "nome": "Oficina da Net",
+   "url": "https://www.oficinadanet.com.br/games/74982-gta6-zerado-21horas"
+  },
+  {
+   "nome": "Critical Hits",
+   "url": "https://criticalhits.com.br/games/speedrun-de-gta-6-termina-em-21-horas-e-38-minutos/"
+  },
+  {
+   "nome": "VGTimes",
+   "url": "https://vgtimes.ru/gaming-news/178054-spidranner-proshel-gta-6-za-21-chas-38-minut-rekord-any-na-ps5.html"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "GTA 6 zerado em {21 horas e 38 minutos|vinte e uma horas e trinta e oito minutos}.",
+   "tela": "ZERADO EM 21H38. SEM DORMIR?",
+   "imagens": [
+    "url:https://www.rockstargames.com/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg?akim=1&imdensity=1&imwidth=3840|Divulgação/Rockstar Games"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "O recorde é do inglês EBen, na categoria {Any%|ény percent}, e foi registrado em 16 de dezembro, menos de um mês depois do lançamento.",
+   "imagens": [
+    "tela:https://www.oficinadanet.com.br/games/74982-gta6-zerado-21horas"
+   ],
+   "fonte": "Speedrun.com, 16/12"
+  },
+  {
+   "tipo": "barras",
+   "fala": "O recorde anterior era de {24 horas e 41 minutos|vinte e quatro horas e quarenta e um minutos}. Ele tirou mais de três horas.",
+   "itens": [
+    {
+     "rotulo": "Recorde anterior (24h41)",
+     "valor": 24.7,
+     "unidade": "h"
+    },
+    {
+     "rotulo": "EBen, PS5 (21h38)",
+     "valor": 21.6,
+     "unidade": "h"
+    }
+   ],
+   "imagens": [
+    "content/imagens/gta-6-nota-metacritic-99-empata-ocarina-of-time.jpg"
+   ],
+   "fonte": "Speedrun.com, 16/12"
+  },
+  {
+   "tipo": "manchete",
+   "fala": "Agora compare com quem fez o jogo. Segundo o New York Times, um dos chefes da Rockstar North levou {80 horas|oitenta horas}.",
+   "manchete": {
+    "url": "https://www.oficinadanet.com.br/games/74982-gta6-zerado-21horas",
+    "trecho": "disse ao New York Times que levou 80 horas, somando a história e alguns objetivos opcionais"
+   }
+  },
+  {
+   "tipo": "numero",
+   "fala": "O recorde é só a história, sem a parte opcional. Ainda assim, dá cerca de um quarto das oitenta horas.",
+   "destaque": "27%",
+   "rotulo": "do tempo de 80 horas",
+   "imagens": [
+    "content/imagens/gta-6-preco-brasil-meia-noite-19-novembro-versoes.jpg"
+   ],
+   "fonte": "Oficina da Net, 17/12"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Ou seja: o jogo não é curto. O speedrunner só treinou a rota até o osso.",
+   "imagens": [
+    "tela:https://www.oficinadanet.com.br/games/74982-gta6-zerado-21horas"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "Enquanto isso, o resto de nós ainda está procurando onde guardou o dia de folga.",
+   "imagens": [
+    "content/imagens/gta-6-liberar-espaco-ps5-xbox-pre-carregamento-212-gb.jpg"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "Você zeraria o jogo em quanto tempo? Conta nos comentários.",
+   "tela": "E você, zera em quanto tempo?",
+   "imagens": [
+    "url:https://www.rockstargames.com/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg?akim=1&imdensity=1&imwidth=3840|Divulgação/Rockstar Games"
+   ]
+  }
+ ]
+}
