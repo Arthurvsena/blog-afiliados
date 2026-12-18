@@ -375,6 +375,11 @@
       "data": "2026-12-18",
       "agente": "seg_animador",
       "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
+    },
+    {
+      "data": "2026-12-18",
+      "agente": "seg_roteirista",
+      "texto": "O lote de roteiros não saiu (veja o log do Actions)"
     }
   ]
 }
