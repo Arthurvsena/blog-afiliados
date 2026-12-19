@@ -82,11 +82,6 @@
   },
   "historico": [
     {
-      "data": "2026-12-07",
-      "agente": "seg_publicador",
-      "texto": "Chrome indisponível"
-    },
-    {
       "data": "2026-12-08",
       "agente": "chefe",
       "texto": "Reunião: foco em CTR, guias de presente e notícias com termo."
@@ -380,6 +375,11 @@
       "data": "2026-12-18",
       "agente": "atualizador",
       "texto": "Atualizei os smartwatches baratos com o Redmi Watch 5 Lite."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "seg_animador",
+      "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
     }
   ]
 }
