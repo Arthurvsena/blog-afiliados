@@ -500,11 +500,17 @@
   },
   {
    "slug": "a-mulher-adultera",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-19",
+   "release": "biblia-2026-12-19",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "josue-e-o-sol-parado",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-19",
+   "release": "biblia-2026-12-19",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "maria-e-o-anjo-gabriel",
