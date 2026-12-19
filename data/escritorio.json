@@ -83,11 +83,6 @@
   "historico": [
     {
       "data": "2026-12-08",
-      "agente": "chefe",
-      "texto": "Reunião: foco em CTR, guias de presente e notícias com termo."
-    },
-    {
-      "data": "2026-12-08",
       "agente": "seo",
       "texto": "Relatório SEO atualizado."
     },
@@ -380,6 +375,11 @@
       "data": "2026-12-19",
       "agente": "seg_animador",
       "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "seg_roteirista",
+      "texto": "O lote de roteiros não saiu (veja o log do Actions)"
     }
   ]
 }
