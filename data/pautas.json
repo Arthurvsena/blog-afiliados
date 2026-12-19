@@ -8388,10 +8388,11 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Duas buscas reais; tutorial de solução com fonte oficial do Google/Samsung.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-07",
     "viral": 3,
-    "viral_motivo": "Dor comum, pega quem atualizou"
+    "viral_motivo": "Dor comum, pega quem atualizou",
+    "post": "atualizacao-android-com-problemas-o-que-fazer"
   },
   {
     "id": "instalar-inteligencia-artificial-no-celular-passo-a-passo",
@@ -10390,9 +10391,9 @@
     "produtos_necessarios": 0,
     "motivo": "Samsung cita leitura de até 10,8 GB/s, escrita 9,5 GB/s, 40% menos consumo, até 1 TB. Samsung não confirmou quais celulares usarão nem quando; Galaxy S27 é só rumor, não afirmar.",
     "status": "pendente",
-    "prioridade": "normal",
+    "prioridade": "hoje",
     "criada": "2026-12-18",
-    "viral": 2
+    "viral": 3
   },
   {
     "id": "fone-tws-anc-cancelamento-de-ruido-vale-a-pena-qual-escolher",
@@ -10408,8 +10409,10 @@
     "tipo": "guia",
     "produtos_necessarios": 0,
     "motivo": "Google e ML, força 3,17, sem post próprio para 'anc'. Ligar ao post de cancelamento de ruído e aos cards qcy-t13-anc e jbl-tune-buds-2 só se o CSV confirmar ANC.",
-    "status": "pendente",
-    "criada": "2026-12-18"
+    "status": "publicada",
+    "criada": "2026-12-18",
+    "viral": 3,
+    "post": "fone-tws-anc-qual-escolher"
   },
   {
     "id": "review-power-bank-baseus-bipow2-pro-20000",
@@ -10464,7 +10467,8 @@
     "produtos_necessarios": 0,
     "motivo": "Termo sem cobertura, força 2,87 em Google e ML. Guia de decisão (velocidade, aquecimento, quando prefere cabo) levando aos posts de power bank.",
     "status": "pendente",
-    "criada": "2026-12-18"
+    "criada": "2026-12-18",
+    "viral": 2
   },
   {
     "id": "controle-nintendo-switch-pc-celular-8bitdo-qual-comprar",
@@ -10481,7 +10485,8 @@
     "produtos_necessarios": 0,
     "motivo": "Termo sem post. Cadastrado em 17/12: 8bitdo-ultimate-2c-bluetooth. Conferir no CSV e na página oficial a compatibilidade antes de afirmar.",
     "status": "pendente",
-    "criada": "2026-12-18"
+    "criada": "2026-12-18",
+    "viral": 2
   },
   {
     "id": "review-tomada-inteligente-positivo-smart-plug-max-16a",
@@ -10535,8 +10540,9 @@
     "tipo": "guia",
     "produtos_necessarios": 0,
     "motivo": "Pergunta direta de busca. Checar a página oficial da Xiaomi de cada modelo antes de escrever; ligar ao Smart Band 10 e ao smartwatch com GPS.",
-    "status": "pendente",
-    "criada": "2026-12-18"
+    "status": "publicada",
+    "criada": "2026-12-18",
+    "post": "mi-band-tem-gps-qual-modelo-xiaomi"
   },
   {
     "id": "mi-band-original-como-identificar-falsa",
@@ -10555,5 +10561,184 @@
     "motivo": "Intenção de compra, dá segurança antes do clique no ML. Só dicas verificáveis em fonte oficial (app, selo, vendedor oficial).",
     "status": "pendente",
     "criada": "2026-12-18"
+  },
+  {
+    "id": "redmi-note-18-pro-max-china-22-dezembro-bateria-10000-mah-brasil",
+    "titulo": "Redmi Note 18 Pro Max estreia dia 22 na China: bateria perto de 10.000 mAh e o que falta saber do Brasil",
+    "palavra_chave": "lançamento celular redmi",
+    "secundarias": [
+      "lançamento celular xiaomi"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.0,
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Redmi (data do evento confirmada pela marca, via 91mobiles)",
+        "url": "https://91mobiles.com/hub/redmi-note-18-series-china-launch-confirmed-december-22"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/smartphone/xiaomi-revela-redmi-note-18-pro-max-com-bateria-tao-grande-quanto-o-nome/"
+      },
+      {
+        "nome": "Smartprix",
+        "url": "https://www.smartprix.com/bytes/redmi-note-18-series-launch-date-confirmed-first-ever-pro-max-model-coming/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Primeira vez que a linha Note ganha Pro Max; evento 22/12 na China confirmado pela Redmi. Capacidade exata (Canaltech/GizChina falam 10.080 mAh; outros ~10.000) NAO confirmada pela marca: escrever como indicacao. Sem preco nem data no Brasil, dizer isso. Termo 'lançamento celular redmi' (força 1,0).",
+    "status": "publicada",
+    "criada": "2026-12-19",
+    "viral": 3,
+    "post": "redmi-note-18-pro-max-china-22-dezembro-bateria-10000-mah-brasil"
+  },
+  {
+    "id": "xbox-game-pass-janeiro-2027-primeira-leva-armatus-stranger-than-heaven-tropico-7",
+    "titulo": "Game Pass em janeiro de 2027: Armatus, Stranger Than Heaven, Tropico 7 e Witchbrook na primeira leva",
+    "palavra_chave": "xbox game pass jogos",
+    "secundarias": [
+      "xbox game pass ultimate",
+      "xbox game pass pc"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.0,
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/six-games-are-confirmed-for-xbox-game-pass-in-january-2027-so-far"
+      },
+      {
+        "nome": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/seis-jogos-chegam-ao-xbox-game-pass-em-janeiro-de-2027/"
+      },
+      {
+        "nome": "Xboxygen",
+        "url": "https://www.xboxygen.com/en/News-en/378695-xbox-game-pass-january-2027-first-games"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Seis jogos com datas 7 a 28/01 (Armatus 7, Nubby's Number Factory 14, Stranger Than Heaven 15, Frostrail 21 so PC, Tropico 7 e Witchbrook 28). Sem post de janeiro no site. Xbox Wire nao abriu: plataformas e planos divergem entre fontes, escrever so o que as 3 confirmam e avisar que a lista pode crescer. Termo de alta forca no games (4,99 'ultimate').",
+    "status": "publicada",
+    "criada": "2026-12-19",
+    "viral": 4,
+    "post": "xbox-game-pass-janeiro-2027-primeira-leva-armatus-stranger-than-heaven-tropico-7"
+  },
+  {
+    "id": "nubank-chatgpt-claude-conta-pix-como-funciona-lista-de-espera",
+    "titulo": "Nubank libera ChatGPT e Claude para ver sua conta e preparar Pix: como funciona, quem tem e o que é seguro",
+    "palavra_chave": "chatgpt nubank",
+    "secundarias": [
+      "nubank ia",
+      "nubank para ias"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.0,
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/nubank-libera-chatgpt-claude-e-outros-agentes-de-ia-direto-na-conta"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/inteligencia-artificial/nubank-ganha-integracao-com-o-chatgpt-para-organizar-despesas-pela-ia/"
+      },
+      {
+        "nome": "Olhar Digital (segurança e dados)",
+        "url": "https://olhardigital.com.br/2026/12/18/pro/entenda-o-que-acontece-com-seus-dados-quando-voce-usa-nubank-para-ias/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Lançado 14-15/12, mas o ângulo de segurança saiu hoje (Olhar Digital) e o termo 'chatgpt nubank' existe em palavras.json. Acesso gradual por lista de espera (parte dos clientes Croma e Ultravioleta), sem custo, limites por pagamento e por dia, cada pagamento aprovado no app; nao faz Pix para terceiros nem cartao nesta fase. Tentar achar a pagina oficial nu-mcp.nubank.com.br antes de escrever. Fechar com dica de golpe: ninguem do Nubank pede para conectar IA.",
+    "status": "publicada",
+    "criada": "2026-12-19",
+    "viral": 5,
+    "post": "nubank-chatgpt-claude-conta-pix-como-funciona-lista-de-espera"
+  },
+  {
+    "id": "claude-voz-quick-write-live-translate-tarefas-por-voz-planos",
+    "titulo": "Claude ganha tarefas por voz, ditado em qualquer app e tradução ao vivo: o que cada plano recebe",
+    "palavra_chave": "claude ia como funciona",
+    "secundarias": [
+      "claude ia",
+      "claude ia como usar"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.0,
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+      },
+      {
+        "nome": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/inteligencia-artificial/adeus-teclado-claude-agora-edita-planilhas-e-responde-e-mails-so-com-sua-voz/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "Anunciado 17/12: Quick Write (ditado no app desktop, Free/Pro/Max/Ultra), tarefas por voz (Pro/Max/Ultra/Team), Live Translate beta em Android e iOS (Pro/Max/Ultra). Contagem de idiomas diverge entre fontes (50 modo voz, 60 ditado); portugues nao citado: nao afirmar suporte ao PT-BR sem confirmar. Apple Watch e CarPlay NAO sao novidade desta data (Watch saiu em 1/12). Claude tem varios termos com forca 1,4 a 2,3.",
+    "status": "publicada",
+    "criada": "2026-12-19",
+    "viral": 4,
+    "post": "claude-voz-quick-write-live-translate-tarefas-por-voz-planos"
+  },
+  {
+    "id": "marco-legal-ia-camara-votacao-adiada-segunda-21-dezembro-o-que-muda",
+    "titulo": "Marco legal da IA: Câmara adia votação para segunda (21) e 70 entidades pedem mais tempo; o que está em jogo",
+    "palavra_chave": "marco legal da inteligencia artificial",
+    "secundarias": [
+      "pl 2338",
+      "regulamentação ia brasil"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.0,
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/camara-adia-votacao-do-marco-legal-da-ia-apos-criticas-e-pressao-de-entidades/"
+      },
+      {
+        "nome": "Times Brasil (CNBC)",
+        "url": "https://timesbrasil.com.br/brasil/camara-aprova-urgencia-para-projeto-que-regulamenta-a-inteligencia-artificial-no-brasil/"
+      },
+      {
+        "nome": "Convergência Digital",
+        "url": "https://convergenciadigital.com.br/governo/sem-texto-divulgado-camara-vai-votar-pl-de-inteligencia-artificial/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "motivo": "PL 2338/2023 (aprovado no Senado em dez/2024). Urgência aprovada na Câmara em 16/12 (298 a 154); relator Aguinaldo Ribeiro ainda sem texto divulgado; votação do mérito prevista para segunda 21/12 segundo Olhar Digital (outras fontes nao confirmam a data: escrever 'segundo o acordo noticiado'). Sem termo em palavras.json: usar o termo de busca natural; conferir a pagina da Camara (camara.leg.br) antes de publicar. Ligar ao post sobre PL das Big Techs (10/12) como contexto.",
+    "status": "publicada",
+    "criada": "2026-12-19",
+    "viral": 4,
+    "post": "marco-legal-ia-camara-votacao-adiada-segunda-21-dezembro-o-que-muda"
   }
 ]

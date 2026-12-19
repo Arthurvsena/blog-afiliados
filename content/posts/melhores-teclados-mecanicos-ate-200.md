@@ -6,9 +6,9 @@ palavra_chave: "teclado gamer barato"
 palavras_secundarias: ["teclado gamer mecânico", "teclado gamer abnt2", "teclado gamer bluetooth", "teclado gamer custo beneficio"]
 subnicho: acessorios-gamer
 tipo: lista
-produtos: [redragon-fizz-k617, redragon-dark-avenger-k568, redragon-kumara-pro]
+produtos: [redragon-fizz-k617, redragon-dark-avenger-k568, redragon-kumara-pro, redragon-kumara-k552-brown]
 publicado: 2026-11-02
-atualizado: 2026-11-02
+atualizado: 2026-12-19
 capa_frase: "Mecânico sem estourar o orçamento"
 compartilhar: "3 teclados mecânicos Redragon para gastar pouco: compacto 60%, ABNT2 ou sem fio."
 faq:
@@ -27,6 +27,8 @@ imagem:
   fonte: https://www.mercadolivre.com.br/teclado-gamer-redragon-k617-compacto-fizz-rgb-cinza-e-branco/p/MLB22871370
 ---
 Para quem quer um teclado gamer barato e mecânico, o melhor até 200 reais, entre os que temos no catálogo, é o {{link:redragon-fizz-k617|Redragon Fizz K617}}, por ser o que mais cabe nessa faixa. Os outros dois, o Dark Avenger K568 e o Kumara Pro, são boas opções, mas podem ficar acima do teto.
+
+Se a ideia é dar de presente no Natal, confira o prazo de entrega no anúncio antes de fechar, porque ele varia por região e vendedor. Para quem ganha, o {{link:redragon-fizz-k617|Fizz K617}} é a aposta mais segura: pequeno, simples de usar e fácil de acertar.
 
 Sem rodeio: o preço muda toda semana no Mercado Livre, então não crave valor de memória. Veja o preço atual no card de cada um antes de decidir.
 
@@ -132,6 +134,8 @@ Vale lembrar que nenhum é "o melhor para jogo" por natureza. Na maioria dos jog
 - **Digita em português:** Dark Avenger ou Kumara Pro (ABNT2).
 - **Quer silêncio:** Kumara Pro, com switch brown.
 - **Quer clique marcado:** Fizz ou Dark Avenger.
+- **Quer combinar com setup claro:** veja o [teclado gamer branco: 3 Redragon para setup claro](/posts/teclado-gamer-branco-qual-comprar/).
+- **Quer silêncio de verdade:** o switch linear red é o caminho, como explica o guia de [blue ou red](/posts/teclado-mecanico-switch-blue-ou-red/).
 
 Na minha leitura, o pulo do gato é decidir o formato antes do switch (veja o [guia de teclado gamer mecânico com 4 Redragon](/posts/teclado-gamer-mecanico-qual-comprar/)): o tamanho você sente todo dia, o switch você aceita com o tempo.
 
@@ -140,9 +144,10 @@ Na minha leitura, o pulo do gato é decidir o formato antes do switch (veja o [g
 - Se você tem pouco espaço ou o teto de 200 reais é rígido, vá de {{link:redragon-fizz-k617|Redragon Fizz K617}}.
 - Se você digita muito em português e joga, vá de {{link:redragon-dark-avenger-k568|Redragon Dark Avenger K568}}.
 - Se você quer sem fio e silêncio, vá de {{link:redragon-kumara-pro|Redragon Kumara Pro}}.
+- Se quer silêncio, ABNT2 e com fio, olhe o {{link:redragon-kumara-k552-brown|Redragon Kumara K552 Brown}}, que também usa switch brown e costuma ficar mais perto do teto.
 
 :::atencao Teto de 200 reais
-Dois destes modelos podem passar do teto. Se o limite for rígido, comece pelo Fizz e confira o valor atual antes de fechar.
+Dois destes modelos podem passar do teto. Se o limite for rígido, comece pelo Fizz e confira o valor atual antes de fechar. Se o seu limite é ainda menor, o [guia dos 4 Redragon](/posts/teclado-gamer-mecanico-qual-comprar/) mostra outras faixas.
 :::
 
 ## Perguntas frequentes sobre teclado mecânico

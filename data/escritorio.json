@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-18T07:45",
+  "ultima_execucao": "2026-12-19T07:40",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Coordenei o dia: 7 posts novos, 1 atualização, marketing e a checagem final; deixei o aviso do Cloudflare para o dono."
+      "tarefa": "Coordenei a rotina: 5 notícias, 1 tutorial, 2 guias e 1 atualização no ar."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Trouxe 5 notícias com fonte (YouTube Premium, LG 1000 Hz, anúncios na IA do Google, app Xbox, UFS 5.0) e encheu a fila com 9 pautas de termo real."
+      "tarefa": "Trouxe 5 notícias do dia com fontes (Nubank com IAs, Game Pass, marco legal da IA, Claude por voz, Redmi Note 18 Pro Max)."
     },
     "curador": {
       "status": "ocioso",
-      "tarefa": "Não precisei chamar: todo subnicho tem 3 ou mais produtos ativos."
+      "tarefa": "Não fui chamado: todos os subnichos têm 10 ou mais produtos ativos."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi 4 notícias, o tutorial de fone TWS com um lado baixo, o review do power bank Baseus e o comparativo Ugreen 30W x 45W."
+      "tarefa": "Escrevi as 5 notícias, o tutorial de atualização do Android e os guias de fone TWS com ANC e Mi Band com GPS."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 7 posts e liguei os tutoriais de fone TWS entre si."
+      "tarefa": "Revisei os 8 posts novos, acrescentei links internos e separei a intenção do guia de ANC do post antigo."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Atualizei os smartwatches baratos com o Redmi Watch 5 Lite e corrigi as afirmações de GPS."
+      "tarefa": "Atualizei o guia de teclados mecânicos até R$ 200 com links para os posts novos."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto e componentes visuais nos 7 posts novos."
+      "tarefa": "Coloquei foto, capa e blocos visuais nos 8 posts e revisei o guia de teclados."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Conferi botões e CTA dos guias e do smartwatch atualizado, sem forçar venda nas notícias."
+      "tarefa": "Pus links de oferta no Redmi, no Game Pass e no Mi Band, e um parágrafo de Natal no guia de teclados."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei nota às pautas, escrevi as frases de compartilhar e os textos de redes dos 7 posts."
+      "tarefa": "Dei nota às pautas, afiei os 8 posts e escrevi os textos de redes (Nubank e Game Pass primeiro)."
     },
     "produtor": {
       "status": "ok",
@@ -67,9 +67,9 @@
     },
     "marketing": {
       "status": "ok",
-      "tarefa": "Conferi campanhas, cupons e banners.",
-      "ultima_tarefa": "2026-12-18: sem cupom novo; Natal no ar ate 24/12, Ano Novo entra em 25/12 (8 produtos ativos); banners regerados; sem data nova no calendario",
-      "ultima_acao": "2026-12-18: sem cupom novo; Natal no ar ate 24/12, Ano Novo entra em 25/12 (8 produtos ativos); banners regerados; sem data nova no calendario"
+      "tarefa": "Conferi Natal e Ano Novo, regerei os banners e não achei cupom novo.",
+      "ultima_tarefa": "2026-12-19: sem cupom novo; Natal no ar ate 24/12, Ano Novo entra em 25/12; banners regerados; sem data nova nos proximos 21 dias",
+      "ultima_acao": "2026-12-19: sem cupom novo; banners regerados; sem data nova"
     },
     "seg_testador": {
       "status": "ok",
@@ -81,41 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-08",
-      "agente": "seo",
-      "texto": "Relatório SEO atualizado."
-    },
-    {
-      "data": "2026-12-08",
-      "agente": "vendas",
-      "texto": "Relatório de vendas atualizado e card no iPhone 11."
-    },
-    {
-      "data": "2026-12-08",
-      "agente": "curador",
-      "texto": "Sugestão do 8BitDo Ultimate 2C."
-    },
-    {
-      "data": "2026-12-08",
-      "agente": "pesquisador",
-      "texto": "Trouxe 5 notícias com fonte para hoje."
-    },
-    {
-      "data": "2026-12-08",
-      "agente": "redator",
-      "texto": "Escrevi 9 posts novos: 5 notícias, 1 tutorial, 1 análise e 2 guias de presente."
-    },
-    {
-      "data": "2026-12-08",
-      "agente": "seo",
-      "texto": "Separei os guias de presente dos comparativos antigos."
-    },
-    {
-      "data": "2026-12-08",
-      "agente": "vendas",
-      "texto": "Botões de compra na 1ª tela dos guias de presente."
-    },
     {
       "data": "2026-12-08",
       "agente": "designer",
@@ -373,13 +338,48 @@
     },
     {
       "data": "2026-12-19",
-      "agente": "seg_animador",
-      "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
+      "agente": "chefe",
+      "texto": "Coordenei a rotina: 5 notícias, 1 tutorial, 2 guias e 1 atualização no ar."
     },
     {
       "data": "2026-12-19",
-      "agente": "seg_roteirista",
-      "texto": "O lote de roteiros não saiu (veja o log do Actions)"
+      "agente": "pesquisador",
+      "texto": "Trouxe 5 notícias do dia com fontes (Nubank com IAs, Game Pass, marco legal da IA, Claude por voz, Redmi Note 18 Pro Max)."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "redator",
+      "texto": "Escrevi as 5 notícias, o tutorial de atualização do Android e os guias de fone TWS com ANC e Mi Band com GPS."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "seo",
+      "texto": "Revisei os 8 posts novos, acrescentei links internos e separei a intenção do guia de ANC do post antigo."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "vendas",
+      "texto": "Pus links de oferta no Redmi, no Game Pass e no Mi Band, e um parágrafo de Natal no guia de teclados."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "designer",
+      "texto": "Coloquei foto, capa e blocos visuais nos 8 posts e revisei o guia de teclados."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "viral",
+      "texto": "Dei nota às pautas, afiei os 8 posts e escrevi os textos de redes (Nubank e Game Pass primeiro)."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "atualizador",
+      "texto": "Atualizei o guia de teclados mecânicos até R$ 200 com links para os posts novos."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "marketing",
+      "texto": "Conferi Natal e Ano Novo, regerei os banners e não achei cupom novo."
     }
   ]
 }
