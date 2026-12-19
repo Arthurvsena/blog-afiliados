@@ -1,0 +1,227 @@
+{
+ "tipo": "longo",
+ "quadro": "tutorial",
+ "slug": "2026-12-19-como-usar-notebook-como-monitor-windows-11",
+ "post": "",
+ "titulo": "Como usar notebook como monitor no Windows 11 (2026)",
+ "titulo_opcoes": [
+  "Como usar notebook como monitor no Windows 11 (2026)",
+  "Como usar notebook como monitor sem cabo e sem pagar nada",
+  "Como usar notebook como segunda tela em 2 minutos"
+ ],
+ "palavra_chave": "como usar notebook como monitor",
+ "resumo": "Como usar notebook como monitor no Windows 11, sem cabo e sem comprar nada: instale o recurso opcional Vídeo Sem Fio, abra o aplicativo no notebook e projete o outro PC com Windows + K. Os passos foram conferidos nas páginas de suporte da Microsoft.",
+ "hashtags": [
+  "ComoUsarNotebookComoMonitor",
+  "Windows11",
+  "SegundaTela",
+  "Tutorial",
+  "NexusEnsina"
+ ],
+ "selo": "Nexus Ensina",
+ "capa_texto": "SEGUNDA TELA GRÁTIS",
+ "capa_texto_b": "SEM CABO?",
+ "capa_cena": 1,
+ "fontes": [
+  {
+   "nome": "Microsoft: Espelhamento de tela e projeção para o computador ou vídeo sem fio",
+   "url": "https://support.microsoft.com/pt-BR/Windows/Hardware/Display-Graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display"
+  },
+  {
+   "nome": "Microsoft: Conectar seu computador Windows a uma exibição externa que oferece suporte a Miracast",
+   "url": "https://support.microsoft.com/pt-br/windows/conex%C3%A3o-seu-computador-windows-para-uma-exibi%C3%A7%C3%A3o-externa-que-oferece-suporte-a-miracast-765f5cfc-6ef3-fba7-98da-c8267b001a5a"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Seu notebook parado pode virar o segundo monitor do seu PC.",
+   "tela": "Notebook vira monitor",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-BR/Windows/Hardware/Display-Graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "capitulo": "O resultado",
+   "fala": "Neste vídeo você vai usar o notebook como segunda tela do outro computador, sem cabo e sem comprar nada. Em cerca de dois minutos. Tudo com o que já vem no Windows onze.",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/conex%C3%A3o-seu-computador-windows-para-uma-exibi%C3%A7%C3%A3o-externa-que-oferece-suporte-a-miracast-765f5cfc-6ef3-fba7-98da-c8267b001a5a"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "info",
+   "capitulo": "O que você precisa",
+   "icone": "tela",
+   "fala": "O que você precisa. Dois computadores com Windows. O notebook, que vai receber a imagem, precisa ter o Windows onze, versão vinte e dois H dois ou mais nova. E os dois precisam estar com o Wi-Fi ativado.",
+   "tela": "2 PCs com Windows + Wi-Fi ativado",
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "info",
+   "icone": "alerta",
+   "fala": "Para quem não serve. Em versão mais antiga que a vinte e dois H dois, o aplicativo se chama Conectar. E o Windows dez teve o suporte encerrado em catorze de outubro de dois mil e vinte e cinco. E esse caminho é de Windows: Mac fica de fora.",
+   "tela": "Windows 11 22H2 ou mais novo",
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "OS 4 PASSOS",
+   "fala": "São quatro passos. Um, instalar o recurso no notebook. Dois, abrir o aplicativo. Três, projetar pelo outro PC. Quatro, estender a tela.",
+   "itens": [
+    "Instalar o Vídeo Sem Fio",
+    "Abrir o aplicativo",
+    "Windows + K no outro PC",
+    "Windows + P: Estender"
+   ],
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-BR/Windows/Hardware/Display-Graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display#install"
+   ]
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Passo 1: Instalar o recurso",
+   "fala": "Passo um, no notebook, o que vai virar monitor. Abra o Iniciar, Configurações, Sistema, e clique em Projetando para este PC.",
+   "tela": "Configurações > Sistema > Projetando para este PC",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-BR/Windows/Hardware/Display-Graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Ali, selecione Recursos opcionais, depois Exibir recursos, e pesquise por Wireless Display. Escolha o Vídeo Sem Fio e instale. O recurso é da própria Microsoft e não custa nada. Depois, volte a Projetando para este PC para ajustar as preferências.",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Passo 2: Abrir o aplicativo",
+   "fala": "Passo dois, ainda no notebook. Pesquise Vídeo Sem Fio na barra de tarefas e abra o aplicativo. Ele precisa ficar aberto e em execução, senão o outro computador não vai achar o notebook.",
+   "tela": "Abra o app Vídeo sem Fio e deixe aberto",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/conex%C3%A3o-seu-computador-windows-para-uma-exibi%C3%A7%C3%A3o-externa-que-oferece-suporte-a-miracast-765f5cfc-6ef3-fba7-98da-c8267b001a5a#projetar"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Repare que a ordem importa. Primeiro o notebook fica pronto e esperando, com o aplicativo aberto. Só depois você procura por ele no computador principal. Se o aplicativo estiver fechado, o notebook pode não aparecer na lista.",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Passo 3: Projetar pelo outro PC",
+   "fala": "Passo três, agora no computador principal. Pressione a tecla do Windows junto com a tecla K. Na lista de dispositivos, selecione o nome do notebook e siga as instruções na tela.",
+   "tela": "Tecla Windows + K > selecione o notebook",
+   "imagens": [
+    "tela:https://support.microsoft.com/en-us/windows/project-to-a-screen-c35a75e2-f8e2-ad5a-9d78-9cf3fb739b59"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Passo 4: Estender a tela",
+   "fala": "Passo quatro. Com a conexão feita, pressione a tecla do Windows junto com a tecla P. Escolha Estender. Assim a área de trabalho cresce para o notebook, em vez de repetir a mesma imagem.",
+   "tela": "Windows + P > Estender",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/conex%C3%A3o-seu-computador-windows-para-uma-exibi%C3%A7%C3%A3o-externa-que-oferece-suporte-a-miracast-765f5cfc-6ef3-fba7-98da-c8267b001a5a"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Pronto. A janela que você arrastar para o lado do notebook passa a aparecer nele. Dá para deixar a planilha, o chat ou os vídeos de apoio ali, e o trabalho principal na tela grande. Para desfazer, volte ao Windows mais P e escolha a opção que usa só a tela do computador.",
+   "imagens": [
+    "tela:https://support.microsoft.com/en-us/windows/hardware/display-graphics/fix-connections-to-wireless-displays-or-docks-in-windows"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "comparativo",
+   "fala": "Esse menu tem dois modos que importam aqui. Duplicar, que mostra a mesma imagem nas duas telas. E Estender, que amplia a área de trabalho.",
+   "itens": [
+    {
+     "valor": "Duplicar",
+     "rotulo": "mesma imagem nas duas"
+    },
+    {
+     "valor": "Estender",
+     "rotulo": "área de trabalho maior"
+    }
+   ],
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-BR/Windows/Hardware/Display-Graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "lista",
+   "capitulo": "Se não funcionou",
+   "titulo_lista": "SE NÃO FUNCIONOU",
+   "fala": "Se não funcionou, três causas comuns. O notebook não aparece na lista. O recurso não está instalado. Ou o computador não é compatível com Miracast.",
+   "itens": [
+    "Notebook não aparece",
+    "Recurso não instalado",
+    "Sem suporte a Miracast"
+   ],
+   "imagens": [
+    "tela:https://support.microsoft.com/en-us/windows/hardware/display-graphics/fix-connections-to-wireless-displays-or-docks-in-windows"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "O notebook não aparece na lista? A Microsoft manda conferir três coisas. O Wi-Fi precisa estar ativado nos dois computadores. O aplicativo Vídeo sem Fio precisa estar instalado. E ele precisa estar aberto e em execução no notebook.",
+   "imagens": [
+    "tela:https://support.microsoft.com/en-us/windows/project-to-a-screen-c35a75e2-f8e2-ad5a-9d78-9cf3fb739b59"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "info",
+   "icone": "wifi",
+   "fala": "Outra exigência é o Miracast. O computador e a tela que recebe precisam ser compatíveis com essa tecnologia. Se um deles não for, a conexão sem fio não funciona, e aí só com cabo ou com um adaptador compatível.",
+   "tela": "Os dois PCs precisam ter Miracast",
+   "fonte": "Microsoft, Suporte",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "Ainda sem resposta? Reinicie os dois computadores e tente de novo. A Microsoft também recomenda atualizar os drivers de vídeo e o firmware.",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-BR/Windows/Hardware/Display-Graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display#install"
+   ],
+   "fonte": "Microsoft, Suporte"
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "RESUMO",
+   "fala": "Resumindo. No notebook, instale o Vídeo Sem Fio em Projetando para este PC. Abra o aplicativo. No outro PC, Windows mais K e escolha o notebook. Depois Windows mais P, Estender.",
+   "itens": [
+    "Instalar Vídeo Sem Fio",
+    "Abrir o aplicativo",
+    "Windows + K",
+    "Windows + P: Estender"
+   ],
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-br/windows/conex%C3%A3o-seu-computador-windows-para-uma-exibi%C3%A7%C3%A3o-externa-que-oferece-suporte-a-miracast-765f5cfc-6ef3-fba7-98da-c8267b001a5a"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "As páginas oficiais da Microsoft estão no link na descrição. E me conta: que tutorial você quer no próximo? Se inscreve no canal pra não perder.",
+   "tela": "Que tutorial você quer no próximo?",
+   "imagens": [
+    "tela:https://support.microsoft.com/pt-BR/Windows/Hardware/Display-Graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display"
+   ]
+  }
+ ]
+}

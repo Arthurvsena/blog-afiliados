@@ -1,6 +1,169 @@
 {
-  "atualizado": "2026-12-18",
+  "atualizado": "2026-12-19",
   "tendencias": [
+    {
+      "data": "2026-12-19",
+      "assunto": "Histórias Tech: o primeiro SMS da história (3/12/1992): 'Merry Christmas', enviado a um celular que não conseguia responder",
+      "quadro": "historias",
+      "por_que_em_alta": "Evergreen de Natal (tema sazonal, aniversário de 34 anos em 3/12); nostalgia é pauta que já deu view no canal (Tamagotchi, Orkut); 3 fontes confirmam data e texto da mensagem; vídeo ainda não coberto no canal.",
+      "evidencias": [
+        "https://www.vodafone.com/news/technology/25-anniversary-text-message",
+        "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years",
+        "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
+      ],
+      "angulo": "Gancho: a primeira mensagem de texto do mundo foi um recado de Natal que ninguém pôde responder, porque os celulares da época só recebiam. Auge: Neil Papworth (Sema Group) digita no PC e Richard Jarvis (Vodafone) lê no Orbitel 901; virada: levou anos para virar febre e hoje morreu para o WhatsApp; lição: o recurso 'de bônus' vira o produto. Conferir: cargo de Jarvis e se a 1ª foi 'test' variam entre fontes; usar só o que as 2 fontes primárias confirmam.",
+      "formato": "curiosidade",
+      "tipo": "short",
+      "fontes": [
+        {
+          "nome": "Vodafone (25 anos do SMS)",
+          "url": "https://www.vodafone.com/news/technology/25-anniversary-text-message"
+        },
+        {
+          "nome": "NPR",
+          "url": "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
+        },
+        {
+          "nome": "History.com",
+          "url": "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": ""
+      },
+      "nota": 4,
+      "status": "em_video"
+    },
+    {
+      "data": "2026-12-19",
+      "assunto": "Histórias Tech: Netscape Navigator 1.0 (15/12/1994): o navegador que apresentou a web a milhões e perdeu a guerra para o Internet Explorer",
+      "quadro": "historias",
+      "por_que_em_alta": "Aniversário do mês (15/12); ótimo par com a página da web de 1990 e com o Orkut; mas share de mercado diverge entre fontes: nota menor.",
+      "evidencias": [
+        "https://ebsco.com/research-starters/computer-science/release-netscape-navigator-10",
+        "https://www.techspot.com/article/2077-netscape-navigator/",
+        "https://en.wikipedia.org/wiki/Netscape_Navigator"
+      ],
+      "angulo": "Gancho: um navegador grátis em beta virou o dono da internet em poucos meses e a empresa foi vendida em 1998. Auge: ano de 1994/95, ex-Mosaic, IPO em 1995; virada: Microsoft embutiu o Internet Explorer no Windows; lição: quem controla a porta de entrada vence. ATENÇÃO: participação de mercado varia (75% a 90% conforme a fonte): NÃO usar número de share sem 2 fontes que concordem; usar só datas (lançamento 15/12/1994).",
+      "formato": "curiosidade",
+      "tipo": "short",
+      "fontes": [
+        {
+          "nome": "EBSCO Research Starters",
+          "url": "https://ebsco.com/research-starters/computer-science/release-netscape-navigator-10"
+        },
+        {
+          "nome": "TechSpot",
+          "url": "https://www.techspot.com/article/2077-netscape-navigator/"
+        },
+        {
+          "nome": "Wikipedia (licença livre para fotos/arquivo)",
+          "url": "https://en.wikipedia.org/wiki/Netscape_Navigator"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": ""
+      },
+      "nota": 3,
+      "status": "nova"
+    },
+    {
+      "data": "2026-12-19",
+      "assunto": "Histórias Tech: PlayStation chega ao Japão (3/12/1994): a Sony entra num mercado de Nintendo e Sega depois de ser deixada na mão",
+      "quadro": "historias",
+      "por_que_em_alta": "Games e nostalgia são as pautas que deram views; aniversário de 32 anos em 3/12; só 2 fontes encontradas até aqui, falta 3ª fonte (Sony) para números.",
+      "evidencias": [
+        "https://www.hardware.com.br/noticias/1994-tecnologia-games/amp/",
+        "https://querobolsa.com.br/revista/calendario-dezembro-2026-datas-tecnologia"
+      ],
+      "angulo": "Gancho: a Sony só fez um console porque a Nintendo a abandonou. Auge: 3/12/1994, lançamento no Japão; virada: parceria desfeita com a Nintendo (SNES CD), decisão por CD e 3D; lição: o rejeitado vira rival. Nota: nostalgia de games é pauta forte no canal. Conferir preço/vendas de lançamento em fonte oficial da Sony (playstation.com 'história') e Nintendo Life/IGN antes de gravar.",
+      "formato": "curiosidade",
+      "tipo": "short",
+      "fontes": [
+        {
+          "nome": "Hardware.com.br (1994)",
+          "url": "https://www.hardware.com.br/noticias/1994-tecnologia-games/amp/"
+        },
+        {
+          "nome": "QueroBolsa (calendário tech dezembro)",
+          "url": "https://querobolsa.com.br/revista/calendario-dezembro-2026-datas-tecnologia"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": ""
+      },
+      "nota": 4,
+      "status": "nova"
+    },
+    {
+      "data": "2026-12-19",
+      "assunto": "Como usar o notebook como monitor (segunda tela) no Windows 11 sem cabo e sem comprar nada, passo a passo 2026",
+      "quadro": "tutorial",
+      "palavra_chave": "como usar notebook como monitor",
+      "por_que_em_alta": "Demanda medida (nota 67, concorrência 36), 100% mostrável com gravação de tela; sem repetir os tutoriais de PC já feitos (limpar, controle); liga com o grupo 'notebook' do vidIQ (formatar, limpar, monitor).",
+      "evidencias": [
+        "vidIQ 16/12/2026: termo 'como usar notebook como monitor' 37,8 mil buscas/mês, concorrência 36, nota 67",
+        "vidIQ: 'como usar notebook como segundo monitor' 13,4 mil, concorrência 26, nota 67"
+      ],
+      "angulo": "Resultado primeiro: 'transforme o notebook parado numa segunda tela em 2 minutos'. Passos com gravação de tela das Configurações do Windows 11 (Sistema > Projetar neste PC) e a página oficial de ajuda da Microsoft; erros: mesma rede Wi-Fi, recurso opcional não instalado, placa Wi-Fi sem Miracast; para quem NÃO serve (Windows 10 antigo, Mac).",
+      "formato": "tutorial",
+      "tipo": "longo",
+      "fontes": [
+        {
+          "nome": "Microsoft Suporte (Projetar neste PC) a conferir antes de roteirizar",
+          "url": "https://support.microsoft.com/pt-br"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": ""
+      },
+      "nota": 5,
+      "status": "em_video"
+    },
+    {
+      "data": "2026-12-19",
+      "assunto": "Como espelhar a tela do celular no PC (Android e iPhone) de graça, passo a passo 2026",
+      "quadro": "tutorial",
+      "palavra_chave": "como espelhar a tela do celular no pc",
+      "por_que_em_alta": "Volume alto (41 mil) e termo-irmão com concorrência 40; nota um pouco menor por concorrência 55; alternativa: usar o título 'espelhar o celular no notebook' (nota 61, concorrência 40).",
+      "evidencias": [
+        "vidIQ 16/12/2026: 41,3 mil buscas/mês, concorrência 55, nota 60 (no limite do critério; concorrência acima de 50)",
+        "vidIQ: 'como espelhar o celular no notebook' 15,5 mil, concorrência 40, nota 61"
+      ],
+      "angulo": "Resultado primeiro: ver o celular numa janela do PC em 3 minutos. Opções: Windows 11 'Vincular ao celular/Link to Windows' (Microsoft), Projetar neste PC (Miracast) e cabo USB; para iPhone, limites reais (o que a Apple permite). Erros: Wi-Fi diferente, driver, permissão. Cuidado: confirmar o passo atual na página oficial da Microsoft/Samsung (o recurso mudou de nome ao longo dos anos).",
+      "formato": "tutorial",
+      "tipo": "longo",
+      "fontes": [
+        {
+          "nome": "Microsoft Suporte (a conferir)",
+          "url": "https://support.microsoft.com/pt-br"
+        },
+        {
+          "nome": "Samsung Suporte Brasil (espelhamento)",
+          "url": "https://www.samsung.com/br/support/"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": ""
+      },
+      "nota": 4,
+      "status": "nova"
+    },
     {
       "data": "2026-12-18",
       "origem": "brasil",
@@ -1262,160 +1425,6 @@
       "produto": {
         "id": "",
         "como_encaixa": "Controle sem fio ou adaptador Bluetooth, se houver no catálogo (curador confere)."
-      }
-    },
-    {
-      "data": "2026-12-07",
-      "origem": "brasil",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "assunto": "Como editar vídeo no CapCut para PC: baixar, instalar e fazer o primeiro corte e legenda, grátis (passo a passo)",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.1,
-      "palavra_chave": "como editar capcut pc",
-      "por_que_em_alta": "vidIQ (06/12): 'como editar capcut pc' 274 mil buscas/mês, concorrência 33, nota 76; 'como usar capcut pc' 239 mil, concorrência 30.",
-      "evidencias": [
-        "data/vidiq.json: 'como editar capcut pc' (274.852 buscas/mês, concorrência 33)"
-      ],
-      "angulo": "Gancho: 'Edite um vídeo no PC de graça em 5 minutos'. Gravação de tela do site oficial do CapCut; avisar o que é pago.",
-      "fontes": [
-        {
-          "nome": "CapCut (site oficial)",
-          "url": "https://www.capcut.com/pt-br"
-        }
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Nenhum; tutorial puro."
-      }
-    },
-    {
-      "data": "2026-12-07",
-      "origem": "brasil",
-      "imagens_oficiais": [],
-      "post_relacionado": "apple-memoria-mais-cara-2027-iphone-preco-brasil",
-      "status": "descartada",
-      "verificar_antes": "07/12 Produtor: aprovacao do conselho foi em 07/08/2026 (SiliconANGLE, Korea JoongAng Daily, TechRepublic): nao e noticia nova. Y2 Yongin (DRAM, 35,2 tri won) 1a sala limpa jun/2029; M17 Cheongju (NAND, 19,1 tri won). Fatos confirmados, mas sem gancho de hoje; so como contexto.",
-      "assunto": "SK Hynix aprova US$ 38 bilhões em duas fábricas de memória, mas elas só produzem em dez/2028 e jun/2029: o que isso diz do preço do seu celular e PC",
-      "quadro": "60s",
-      "formato": "explicador",
-      "tipo": "short",
-      "nota": 4.0,
-      "por_que_em_alta": "Engadget, TechSpot, HotHardware e TechRepublic cobrem; TecMundo destacou hoje. Atenção: o conselho aprovou em 7/ago, conferir se há anúncio novo antes de gravar. Liga com os nossos temas de memória cara (vendas de PC -20%, metas cortadas), que o público já viu.",
-      "evidencias": [
-        "https://engadget.com/2232279/sk-hynix-pledges-38-billion-to-build-dram-nand-factories",
-        "https://www.techspot.com/news/113403-sk-hynix-spending-38-billion-build-two-new.html"
-      ],
-      "angulo": "Gancho: 'A maior fabricante de memória vai gastar US$ 38 bilhões... e o seu celular não fica mais barato até 2029'. Fato confirmado + efeito no bolso (lição da semana).",
-      "fontes": [
-        {
-          "nome": "Engadget",
-          "url": "https://engadget.com/2232279/sk-hynix-pledges-38-billion-to-build-dram-nand-factories"
-        },
-        {
-          "nome": "TechSpot",
-          "url": "https://www.techspot.com/news/113403-sk-hynix-spending-38-billion-build-two-new.html"
-        }
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Nenhum."
-      }
-    },
-    {
-      "data": "2026-12-07",
-      "origem": "brasil",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "descartada",
-      "assunto": "The Game Awards 2026 é quinta (10/12), 21h30 em Brasília: como assistir de graça, a estreia no Disney+ e os brasileiros indicados (Cellbit, LOUD)",
-      "quadro": "60s",
-      "formato": "guia",
-      "tipo": "short",
-      "nota": 3.9,
-      "por_que_em_alta": "Criticalhits, PlayNews, Einerd e Showmetech confirmam horário, transmissão (YouTube, Twitch e, pela 1ª vez, Disney+) e indicados BR. Ângulo de serviço, diferente do vídeo de 02/12 (GTA 6 lidera). Publicar 09 ou 10/12.",
-      "evidencias": [
-        "https://criticalhits.com.br/games/the-game-awards-2026-comeca-as-21h30-no-brasil-em-10-de-dezembro/",
-        "https://www.einerd.com/the-game-awards-2026-indicados-gta-6/"
-      ],
-      "angulo": "Gancho: 'Quinta, 21h30: o Oscar dos games passa de graça no YouTube, e este ano também no Disney+'.",
-      "fontes": [
-        {
-          "nome": "Critical Hits",
-          "url": "https://criticalhits.com.br/games/the-game-awards-2026-comeca-as-21h30-no-brasil-em-10-de-dezembro/"
-        },
-        {
-          "nome": "Einerd",
-          "url": "https://www.einerd.com/the-game-awards-2026-indicados-gta-6/"
-        }
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Nenhum."
-      },
-      "observacao": "Evento passou em 10/12; substituída pela pauta de resultados (11/12)."
-    },
-    {
-      "data": "2026-12-07",
-      "origem": "brasil",
-      "imagens_oficiais": [],
-      "post_relacionado": "motorola-signature-27-chega-ao-brasil-preco-versoes",
-      "status": "em_video",
-      "verificar_antes": "07/12 Produtor: Tecnoblog (403, so resumo de busca) diz vendas na terca 8/12 e pre-venda ate segunda. Preco de lancamento (5/11) R$ 10.999 (256 GB) e R$ 11.999 (512 GB) em Canaltech, Oficina da Net e Bloomberg Linea; um texto do Tecnoblog cita R$ 9.890, sem confirmacao: nao usar. Esgotamento da pre-venda NAO confirmado nesta checagem: so falar se o nosso post de 26/11 tiver fonte. motorolanews.com bloqueou leitura. Dizer 'preco de lancamento'.",
-      "assunto": "Motorola Signature 27: vendas abertas dia 8 a partir de R$ 10.999 (Tecnoblog), depois de esgotar a pré-venda: vale esse preço?",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 3.7,
-      "por_que_em_alta": "Tecnoblog: vendas começam dia 8 e pré-venda até segunda (hoje). Já cobrimos o esgotamento em 26/11; ângulo novo = preço e abertura da venda. Conferir preço e versões na loja oficial da Motorola antes de gravar (Tecnoblog bloqueou leitura nesta rodada).",
-      "evidencias": [
-        "https://tecnoblog.net/noticias/vendas-do-novo-motorola-signature-27-comecam-dia-8/"
-      ],
-      "angulo": "Gancho: 'O celular de R$ 10.999 da Motorola esgotou antes de chegar à loja. Amanhã abre a venda'.",
-      "fontes": [
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/vendas-do-novo-motorola-signature-27-comecam-dia-8/"
-        }
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Só se houver Motorola ativo no catálogo (faltam, segundo o plano)."
-      }
-    },
-    {
-      "data": "2026-12-07",
-      "origem": "gringo",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "assunto": "Huawei Pura X Max chega ao mundo em 10/12 (evento 'Widen the Wow', Istambul): o dobrável 'largo' que só existia na China chega aqui? por quanto?",
-      "quadro": "lafora",
-      "formato": "explicador",
-      "tipo": "longo",
-      "nota": 3.6,
-      "por_que_em_alta": "DigitalTrends, TechRepublic, Notebookcheck e HuaweiCentral confirmam o evento global em 10/12; preço internacional ainda não anunciado (CNY 10.999 na China). Gravar só depois do evento, para ter preço e disponibilidade; checar se o Brasil entra.",
-      "evidencias": [
-        "https://digitaltrends.com/phones/huawei-pura-x-max-global-launch-december-10",
-        "https://notebookcheck.net/Official-New-ultra-premium-foldable-launching-globally-in-December.1463272.0.html"
-      ],
-      "angulo": "Gancho: 'O dobrável de tela larga da Huawei saiu da China. Chega ao Brasil? por quanto?' (usar cotação e regra de importação com data).",
-      "fontes": [
-        {
-          "nome": "Digital Trends",
-          "url": "https://digitaltrends.com/phones/huawei-pura-x-max-global-launch-december-10"
-        },
-        {
-          "nome": "Notebookcheck",
-          "url": "https://notebookcheck.net/Official-New-ultra-premium-foldable-launching-globally-in-December.1463272.0.html"
-        }
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Alternativas dobráveis do catálogo, se houver."
       }
     }
   ]

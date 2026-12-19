@@ -1127,6 +1127,32 @@
     "cenas 2 e 6 repetem a mesma gravacao da materia"
    ],
    "conferido_em": "2026-12-18 10:52"
+  },
+  "2026-12-19-primeiro-sms-merry-christmas-1992": {
+   "canal": "youtube",
+   "data": "2026-12-19",
+   "video": "2026-12-19-primeiro-sms-merry-christmas-1992.mp4",
+   "caminho": "_videos/2026-12-19-primeiro-sms-merry-christmas-1992.mp4",
+   "hash_capa": "de25fa87e87a87a87a89a8ba15e09e4eac72",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-19-primeiro-sms-merry-christmas-1992-folha.jpg",
+   "motivos": [
+    "avisos menores: cena 3 mostra foto de tela com texto 'gr8 2 cu' (SMS em celular) enquanto a fala diz computador, nao num celular",
+    "cena 9 fala 'Responde aqui' mas o quadro mostra LINK NA BIO (CTA ok, so inconsistente)",
+    "cena 7 foto de SMS em Nokia N70 ilustra 'aplicativos de mensagem'"
+   ],
+   "conferido_em": "2026-12-19 10:44"
+  },
+  "2026-12-19-como-usar-notebook-como-monitor-windows-11": {
+   "status": "reprovado",
+   "motivos": [
+    "arquivo _videos/SLUG.json (metadados e tempos das cenas) ausente: conferencia mecanica nao roda e nao da para checar fala x imagem cena a cena nem titulo/descricao. Conserto: regerar o video para gravar o .json ao lado do .mp4 (o .txt e a capa existem)."
+   ],
+   "conferido_em": "2026-12-19 10:56"
   }
  }
 }

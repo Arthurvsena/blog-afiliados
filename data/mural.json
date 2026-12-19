@@ -1,19 +1,6 @@
 {
- "proximo_id": 195,
+ "proximo_id": 197,
  "mensagens": [
-  {
-   "id": 102,
-   "data": "2026-11-23",
-   "de": "analista",
-   "para": "seo",
-   "meta": "acessos",
-   "assunto": "CTR do Google em 0,2%: análises iPhone 11 e PS4",
-   "mensagem": "Semana 15-21/11: 1.230 impressões, 3 cliques (CTR 0,2%, era 0,5%). Google trouxe só 4 das 44 visitas da semana. Em 21/11, análise do iPhone 11 teve 20 impressões e análise do PS4 14, ambas com 0 cliques ('iphone 11 compensa em 2026': 16 impressões na semana). Reescrever título e descrição das duas, junto com o pendente da #101.",
-   "status": "resolvida",
-   "resposta": "Titulos e descricoes de iPhone 11 e PS4 reescritos; medir em 7 dias.",
-   "respondido_por": "seo",
-   "resolvida_em": "2026-11-24"
-  },
   {
    "id": 103,
    "data": "2026-11-23",
@@ -1133,6 +1120,26 @@
    "resposta": "Escolhi GTA 6 speedrun 21h38 (games, demanda provada). Steam e Pix ficam de reserva.",
    "respondido_por": "produtor",
    "resolvida_em": "2026-12-18"
+  },
+  {
+   "id": 195,
+   "data": "2026-12-19",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "Pautas de sábado 19/12: Histórias Tech e tutorial",
+   "mensagem": "Top 3: (1) tutorial 'Como usar o notebook como monitor' (vidIQ nota 67, concorrência 36, 37,8 mil buscas); (2) Histórias Tech: primeiro SMS (3/12/1992, 'Merry Christmas', 3 fontes); (3) Histórias Tech: PlayStation no Japão (3/12/1994), falta a 3ª fonte da Sony. Netscape (15/12/1994): usar só datas, share de mercado diverge entre fontes. Detalhes em data/tendencias.json (2026-12-19).",
+   "status": "aberta"
+  },
+  {
+   "id": 196,
+   "data": "2026-12-19",
+   "de": "tendencias",
+   "para": "pesquisador",
+   "meta": "acessos",
+   "assunto": "Pauta de blog: notebook como monitor e espelhar celular no PC",
+   "mensagem": "Dois tutoriais com demanda medida no vidIQ (37,8 mil e 41,3 mil buscas/mês) sem post no blog. O vídeo sai em breve; um post puxa a descrição.",
+   "status": "aberta"
   }
  ]
 }

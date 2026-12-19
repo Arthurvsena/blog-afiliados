@@ -1,0 +1,119 @@
+{
+ "tipo": "short",
+ "quadro": "historias",
+ "numero": 10,
+ "slug": "2026-12-19-primeiro-sms-merry-christmas-1992",
+ "post": "",
+ "titulo": "Primeiro SMS da história: a mensagem sem resposta #shorts",
+ "titulos_opcoes": [
+  "Primeiro SMS da história: a mensagem sem resposta #shorts",
+  "Primeiro SMS: Merry Christmas, em 1992 #shorts",
+  "Como o SMS nasceu e perdeu espaço | Histórias Tech #10 #shorts"
+ ],
+ "palavra_chave": "primeiro sms da história",
+ "resumo": "O primeiro SMS da história foi enviado em 3 de dezembro de 1992 e dizia 'Merry Christmas'. O destinatário não podia responder, porque os celulares da época só recebiam. Histórias Tech #10.",
+ "hashtags": [
+  "PrimeiroSMS",
+  "SMS",
+  "HistóriasTech",
+  "Tecnologia"
+ ],
+ "selo": "Histórias Tech #10",
+ "fontes": [
+  {
+   "nome": "Vodafone: 25 anos da mensagem de texto",
+   "url": "https://www.vodafone.com/news/technology/25-anniversary-text-message"
+  },
+  {
+   "nome": "NPR: The First Text Message Celebrates 25 Years",
+   "url": "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
+  },
+  {
+   "nome": "History.com: First SMS text message sent",
+   "url": "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Em 1992, mandaram a primeira mensagem de celular. Ninguém podia responder.",
+   "tela": "Merry Christmas. 1992. Sem resposta possível.",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/1/1a/Nokia_1011_museum.jpg|Celular Nokia 1011 de 1992 a 1994, CC BY 4.0, via Wikimedia Commons"
+   ]
+  },
+  {
+   "tipo": "data",
+   "fala": "Foi em 3 de dezembro de 1992. O texto era curto e natalino: Merry Christmas, feliz Natal em inglês.",
+   "destaque": "3 DEZ 1992",
+   "rotulo": "o primeiro SMS",
+   "fonte": "Vodafone e NPR",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/2/27/Smstextmessage.jpg|Foto de SMS em celular, CC BY 2.0, via Wikimedia Commons"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "Quem digitou foi Neil Papworth, engenheiro de software de vinte e dois anos. Ele escreveu num computador, não num celular.",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/4/4b/SMS_composition_on_feature_phone.png|Escrevendo um SMS, CC BY-SA 4.0, via Wikimedia Commons"
+   ],
+   "fonte": "Vodafone e History.com"
+  },
+  {
+   "tipo": "linha",
+   "fala": "Do outro lado, Richard Jarvis, da Vodafone, recebeu o recado no celular, numa festa de fim de ano.",
+   "itens": [
+    {
+     "data": "3 DEZ 1992",
+     "texto": "Neil digita no computador"
+    },
+    {
+     "data": "3 DEZ 1992",
+     "texto": "Jarvis recebe no celular"
+    }
+   ],
+   "fonte": "Vodafone e History.com"
+  },
+  {
+   "tipo": "manchete",
+   "fala": "Está até na NPR: do computador para o celular. E sem volta, porque os celulares da época só recebiam texto, não enviavam.",
+   "manchete": {
+    "url": "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years",
+    "trecho": "sent the first SMS message to the cellphone of Vodafone director Richard Jarvis"
+   },
+   "fonte": "NPR; Vodafone e History.com sobre a falta de resposta"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Mandar texto pelo próprio celular só chegou depois, em 1993, com a Nokia.",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/1/1a/Nokia_1011_museum.jpg|Celular Nokia 1011 de 1992 a 1994, CC BY 4.0, via Wikimedia Commons"
+   ],
+   "fonte": "Vodafone"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Depois, o SMS virou febre no mundo todo. Até os aplicativos de mensagem tomarem a frente.",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/9/91/Sms_nokia.JPG|SMS num Nokia N70, CC BY-SA 3.0, via Wikimedia Commons"
+   ],
+   "fonte": "History.com"
+  },
+  {
+   "tipo": "citacao",
+   "fala": "A lição: o recurso que parecia pequeno virou produto. E o que parece pequeno hoje pode dominar amanhã.",
+   "tela": "O que parece pequeno hoje pode dominar amanhã.",
+   "autor": "Histórias Tech"
+  },
+  {
+   "tipo": "cta",
+   "fala": "Qual foi a última vez que você mandou um SMS de verdade? Responde aqui.",
+   "tela": "Qual foi seu último SMS?",
+   "imagens": [
+    "tela:https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
+   ]
+  }
+ ],
+ "capa_cena": 5
+}
