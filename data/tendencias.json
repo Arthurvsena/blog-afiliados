@@ -1,6 +1,148 @@
 {
-  "atualizado": "2026-12-19",
+  "atualizado": "2026-12-20",
   "tendencias": [
+    {
+      "data": "2026-12-20",
+      "origem": "br",
+      "tipo": "short",
+      "formato": "curiosidade",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": ""
+      },
+      "status": "nova",
+      "quadro": "historias",
+      "nota": 4.5,
+      "assunto": "Histórias Tech: o bug do milênio (Y2K): o dia 31/12/1999 em que o mundo gastou centenas de bilhões para nada acontecer",
+      "por_que_em_alta": "Virada do ano em 11 dias: o tema volta à conversa todo fim de ano. Evergreen com tensão e final inesperado. Estimativas divergem (US$ 100 bi Senado EUA; US$ 134 bi IDC EUA; ~US$ 300 bi global): usar faixa e citar a fonte de cada número.",
+      "evidencias": [
+        "https://canaltech.com.br/produtos/o-que-foi-o-bug-do-milenio-que-aterrorizou-os-anos-2000/",
+        "https://www.eset.com/br/blog/cultura/bug-do-milenio-o-dia-em-que-o-mundo-temeu-um-colapso-tecnologico/",
+        "https://www.computerworld.com/article/1377517/senate-y2k-fixes-worth-the-billions-spent.html"
+      ],
+      "angulo": "Gancho: 'Em 31/12/1999 o mundo inteiro esperou os computadores quebrarem. Não quebraram.' Auge: anos de medo do ano com 2 dígitos (COBOL). Virada: bilhões gastos em correção e a virada sem incidente grave. Lição: o desastre evitado parece exagero (paradoxo da prevenção). Publicar perto de 27 a 31/12. Imagens: Wikimedia/CC e gráficos nossos, nunca cenas de TV/filme.",
+      "fontes": [
+        {
+          "nome": "Canaltech",
+          "url": "https://canaltech.com.br/produtos/o-que-foi-o-bug-do-milenio-que-aterrorizou-os-anos-2000/"
+        },
+        {
+          "nome": "ESET Brasil",
+          "url": "https://www.eset.com/br/blog/cultura/bug-do-milenio-o-dia-em-que-o-mundo-temeu-um-colapso-tecnologico/"
+        },
+        {
+          "nome": "Computerworld",
+          "url": "https://www.computerworld.com/article/1377517/senate-y2k-fixes-worth-the-billions-spent.html"
+        }
+      ],
+      "verificar_antes": "Produtor 20/12: reservada para 26 ou 27/12 (fim de semana antes da virada). Usar faixas de custo com a fonte de cada número."
+    },
+    {
+      "data": "2026-12-20",
+      "origem": "br",
+      "tipo": "short",
+      "formato": "curiosidade",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": ""
+      },
+      "status": "em_video",
+      "quadro": "historias",
+      "nota": 4.2,
+      "assunto": "Histórias Tech: a Kodak inventou a câmera digital em 1975 e engavetou (Steve Sasson, dezembro de 1975)",
+      "por_que_em_alta": "Tema clássico de queda (Kodak está na lista do manual) e aniversário de 51 anos em dezembro. Dia exato diverge (9 ou 12/12/1975): dizer só 'dezembro de 1975'. Sensor 100x100 px (0,01 MP) e cerca de 3,6 kg: conferir em IEEE Spectrum e PetaPixel antes de roteirizar.",
+      "evidencias": [
+        "https://spectrum.ieee.org/first-digital-camera-history",
+        "https://petapixel.com/how-steve-sasson-invented-the-digital-camera/",
+        "https://historyofinformation.com/detail.php?entryid=2408"
+      ],
+      "angulo": "Gancho: 'O engenheiro da Kodak que criou a câmera digital ouviu: guarde isso.' Auge: Kodak dona do filme; virada: protótipo de 1975 sem apoio; lição: inovar contra o próprio negócio. Fecha com pergunta ligada a celular. Imagens: Wikimedia/CC e Smithsonian/Kodak oficial com crédito.",
+      "fontes": [
+        {
+          "nome": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/first-digital-camera-history"
+        },
+        {
+          "nome": "PetaPixel",
+          "url": "https://petapixel.com/how-steve-sasson-invented-the-digital-camera/"
+        },
+        {
+          "nome": "History of Information",
+          "url": "https://historyofinformation.com/detail.php?entryid=2408"
+        }
+      ],
+      "verificar_antes": "Produtor 20/12: IEEE Spectrum lido (100x100 px, P&B, ~3,6 kg, fita cassete com 30 imagens, 23 s para gravar, ~30 s para ver na TV, executivos não viram mercado, patente 1978). Dizer só dezembro de 1975. Falta 2ª fonte aberta (PetaPixel deu 403; usar History of Information ou Smithsonian) para cada número. Ano da falência da Kodak só com 2 fontes."
+    },
+    {
+      "data": "2026-12-20",
+      "origem": "br",
+      "tipo": "short",
+      "formato": "curiosidade",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": ""
+      },
+      "status": "nova",
+      "quadro": "historias",
+      "nota": 3.6,
+      "assunto": "Histórias Tech: o episódio de Pokémon que mandou centenas de crianças ao hospital (16/12/1997): como uma tela piscando mudou as regras da TV e dos jogos",
+      "por_que_em_alta": "Aniversário de 29 anos na semana passada (16/12). Número diverge (685 na maioria das fontes, 618 em outra): dizer 'mais de 600 crianças'. Risco: imagens do anime são de terceiros, então usar só gráficos nossos e texto; sem trecho do episódio.",
+      "evidencias": [
+        "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon",
+        "https://kotaku.com/the-banned-pokemon-episode-that-gave-children-seizures-5757570",
+        "https://www.ggrecon.com/articles/experts-explain-pokemon-episode-that-hospitalised-thousands"
+      ],
+      "angulo": "Gancho: 'Uma cena de 4 segundos mandou mais de 600 crianças ao hospital.' Auge: Pokémon no topo no Japão; virada: o flash vermelho e azul, a transmissão única; lição: acessibilidade e aviso de luz piscante hoje em jogos e apps. Confirmar com fonte oficial/imprensa de peso antes.",
+      "fontes": [
+        {
+          "nome": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon"
+        },
+        {
+          "nome": "Kotaku",
+          "url": "https://kotaku.com/the-banned-pokemon-episode-that-gave-children-seizures-5757570"
+        },
+        {
+          "nome": "GGRecon",
+          "url": "https://www.ggrecon.com/articles/experts-explain-pokemon-episode-that-hospitalised-thousands"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-20",
+      "origem": "br",
+      "tipo": "short",
+      "formato": "noticia",
+      "imagens_oficiais": [
+        "https://store.epicgames.com/pt-BR/free-games"
+      ],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": ""
+      },
+      "status": "nova",
+      "quadro": "60s",
+      "nota": 3.4,
+      "assunto": "Epic Games Store: jogo grátis misterioso e os jogos grátis de Natal",
+      "por_que_em_alta": "'epic games jogo grátis' aparece com 2000+ buscas no Google Trends BR hoje (20/12). Falta confirmar qual jogo e as datas na página oficial da Epic antes do roteiro.",
+      "evidencias": [
+        "https://trends.google.com/trending/rss?geo=BR"
+      ],
+      "angulo": "Gancho: o jogo grátis de hoje na Epic e até quando dá para resgatar. Só publicar com a página da Epic Games Store como fonte.",
+      "fontes": [
+        {
+          "nome": "Epic Games Store",
+          "url": "https://store.epicgames.com/pt-BR/free-games"
+        }
+      ]
+    },
     {
       "data": "2026-12-19",
       "assunto": "Histórias Tech: o primeiro SMS da história (3/12/1992): 'Merry Christmas', enviado a um celular que não conseguia responder",

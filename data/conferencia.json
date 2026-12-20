@@ -1153,6 +1153,24 @@
     "arquivo _videos/SLUG.json (metadados e tempos das cenas) ausente: conferencia mecanica nao roda e nao da para checar fala x imagem cena a cena nem titulo/descricao. Conserto: regerar o video para gravar o .json ao lado do .mp4 (o .txt e a capa existem)."
    ],
    "conferido_em": "2026-12-19 10:56"
+  },
+  "2026-12-20-kodak-camera-digital-1975": {
+   "canal": "youtube",
+   "data": "2026-12-20",
+   "video": "2026-12-20-kodak-camera-digital-1975.mp4",
+   "caminho": "_videos/2026-12-20-kodak-camera-digital-1975.mp4",
+   "hash_capa": "c5e46e45e4989cd071219a5c1da4fd0f583e",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-20-kodak-camera-digital-1975-folha.jpg",
+   "motivos": [
+    "aviso: croqui (cena 3 e 8) e filme Kodak (cena 6) aparecem so como fundo desfocado/escuro, quase nao se leem",
+    "ideal clarear/reduzir desfoque. Rotulo Fita ok, numeros batem com a fala, capa unica e legivel"
+   ],
+   "conferido_em": "2026-12-20 10:40"
   }
  }
 }

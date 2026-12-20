@@ -1,0 +1,117 @@
+{
+ "tipo": "short",
+ "quadro": "historias",
+ "numero": 11,
+ "slug": "2026-12-20-kodak-camera-digital-1975",
+ "post": "",
+ "titulo": "Kodak inventou a câmera digital e engavetou #shorts",
+ "titulos_opcoes": [
+  "Kodak inventou a câmera digital e engavetou #shorts",
+  "Câmera digital de 1975: a Kodak não viu mercado #shorts",
+  "Como a Kodak perdeu a câmera digital | Histórias Tech #11 #shorts"
+ ],
+ "palavra_chave": "kodak câmera digital",
+ "resumo": "A Kodak inventou a câmera digital em dezembro de 1975, com o engenheiro Steve Sasson, e os executivos não viram mercado. Histórias Tech #11.",
+ "hashtags": [
+  "Kodak",
+  "CâmeraDigital",
+  "HistóriasTech",
+  "Tecnologia"
+ ],
+ "selo": "Histórias Tech #11",
+ "fontes": [
+  {
+   "nome": "IEEE Spectrum: First digital camera history",
+   "url": "https://spectrum.ieee.org/first-digital-camera-history"
+  },
+  {
+   "nome": "Wikipedia: Steven Sasson",
+   "url": "https://en.wikipedia.org/wiki/Steven_Sasson"
+  },
+  {
+   "nome": "WTOP/AP: Inventor of 1st digital camera",
+   "url": "https://wtop.com/tech/2023/10/inventor-of-1st-digital-camera-it-was-the-size-of-a-toaster-so-what-does-he-think-of-smartphones"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Ele criou a câmera digital. A Kodak não viu mercado.",
+   "tela": "Câmera digital. Kodak: sem mercado.",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/9/95/Steve_sasson.jpg|Steve Sasson, CC BY 3.0, via Wikimedia Commons"
+   ]
+  },
+  {
+   "tipo": "data",
+   "fala": "Dezembro de {1975|mil novecentos e setenta e cinco}. A Kodak dominava o filme fotográfico, e o engenheiro Steve Sasson trabalhava num protótipo.",
+   "destaque": "DEZ 1975",
+   "rotulo": "a primeira câmera digital",
+   "fonte": "IEEE Spectrum",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/8/83/Kodak_Ektar_100_135_film_cartridge_%2801%29.jpg|Filme Kodak, CC BY-SA 4.0, via Wikimedia Commons"
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "fala": "Pesava {3,6 kg|três vírgula seis quilos}, parecia uma torradeira e gravava numa fita cassete.",
+   "itens": [
+    {
+     "valor": "3,6 kg",
+     "rotulo": "peso"
+    },
+    {
+     "valor": "Fita",
+     "rotulo": "memória"
+    }
+   ],
+   "fonte": "IEEE Spectrum e AP/WTOP",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/4/47/Kodak_Sasson_BL.jpg|Croqui do protótipo de Sasson, CC BY-SA 4.0, via Wikimedia Commons"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "fala": "O sensor tinha {100 por 100|cem por cem} pixels. Isso dá {0,01 megapixel|zero vírgula zero um megapixel}, e a foto era em preto e branco.",
+   "destaque": "0,01 MP",
+   "rotulo": "100 x 100 pixels",
+   "fonte": "IEEE Spectrum e Wikipedia"
+  },
+  {
+   "tipo": "manchete",
+   "fala": "Depois de algumas demonstrações, os executivos da Kodak disseram que não viam mercado para aquilo.",
+   "manchete": {
+    "url": "https://spectrum.ieee.org/first-digital-camera-history",
+    "trecho": "Kodak executives said they didn't see a market for it"
+   },
+   "fonte": "IEEE Spectrum",
+   "imagens": [
+    "tela:https://spectrum.ieee.org/first-digital-camera-history"
+   ]
+  },
+  {
+   "tipo": "info",
+   "fala": "A patente saiu em {1978|mil novecentos e setenta e oito}, mas a câmera nunca entrou em produção.",
+   "tela": "1978: patente. Produção: nunca.",
+   "fonte": "IEEE Spectrum",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/8/83/Kodak_Ektar_100_135_film_cartridge_%2801%29.jpg|Filme Kodak, CC BY-SA 4.0, via Wikimedia Commons"
+   ]
+  },
+  {
+   "tipo": "citacao",
+   "fala": "A lição: proteger o negócio de hoje pode custar o de amanhã. A ideia estava dentro de casa, e a própria empresa a deixou na gaveta.",
+   "tela": "Proteger o negócio de hoje pode custar o de amanhã.",
+   "autor": "Histórias Tech"
+  },
+  {
+   "tipo": "cta",
+   "fala": "Se a Kodak tivesse apostado nisso, como seria o seu celular hoje? Responde aqui. Tudo começou quando ele criou a câmera digital.",
+   "tela": "Como seria seu celular sem a câmera?",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/4/47/Kodak_Sasson_BL.jpg|Croqui do protótipo de Sasson, CC BY-SA 4.0, via Wikimedia Commons"
+   ]
+  }
+ ],
+ "capa_cena": 0
+}

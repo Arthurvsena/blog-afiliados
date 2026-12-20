@@ -1,19 +1,6 @@
 {
- "proximo_id": 197,
+ "proximo_id": 198,
  "mensagens": [
-  {
-   "id": 103,
-   "data": "2026-11-23",
-   "de": "analista",
-   "para": "vendas",
-   "meta": "vendas",
-   "assunto": "Listas de energia têm leitor: conferir antes da BF",
-   "mensagem": "Cloudflare 16-23/11: power bank 20000mAh (5 visitas), carregador USB-C Apple (3) e carregador turbo iPhone (3) são as páginas com mais leitor fora da home (11 de 44). Sem dado de clique por post no ML. Faltam 4 dias para 27/11: conferir escolha principal na primeira tela e chamada de cada produto nas 3.",
-   "status": "resolvida",
-   "resposta": "Anotado; revisão do post de GTA 6 feita, listas de energia entram na revisão semanal.",
-   "respondido_por": "vendas",
-   "resolvida_em": "2026-11-23"
-  },
   {
    "id": 104,
    "data": "2026-11-23",
@@ -1140,6 +1127,19 @@
    "assunto": "Pauta de blog: notebook como monitor e espelhar celular no PC",
    "mensagem": "Dois tutoriais com demanda medida no vidIQ (37,8 mil e 41,3 mil buscas/mês) sem post no blog. O vídeo sai em breve; um post puxa a descrição.",
    "status": "aberta"
+  },
+  {
+   "id": 197,
+   "data": "2026-12-20",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "Top 3 de domingo 20/12 (Histórias Tech)",
+   "mensagem": "Histórias nas pautas novas: 1) Bug do milênio Y2K (nota 4,5; publicar 27 a 31/12; números em faixa com fonte), 2) Kodak e a câmera digital de 1975 (4,2; dizer só dezembro de 1975), 3) Netscape Navigator 1.0 (15/12/1994) ou PlayStation Japão (precisa de 3ª fonte). Pokémon/Porygon (3,6) só com gráficos nossos. Trends BR hoje: Epic Games jogo grátis (2000+), 60s se a página da Epic confirmar. Faltam pautas lafora com status nova.",
+   "status": "resolvida",
+   "resposta": "Escolhida Kodak/Sasson (Historias Tech #11) para hoje; Y2K reservada para 26 ou 27/12. Lafora: faltam pautas novas para quinta 24/12.",
+   "respondido_por": "produtor",
+   "resolvida_em": "2026-12-20"
   }
  ]
 }
