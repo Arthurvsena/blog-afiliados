@@ -6,10 +6,10 @@ palavra_chave: "tomada inteligente vale a pena"
 palavras_secundarias: ["tomada inteligente como funciona", "tomada inteligente ar condicionado", "tomada inteligente geladeira", "tomada inteligente 20a", "tomada inteligente com medidor de consumo", "tomada inteligente alexa"]
 subnicho: casa-inteligente
 tipo: guia
-produtos: [tplink-tapo-l530e]
+produtos: [tplink-tapo-p110, positivo-smart-plug-max-16a, tplink-tapo-l530e]
 publicado: 2026-11-05
-atualizado: 2026-11-05
-capa_frase: "Ela liga e desliga. O limite é a amperagem"
+atualizado: 2026-12-20
+capa_frase: "O limite da tomada é a amperagem"
 compartilhar: "Tomada inteligente: confira os amperes (10 A, 16 A ou 20 A) antes de ligar ar-condicionado ou chuveiro."
 faq:
   - pergunta: "Tomada inteligente precisa de hub?"
@@ -126,7 +126,13 @@ Para controlar a luz de um cômodo, veja se compensa mais [lâmpada inteligente 
 
 Na minha leitura, tomada inteligente é um acessório útil para o conforto do dia a dia, mas pede atenção à segurança se você ignorar a ficha. Pelas fichas e pelos relatos de compradores, o erro está quase sempre em pedir demais da tomada.
 
-Se a dúvida é ar-condicionado, leia [tomada inteligente 16A ou 20A: qual usar no ar-condicionado](/posts/tomada-inteligente-16a-ou-20a-qual-escolher/). Ainda não temos tomada inteligente de carga alta no nosso catálogo. Se você quer começar a casa conectada pela luz, que é mais simples, o nosso [comparativo de lâmpadas inteligentes para Alexa](/posts/melhores-lampadas-inteligentes-alexa/) mostra nota, avaliações e para quem cada uma não serve. Um exemplo é a {{link:tplink-tapo-l530e|lâmpada TP-Link Tapo L530E}}, que usa o aplicativo Tapo e dispensa a conta de amperagem da tomada:
+Se a dúvida é ar-condicionado, leia [tomada inteligente 16A ou 20A: qual usar no ar-condicionado](/posts/tomada-inteligente-16a-ou-20a-qual-escolher/). Agora o catálogo já tem tomadas para cada caso. Para o uso leve e para medir consumo, a {{link:tplink-tapo-p110|Tapo P110 de 10 A}} é a que o texto acima descreve. Para carga maior, há a {{link:positivo-smart-plug-max-16a|Positivo Smart Plug Max de 16 A}} e a {{link:novadigital-tomada-20a-t20mc|Novadigital de 20 A, de embutir}}. Em todas, confira o manual do seu aparelho.
+
+{{produto:tplink-tapo-p110}}
+
+{{produto:positivo-smart-plug-max-16a}}
+
+Se você prefere começar pela luz, que é mais simples, o nosso [comparativo de lâmpadas inteligentes para Alexa](/posts/melhores-lampadas-inteligentes-alexa/) mostra nota, avaliações e para quem cada uma não serve. Um exemplo é a {{link:tplink-tapo-l530e|lâmpada TP-Link Tapo L530E}}, que dispensa a conta de amperagem:
 
 {{produto:tplink-tapo-l530e}}
 
@@ -138,4 +144,4 @@ Vale para abajur, ventilador pequeno e rotinas simples, desde que a amperagem es
 
 Decidiu comprar? Veja [quais tomadas inteligentes compatíveis com Alexa escolher](/posts/melhores-tomadas-inteligentes-alexa/).
 
-Quer um modelo nacional? Veja a [tomada inteligente Intelbras ETS 1001](/posts/tomada-inteligente-intelbras-vale-a-pena/).
+Quer um modelo de marca nacional? Veja se a [tomada inteligente Intelbras vale a pena](/posts/tomada-inteligente-intelbras-vale-a-pena/).

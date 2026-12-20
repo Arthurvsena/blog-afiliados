@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-19T07:40",
+  "ultima_execucao": "2026-12-20T07:38",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Coordenei a rotina: 5 notícias, 1 tutorial, 2 guias e 1 atualização no ar."
+      "tarefa": "Coordenei a rotina: 4 notícias/tutorial, 1 análise, 2 guias e 1 atualização no ar."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Trouxe 5 notícias do dia com fontes (Nubank com IAs, Game Pass, marco legal da IA, Claude por voz, Redmi Note 18 Pro Max)."
+      "tarefa": "Trouxe 4 notícias e tutoriais do dia (ChatGPT com vídeo, Gemini Helium, PS6, espelhar celular) e 9 pautas novas na fila."
     },
     "curador": {
       "status": "ocioso",
-      "tarefa": "Não fui chamado: todos os subnichos têm 10 ou mais produtos ativos."
+      "tarefa": "Não fui chamado: os subnichos têm produtos ativos suficientes."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi as 5 notícias, o tutorial de atualização do Android e os guias de fone TWS com ANC e Mi Band com GPS."
+      "tarefa": "Escrevi as 4 notícias e tutorial, a análise de relógio inteligente e os guias de Mi Band Active 9 e power bank para Samsung."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 8 posts novos, acrescentei links internos e separei a intenção do guia de ANC do post antigo."
+      "tarefa": "Revisei os 7 posts novos: palavras-chave, links internos e conferência dos watts do Galaxy."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Atualizei o guia de teclados mecânicos até R$ 200 com links para os posts novos."
+      "tarefa": "Atualizei o guia de tomada inteligente com os produtos novos do catálogo."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Coloquei foto, capa e blocos visuais nos 8 posts e revisei o guia de teclados."
+      "tarefa": "Coloquei foto e capa nos 7 posts novos; os de notícia ficaram só com logo."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Pus links de oferta no Redmi, no Game Pass e no Mi Band, e um parágrafo de Natal no guia de teclados."
+      "tarefa": "Pus links de compra nos guias de relógio e Mi Band e revisei o post de tomada inteligente."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei nota às pautas, afiei os 8 posts e escrevi os textos de redes (Nubank e Game Pass primeiro)."
+      "tarefa": "Dei nota viral às pautas e escrevi os textos de redes dos 7 posts."
     },
     "produtor": {
       "status": "ok",
@@ -68,8 +68,8 @@
     "marketing": {
       "status": "ok",
       "tarefa": "Conferi Natal e Ano Novo, regerei os banners e não achei cupom novo.",
-      "ultima_tarefa": "2026-12-19: sem cupom novo; Natal no ar ate 24/12, Ano Novo entra em 25/12; banners regerados; sem data nova nos proximos 21 dias",
-      "ultima_acao": "2026-12-19: sem cupom novo; banners regerados; sem data nova"
+      "ultima_tarefa": "2026-12-20: sem cupom novo; Natal no ar até 24/12, Ano Novo entra em 25/12; banners regerados; sem data nova nos próximos 21 dias",
+      "ultima_acao": "2026-12-20: sem cupom novo; Natal no ar até 24/12, Ano Novo entra em 25/12; banners regerados; sem data nova nos próximos 21 dias"
     },
     "seg_testador": {
       "status": "ok",
@@ -81,36 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-08",
-      "agente": "atualizador",
-      "texto": "Atualizei o Game Pass Ultimate 12 meses."
-    },
-    {
-      "data": "2026-12-08",
-      "agente": "seg_publicador",
-      "texto": "Chrome indisponível"
-    },
-    {
-      "data": "2026-12-09",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: botijao-deitado-sol mangueira-gas-validade "
-    },
-    {
-      "data": "2026-12-09",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
-    },
-    {
-      "data": "2026-12-09",
-      "agente": "seg_publicador",
-      "texto": "Chrome indisponível"
-    },
-    {
-      "data": "2026-12-10",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: extensao-enrolada-esquenta fogao-chama-apagou "
-    },
     {
       "data": "2026-12-10",
       "agente": "seg_narrador",
@@ -373,13 +343,43 @@
     },
     {
       "data": "2026-12-20",
-      "agente": "seg_animador",
-      "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
+      "agente": "chefe",
+      "texto": "Coordenei a rotina: 4 notícias/tutorial, 1 análise, 2 guias e 1 atualização no ar."
     },
     {
       "data": "2026-12-20",
-      "agente": "seg_roteirista",
-      "texto": "O lote de roteiros não saiu (veja o log do Actions)"
+      "agente": "pesquisador",
+      "texto": "Trouxe 4 notícias e tutoriais do dia (ChatGPT com vídeo, Gemini Helium, PS6, espelhar celular) e 9 pautas novas na fila."
+    },
+    {
+      "data": "2026-12-20",
+      "agente": "redator",
+      "texto": "Escrevi as 4 notícias e tutorial, a análise de relógio inteligente e os guias de Mi Band Active 9 e power bank para Samsung."
+    },
+    {
+      "data": "2026-12-20",
+      "agente": "seo",
+      "texto": "Revisei os 7 posts novos: palavras-chave, links internos e conferência dos watts do Galaxy."
+    },
+    {
+      "data": "2026-12-20",
+      "agente": "vendas",
+      "texto": "Pus links de compra nos guias de relógio e Mi Band e revisei o post de tomada inteligente."
+    },
+    {
+      "data": "2026-12-20",
+      "agente": "designer",
+      "texto": "Coloquei foto e capa nos 7 posts novos; os de notícia ficaram só com logo."
+    },
+    {
+      "data": "2026-12-20",
+      "agente": "viral",
+      "texto": "Dei nota viral às pautas e escrevi os textos de redes dos 7 posts."
+    },
+    {
+      "data": "2026-12-20",
+      "agente": "atualizador",
+      "texto": "Atualizei o guia de tomada inteligente com os produtos novos do catálogo."
     }
   ]
 }

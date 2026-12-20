@@ -2,6 +2,83 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-20 · ChatGPT voz ganha vídeo ao vivo e tela: quem tem acesso
+Link: https://nexustechai.com.br/posts/chatgpt-voz-video-ao-vivo-compartilhar-tela-gpt-live-1-2/
+- WhatsApp: ChatGPT voz agora aceita câmera e tela ao vivo, mas só em planos pagos. Free fica no áudio. https://nexustechai.com.br/posts/chatgpt-voz-video-ao-vivo-compartilhar-tela-gpt-live-1-2/
+- X: ChatGPT voz agora aceita câmera e tela ao vivo, mas só em planos pagos. Free fica no áudio. https://nexustechai.com.br/posts/chatgpt-voz-video-ao-vivo-compartilhar-tela-gpt-live-1-2/
+- Instagram (legenda): ChatGPT voz agora vê o que você mostra: câmera e tela ao vivo.
+O vídeo é só para Plus, Pro, Business e Enterprise.
+Free e Go ficam no áudio.
+Veja quem tem acesso.
+#ChatGPT #InteligenciaArtificial #Tecnologia
+- TikTok/Reels (roteiro de 20 s): ChatGPT agora enxerga. Fato 1: câmera ao vivo na conversa por voz. Fato 2: compartilha a tela. Fato 3: vídeo só em plano pago. Link na bio.
+
+## 2026-12-20 · Espelhar celular no PC: Android e iPhone, passo a passo
+Link: https://nexustechai.com.br/posts/como-espelhar-celular-no-pc-android-iphone-windows/
+- WhatsApp: Espelhar o celular no PC: Android resolve com o Phone Link, iPhone não tem espelhamento oficial no Windows. https://nexustechai.com.br/posts/como-espelhar-celular-no-pc-android-iphone-windows/
+- X: Espelhar o celular no PC: Android resolve com o Phone Link, iPhone não tem espelhamento oficial no Windows. https://nexustechai.com.br/posts/como-espelhar-celular-no-pc-android-iphone-windows/
+- Instagram (legenda): Quer espelhar o celular no PC?
+No Android, o Phone Link da Microsoft resolve em minutos.
+No iPhone, o espelhamento oficial não chega ao Windows.
+Passo a passo no link.
+#Android #iPhone #Windows
+- TikTok/Reels (roteiro de 20 s): Espelhar celular no PC. Android: Phone Link, da Microsoft. iPhone: só Apple TV, AirPlay e Mac. Passo a passo no link da bio.
+
+## 2026-12-20 · PS6 lançamento: Sony diz que não tem pressa; PS5 tem 100 mi
+Link: https://nexustechai.com.br/posts/sony-ps6-sem-pressa-ps5-100-milhoes-ceo-totoki/
+- WhatsApp: Sony diz que não tem pressa para o PS6 e já passou de 100 milhões de PS5. Sem data nem preço. https://nexustechai.com.br/posts/sony-ps6-sem-pressa-ps5-100-milhoes-ceo-totoki/
+- X: Sony diz que não tem pressa para o PS6 e já passou de 100 milhões de PS5. Sem data nem preço. https://nexustechai.com.br/posts/sony-ps6-sem-pressa-ps5-100-milhoes-ceo-totoki/
+- Instagram (legenda): O CEO da Sony disse que não tem pressa para o PS6.
+O PS5 passou de 100 milhões de unidades.
+Sem data nem preço, esperar não compensa.
+Veja o que ele falou.
+#PS6 #PS5 #Games
+- TikTok/Reels (roteiro de 20 s): Sony e o PS6. Gancho: sem pressa. Fato 1: CEO Totoki fala em entrevista de 17/12. Fato 2: PS5 passou de 100 milhões. Fato 3: nada de data ou preço. Link na bio.
+
+## 2026-12-20 · Gemini Helium: Google troca o modelo após 5 semanas
+Link: https://nexustechai.com.br/posts/gemini-helium-google-substitui-hydrogen-o-que-muda-app-gemini/
+- WhatsApp: O Google trocou o Gemini Hydrogen pelo Helium após 5 semanas. No plano grátis, vem pela seleção automática. https://nexustechai.com.br/posts/gemini-helium-google-substitui-hydrogen-o-que-muda-app-gemini/
+- X: O Google trocou o Gemini Hydrogen pelo Helium após 5 semanas. No plano grátis, vem pela seleção automática. https://nexustechai.com.br/posts/gemini-helium-google-substitui-hydrogen-o-que-muda-app-gemini/
+- Instagram (legenda): O Gemini mudou por baixo do capô.
+O Helium entrou no lugar do Hydrogen, de 12 de novembro.
+No plano grátis, ele vem pela seleção automática de modelo.
+Veja o que muda.
+#Gemini #Google #IA
+- TikTok/Reels (roteiro de 20 s): Gemini trocou de modelo. Hydrogen saiu, Helium entrou, 5 semanas depois. Chega ao app, à Busca para AI Pro e Ultra e à API. Link na bio.
+
+## 2026-12-20 · Relógio inteligente vale a pena? Quando uma smartband basta
+Link: https://nexustechai.com.br/posts/relogio-inteligente-vale-a-pena-para-quem-compensa-smartband/
+- WhatsApp: Relógio inteligente vale a pena? Para a maioria, uma smartband de entrada já resolve. Veja quando pagar mais. https://nexustechai.com.br/posts/relogio-inteligente-vale-a-pena-para-quem-compensa-smartband/
+- X: Relógio inteligente vale a pena? Para a maioria, uma smartband de entrada já resolve. Veja quando pagar mais. https://nexustechai.com.br/posts/relogio-inteligente-vale-a-pena-para-quem-compensa-smartband/
+- Instagram (legenda): Relógio inteligente vale a pena?
+Para a maioria, uma smartband de entrada já dá passos, sono e batimentos.
+Smartwatch só compensa com GPS, chamadas ou tela maior.
+Veja os modelos.
+#Smartwatch #Smartband #Tecnologia
+- TikTok/Reels (roteiro de 20 s): Relógio inteligente ou pulseira? Fato 1: smartband dá passos, sono e batimentos. Fato 2: smartwatch vale por GPS, chamadas, tela. Fato 3: decida pelo uso. Link na bio.
+
+## 2026-12-20 · Mi Band Active 9 vale a pena? Diferença para a Band 10
+Link: https://nexustechai.com.br/posts/mi-band-active-9-vale-a-pena-diferenca-para-mi-band-10/
+- WhatsApp: Mi Band Active 9 (tela TFT) ou Band 10 (AMOLED)? Veja se a diferença vale o preço. https://nexustechai.com.br/posts/mi-band-active-9-vale-a-pena-diferenca-para-mi-band-10/
+- X: Mi Band Active 9 (tela TFT) ou Band 10 (AMOLED)? Veja se a diferença vale o preço. https://nexustechai.com.br/posts/mi-band-active-9-vale-a-pena-diferenca-para-mi-band-10/
+- Instagram (legenda): Mi Band Active 9 ou Smart Band 10?
+A Active tem tela TFT de 1,47 pol. e bateria de até 18 dias.
+A Band 10 tem AMOLED de 1,72 pol.
+Veja qual vale mais.
+#MiBand #Xiaomi #Smartband
+- TikTok/Reels (roteiro de 20 s): Mi Band Active 9 contra Band 10. Fato 1: Active tem TFT de 1,47 polegada. Fato 2: bateria de até 18 dias. Fato 3: Band 10 tem AMOLED. Link na bio.
+
+## 2026-12-20 · Power bank Samsung: qual comprar para carregar o Galaxy rápido
+Link: https://nexustechai.com.br/posts/power-bank-samsung-qual-comprar-galaxy-carregamento-rapido/
+- WhatsApp: Power bank de 45 W não carrega Galaxy de 25 W mais rápido. Veja o teto do seu modelo antes de comprar. https://nexustechai.com.br/posts/power-bank-samsung-qual-comprar-galaxy-carregamento-rapido/
+- X: Power bank de 45 W não carrega Galaxy de 25 W mais rápido. Veja o teto do seu modelo antes de comprar. https://nexustechai.com.br/posts/power-bank-samsung-qual-comprar-galaxy-carregamento-rapido/
+- Instagram (legenda): Power bank mais forte não carrega seu Galaxy mais rápido.
+Se o aparelho aceita 25 W, 45 W é dinheiro perdido.
+Descubra o teto do seu modelo antes de comprar.
+5 opções no link.
+#Samsung #PowerBank #Galaxy
+- TikTok/Reels (roteiro de 20 s): Power bank para Galaxy. Fato 1: a maioria aceita 25 W ou menos. Fato 2: 45 W não acelera. Fato 3: 10.000 mAh basta para muita gente. Link na bio.
+
 ## 2026-12-19 · ChatGPT no Nubank: como funciona, quem tem e se é seguro
 Link: https://nexustechai.com.br/posts/nubank-chatgpt-claude-conta-pix-como-funciona-lista-de-espera/
 - WhatsApp: O Nubank deixa ChatGPT e Claude olharem sua conta e prepararem Pix. Só você aprova o pagamento, no app. Acesso é por lista de espera. https://nexustechai.com.br/posts/nubank-chatgpt-claude-conta-pix-como-funciona-lista-de-espera/
@@ -508,104 +585,4 @@ Se passou disso, ache o app culpado em minutos.
 2) Atualize os apps.
 3) Ache o app culpado no Pixel ou Galaxy.
 Chamada: passo a passo no link da bio.
-
-## 2026-12-15 · Review celular Samsung: qual linha Galaxy (A, S, Z) comprar
-Link: https://nexustechai.com.br/posts/review-celular-samsung-qual-linha-galaxy-comprar/
-- WhatsApp: Galaxy A, S ou Z? Para a maioria, a linha A é a que mais rende. Guia de quem deve fugir de cada uma. https://nexustechai.com.br/posts/review-celular-samsung-qual-linha-galaxy-comprar/
-- X: Qual Galaxy comprar? A é o custo-benefício, S é o topo e Z é para quem quer dobrável. Guia das 3 linhas, sem enrolação. https://nexustechai.com.br/posts/review-celular-samsung-qual-linha-galaxy-comprar/
-- Instagram (legenda): Galaxy A, S ou Z: qual comprar?
-A é o custo-benefício da Samsung.
-S é para quem quer câmera e desempenho de topo.
-Z é para quem quer o formato dobrável.
-#samsung #galaxy #celular
-- TikTok/Reels (roteiro de 20 s): Qual Galaxy comprar? (2 s)
-1) A: custo-benefício.
-2) S: topo de linha.
-3) Z: dobráveis, para quem quer o formato.
-Chamada: guia no link da bio.
-
-## 2026-12-15 · Moto Buds 2 Ultra no Brasil: R$ 1.999 com ANC Bose de 55 dB
-Link: https://nexustechai.com.br/posts/moto-buds-2-ultra-brasil-preco-bose-anc-55-db/
-- WhatsApp: Moto Buds 2 Ultra chegou por R$ 1.999, mas áudio espacial e tradução só funcionam com celular Motorola. https://nexustechai.com.br/posts/moto-buds-2-ultra-brasil-preco-bose-anc-55-db/
-- X: Moto Buds 2 Ultra no Brasil: R$ 1.999 (preço segundo o Oficina da Net), ANC Bose de até 55 dB e IP57. Só que áudio espacial e tradução ao vivo exigem celular Motorola compatível. https://nexustechai.com.br/posts/moto-buds-2-ultra-brasil-preco-bose-anc-55-db/
-- Instagram (legenda): Moto Buds 2 Ultra por R$ 1.999: vale?
-Som da Bose, ANC de até 55 dB e proteção IP57.
-Mas áudio espacial e tradução ao vivo só rodam em celular Motorola compatível.
-O Plus, também com Bose, sai por R$ 899 segundo o Oficina da Net.
-#motorola #fonebluetooth #tecnologia
-- TikTok/Reels (roteiro de 20 s): Fone de R$ 1.999 que só funciona inteiro com Motorola (2 s)
-1) Moto Buds 2 Ultra: som Bose, ANC de até 55 dB, IP57.
-2) Áudio espacial e tradução exigem celular Motorola.
-3) O Plus, com Bose, custa R$ 899.
-Chamada: análise completa no link da bio.
-
-## 2026-12-15 · GTA 6 PC: tem versão oficial? O que a Take-Two disse
-Link: https://nexustechai.com.br/posts/gta-6-pc-existe-versao-oficial-rockstar-take-two/
-- WhatsApp: GTA 6 não tem versão para PC: nem anúncio, nem data da Rockstar. Quem vende "GTA 6 PC download" está aplicando golpe. https://nexustechai.com.br/posts/gta-6-pc-existe-versao-oficial-rockstar-take-two/
-- X: Não existe GTA 6 para PC. Rockstar e Take-Two não anunciaram versão nem data; "2027" e "2028" são palpite. Qualquer "download" ou "launcher" é isca de golpe ou malware. https://nexustechai.com.br/posts/gta-6-pc-existe-versao-oficial-rockstar-take-two/
-- Instagram (legenda): GTA 6 no PC? Ainda não.
-A Rockstar e a Take-Two não anunciaram versão nem data. O jogo saiu só para PS5 e Xbox Series.
-Quem oferece "GTA 6 PC download" quer sua senha ou seu Pix.
-#gta6 #games #golpe
-- TikTok/Reels (roteiro de 20 s): GTA 6 no PC? Ainda não existe (2 s)
-1) Rockstar e Take-Two não anunciaram versão para PC nem data.
-2) O jogo saiu só para PS5 e Xbox Series.
-3) "GTA 6 PC download" é golpe ou malware.
-Chamada: detalhes no link da bio.
-
-## 2026-12-14 · Emulador de games é crime? O que diz a lei no Brasil
-Link: https://nexustechai.com.br/posts/emulador-de-games-e-crime-no-brasil-o-que-diz-a-lei/
-- WhatsApp: Emulador de games é crime? Pela Lei 9.609, o emulador sozinho não. ROM pirata e venda de aparelho com jogos podem ser. https://nexustechai.com.br/posts/emulador-de-games-e-crime-no-brasil-o-que-diz-a-lei/
-- X: O emulador em si não é crime, segundo a Lei 9.609. O problema é ROM pirata e vender aparelho com jogos. Isto não é aconselhamento jurídico. https://nexustechai.com.br/posts/emulador-de-games-e-crime-no-brasil-o-que-diz-a-lei/
-- Instagram (legenda): Emulador de games é crime?
-Pela Lei 9.609, o emulador sozinho não é. O que pode dar problema é ROM baixada de site pirata e vender aparelho com jogos.
-Explicamos os artigos, sem juridiquês.
-#games #emulador #retrogames
-- TikTok/Reels (roteiro de 20 s): Emulador é crime? (2 s)
-1) A Lei 9.609 não proíbe o emulador em si.
-2) ROM pirata e venda de aparelho com jogos são o risco.
-3) Não é aconselhamento jurídico.
-Chamada: artigos completos no link da bio.
-
-## 2026-12-14 · Final Fantasy 7 Revelation: requisitos para PC e SSD
-Link: https://nexustechai.com.br/posts/final-fantasy-vii-revelation-requisitos-pc-ssd-abril-2027/
-- WhatsApp: Final Fantasy 7 Revelation no PC: mínimo de RTX 2060, 16 GB de RAM e SSD obrigatório com cerca de 250 GB livres. https://nexustechai.com.br/posts/final-fantasy-vii-revelation-requisitos-pc-ssd-abril-2027/
-- X: FF7 Revelation no PC: RTX 2060, 16 GB de RAM, Windows 11 e SSD com 250 GB livres, segundo a Steam. HD comum não serve. Previsto para 2027. https://nexustechai.com.br/posts/final-fantasy-vii-revelation-requisitos-pc-ssd-abril-2027/
-- Instagram (legenda): Seu PC roda Final Fantasy 7 Revelation?
-A Steam pede RTX 2060, 16 GB de RAM, Windows 11 e SSD com cerca de 250 GB livres. HD comum não serve.
-Lançamento previsto para 2027.
-#finalfantasy #pcgamer #games
-- TikTok/Reels (roteiro de 20 s): FF7 Revelation no PC (2 s: HD não roda)
-1) Mínimo: RTX 2060, 16 GB de RAM, Windows 11.
-2) SSD obrigatório, cerca de 250 GB livres.
-3) Previsto para 2027.
-Chamada: tabela completa no link da bio.
-
-## 2026-12-14 · Moto G86 256 GB com Moto Buds 2 por R$ 1.688 no Magalu
-Link: https://nexustechai.com.br/posts/moto-g86-256-gb-oferta-magalu-moto-buds-2-vale-a-pena/
-- WhatsApp: Moto G86 256 GB com fone Moto Buds 2 por R$ 1.688,20 no Pix, com cupom, no Magalu (Canaltech, 11/12). Preço pode mudar. https://nexustechai.com.br/posts/moto-g86-256-gb-oferta-magalu-moto-buds-2-vale-a-pena/
-- X: Moto G86 256 GB com Moto Buds 2 a R$ 1.688,20 no Pix, com o cupom CANALTECH200 no Magalu, segundo o Canaltech (11/12). Veja o valor no carrinho. https://nexustechai.com.br/posts/moto-g86-256-gb-oferta-magalu-moto-buds-2-vale-a-pena/
-- Instagram (legenda): Moto G86 com fone de cancelamento de ruído por R$ 1.688,20.
-É no Pix, com cupom, no Magalu (visto pelo Canaltech em 11/12). A validade não foi informada.
-Confira o preço final no carrinho.
-#motog86 #oferta #celular
-- TikTok/Reels (roteiro de 20 s): Moto G86 + fone por R$ 1.688 (2 s)
-1) Magalu, versão de 256 GB.
-2) Vem com Moto Buds 2.
-3) Só no Pix e com cupom; preço muda sem aviso.
-Chamada: detalhes no link da bio.
-
-## 2026-12-14 · WhatsApp tira chatbots de IA rivais em 14/12, mas não no Brasil
-Link: https://nexustechai.com.br/posts/whatsapp-chatbots-ia-terceiros-14-dezembro-brasil-fica-de-fora/
-- WhatsApp: WhatsApp tira chatbots de IA rivais em alguns países em 14/12. No Brasil, o acesso continua por decisão do Cade. https://nexustechai.com.br/posts/whatsapp-chatbots-ia-terceiros-14-dezembro-brasil-fica-de-fora/
-- X: WhatsApp bloqueia agentes de IA rivais em alguns países desde 14/12, mas o Brasil ficou de fora por decisão do Cade. https://nexustechai.com.br/posts/whatsapp-chatbots-ia-terceiros-14-dezembro-brasil-fica-de-fora/
-- Instagram (legenda): Seu chatbot de IA no WhatsApp vai parar? No Brasil, não por enquanto.
-A Meta tira agentes de IA rivais em alguns países desde 14/12, mas o Cade manteve o acesso aqui.
-O que ainda é incerto está no post.
-#whatsapp #ia #meta
-- TikTok/Reels (roteiro de 20 s): Chatbot de IA no WhatsApp (2 s: o Brasil escapou)
-1) Meta tira IAs rivais em alguns países em 14/12.
-2) Brasil fica de fora por decisão do Cade.
-3) Há pontos ainda incertos.
-Chamada: link da bio.
 

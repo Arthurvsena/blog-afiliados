@@ -10505,7 +10505,8 @@
     "produtos_necessarios": 1,
     "motivo": "Força 2,8, sem post próprio. Produto positivo-smart-plug-max-16a ativo.",
     "status": "pendente",
-    "criada": "2026-12-18"
+    "criada": "2026-12-18",
+    "viral": 2
   },
   {
     "id": "fone-bluetooth-esportivo-corrida-academia-o-que-olhar",
@@ -10522,7 +10523,8 @@
     "produtos_necessarios": 0,
     "motivo": "Termo sem cobertura nos dois buscadores. Foco em IPX, encaixe e bateria, sem inventar especificação de produto.",
     "status": "pendente",
-    "criada": "2026-12-18"
+    "criada": "2026-12-18",
+    "viral": 2
   },
   {
     "id": "mi-band-tem-gps-qual-modelo-xiaomi",
@@ -10560,7 +10562,8 @@
     "produtos_necessarios": 0,
     "motivo": "Intenção de compra, dá segurança antes do clique no ML. Só dicas verificáveis em fonte oficial (app, selo, vendedor oficial).",
     "status": "pendente",
-    "criada": "2026-12-18"
+    "criada": "2026-12-18",
+    "viral": 3
   },
   {
     "id": "redmi-note-18-pro-max-china-22-dezembro-bateria-10000-mah-brasil",
@@ -10740,5 +10743,364 @@
     "criada": "2026-12-19",
     "viral": 4,
     "post": "marco-legal-ia-camara-votacao-adiada-segunda-21-dezembro-o-que-muda"
+  },
+  {
+    "id": "chatgpt-video-ao-vivo-gpt-live-1-2-compartilhar-tela-quem-tem",
+    "titulo": "ChatGPT ganha vídeo ao vivo e compartilhamento de tela na conversa por voz: quem tem acesso",
+    "palavra_chave": "chatgpt voz",
+    "secundarias": [
+      "chatgpt app",
+      "chatgpt plus"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.0,
+    "editoria": "inteligencia-artificial",
+    "tipo": "noticia",
+    "fontes": [
+      {
+        "nome": "OpenAI (GPT-Live-1.2)",
+        "url": "https://openai.com/pt-BR/index/introducing-gpt-live-1-2/"
+      },
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/novo-chatgpt-consegue-ver-a-camera-e-ouvir-ao-mesmo-tempo-no-app/"
+      },
+      {
+        "nome": "Android Headlines",
+        "url": "https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html"
+      }
+    ],
+    "motivo": "Lançado em 18/12: modelo GPT-Live-1.2 junta voz, câmera e tela no app iOS/Android. Planos Plus, Pro, Business e Enterprise com vídeo; Free e Go com GPT-Live-1.2 Quip (só áudio) segundo Olhar Digital. Brasil: a fonte não diz; conferir página oficial pt-BR e ajuda da OpenAI antes de afirmar. Termo \"chatgpt voz\" já tem post antigo (aposentadoria do Advanced Voice): linkar.",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-20",
+    "viral": 4,
+    "post": "chatgpt-voz-video-ao-vivo-compartilhar-tela-gpt-live-1-2"
+  },
+  {
+    "id": "gemini-helium-google-substitui-hydrogen-o-que-muda-app-gemini",
+    "titulo": "Gemini Helium: Google troca o modelo padrão após 5 semanas; o que muda no app e quem recebe",
+    "palavra_chave": "gemini google ai",
+    "secundarias": [
+      "gemini google usar",
+      "gemini google"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 2.75,
+    "editoria": "inteligencia-artificial",
+    "tipo": "noticia",
+    "fontes": [
+      {
+        "nome": "Google (blog oficial)",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      },
+      {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/gemini-helium-google-troca-modelo-de-ia-padrao-apos-apenas-cinco-semanas/"
+      },
+      {
+        "nome": "9to5Google",
+        "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+      }
+    ],
+    "motivo": "Anunciado em 18/12, substitui o Hydrogen no app Gemini, Search (AI Pro/Ultra no Modo IA), Workspace e API. Foco leitor: gratuito acessa pela seleção automática; AI Pro e Ultra escolhem. Preço de API/benchmarks são números do Google: atribuir. Termo \"gemini google ai\" (força 2,75) sem post.",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-20",
+    "viral": 3,
+    "post": "gemini-helium-google-substitui-hydrogen-o-que-muda-app-gemini"
+  },
+  {
+    "id": "sony-ps6-sem-pressa-ps5-100-milhoes-ceo-totoki",
+    "titulo": "Sony diz que não precisa acelerar o PS6 e que o PS5 passou de 100 milhões; o que isso muda para quem quer comprar",
+    "palavra_chave": "ps6 lancamento",
+    "secundarias": [
+      "playstation 6",
+      "ps5 100 milhoes"
+    ],
+    "fontes_termo": [],
+    "forca": 0.0,
+    "editoria": "games",
+    "tipo": "noticia",
+    "fontes": [
+      {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/ps5-vai-bem-e-sony-nao-tem-pressa-para-lancar-o-ps6-diz-ceo/"
+      },
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/18/games-e-consoles/sony-playstation-6-lancamento-ps5-100-milhoes-unidades/"
+      },
+      {
+        "nome": "Game Developer",
+        "url": "https://gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation"
+      }
+    ],
+    "motivo": "Hiroki Totoki (CEO) em entrevista ao analista Yasuo Nakane (Mizuho), publicada 17/12. PS5 acima de 100 mi (sell-in, unidades distribuídas). Sem data, preço ou specs do PS6; nao chamar de adiamento (Sony nunca deu data). Sem termo em palavras.json: usar a busca natural. Ligar a posts de PS5 e preço de memória.",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-20",
+    "viral": 3,
+    "post": "sony-ps6-sem-pressa-ps5-100-milhoes-ceo-totoki"
+  },
+  {
+    "id": "como-usar-notebook-como-monitor-segunda-tela-windows-11",
+    "titulo": "Como usar o notebook como monitor do PC (segunda tela) no Windows 11, com e sem cabo",
+    "palavra_chave": "notebook como monitor",
+    "secundarias": [
+      "usar notebook como segunda tela",
+      "notebook como monitor pc"
+    ],
+    "fontes_termo": [
+      "vidiq"
+    ],
+    "forca": 0.0,
+    "editoria": "tecnologia",
+    "tipo": "tutorial",
+    "fontes": [
+      {
+        "nome": "Microsoft Suporte: espelhamento e projeção",
+        "url": "https://support.microsoft.com/pt-BR/Windows/Hardware/Display-Graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display"
+      },
+      {
+        "nome": "Acer Community",
+        "url": "https://community.acer.com/pt/kb/articles/14955-como-usar-um-laptop-como-monitor"
+      }
+    ],
+    "motivo": "Mural #196 (Tendências): 37,8 mil buscas/mês no vidIQ, sem post. Passos: Configurações > Sistema > Projetando para este PC no notebook; Win+K no PC principal; requer Miracast, mesma rede. Alternativa por cabo/captura. Linkar o post de duas telas no Windows e de monitor. Responder #196.",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "status": "pendente",
+    "criada": "2026-12-20",
+    "viral": 3
+  },
+  {
+    "id": "como-espelhar-celular-no-pc-android-iphone-windows",
+    "titulo": "Como espelhar a tela do celular no PC: Android e iPhone, com e sem cabo",
+    "palavra_chave": "espelhar celular no pc",
+    "secundarias": [
+      "espelhar tela do celular no pc",
+      "espelhar tela celular no notebook"
+    ],
+    "fontes_termo": [
+      "vidiq"
+    ],
+    "forca": 0.0,
+    "editoria": "celulares",
+    "tipo": "tutorial",
+    "fontes": [
+      {
+        "nome": "Microsoft Suporte: Link to Windows",
+        "url": "https://support.microsoft.com/topic/bb7a82b6-7bcd-be1d-ccc8-dddb909bc07b"
+      },
+      {
+        "nome": "Microsoft Suporte: apps Android no PC",
+        "url": "https://support.microsoft.com/en-US/Windows/Apps/mobileapps/use-apps-from-your-android-device-on-your-pc"
+      },
+      {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/android-agora-consegue-bloquear-o-windows/"
+      }
+    ],
+    "motivo": "Mural #196: 41,3 mil buscas/mês no vidIQ, sem post. Cobrir Link to Windows/Phone Link (Android, mesma rede, compatibilidade por aparelho), espelhamento Windows (Miracast) e iPhone (limitações: confirmar na página da Apple antes de escrever). Linkar o post de Chromecast.",
+    "produtos_necessarios": 0,
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-20",
+    "viral": 4,
+    "post": "como-espelhar-celular-no-pc-android-iphone-windows"
+  },
+  {
+    "id": "golpe-qr-code-pix-loja-falsa-natal-como-conferir-destinatario",
+    "titulo": "Golpe do QR Code do Pix em loja online: como conferir o destinatário antes de pagar no Natal",
+    "palavra_chave": "golpe pix",
+    "secundarias": [
+      "golpe pix valor baixo"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.0,
+    "editoria": "tecnologia",
+    "tipo": "noticia",
+    "prioridade": "hoje",
+    "fontes": [
+      {
+        "nome": "Agência SP (Procon-SP)",
+        "url": "https://www.agenciasp.sp.gov.br/procon-novo-golpe-que-altera-qr-code-pix/"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/seguranca/como-se-proteger-de-golpes-digitais-nas-compras-do-fim-de-ano/"
+      }
+    ],
+    "motivo": "Fonte primária: Procon-SP via Agência SP (QR Code e copia e cola do Pix trocados na página de pagamento; conferir nome e CNPJ do destinatário no app do banco; MED até 80 dias). Redator: abrir a página e confirmar a data do alerta antes de chamar de novidade; se for antigo, escrever como guia de Natal. Dicas de apoio (loja falsa, Pix só em nome da empresa, cartão virtual, CNPJ, não clicar em link de SMS/WhatsApp) em matérias de dez/2026. Não repetir golpe-pacote-retido-correios nem golpes-black-friday: linkar. Sobre a Gol: já existe post com fonte primária (voegol.com.br), não gerar nova pauta; só linkar o post gol-vazamento-dados-golpe-whatsapp-taxa-embarque.",
+    "status": "pendente",
+    "criada": "2026-12-20",
+    "produtos_necessarios": 0
+  },
+  {
+    "id": "vale-a-pena-baixar-ios-27-quais-iphones-recebem-o-que-considerar",
+    "titulo": "Vale a pena baixar o iOS 27? Quais iPhones recebem e o que considerar antes de atualizar",
+    "palavra_chave": "vale a pena baixar o ios 27",
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.0,
+    "editoria": "analises",
+    "tipo": "analise",
+    "fontes": [
+      {
+        "nome": "Apple (iOS 27: compatibilidade)",
+        "url": "https://www.apple.com/br/ios/ios-27/"
+      }
+    ],
+    "motivo": "Termo real de analises sem cobertura. Redator confirma a lista de compatibilidade na página da Apple (fontes divergiram sobre o iPhone 11) e fala de bateria, espaço e backup antes de atualizar. Linkar as análises de iPhone 11 a 15 sem repetir a palavra-chave delas.",
+    "secundarias": [],
+    "status": "pendente",
+    "criada": "2026-12-20",
+    "produtos_necessarios": 0
+  },
+  {
+    "id": "relogio-inteligente-vale-a-pena-para-quem-compensa-smartband",
+    "titulo": "Relógio inteligente vale a pena? Para quem compensa e quando uma smartband basta",
+    "palavra_chave": "relogio inteligente vale a pena",
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.25,
+    "editoria": "analises",
+    "tipo": "analise",
+    "motivo": "Termo real sem cobertura (palavras.json, smartwatches). Dúvida de quem ainda não tem relógio, ótimo para linkar smartband-ou-smartwatch-qual-escolher, melhores-smartbands-custo-beneficio e melhores-smartwatches-baratos. Sem preço no texto; cards só de produtos ativo=sim (Smart Band 10, Redmi Watch 5 Active, Amazfit Bip 6).",
+    "secundarias": [],
+    "status": "publicada",
+    "criada": "2026-12-20",
+    "produtos_necessarios": 0,
+    "post": "relogio-inteligente-vale-a-pena-para-quem-compensa-smartband"
+  },
+  {
+    "id": "como-configurar-esim-no-iphone-passo-a-passo",
+    "titulo": "Como configurar eSIM no iPhone: passo a passo e o que fazer se o QR Code não funciona",
+    "palavra_chave": "como configurar esim no iphone",
+    "secundarias": [
+      "como configurar o esim no iphone"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.08,
+    "editoria": "tutoriais",
+    "tipo": "tutorial",
+    "fontes": [
+      {
+        "nome": "Suporte Apple (eSIM)",
+        "url": "https://support.apple.com/pt-br/108044"
+      }
+    ],
+    "motivo": "Termo real sem post; iPhone puxa visitas e o iPhone Duo é só eSIM no Brasil. Redator confere o passo a passo e os menus na página da Apple antes de escrever. Linkar iphone-duo-vale-a-pena-dobravel.",
+    "status": "pendente",
+    "criada": "2026-12-20",
+    "produtos_necessarios": 0
+  },
+  {
+    "id": "como-configurar-mensagem-automatica-no-whatsapp-business",
+    "titulo": "Como configurar mensagem automática no WhatsApp (Business): ausência e saudação",
+    "palavra_chave": "como configurar mensagem automática no whatsapp",
+    "secundarias": [
+      "como configurar mensagem automática no whatsapp business"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.17,
+    "editoria": "tutoriais",
+    "tipo": "tutorial",
+    "fontes": [
+      {
+        "nome": "Central de Ajuda do WhatsApp Business",
+        "url": "https://faq.whatsapp.com/"
+      }
+    ],
+    "motivo": "Termo real sem post. Redator abre a Central de Ajuda do WhatsApp Business, confirma menus e deixa claro que o app comum não tem a função. Linkar whatsapp-agendar-mensagens-beta-android-ios-quem-tem-limites.",
+    "status": "pendente",
+    "criada": "2026-12-20",
+    "produtos_necessarios": 0
+  },
+  {
+    "id": "como-configurar-smartwatch-novo-primeira-vez-celular",
+    "titulo": "Como configurar um smartwatch novo pela primeira vez: pareamento, notificações e bateria",
+    "palavra_chave": "como configurar smartwatch",
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.0,
+    "editoria": "tutoriais",
+    "tipo": "tutorial",
+    "motivo": "Termo real sem post, ótimo para quem ganha relógio no Natal. Passo genérico (app do fabricante, Bluetooth, notificações, economia de bateria), sem afirmar menus de marca sem conferir. Linkar mi-band-como-conectar-celular e melhores-smartwatches-baratos.",
+    "secundarias": [],
+    "status": "pendente",
+    "criada": "2026-12-20",
+    "produtos_necessarios": 0
+  },
+  {
+    "id": "como-fazer-o-celular-carregar-mais-rapido-o-que-funciona",
+    "titulo": "Como fazer o celular carregar mais rápido: o que funciona de verdade",
+    "palavra_chave": "como fazer o celular carregar mais rápido",
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 0.92,
+    "editoria": "tutoriais",
+    "tipo": "tutorial",
+    "motivo": "Termo real sem post. Cobrir cabo e carregador certos (PD/PPS), modo avião, uso durante a carga, bateria com problemas. Linkar carregador-turbo-iphone-usb-c-pd-qual-escolher, carregador-turbo-samsung-qual-comprar e cabo-usb-c-iphone-carrega-devagar. Pode usar 1 card de carregador ativo (Ugreen Nexode 30 W ou Samsung 25 W).",
+    "secundarias": [],
+    "status": "pendente",
+    "criada": "2026-12-20",
+    "produtos_necessarios": 0
+  },
+  {
+    "id": "power-bank-samsung-qual-comprar-galaxy-carregamento-rapido",
+    "titulo": "Power bank para celular Samsung: qual comprar e o que olhar para carregar rápido",
+    "palavra_chave": "power bank samsung",
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 3.21,
+    "subnicho": "power-banks-carregadores",
+    "tipo": "guia",
+    "motivo": "Termo em Google e ML (força 3,21) sem cobertura. Guia de decisão (PD/PPS, 25 W de Galaxy, mAh, voo). Linkar melhores-power-banks e carregador-turbo-samsung-qual-comprar; produtos ativos disponíveis (Anker, Ugreen, Xiaomi). Verificar no Google quem lidera: se só grandes portais, focar em \"25 W\".",
+    "secundarias": [],
+    "status": "publicada",
+    "criada": "2026-12-20",
+    "produtos_necessarios": 0,
+    "post": "power-bank-samsung-qual-comprar-galaxy-carregamento-rapido"
+  },
+  {
+    "id": "mi-band-active-9-vale-a-pena-diferenca-para-mi-band-10",
+    "titulo": "Mi Band Active 9: o que é, diferença para a Smart Band 10 e para quem serve",
+    "palavra_chave": "mi band active 9",
+    "secundarias": [
+      "mi band active"
+    ],
+    "fontes_termo": [
+      "google",
+      "mercadolivre"
+    ],
+    "forca": 2.3,
+    "subnicho": "smartwatches-smartbands",
+    "tipo": "guia",
+    "motivo": "Termo em Google e ML (força 2,3) sem cobertura. Produto ativo no CSV: xiaomi-smart-band-9-active e xiaomi-smart-band-10 para comparar. Só especificações do CSV ou páginas abertas; sem preço no texto. Linkar mi-band-tem-gps-qual-modelo-xiaomi.",
+    "status": "publicada",
+    "criada": "2026-12-20",
+    "produtos_necessarios": 0,
+    "post": "mi-band-active-9-vale-a-pena-diferenca-para-mi-band-10"
   }
 ]
