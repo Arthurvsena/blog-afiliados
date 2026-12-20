@@ -1,45 +1,9 @@
 {
-  "atualizado": "2026-12-16",
+  "atualizado": "2026-12-20",
   "fonte": "vidIQ (keyword research, perguntas em português; outliers de Shorts)",
-  "creditos_restantes": 55,
+  "creditos_restantes": 25,
   "como_ler": "volume_mensal = buscas estimadas por mês no YouTube; concorrencia 0-100 (menor = mais fácil aparecer); nota 0-100 (maior = melhor oportunidade). Prefira nota >= 60 e concorrência <= 50.",
   "palavras": [
-    {
-      "termo": "como espelhar a tela do celular no pc",
-      "volume_mensal": 41275,
-      "concorrencia": 55,
-      "nota": 60,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: celular"
-    },
-    {
-      "termo": "como usar o celular como webcam",
-      "volume_mensal": 46579,
-      "concorrencia": 50,
-      "nota": 62,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: celular"
-    },
-    {
-      "termo": "como remover conta google do celular",
-      "volume_mensal": 24495,
-      "concorrencia": 46,
-      "nota": 61,
-      "crescimento_pct": -59.8,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: celular"
-    },
-    {
-      "termo": "como colocar pelicula no celular",
-      "volume_mensal": 22382,
-      "concorrencia": 37,
-      "nota": 64,
-      "crescimento_pct": -46,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: celular"
-    },
     {
       "termo": "como usar o celular como webcam no obs",
       "volume_mensal": 15016,
@@ -59,64 +23,10 @@
       "pesquisa": "questions: celular"
     },
     {
-      "termo": "como espelhar o celular no notebook",
-      "volume_mensal": 15527,
-      "concorrencia": 40,
-      "nota": 61,
-      "crescimento_pct": -35.5,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: celular"
-    },
-    {
-      "termo": "como formatar o celular",
-      "volume_mensal": 14034,
-      "concorrencia": 48,
-      "nota": 58,
-      "crescimento_pct": -32.3,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: celular"
-    },
-    {
-      "termo": "como espelhar o celular na tv",
-      "volume_mensal": 12857,
-      "concorrencia": 44,
-      "nota": 59,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: celular"
-    },
-    {
-      "termo": "como tirar anuncios do celular",
-      "volume_mensal": 12436,
-      "concorrencia": 40,
-      "nota": 61,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: celular"
-    },
-    {
-      "termo": "como formatar celular samsung",
-      "volume_mensal": 12002,
-      "concorrencia": 36,
-      "nota": 62,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: celular"
-    },
-    {
       "termo": "como colocar a camera do celular no obs",
       "volume_mensal": 11714,
       "concorrencia": 21,
       "nota": 68,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: celular"
-    },
-    {
-      "termo": "como postar shorts no youtube pelo celular",
-      "volume_mensal": 11230,
-      "concorrencia": 32,
-      "nota": 63,
       "crescimento_pct": null,
       "quadro_sugerido": "tutorial",
       "pesquisa": "questions: celular"
@@ -685,164 +595,284 @@
       "quadro_sugerido": "lafora",
       "pesquisa": "research BR: huawei pura x max (2026-12-16); 2.594 buscas/mês no Brasil",
       "dia": "2026-12-16"
+    },
+    {
+      "termo": "como formatar iphone",
+      "volume_mensal": 83000,
+      "concorrencia": 26,
+      "nota": 74,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "como gravar com iphone",
+      "volume_mensal": 63673,
+      "concorrencia": 12,
+      "nota": 78,
+      "crescimento_pct": -33.7,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "como espelhar iphone no pc",
+      "volume_mensal": 34277,
+      "concorrencia": 20,
+      "nota": 73,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "como espelhar pc no iphone",
+      "volume_mensal": 34061,
+      "concorrencia": 18,
+      "nota": 74,
+      "crescimento_pct": -74.8,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "como resetar iphone",
+      "volume_mensal": 55449,
+      "concorrencia": 26,
+      "nota": 72,
+      "crescimento_pct": -39.7,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "como iphone gravar tela",
+      "volume_mensal": 35103,
+      "concorrencia": 23,
+      "nota": 71,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "como restaurar iphone",
+      "volume_mensal": 50206,
+      "concorrencia": 31,
+      "nota": 70,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "como usar iphone como webcam",
+      "volume_mensal": 66574,
+      "concorrencia": 37,
+      "nota": 68,
+      "crescimento_pct": -39.6,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "como formatar o iphone",
+      "volume_mensal": 31902,
+      "concorrencia": 30,
+      "nota": 68,
+      "crescimento_pct": -32.1,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "como conectar o iphone",
+      "volume_mensal": 38880,
+      "concorrencia": 36,
+      "nota": 67,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "como trocar tela iphone 11",
+      "volume_mensal": 31246,
+      "concorrencia": 33,
+      "nota": 67,
+      "crescimento_pct": -71.8,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "como reiniciar iphone",
+      "volume_mensal": 57918,
+      "concorrencia": 44,
+      "nota": 65,
+      "crescimento_pct": -32.5,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "como comprar iphone",
+      "volume_mensal": 45141,
+      "concorrencia": 43,
+      "nota": 65,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "como transferir whatsapp do iphone para android",
+      "volume_mensal": 31275,
+      "concorrencia": 42,
+      "nota": 64,
+      "crescimento_pct": -77.7,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "como desbloquear iphone",
+      "volume_mensal": 149296,
+      "concorrencia": 59,
+      "nota": 63,
+      "crescimento_pct": -53.5,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "como fazer backup do iphone",
+      "volume_mensal": 43863,
+      "concorrencia": 48,
+      "nota": 62,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "que iphone comprar",
+      "volume_mensal": 71879,
+      "concorrencia": 64,
+      "nota": 58,
+      "crescimento_pct": -46.9,
+      "quadro_sugerido": "60s",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
+    },
+    {
+      "termo": "qual iphone comprar",
+      "volume_mensal": 52415,
+      "concorrencia": 64,
+      "nota": 57,
+      "crescimento_pct": null,
+      "quadro_sugerido": "60s",
+      "pesquisa": "questions pt: iphone (2026-12-20)",
+      "dia": "2026-12-20"
     }
   ],
   "videos_referencia": [
     {
-      "titulo": "Montando meu primeiro PC: peças, montagem e resultado final",
-      "canal": "Yasmin Ranzi",
-      "url": "https://www.youtube.com/watch?v=eXQjN8n1mwQ",
-      "views": 72000,
-      "vph": 18.9,
-      "breakout": 228,
-      "formato": "longo",
-      "assunto": "montar PC",
-      "angulo": "Jornada de iniciante do zero ao resultado, em canal pequeno (1,1 mil inscritos).",
-      "dia": "2026-12-09"
-    },
-    {
-      "titulo": "GTA VI NO PC!! TUTORIAL + CONFIGURAÇÕES!! NATIVO NO PC!!",
-      "canal": "Cika Sparrow",
-      "url": "https://www.youtube.com/watch?v=h_81vIdF4FE",
-      "views": 26000,
-      "vph": 25.3,
-      "breakout": 49,
-      "formato": "longo",
-      "assunto": "GTA 6 no PC",
-      "angulo": "Aproveita a curiosidade sobre GTA 6 no PC com promessa de configuração; conferir fatos antes de qualquer pauta parecida (GTA 6 não saiu para PC).",
-      "dia": "2026-12-09"
-    },
-    {
-      "titulo": "PC LENTO? 7 DICAS PARA DEIXAR O PC RÁPIDO E SEM TRAVAMENTOS (2026)",
-      "canal": "TecnoArt",
-      "url": "https://www.youtube.com/watch?v=TU9uGbltY-s",
-      "views": 117600,
-      "vph": 148.1,
-      "breakout": 1.2,
-      "formato": "longo",
-      "assunto": "PC lento/otimizar",
-      "angulo": "Dor comum (PC lento) em lista numerada com ano no título.",
-      "dia": "2026-12-09"
-    },
-    {
-      "titulo": "ESQUEÇA FORMATAÇÃO! Esse Programa Grátis Ressuscita Qualquer PC Lento!",
-      "canal": "Xerife Tech",
-      "url": "https://www.youtube.com/watch?v=631S8H4ksz0",
-      "views": 28000,
-      "vph": 18.1,
-      "breakout": 3.9,
-      "formato": "longo",
-      "assunto": "PC lento/formatar",
-      "angulo": "Contraria o passo óbvio (formatar) e promete solução grátis.",
-      "dia": "2026-12-09"
-    },
-    {
-      "titulo": "A Tecno está muito à frente quando o assunto é tecnologia",
-      "canal": "Wesley Tech4",
-      "url": "https://www.youtube.com/shorts/VKZ7bs_c40I",
-      "views": 411400,
-      "vph": 1800,
-      "breakout": 5.9,
-      "formato": "short",
-      "assunto": "câmera de celular (marca chinesa)",
-      "angulo": "Mostra um recurso de câmera surpreendente de uma marca pouco conhecida e provoca a comparação com Samsung e iPhone.",
-      "dia": "2026-12-13"
-    },
-    {
-      "titulo": "O teste da BYD deixou as montadoras sem saída",
-      "canal": "Lincoln Fracari",
-      "url": "https://www.youtube.com/shorts/yQoRnZ3j-LA",
-      "views": 184200,
-      "vph": 658.4,
-      "breakout": 7.8,
-      "formato": "short",
-      "assunto": "carros elétricos chineses",
-      "angulo": "Um teste concreto vira tese sobre a indústria; tom de 'o mercado ficou sem resposta'.",
-      "dia": "2026-12-13"
-    },
-    {
-      "titulo": "Radar com IA: ele olha DENTRO do seu carro!",
-      "canal": "Modo do Saber",
-      "url": "https://www.youtube.com/shorts/2a1r0BQFPkk",
-      "views": 147000,
-      "vph": 247,
-      "breakout": 5.8,
-      "formato": "short",
-      "assunto": "IA e fiscalização de trânsito",
-      "angulo": "Tecnologia que afeta o bolso do motorista explicada como alerta de serviço.",
-      "dia": "2026-12-13"
-    },
-    {
-      "titulo": "IA de 744 bilhões rodando num notebook sem placa de vídeo",
-      "canal": "Maestros.mp4",
-      "url": "https://www.youtube.com/shorts/W1BYFQeNr8Y",
-      "views": 53000,
-      "vph": 2.3,
-      "breakout": 96,
-      "formato": "short",
-      "assunto": "IA local / projeto open source",
-      "angulo": "Número absurdo no título (744 bilhões) contra um hardware comum: o contraste vende o clique.",
-      "dia": "2026-12-13"
-    },
-    {
-      "titulo": "Quem travou a TV do seu pai?",
-      "canal": "Fatos Rápidos",
-      "url": "https://www.youtube.com/shorts/c5yFw112Ucc",
-      "views": 30700,
-      "vph": 0.3,
-      "breakout": 13,
-      "formato": "short",
-      "assunto": "truque de controle remoto",
-      "angulo": "Situação doméstica reconhecível em 21 s, resolvida com um truque; humor de família.",
-      "dia": "2026-12-13"
-    },
-    {
-      "titulo": "Como estudar qualquer coisa com o NotebookLM Passo a Passo",
-      "canal": "AI Kong",
-      "url": "https://www.youtube.com/watch?v=o2BRbDp0BjI",
-      "views": 71100,
+      "titulo": "Drones plantam floresta na Amazônia: 180 sementes por minuto",
+      "canal": "Augusto Salomon | IA sem complicação",
+      "url": "https://www.youtube.com/shorts/zCuhllZiiGo",
+      "views": 37100,
       "vph": 54.2,
-      "breakout": 127,
-      "formato": "longo",
-      "assunto": "NotebookLM / IA para estudar",
-      "angulo": "Tutorial de ferramenta grátis do Google com promessa ampla ('qualquer coisa') e passo a passo.",
-      "dia": "2026-12-13"
+      "breakout": 149,
+      "formato": "short",
+      "assunto": "drones e meio ambiente",
+      "angulo": "Tecnologia aplicada a um problema brasileiro, com um número concreto no título.",
+      "dia": "2026-12-20"
     },
     {
-      "titulo": "Finalmente um TABLET com Caneta BOM e BARATO para estudar! TCL A1 Plus",
-      "canal": "GDIN TECH",
-      "url": "https://www.youtube.com/watch?v=_bgi1sde9rM",
-      "views": 211600,
-      "vph": 143.4,
-      "breakout": 50,
-      "formato": "longo",
-      "assunto": "tablet barato para estudo",
-      "angulo": "Review curto de custo-benefício com público definido (estudante) no título.",
-      "dia": "2026-12-13"
+      "titulo": "Mini LED de R$700 vs OLED de R$2.700",
+      "canal": "Imports Tech!",
+      "url": "https://www.youtube.com/shorts/0yEoZzTLsCw",
+      "views": 23300,
+      "vph": 49.6,
+      "breakout": 12,
+      "formato": "short",
+      "assunto": "TVs/monitores",
+      "angulo": "Comparação lado a lado barato vs caro em 26 s, o contraste de preço é o gancho.",
+      "dia": "2026-12-20"
     },
     {
-      "titulo": "NotebookLM: Como criar seu próprio curso interativo com IA",
-      "canal": "Sou o Sabino",
-      "url": "https://www.youtube.com/watch?v=w5e6aaBSQ4M",
-      "views": 31100,
-      "vph": 4.8,
-      "breakout": 11,
-      "formato": "longo",
-      "assunto": "NotebookLM",
-      "angulo": "Uso específico e prático de uma IA grátis ('crie um curso') em vez de apresentação geral.",
-      "dia": "2026-12-13"
+      "titulo": "Nem todo carro híbrido é igual...",
+      "canal": "Gaiola de Tesla - Elétrica",
+      "url": "https://www.youtube.com/shorts/D8EHRDt4KUk",
+      "views": 77400,
+      "vph": 709.3,
+      "breakout": 15,
+      "formato": "short",
+      "assunto": "carros elétricos e híbridos",
+      "angulo": "Desfaz uma confusão comum de quem vai comprar (tipos de híbrido).",
+      "dia": "2026-12-20"
     },
     {
-      "titulo": "O NOTEBOOK BARATO IDEAL PARA 99% DAS PESSOAS (HUMILHA OS CAROS)",
-      "canal": "Lucas Benevides",
-      "url": "https://www.youtube.com/watch?v=bLj2jJ3ujko",
-      "views": 35300,
-      "vph": 22.4,
-      "breakout": 2.4,
+      "titulo": "Como transferir tudo de um iPhone para outro",
+      "canal": "DougTech",
+      "url": "https://www.youtube.com/watch?v=D-qicHm_2XM",
+      "views": 7000,
+      "vph": 15,
+      "breakout": 104,
       "formato": "longo",
-      "assunto": "notebook custo-benefício",
-      "angulo": "Recomendação única e direta para a maioria, contra a ideia de que caro é melhor.",
-      "dia": "2026-12-13"
+      "assunto": "tutorial iPhone",
+      "angulo": "Tutorial curto (5 min) de tarefa de fim de ano: trocar de celular sem perder nada.",
+      "dia": "2026-12-20"
+    },
+    {
+      "titulo": "iPhone com tela piscando? Como resolver",
+      "canal": "DougTech",
+      "url": "https://www.youtube.com/watch?v=PvG6Cdnet88",
+      "views": 2600,
+      "vph": 3.7,
+      "breakout": 30,
+      "formato": "longo",
+      "assunto": "tutorial iPhone",
+      "angulo": "Problema específico em forma de pergunta + solução em 3 minutos.",
+      "dia": "2026-12-20"
+    },
+    {
+      "titulo": "O iPhone que virou um problema pra Apple",
+      "canal": "Diogo Filipe",
+      "url": "https://www.youtube.com/watch?v=V4p7SaK6jk8",
+      "views": 233000,
+      "vph": 0.3,
+      "breakout": 28,
+      "formato": "longo",
+      "assunto": "Apple/história de produto",
+      "angulo": "Mini-documentário sobre um modelo que deu errado, canal pequeno (12,7 mil).",
+      "dia": "2026-12-20"
+    },
+    {
+      "titulo": "O iPhone Mais Barato do Brasil: iPhone 16e Vale a Pena?",
+      "canal": "Mr Zoreta",
+      "url": "https://www.youtube.com/watch?v=4X6n2IBD_y0",
+      "views": 9600,
+      "vph": 90.8,
+      "breakout": 7.2,
+      "formato": "longo",
+      "assunto": "iPhone 16e",
+      "angulo": "'Vale a pena?' para o iPhone mais barato no Brasil, pegando a onda de preço de fim de ano.",
+      "dia": "2026-12-20"
+    },
+    {
+      "titulo": "iOS 27: Ajustes para MELHORAR A BATERIA do iPhone",
+      "canal": "Leonardo Santos",
+      "url": "https://www.youtube.com/watch?v=yKMEnuWlpmk",
+      "views": 74100,
+      "vph": 66.9,
+      "breakout": 4.2,
+      "formato": "longo",
+      "assunto": "bateria iPhone",
+      "angulo": "Lista de ajustes ligada à versão nova do sistema; continua ganhando views meses depois.",
+      "dia": "2026-12-20"
     },
     {
       "titulo": "Apenas uma empresa no planeta fabrica as máquinas de litografia ultravioleta extrema",
@@ -927,6 +957,66 @@
       "assunto": "gravar vídeo com celular",
       "angulo": "Guia longo e completo ('definitivo') com resultado mostrado antes; ainda ganhando views uma semana depois.",
       "dia": "2026-12-16"
+    },
+    {
+      "titulo": "A Tecno está muito à frente quando o assunto é tecnologia",
+      "canal": "Wesley Tech4",
+      "url": "https://www.youtube.com/shorts/VKZ7bs_c40I",
+      "views": 411400,
+      "vph": 1800,
+      "breakout": 5.9,
+      "formato": "short",
+      "assunto": "câmera de celular (marca chinesa)",
+      "angulo": "Mostra um recurso de câmera surpreendente de uma marca pouco conhecida e provoca a comparação com Samsung e iPhone.",
+      "dia": "2026-12-13"
+    },
+    {
+      "titulo": "O teste da BYD deixou as montadoras sem saída",
+      "canal": "Lincoln Fracari",
+      "url": "https://www.youtube.com/shorts/yQoRnZ3j-LA",
+      "views": 184200,
+      "vph": 658.4,
+      "breakout": 7.8,
+      "formato": "short",
+      "assunto": "carros elétricos chineses",
+      "angulo": "Um teste concreto vira tese sobre a indústria; tom de 'o mercado ficou sem resposta'.",
+      "dia": "2026-12-13"
+    },
+    {
+      "titulo": "Radar com IA: ele olha DENTRO do seu carro!",
+      "canal": "Modo do Saber",
+      "url": "https://www.youtube.com/shorts/2a1r0BQFPkk",
+      "views": 147000,
+      "vph": 247,
+      "breakout": 5.8,
+      "formato": "short",
+      "assunto": "IA e fiscalização de trânsito",
+      "angulo": "Tecnologia que afeta o bolso do motorista explicada como alerta de serviço.",
+      "dia": "2026-12-13"
+    },
+    {
+      "titulo": "IA de 744 bilhões rodando num notebook sem placa de vídeo",
+      "canal": "Maestros.mp4",
+      "url": "https://www.youtube.com/shorts/W1BYFQeNr8Y",
+      "views": 53000,
+      "vph": 2.3,
+      "breakout": 96,
+      "formato": "short",
+      "assunto": "IA local / projeto open source",
+      "angulo": "Número absurdo no título (744 bilhões) contra um hardware comum: o contraste vende o clique.",
+      "dia": "2026-12-13"
+    },
+    {
+      "titulo": "Quem travou a TV do seu pai?",
+      "canal": "Fatos Rápidos",
+      "url": "https://www.youtube.com/shorts/c5yFw112Ucc",
+      "views": 30700,
+      "vph": 0.3,
+      "breakout": 13,
+      "formato": "short",
+      "assunto": "truque de controle remoto",
+      "angulo": "Situação doméstica reconhecível em 21 s, resolvida com um truque; humor de família.",
+      "dia": "2026-12-13"
     }
   ],
   "historico_consultas": [
@@ -1033,6 +1123,21 @@
     {
       "dia": "2026-12-16",
       "consulta": "outliers long pt 'tutorial celular' threeMonths limit 15",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-20",
+      "consulta": "keyword_research questions 'iphone' pt",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-20",
+      "consulta": "outliers short pt 'tecnologia' thisMonth limit 15",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-20",
+      "consulta": "outliers long pt 'tutorial iphone' threeMonths limit 15",
       "creditos": 5
     }
   ]

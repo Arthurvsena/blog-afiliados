@@ -1568,6 +1568,90 @@
         "id": "",
         "como_encaixa": "Controle sem fio ou adaptador Bluetooth, se houver no catálogo (curador confere)."
       }
+    },
+    {
+      "data": "2026-12-20",
+      "origem": "brasil",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "nova",
+      "assunto": "Como gravar vídeo bom com o iPhone: resolução, estabilização, modo Cinema e ajustes da câmera, passo a passo",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "tipo": "longo",
+      "nota": 4.5,
+      "palavra_chave": "como gravar com iphone",
+      "por_que_em_alta": "vidIQ (20/12): nota 78, a melhor da lista de perguntas sobre iPhone, com concorrência 12 (muito baixa) e ~64 mil buscas/mês. Fim de ano = muita gente gravando festa.",
+      "evidencias": [
+        "data/vidiq.json: palavra 'como gravar com iphone' (63.673 buscas/mês. concorrência 12. nota 78); vidIQ questions 'iphone' em 2026-12-20"
+      ],
+      "angulo": "Gancho: 'Seu iPhone grava melhor do que você imagina, mas não do jeito que vem de fábrica'. Passos: ajustes de formato e resolução, travar foco/exposição, estabilização, áudio; erros comuns.",
+      "fontes": [
+        {
+          "nome": "Suporte Apple (Brasil)",
+          "url": "https://support.apple.com/pt-br"
+        }
+      ],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Cabo/carregador ou acessório de iPhone, se houver no catálogo (curador confere)."
+      }
+    },
+    {
+      "data": "2026-12-20",
+      "origem": "brasil",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "nova",
+      "assunto": "Como formatar o iPhone (apagar tudo e restaurar) sem perder o que importa: backup, Ajustes e computador",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "tipo": "longo",
+      "nota": 4.5,
+      "palavra_chave": "como formatar iphone",
+      "por_que_em_alta": "vidIQ (20/12): ~83 mil buscas/mês, concorrência 26, nota 74. Fim de ano é troca de celular (referência: DougTech 'transferir tudo de um iPhone para outro' com 104x breakout).",
+      "evidencias": [
+        "data/vidiq.json: palavra 'como formatar iphone' (83.000 buscas/mês. concorrência 26. nota 74); vidIQ questions 'iphone' em 2026-12-20"
+      ],
+      "angulo": "Gancho: 'Vai vender ou dar o iPhone antigo? Faça isso antes'. Passos: backup no iCloud, sair do ID Apple/Buscar, Apagar conteúdo e ajustes, pelo computador; erros: bloqueio de ativação.",
+      "fontes": [
+        {
+          "nome": "Suporte Apple (Brasil)",
+          "url": "https://support.apple.com/pt-br"
+        }
+      ],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Cabo/carregador ou acessório de iPhone, se houver no catálogo (curador confere)."
+      }
+    },
+    {
+      "data": "2026-12-20",
+      "origem": "brasil",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "status": "nova",
+      "assunto": "Como espelhar a tela do iPhone no PC com Windows: AirPlay, apps e cabo, passo a passo",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "tipo": "longo",
+      "nota": 4.5,
+      "palavra_chave": "como espelhar iphone no pc",
+      "por_que_em_alta": "vidIQ (20/12): ~34 mil buscas/mês, concorrência 20, nota 73. Complementa 'como espelhar a tela do celular no pc' (Android) já medido.",
+      "evidencias": [
+        "data/vidiq.json: palavra 'como espelhar iphone no pc' (34.277 buscas/mês. concorrência 20. nota 73); vidIQ questions 'iphone' em 2026-12-20"
+      ],
+      "angulo": "Gancho: 'A tela do iPhone no monitor do PC, sem comprar nada'. Passos: mesma rede Wi-Fi, receptor AirPlay no Windows, opção por cabo, latência; limites e o que não funciona.",
+      "fontes": [
+        {
+          "nome": "Suporte Apple (Brasil)",
+          "url": "https://support.apple.com/pt-br"
+        }
+      ],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Cabo/carregador ou acessório de iPhone, se houver no catálogo (curador confere)."
+      }
     }
   ]
 }
