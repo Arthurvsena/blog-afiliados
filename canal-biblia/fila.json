@@ -514,11 +514,17 @@
   },
   {
    "slug": "maria-e-o-anjo-gabriel",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-20",
+   "release": "biblia-2026-12-20",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "elias-e-a-viuva-de-sarepta",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-20",
+   "release": "biblia-2026-12-20",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "jesus-lava-os-pes-dos-discipulos",
