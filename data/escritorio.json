@@ -83,11 +83,6 @@
   "historico": [
     {
       "data": "2026-12-08",
-      "agente": "designer",
-      "texto": "Fotos e componentes nos 9 posts."
-    },
-    {
-      "data": "2026-12-08",
       "agente": "viral",
       "texto": "Textos de rede dos 9 posts."
     },
@@ -380,6 +375,11 @@
       "data": "2026-12-19",
       "agente": "marketing",
       "texto": "Conferi Natal e Ano Novo, regerei os banners e não achei cupom novo."
+    },
+    {
+      "data": "2026-12-20",
+      "agente": "seg_animador",
+      "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
     }
   ]
 }
