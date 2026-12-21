@@ -1,0 +1,30 @@
+{
+ "slug": "tapete-solto-escada",
+ "formato": "casa",
+ "titulo": "Aposto que tem um tapete solto na sua casa agora. O placar não tá a seu favor",
+ "descricao": "Tapete solto é queda certa: dois erros comuns, o tapete antiderrapante e o cuidado no pé da escada.",
+ "capa_texto": "Tapete solto derruba",
+ "placar_nome": "TAPETE",
+ "comenta": "FIXEI",
+ "pergunta": "Tem algum tapete solto aí na sua casa agora?",
+ "hashtags": ["quedas", "tapete", "dicasdecasa", "seguranca", "curiosidades", "animacao3d"],
+ "estilo_voz": "narrador brasileiro jovem, animado e bem-humorado, ritmo rápido de TikTok, como quem conta uma história engraçada para um amigo, sem pausas longas",
+ "fontes": [
+  "NSC Total, 10 dicas para prevenir quedas de idosos em casa: tapetes soltos estão entre as maiores causas de escorregões e tropeços; se ficarem, fixar as bordas com fita antiderrapante ou dupla face",
+  "Band, ortopedista sobre proteção de idosos em casa: tapete de borracha que escorrega ou levanta na borda pode piorar a situação"
+ ],
+ "teste": {"gancho": "desafio", "duracao": "curto"},
+ "cenas": [
+  {"fala": "Aposto que tem um tapete solto na sua casa agora mesmo. Tapete um, você zero.", "ambiente": "sala", "camera": "personagem", "objetos": [{"tipo": "tapete", "x": 0.0, "z": 0.6}], "personagem": {"pos": [0.6, 0.6], "acao": "escorregar", "de": [-1.0, 0.6], "momento": "tapete"}, "placar": {"a": 1, "b": 0, "em": "zero"}, "rebobinar": true},
+  {"fala": "Tentativa um: tapete liso por cima do piso liso, só porque ficou bonito na sala.", "ambiente": "sala", "camera": "geral", "tag": "TENTATIVA 1", "objetos": [{"tipo": "tapete", "x": 0.0, "z": 0.6, "desliza_em": "pisa"}], "personagem": {"pos": [-1.2, 0.6], "acao": "parado"}, "etiquetas": [{"texto": "Tapete liso no piso liso", "tipo": "erro", "em": "liso", "alvo": "tapete.tapete"}]},
+  {"fala": "Você pisa na ponta, o tapete corre pelo chão e você vai junto. Tapete dois, você zero.", "ambiente": "sala", "camera": "personagem", "tag": "TENTATIVA 1", "efeitos": ["noite"], "objetos": [{"tipo": "tapete", "x": 0.0, "z": 0.6, "desliza_em": "corre"}], "personagem": {"pos": [0.8, 0.6], "acao": "escorregar", "de": [-0.4, 0.6], "momento": "junto"}, "placar": {"a": 2, "b": 0, "em": "dois"}, "rebobinar": true},
+  {"fala": "Tentativa dois: de meia, com pressa, passando pelo tapete no pé da escada.", "ambiente": "sala", "camera": "geral", "tag": "TENTATIVA 2", "objetos": [{"id": "esc", "tipo": "escada", "x": 1.8, "z": -0.6, "degrau": 1}, {"tipo": "tapete", "x": 0.6, "z": 0.4}], "personagem": {"pos": [0.6, 0.4], "acao": "andar", "de": [-1.0, 0.4], "pes": "meia", "momento": "pressa"}, "etiquetas": [{"texto": "Meia + pressa", "tipo": "erro", "em": "meia", "alvo": "tapete.tapete"}]},
+  {"fala": "A meia desliza no tapete, você tropeça e cai de costas. Tapete três, você zero.", "ambiente": "sala", "camera": "personagem", "tag": "TENTATIVA 2", "efeitos": ["noite"], "objetos": [{"id": "esc", "tipo": "escada", "x": 1.8, "z": -0.6, "degrau": 1}, {"tipo": "tapete", "x": 0.6, "z": 0.4, "desliza_em": "desliza"}], "personagem": {"pos": [0.8, 0.4], "acao": "escorregar", "de": [-0.4, 0.4], "pes": "meia", "momento": "tropeca"}, "placar": {"a": 3, "b": 0, "em": "tres"}, "rebobinar": true},
+  {"fala": "Jeito certo, um: tapete com base antiderrapante, daquelas que agarram no piso.", "ambiente": "sala", "camera": "geral", "tag": "JEITO CERTO", "objetos": [{"tipo": "tapete", "x": 0.0, "z": 0.6, "antiderrapante": true}], "personagem": {"pos": [-1.4, 0.6], "acao": "apontar"}, "etiquetas": [{"texto": "1. Base antiderrapante", "tipo": "ok", "em": "base", "alvo": "tapete.tapete"}]},
+  {"fala": "Dois: o tapete tem que ficar esticado, sem ponta virada, e bem firme no chão.", "ambiente": "sala", "camera": "geral", "tag": "JEITO CERTO", "objetos": [{"tipo": "tapete", "x": 0.0, "z": 0.6, "antiderrapante": true}], "personagem": {"pos": [1.4, 0.6], "acao": "mexer", "alvo": "tapete.borda", "momento": "firme"}, "etiquetas": [{"texto": "2. Esticado e firme", "tipo": "ok", "em": "esticado", "alvo": "tapete.borda"}]},
+  {"fala": "Atenção: tapete de borracha que escorre ou levanta na borda pode até piorar. Então confere se ele fica parado.", "ambiente": "sala", "camera": "perto:tapete.borda", "tag": "ATENÇÃO", "objetos": [{"tipo": "tapete", "x": 0.0, "z": 0.6, "antiderrapante": true}], "personagem": {"visivel": false}, "etiquetas": [{"texto": "Borda sem levantar", "tipo": "aviso", "em": "borda", "alvo": "tapete.borda"}]},
+  {"fala": "Três: com sola lisa, nem pensar. Usa calçado que agarra no chão.", "ambiente": "sala", "camera": "personagem", "tag": "JEITO CERTO", "objetos": [{"tipo": "tapete", "x": 0.0, "z": 0.6, "antiderrapante": true}], "personagem": {"pos": [0.0, 0.6], "acao": "parado", "pes": "bota"}, "etiquetas": [{"texto": "3. Calçado que agarra", "tipo": "ok", "em": "agarra"}]},
+  {"fala": "Tapete firme, chão livre! Placar final: três a um pro tapete, mas você atravessou a sala de pé.", "ambiente": "sala", "camera": "geral", "efeitos": ["confete"], "confete_em": "livre", "objetos": [{"tipo": "tapete", "x": 0.0, "z": 0.6, "antiderrapante": true}], "personagem": {"pos": [0.0, 0.6], "acao": "comemorar"}, "placar": {"a": 3, "b": 1, "em": "placar", "erro": false}},
+  {"fala": "Segue o Segura Aí pra sobreviver à sua própria casa. E se você vai fixar aquele tapete hoje, comenta: FIXEI.", "ambiente": "sala", "camera": "rosto", "objetos": [{"tipo": "tapete", "x": 0.0, "z": 0.6, "antiderrapante": true}], "personagem": {"pos": [0.2, 0.6], "acao": "apontar", "capacete": true}, "chamada": {"nome": "SEGURA AÍ 3D", "comenta": "FIXEI", "em": "comenta"}}
+ ]
+}

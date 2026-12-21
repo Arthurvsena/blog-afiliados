@@ -58,8 +58,8 @@
       "tarefa": "Sem vídeo para narrar hoje"
     },
     "seg_roteirista": {
-      "status": "erro",
-      "tarefa": "O lote de roteiros não saiu (veja o log do Actions)"
+      "status": "ok",
+      "tarefa": "Escrevi 14 roteiros novos do Segura Aí 3D"
     },
     "seg_publicador": {
       "status": "ok",
@@ -81,11 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-10",
-      "agente": "seg_publicador",
-      "texto": "Chrome indisponível"
-    },
     {
       "data": "2026-12-11",
       "agente": "seg_animador",
@@ -380,6 +375,11 @@
       "data": "2026-12-21",
       "agente": "seg_animador",
       "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
+    },
+    {
+      "data": "2026-12-21",
+      "agente": "seg_roteirista",
+      "texto": "Escrevi 14 roteiros novos do Segura Aí 3D"
     }
   ]
 }

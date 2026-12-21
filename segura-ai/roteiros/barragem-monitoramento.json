@@ -1,0 +1,30 @@
+{
+ "slug": "barragem-monitoramento",
+ "formato": "por_dentro",
+ "titulo": "Uma barragem é vigiada o tempo todo. Veja por dentro como funciona esse monitoramento",
+ "descricao": "Como a segurança de uma barragem funciona hoje: piezômetros, dreno, radar, sirene, rota de fuga e a lei.",
+ "capa_texto": "Barragem vigiada 24 horas",
+ "placar_nome": "BARRAGEM",
+ "comenta": "VIGIADA",
+ "pergunta": "Você já viu uma placa de rota de fuga perto de uma barragem?",
+ "hashtags": ["barragem", "seguranca", "mineracao", "comofunciona", "engenharia", "curiosidades"],
+ "estilo_voz": "narrador brasileiro jovem, curioso e animado, ritmo rápido de TikTok, tom de quem revela um segredo",
+ "fontes": [
+  "Lei 12.334/2010 com as alterações da Lei 14.066/2020 (planalto.gov.br): monitoramento como instrumento da política (art. 6º, IX); Plano de Ação de Emergência sempre obrigatório em barragens de rejeitos de mineração (art. 11); PAE com sistema de monitoramento, sistema sonoro de alerta, rotas de fuga e pontos de encontro sinalizados (art. 12, X, XII e XIII); exercícios de simulação com a população (art. 12, §5º)"
+ ],
+ "teste": {"gancho": "pergunta", "duracao": "curto"},
+ "cenas": [
+  {"fala": "Você sabia que uma barragem é vigiada o tempo todo, mesmo quando parece que não tem ninguém por perto?", "ambiente": "barragem", "camera": "geral", "tag": "POR DENTRO", "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "apontar", "olhar": 0.3}},
+  {"fala": "Olha uma barragem por dentro, em corte. De um lado fica o reservatório, do outro, o vale lá embaixo.", "ambiente": "barragem", "camera": "perto:amb.talude", "efeitos": ["raio_x"], "etiquetas": [{"texto": "Reservatório", "tipo": "info", "em": "reservatorio", "alvo": "amb.reservatorio"}], "personagem": {"visivel": false}},
+  {"fala": "Primeiro, os piezômetros: tubos que ficam dentro da barragem e medem o nível da água lá no meio.", "ambiente": "barragem", "camera": "perto:amb.piezometro", "efeitos": ["raio_x"], "etiquetas": [{"texto": "1. Piezômetros", "tipo": "info", "em": "piezometros", "alvo": "amb.piezometro"}], "personagem": {"visivel": false}},
+  {"fala": "Se a água sobe mais do que devia, os números mudam e a equipe de monitoramento percebe.", "ambiente": "barragem", "camera": "perto:amb.piezometro", "efeitos": ["raio_x", "nivel_alto"], "etiquetas": [{"texto": "Nível mudou: alerta", "tipo": "aviso", "em": "numeros", "alvo": "amb.piezometro"}], "personagem": {"visivel": false}},
+  {"fala": "Tem também o dreno de fundo, que deixa a água sair devagar, pra ela não se acumular lá dentro.", "ambiente": "barragem", "camera": "perto:amb.dreno", "etiquetas": [{"texto": "2. Dreno", "tipo": "info", "em": "dreno", "alvo": "amb.dreno"}], "personagem": {"visivel": false}},
+  {"fala": "E o radar, apontado pra barragem, que fica de olho no terreno, atento a qualquer movimento.", "ambiente": "barragem", "camera": "perto:amb.radar", "etiquetas": [{"texto": "3. Radar", "tipo": "info", "em": "radar", "alvo": "amb.radar"}], "personagem": {"visivel": false}},
+  {"fala": "A lei brasileira exige um Plano de Ação de Emergência pras barragens de rejeito de mineração.", "ambiente": "barragem", "camera": "geral", "tag": "LEI 14.066", "etiquetas": [{"texto": "Plano de emergência", "tipo": "ok", "em": "plano"}], "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "apontar"}},
+  {"fala": "Esse plano prevê um sistema sonoro, a sirene, pra avisar a comunidade se for preciso.", "ambiente": "barragem", "camera": "perto:amb.sirene", "efeitos": ["alarme"], "etiquetas": [{"texto": "4. Sirene", "tipo": "info", "em": "sirene", "alvo": "amb.sirene"}], "personagem": {"visivel": false}},
+  {"fala": "E também rotas de fuga e pontos de encontro, tudo sinalizado com placa.", "ambiente": "barragem", "camera": "perto:amb.placa", "etiquetas": [{"texto": "5. Rota de fuga", "tipo": "ok", "em": "rotas", "alvo": "amb.placa"}], "personagem": {"visivel": false}},
+  {"fala": "A cidade lá embaixo também participa: a lei manda fazer exercícios de simulação com a população.", "ambiente": "barragem", "camera": "perto:amb.cidade", "etiquetas": [{"texto": "Simulação com a população", "tipo": "ok", "em": "simulacao", "alvo": "amb.cidade"}], "personagem": {"visivel": false}},
+  {"fala": "O objetivo de tudo isso é simples: ver qualquer sinal cedo, e o alarme nunca precisar tocar.", "ambiente": "barragem", "camera": "geral", "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "apontar"}},
+  {"fala": "Segue o Segura Aí pra ver por dentro do que protege a gente. E se você nunca tinha visto como se vigia uma barragem, comenta: VIGIADA.", "ambiente": "barragem", "camera": "rosto", "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "apontar"}, "chamada": {"nome": "SEGURA AÍ 3D", "comenta": "VIGIADA", "em": "comenta"}}
+ ]
+}

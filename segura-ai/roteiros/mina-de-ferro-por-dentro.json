@@ -1,0 +1,31 @@
+{
+ "slug": "mina-de-ferro-por-dentro",
+ "formato": "por_dentro",
+ "titulo": "Uma montanha de ferro some aos poucos, degrau por degrau. Veja como por dentro da mina",
+ "descricao": "Por dentro de uma mina de ferro a céu aberto: bancadas, escavadeira, caminhão, britador, esteira e pilha.",
+ "capa_texto": "A montanha vira degraus",
+ "placar_nome": "MINA",
+ "comenta": "MONTANHA",
+ "pergunta": "Você sabia que o ferro do seu carro começa numa montanha cortada em degraus?",
+ "hashtags": ["mineracao", "minerioferro", "comofunciona", "engenharia", "curiosidades", "animacao3d"],
+ "estilo_voz": "narrador brasileiro jovem, curioso e animado, ritmo rápido de TikTok, tom de quem revela um segredo",
+ "fontes": [
+  "IBRAM: na lavra a céu aberto de minério de ferro, o método predominante é em bancadas, com carregamento por escavadeiras ou carregadeiras e transporte por caminhões fora de estrada (ibram.org.br, material do módulo de lavra e Mineração para jornalista)",
+  "Vale e IBRAM: em Carajás o minério passa por britagem, peneiramento e correias antes de seguir de trem (vale.com, ibram.org.br)"
+ ],
+ "teste": {"gancho": "erro_chocante", "duracao": "curto"},
+ "cenas": [
+  {"fala": "Uma montanha inteira some aos poucos, e ela não é derrubada: é cortada em degraus, como uma escada gigante.", "ambiente": "mina", "camera": "geral", "tag": "POR DENTRO", "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "apontar", "olhar": 0.3}},
+  {"fala": "Isso é uma mina de ferro a céu aberto. Cada degrau se chama bancada, e é de cada uma delas que o minério sai.", "ambiente": "mina", "camera": "perto:amb.bancada", "etiquetas": [{"texto": "1. Bancadas", "tipo": "info", "em": "bancada", "alvo": "amb.bancada"}], "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "apontar", "alvo": "amb.bancada"}},
+  {"fala": "Primeiro a rocha é solta da montanha, em pedaços que já dá pra carregar. É nesse pedaço de rocha que está o ferro.", "ambiente": "mina", "camera": "perto:amb.minerio", "etiquetas": [{"texto": "2. Minério", "tipo": "info", "em": "rocha", "alvo": "amb.minerio"}], "personagem": {"visivel": false}},
+  {"fala": "Aí entra a escavadeira, que enche a caçamba com o minério, uma mordida de cada vez.", "ambiente": "mina", "camera": "perto:amb.escavadeira", "etiquetas": [{"texto": "3. Escavadeira", "tipo": "info", "em": "escavadeira", "alvo": "amb.escavadeira"}], "personagem": {"visivel": false}},
+  {"fala": "Depois vem o caminhão fora de estrada. Olha o tamanho dele perto dos operários de capacete.", "ambiente": "mina", "camera": "perto:amb.caminhao", "etiquetas": [{"texto": "4. Caminhão fora de estrada", "tipo": "info", "em": "caminhao", "alvo": "amb.caminhao"}], "personagem": {"visivel": false}},
+  {"fala": "Ele sobe a rampa carregado, e quando chega ao destino, a caçamba levanta e despeja tudo.", "ambiente": "mina", "camera": "perto:amb.cacamba", "efeitos": ["descarregar"], "etiquetas": [{"texto": "Descarrega", "tipo": "ok", "em": "despeja", "alvo": "amb.cacamba"}], "personagem": {"visivel": false}},
+  {"fala": "No britador, as pedras grandes são quebradas em pedaços menores, bem mais fáceis de levar.", "ambiente": "mina", "camera": "perto:amb.britador", "etiquetas": [{"texto": "5. Britador", "tipo": "info", "em": "britador", "alvo": "amb.britador"}], "personagem": {"visivel": false}},
+  {"fala": "Dali, uma esteira leva o minério quebrado sem parar, sem precisar de caminhão.", "ambiente": "mina", "camera": "perto:amb.esteira", "etiquetas": [{"texto": "6. Esteira", "tipo": "info", "em": "esteira", "alvo": "amb.esteira"}], "personagem": {"visivel": false}},
+  {"fala": "E o fim da linha é uma pilha de minério, esperando pra seguir viagem até a siderúrgica.", "ambiente": "mina", "camera": "perto:amb.pilha", "etiquetas": [{"texto": "7. Pilha", "tipo": "ok", "em": "pilha", "alvo": "amb.pilha"}], "personagem": {"visivel": false}},
+  {"fala": "Olha a pilha de novo: de um lado chega minério pela esteira, do outro ele é levado embora. Ela nunca fica parada.", "ambiente": "mina", "camera": "perto:amb.pilha", "etiquetas": [{"texto": "Entra e sai o dia todo", "tipo": "aviso", "em": "nunca", "alvo": "amb.pilha"}],"personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "pensar"}},
+  {"fala": "Tudo isso acontece ao mesmo tempo, num ciclo que quase nunca para: escava, carrega, leva, quebra e empilha.", "ambiente": "mina", "camera": "geral", "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "apontar"}},
+  {"fala": "Segue o Segura Aí pra ver por dentro do que move o mundo. E se você achava que o ferro vinha pronto, comenta: MONTANHA.", "ambiente": "mina", "camera": "rosto", "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "apontar"}, "chamada": {"nome": "SEGURA AÍ 3D", "comenta": "MONTANHA", "em": "comenta"}}
+ ]
+}

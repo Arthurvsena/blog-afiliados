@@ -1,0 +1,30 @@
+{
+ "slug": "vertedouro-por-que-abre",
+ "formato": "por_dentro",
+ "titulo": "3 coisas que você precisa saber sobre o vertedouro, e por que ele abre quando chove muito",
+ "descricao": "Por que uma usina hidrelétrica abre o vertedouro na época de chuva e por que é perigoso ficar perto do rio abaixo dela.",
+ "capa_texto": "Por que o vertedouro abre",
+ "placar_nome": "RIO",
+ "comenta": "RIO",
+ "pergunta": "Você já ouviu a sirene de uma usina avisando pra sair do rio?",
+ "hashtags": ["hidreletrica", "vertedouro", "seguranca", "comofunciona", "engenharia", "curiosidades"],
+ "estilo_voz": "narrador brasileiro jovem, curioso e animado, ritmo rápido de TikTok, tom de quem revela um segredo",
+ "fontes": [
+  "Eletronorte (Tucuruí), reportagem dol.com.br: a abertura do vertedouro mantém o reservatório em faixa segura sem afetar de forma brusca os moradores a jusante; a empresa divulga boletim de vazões e níveis do rio",
+  "A Gazeta (ES), UHE Francisco Gros em Alegre: aviso sonoro pede à população que se afaste do rio quando as comportas são abertas",
+  "Chesf, Cartilha PAE/PLANCON: a sirene alerta toda a comunidade, que deve seguir pela rota de fuga mais próxima"
+ ],
+ "teste": {"gancho": "numero", "duracao": "curto"},
+ "cenas": [
+  {"fala": "Três coisas que você precisa saber sobre o vertedouro de uma usina, e por que ele abre quando chove muito.", "ambiente": "hidreletrica", "camera": "geral", "tag": "POR DENTRO", "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "apontar", "olhar": 0.3}},
+  {"fala": "Primeira: uma hidrelétrica tem um lago, o reservatório, e o nível dele precisa ficar numa faixa segura.", "ambiente": "hidreletrica", "camera": "perto:amb.reservatorio", "etiquetas": [{"texto": "1. Nível seguro", "tipo": "info", "em": "faixa", "alvo": "amb.reservatorio"}], "personagem": {"visivel": false}},
+  {"fala": "Quando chove muito e entra mais água do que a turbina consegue usar, o excesso precisa sair de algum jeito.", "ambiente": "hidreletrica", "camera": "perto:amb.crista", "etiquetas": [{"texto": "Entra mais do que usa", "tipo": "aviso", "em": "excesso", "alvo": "amb.crista"}], "personagem": {"visivel": false}},
+  {"fala": "É aí que o vertedouro entra em ação, e a água desce pelos degraus até voltar pro rio.", "ambiente": "hidreletrica", "camera": "perto:amb.vertedouro", "efeitos": ["vertedouro"], "etiquetas": [{"texto": "Vertedouro aberto", "tipo": "info", "em": "vertedouro", "alvo": "amb.vertedouro"}], "personagem": {"visivel": false}},
+  {"fala": "Segunda: o rio lá embaixo muda rápido. Quando a água sai, o nível sobe, e a operadora publica boletins de vazão pra avisar quem mora ali.", "ambiente": "hidreletrica", "camera": "baixo:amb.rio", "etiquetas": [{"texto": "2. Rio sobe rápido", "tipo": "aviso", "em": "rio", "alvo": "amb.rio"}], "personagem": {"visivel": false}},
+  {"fala": "Terceira: antes de abrir, soa um aviso. Em Alegre, no Espírito Santo, uma mensagem sonora pede pra população se afastar do rio.", "ambiente": "hidreletrica", "camera": "geral", "tag": "AVISO SONORO", "etiquetas": [{"texto": "3. Afasta do rio", "tipo": "erro", "em": "afastar", "alvo": "amb.rio"}], "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "apontar", "alvo": "amb.rio"}},
+  {"fala": "Por isso, pescar ou ficar na beira do rio logo abaixo da usina é má ideia. A operadora avisa por um motivo.", "ambiente": "hidreletrica", "camera": "baixo:amb.rio", "etiquetas": [{"texto": "Perto da usina, não", "tipo": "erro", "em": "pescar", "alvo": "amb.rio"}], "personagem": {"visivel": false}},
+  {"fala": "Se o aviso tocar, não pensa duas vezes: sai de perto da água e segue a rota de fuga mais próxima.", "ambiente": "hidreletrica", "camera": "geral", "etiquetas": [{"texto": "Aviso tocou? Sai", "tipo": "ok", "em": "fuga"}], "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "pensar"}},
+  {"fala": "Resumindo: o vertedouro protege a própria barragem e quem mora rio abaixo, e o seu papel é respeitar o aviso.", "ambiente": "hidreletrica", "camera": "geral", "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "apontar"}},
+  {"fala": "Segue o Segura Aí pra ver por dentro do que protege a gente. E se você já viu um vertedouro aberto, comenta: RIO.", "ambiente": "hidreletrica", "camera": "rosto", "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "apontar"}, "chamada": {"nome": "SEGURA AÍ 3D", "comenta": "RIO", "em": "comenta"}}
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "siderurgica-por-dentro",
+ "formato": "por_dentro",
+ "titulo": "3 passos transformam pedra de ferro em aço. Veja por dentro da siderúrgica",
+ "descricao": "Por dentro de uma siderúrgica: alto-forno, gusa, panela e conversor, o caminho da pedra até o aço.",
+ "capa_texto": "Pedra vira aço em 3 passos",
+ "placar_nome": "AÇO",
+ "comenta": "AÇO",
+ "pergunta": "Você imaginava que o aço nasce de pedra, coque e oxigênio?",
+ "hashtags": ["siderurgia", "aco", "altoforno", "comofunciona", "engenharia", "curiosidades"],
+ "estilo_voz": "narrador brasileiro jovem, curioso e animado, ritmo rápido de TikTok, tom de quem revela um segredo",
+ "fontes": [
+  "Instituto Aço Brasil, Processo produtivo (acobrasil.org.br/site/en/steel-process): duas rotas, a integrada a partir do minério e a semi-integrada com sucata; coque como redutor no alto-forno; gusa é liga de ferro e carbono com impurezas; conversor a oxigênio (LD/BOF) reduz o carbono e as impurezas na aciaria"
+ ],
+ "teste": {"gancho": "numero", "duracao": "curto"},
+ "cenas": [
+  {"fala": "Três passos transformam uma pedra de ferro em aço. Vem comigo ver tudo por dentro de uma siderúrgica.", "ambiente": "siderurgica", "camera": "geral", "tag": "POR DENTRO", "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "apontar", "olhar": 0.3}},
+  {"fala": "Passo um: o alto-forno é carregado pelo topo, com minério de ferro e coque, que é carvão preparado no calor.", "ambiente": "siderurgica", "camera": "perto:amb.topo", "etiquetas": [{"texto": "1. Carga pelo topo", "tipo": "info", "em": "topo", "alvo": "amb.skip"}], "personagem": {"visivel": false}},
+  {"fala": "Por dentro, as camadas de minério e de coque vão descendo aos poucos, uma em cima da outra.", "ambiente": "siderurgica", "camera": "perto:amb.camadas", "efeitos": ["raio_x"], "etiquetas": [{"texto": "Camadas descendo", "tipo": "info", "em": "camadas", "alvo": "amb.camadas"}], "personagem": {"visivel": false}},
+  {"fala": "O coque queima e dá o calor, e ainda ajuda a tirar o oxigênio do minério. Sobra o ferro derretido.", "ambiente": "siderurgica", "camera": "perto:amb.cadinho", "efeitos": ["raio_x"], "etiquetas": [{"texto": "Coque = calor", "tipo": "aviso", "em": "queima", "alvo": "amb.cadinho"}], "personagem": {"visivel": false}},
+  {"fala": "Esse ferro líquido é o gusa, uma liga de ferro e carbono, que se junta lá no fundo, no cadinho.", "ambiente": "siderurgica", "camera": "perto:amb.cadinho", "etiquetas": [{"texto": "Gusa", "tipo": "info", "em": "gusa", "alvo": "amb.cadinho"}], "personagem": {"visivel": false}},
+  {"fala": "Passo dois: o gusa corre pela calha e enche um grande recipiente, que fica em cima de um carro.", "ambiente": "siderurgica", "camera": "perto:amb.panela", "etiquetas": [{"texto": "2. Gusa na calha", "tipo": "info", "em": "calha", "alvo": "amb.gusa"}], "personagem": {"visivel": false}},
+  {"fala": "Passo três: na aciaria, o gusa vai pro conversor, e um sopro de oxigênio puro queima o excesso de carbono.", "ambiente": "siderurgica", "camera": "perto:amb.conversor", "etiquetas": [{"texto": "3. Conversor", "tipo": "info", "em": "conversor", "alvo": "amb.conversor"}], "personagem": {"visivel": false}},
+  {"fala": "Com o carbono e as impurezas no ponto certo, o conversor tomba e despeja o aço.", "ambiente": "siderurgica", "camera": "perto:amb.aco", "efeitos": ["conversor"], "etiquetas": [{"texto": "Aço!", "tipo": "ok", "em": "despeja", "alvo": "amb.aco"}], "personagem": {"visivel": false}},
+  {"fala": "O Instituto Aço Brasil conta que existem duas rotas pra fazer aço: essa, que parte do minério, e outra, que usa sucata.", "ambiente": "siderurgica", "camera": "geral", "tag": "AÇO BRASIL", "etiquetas": [{"texto": "2 rotas", "tipo": "aviso", "em": "duas"}], "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "pensar"}},
+  {"fala": "Minério, coque e oxigênio: é com esses ingredientes que a pedra vira o aço dos prédios, dos carros e das pontes.", "ambiente": "siderurgica", "camera": "geral", "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "apontar"}},
+  {"fala": "Segue o Segura Aí pra ver por dentro do que move o mundo. E se você nunca tinha visto um alto-forno, comenta: AÇO.", "ambiente": "siderurgica", "camera": "rosto", "personagem": {"pos": [-1.0, 2.4], "capacete": true, "acao": "apontar"}, "chamada": {"nome": "SEGURA AÍ 3D", "comenta": "AÇO", "em": "comenta"}}
+ ]
+}

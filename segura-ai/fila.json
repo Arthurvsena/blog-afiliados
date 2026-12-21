@@ -638,21 +638,11 @@
   },
   {
    "slug": "subir-caixa-armario",
-   "status": "revisar",
-   "motivo": [
-    "cena 2: fala cita 'panela', mas a cena não tem o objeto 'panela'",
-    "cena 3: fala cita 'panela', mas a cena não tem o objeto 'panela'"
-   ]
+   "status": "pronto"
   },
   {
    "slug": "piso-molhado-cozinha",
-   "status": "revisar",
-   "motivo": [
-    "cena 3: fala cita 'panela', mas a cena não tem o objeto 'panela'",
-    "cena 5: fala cita 'chinelo': use personagem.pes = \"chinelo\" nessa cena",
-    "cena 5: fala cita 'de meia': use personagem.pes = \"meia\" nessa cena",
-    "cena 8: fala cita 'tapete', mas a cena não tem o objeto 'tapete'"
-   ]
+   "status": "pronto"
   },
   {
    "slug": "puxar-plugue-pelo-fio",
@@ -669,14 +659,7 @@
   },
   {
    "slug": "celular-carregando-banheiro",
-   "status": "revisar",
-   "motivo": [
-    "cena 1: fala cita 'celular', mas a cena não tem o objeto 'celular'",
-    "cena 2: fala cita 'celular', mas a cena não tem o objeto 'celular'",
-    "cena 2: fala cita 'carregador', mas a cena não tem o objeto 'celular'",
-    "cena 3: fala cita 'carregador', mas a cena não tem o objeto 'celular'",
-    "cena 4: fala cita 'celular', mas a cena não tem o objeto 'celular'"
-   ]
+   "status": "pronto"
   },
   {
    "slug": "interruptor-mao-molhada",
@@ -738,21 +721,11 @@
   },
   {
    "slug": "escada-carregando-caixa",
-   "status": "revisar",
-   "motivo": [
-    "cena 9: fala cita 'caixa', mas a cena não tem o objeto 'caixa'"
-   ]
+   "status": "pronto"
   },
   {
    "slug": "fio-sob-tapete",
-   "status": "revisar",
-   "motivo": [
-    "cena 1: fala cita 'tapete', mas a cena não tem o objeto 'tapete'",
-    "cena 3: fala cita 'tapete', mas a cena não tem o objeto 'tapete'",
-    "cena 5: fala cita 'tapete', mas a cena não tem o objeto 'tapete'",
-    "cena 10: fala cita 'tapete', mas a cena não tem o objeto 'tapete'",
-    "cena 11: fala cita 'tapete', mas a cena não tem o objeto 'tapete'"
-   ]
+   "status": "pronto"
   },
   {
    "slug": "lampada-piscando-bocal",
@@ -770,34 +743,19 @@
   },
   {
    "slug": "incendio-cozinha-saia-193",
-   "status": "revisar",
-   "motivo": [
-    "cena 4: fala cita 'telefone', mas a cena não tem o objeto 'celular'",
-    "cena 10: fala cita 'celular', mas a cena não tem o objeto 'celular'"
-   ]
+   "status": "pronto"
   },
   {
    "slug": "lampada-quebrada-bocal",
-   "status": "revisar",
-   "motivo": [
-    "cena 6: fala cita 'escada', mas a cena não tem o objeto 'escada'",
-    "cena 11: fala cita 'disjuntor', mas a cena não tem o objeto 'quadro_disjuntores'"
-   ]
+   "status": "pronto"
   },
   {
    "slug": "poca-perto-tomada",
-   "status": "revisar",
-   "motivo": [
-    "cena 10: fala cita 'poca', mas a cena não tem o objeto 'poca'",
-    "cena 11: fala cita 'disjuntor', mas a cena não tem o objeto 'quadro_disjuntores'"
-   ]
+   "status": "pronto"
   },
   {
    "slug": "gas-cheiro-ligar-de-fora",
-   "status": "revisar",
-   "motivo": [
-    "cena 4: fala cita 'celular', mas a cena não tem o objeto 'celular'"
-   ]
+   "status": "pronto"
   },
   {
    "slug": "tomada-estalo-faisca",
@@ -812,43 +770,20 @@
     "hashtags": "casa",
     "horario": "19:15"
    }
-  }
+  },
+  {"slug": "mina-de-ferro-por-dentro", "status": "pronto"},
+  {"slug": "siderurgica-por-dentro", "status": "pronto"},
+  {"slug": "tapete-solto-escada", "status": "pronto"},
+  {"slug": "barragem-monitoramento", "status": "pronto"},
+  {"slug": "vertedouro-por-que-abre", "status": "pronto"}
  ],
  "ideias": [
-  {
-   "slug": "mina-de-ferro-por-dentro",
-   "formato": "por_dentro",
-   "ambiente": "mina",
-   "tema": "Como o minério de ferro sai da montanha: bancadas, escavadeira, caminhão fora de estrada, britador e esteira até a pilha",
-   "fontes_sugeridas": "IBRAM, ANM, Vale (vale.com)"
-  },
-  {
-   "slug": "siderurgica-por-dentro",
-   "formato": "por_dentro",
-   "ambiente": "siderurgica",
-   "tema": "Como pedra vira aço: o alto-forno carregado por cima com minério e coque, o ar quente dos regeneradores, a corrida de gusa e o conversor",
-   "fontes_sugeridas": "Aço Brasil, World Steel Association, Usiminas/Gerdau/ArcelorMittal"
-  },
-  {
-   "slug": "barragem-monitoramento",
-   "formato": "por_dentro",
-   "ambiente": "barragem",
-   "tema": "Como uma barragem é vigiada 24 horas: piezômetros medindo a água por dentro, radar, dreno, sirene e rota de fuga (sem encenar tragédia)",
-   "fontes_sugeridas": "ANM (Política Nacional de Segurança de Barragens, Lei 12.334/2010 e Lei 14.066/2020), Defesa Civil"
-  },
   {
    "slug": "caminhao-fora-de-estrada",
    "formato": "por_dentro",
    "ambiente": "mina",
    "tema": "O caminhão da mina: tamanho do pneu, quanto carrega numa viagem e por que o motorista não enxerga quem está perto (zona cega)",
    "fontes_sugeridas": "Caterpillar/Komatsu (ficha técnica), NR-22 (mineração)"
-  },
-  {
-   "slug": "vertedouro-por-que-abre",
-   "formato": "por_dentro",
-   "ambiente": "hidreletrica",
-   "tema": "Por que a usina abre as comportas do vertedouro na época de chuva e por que não pode nadar perto (área de segurança)",
-   "fontes_sugeridas": "ONS, ANEEL, operadora da usina, Defesa Civil"
   },
   {
    "slug": "alto-forno-nunca-desliga",
@@ -877,13 +812,6 @@
    "ambiente": "mina",
    "tema": "Passar perto da escavadeira e do caminhão na mina: zona cega e distância de segurança (NR-22), com placar",
    "fontes_sugeridas": "NR-22"
-  },
-  {
-   "slug": "tapete-solto-escada",
-   "formato": "casa",
-   "ambiente": "sala",
-   "tema": "Tapete solto no corredor e na escada: escorrega, tropeça e o tapete antiderrapante",
-   "fontes_sugeridas": "Corpo de Bombeiros, SBGG (quedas em casa)"
   }
  ]
 }
