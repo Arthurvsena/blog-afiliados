@@ -2,7 +2,21 @@
 
 Base: `data/metricas.json` (última semana fechada: 23/11, com 1.570 impressões, 4 cliques, CTR 0,3%, posição 14,3), `data/visitas.json` (diário até 01/12; 02 a 07/12 ainda sem dado de Search Console no arquivo), `data/palavras.json` (atualizado 08/12), `data/pautas.json` e os posts. Volume pequeno (menos de 100 visitas por semana): é direção, não prova. Dados de 01/12 estão marcados como preliminares.
 
-## Atualização da reunião de 15/12 (Search Console de 01/12 é o último dado)
+## Atualização da reunião de 21/12 (Popo)
+Base: `relatorio_metricas.md` de hoje (Google 9 a 15/12: 745 impressões, 4 cliques, CTR 0,5%, posição 13,2; ML 8 a 14/12: 35 cliques, 3 pedidos) e `palavras.json` de 21/12. Sem visitas (Cloudflare fora): direção, não prova.
+
+**Aposta de links internos/hub (checada nos arquivos)**
+- Feito: as análises de iPhone 11, 12, 13, 14 e 15 se ligam entre si (11 e 14 reescritos em 16/12); a pauta `qual-iphone-usado-comprar-2026` existe.
+- Não feito: o post-hub ainda não foi escrito (só pauta); `xbox-game-pass-ou-ps-plus-qual-assinar` não usa a âncora "xbox game pass ultimate 12 meses" nem linka o guia anual; `galaxy-a07-vale-a-pena-review` não linka nenhum post de celular de entrada, só 3 posts gerais. O H2 "Review celular Samsung Galaxy A07" já existe.
+- Lista de URLs para o dono pedir indexação: analise-iphone-11, analise-iphone-14, xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao, melhores-fones-tws-ate-200-reais e a lista de caixas até R$ 100.
+
+**Oportunidades (sem `coberto_por`, ignorando notícias de WhatsApp):** cabo usb c (3,80, hub de energia), fone bluetooth lenovo (3,75), cabo usb c apple (3,67, fundir no post do cabo para iPhone), tomada inteligente ekaza (3,64), headset gamer redragon (3,56), fone bluetooth philips (3,51), cabo usb c baseus (3,49), teclado gamer magnético (3,42), carregador usb c (3,30). Todos dependem de produto no catálogo, exceto cabo usb c e carregador usb c (hub, sem produto novo). Headset Havit e cabo iPhone já estão em `coberto_por`.
+
+**Quase na 1ª página:** iPhone 11 (224 impressões, pos. 8,6 no acumulado), Game Pass/PS Plus (198, pos. 11,1), Galaxy A07 (126, pos. 18,5). CTR subiu para 0,5% mas as impressões caíram 53%: o gargalo agora é volume, não só snippet.
+
+**Canibalização:** inalterada (Game Pass guia anual x posts mensais; fones TWS; power banks). Natal passa; pós-Natal o foco é "o que fazer com o presente novo" (tutoriais) e janeiro (CES, volta às aulas).
+
+## Histórico: reunião de 15/12 (Search Console de 01/12 é o último dado)
 Sem dado novo desde 01/12: tudo abaixo é direção, não prova.
 1. **iPhone 11 com 0 cliques na posição 1,7** (136 impressões; "iphone 11 vale a pena em 2026" na posição 1,0). Posição 1 sem clique é problema de snippet: o título atual ("Vale a pena comprar o iPhone 11 em 2026? Só com bateria boa") não bate com a consulta exata ("vale a pena em 2026", "compensa em 2026"). Trocar para começar pela consulta real e pela decisão, ex.: "iPhone 11 vale a pena em 2026? Só com bateria boa" (e manter "compensa" na descrição e num H2). O `slug` já tem a forma buscada. Mesmo ajuste no iPhone 14 (49 impressões, posição 6,6): título pode usar "iPhone 14 vale a pena em 2026".
 2. **Game Pass Ultimate 12 meses** (posição 12 a 13, 83 impressões em 30/11): post já foi reescrito em 08/12; agora o ganho é link interno. Linkar a partir de `xbox-game-pass-ou-ps-plus-qual-assinar` (6,5 de posição) e dos posts de dezembro, com âncora "xbox game pass ultimate 12 meses".
