@@ -8368,10 +8368,11 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Tutorial básico de conta; a variação 'remover conta Google do celular' pedida não existe em palavras.json, cobrir como seção do post.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-07",
     "viral": 3,
-    "viral_motivo": "Dúvida de busca constante"
+    "viral_motivo": "Dúvida de busca constante",
+    "post": "como-criar-outro-email-gmail-conta-nova"
   },
   {
     "id": "atualizacao-android-com-problemas-o-que-fazer",
@@ -9149,7 +9150,7 @@
     "motivo": "Termo real sem cobertura; tutorial perene com chance de links internos para acessórios.",
     "status": "pendente",
     "criada": "2026-12-11",
-    "viral": 2,
+    "viral": 3,
     "viral_motivo": "Tutorial evergreen sem gancho"
   },
   {
@@ -10390,10 +10391,11 @@
     "tipo": "noticia",
     "produtos_necessarios": 0,
     "motivo": "Samsung cita leitura de até 10,8 GB/s, escrita 9,5 GB/s, 40% menos consumo, até 1 TB. Samsung não confirmou quais celulares usarão nem quando; Galaxy S27 é só rumor, não afirmar.",
-    "status": "pendente",
+    "status": "descartada",
     "prioridade": "hoje",
     "criada": "2026-12-18",
-    "viral": 3
+    "viral": 3,
+    "motivo_descarte": "2026-12-21: passou de 2 dias e sem segunda fonte confirmada"
   },
   {
     "id": "fone-tws-anc-cancelamento-de-ruido-vale-a-pena-qual-escolher",
@@ -10522,9 +10524,10 @@
     "tipo": "guia",
     "produtos_necessarios": 0,
     "motivo": "Termo sem cobertura nos dois buscadores. Foco em IPX, encaixe e bateria, sem inventar especificação de produto.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-18",
-    "viral": 2
+    "viral": 3,
+    "post": "fone-bluetooth-esportivo-corrida-academia-o-que-olhar"
   },
   {
     "id": "mi-band-tem-gps-qual-modelo-xiaomi",
@@ -10561,9 +10564,10 @@
     "tipo": "guia",
     "produtos_necessarios": 0,
     "motivo": "Intenção de compra, dá segurança antes do clique no ML. Só dicas verificáveis em fonte oficial (app, selo, vendedor oficial).",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-18",
-    "viral": 3
+    "viral": 4,
+    "post": "mi-band-original-como-identificar-falsa"
   },
   {
     "id": "redmi-note-18-pro-max-china-22-dezembro-bateria-10000-mah-brasil",
@@ -10930,7 +10934,7 @@
     "forca": 1.0,
     "editoria": "tecnologia",
     "tipo": "noticia",
-    "prioridade": "hoje",
+    "prioridade": "semana",
     "fontes": [
       {
         "nome": "Agência SP (Procon-SP)",
@@ -10964,9 +10968,10 @@
     ],
     "motivo": "Termo real de analises sem cobertura. Redator confirma a lista de compatibilidade na página da Apple (fontes divergiram sobre o iPhone 11) e fala de bateria, espaço e backup antes de atualizar. Linkar as análises de iPhone 11 a 15 sem repetir a palavra-chave delas.",
     "secundarias": [],
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-20",
-    "produtos_necessarios": 0
+    "produtos_necessarios": 0,
+    "post": "vale-a-pena-baixar-ios-27-quais-iphones-recebem-o-que-considerar"
   },
   {
     "id": "relogio-inteligente-vale-a-pena-para-quem-compensa-smartband",
@@ -11102,5 +11107,185 @@
     "criada": "2026-12-20",
     "produtos_necessarios": 0,
     "post": "mi-band-active-9-vale-a-pena-diferenca-para-mi-band-10"
+  },
+  {
+    "id": "motorola-razr-flex-27-ces-6-janeiro-teaser-o-que-se-sabe",
+    "titulo": "Motorola confirma lançamento para 6 de janeiro na CES: o que se sabe do Razr Flex 27",
+    "palavra_chave": "motorola lançamento novo",
+    "secundarias": [
+      "lançamento celular motorola",
+      "celular dobravel motorola"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.58,
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Android Authority (teaser da Motorola)",
+        "url": "https://androidauthority.com/motorola-razr-flex-ces-teaser-3746228"
+      },
+      {
+        "nome": "Android Headlines",
+        "url": "https://www.androidheadlines.com/2026/12/motorola-teases-the-razr-flex-27-ahead-of-a-january-6-launch-at-ces-2027.html"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/smartphone/novo-top-da-motorola-tem-maior-segredo-revelado-dias-antes-do-lancamento/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Só a data (6/1/2027) e o teaser são oficiais; nome Razr Flex 27, chip Snapdragon 8 Gen 5 'Advanced' e telas são rumor e precisam ser tratados assim. Brasil sem preço nem data. Termo de Motorola com 0 posts cobrindo 'novo'.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-21",
+    "viral": 3,
+    "post": "motorola-razr-flex-27-ces-6-janeiro-teaser-o-que-se-sabe"
+  },
+  {
+    "id": "007-first-light-sequencia-confirmada-io-interactive-amazon-mgm",
+    "titulo": "007 First Light vai ter sequência: o que a IO Interactive confirmou",
+    "palavra_chave": "007 first light sequência",
+    "secundarias": [
+      "007 first light",
+      "novo jogo james bond"
+    ],
+    "fontes_termo": [],
+    "forca": 0,
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "IO Interactive (comunicado de 18/12)",
+        "url": "https://ioi.dk/007firstlightgame/news/"
+      },
+      {
+        "nome": "TheWrap",
+        "url": "https://www.thewrap.com/culture-lifestyle/culture/james-bond-007-first-light-video-game-sequel-ioi-amazon/"
+      },
+      {
+        "nome": "Creative Bloq",
+        "url": "https://www.creativebloq.com/news/007-first-light-isnt-done-with-bond-yet-and-io-interactive-has-big-plans-for-2027"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Anúncio oficial de 18/12 (IOI + Amazon MGM). Sem plataformas nem data. Deixar claro que o jogo é separado do filme com Pattinson; sem termo no palavras.json, usar a busca do próprio nome do jogo.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-21",
+    "viral": 4,
+    "post": "007-first-light-sequencia-confirmada-io-interactive-amazon-mgm"
+  },
+  {
+    "id": "geforce-now-hdr10-plus-samsung-tvs-primeiro-semestre-2027",
+    "titulo": "GeForce NOW vai ganhar HDR10+ em TVs Samsung em 2027: o que muda",
+    "palavra_chave": "geforce now hdr10+ samsung",
+    "secundarias": [
+      "geforce now samsung tv",
+      "hdr10+ gaming"
+    ],
+    "fontes_termo": [],
+    "forca": 0,
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Samsung Newsroom Global",
+        "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now"
+      },
+      {
+        "nome": "SamMobile",
+        "url": "https://www.sammobile.com/news/samsung-nvidia-bringing-hdr10-plus-gaming-geforce-now/"
+      },
+      {
+        "nome": "Showmetech",
+        "url": "https://www.showmetech.com.br/geforce-now-hdr10-plus-samsung/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Anúncio de 18/12 de Samsung e NVIDIA; chega no 1º semestre de 2027 e depende de TV compatível e jogo com suporte. Ligar a cloud gaming na TV (público brasileiro de Game Pass/GeForce NOW).",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-21",
+    "viral": 2,
+    "post": "geforce-now-hdr10-plus-samsung-tvs-primeiro-semestre-2027"
+  },
+  {
+    "id": "chatgpt-skydive-windows-controlar-computador-por-voz-teste-gratis",
+    "titulo": "ChatGPT Skydive chega ao Windows: controle o PC por voz, com teste grátis temporário",
+    "palavra_chave": "chatgpt skydive",
+    "secundarias": [
+      "chatgpt para windows",
+      "chatgpt controlar computador voz"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.17,
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      },
+      {
+        "nome": "Unite AI",
+        "url": "https://www.unite.ai/openai-brings-skydive-to-windows-with-temporary-free-access/"
+      },
+      {
+        "nome": "Showmetech (lançamento do Skydive em 14/12)",
+        "url": "https://www.showmetech.com.br/openai-skydive-chatgpt-controlar-computador-voz/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Termos reais 'chatgpt skydive' e 'chatgpt para windows' em palavras.json. Teste grátis só para Plus e Business Standard e temporário. Confirmar no texto se está liberado no Brasil e a data de fim do teste; se não achar, dizer que não foi confirmado.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-21",
+    "viral": 4,
+    "post": "chatgpt-skydive-windows-controlar-computador-por-voz-teste-gratis"
+  },
+  {
+    "id": "iphone-ia-marca-dagua-synthid-fotos-editadas-ios-27-2-como-verificar",
+    "titulo": "Seu iPhone marca fotos editadas com IA com uma marca d'água invisível: o que muda",
+    "palavra_chave": "inteligência artificial fotos celular",
+    "secundarias": [
+      "ia grátis para editar fotos",
+      "synthid iphone"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 1.58,
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Apple Suporte (documentação do iOS 27.2)",
+        "url": "https://support.apple.com/pt-br"
+      },
+      {
+        "nome": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works/"
+      },
+      {
+        "nome": "MacRumors",
+        "url": "https://macrumors.com/2026/10/26/iphone-synthid-watermarks"
+      },
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/20/pro/apple-vai-aplicar-marca-dagua-em-fotos-editadas-com-ia/"
+      }
+    ],
+    "tipo": "noticia",
+    "produtos_necessarios": 0,
+    "motivo": "Chegou com o iOS 27.2 (fim de outubro), mas só virou assunto no Brasil agora (Olhar Digital 20/12). Escrever como explicador: 5 ferramentas marcam (Clean Up, Extend, Reframing, Image Playground, Image Wand), foto antiga não é marcada, checar em synthid.com. Não vender como lançamento de hoje.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-21",
+    "viral": 4,
+    "post": "iphone-ia-marca-dagua-synthid-fotos-editadas-ios-27-2-como-verificar"
   }
 ]

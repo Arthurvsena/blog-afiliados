@@ -2,6 +2,105 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-21 · Fone Bluetooth esportivo: o que olhar para correr e treinar
+Link: https://nexustechai.com.br/posts/fone-bluetooth-esportivo-corrida-academia-o-que-olhar/
+- WhatsApp: Antes de comprar fone para correr: IPX, encaixe e bateria por carga decidem tudo. https://nexustechai.com.br/posts/fone-bluetooth-esportivo-corrida-academia-o-que-olhar/
+- X: Fone esportivo: 3 coisas decidem. IPX, encaixe e bateria por carga. Guia com exemplos. https://nexustechai.com.br/posts/fone-bluetooth-esportivo-corrida-academia-o-que-olhar/
+- Instagram (legenda): Vai comprar fone para treinar?
+IPX4 é o piso para suor e chuva leve.
+O que conta é a bateria por carga, sem o estojo.
+Guia completo no link.
+#Fones #Corrida #Tecnologia
+- TikTok/Reels (roteiro de 20 s): Fone para correr. Fato 1: IPX4 aguenta suor, não mergulho. Fato 2: encaixe importa mais que marca. Fato 3: olhe a bateria por carga. Link na bio.
+
+## 2026-12-21 · Mi Band original: como identificar uma falsificada
+Link: https://nexustechai.com.br/posts/mi-band-original-como-identificar-falsa/
+- WhatsApp: Mi Band original ou falsa? 4 checagens em fonte oficial: app, Anatel, loja e nota. https://nexustechai.com.br/posts/mi-band-original-como-identificar-falsa/
+- X: Mi Band original ou falsa? 4 checagens: app Mi Fitness, Anatel, loja e nota fiscal. https://nexustechai.com.br/posts/mi-band-original-como-identificar-falsa/
+- Instagram (legenda): Comprou uma Mi Band e ficou na dúvida?
+A Smart Band 10 só pareia no Mi Fitness.
+O selo da Anatel na caixa sozinho não prova nada.
+4 checagens no link.
+#MiBand #Xiaomi #Smartband
+- TikTok/Reels (roteiro de 20 s): Mi Band falsa? Fato 1: a Band 10 só pareia no Mi Fitness. Fato 2: selo impresso pode ser copiado. Fato 3: confira a homologação na Anatel. Link na bio.
+
+## 2026-12-21 · Vale a pena baixar o iOS 27? Quais iPhones recebem a versão
+Link: https://nexustechai.com.br/posts/vale-a-pena-baixar-ios-27-quais-iphones-recebem-o-que-considerar/
+- WhatsApp: Vale baixar o iOS 27? Do iPhone 11 em diante entra na lista da Apple. Faça backup antes. https://nexustechai.com.br/posts/vale-a-pena-baixar-ios-27-quais-iphones-recebem-o-que-considerar/
+- X: Vale baixar o iOS 27? A Apple lista do iPhone 11 em diante. XS e XR ficam de fora. https://nexustechai.com.br/posts/vale-a-pena-baixar-ios-27-quais-iphones-recebem-o-que-considerar/
+- Instagram (legenda): O seu iPhone recebe o iOS 27?
+A lista da Apple começa no iPhone 11.
+XS e XR não aparecem.
+Faça backup antes de atualizar.
+#iOS27 #iPhone #Apple
+- TikTok/Reels (roteiro de 20 s): iOS 27: o seu iPhone entra? Fato 1: lista começa no iPhone 11. Fato 2: XS e XR ficam fora. Fato 3: backup antes. Link na bio.
+
+## 2026-12-21 · Como fazer outro e-mail no Gmail sem perder o atual
+Link: https://nexustechai.com.br/posts/como-criar-outro-email-gmail-conta-nova/
+- WhatsApp: Precisa de outro e-mail sem largar o atual? Dá para ter duas contas Gmail e alternar em um toque. https://nexustechai.com.br/posts/como-criar-outro-email-gmail-conta-nova/
+- X: Como ter um segundo Gmail sem perder o atual: criar no PC e no celular e alternar entre contas. https://nexustechai.com.br/posts/como-criar-outro-email-gmail-conta-nova/
+- Instagram (legenda): Precisa de um segundo e-mail?
+Criar outra conta Gmail não apaga a atual.
+Você alterna entre as duas em um toque.
+Passo a passo no link.
+#Gmail #Tutorial #Tecnologia
+- TikTok/Reels (roteiro de 20 s): Segundo Gmail. Fato 1: a conta nova não mexe na antiga. Fato 2: dá para alternar em um toque. Fato 3: remover do celular não apaga a conta online. Link na bio.
+
+## 2026-12-21 · GeForce NOW HDR10+ chega às TVs Samsung em 2027: o que muda
+Link: https://nexustechai.com.br/posts/geforce-now-hdr10-plus-samsung-tvs-primeiro-semestre-2027/
+- WhatsApp: GeForce NOW terá HDR10+ nas TVs Samsung no 1º semestre de 2027, só em TVs e jogos compatíveis. https://nexustechai.com.br/posts/geforce-now-hdr10-plus-samsung-tvs-primeiro-semestre-2027/
+- X: GeForce NOW terá HDR10+ GAMING em TVs Samsung no 1º semestre de 2027. Sem data exata nem Brasil confirmado. https://nexustechai.com.br/posts/geforce-now-hdr10-plus-samsung-tvs-primeiro-semestre-2027/
+- Instagram (legenda): Jogo na nuvem com HDR10+ na TV Samsung.
+Previsto para o 1º semestre de 2027.
+Só TVs e jogos compatíveis.
+Brasil ainda não confirmado.
+#GeForceNOW #Samsung #Games
+- TikTok/Reels (roteiro de 20 s): GeForce NOW na TV Samsung. Fato 1: HDR10+ GAMING no 1º semestre de 2027. Fato 2: só TVs e jogos compatíveis. Fato 3: Brasil sem confirmação. Link na bio.
+
+## 2026-12-21 · Motorola lançamento novo: dobrável na CES em 6 de janeiro
+Link: https://nexustechai.com.br/posts/motorola-razr-flex-27-ces-6-janeiro-teaser-o-que-se-sabe/
+- WhatsApp: Motorola vai mostrar um dobrável na CES em 6 de janeiro. Preço e Brasil ainda sem confirmação. https://nexustechai.com.br/posts/motorola-razr-flex-27-ces-6-janeiro-teaser-o-que-se-sabe/
+- X: Motorola confirma evento na CES em 6/1 com teaser de dobrável. Nome Razr Flex 27 ainda é dedução, sem preço. https://nexustechai.com.br/posts/motorola-razr-flex-27-ces-6-janeiro-teaser-o-que-se-sabe/
+- Instagram (legenda): Motorola mostra um dobrável na CES em 6 de janeiro.
+O nome Razr Flex 27 ainda não foi confirmado.
+Preço e Brasil: sem informação.
+O que é oficial no link.
+#Motorola #Dobravel #CES2027
+- TikTok/Reels (roteiro de 20 s): Motorola novo. Fato 1: evento na CES em 6 de janeiro. Fato 2: teaser mostra só a silhueta. Fato 3: sem preço nem Brasil. Link na bio.
+
+## 2026-12-21 · 007 First Light sequência: IO Interactive confirma
+Link: https://nexustechai.com.br/posts/007-first-light-sequencia-confirmada-io-interactive-amazon-mgm/
+- WhatsApp: 007 First Light terá sequência, confirma a IOI. Sem título nem data. https://nexustechai.com.br/posts/007-first-light-sequencia-confirmada-io-interactive-amazon-mgm/
+- X: 007 First Light vai ter sequência, confirmou a IOI. Sem título, plataformas ou data. Switch 2 em 18/3/2027. https://nexustechai.com.br/posts/007-first-light-sequencia-confirmada-io-interactive-amazon-mgm/
+- Instagram (legenda): Bond vai ter continuação nos games.
+A IOI confirmou a sequência de 007 First Light.
+Sem título, plataformas ou data.
+O primeiro jogo chega ao Switch 2 em 18/3/2027.
+#007FirstLight #JamesBond #Games
+- TikTok/Reels (roteiro de 20 s): 007 First Light terá sequência. Fato 1: confirmada pela IOI e pela Amazon MGM. Fato 2: sem título nem data. Fato 3: Switch 2 em 18 de março. Link na bio.
+
+## 2026-12-21 · ChatGPT Skydive chega ao Windows com teste grátis até 2/1
+Link: https://nexustechai.com.br/posts/chatgpt-skydive-windows-controlar-computador-por-voz-teste-gratis/
+- WhatsApp: ChatGPT Skydive controla o PC por voz no Windows. Teste grátis até 2/1, só Plus e Business Standard. https://nexustechai.com.br/posts/chatgpt-skydive-windows-controlar-computador-por-voz-teste-gratis/
+- X: ChatGPT Skydive no Windows: controla o PC por voz ou texto. 1h grátis por semana até 2/1 no Plus e Business Standard. https://nexustechai.com.br/posts/chatgpt-skydive-windows-controlar-computador-por-voz-teste-gratis/
+- Instagram (legenda): O ChatGPT agora controla o seu PC.
+O Skydive chegou ao Windows em 18/12.
+1 hora grátis por semana até 2 de janeiro.
+Só Plus e Business Standard.
+#ChatGPT #Windows #IA
+- TikTok/Reels (roteiro de 20 s): ChatGPT controla o PC. Fato 1: Skydive chegou ao Windows. Fato 2: dá para usar por voz. Fato 3: teste grátis só no Plus e Business Standard até 2/1. Link na bio.
+
+## 2026-12-21 · iPhone marca fotos editadas por IA: como verificar
+Link: https://nexustechai.com.br/posts/iphone-ia-marca-dagua-synthid-fotos-editadas-ios-27-2-como-verificar/
+- WhatsApp: iPhone com iOS 27.2 grava marca d'água invisível em foto editada com IA. Dá para checar no synthid.com. https://nexustechai.com.br/posts/iphone-ia-marca-dagua-synthid-fotos-editadas-ios-27-2-como-verificar/
+- X: Desde o iOS 27.2, fotos criadas ou editadas com IA da Apple ganham marca invisível (SynthID). Como checar. https://nexustechai.com.br/posts/iphone-ia-marca-dagua-synthid-fotos-editadas-ios-27-2-como-verificar/
+- Instagram (legenda): Foto editada com IA no iPhone ganha selo oculto.
+Desde o iOS 27.2, o SynthID entra em 5 recursos da Apple Intelligence.
+Você não vê, mas um detector lê.
+Como verificar no link.
+#iPhone #IA #Apple
+- TikTok/Reels (roteiro de 20 s): Seu iPhone marca fotos de IA. Fato 1: iOS 27.2 grava o SynthID. Fato 2: invisível a olho nu. Fato 3: dá para checar em detector. Link na bio.
+
 ## 2026-12-20 · ChatGPT voz ganha vídeo ao vivo e tela: quem tem acesso
 Link: https://nexustechai.com.br/posts/chatgpt-voz-video-ao-vivo-compartilhar-tela-gpt-live-1-2/
 - WhatsApp: ChatGPT voz agora aceita câmera e tela ao vivo, mas só em planos pagos. Free fica no áudio. https://nexustechai.com.br/posts/chatgpt-voz-video-ao-vivo-compartilhar-tela-gpt-live-1-2/

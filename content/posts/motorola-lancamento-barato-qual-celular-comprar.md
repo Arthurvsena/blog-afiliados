@@ -126,6 +126,8 @@ O G47 carrega a 20 W e já vem com carregador na caixa. Se quiser um reserva par
 
 Se o critério é celular Motorola lançamento barato, o Moto G47 é a aposta mais segura: ficha equilibrada, bateria grande e resistência que não costuma vir nessa faixa. O Moto G max só vale se câmera for prioridade. Em qualquer caso, espere o dia 27 só se não estiver com pressa.
 
+Olhando para o futuro: a Motorola prepara um dobrável para a CES, veja [o que se sabe do Motorola lançamento novo](/posts/motorola-razr-flex-27-ces-6-janeiro-teaser-o-que-se-sabe/).
+
 :::veredito
 Moto G47 para o bom e barato; Moto G max só se você quer câmera de 200 MP. Confira o preço do dia 27.
 :::

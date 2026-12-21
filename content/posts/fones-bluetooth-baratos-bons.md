@@ -165,6 +165,8 @@ Prefere som para dividir com a turma? Veja a [caixa de som Bluetooth JBL e Sound
 
 Se o seu celular é iPhone, confira o [fone Bluetooth compatível com iPhone](/posts/fone-bluetooth-compativel-iphone-guia/).
 
+Para corrida e academia, confira o guia de [fone Bluetooth esportivo](/posts/fone-bluetooth-esportivo-corrida-academia-o-que-olhar/).
+
 :::veredito
 Para a maioria, o QCY T13 ENC é o melhor custo-benefício; quem quer silêncio e pode gastar um pouco mais vai bem de JBL Wave Buds 2.
 :::

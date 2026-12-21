@@ -98,6 +98,8 @@ Pareou e quer saber se a pulseira vale o que custa? Veja se a {{produto:xiaomi-s
 
 Na minha leitura, o pareamento é simples quando você usa o app certo. Se travar, comece por Bluetooth, app errado ou pareamento antigo no iPhone.
 
+Antes de comprar, confira [como identificar uma Mi Band original](/posts/mi-band-original-como-identificar-falsa/).
+
 :::dica Pareou e travou?
 Comece sempre por três checagens: Bluetooth ligado, app Mi Fitness (não o Zepp Life) e pareamento antigo ignorado no iPhone.
 :::

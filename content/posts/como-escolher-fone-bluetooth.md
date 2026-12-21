@@ -203,6 +203,8 @@ Em dúvida entre fone de encaixe e fone aberto? Veja [fone TWS ou OWS: qual esco
 
 Para quem usa iPhone, veja o guia de [fone Bluetooth compatível com iPhone](/posts/fone-bluetooth-compativel-iphone-guia/).
 
+Vai treinar com o fone? Veja o que olhar em um [fone Bluetooth esportivo para correr e treinar](/posts/fone-bluetooth-esportivo-corrida-academia-o-que-olhar/).
+
 :::veredito
 Escolha pelo uso, pela autonomia real e pelo conforto; codec e extras ficam para o fim.
 :::

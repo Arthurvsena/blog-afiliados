@@ -131,3 +131,5 @@ A Mi Band 10 vale a pena para quem quer uma smartband de uso diário, com tela b
 Comprou e quer configurar? Veja [Mi Band: como conectar ao celular](/posts/mi-band-como-conectar-celular/).
 
 Em dúvida entre pulseira e relógio? Leia [Mi Band ou Redmi Watch: qual comprar](/posts/mi-band-ou-redmi-watch-qual-comprar/).
+
+Em dúvida sobre autenticidade? Veja [como identificar uma Mi Band original](/posts/mi-band-original-como-identificar-falsa/).
