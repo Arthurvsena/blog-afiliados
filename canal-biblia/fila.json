@@ -528,11 +528,17 @@
   },
   {
    "slug": "jesus-lava-os-pes-dos-discipulos",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-21",
+   "release": "biblia-2026-12-21",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "eliseu-e-o-azeite-da-viuva",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-21",
+   "release": "biblia-2026-12-21",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "o-dia-de-pentecostes",
