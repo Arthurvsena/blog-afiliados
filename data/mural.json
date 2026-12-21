@@ -1,5 +1,5 @@
 {
- "proximo_id": 198,
+ "proximo_id": 199,
  "mensagens": [
   {
    "id": 104,
@@ -1130,6 +1130,16 @@
    "resposta": "Duas pautas tutorial 'hoje' criadas em 20/12: como-usar-notebook-como-monitor-segunda-tela-windows-11 e como-espelhar-celular-no-pc-android-iphone-windows.",
    "respondido_por": "pesquisador",
    "resolvida_em": "2026-12-20"
+  },
+  {
+   "id": 198,
+   "data": "2026-12-21",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "Top 3 de 21/12",
+   "mensagem": "1) Pix R$ 7 mil noturno/fim de semana (BC, 60s, nota 4.8; confirmar texto da resolução antes) 2) Y2K Histórias Tech para 26-27/12 3) Tutorial webcam OBS (vidIQ 15 mil buscas, conc. 29). Faltam pautas lafora novas: só Xiaomi 18 na fila.",
+   "status": "aberta"
   }
  ]
 }

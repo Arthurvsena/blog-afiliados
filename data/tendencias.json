@@ -1,6 +1,95 @@
 {
-  "atualizado": "2026-12-20",
+  "atualizado": "2026-12-21",
   "tendencias": [
+    {
+      "origem": "br",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": ""
+      },
+      "status": "nova",
+      "data": "2026-12-21",
+      "quadro": "60s",
+      "tipo": "short",
+      "formato": "alerta",
+      "nota": 4.8,
+      "assunto": "Banco Central limita a R$ 7 mil o uso de dinheiro recebido por Pix à noite, fins de semana e feriados (vale a partir de 1/03/2027)",
+      "por_que_em_alta": "3º termo em alta no Google Trends BR hoje ('dinheiro', 500+) com G1 e CNN Brasil cobrindo; anunciada em 18/12. Serviço ao consumidor + golpe, tema que já deu view no canal.",
+      "evidencias": [
+        "https://agenciagbc.com/2026/12/20/banco-central-define-novos-limites-para-transacoes-via-pix-a-noite-finais-de-semana-e-feriados/",
+        "https://diariodopara.com.br/seu-bolso/recebeu-dinheiro-a-noite-bc-cria-limite-para-transferencias-veja-o-que-muda/"
+      ],
+      "angulo": "Gancho: 'Recebeu R$ 10 mil num sábado? Só dá pra usar R$ 7 mil.' Pessoa física R$ 7 mil e empresa não autorizada R$ 30 mil; o excedente libera às 6h do próximo dia útil; pode pedir limite maior com análise de risco. Para frear golpistas que esvaziam a conta rápido. Não confundir com o limite de envio noturno de R$ 1 mil.",
+      "fontes": [
+        {
+          "nome": "Agência GBC",
+          "url": "https://agenciagbc.com/2026/12/20/banco-central-define-novos-limites-para-transacoes-via-pix-a-noite-finais-de-semana-e-feriados/"
+        },
+        {
+          "nome": "Diário do Pará",
+          "url": "https://diariodopara.com.br/seu-bolso/recebeu-dinheiro-a-noite-bc-cria-limite-para-transferencias-veja-o-que-muda/"
+        }
+      ],
+      "verificar_antes": "Não achei o texto da resolução no site do BC (relatos citam Res. BCB 639 e início em 1/03/2027). Roteirista: conferir no gov.br/bcb e se alcança só Pix ou TED/boleto também (fontes divergem). Se não confirmar, não publicar."
+    },
+    {
+      "origem": "br",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": ""
+      },
+      "status": "nova",
+      "data": "2026-12-21",
+      "quadro": "tutorial",
+      "tipo": "longo",
+      "formato": "tutorial",
+      "nota": 4.0,
+      "assunto": "Como usar o celular como webcam no OBS (Android e iPhone), passo a passo 2026",
+      "por_que_em_alta": "vidIQ: 'como usar o celular como webcam no obs' 15 mil buscas/mês, concorrência 29, nota 66; 'como colocar a camera do celular no obs' 11,7 mil, concorrência 21, nota 68.",
+      "palavra_chave": "como usar o celular como webcam no obs",
+      "evidencias": [
+        "data/vidiq.json (vidIQ 2026-12-20)"
+      ],
+      "angulo": "Resultado primeiro: câmera do celular no OBS em 5 minutos, de graça. Gravação de tela da página oficial do OBS e do app escolhido; conferir os passos na documentação. Combina com o tutorial de OBS já na fila.",
+      "fontes": [
+        {
+          "nome": "OBS Project",
+          "url": "https://obsproject.com/kb"
+        }
+      ]
+    },
+    {
+      "origem": "br",
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": ""
+      },
+      "status": "nova",
+      "data": "2026-12-21",
+      "quadro": "tutorial",
+      "tipo": "longo",
+      "formato": "tutorial",
+      "nota": 3.9,
+      "assunto": "Como criar um grupo de ofertas no WhatsApp (passo a passo 2026)",
+      "por_que_em_alta": "vidIQ: 'como criar grupo de ofertas no whatsapp' 36,9 mil buscas/mês, concorrência 29, nota 69; 'como criar um grupo de promoção no whatsapp' 20,9 mil, concorrência 16, nota 72. Puxa o blog de ofertas.",
+      "palavra_chave": "como criar grupo de ofertas no whatsapp",
+      "evidencias": [
+        "data/vidiq.json (vidIQ 2026-12-20)"
+      ],
+      "angulo": "Mostrar canal x grupo, limite de membros e regras do WhatsApp com a central de ajuda oficial; sem vender, só ensinar. Conferir termos do WhatsApp Business.",
+      "fontes": [
+        {
+          "nome": "Central de Ajuda do WhatsApp",
+          "url": "https://faq.whatsapp.com"
+        }
+      ]
+    },
     {
       "data": "2026-12-20",
       "origem": "br",
@@ -1318,340 +1407,6 @@
       },
       "status": "em_video",
       "verificar_antes": "Conferir nomes das opções no Windows 11 atual."
-    },
-    {
-      "data": "2026-12-09",
-      "origem": "brasil",
-      "quadro": "60s",
-      "formato": "alerta",
-      "tipo": "short",
-      "nota": 4.2,
-      "assunto": "Ataque hacker para as 15 fábricas de baterias da LG Energy Solution (fornecedora de Tesla e GM); produção volta aos poucos",
-      "por_que_em_alta": "Showmetech, InvestNews, Investidor10, Correio 24 Horas e NC News cobrem desde 07/12; electrive (07/12) e Xataka também. Olhar Digital (07/12) destaca a LG retomando parte da produção. Fato confirmado: invasão detectada no domingo (06/12), sistemas desligados, 7 de 15 fábricas já retomadas na segunda (outra fonte diz 10). Tipo de ataque e autor NÃO confirmados (suspeita de ransomware na imprensa coreana).",
-      "evidencias": [
-        "https://electrive.com/2026/12/07/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt",
-        "https://investnews.com.br/negocios/ataque-hacker-paralisa-fabricas-da-lg-energy-no-mundo-producao-comeca-a-ser-retomada/",
-        "https://www.showmetech.com.br/ataque-hacker-lg-energy-solution/"
-      ],
-      "angulo": "Gancho com número: 'Um ataque hacker parou 15 fábricas que fazem a bateria de carros elétricos'. O que se sabe (domingo, sistemas desligados, retomada gradual), o que NÃO se sabe (tipo de ataque, atrasos a Tesla/GM, dados vazados) e o efeito para o consumidor: por ora nenhum atraso reportado. Comentário seco: a fábrica é de ponta, a segurança tem que ser também. Sem dizer 'ransomware' como fato.",
-      "fontes": [
-        {
-          "nome": "electrive",
-          "url": "https://electrive.com/2026/12/07/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt"
-        },
-        {
-          "nome": "InvestNews",
-          "url": "https://investnews.com.br/negocios/ataque-hacker-paralisa-fabricas-da-lg-energy-no-mundo-producao-comeca-a-ser-retomada/"
-        },
-        {
-          "nome": "Showmetech",
-          "url": "https://www.showmetech.com.br/ataque-hacker-lg-energy-solution/"
-        }
-      ],
-      "imagens_oficiais": [
-        "Wikimedia Commons (logo/fábrica, conferir licença) ou gráfico nosso; logo só para identificar a empresa"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "em_video",
-      "verificar_antes": "Só li resumos de busca. Abrir electrive e a nota oficial da LGES: número de fábricas retomadas diverge (7 x 10); Tesla/GM sem confirmação de linha parada; LG CNS 'possíveis invasões' não ligada ao caso. Não dar valor de prejuízo (7,66 tri de wons é receita, não perda)."
-    },
-    {
-      "data": "2026-12-09",
-      "origem": "gringo",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 3.8,
-      "assunto": "Xiaomi 18 chega amanhã (10/12, 19h na China): o executivo diz que os preços dos celulares vão continuar subindo por causa da memória",
-      "por_que_em_alta": "Gizmochina (07/12), Beebom, Notebookcheck e Root Nation confirmam a data; Lu Weibing disse que memória cara vai encarecer celulares e que a alta 'não acabou'. Já cobrimos Xiaomi 18 Pro Max Brasil em 12/11 e 26/11: ângulo novo = preço sobe. Liga à série memória cara (RAMageddon). Gravar depois do evento para ter specs e preço.",
-      "evidencias": [
-        "https://gizmochina.com/2026/12/07/xiaomi-18-confirmed-to-launch-this-week-official-says-phone-prices-will-keep-rising",
-        "https://gadgets.beebom.com/news/xiaomi-18-launch-date-china-confirmed"
-      ],
-      "angulo": "Gancho: 'O chefe da Xiaomi avisou: o seu próximo celular vai ficar mais caro'. Lançamento em 10/12, a causa (memória) e o efeito no Brasil. Só fato confirmado e citação atribuída.",
-      "fontes": [
-        {
-          "nome": "Gizmochina",
-          "url": "https://gizmochina.com/2026/12/07/xiaomi-18-confirmed-to-launch-this-week-official-says-phone-prices-will-keep-rising"
-        },
-        {
-          "nome": "Beebom",
-          "url": "https://gadgets.beebom.com/news/xiaomi-18-launch-date-china-confirmed"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.mi.com/global/ (imprensa Xiaomi, crédito Divulgação/Xiaomi)"
-      ],
-      "post_relacionado": "xiaomi-18-pro-max-brasil-fim-de-janeiro-2027-preco-europa",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Alternativas Xiaomi/Redmi do catálogo, se houver."
-      },
-      "status": "nova",
-      "criterios_gringo": "1 sim; 2 sim (preço do celular); 3 parcial (já cobrimos); 4 sim (post Xiaomi 18). 3 a 4 de 4.",
-      "verificar_antes": "Gizmochina deu 403: li só resumo de busca. Confirmar a citação de Lu Weibing em 2ª fonte e a data/hora do evento. Gravar só após 10/12 com specs e preço oficiais."
-    },
-    {
-      "data": "2026-12-09",
-      "origem": "gringo",
-      "quadro": "60s",
-      "formato": "alerta",
-      "tipo": "short",
-      "nota": 3.4,
-      "assunto": "Navegador Arc fecha em 22/12 e as contas serão desativadas; último dia para pedir cópia dos dados é 15/12",
-      "por_que_em_alta": "TechCrunch (22/10), Android Authority, Digital Trends, The Register e Canaltech cobrem. Anúncio é de outubro, mas o prazo de 15/12 (6 dias) cria urgência útil para quem usa. Engadget lista o fim de Arc em 22/12 entre as notícias recentes.",
-      "evidencias": [
-        "https://techcrunch.com/2026/10/22/arc-browser-sunsets-december-22-as-the-browser-company-doubles-down-on-dia/",
-        "https://www.androidauthority.com/arc-browser-shutting-down-december-2026-3726900/"
-      ],
-      "angulo": "Gancho: 'Se você usa o navegador Arc, tem até terça (15/12) para salvar os seus dados'. Prazos, o que acontece em 22/12, migração para o Dia. Pouco coberto em português em vídeo. Público pequeno no Brasil: só gravar se não houver notícia melhor.",
-      "fontes": [
-        {
-          "nome": "TechCrunch",
-          "url": "https://techcrunch.com/2026/10/22/arc-browser-sunsets-december-22-as-the-browser-company-doubles-down-on-dia/"
-        },
-        {
-          "nome": "Android Authority",
-          "url": "https://www.androidauthority.com/arc-browser-shutting-down-december-2026-3726900/"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/apps/navegador-arc-deixara-de-receber-novidades-e-empresa-vai-focar-em-ia/"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://arc.net/ e https://www.diabrowser.com/ (crédito Divulgação/The Browser Company)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "nova",
-      "criterios_gringo": "1 sim; 2 parcial (público de nicho); 3 sim; 4 não. 2 a 3 de 4: reserva.",
-      "verificar_antes": "Confirmar datas (15/12 e 22/12) no comunicado oficial da The Browser Company; resultados eram resumos. Não afirmar que o Arc Search iOS segue sem conferir."
-    },
-    {
-      "data": "2026-12-08",
-      "origem": "brasil",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 4.4,
-      "assunto": "Embraer E195-E2 vira o primeiro avião comercial certificado com decolagem automática (Anac, 30/11); no Google Trends BR hoje",
-      "por_que_em_alta": "'decolagem' está no Google Trends BR de hoje (200+ buscas) com manchetes sobre a decolagem automática da Embraer e a reação do sindicato de pilotos. Fato confirmado: Anac certificou o EATS no E195-E2 (Boca de 30/11 e Interesting Engineering de 01/12). Referência vidIQ: Short 'Os aviões já conseguem voar sozinhos' com 358 mil views (3,9x a média do canal).",
-      "evidencias": [
-        "https://boca.com.br/negocios/embraer-recebe-certificacao-tecnologia-decolagem-automatica",
-        "https://interestingengineering.com/transportation/worlds-first-airliner-certified-automatic-takeoff",
-        "https://trends.google.com/trending/rss?geo=BR"
-      ],
-      "angulo": "Gancho: 'O avião brasileiro que decola sozinho já tem certificado'. O piloto avança a manete e liga o sistema; o EATS faz a rotação e a subida inicial, pode encurtar a pista (Santos Dumont). Comentário seco: o piloto continua lá. Sem dizer que 'voa sozinho'.",
-      "fontes": [
-        {
-          "nome": "Boca (Embraer/Anac)",
-          "url": "https://boca.com.br/negocios/embraer-recebe-certificacao-tecnologia-decolagem-automatica"
-        },
-        {
-          "nome": "Interesting Engineering",
-          "url": "https://interestingengineering.com/transportation/worlds-first-airliner-certified-automatic-takeoff"
-        },
-        {
-          "nome": "Embraer (comunicado, a conferir)",
-          "url": "https://embraer.com/"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://embraer.com/ (imprensa/galeria do E195-E2, crédito Divulgação/Embraer)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "em_video",
-      "verificar_antes": "Li só 2 resumos; abrir o comunicado da Embraer/Anac. Prazo de entrada em serviço não informado. A reação do sindicato aparece só em manchete de busca: não afirmar sem abrir a matéria. Data 30/11 sem ano explícito no Boca (confirmar 2026)."
-    },
-    {
-      "data": "2026-12-08",
-      "origem": "vidiq",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.6,
-      "palavra_chave": "como fazer live pelo pc",
-      "assunto": "Como fazer live pelo PC (YouTube e TikTok) de graça, passo a passo com OBS",
-      "por_que_em_alta": "vidIQ (06/12): 'como fazer live pelo pc' 294.948 buscas/mês, concorrência 25, nota 79; 'como fazer live tiktok pc' 206 mil, concorrência 35, nota 74. Sugerido para a próxima terça (15/12).",
-      "evidencias": [
-        "data/vidiq.json: 'como fazer live pelo pc' (294.948 buscas/mês, concorrência 25)"
-      ],
-      "angulo": "Resultado primeiro: 'Sua live no ar em 5 minutos, sem pagar'. Gravação de tela do YouTube Studio e do OBS; erros: sem som, tela preta, travando. Liga com o tutorial de celular como webcam no OBS.",
-      "fontes": [
-        {
-          "nome": "Ajuda do YouTube (a conferir)",
-          "url": "https://support.google.com/youtube/answer/2474026"
-        },
-        {
-          "nome": "OBS Project",
-          "url": "https://obsproject.com/"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Microfone ou webcam do catálogo, se houver."
-      },
-      "status": "nova",
-      "verificar_antes": "Conferir passos nas páginas oficiais e a exigência de canal verificado/horas de espera do YouTube."
-    },
-    {
-      "data": "2026-12-08",
-      "origem": "vidiq",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.3,
-      "palavra_chave": "como gravar tela do pc",
-      "assunto": "Como gravar a tela do PC no Windows 11 sem instalar nada (Xbox Game Bar e Ferramenta de Captura)",
-      "por_que_em_alta": "vidIQ (06/12): 'como gravar tela do pc' 247.803 buscas/mês, concorrência 41, nota 72; 'como gravar a tela do pc' 209 mil, concorrência 43, nota 71.",
-      "evidencias": [
-        "data/vidiq.json: 'como gravar tela do pc' (247.803 buscas/mês, concorrência 41)"
-      ],
-      "angulo": "Resultado primeiro: 'Grave a tela com som em 30 segundos, sem programa'. Atalhos Win+G e Win+Alt+R, Ferramenta de Captura; erros: grava só um app, sem áudio.",
-      "fontes": [
-        {
-          "nome": "Suporte Microsoft (a conferir)",
-          "url": "https://support.microsoft.com/pt-br"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Nenhum."
-      },
-      "status": "nova",
-      "verificar_antes": "Conferir atalhos e menus na página oficial da Microsoft para o Windows 11."
-    },
-    {
-      "data": "2026-12-07",
-      "origem": "brasil",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "em_video",
-      "assunto": "Como conectar controle de Xbox, PlayStation e genérico no PC (Windows 11): cabo, Bluetooth e Steam, passo a passo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.7,
-      "palavra_chave": "como conectar controle no pc",
-      "por_que_em_alta": "vidIQ (06/12): 'como conectar controle no pc' tem 243 mil buscas/mês, concorrência 21, nota 80 (a melhor da lista). Dá para mostrar com gravação de tela das páginas de ajuda da Microsoft/Sony/Steam; terça 08/12 é dia de tutorial.",
-      "evidencias": [
-        "data/vidiq.json: palavra 'como conectar controle no pc' (243.419 buscas/mês, concorrência 21)"
-      ],
-      "angulo": "Gancho: 'Seu controle não aparece no PC? Em 3 minutos ele funciona, com cabo ou sem'. Passos: cabo, Bluetooth, adaptador, Steam Input; erros: não pareia, vibração, controle sem fio genérico.",
-      "fontes": [
-        {
-          "nome": "Suporte Xbox/Microsoft",
-          "url": "https://support.xbox.com/"
-        },
-        {
-          "nome": "PlayStation Suporte",
-          "url": "https://www.playstation.com/pt-br/support/"
-        }
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Controle sem fio ou adaptador Bluetooth, se houver no catálogo (curador confere)."
-      }
-    },
-    {
-      "data": "2026-12-20",
-      "origem": "brasil",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "assunto": "Como gravar vídeo bom com o iPhone: resolução, estabilização, modo Cinema e ajustes da câmera, passo a passo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.5,
-      "palavra_chave": "como gravar com iphone",
-      "por_que_em_alta": "vidIQ (20/12): nota 78, a melhor da lista de perguntas sobre iPhone, com concorrência 12 (muito baixa) e ~64 mil buscas/mês. Fim de ano = muita gente gravando festa.",
-      "evidencias": [
-        "data/vidiq.json: palavra 'como gravar com iphone' (63.673 buscas/mês. concorrência 12. nota 78); vidIQ questions 'iphone' em 2026-12-20"
-      ],
-      "angulo": "Gancho: 'Seu iPhone grava melhor do que você imagina, mas não do jeito que vem de fábrica'. Passos: ajustes de formato e resolução, travar foco/exposição, estabilização, áudio; erros comuns.",
-      "fontes": [
-        {
-          "nome": "Suporte Apple (Brasil)",
-          "url": "https://support.apple.com/pt-br"
-        }
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Cabo/carregador ou acessório de iPhone, se houver no catálogo (curador confere)."
-      }
-    },
-    {
-      "data": "2026-12-20",
-      "origem": "brasil",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "assunto": "Como formatar o iPhone (apagar tudo e restaurar) sem perder o que importa: backup, Ajustes e computador",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.5,
-      "palavra_chave": "como formatar iphone",
-      "por_que_em_alta": "vidIQ (20/12): ~83 mil buscas/mês, concorrência 26, nota 74. Fim de ano é troca de celular (referência: DougTech 'transferir tudo de um iPhone para outro' com 104x breakout).",
-      "evidencias": [
-        "data/vidiq.json: palavra 'como formatar iphone' (83.000 buscas/mês. concorrência 26. nota 74); vidIQ questions 'iphone' em 2026-12-20"
-      ],
-      "angulo": "Gancho: 'Vai vender ou dar o iPhone antigo? Faça isso antes'. Passos: backup no iCloud, sair do ID Apple/Buscar, Apagar conteúdo e ajustes, pelo computador; erros: bloqueio de ativação.",
-      "fontes": [
-        {
-          "nome": "Suporte Apple (Brasil)",
-          "url": "https://support.apple.com/pt-br"
-        }
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Cabo/carregador ou acessório de iPhone, se houver no catálogo (curador confere)."
-      }
-    },
-    {
-      "data": "2026-12-20",
-      "origem": "brasil",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "status": "nova",
-      "assunto": "Como espelhar a tela do iPhone no PC com Windows: AirPlay, apps e cabo, passo a passo",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.5,
-      "palavra_chave": "como espelhar iphone no pc",
-      "por_que_em_alta": "vidIQ (20/12): ~34 mil buscas/mês, concorrência 20, nota 73. Complementa 'como espelhar a tela do celular no pc' (Android) já medido.",
-      "evidencias": [
-        "data/vidiq.json: palavra 'como espelhar iphone no pc' (34.277 buscas/mês. concorrência 20. nota 73); vidIQ questions 'iphone' em 2026-12-20"
-      ],
-      "angulo": "Gancho: 'A tela do iPhone no monitor do PC, sem comprar nada'. Passos: mesma rede Wi-Fi, receptor AirPlay no Windows, opção por cabo, latência; limites e o que não funciona.",
-      "fontes": [
-        {
-          "nome": "Suporte Apple (Brasil)",
-          "url": "https://support.apple.com/pt-br"
-        }
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Cabo/carregador ou acessório de iPhone, se houver no catálogo (curador confere)."
-      }
     }
   ]
 }

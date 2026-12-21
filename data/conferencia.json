@@ -1171,6 +1171,24 @@
     "ideal clarear/reduzir desfoque. Rotulo Fita ok, numeros batem com a fala, capa unica e legivel"
    ],
    "conferido_em": "2026-12-20 10:40"
+  },
+  "2026-12-21-limite-pix-7-mil-noite-fim-de-semana": {
+   "canal": "youtube",
+   "data": "2026-12-21",
+   "video": "2026-12-21-limite-pix-7-mil-noite-fim-de-semana.mp4",
+   "caminho": "_videos/2026-12-21-limite-pix-7-mil-noite-fim-de-semana.mp4",
+   "hash_capa": "4d0c6e3e91d91d91d92d9a586d4518cde8d8",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-21-limite-pix-7-mil-noite-fim-de-semana-folha.jpg",
+   "motivos": [
+    "aviso menor: cena 6 o texto de rodape (EM PRIMEIRO DE MARCO DE 2027) aparece apagado no quadro, provavel fade de entrada",
+    "cena 4 gravacao de tela com topo em branco"
+   ],
+   "conferido_em": "2026-12-21 10:44"
   }
  }
 }

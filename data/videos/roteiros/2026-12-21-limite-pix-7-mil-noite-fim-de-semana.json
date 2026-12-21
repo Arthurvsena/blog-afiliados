@@ -1,0 +1,104 @@
+{
+  "tipo": "short",
+  "quadro": "60s",
+  "slug": "2026-12-21-limite-pix-7-mil-noite-fim-de-semana",
+  "post": "",
+  "palavra_chave": "limite pix noite fim de semana",
+  "titulo": "Limite Pix à noite e fim de semana: R$ 7 mil #shorts",
+  "resumo": "O limite do Pix à noite e no fim de semana muda em 2027: o Banco Central limita a R$ 7 mil o uso do dinheiro recebido por pessoa física. O que passar disso só libera às 6h do próximo dia útil, e a regra vale a partir de 1º de março de 2027.",
+  "hashtags": [
+    "Pix",
+    "BancoCentral",
+    "Golpe",
+    "Finanças"
+  ],
+  "selo": "Nexus em 60s",
+  "fontes": [
+    {
+      "nome": "Agência Brasil (EBC)",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana"
+    },
+    {
+      "nome": "InfoMoney",
+      "url": "https://www.infomoney.com.br/minhas-financas/bc-vai-limitar-uso-de-dinheiro-recebido-a-noite-e-fins-de-semana-para-conter-golpes/"
+    },
+    {
+      "nome": "Agência GBC",
+      "url": "https://agenciagbc.com/2026/12/20/banco-central-define-novos-limites-para-transacoes-via-pix-a-noite-finais-de-semana-e-feriados/"
+    },
+    {
+      "nome": "Diário do Pará",
+      "url": "https://diariodopara.com.br/seu-bolso/recebeu-dinheiro-a-noite-bc-cria-limite-para-transferencias-veja-o-que-muda/"
+    }
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Recebeu {R$ 10 mil|dez mil reais} num sábado? Só dá pra usar {R$ 7 mil|sete mil}.",
+      "tela": "Só R$ 7 mil no sábado",
+      "imagens": [
+        "url:https://commons.wikimedia.org/wiki/Special:FilePath/Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg?width=1600|Banco Central do Brasil/Wikimedia Commons (CC BY 2.0)"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "fala": "É o novo teto do Banco Central para pessoa física, somando tudo que você move com o dinheiro recebido.",
+      "destaque": "R$ 7 mil",
+      "rotulo": "limite acumulado, pessoa física",
+      "fonte": "Agência Brasil, 18/12"
+    },
+    {
+      "tipo": "info",
+      "fala": "Vale para o que entra à noite, das {20h|vinte horas} às {6h|seis horas}, nos fins de semana e nos feriados.",
+      "icone": "relogio",
+      "fonte": "InfoMoney, 18/12",
+      "imagens": [
+        "url:https://upload.wikimedia.org/wikipedia/commons/c/c1/Gabriel_Gal%C3%ADpolo_in_2023.jpg|Agência Senado/Wikimedia Commons (CC BY 2.0)"
+      ]
+    },
+    {
+      "tipo": "manchete",
+      "fala": "O que passar do teto só é liberado a partir das seis da manhã do primeiro dia útil seguinte.",
+      "manchete": {
+        "url": "https://www.infomoney.com.br/minhas-financas/bc-vai-limitar-uso-de-dinheiro-recebido-a-noite-e-fins-de-semana-para-conter-golpes/",
+        "trecho": "só poderão movimentar até R$ 7 mil"
+      }
+    },
+    {
+      "tipo": "numero",
+      "fala": "Para empresa que não é instituição financeira, o teto sobe para R$ 30 mil.",
+      "destaque": "R$ 30 mil",
+      "rotulo": "limite para empresas",
+      "fonte": "Agência Brasil, 18/12"
+    },
+    {
+      "tipo": "data",
+      "fala": "Os bancos avisam os clientes a partir de janeiro. A regra vira obrigatória em primeiro de março de {2027|dois mil e vinte e sete}.",
+      "destaque": "MAR 2027",
+      "rotulo": "início obrigatório",
+      "fonte": "Agência Brasil, 18/12",
+      "imagens": [
+        "tela:https://www.infomoney.com.br/minhas-financas/bc-vai-limitar-uso-de-dinheiro-recebido-a-noite-e-fins-de-semana-para-conter-golpes/"
+      ]
+    },
+    {
+      "tipo": "info",
+      "fala": "É para travar golpista que esvazia a conta em minutos. Quem precisa receber mais pode pedir limite maior ao banco, que analisa o risco.",
+      "icone": "cadeado",
+      "fonte": "Diário do Pará, 20/12",
+      "imagens": [
+        "url:https://commons.wikimedia.org/wiki/Special:FilePath/Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg?width=1600|Banco Central do Brasil/Wikimedia Commons (CC BY 2.0)"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "fala": "Conclusão: o dinheiro chega na hora, mas pode esperar a segunda-feira. E a pergunta fica: recebeu {R$ 10 mil|dez mil reais} num sábado?",
+      "tela": "E se fosse você?",
+      "imagens": [
+        "url:https://live.staticflickr.com/65535/55459627290_20d5b581ff_b.jpg|STF/Flickr (domínio público)"
+      ]
+    }
+  ],
+  "capa_texto": "R$ 7 MIL",
+  "capa_cena": 0
+}
