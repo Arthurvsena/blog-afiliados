@@ -2,7 +2,103 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
-## 2026-12-21 · Fone Bluetooth esportivo: o que olhar para correr e treinar
+## 2026-12-22 · Golpe Pix com QR Code trocado: confira o destinatário no Natal
+Link: https://nexustechai.com.br/posts/golpe-qr-code-pix-loja-falsa-natal-como-conferir-destinatario/
+- WhatsApp: Antes de pagar o Pix da loja online, confira nome e CNPJ do destinatário no app do banco. https://nexustechai.com.br/posts/golpe-qr-code-pix-loja-falsa-natal-como-conferir-destinatario/
+- X: Golpe do QR Code trocado: valor certo, conta errada. Procon-SP alerta. Confira nome e CNPJ antes de pagar. https://nexustechai.com.br/posts/golpe-qr-code-pix-loja-falsa-natal-como-conferir-destinatario/
+- Instagram (legenda): Valor certo, conta errada.
+O QR Code do Pix pode ser trocado na página da loja.
+Procon-SP alertou.
+confira nome e CNPJ no app.
+Link na bio.
+#golpepix #pix #natal
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Valor certo, conta errada." Fato 1: O QR Code do Pix pode ser trocado na página da loja. Fato 2: Procon-SP alertou. Fato 3: confira nome e CNPJ no app. Fecho: leia no link na bio.
+
+## 2026-12-22 · Claude Opus 5.6 chega com 3D Builds; Sonnet 5.6 vai ao grátis
+Link: https://nexustechai.com.br/posts/claude-opus-5-6-sonnet-5-6-o-que-muda-3d-builds-plano-gratis/
+- WhatsApp: Quem usa o Claude de graça ganhou modelo novo: o Sonnet 5.6 virou o padrão. https://nexustechai.com.br/posts/claude-opus-5-6-sonnet-5-6-o-que-muda-3d-builds-plano-gratis/
+- X: Claude Opus 5.6 e Sonnet 5.6: Sonnet vira padrão do plano grátis e o 3D Builds cria objetos 3D. https://nexustechai.com.br/posts/claude-opus-5-6-sonnet-5-6-o-que-muda-3d-builds-plano-gratis/
+- Instagram (legenda): Claude agora cria objetos 3D.
+Anthropic lançou Opus 5.6 e Sonnet 5.6.
+Sonnet 5.6 é o padrão no plano grátis.
+3D Builds cria objetos a partir de texto.
+Link na bio.
+#claude #ia #anthropic
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Claude agora cria objetos 3D." Fato 1: Anthropic lançou Opus 5.6 e Sonnet 5.6. Fato 2: Sonnet 5.6 é o padrão no plano grátis. Fato 3: 3D Builds cria objetos a partir de texto. Fecho: leia no link na bio.
+
+## 2026-12-22 · Direito ao reparo do celular: Câmara aprova, falta a sanção
+Link: https://nexustechai.com.br/posts/camara-aprova-direito-ao-reparo-obsolescencia-programada-celular-o-que-muda/
+- WhatsApp: Câmara aprovou o direito ao reparo: fabricante teria de manter peças por 5 anos. Falta a sanção. https://nexustechai.com.br/posts/camara-aprova-direito-ao-reparo-obsolescencia-programada-celular-o-que-muda/
+- X: Câmara aprova PL 805/2024: peças por 5 anos e fim da recusa de conserto. Ainda não é lei, falta a sanção. https://nexustechai.com.br/posts/camara-aprova-direito-ao-reparo-obsolescencia-programada-celular-o-que-muda/
+- Instagram (legenda): Seu celular pode ficar mais fácil de consertar.
+Câmara aprovou o PL 805/2024.
+Peças e ferramentas por no mínimo 5 anos.
+Ainda não é lei: falta a sanção.
+Link na bio.
+#direitoaoreparo #celular #consumidor
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Seu celular pode ficar mais fácil de consertar." Fato 1: Câmara aprovou o PL 805/2024. Fato 2: Peças e ferramentas por no mínimo 5 anos. Fato 3: Ainda não é lei: falta a sanção. Fecho: leia no link na bio.
+
+## 2026-12-22 · Fortnite x Palworld cancelada: Epic reembolsa e dá o jogo
+Link: https://nexustechai.com.br/posts/fortnite-palworld-colaboracao-cancelada-epic-reembolso-jogo-gratis/
+- WhatsApp: Epic cancelou Fortnite x Palworld e vai reembolsar quem comprou, com cópia grátis do jogo. https://nexustechai.com.br/posts/fortnite-palworld-colaboracao-cancelada-epic-reembolso-jogo-gratis/
+- X: Epic cancela Fortnite x Palworld: reembolso e cópia grátis para quem comprou. Skin Depresso não foi entregue. https://nexustechai.com.br/posts/fortnite-palworld-colaboracao-cancelada-epic-reembolso-jogo-gratis/
+- Instagram (legenda): Colaboração cancelada.
+Epic cancelou a colaboração com Palworld.
+Reembolso e cópia grátis de presente.
+A skin Depresso não foi entregue.
+Link na bio.
+#fortnite #palworld #games
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Colaboração cancelada." Fato 1: Epic cancelou a colaboração com Palworld. Fato 2: Reembolso e cópia grátis de presente. Fato 3: A skin Depresso não foi entregue. Fecho: leia no link na bio.
+
+## 2026-12-22 · Google Antigravity ganha app para Android e iPhone
+Link: https://nexustechai.com.br/posts/google-antigravity-app-android-ios-agentes-ia-controlar-codigo-celular/
+- WhatsApp: Google Antigravity ganhou app grátis para Android e iPhone. É para quem programa com agentes de IA. https://nexustechai.com.br/posts/google-antigravity-app-android-ios-agentes-ia-controlar-codigo-celular/
+- X: Google Antigravity ganha app para Android e iPhone: acompanhe e aprove o trabalho de agentes de IA no celular. https://nexustechai.com.br/posts/google-antigravity-app-android-ios-agentes-ia-controlar-codigo-celular/
+- Instagram (legenda): Agentes de IA no bolso.
+Google lançou o app do Antigravity.
+Acompanha e aprova o trabalho de agentes de IA.
+Grátis, mas é para quem programa.
+Link na bio.
+#google #antigravity #ia
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Agentes de IA no bolso." Fato 1: Google lançou o app do Antigravity. Fato 2: Acompanha e aprova o trabalho de agentes de IA. Fato 3: Grátis, mas é para quem programa. Fecho: leia no link na bio.
+
+## 2026-12-22 · Como configurar eSIM no iPhone: passo a passo e erros
+Link: https://nexustechai.com.br/posts/como-configurar-esim-no-iphone-passo-a-passo/
+- WhatsApp: Como configurar eSIM no iPhone: QR Code, link da operadora, transferência e o que fazer se travar. https://nexustechai.com.br/posts/como-configurar-esim-no-iphone-passo-a-passo/
+- X: Como configurar eSIM no iPhone em poucos minutos, sem ir à loja: QR Code, link ou transferência. https://nexustechai.com.br/posts/como-configurar-esim-no-iphone-passo-a-passo/
+- Instagram (legenda): eSIM no iPhone sem ir à loja.
+Precisa de plano com eSIM, Wi-Fi e QR Code.
+Leva poucos minutos.
+Tem solução para quando trava.
+Link na bio.
+#esim #iphone #tutorial
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "eSIM no iPhone sem ir à loja." Fato 1: Precisa de plano com eSIM, Wi-Fi e QR Code. Fato 2: Leva poucos minutos. Fato 3: Tem solução para quando trava. Fecho: leia no link na bio.
+
+## 2026-12-22 · Qual iPhone vale a pena comprar em 2026: 11, 12, 13, 14 ou 15
+Link: https://nexustechai.com.br/posts/qual-iphone-usado-comprar-2026/
+- WhatsApp: Qual iPhone usado comprar em 2026? Para a maioria, o 15; com pouco dinheiro, 13 ou 14. https://nexustechai.com.br/posts/qual-iphone-usado-comprar-2026/
+- X: Qual iPhone usado comprar em 2026: 15 para a maioria, 13 ou 14 se o dinheiro é curto. 11 e 12 só em oferta. https://nexustechai.com.br/posts/qual-iphone-usado-comprar-2026/
+- Instagram (legenda): Qual iPhone usado compensa.
+Os cinco recebem o iOS 27.
+Nenhum tem Apple Intelligence.
+15 é a aposta; 11 e 12 só em oferta.
+Link na bio.
+#iphone #iphoneusado #custobeneficio
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Qual iPhone usado compensa." Fato 1: Os cinco recebem o iOS 27. Fato 2: Nenhum tem Apple Intelligence. Fato 3: 15 é a aposta; 11 e 12 só em oferta. Fecho: leia no link na bio.
+
+## 2026-12-22 · Power bank por indução: carrega sem cabo e vale a pena?
+Link: https://nexustechai.com.br/posts/power-bank-inducao-sem-fio-vale-a-pena/
+- WhatsApp: Power bank por indução vale a pena? Mais prático, porém mais caro e lento que o de cabo. https://nexustechai.com.br/posts/power-bank-inducao-sem-fio-vale-a-pena/
+- X: Power bank por indução: gruda no iPhone e carrega sem cabo, mas perde em potência e preço. https://nexustechai.com.br/posts/power-bank-inducao-sem-fio-vale-a-pena/
+- Instagram (legenda): Sem cabo, mas com custo.
+Gruda atrás do iPhone e carrega sem cabo.
+Perde em potência e custa mais.
+O de cabo USB-C ainda ganha em custo-benefício.
+Link na bio.
+#powerbank #carregador #tecnologia
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Sem cabo, mas com custo." Fato 1: Gruda atrás do iPhone e carrega sem cabo. Fato 2: Perde em potência e custa mais. Fato 3: O de cabo USB-C ainda ganha em custo-benefício. Fecho: leia no link na bio.
+
+## ## 2026-12-21 · Fone Bluetooth esportivo: o que olhar para correr e treinar
 Link: https://nexustechai.com.br/posts/fone-bluetooth-esportivo-corrida-academia-o-que-olhar/
 - WhatsApp: Antes de comprar fone para correr: IPX, encaixe e bateria por carga decidem tudo. https://nexustechai.com.br/posts/fone-bluetooth-esportivo-corrida-academia-o-que-olhar/
 - X: Fone esportivo: 3 coisas decidem. IPX, encaixe e bateria por carga. Guia com exemplos. https://nexustechai.com.br/posts/fone-bluetooth-esportivo-corrida-academia-o-que-olhar/
@@ -433,255 +529,3 @@ Link na bio.
 2) A Gol diz que não cobra taxa por WhatsApp nem SMS.
 3) Não clique: confira a reserva só no site ou app oficial.
 Chamada: detalhes e o que fazer no link da bio.
-
-## 2026-12-17 · PlayStation ofertas Natal: PS VR2 e jogos até 24/12
-Link: https://nexustechai.com.br/posts/playstation-ofertas-natal-ate-24-dezembro-ps-vr2-dualsense-jogos/
-- WhatsApp: Ofertas de Natal do PlayStation valem só até 24/12: PS VR2 por R$ 2.799,90 (era R$ 3.499,90), DualSense por R$ 399,90 e jogos de PS5 em mídia física desde R$ 59,90. São preços sugeridos e variam por loja. Tabela completa: https://nexustechai.com.br/posts/playstation-ofertas-natal-ate-24-dezembro-ps-vr2-dualsense-jogos/
-- X: Ofertas de Natal do PlayStation até 24/12: PS VR2 a R$ 2.799,90 (era R$ 3.499,90), DualSense a R$ 399,90, jogos físicos de PS5 desde R$ 59,90. Preços sugeridos. https://nexustechai.com.br/posts/playstation-ofertas-natal-ate-24-dezembro-ps-vr2-dualsense-jogos/
-- Instagram (legenda): PS VR2 com R$ 700 de desconto até 24/12.
-DualSense a R$ 399,90 e jogos físicos de PS5 desde R$ 59,90.
-São preços sugeridos: compare entre as lojas antes de comprar.
-#playstation #ps5 #ofertas
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): PlayStation em oferta até 24/12! (2 s)
-1) PS VR2 por R$ 2.799,90, R$ 700 a menos.
-2) DualSense por R$ 399,90.
-3) Jogos físicos de PS5 desde R$ 59,90 (preços sugeridos).
-Chamada: tabela completa no link da bio.
-
-## 2026-12-17 · Muse Meta voz português: 19 vozes chegam ao Brasil
-Link: https://nexustechai.com.br/posts/muse-meta-voz-portugues-brasil-19-vozes/
-- WhatsApp: O Muse, a IA da Meta, agora conversa por voz em português: são 19 vozes e dá para interromper a resposta no meio. É grátis para a maioria dos usos, segundo a Meta: https://nexustechai.com.br/posts/muse-meta-voz-portugues-brasil-19-vozes/
-- X: O Muse, IA da Meta, ganhou voz em português no Brasil: 19 vozes e dá para interromper a resposta. Uso gratuito para a maioria das necessidades, diz a Meta. https://nexustechai.com.br/posts/muse-meta-voz-portugues-brasil-19-vozes/
-- Instagram (legenda): A IA da Meta agora fala português.
-O Muse tem 19 vozes e deixa você interromper a resposta, como numa conversa.
-O uso é gratuito para o dia a dia, segundo a Meta.
-#meta #muse #ia
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): O Muse da Meta agora fala português! (2 s)
-1) São 19 vozes para escolher.
-2) Dá para interromper a resposta no meio.
-3) Gratuito para a maioria dos usos, diz a Meta.
-Chamada: o que ainda não é confirmado, no link da bio.
-
-## 2026-12-17 · Gemini Titanium: IA do Google caça falhas, mas é restrita
-Link: https://nexustechai.com.br/posts/gemini-titanium-google-ia-falhas-seguranca-nao-chega-ao-publico/
-- WhatsApp: O Google criou uma IA que, segundo a própria empresa, achou mais de 100 falhas de segurança em 48 horas. O detalhe: só parceiros aprovados usam, não está no app Gemini: https://nexustechai.com.br/posts/gemini-titanium-google-ia-falhas-seguranca-nao-chega-ao-publico/
-- X: Google apresenta o Gemini Titanium, IA que caça falhas de segurança: mais de 100 zero-days em 48 h, segundo a empresa. Acesso só para parceiros aprovados. https://nexustechai.com.br/posts/gemini-titanium-google-ia-falhas-seguranca-nao-chega-ao-publico/
-- Instagram (legenda): O Google fez uma IA que caça falhas de segurança.
-Segundo a empresa, foram mais de 100 em 48 horas.
-Mas só parceiros aprovados usam: não está no app Gemini.
-#google #gemini #ciberseguranca
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): O Google tem uma IA que caça falhas! (2 s)
-1) O Gemini Titanium achou mais de 100 zero-days em 48 h, diz o Google.
-2) Só parceiros aprovados têm acesso.
-3) Para você, o efeito é indireto: correções mais cedo.
-Chamada: detalhes no link da bio.
-
-## 2026-12-17 · Cabo USB-C do iPhone carrega devagar? Como saber qual usar
-Link: https://nexustechai.com.br/posts/cabo-usb-c-iphone-carrega-devagar-como-saber-qual-usar/
-- WhatsApp: iPhone carregando devagar? Para carga rápida a Apple pede cabo USB-C e carregador de 18 W ou mais. Olha a potência impressa no seu carregador. Passo a passo: https://nexustechai.com.br/posts/cabo-usb-c-iphone-carrega-devagar-como-saber-qual-usar/
-- X: iPhone 15 carrega devagar? Segundo a Apple, carga rápida pede cabo USB-C e adaptador de 18 W ou mais. O gargalo costuma ser um de três elos. Passo a passo: https://nexustechai.com.br/posts/cabo-usb-c-iphone-carrega-devagar-como-saber-qual-usar/
-- Instagram (legenda): Seu iPhone demora para carregar?
-A Apple pede cabo USB-C e carregador de 18 W ou mais para carga rápida.
-O problema quase sempre é um de três elos: carregador, cabo ou temperatura.
-#iphone #carregador #dicas
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): iPhone carregando devagar? (2 s)
-1) Veja os W impressos no carregador: precisa de 18 W ou mais.
-2) Troque o cabo e o carregador para achar o gargalo.
-3) Calor ou frio demais também atrasam a carga.
-Chamada: passo a passo no link da bio.
-
-## 2026-12-17 · Teclado gamer branco: 3 Redragon para setup claro
-Link: https://nexustechai.com.br/posts/teclado-gamer-branco-qual-comprar/
-- WhatsApp: Quer teclado gamer branco? Compare 3 Redragon: Lakshmi (compacto), Kumara Pro (sem teclado numérico, switch magnético) e Draconic (60%). O formato pesa mais que a cor: https://nexustechai.com.br/posts/teclado-gamer-branco-qual-comprar/
-- X: Teclado gamer branco: 3 Redragon comparados (compacto, TKL e 60%). O formato importa mais que a cor. https://nexustechai.com.br/posts/teclado-gamer-branco-qual-comprar/
-- Instagram (legenda): Setup branco pede teclado branco, mas escolha o formato primeiro.
-Comparamos 3 Redragon: Lakshmi, Kumara Pro e Draconic.
-Cada um serve para um tipo de jogador.
-#tecladogamer #setup #redragon
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): Teclado gamer branco: qual escolher? (2 s)
-1) Lakshmi: o compacto mais simples.
-2) Kumara Pro: mantém setas, switch magnético.
-3) Draconic: o menor, formato 60%.
-Chamada: comparativo no link da bio.
-
-## 2026-12-17 · Tomada inteligente Intelbras: vale a pena e tem Alexa?
-Link: https://nexustechai.com.br/posts/tomada-inteligente-intelbras-vale-a-pena/
-- WhatsApp: Tomada inteligente Intelbras vale a pena? Funciona com Alexa e Wi-Fi sem hub, mas o limite é 10 A: não serve para ar-condicionado. Veja para quem compensa: https://nexustechai.com.br/posts/tomada-inteligente-intelbras-vale-a-pena/
-- X: Tomada inteligente Intelbras: Wi-Fi sem hub, funciona com Alexa, limite de 10 A. Boa para abajur e ventilador, errada para ar-condicionado. https://nexustechai.com.br/posts/tomada-inteligente-intelbras-vale-a-pena/
-- Instagram (legenda): Tomada inteligente Intelbras: vale a pena?
-Wi-Fi sem hub e funciona com Alexa.
-O limite é 10 A: serve para abajur e ventilador, não para ar-condicionado.
-#casainteligente #intelbras #alexa
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): Tomada inteligente Intelbras vale a pena? (2 s)
-1) Wi-Fi, sem hub, com Alexa.
-2) Limite de 10 A.
-3) Não serve para ar-condicionado.
-Chamada: análise no link da bio.
-
-## 2026-12-16 · Como configurar controle de portão: passo a passo
-Link: https://nexustechai.com.br/posts/como-configurar-controle-de-portao-eletronico/
-- WhatsApp: Controle novo do portão não abre? Quase sempre é só cadastrar na central do motor, em 1 minuto e sem técnico. Passo a passo: https://nexustechai.com.br/posts/como-configurar-controle-de-portao-eletronico/
-- X: Controle novo do portão não funciona? Em geral falta cadastrar na central do motor: botão da placa, botão do controle, confirmar. Roteiro Garen e o que muda em PPA, Intelbras e Nice. https://nexustechai.com.br/posts/como-configurar-controle-de-portao-eletronico/
-- Instagram (legenda): Comprou controle novo e o portão não abre?
-Quase sempre ele só não foi cadastrado na central do motor.
-O passo a passo leva menos de 1 minuto, com o que muda em Garen, PPA, Intelbras e Nice.
-Link na bio.
-#portaoeletronico #controleremoto #tutorial
-- TikTok/Reels (roteiro de 20 s): Controle novo e o portão não abre? (2 s)
-1) Abra a central do motor e ache o botão de gravação e o LED.
-2) Aperte o botão da placa, depois o do controle, e confirme.
-3) Cada marca tem sua sequência: confira o manual do seu modelo.
-Chamada: passo a passo completo no link da bio.
-
-## 2026-12-16 · Caixa de som bluetooth de presente: 5 ideias de Natal por perfil
-Link: https://nexustechai.com.br/posts/presente-natal-tecnologia-por-perfil/
-- WhatsApp: Sem ideia de presente de tecnologia? Caixa JBL Go 4 (nota 4,9 em 20 mil avaliações) para música, Echo Dot 5 para a casa, smartband para quem treina: https://nexustechai.com.br/posts/presente-natal-tecnologia-por-perfil/
-- X: Presente de Natal de tecnologia por perfil: JBL Go 4 (4,9 em 20 mil avaliações), Echo Dot 5 (4,8 em 196 mil), Smart Band 10 e mais 2. https://nexustechai.com.br/posts/presente-natal-tecnologia-por-perfil/
-- Instagram (legenda): Quem vai ganhar o quê neste Natal?
-5 presentes de tecnologia, um por perfil: música, casa, treino e casa inteligente.
-O Echo Dot 5 tem nota 4,8 em mais de 196 mil avaliações.
-Veja o preço atual no link da bio.
-#presentedenatal #tecnologia #caixadesom
-- TikTok/Reels (roteiro de 20 s): Presente de tecnologia sem errar (2 s)
-1) Ama música: JBL Go 4, nota 4,9 em 20 mil avaliações.
-2) Casa prática: Echo Dot 5, Alexa em português.
-3) Treina: Smart Band 10, bateria de até 3 semanas.
-Chamada: lista completa no link da bio.
-
-## 2026-12-16 · Headset gamer Havit de Natal: 5 presentes gamer até R$ 200
-Link: https://nexustechai.com.br/posts/presente-natal-gamer-ate-200-reais/
-- WhatsApp: Presente gamer até R$ 200: o headset Havit H2002d tem nota 4,9 em 29 mil avaliações e o mouse Logitech G203, 4,9 em 60 mil. Lista por perfil: https://nexustechai.com.br/posts/presente-natal-gamer-ate-200-reais/
-- X: Presente de Natal gamer até R$ 200: headset Havit H2002d (4,9 em 29 mil avaliações), mouse Logitech G203 (4,9 em 60 mil) e mais 3 opções, por perfil. https://nexustechai.com.br/posts/presente-natal-gamer-ate-200-reais/
-- Instagram (legenda): Ainda sem presente para o gamer da família?
-Cinco opções até R$ 200: 2 headsets e 3 mouses, por perfil.
-O Havit H2002d tem nota 4,9 em mais de 29 mil avaliações.
-Veja o preço atual no link da bio.
-#presentegamer #natal #headsetgamer
-- TikTok/Reels (roteiro de 20 s): Presente gamer até R$ 200 sem errar (2 s)
-1) Headset Havit H2002d: nota 4,9 em 29 mil avaliações, serve em PC e console.
-2) Mouse Logitech G203: nota 4,9 em 60 mil avaliações.
-3) Para começar barato: Fortrek Crusader.
-Chamada: lista completa no link da bio.
-
-## 2026-12-16 · Android nova atualização: Gemini no carro, Brasil não citado
-Link: https://nexustechai.com.br/posts/android-drop-dezembro-2026-gemini-android-auto-tocar-para-compartilhar/
-- WhatsApp: O Google lançou o Gemini no Android Auto (resume e-mail por voz), mas a página não cita o Brasil. Veja o que vale aqui: https://nexustechai.com.br/posts/android-drop-dezembro-2026-gemini-android-auto-tocar-para-compartilhar/
-- X: Android Drop de dezembro: Gemini no Android Auto lê e resume e-mails por voz. Family Hub e criador de vídeos do Fotos são globais; o Google não cita o Brasil em nenhum recurso. https://nexustechai.com.br/posts/android-drop-dezembro-2026-gemini-android-auto-tocar-para-compartilhar/
-- Instagram (legenda): O Gemini chegou ao Android Auto, mas o Brasil não aparece na página do Google.
-Ele resume e-mails por voz enquanto você dirige (Android 11 ou superior).
-Family Hub e criador de vídeos do Fotos são globais; o Ask Family Link começa só nos EUA.
-Detalhes no link da bio.
-#android #gemini #google
-- TikTok/Reels (roteiro de 20 s): O Gemini vai ler seu e-mail no carro. Mas e no Brasil? (2 s)
-1) Android Drop de dezembro traz o Gemini ao Android Auto: resume e-mails por voz.
-2) Tocar para compartilhar: encostar dois celulares para enviar fotos.
-3) A página do Google não cita o Brasil em nenhum recurso.
-Chamada: detalhes no link da bio.
-
-## 2026-12-16 · Windows 11 update KB5135566: 4 problemas antes de instalar
-Link: https://nexustechai.com.br/posts/windows-11-atualizacao-dezembro-kb5135566/
-- WhatsApp: A atualização de dezembro do Windows 11 (KB5135566) tem 4 problemas conhecidos, como o erro 0x800f081f na instalação. Veja antes de atualizar: https://nexustechai.com.br/posts/windows-11-atualizacao-dezembro-kb5135566/
-- X: Windows 11 KB5135566: a Microsoft lista 4 problemas conhecidos, incluindo o erro 0x800f081f e falha em chamadas de voz por Bluetooth. Corrige Secure Boot e a tecla Copilot. Leia antes de instalar. https://nexustechai.com.br/posts/windows-11-atualizacao-dezembro-kb5135566/
-- Instagram (legenda): Antes de instalar a atualização de dezembro do Windows 11, leia isto.
-O KB5135566 corrige Secure Boot e a tecla Copilot, mas a Microsoft lista 4 problemas conhecidos.
-Um deles é o erro 0x800f081f, que trava a instalação em alguns PCs.
-Faça backup e deixe o Windows Update oferecer sozinho.
-#windows11 #microsoft #tecnologia
-- TikTok/Reels (roteiro de 20 s): Não instale essa atualização do Windows sem ver isto (2 s)
-1) KB5135566 saiu em 8/12 e corrige Secure Boot e a tecla Copilot.
-2) A Microsoft lista 4 problemas, como o erro 0x800f081f.
-3) Faça backup e espere o Windows Update oferecer.
-Chamada: detalhes no link da bio.
-
-## 2026-12-16 · Claude IA: Duet sai da prévia, mas sem citar o Brasil
-Link: https://nexustechai.com.br/posts/claude-duet-sai-da-previa-agente-proativo-planos-brasil/
-- WhatsApp: O Claude Duet, agente que age sozinho no seu e-mail e agenda, saiu da prévia e não tem mais fila. A Anthropic não diz se vale no Brasil. https://nexustechai.com.br/posts/claude-duet-sai-da-previa-agente-proativo-planos-brasil/
-- X: Claude Duet saiu da prévia: agente que revisa e-mail e agenda e começa tarefas sem pedido, sem lista de espera em Pro, Max, Ultra e Team. O changelog não cita Brasil nem preço. https://nexustechai.com.br/posts/claude-duet-sai-da-previa-agente-proativo-planos-brasil/
-- Instagram (legenda): O Claude agora toma a iniciativa.
-O Duet revisa seu e-mail e sua agenda e adianta tarefas sozinho.
-Saiu da prévia, sem fila, nos planos Pro, Max, Ultra e Team.
-Brasil e preço? A Anthropic não confirmou.
-#claude #inteligenciaartificial #anthropic
-- TikTok/Reels (roteiro de 20 s): A IA que trabalha sem você pedir (2 s)
-1) Claude Duet revisa e-mail e agenda sozinho.
-2) Saiu da prévia, sem lista de espera.
-3) Brasil e preço: a Anthropic não confirmou.
-Chamada: detalhes no link da bio.
-
-## 2026-12-16 · Promoção de Inverno da Steam 2026 começa 17/12 às 15h
-Link: https://nexustechai.com.br/posts/steam-promocao-de-inverno-2026-datas-17-dezembro-4-janeiro/
-- WhatsApp: A Promoção de Inverno da Steam começa amanhã, 17/12, às 15h e acaba 4/1 às 15h (não à meia-noite). https://nexustechai.com.br/posts/steam-promocao-de-inverno-2026-datas-17-dezembro-4-janeiro/
-- X: Promoção de Inverno da Steam 2026: começa 17/12 às 15h (Brasília) e vai até 4/1 às 15h. São 18 dias, mas o último dia fecha cedo. A Valve ainda não divulgou os jogos em oferta. https://nexustechai.com.br/posts/steam-promocao-de-inverno-2026-datas-17-dezembro-4-janeiro/
-- Instagram (legenda): A Promoção de Inverno da Steam começa amanhã, às 15h.
-Dura 18 dias, até 4 de janeiro, e fecha às 15h, não à meia-noite.
-Revise a lista de desejos e defina um teto de gasto antes de abrir a loja.
-#steam #games #pcgamer
-- TikTok/Reels (roteiro de 20 s): A Steam entra em promoção amanhã (2 s)
-1) Começa 17/12 às 15h, horário de Brasília.
-2) Dura 18 dias, até 4/1.
-3) Acaba às 15h, não à meia-noite.
-Chamada: dicas para se preparar no link da bio.
-
-## 2026-12-15 · Lançamentos de jogos da semana (14 a 20/12): o que chega
-Link: https://nexustechai.com.br/posts/lancamentos-jogos-semana-14-a-20-dezembro-2026/
-- WhatsApp: Jogos da semana: Silver Palace é grátis (PS5, PC e celular) e The Precinct chega ao Switch 2 dia 17. https://nexustechai.com.br/posts/lancamentos-jogos-semana-14-a-20-dezembro-2026/
-- X: Última semana cheia antes do Natal: Silver Palace grátis dia 14, Yooka-Laylee Definitive Edition dia 15, DLC de Fire Emblem dia 16 e The Precinct no Switch 2 dia 17. https://nexustechai.com.br/posts/lancamentos-jogos-semana-14-a-20-dezembro-2026/
-- Instagram (legenda): Os jogos da semana antes do Natal
-Silver Palace é grátis no PS5, PC e celular.
-Yooka-Laylee Definitive Edition sai dia 15.
-Fire Emblem ganha DLC dia 16 e The Precinct chega ao Switch 2 dia 17.
-#games #lancamentos #switch2
-- TikTok/Reels (roteiro de 20 s): Um RPG grátis e mais 3 lançamentos nesta semana (2 s)
-1) Silver Palace, grátis, 14/12.
-2) Yooka-Laylee Definitive Edition, 15/12.
-3) The Precinct no Switch 2, 17/12.
-Chamada: lista completa no link da bio.
-
-## 2026-12-15 · Gemini Agent: Google lança aba de agente grátis, sem o Brasil
-Link: https://nexustechai.com.br/posts/gemini-agent-google-aba-agente-gratis-brasil-fica-de-fora/
-- WhatsApp: O Google lançou o Gemini Agent, grátis em 4 países. O Brasil ficou de fora e só deve ver novidade em 2027. https://nexustechai.com.br/posts/gemini-agent-google-aba-agente-gratis-brasil-fica-de-fora/
-- X: Google lança a aba Agent no Gemini: resume o dia, rascunha e-mails e faz tarefas. Grátis só em EUA, Canadá, Austrália e Coreia do Sul. Brasil não está na lista. https://nexustechai.com.br/posts/gemini-agent-google-aba-agente-gratis-brasil-fica-de-fora/
-- Instagram (legenda): O Gemini ganhou um agente, mas o Brasil ficou de fora.
-A aba Agent é grátis em EUA, Canadá, Austrália e Coreia do Sul.
-O Google fala em mais países no início de 2027, sem citar quais.
-#gemini #ia #google
-- TikTok/Reels (roteiro de 20 s): Agente do Google grátis, mas não aqui (2 s)
-1) Gemini Agent junta conversa e tarefas.
-2) Grátis em 4 países.
-3) Brasil fora, mais países só em 2027.
-Chamada: detalhes no link da bio.
-
-## 2026-12-15 · Atualização Android do S25 Ultra: patch de dezembro, 582 MB
-Link: https://nexustechai.com.br/posts/samsung-atualizacao-dezembro-galaxy-s25-brasil-97-correcoes/
-- WhatsApp: Chegou o patch de dezembro no S25 Ultra: 582,85 MB e nenhum recurso novo, só segurança. https://nexustechai.com.br/posts/samsung-atualizacao-dezembro-galaxy-s25-brasil-97-correcoes/
-- X: Galaxy S25 Ultra recebe o patch de dezembro no Brasil: 582,85 MB, segurança de 5/12 e nenhum recurso novo. S25 e S25+ também entram. https://nexustechai.com.br/posts/samsung-atualizacao-dezembro-galaxy-s25-brasil-97-correcoes/
-- Instagram (legenda): Update do S25 Ultra chegando no Brasil.
-São 582,85 MB, patch de 5 de dezembro.
-Nenhum recurso novo, só correções de segurança.
-#samsung #galaxys25 #android
-- TikTok/Reels (roteiro de 20 s): Seu S25 Ultra tem update novo (2 s)
-1) 582,85 MB.
-2) Patch de segurança de 5/12.
-3) Sem novidade visual.
-Chamada: como instalar no link da bio.
-
-## 2026-12-15 · Atualização Android consumindo bateria: como resolver
-Link: https://nexustechai.com.br/posts/atualizacao-android-consumindo-bateria-como-resolver/
-- WhatsApp: Atualizou o Android e a bateria derrete? Nos primeiros dias é normal. Se passar disso, tem passo a passo. https://nexustechai.com.br/posts/atualizacao-android-consumindo-bateria-como-resolver/
-- X: Bateria acabando depois de atualizar o Android? Segundo o Google, alguns dias de consumo maior são normais. Passou disso, dá para achar o app culpado no Pixel e no Galaxy. https://nexustechai.com.br/posts/atualizacao-android-consumindo-bateria-como-resolver/
-- Instagram (legenda): Atualizou e a bateria sumiu?
-Nos primeiros dias o celular se ajusta e gasta mais.
-Se passou disso, ache o app culpado em minutos.
-#android #bateria #dicas
-- TikTok/Reels (roteiro de 20 s): Bateria caindo depois do update? (2 s)
-1) Alguns dias de gasto extra são normais.
-2) Atualize os apps.
-3) Ache o app culpado no Pixel ou Galaxy.
-Chamada: passo a passo no link da bio.
-

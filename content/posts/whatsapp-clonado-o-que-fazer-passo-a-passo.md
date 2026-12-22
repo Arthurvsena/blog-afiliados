@@ -7,10 +7,12 @@ palavras_secundarias: ["como recuperar whatsapp clonado", "golpe do whatsapp clo
 editoria: tutoriais
 tipo: tutorial
 publicado: 2026-11-03 17:00
-atualizado: 2026-11-03
+atualizado: 2026-12-22
 fontes:
   - nome: "WhatsApp (página de segurança)"
     url: "https://www.whatsapp.com/security/"
+  - nome: "Central de Ajuda do WhatsApp (conta comprometida)"
+    url: "https://faq.whatsapp.com/1131652977717250"
   - nome: "Serasa"
     url: "https://www.serasa.com.br/premium/blog/golpe-do-whatsapp-clonado-saiba-como-se-proteger-e-o-que-fazer-se-for-vitima/"
   - nome: "Showmetech (20 de maio de 2026)"
@@ -64,6 +66,8 @@ Os caminhos abaixo vêm de guias recentes (Serasa, Showmetech de maio de 2026, C
 6. **Ative** a verificação em duas etapas: Configurações > Conta > Confirmação em duas etapas > Ativar. O passo a passo completo está em [verificação em duas etapas no WhatsApp: como ativar](/posts/whatsapp-confirmacao-duas-etapas-como-ativar/).
 7. **Registre** o golpe. Na minha leitura, vale fazer o boletim de ocorrência, ainda mais se alguém caiu num pedido de dinheiro.
 
+Dois avisos da Central de Ajuda do WhatsApp, conferida em dezembro de 2026. Trocar a senha de outras contas não tira o invasor: só recadastrar o número com o código por SMS ou ligação derruba os outros aparelhos. E não denuncie a própria conta antes de tentar recuperá-la, porque ela pode ser banida.
+
 Na prática, os passos 1 a 3 resolvem a maioria dos casos. O resto é faxina.
 
 Quer evitar que aconteça de novo? Veja também [como proteger o WhatsApp de clonagem com a verificação em duas etapas](/posts/whatsapp-confirmacao-duas-etapas-como-ativar/) e, para golpes em compras online, o guia de [golpes na Black Friday](/posts/golpes-black-friday-2026-golpe-pix-o-que-fazer/).
@@ -76,7 +80,7 @@ Durante a espera, avise todo mundo por outro canal. É a parte que o golpista n�
 
 ## Se o SMS não chega ou o celular foi roubado
 
-Se você não recebe o código, o Canaltech indica o e-mail support@whatsapp.com, com seu nome e número, e diz que dá para escrever em português. Eu não encontrei prazo de resposta.
+Se você não recebe o código e não tem e-mail verificado na conta, a Central de Ajuda orienta falar com a operadora e pedir um chip novo com o mesmo número. Se houver backup no Google ou no iCloud, dá para restaurar as conversas depois. Você também pode escrever ao suporte: o Canaltech indica o e-mail support@whatsapp.com, com seu nome e número, e diz que dá para escrever em português. Eu não encontrei prazo de resposta.
 
 Se o aparelho ou o chip foi roubado, o Showmetech orienta bloquear o chip e o IMEI (o número de série do telefone) pela operadora. Também cita um e-mail ao suporte do WhatsApp pedindo a desativação da conta, com o número em formato internacional, como +55 11 91234-5678.
 

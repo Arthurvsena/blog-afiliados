@@ -10,6 +10,17 @@ Base: `relatorio_metricas.md` de hoje (Google 9 a 15/12: 745 impressões, 4 cliq
 - Não feito: o post-hub ainda não foi escrito (só pauta); `xbox-game-pass-ou-ps-plus-qual-assinar` não usa a âncora "xbox game pass ultimate 12 meses" nem linka o guia anual; `galaxy-a07-vale-a-pena-review` não linka nenhum post de celular de entrada, só 3 posts gerais. O H2 "Review celular Samsung Galaxy A07" já existe.
 - Lista de URLs para o dono pedir indexação: analise-iphone-11, analise-iphone-14, xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao, melhores-fones-tws-ate-200-reais e a lista de caixas até R$ 100.
 
+**Atualização 22/12 (Popo, aposta 4, mural #203): feito**
+- Hub `qual-iphone-usado-comprar-2026` já linka as 5 análises (11 a 15), tabela e H2.
+- Game Pass x PS Plus agora tem link inline com a âncora "Xbox Game Pass Ultimate 12 meses" para o guia anual.
+- Galaxy A07 linka celulares até R$ 2.000 e Galaxy A57 (faixas de preço).
+- URLs para o dono pedir indexação no Search Console (Inspeção de URL, uma por vez):
+  1. /posts/qual-iphone-usado-comprar-2026/
+  2. /posts/analise-iphone-11-vale-a-pena-em-2026/
+  3. /posts/xbox-game-pass-ou-ps-plus-qual-assinar/
+  4. /posts/xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao/
+  5. /posts/galaxy-a07-vale-a-pena-review/
+
 **Oportunidades (sem `coberto_por`, ignorando notícias de WhatsApp):** cabo usb c (3,80, hub de energia), fone bluetooth lenovo (3,75), cabo usb c apple (3,67, fundir no post do cabo para iPhone), tomada inteligente ekaza (3,64), headset gamer redragon (3,56), fone bluetooth philips (3,51), cabo usb c baseus (3,49), teclado gamer magnético (3,42), carregador usb c (3,30). Todos dependem de produto no catálogo, exceto cabo usb c e carregador usb c (hub, sem produto novo). Headset Havit e cabo iPhone já estão em `coberto_por`.
 
 **Quase na 1ª página:** iPhone 11 (224 impressões, pos. 8,6 no acumulado), Game Pass/PS Plus (198, pos. 11,1), Galaxy A07 (126, pos. 18,5). CTR subiu para 0,5% mas as impressões caíram 53%: o gargalo agora é volume, não só snippet.

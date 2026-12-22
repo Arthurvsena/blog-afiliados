@@ -52,6 +52,10 @@ Bom e barato só como porta de entrada. Com bateria saudável e preço de usado 
 
 {{produto:anker-322-usbc-lightning-1m}}
 
+Bateria de iPhone usado já perdeu fôlego: um power bank compacto como o {{link:anker-nano-a1259-10000|Anker Nano}} cobre o fim de tarde.
+
+{{produto:anker-nano-a1259-10000}}
+
 ## Vale a pena comprar o iPhone 11 em 2026? Ele recebe o iOS 27
 
 Sim, recebe. A página de iOS da Apple Brasil tem a seção de aparelhos compatíveis com o iOS 27 e lista o iPhone 11, o 11 Pro e o 11 Pro Max, além do iPhone SE de segunda geração em diante. O Canaltech e o Tecnoblog reportam a mesma lista.

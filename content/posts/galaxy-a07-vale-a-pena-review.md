@@ -123,7 +123,7 @@ O TechTudo compara a bateria do A07 com a do Galaxy A17 e do Galaxy A26, que a p
 
 Antes de comprar na Black Friday, leia [como não cair em preço falso](/posts/black-friday-2026-eletronicos-como-nao-cair-em-preco-falso/) e veja como anda o [Galaxy S26 em oferta](/posts/galaxy-s26-oferta-mais-barato-que-iphone-17-antes-da-black-friday/).
 
-Para comparar com outra marca, veja [qual celular barato da Motorola comprar](/posts/motorola-lancamento-barato-qual-celular-comprar/).
+Se o teto é maior, veja os [celulares até R$ 2.000 para olhar](/posts/celular-ate-2000-reais-black-friday-2026-modelos-para-olhar/) e o [Galaxy A57 e as faixas de preço](/posts/galaxy-a57-black-friday-2026-quanto-pagar-faixas-de-preco/). Para comparar com outra marca, veja [qual celular barato da Motorola comprar](/posts/motorola-lancamento-barato-qual-celular-comprar/).
 
 ## Veredito
 
@@ -134,3 +134,7 @@ Também pesa o conforto de comprar um aparelho com atualização garantida: é m
 :::veredito
 Bom e barato para o básico, com suporte que nenhum rival dessa faixa iguala. Sem NFC e com câmera fraca, não é para todo mundo.
 :::
+
+**Para completar:** um fone de entrada como o {{link:redmi-buds-6-play|Redmi Buds 6 Play}} completa o kit sem pesar.
+
+{{produto:redmi-buds-6-play}}

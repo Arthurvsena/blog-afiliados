@@ -115,3 +115,7 @@ Se você vai usar o multiplayer, um headset ajuda. O {{link:jbl-quantum-100m2|JB
 :::veredito
 Faça a conta: cartão abaixo de 12 mensalidades e uso o ano todo, compre. Caso contrário, fique na mensal e cancele quando enjoar.
 :::
+
+**Para jogar online:** veja também os [headsets gamer baratos](/posts/melhores-headsets-gamer-baratos/) e o {{link:havit-h2002d|Havit H2002d}}.
+
+{{produto:havit-h2002d}}

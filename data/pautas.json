@@ -9915,7 +9915,7 @@
  {
   "id": "qual-iphone-usado-comprar-2026",
   "titulo": "Qual iPhone usado comprar em 2026: 11, 12, 13 ou 14",
-  "palavra_chave": "qual iphone comprar em 2026",
+  "palavra_chave": "qual iphone vale a pena comprar custo beneficio",
   "secundarias": [
    "iphone 11 ou 12",
    "iphone 12 ou 13",
@@ -9927,7 +9927,9 @@
   "produtos_necessarios": 0,
   "motivo": "Hub que liga as 4 análises de iPhone (hoje a maior fonte de impressões) e evita canibalização; conferir a palavra-chave em palavras.json antes de escrever.",
   "prioridade": "alta",
-  "viral": 4
+  "viral": 4,
+  "status": "publicada",
+  "post": "qual-iphone-usado-comprar-2026"
  },
  {
   "id": "presente-natal-gamer-ate-200-reais",
@@ -10468,10 +10470,11 @@
   "tipo": "guia",
   "produtos_necessarios": 0,
   "motivo": "Termo sem cobertura, força 2,87 em Google e ML. Guia de decisão (velocidade, aquecimento, quando prefere cabo) levando aos posts de power bank.",
-  "status": "pendente",
+  "status": "publicada",
   "criada": "2026-12-18",
   "viral": 2,
-  "prioridade": "alta"
+  "prioridade": "alta",
+  "post": "power-bank-inducao-sem-fio-vale-a-pena"
  },
  {
   "id": "controle-nintendo-switch-pc-celular-8bitdo-qual-comprar",
@@ -10935,7 +10938,7 @@
   "forca": 1.0,
   "editoria": "tecnologia",
   "tipo": "noticia",
-  "prioridade": "alta",
+  "prioridade": "hoje",
   "fontes": [
    {
     "nome": "Agência SP (Procon-SP)",
@@ -10947,9 +10950,11 @@
    }
   ],
   "motivo": "Fonte primária: Procon-SP via Agência SP (QR Code e copia e cola do Pix trocados na página de pagamento; conferir nome e CNPJ do destinatário no app do banco; MED até 80 dias). Redator: abrir a página e confirmar a data do alerta antes de chamar de novidade; se for antigo, escrever como guia de Natal. Dicas de apoio (loja falsa, Pix só em nome da empresa, cartão virtual, CNPJ, não clicar em link de SMS/WhatsApp) em matérias de dez/2026. Não repetir golpe-pacote-retido-correios nem golpes-black-friday: linkar. Sobre a Gol: já existe post com fonte primária (voegol.com.br), não gerar nova pauta; só linkar o post gol-vazamento-dados-golpe-whatsapp-taxa-embarque.",
-  "status": "pendente",
+  "status": "publicada",
   "criada": "2026-12-20",
-  "produtos_necessarios": 0
+  "produtos_necessarios": 0,
+  "viral": 5,
+  "post": "golpe-qr-code-pix-loja-falsa-natal-como-conferir-destinatario"
  },
  {
   "id": "vale-a-pena-baixar-ios-27-quais-iphones-recebem-o-que-considerar",
@@ -11011,10 +11016,12 @@
    }
   ],
   "motivo": "Termo real sem post; iPhone puxa visitas e o iPhone Duo é só eSIM no Brasil. Redator confere o passo a passo e os menus na página da Apple antes de escrever. Linkar iphone-duo-vale-a-pena-dobravel.",
-  "status": "pendente",
+  "status": "publicada",
   "criada": "2026-12-20",
   "produtos_necessarios": 0,
-  "prioridade": "alta"
+  "prioridade": "alta",
+  "viral": 4,
+  "post": "como-configurar-esim-no-iphone-passo-a-passo"
  },
  {
   "id": "como-configurar-mensagem-automatica-no-whatsapp-business",
@@ -11038,7 +11045,8 @@
   "motivo": "Termo real sem post. Redator abre a Central de Ajuda do WhatsApp Business, confirma menus e deixa claro que o app comum não tem a função. Linkar whatsapp-agendar-mensagens-beta-android-ios-quem-tem-limites.",
   "status": "pendente",
   "criada": "2026-12-20",
-  "produtos_necessarios": 0
+  "produtos_necessarios": 0,
+  "viral": 3
  },
  {
   "id": "como-configurar-smartwatch-novo-primeira-vez-celular",
@@ -11309,5 +11317,137 @@
   "prioridade": "alta",
   "status": "pendente",
   "criada": "2026-12-21"
+ },
+ {
+  "id": "claude-opus-5-6-sonnet-5-6-o-que-muda-3d-builds-plano-gratis",
+  "titulo": "Claude Opus 5.6 e Sonnet 5.6: o que muda, 3D Builds e o que o plano grátis ganha",
+  "palavra_chave": "claude opus 5.6",
+  "secundarias": [
+   "claude sonnet 5.6",
+   "claude 3d builds"
+  ],
+  "fontes_termo": [],
+  "forca": 0.0,
+  "editoria": "inteligencia-artificial",
+  "fontes": [
+   {
+    "nome": "Anthropic (newsroom)",
+    "url": "https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6"
+   },
+   {
+    "nome": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/anthropic-lanca-claude-opus-5-6-e-sonnet-5-6-com-ia-3d/"
+   }
+  ],
+  "tipo": "noticia",
+  "prioridade": "hoje",
+  "produtos_necessarios": 0,
+  "motivo": "Lançado em 21/12 (newsroom da Anthropic lista o anúncio). Sonnet 5.6 vira padrão no plano grátis; limites 2x até 3/1. Redator: abrir a página oficial (URL pode variar: /news/claude-opus-5-6-and-sonnet-5-6), conferir preços e benchmarks antes de citar; linkar claude-ia-como-usar-como-funciona. Termos 'claude ia' têm busca no palavras.json.",
+  "status": "publicada",
+  "criada": "2026-12-22",
+  "viral": 4,
+  "post": "claude-opus-5-6-sonnet-5-6-o-que-muda-3d-builds-plano-gratis"
+ },
+ {
+  "id": "camara-aprova-direito-ao-reparo-obsolescencia-programada-celular-o-que-muda",
+  "titulo": "Câmara aprova lei contra obsolescência programada: o que muda no conserto do seu celular",
+  "palavra_chave": "direito ao reparo celular",
+  "secundarias": [
+   "obsolescência programada celular",
+   "pl 805/2024"
+  ],
+  "fontes_termo": [],
+  "forca": 0.0,
+  "editoria": "celulares",
+  "fontes": [
+   {
+    "nome": "Portal da Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1332002-camara-aprova-projeto-que-considera-abusiva-a-conduta-do-fabricante-de-limitar-a-vida-util-de-produtos"
+   },
+   {
+    "nome": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/21/pro/camara-aprova-projeto-contra-obsolescencia-programada-de-eletronicos-entenda/"
+   },
+   {
+    "nome": "SBT News",
+    "url": "https://sbtnews.sbt.com.br/noticia/politica/camara-aprova-projeto-que-tenta-barrar-obsolescencia-programada"
+   }
+  ],
+  "tipo": "noticia",
+  "prioridade": "hoje",
+  "produtos_necessarios": 0,
+  "motivo": "Aprovado em 21/12 (PL 805/2024), segue para sanção; vigência 180 dias depois. Afeta quem conserta celular fora da autorizada. ATENÇÃO redator: fontes divergem no teto da multa (R$ 50 mil vs 50 milhões) e no prazo de peças (mín. 5 anos); conferir o texto final na Câmara e escrever só o que a fonte primária confirma.",
+  "status": "publicada",
+  "criada": "2026-12-22",
+  "viral": 5,
+  "post": "camara-aprova-direito-ao-reparo-obsolescencia-programada-celular-o-que-muda"
+ },
+ {
+  "id": "fortnite-palworld-colaboracao-cancelada-epic-reembolso-jogo-gratis",
+  "titulo": "Epic cancela colaboração Fortnite x Palworld, tira o jogo da loja e reembolsa quem comprou",
+  "palavra_chave": "fortnite palworld",
+  "secundarias": [
+   "palworld epic games reembolso",
+   "skin depresso fortnite"
+  ],
+  "fontes_termo": [],
+  "forca": 0.0,
+  "editoria": "games",
+  "fontes": [
+   {
+    "nome": "Critical Hits",
+    "url": "https://criticalhits.com.br/games/epic-remove-palworld-da-loja-e-cancela-colaboracao-com-fortnite/"
+   },
+   {
+    "nome": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/18/games-e-consoles/fortnite-palworld-colaboracao-cancelada-epic-games-reembolso/"
+   },
+   {
+    "nome": "Dexerto",
+    "url": "https://www.dexerto.com/fortnite/epic-refunds-palworld-players-after-fortnite-depresso-skin-is-canceled-3438083/"
+   }
+  ],
+  "tipo": "noticia",
+  "prioridade": "hoje",
+  "produtos_necessarios": 0,
+  "motivo": "Fato de 17-18/12, ainda sem repercussão em post nosso. Sem comunicado primário na busca: redator tentar achar a declaração da Epic/Pocketpair; se não achar, atribuir aos veículos. Epic não explicou o erro nem deu prazo de volta do jogo.",
+  "status": "publicada",
+  "criada": "2026-12-22",
+  "viral": 3,
+  "post": "fortnite-palworld-colaboracao-cancelada-epic-reembolso-jogo-gratis"
+ },
+ {
+  "id": "google-antigravity-app-android-ios-agentes-ia-controlar-codigo-celular",
+  "titulo": "Google Antigravity ganha app para Android e iPhone: como controlar agentes de IA pelo celular",
+  "palavra_chave": "google antigravity app",
+  "secundarias": [
+   "antigravity android",
+   "agente de ia celular"
+  ],
+  "fontes_termo": [],
+  "forca": 0.0,
+  "editoria": "inteligencia-artificial",
+  "fontes": [
+   {
+    "nome": "Google Play (Antigravity)",
+    "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity"
+   },
+   {
+    "nome": "App Store (Google Antigravity)",
+    "url": "https://apps.apple.com/us/app/google-antigravity/id6825611661"
+   },
+   {
+    "nome": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/google-lanca-app-de-rival-do-claude-code-para-celulares/"
+   }
+  ],
+  "tipo": "noticia",
+  "prioridade": "hoje",
+  "produtos_necessarios": 0,
+  "motivo": "Lançado em 21/12. Brasil não aparece na lista de exceções (EEE, Reino Unido, Suíça), mas a matéria não confirma: redator verificar a loja/página oficial antes de afirmar disponibilidade. Para desenvolvedores; foco em quem programa.",
+  "status": "publicada",
+  "criada": "2026-12-22",
+  "viral": 3,
+  "post": "google-antigravity-app-android-ios-agentes-ia-controlar-codigo-celular"
  }
 ]

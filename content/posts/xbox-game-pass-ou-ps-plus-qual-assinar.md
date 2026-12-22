@@ -66,7 +66,7 @@ Segundo a página oficial, o Game Pass tem quatro opções.
 - **Ultimate:** mais de 400 jogos, lançamentos no dia 1, 15 horas de nuvem por mês, EA Play, Fortnite Crew e Ubisoft+ Classics.
 - **PC Game Pass:** mais de 300 jogos de PC, lançamentos no dia 1 e EA Play. A nuvem não está incluída.
 
-Na prática, o Xbox Game Pass Ultimate é o plano que justifica a fama do serviço, e o Essential é só a porta de entrada. Para ver os jogos do mês, leia [Xbox Game Pass de novembro de 2026](/posts/xbox-game-pass-novembro-2026-primeira-leva-warhammer-survivors/). Os outros são degraus para quem quer pagar menos e aceitar menos.
+Na prática, o Xbox Game Pass Ultimate é o plano que justifica a fama do serviço, e o Essential é só a porta de entrada. Para ver os jogos do mês, leia [Xbox Game Pass de novembro de 2026](/posts/xbox-game-pass-novembro-2026-primeira-leva-warhammer-survivors/). Os outros são degraus para quem quer pagar menos e aceitar menos. Se o Ultimate é o seu caso, veja a conta do [Xbox Game Pass Ultimate 12 meses](/posts/xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao/) antes de pagar o ano todo.
 
 ## PlayStation Plus: Essential, Extra e Deluxe
 
@@ -133,5 +133,9 @@ Os dois serviços incluem multiplayer online, e conversar com o time faz diferen
 :::veredito
 Game Pass Ultimate é o melhor custo-benefício para quem joga muito e quer lançamentos no dia 1. PS Plus é a escolha certa para quem já está no PS5 e quer o pacote da Sony. Sem rodeio: escolha pelo plano, não pela marca.
 :::
+
+**Para jogar online:** um headset com fio como o {{link:havit-h2002d|Havit H2002d}} (a ficha lista PC, PS4/PS5 e Xbox) resolve. Veja o [guia de headsets gamer baratos](/posts/melhores-headsets-gamer-baratos/).
+
+{{produto:havit-h2002d}}
 
 **Dilema do plano anual?** Veja a conta em [Xbox Game Pass Ultimate 12 meses: vale pagar o ano todo?](/posts/xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao/).
