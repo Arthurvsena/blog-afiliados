@@ -1189,6 +1189,38 @@
     "cena 4 gravacao de tela com topo em branco"
    ],
    "conferido_em": "2026-12-21 10:44"
+  },
+  "piso-molhado-cozinha": {
+   "canal": "segura",
+   "data": "2026-12-22",
+   "video": "piso-molhado-cozinha.mp4",
+   "caminho": "_segura/piso-molhado-cozinha.mp4",
+   "hash_capa": "01f01f1e75a5827966367181e828ca0cb11b",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 5: fala cita 'chinelo': use personagem.pes = \"chinelo\" nessa cena"
+    ],
+    "avisos": [
+     "53 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
+   },
+   "folha": "_conferencia/piso-molhado-cozinha-folha.jpg",
+   "motivos": [
+    "cena 5: fala diz 'chinelo liso' e o quadro nao mostra chinelo (o conferidor automatico tambem acusa",
+    "o json tem pes=chinelo mas o pe nao aparece na queda): garantir o chinelo visivel no pe do personagem, ou trocar a fala. Cena 3: fala diz 'panela quente na mao' mas a panela esta no chao ao fundo e o personagem nao a segura: pôr a panela na mao ou trocar a fala para 'com a panela quente'. Capa: texto termina em 'E' solto ('Agua no chao da cozinha e'), frase cortada: usar capa_texto completo, ex. 'Agua no chao da cozinha derruba'. Aviso: 53 s, abaixo de 1 min (sem Programa de Recompensas)."
+   ],
+   "conferido_em": "2026-12-22 10:44"
+  },
+  "subir-caixa-armario": {
+   "status": "reprovado",
+   "motivos": [
+    "cena 4: fala diz caixa empilhada em cima de outra caixa e voce em cima das duas, mas o quadro mostra uma unica caixa baixa e o personagem em pe ao lado (sem pilha, sem ele em cima)",
+    "a etiqueta 'Caixa sobre caixa' aponta para uma caixa so. Conserto: pôr duas caixas empilhadas (2 objetos tipo caixa, o 2o com y sobre o topo do 1o) e personagem em_cima delas, ou trocar a fala. Cena 3: fala cita 'vai junto com a panela' e a panela nao aparece no quadro da queda (so cadeira e personagem)",
+    "pôr a panela caindo/visivel junto ao personagem. Cena 2: panela quase invisivel atras da legenda. Cena 8: fala 'com alguem segurando' e so ha o personagem na escada",
+    "pôr 2o personagem ou tirar a frase. Aviso: 56s, abaixo de 1 min (sem Programa de Recompensas)."
+   ],
+   "conferido_em": "2026-12-22 10:44"
   }
  }
 }

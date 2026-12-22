@@ -638,11 +638,31 @@
   },
   {
    "slug": "subir-caixa-armario",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-22",
+   "release": "segura-2026-12-22",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "pergunta",
+    "duracao": "curto",
+    "legenda": "pergunta",
+    "hashtags": "poucas"
+   }
   },
   {
    "slug": "piso-molhado-cozinha",
-   "status": "pronto"
+   "status": "revisar",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "erro_chocante",
+    "duracao": "curto",
+    "legenda": "completa",
+    "hashtags": "nicho"
+   },
+   "motivo": [
+    "cena 5: fala diz 'chinelo liso' e o quadro nao mostra chinelo (o conferidor automatico tambem acusa",
+    "o json tem pes=chinelo mas o pe nao aparece na queda): garantir o chinelo visivel no pe do personagem, ou trocar a fala. Cena 3: fala diz 'panela quente na mao' mas a panela esta no chao ao fundo e o personagem nao a segura: pôr a panela na mao ou trocar a fala para 'com a panela quente'. Capa: texto termina em 'E' solto ('Agua no chao da cozinha e'), frase cortada: usar capa_texto completo, ex. 'Agua no chao da cozinha derruba'. Aviso: 53 s, abaixo de 1 min (sem Programa de Recompensas)."
+   ]
   },
   {
    "slug": "puxar-plugue-pelo-fio",
@@ -771,11 +791,26 @@
     "horario": "19:15"
    }
   },
-  {"slug": "mina-de-ferro-por-dentro", "status": "pronto"},
-  {"slug": "siderurgica-por-dentro", "status": "pronto"},
-  {"slug": "tapete-solto-escada", "status": "pronto"},
-  {"slug": "barragem-monitoramento", "status": "pronto"},
-  {"slug": "vertedouro-por-que-abre", "status": "pronto"}
+  {
+   "slug": "mina-de-ferro-por-dentro",
+   "status": "pronto"
+  },
+  {
+   "slug": "siderurgica-por-dentro",
+   "status": "pronto"
+  },
+  {
+   "slug": "tapete-solto-escada",
+   "status": "pronto"
+  },
+  {
+   "slug": "barragem-monitoramento",
+   "status": "pronto"
+  },
+  {
+   "slug": "vertedouro-por-que-abre",
+   "status": "pronto"
+  }
  ],
  "ideias": [
   {
