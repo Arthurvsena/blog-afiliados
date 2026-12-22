@@ -1,0 +1,103 @@
+{
+  "tipo": "short",
+  "quadro": "60s",
+  "slug": "2026-12-22-golpe-gol-whatsapp-taxa-embarque",
+  "post": "gol-vazamento-dados-golpe-whatsapp-taxa-embarque",
+  "titulo": "Golpe Gol no WhatsApp: taxa de embarque é falsa #shorts",
+  "resumo": "O golpe da Gol no WhatsApp cobra uma taxa de embarque que a companhia diz não existir. A mensagem traz dados reais da sua reserva, mas a Gol afirma que não cobra por mensagem. Confira só pelo site ou app oficial.",
+  "hashtags": [
+    "GolpeWhatsApp",
+    "Gol",
+    "TaxaDeEmbarque",
+    "Golpe"
+  ],
+  "palavra_chave": "golpe gol whatsapp taxa de embarque",
+  "selo": "Segurança",
+  "fontes": [
+    {
+      "nome": "Gol - Aviso aos clientes",
+      "url": "https://www.voegol.com.br/w/sobre-a-gol/imprensa/golpe-whatsapp-aviso-aos-clientes"
+    },
+    {
+      "nome": "Canaltech",
+      "url": "https://canaltech.com.br/apps/dados-vazados-da-gol-sao-usados-por-golpistas-em-cobranca-falsa-pelo-whatsapp/"
+    },
+    {
+      "nome": "Passageiro de Primeira",
+      "url": "https://passageirodeprimeira.com/gol-e-anac-alertam-sobre-golpes-no-whatsapp-envolvendo-falsa-cobranca-de-taxa-de-embarque/"
+    }
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Taxa de embarque da Gol no WhatsApp? É golpe.",
+      "tela": "TAXA DE EMBARQUE FALSA",
+      "imagens": [
+        "content/imagens/gol-vazamento-dados-golpe-whatsapp-taxa-embarque.jpg"
+      ]
+    },
+    {
+      "tipo": "fato",
+      "fala": "A mensagem imita a Gol e cita dados reais do seu voo.",
+      "imagens": [
+        "tela:https://canaltech.com.br/apps/dados-vazados-da-gol-sao-usados-por-golpistas-em-cobranca-falsa-pelo-whatsapp/",
+        "content/imagens/gol-vazamento-dados-golpe-whatsapp-taxa-embarque.jpg"
+      ],
+      "fonte": "Canaltech"
+    },
+    {
+      "tipo": "manchete",
+      "fala": "Só que a própria Gol diz que não envia cobranças pelo WhatsApp.",
+      "manchete": {
+        "url": "https://canaltech.com.br/apps/dados-vazados-da-gol-sao-usados-por-golpistas-em-cobranca-falsa-pelo-whatsapp/",
+        "trecho": "A companhia esclarece que não envia cobranças pelo WhatsApp ou por outros aplicativos de mensagens."
+      }
+    },
+    {
+      "tipo": "info",
+      "fala": "O texto pressiona: regularize agora, ou perde o embarque. Essa urgência é o golpe.",
+      "icone": "alerta",
+      "imagens": [
+        "content/imagens/whatsapp-confirmacao-duas-etapas-como-ativar.jpg"
+      ],
+      "fonte": "Canaltech"
+    },
+    {
+      "tipo": "lista",
+      "fala": "Então: não clique no link, não pague e confira a reserva só no site ou no app da Gol.",
+      "titulo_lista": "SE CHEGOU A MENSAGEM",
+      "itens": [
+        "Não clique no link",
+        "Não pague nada",
+        "Confira no site ou app"
+      ],
+      "imagens": [
+        "content/imagens/gol-vazamento-dados-golpe-whatsapp-taxa-embarque.jpg"
+      ],
+      "fonte": "Gol e Passageiro de Primeira"
+    },
+    {
+      "tipo": "info",
+      "fala": "Já pagou? Avise o banco na hora e peça a devolução pelo {MED|ême ê dê} do Pix.",
+      "icone": "cadeado",
+      "imagens": [
+        "content/imagens/golpe-pix-como-recuperar-o-dinheiro.jpg"
+      ]
+    },
+    {
+      "tipo": "fato",
+      "fala": "Saber o seu voo não prova nada. Golpista também sabe ler uma reserva.",
+      "imagens": [
+        "content/imagens/whatsapp-confirmacao-duas-etapas-como-ativar.jpg"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "fala": "O passo a passo está no link da bio. Chegou uma taxa de embarque da Gol no seu WhatsApp?",
+      "tela": "Já recebeu essa mensagem?",
+      "imagens": [
+        "content/imagens/gol-vazamento-dados-golpe-whatsapp-taxa-embarque.jpg"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,182 @@
 {
-  "atualizado": "2026-12-21",
+  "atualizado": "2026-12-22",
   "tendencias": [
+    {
+      "origem": "br",
+      "post_relacionado": "",
+      "status": "em_video",
+      "data": "2026-12-22",
+      "quadro": "60s",
+      "tipo": "short",
+      "formato": "alerta",
+      "nota": 4.6,
+      "assunto": "Golpe da 'taxa de embarque' da Gol no WhatsApp: golpistas usam dados vazados reais da sua reserva e cobram Pix",
+      "palavra_chave": "golpe taxa de embarque gol whatsapp",
+      "por_que_em_alta": "Canaltech, Brasilturis, Diário do Pará, Seu Dinheiro e Kaspersky cobrem; a Gol confirmou acesso indevido em 10/12 e a Anac alertou. Semana de viagens de Natal. Golpe/serviço ao consumidor é a pauta que mais deu view no canal.",
+      "evidencias": [
+        "https://canaltech.com.br/apps/dados-vazados-da-gol-sao-usados-por-golpistas-em-cobranca-falsa-pelo-whatsapp/",
+        "https://www.voegol.com.br/pt-PT/w/sobre-a-gol/imprensa/golpe-whatsapp-aviso-aos-clientes"
+      ],
+      "angulo": "Gancho: 'Chegou uma taxa de embarque da Gol no seu WhatsApp, com o número certo da sua reserva? É golpe.' Por que parece real (dados vazados), a regra da Gol (não cobra por WhatsApp), e o que fazer (conferir só no app/site, não pagar Pix, trocar senhas se informou). Comentário seco: golpista também sabe seu assento.",
+      "fontes": [
+        {
+          "nome": "Gol (aviso oficial)",
+          "url": "https://www.voegol.com.br/pt-PT/w/sobre-a-gol/imprensa/golpe-whatsapp-aviso-aos-clientes"
+        },
+        {
+          "nome": "Canaltech",
+          "url": "https://canaltech.com.br/apps/dados-vazados-da-gol-sao-usados-por-golpistas-em-cobranca-falsa-pelo-whatsapp/"
+        },
+        {
+          "nome": "Passageiro de Primeira (Gol e Anac alertam)",
+          "url": "https://passageirodeprimeira.com/gol-e-anac-alertam-sobre-golpes-no-whatsapp-envolvendo-falsa-cobranca-de-taxa-de-embarque/"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://www.voegol.com.br/pt-PT/w/sobre-a-gol/imprensa/golpe-whatsapp-aviso-aos-clientes (print do aviso, crédito Gol)"
+      ],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "verificar_antes": "Abrir o aviso da Gol para ler o texto exato. Número de afetados não foi divulgado; dados de passaporte só pela Kaspersky: não afirmar. Não dizer quem atacou."
+    },
+    {
+      "origem": "br",
+      "post_relacionado": "",
+      "status": "nova",
+      "data": "2026-12-22",
+      "quadro": "60s",
+      "tipo": "short",
+      "formato": "noticia",
+      "nota": 3.6,
+      "assunto": "Epic Games: jogos misteriosos grátis de Natal (Demonic Mahjong até 22/12) e o que resgatar hoje",
+      "palavra_chave": "epic games jogo grátis hoje",
+      "por_que_em_alta": "'epic games jogos grátis' em alta no Google Trends BR hoje (22/12, 500+), com Estadão, TudoCelular e Eurogamer.pt. Games e preço dão view.",
+      "evidencias": [
+        "https://trends.google.com/trending/rss?geo=BR",
+        "https://store.epicgames.com/pt-BR/free-games"
+      ],
+      "angulo": "Gancho: 'A Epic está dando jogo de graça todo dia até o Natal, e o de hoje some em 24 horas.' Só gravar com a página da Epic aberta no dia (título, prazo).",
+      "fontes": [
+        {
+          "nome": "Epic Games Store",
+          "url": "https://store.epicgames.com/pt-BR/free-games"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://store.epicgames.com/pt-BR/free-games"
+      ],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "verificar_antes": "Não consegui confirmar o jogo de hoje nas buscas (resultados de outros dias). Abrir a página oficial antes; sem confirmação, descartar. Pauta de reserva do 60s."
+    },
+    {
+      "origem": "br",
+      "post_relacionado": "",
+      "status": "em_video",
+      "data": "2026-12-22",
+      "quadro": "tutorial",
+      "tipo": "longo",
+      "formato": "tutorial",
+      "nota": 4.4,
+      "assunto": "Como formatar o iPhone antes de vender, dar de presente ou trocar (passo a passo 2026)",
+      "palavra_chave": "como formatar iphone",
+      "por_que_em_alta": "vidIQ: 'como formatar iphone' 83 mil buscas/mês, concorrência 26, nota 74; 'como resetar iphone' 55 mil, conc. 26, nota 72. Época de Natal e troca de aparelho; DougTech tem tutorial de iPhone com 104x a média (vidIQ 20/12).",
+      "evidencias": [
+        "data/vidiq.json (vidIQ): como formatar iphone 83000, concorrência 26, nota 74"
+      ],
+      "angulo": "Resultado primeiro: 'iPhone zerado e seguro para vender em 5 minutos'. Passos: backup, sair do Apple ID e desligar Buscar, Ajustes > Geral > Transferir ou Redefinir > Apagar Conteúdo e Ajustes; erros: pede senha do Apple ID, Bloqueio de Ativação. Para quem não serve: iPhone sem acesso ao Apple ID (caminho de recuperação). Gravação de tela da página de suporte da Apple.",
+      "fontes": [
+        {
+          "nome": "Suporte Apple (Apagar o iPhone)",
+          "url": "https://support.apple.com/pt-br/108931"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://support.apple.com/pt-br (gravação de tela, crédito Apple)"
+      ],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "verificar_antes": "Conferir na página oficial os caminhos do iOS atual antes de escrever os passos (o URL do artigo pode ter mudado; ache pela busca no suporte da Apple)."
+    },
+    {
+      "origem": "gringo",
+      "post_relacionado": "",
+      "status": "nova",
+      "data": "2026-12-22",
+      "quadro": "lafora",
+      "tipo": "longo",
+      "formato": "explicador",
+      "nota": 3.8,
+      "assunto": "Celular vai ficar até 30% mais caro em 2027? O que a IDC diz e como não ser pego de surpresa no Brasil",
+      "palavra_chave": "celular mais caro 2027",
+      "por_que_em_alta": "IDC (02/12) prevê preço médio +16,5% em 2027 (US$ 682), embarques de 953 milhões (-12,6%) e altas de 10% a 30% por marca; Android Authority, Android Central, KitGuru, ChannelNews e SCMP cobrem. Fontes divergem sobre quando a memória estabiliza (2028 x meados de 2027).",
+      "evidencias": [
+        "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027",
+        "https://androidauthority.com/idc-report-smartphone-pc-shipments-2027-ram-crisis-3742430",
+        "https://www.androidcentral.com/phones/idc-casts-grim-outlook-on-2027-for-phones-and-android-prices-might-take-a-major-hit"
+      ],
+      "angulo": "Gancho: 'A IDC avisa: celular fica mais caro em 2027. E no Brasil?' Por que (memória disputada pela IA), números da IDC com fonte, o que já subiu aqui (Canaltech sobre PCs e Windows), e 3 alternativas do catálogo que já dá para comprar. Sempre 'previsão', nunca 'vai custar'.",
+      "fontes": [
+        {
+          "nome": "IDC",
+          "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027"
+        },
+        {
+          "nome": "Android Authority",
+          "url": "https://androidauthority.com/idc-report-smartphone-pc-shipments-2027-ram-crisis-3742430"
+        },
+        {
+          "nome": "Android Central",
+          "url": "https://www.androidcentral.com/phones/idc-casts-grim-outlook-on-2027-for-phones-and-android-prices-might-take-a-major-hit"
+        }
+      ],
+      "imagens_oficiais": [
+        "Gráficos nossos (barras de preço médio e embarques)"
+      ],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Celulares custo-benefício do catálogo como alternativas para comprar antes da alta."
+      },
+      "criterios_gringo": "1 sim (5+ fontes de fora em 20 dias); 2 sim (afeta o bolso de quem vai trocar de celular); 3 a verificar no YouTube BR; 4 sim (guias de celular do blog). 3 de 4. Para a quinta, 'verificar_antes': abrir a página da IDC e ler os números de lá, não de repetidoras.",
+      "verificar_antes": "Li só resumos de busca. Conferir na IDC: 16,5%, US$ 682, 953 mi e faixa de 10% a 30% (um site trata 30% como alta de preço de celular, outro como teto por marca)."
+    },
+    {
+      "origem": "gringo",
+      "post_relacionado": "",
+      "status": "nova",
+      "data": "2026-12-22",
+      "quadro": "lafora",
+      "tipo": "longo",
+      "formato": "explicador",
+      "nota": 3.0,
+      "assunto": "Huawei Pura X: o celular largo que bomba na busca, e chega ao Brasil?",
+      "palavra_chave": "huawei pura x",
+      "por_que_em_alta": "vidIQ: 'huawei pura x' 223 mil buscas/mês (concorrência 60, nota 64) e 'huawei pura x max' 77 mil (conc. 60, nota 60): termo no limite do critério de concorrência.",
+      "evidencias": [
+        "data/vidiq.json: huawei pura x 223072, concorrência 60, nota 64"
+      ],
+      "angulo": "Gancho: 'O celular de tela larga da Huawei tem 223 mil buscas por mês. Chega aqui? Por quanto?' Só avançar se 2+ fontes de fora de dezembro confirmarem modelo, preço e disponibilidade; nenhuma fonte lida ainda.",
+      "fontes": [
+        {
+          "nome": "Huawei (página oficial a conferir)",
+          "url": "https://consumer.huawei.com/en/phones/"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://consumer.huawei.com/en/phones/ (página oficial, a conferir)"
+      ],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "verificar_antes": "Pauta sem nenhuma fonte lida: o roteirista/pesquisador precisa achar notícia recente de GSMArena/Android Authority e checar Anatel/venda no Brasil. Sem isso, descartar."
+    },
     {
       "origem": "br",
       "imagens_oficiais": [],
@@ -1241,172 +1417,6 @@
       "criterios_gringo": "1 sim; 2 sim (curiosidade e importação; contas restritas); 3 a verificar no YouTube BR; 4 parcial. 3 de 4.",
       "status": "em_video",
       "verificar_antes": "Li 9to5Google (via resumo) e resultados de busca; abrir página oficial do Google/Warby Parker. Restrição de conta (EUA/Coreia, 18+) vem de um só resultado: confirmar. Não dar preço no Brasil como fato. Confirmar regra de importação vigente com data. Alternativa: Huawei Pura X Max (evento hoje) só se o Brasil entrar."
-    },
-    {
-      "data": "2026-12-10",
-      "origem": "gringo",
-      "quadro": "60s",
-      "formato": "alerta",
-      "tipo": "short",
-      "nota": 3.9,
-      "assunto": "Microsoft vai encerrar o To Do em 30/06/2027 e não oferece substituto para contas pessoais: o que fazer com suas listas",
-      "por_que_em_alta": "Anúncio no Ignite (nov/2026) coberto por The Register, Windows Central, Neowin, 9to5Mac, Thurrott e, em português, Tecnoblog. Efeito direto em quem usa o app no celular e no Windows. Prazo longo (junho de 2027), então urgência baixa; serve como alerta útil.",
-      "evidencias": [
-        "https://tecnoblog.net/noticias/to-do-microsoft-vai-encerrar-aplicativo-de-organizacao/",
-        "https://thurrott.com/cloud/344071/microsoft-will-retire-its-to-do-app-on-in-june-2027",
-        "https://neowin.net/news/microsoft-is-killing-off-to-do-in-2027-leaving-personal-users-without-a-replacement"
-      ],
-      "angulo": "Gancho: 'A Microsoft vai apagar o seu app de tarefas, e não indicou nenhum outro'. Data (30/06/2027), apps e web, tarefas não migram para o Planner, exportação prometida sem detalhes. Comentário seco: o Wunderlist que o diga.",
-      "fontes": [
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/to-do-microsoft-vai-encerrar-aplicativo-de-organizacao/"
-        },
-        {
-          "nome": "Thurrott",
-          "url": "https://thurrott.com/cloud/344071/microsoft-will-retire-its-to-do-app-on-in-june-2027"
-        },
-        {
-          "nome": "Neowin",
-          "url": "https://neowin.net/news/microsoft-is-killing-off-to-do-in-2027-leaving-personal-users-without-a-replacement"
-        }
-      ],
-      "imagens_oficiais": [
-        "Página de suporte da Microsoft (print com crédito) e gráfico nosso"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "em_video",
-      "verificar_antes": "Só li resumos de busca. Abrir o comunicado da Microsoft para confirmar a data e a frase sobre contas pessoais. Não citar valor da compra do Wunderlist (US$ 200 milhões é relato de imprensa, 'reportedly')."
-    },
-    {
-      "data": "2026-12-10",
-      "origem": "gringo",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 3.5,
-      "assunto": "Huawei Pura X Max chega ao mundo hoje (Istambul, 10/12): preço e se o Brasil entra, só depois do evento",
-      "por_que_em_alta": "Android Authority, Digital Trends, Ubergizmo, Mezha e Notebookcheck confirmam o evento global 'Widen the Wow' (oito produtos) hoje; preço internacional ainda não anunciado (CNY 10.999 na China). Reserva do Lá Fora (já nova de 07/12): gravar só com preço e disponibilidade oficiais.",
-      "evidencias": [
-        "https://www.androidauthority.com/huawei-pura-x-max-global-launch-3742056/",
-        "https://digitaltrends.com/phones/huawei-pura-x-max-global-launch-december-10"
-      ],
-      "angulo": "Se o Brasil estiver na lista: 'O dobrável largo da Huawei saiu da China'. Senão, cai no Lá Fora de sexta ou quinta que vem.",
-      "fontes": [
-        {
-          "nome": "Android Authority",
-          "url": "https://www.androidauthority.com/huawei-pura-x-max-global-launch-3742056/"
-        },
-        {
-          "nome": "Digital Trends",
-          "url": "https://digitaltrends.com/phones/huawei-pura-x-max-global-launch-december-10"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://consumer.huawei.com/ (crédito Divulgação/Huawei)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Nenhum."
-      },
-      "status": "nova",
-      "verificar_antes": "Só serve depois do evento (noite de 10/12 no Brasil). Sem preço oficial, não gravar."
-    },
-    {
-      "data": "2026-12-09",
-      "origem": "vidiq",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.5,
-      "palavra_chave": "como configurar obs para live",
-      "assunto": "Como configurar o OBS Studio para live (resolução, bitrate e áudio) sem travar",
-      "por_que_em_alta": "vidIQ research BR (09/12): 'como configurar obs para live' 170.651 buscas/mês, concorrência 23, nota 78 (busca caiu 54,9%, mas segue alta). Vizinho 'como fazer live no obs' tem 638.836 buscas/mês, concorrência 29, nota 80.",
-      "evidencias": [
-        "data/vidiq.json: 'como configurar obs para live' (170.651 buscas/mês, concorrência 23, nota 78)",
-        "data/vidiq.json: 'como fazer live no obs' (638.836 buscas/mês, concorrência 29, nota 80)"
-      ],
-      "angulo": "Resultado primeiro: a tela de configuração certa para PC fraco e para PC bom. Erros comuns: live travando, sem som, tela preta. Emenda com o tutorial 'como fazer live pelo pc' e com o de celular como webcam no OBS.",
-      "fontes": [
-        {
-          "nome": "OBS Project (a conferir)",
-          "url": "https://obsproject.com/"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Webcam ou microfone do catálogo, se houver."
-      },
-      "status": "nova",
-      "verificar_antes": "Conferir a versão atual do OBS e os valores recomendados nas páginas oficiais (YouTube/Twitch) antes de citar números."
-    },
-    {
-      "data": "2026-12-09",
-      "origem": "vidiq",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.3,
-      "palavra_chave": "como formatar o pc",
-      "assunto": "Como formatar o PC com Windows 11 sem perder arquivos, passo a passo",
-      "por_que_em_alta": "vidIQ questions 'pc' (06/12): 'como formatar o pc' 270.849 buscas/mês, concorrência 39, nota 73. Outliers longos (09/12): 'ESQUEÇA FORMATAÇÃO!' (Xerife Tech, 28 mil views, 3,9x) e 'PC LENTO? 7 DICAS' (TecnoArt, 117,6 mil views) mostram que o tema PC lento está quente.",
-      "evidencias": [
-        "data/vidiq.json: 'como formatar o pc' (270.849 buscas/mês, concorrência 39, nota 73)",
-        "https://www.youtube.com/watch?v=631S8H4ksz0",
-        "https://www.youtube.com/watch?v=TU9uGbltY-s"
-      ],
-      "angulo": "Começar pelo backup (o medo de perder tudo) e mostrar o 'Restaurar o PC' do Windows antes do pendrive. Para quem não serve: quem só quer deixar o PC mais rápido (aí é limpeza).",
-      "fontes": [
-        {
-          "nome": "Suporte Microsoft (a conferir)",
-          "url": "https://support.microsoft.com/"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Pendrive ou SSD externo do catálogo, se houver."
-      },
-      "status": "nova",
-      "verificar_antes": "Conferir os passos atuais do Windows 11 na página da Microsoft."
-    },
-    {
-      "data": "2026-12-09",
-      "origem": "vidiq",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.1,
-      "palavra_chave": "como limpar pc",
-      "assunto": "Como limpar o PC e deixar mais rápido sem programa pago",
-      "por_que_em_alta": "vidIQ questions 'pc' (06/12): 'como limpar pc' 302.382 buscas/mês, concorrência 49, nota 70. Outlier 'PC LENTO? 7 DICAS' (TecnoArt, 117,6 mil views, 148 views/hora em 09/12).",
-      "evidencias": [
-        "data/vidiq.json: 'como limpar pc' (302.382 buscas/mês, concorrência 49, nota 70)",
-        "https://www.youtube.com/watch?v=TU9uGbltY-s"
-      ],
-      "angulo": "Só ferramentas do próprio Windows (Limpeza de disco, Sensor de Armazenamento, inicialização). Avisar contra 'otimizadores' milagrosos. Liga com o tutorial de formatar.",
-      "fontes": [
-        {
-          "nome": "Suporte Microsoft (a conferir)",
-          "url": "https://support.microsoft.com/"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "SSD do catálogo para quem tem HD, se houver."
-      },
-      "status": "em_video",
-      "verificar_antes": "Conferir nomes das opções no Windows 11 atual."
     }
   ]
 }

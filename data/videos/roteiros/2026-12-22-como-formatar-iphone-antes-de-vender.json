@@ -1,0 +1,255 @@
+{
+ "tipo": "longo",
+ "quadro": "tutorial",
+ "slug": "2026-12-22-como-formatar-iphone-antes-de-vender",
+ "post": "",
+ "titulo": "Como formatar iPhone antes de vender (passo a passo 2026)",
+ "titulo_opcoes": [
+  "Como formatar iPhone antes de vender (passo a passo 2026)",
+  "Como formatar iPhone sem deixar nenhum dado seu",
+  "Como resetar iPhone para vender, trocar ou dar de presente"
+ ],
+ "palavra_chave": "como formatar iphone",
+ "resumo": "Como formatar o iPhone antes de vender, dar de presente ou trocar: faça backup, saia da Conta Apple e use Ajustes > Geral > Transferir ou Redefinir > Apagar Conteúdo e Ajustes. Os passos foram conferidos nas páginas de suporte da Apple e servem também para quem busca como resetar o iPhone.",
+ "hashtags": [
+  "ComoFormatarIPhone",
+  "ComoResetarIPhone",
+  "iPhone",
+  "Tutorial",
+  "NexusEnsina"
+ ],
+ "selo": "Nexus Ensina",
+ "capa_texto": "IPHONE ZERADO",
+ "capa_texto_b": "VENDER SEM RISCO?",
+ "capa_cena": 1,
+ "fontes": [
+  {
+   "nome": "Apple Suporte: Como apagar o iPhone, iPad ou iPod touch",
+   "url": "https://support.apple.com/pt-br/108931"
+  },
+  {
+   "nome": "Apple Suporte: O que fazer antes de vender, dar de presente ou trocar o iPhone ou iPad",
+   "url": "https://support.apple.com/pt-br/109511"
+  },
+  {
+   "nome": "Apple Suporte: Bloqueio de Ativação para iPhone e iPad",
+   "url": "https://support.apple.com/pt-br/108794"
+  },
+  {
+   "nome": "Apple Suporte: Como fazer backup do iPhone, iPad e iPod touch",
+   "url": "https://support.apple.com/pt-br/118426"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Vai vender seu iPhone? Faça isto antes, ou o comprador fica travado.",
+   "tela": "Antes de vender o iPhone",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/109511"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "capitulo": "O resultado",
+   "fala": "Neste vídeo você deixa o iPhone zerado e seguro, sem nenhum dado seu, em cerca de {5 minutos|cinco minutos}. É o caminho que a própria Apple indica para vender, dar de presente ou trocar.",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/108931"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "info",
+   "capitulo": "O que você precisa",
+   "icone": "cadeado",
+   "fala": "O que você precisa. O iPhone em mãos, o código de desbloqueio dele e a senha da sua Conta Apple, o antigo Apple ID. Sem essa senha, o processo trava no meio.",
+   "tela": "Código do iPhone + senha da Conta Apple",
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "info",
+   "icone": "alerta",
+   "fala": "Para quem não serve. Se você não lembra a senha da Conta Apple, não apague ainda. Recupere a conta primeiro, no site da Apple. Se o iPhone já foi vendido, o caminho é outro, e eu mostro no fim.",
+   "tela": "Sem a senha da Conta Apple? Recupere antes",
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "OS 3 PASSOS",
+   "fala": "São três passos. Um, fazer o backup. Dois, sair da Conta Apple, o que desliga o Buscar. Três, apagar o conteúdo e os ajustes.",
+   "itens": [
+    "Fazer o backup",
+    "Sair da Conta Apple",
+    "Apagar Conteúdo e Ajustes"
+   ],
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/109511"
+   ]
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Passo 1: Fazer o backup",
+   "fala": "Passo um. Faça o backup, para não perder fotos, conversas e apps. A Apple mostra três jeitos: pelo iCloud, pelo Mac ou pelo computador com Windows.",
+   "tela": "Backup: iCloud, Mac ou PC",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/118426"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "O mais simples é o iCloud. Abra Ajustes, toque no seu nome, depois em iCloud e em Backup do iCloud. Ligue o backup e toque em Fazer Backup Agora. Fique no Wi-Fi até terminar.",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/108366"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "info",
+   "icone": "relogio",
+   "fala": "Se você usa Apple Watch, desemparelhe ele antes de apagar o iPhone. A Apple pede isso para o relógio ser apagado com segurança.",
+   "tela": "Desemparelhe o Apple Watch",
+   "fonte": "Apple, Suporte",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/108372"
+   ]
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Passo 2: Sair da Conta Apple",
+   "fala": "Passo dois. Abra Ajustes e toque no seu nome, lá no alto. Role até o fim e toque em Sair. É aqui que o iPhone pede a senha da sua Conta Apple para desligar o Buscar.",
+   "tela": "Ajustes > seu nome > Sair",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/109511"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Esse passo importa por causa do Bloqueio de Ativação. Ele liga sozinho quando o Buscar está ativo, e guarda a sua conta no aparelho. A senha dela é exigida para desligar o Buscar, apagar ou reativar o iPhone.",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/108794"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Passo 3: Apagar o iPhone",
+   "fala": "Passo três. Em Ajustes, toque em Geral. Depois, em Transferir ou Redefinir o iPhone.",
+   "tela": "Ajustes > Geral > Transferir ou Redefinir",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/108931"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Toque em Apagar Conteúdo e Ajustes e depois em Continuar. Não confunda com Redefinir Todos os Ajustes: essa outra opção mantém fotos, mensagens e apps. Para vender, é a de apagar o conteúdo.",
+   "tela": "Apagar Conteúdo e Ajustes > Continuar",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/126643"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Se o iPhone usa eSIM, a Apple pergunta se você quer manter ou apagar. Para vender, escolha apagar o eSIM. Depois é preciso falar com a operadora para reativar o seu plano em outro aparelho.",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/102421"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Agora digite o código do iPhone. Se o iPhone pedir, espere o backup terminar. Digite a senha da Conta Apple e toque em Concluído no teclado. Quando acabar, aparece a tela Olá, igual a de um aparelho novo.",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/108931"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "comparativo",
+   "fala": "Dois nomes parecidos, dois resultados bem diferentes. Redefinir Todos os Ajustes volta só os ajustes. Apagar Conteúdo e Ajustes deixa o iPhone zerado, como saiu da caixa.",
+   "itens": [
+    {
+     "valor": "Redefinir Ajustes",
+     "rotulo": "mantém fotos e apps"
+    },
+    {
+     "valor": "Apagar Conteúdo",
+     "rotulo": "zera o iPhone"
+    }
+   ],
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/126643"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "lista",
+   "capitulo": "Se não funcionou",
+   "titulo_lista": "SE NÃO FUNCIONOU",
+   "fala": "Se não funcionou, três problemas comuns. Esqueceu a senha da Conta Apple. Esqueceu o código do iPhone. Ou o Bloqueio de Ativação aparece depois da venda.",
+   "itens": [
+    "Senha da Conta Apple",
+    "Código do iPhone",
+    "Bloqueio de Ativação"
+   ],
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/108794"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "Esqueceu a senha da Conta Apple? A página de apagar o iPhone leva a uma ajuda para recuperá-la. Faça isso antes de entregar o aparelho. Sem a conta, a Apple avisa que você pode perder o acesso ao dispositivo.",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/102656"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "info",
+   "icone": "cadeado",
+   "fala": "E se o comprador abrir o iPhone e vir iPhone Bloqueado pelo Proprietário? É o Bloqueio de Ativação. Só a sua Conta Apple libera. Você precisa remover o aparelho da sua conta pelo navegador, e não existe atalho de terceiros.",
+   "tela": "Remova o aparelho da sua conta",
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Se você já entregou o iPhone, a Apple orienta pedir ao novo dono que apague tudo. Troque também a senha da Conta Apple e ative a verificação em duas etapas. Isso impede que ele mexa nos seus dados do iCloud.",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/109511"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "info",
+   "icone": "carrinho",
+   "fala": "Vai trocar o iPhone na loja? Leve a senha da Conta Apple. Se o Buscar estiver ligado, a Apple vai pedir a conta e a senha antes de aceitar o aparelho.",
+   "tela": "Troca na loja: leve a senha da Conta Apple",
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "RESUMO",
+   "fala": "Resumindo. Faça o backup. Saia da Conta Apple em Ajustes. Vá em Geral, Transferir ou Redefinir, Apagar Conteúdo e Ajustes. E confirme que a tela Olá apareceu.",
+   "itens": [
+    "Backup do iPhone",
+    "Ajustes > seu nome > Sair",
+    "Apagar Conteúdo e Ajustes",
+    "Tela Olá = pronto"
+   ],
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/108931"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "As páginas oficiais da Apple estão no link na descrição. E me conta: que tutorial você quer no próximo? Se inscreve no canal pra não perder.",
+   "tela": "Que tutorial você quer no próximo?",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/108931"
+   ]
+  }
+ ]
+}

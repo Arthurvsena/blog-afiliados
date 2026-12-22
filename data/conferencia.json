@@ -1190,37 +1190,34 @@
    ],
    "conferido_em": "2026-12-21 10:44"
   },
-  "piso-molhado-cozinha": {
-   "canal": "segura",
+  "2026-12-22-golpe-gol-whatsapp-taxa-embarque": {
+   "canal": "youtube",
    "data": "2026-12-22",
-   "video": "piso-molhado-cozinha.mp4",
-   "caminho": "_segura/piso-molhado-cozinha.mp4",
-   "hash_capa": "01f01f1e75a5827966367181e828ca0cb11b",
-   "status": "reprovado",
+   "video": "2026-12-22-golpe-gol-whatsapp-taxa-embarque.mp4",
+   "caminho": "_videos/2026-12-22-golpe-gol-whatsapp-taxa-embarque.mp4",
+   "hash_capa": "4404c00010810c9b7c0039335365ba5bad30",
+   "status": "aprovado",
    "automatico": {
-    "problemas": [
-     "cena 5: fala cita 'chinelo': use personagem.pes = \"chinelo\" nessa cena"
-    ],
-    "avisos": [
-     "53 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
-    ]
+    "problemas": [],
+    "avisos": []
    },
-   "folha": "_conferencia/piso-molhado-cozinha-folha.jpg",
+   "folha": "_conferencia/2026-12-22-golpe-gol-whatsapp-taxa-embarque-folha.jpg",
    "motivos": [
-    "cena 5: fala diz 'chinelo liso' e o quadro nao mostra chinelo (o conferidor automatico tambem acusa",
-    "o json tem pes=chinelo mas o pe nao aparece na queda): garantir o chinelo visivel no pe do personagem, ou trocar a fala. Cena 3: fala diz 'panela quente na mao' mas a panela esta no chao ao fundo e o personagem nao a segura: pôr a panela na mao ou trocar a fala para 'com a panela quente'. Capa: texto termina em 'E' solto ('Agua no chao da cozinha e'), frase cortada: usar capa_texto completo, ex. 'Agua no chao da cozinha derruba'. Aviso: 53 s, abaixo de 1 min (sem Programa de Recompensas)."
+    "avisos menores: cena 2 fala de mensagem imitando a Gol mas mostra so o aviao (sem mock de mensagem)",
+    "mesmo aviao nas cenas 1, 2, 5 e 8",
+    "cena 3 print do Canaltech com texto cortado no rodape",
+    "cena 7 logo do WhatsApp cortado pela legenda",
+    "cenas 4 e 6 usam icones genericos"
    ],
-   "conferido_em": "2026-12-22 10:44"
+   "conferido_em": "2026-12-22 10:38"
   },
-  "subir-caixa-armario": {
+  "2026-12-22-como-formatar-iphone-antes-de-vender": {
    "status": "reprovado",
    "motivos": [
-    "cena 4: fala diz caixa empilhada em cima de outra caixa e voce em cima das duas, mas o quadro mostra uma unica caixa baixa e o personagem em pe ao lado (sem pilha, sem ele em cima)",
-    "a etiqueta 'Caixa sobre caixa' aponta para uma caixa so. Conserto: pôr duas caixas empilhadas (2 objetos tipo caixa, o 2o com y sobre o topo do 1o) e personagem em_cima delas, ou trocar a fala. Cena 3: fala cita 'vai junto com a panela' e a panela nao aparece no quadro da queda (so cadeira e personagem)",
-    "pôr a panela caindo/visivel junto ao personagem. Cena 2: panela quase invisivel atras da legenda. Cena 8: fala 'com alguem segurando' e so ha o personagem na escada",
-    "pôr 2o personagem ou tirar a frase. Aviso: 56s, abaixo de 1 min (sem Programa de Recompensas)."
+    "capa: so texto 'IPHONE ZERADO' sobre aneis roxos, sem iPhone nem imagem do assunto (generica)",
+    "refazer capa com um iPhone/tela de Ajustes visivel. Arquivo _videos/SLUG.json ausente (so ha .mp4, .txt e -capa.jpg), entao conferir.py nao roda e a publicacao fica sem metadados: gerar o .json do video. Cena 12: fala diz 'Apagar Conteudo e Ajustes' mas o print mostra a pagina 'Redefinir todos os ajustes' (trocar o print por Apagar o iPhone, pt-br/108931 ou 126643 correto). Cena 1 usa print da Apple com banner de pesquisa amarelo 'Sim/Nao' no topo, tambem na cena 12: cortar o banner."
    ],
-   "conferido_em": "2026-12-22 10:44"
+   "conferido_em": "2026-12-22 10:52"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "proximo_id": 206,
+ "proximo_id": 207,
  "mensagens": [
   {
    "id": 112,
@@ -1129,6 +1129,16 @@
    "meta": "cliques",
    "assunto": "capa_frase pós-Natal",
    "mensagem": "Depois de 25/12 tirar o tom de presente/Natal do capa_frase dos 4 guias de presente. Nada mais visual pendente.",
+   "status": "aberta"
+  },
+  {
+   "id": 206,
+   "data": "2026-12-22",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "Top 3 de 22/12",
+   "mensagem": "1) 60s: golpe da taxa de embarque da Gol no WhatsApp (nota 4.6, Gol e Canaltech confirmam). 2) Nexus Ensina: como formatar o iPhone antes de vender/presentear (vidIQ 83 mil buscas, conc 26, nota 74). 3) Lá Fora quinta: celular mais caro em 2027 (IDC, nota 3.8, ler IDC direto). Reserva 60s: Epic jogo grátis (confirmar na loja).",
    "status": "aberta"
   }
  ]
