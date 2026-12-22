@@ -542,11 +542,17 @@
   },
   {
    "slug": "o-dia-de-pentecostes",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-22",
+   "release": "biblia-2026-12-22",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "a-agua-que-saiu-da-rocha",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-22",
+   "release": "biblia-2026-12-22",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "pedro-livre-da-prisao",
