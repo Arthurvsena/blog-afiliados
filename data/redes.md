@@ -2,6 +2,102 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-23 · WhatsApp email de conversas não lidas: teste em beta
+Link: https://nexustechai.com.br/posts/whatsapp-lembrete-por-email-conversas-nao-lidas-beta-como-ativar/
+- WhatsApp: O WhatsApp está testando um e-mail que avisa das conversas não lidas, só com números, sem o texto das mensagens. É beta e não tem data para o Brasil. https://nexustechai.com.br/posts/whatsapp-lembrete-por-email-conversas-nao-lidas-beta-como-ativar/
+- X: WhatsApp testa e-mail de conversas não lidas: só contagens, sem texto. É beta, vem desligado e não há data para o Brasil. https://nexustechai.com.br/posts/whatsapp-lembrete-por-email-conversas-nao-lidas-beta-como-ativar/
+- Instagram (legenda): Seu WhatsApp pode te mandar e-mail.
+O WhatsApp testa um e-mail de lembrete.
+Ele traz só números: conversas, chamadas perdidas e grupos novos.
+É beta, vem desligado e não há confirmação para o Brasil.
+Link na bio.
+#whatsapp #tecnologia #beta
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Seu WhatsApp pode te mandar e-mail." Fato 1: O WhatsApp testa um e-mail de lembrete. Fato 2: Ele traz só números: conversas, chamadas perdidas e grupos novos. Fato 3: É beta, vem desligado e não há confirmação para o Brasil. Fecho: leia no link na bio.
+
+## 2026-12-23 · Super Mario Galaxy 2 PC: port de fãs traz path tracing
+Link: https://nexustechai.com.br/posts/super-mario-galaxy-2-pc-nao-oficial-faceship/
+- WhatsApp: Super Mario Galaxy 2 ganhou versão nativa para PC, mas feita por fãs e sem a Nintendo. Precisa da sua própria cópia do jogo. https://nexustechai.com.br/posts/super-mario-galaxy-2-pc-nao-oficial-faceship/
+- X: Super Mario Galaxy 2 ganhou port nativo para PC feito por fãs (FaceShip): ultrawide, HDR e FPS livre. Não vem com o jogo. https://nexustechai.com.br/posts/super-mario-galaxy-2-pc-nao-oficial-faceship/
+- Instagram (legenda): Mario Galaxy 2 no PC, sem a Nintendo.
+O FaceShip é projeto de fãs, não oficial.
+Tem ultrawide, HDR, FPS sem trava e path tracing experimental.
+Você precisa da sua própria cópia do jogo de Wii.
+Link na bio.
+#supermario #games #pc
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Mario Galaxy 2 no PC, sem a Nintendo." Fato 1: O FaceShip é projeto de fãs, não oficial. Fato 2: Tem ultrawide, HDR, FPS sem trava e path tracing experimental. Fato 3: Você precisa da sua própria cópia do jogo de Wii. Fecho: leia no link na bio.
+
+## 2026-12-23 · Proton Translate: tradutor grátis e privado em 75 idiomas
+Link: https://nexustechai.com.br/posts/proton-translate-tradutor-gratis-privado-75-idiomas-como-usar/
+- WhatsApp: A Proton lançou um tradutor grátis que promete não guardar o que você traduz. Sem conta, vai até 2.000 caracteres. https://nexustechai.com.br/posts/proton-translate-tradutor-gratis-privado-75-idiomas-como-usar/
+- X: Proton lançou tradutor grátis que promete não guardar logs: 75 idiomas, sem conta até 2.000 caracteres. Português não confirmado. https://nexustechai.com.br/posts/proton-translate-tradutor-gratis-privado-75-idiomas-como-usar/
+- Instagram (legenda): Um tradutor que promete não guardar o que você escreve.
+A Proton lançou o Proton Translate, grátis.
+Sem conta: 2.000 caracteres; conta grátis: 5.000.
+Segundo a empresa, não guarda logs. A lista de idiomas não saiu.
+Link na bio.
+#proton #privacidade #tradutor
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Um tradutor que promete não guardar o que você escreve." Fato 1: A Proton lançou o Proton Translate, grátis. Fato 2: Sem conta: 2.000 caracteres; conta grátis: 5.000. Fato 3: Segundo a empresa, não guarda logs. A lista de idiomas não saiu. Fecho: leia no link na bio.
+
+## 2026-12-23 · Muse Network: Meta faz agentes de IA combinarem planos
+Link: https://nexustechai.com.br/posts/muse-network-meta-agentes-ia-combinam-planos/
+- WhatsApp: A Meta lançou a Muse Network: seu agente de IA combina agenda e viagem direto com o agente dos amigos. WhatsApp entra depois, sem data. https://nexustechai.com.br/posts/muse-network-meta-agentes-ia-combinam-planos/
+- X: A Meta lançou a Muse Network: o seu agente de IA combina agenda e viagem direto com o agente dos amigos. https://nexustechai.com.br/posts/muse-network-meta-agentes-ia-combinam-planos/
+- Instagram (legenda): Seu agente de IA fala com o do seu amigo.
+Seu Muse conversa com o Muse de quem aceitar o convite.
+Eles comparam agendas e cuidam de acompanhamentos.
+Você vê a conversa em tempo real. WhatsApp: depois, sem data.
+Link na bio.
+#meta #ia #agentesdeia
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Seu agente de IA fala com o do seu amigo." Fato 1: Seu Muse conversa com o Muse de quem aceitar o convite. Fato 2: Eles comparam agendas e cuidam de acompanhamentos. Fato 3: Você vê a conversa em tempo real. WhatsApp: depois, sem data. Fecho: leia no link na bio.
+
+## 2026-12-23 · Deezer ativa filtro para esconder músicas feitas por IA
+Link: https://nexustechai.com.br/posts/deezer-filtro-remover-musicas-ia-busca-como-ativar/
+- WhatsApp: A Deezer ativou o filtro que esconde músicas 100% geradas por IA. O comunicado não confirma o Brasil nem o caminho no menu. https://nexustechai.com.br/posts/deezer-filtro-remover-musicas-ia-busca-como-ativar/
+- X: Deezer ativou o filtro que esconde músicas 100% feitas por IA, segundo a empresa. O comunicado não confirma o Brasil. https://nexustechai.com.br/posts/deezer-filtro-remover-musicas-ia-busca-como-ativar/
+- Instagram (legenda): Música de IA, só se você quiser.
+A Deezer ativou o filtro de músicas de IA em 21/12.
+Ele mira faixas 100% geradas, de ferramentas como Suno e Udio.
+Brasil e caminho no menu: não confirmados.
+Link na bio.
+#deezer #musica #ia
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Música de IA, só se você quiser." Fato 1: A Deezer ativou o filtro de músicas de IA em 21/12. Fato 2: Ele mira faixas 100% geradas, de ferramentas como Suno e Udio. Fato 3: Brasil e caminho no menu: não confirmados. Fecho: leia no link na bio.
+
+## 2026-12-23 · Como configurar smartwatch novo: pareamento e bateria
+Link: https://nexustechai.com.br/posts/como-configurar-smartwatch-novo-primeira-vez-celular/
+- WhatsApp: Ganhou smartwatch no Natal? Passo a passo para parear com Android ou iPhone, liberar notificações e ajustar a bateria. https://nexustechai.com.br/posts/como-configurar-smartwatch-novo-primeira-vez-celular/
+- X: Ganhou smartwatch no Natal? Passo a passo para parear com Android ou iPhone e ajustar a bateria. https://nexustechai.com.br/posts/como-configurar-smartwatch-novo-primeira-vez-celular/
+- Instagram (legenda): Ganhou um relógio inteligente? Comece por aqui.
+Você precisa do app do fabricante, Bluetooth ligado e o relógio carregado.
+Um relógio fica ligado a um celular por vez.
+Apple Watch só funciona com iPhone.
+Link na bio.
+#smartwatch #tutorial #natal
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Ganhou um relógio inteligente? Comece por aqui." Fato 1: Você precisa do app do fabricante, Bluetooth ligado e o relógio carregado. Fato 2: Um relógio fica ligado a um celular por vez. Fato 3: Apple Watch só funciona com iPhone. Fecho: leia no link na bio.
+
+## 2026-12-23 · Nintendo Switch controle: quando o 8BitDo Ultimate 2C vale
+Link: https://nexustechai.com.br/posts/controle-nintendo-switch-pc-celular-8bitdo-ultimate-2c/
+- WhatsApp: Controle 8BitDo Ultimate 2C Bluetooth: a fabricante confirma Switch e Switch 2. PC e celular, não. Expliquei o que vale. https://nexustechai.com.br/posts/controle-nintendo-switch-pc-celular-8bitdo-ultimate-2c/
+- X: O 8BitDo Ultimate 2C Bluetooth serve no Switch e no Switch 2. No PC e no celular, a fabricante não confirma. Veja o que vale. https://nexustechai.com.br/posts/controle-nintendo-switch-pc-celular-8bitdo-ultimate-2c/
+- Instagram (legenda): Um controle para três telas? Só uma é confirmada.
+A página oficial lista Switch e Switch 2.
+Para o Switch 2, atualize o firmware antes.
+PC e celular: sem suporte oficial declarado.
+Link na bio.
+#nintendoswitch #controle #8bitdo
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Um controle para três telas? Só uma é confirmada." Fato 1: A página oficial lista Switch e Switch 2. Fato 2: Para o Switch 2, atualize o firmware antes. Fato 3: PC e celular: sem suporte oficial declarado. Fecho: leia no link na bio.
+
+## 2026-12-23 · Tomada inteligente Positivo Smart Plug Max 16A: vale a pena?
+Link: https://nexustechai.com.br/posts/tomada-inteligente-positivo-smart-plug-max-16a/
+- WhatsApp: A tomada inteligente Positivo Smart Plug Max aguenta 16 A, sem hub. Só funciona em Wi-Fi de 2,4 GHz. https://nexustechai.com.br/posts/tomada-inteligente-positivo-smart-plug-max-16a/
+- X: Tomada inteligente Positivo Smart Plug Max: aguenta 16 A, funciona com Alexa e sem hub, mas só em Wi-Fi de 2,4 GHz. https://nexustechai.com.br/posts/tomada-inteligente-positivo-smart-plug-max-16a/
+- Instagram (legenda): Tomada inteligente com mais fôlego.
+Suporta 16 A, mais que as tomadas de 10 A.
+Funciona com Alexa e Google, sem hub.
+Só no Wi-Fi de 2,4 GHz. Para ar-condicionado, confira a etiqueta.
+Link na bio.
+#casainteligente #alexa #positivo
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Tomada inteligente com mais fôlego." Fato 1: Suporta 16 A, mais que as tomadas de 10 A. Fato 2: Funciona com Alexa e Google, sem hub. Fato 3: Só no Wi-Fi de 2,4 GHz. Para ar-condicionado, confira a etiqueta. Fecho: leia no link na bio.
+
 ## 2026-12-22 · Golpe Pix com QR Code trocado: confira o destinatário no Natal
 Link: https://nexustechai.com.br/posts/golpe-qr-code-pix-loja-falsa-natal-como-conferir-destinatario/
 - WhatsApp: Antes de pagar o Pix da loja online, confira nome e CNPJ do destinatário no app do banco. https://nexustechai.com.br/posts/golpe-qr-code-pix-loja-falsa-natal-como-conferir-destinatario/
@@ -401,131 +497,3 @@ Link na bio.
 2) A Smart Band 10 Pro tem GNSS próprio.
 3) Para correr sem telefone, confira a ficha.
 Chamada: modelos no link da bio.
-
-## 2026-12-18 · YouTube Premium novidades: feeds, Modo Rua e Ask Music
-Link: https://nexustechai.com.br/posts/youtube-premium-novidades-feeds-modo-rua-ask-music-brasil/
-- WhatsApp: O YouTube Premium ganhou 6 novidades, mas os feeds personalizados, por enquanto, só funcionam em inglês nos EUA. O resto ainda não tem data no Brasil. Antes de procurar o botão: https://nexustechai.com.br/posts/youtube-premium-novidades-feeds-modo-rua-ask-music-brasil/
-- X: YouTube Premium ganhou 6 novidades (feeds, Modo Rua no iPhone, Ask Music). Só os feeds têm limite oficial: inglês nos EUA. Para o Brasil, ainda sem data. https://nexustechai.com.br/posts/youtube-premium-novidades-feeds-modo-rua-ask-music-brasil/
-- Instagram (legenda): O YouTube Premium ganhou 6 novidades.
-Mas o botão pode não aparecer no seu app.
-Os feeds personalizados, por ora, só em inglês nos EUA.
-Veja o que está confirmado e o que é dúvida no Brasil.
-#youtubepremium #youtube #tecnologia
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): Seu YouTube Premium ganhou novidade, mas talvez você não veja. (2 s)
-1) São 6 recursos: feeds, Modo Rua no iPhone, ícones, fila na TV, velocidade automática e Ask Music.
-2) Os feeds personalizados, por enquanto, só em inglês nos EUA.
-3) O YouTube diz que a liberação é gradual, sem data para o Brasil.
-Chamada: lista completa no link da bio.
-
-## 2026-12-18 · Monitor 1000hz da LG chega ao Brasil: UltraGear AI 25G590B
-Link: https://nexustechai.com.br/posts/lg-ultragear-ai-25g590b-monitor-1000hz-brasil/
-- WhatsApp: A LG colocou no Brasil um monitor de 1000 Hz (UltraGear AI 25G590B). O preço não saiu, e seu PC precisa entregar 1000 quadros por segundo para aproveitar: https://nexustechai.com.br/posts/lg-ultragear-ai-25g590b-monitor-1000hz-brasil/
-- X: A LG tem página no Brasil para o UltraGear AI 25G590B: Full HD, IPS, 1000 Hz nativos. Preço não divulgado. Seu PC precisa render 1000 quadros por segundo para aproveitar. https://nexustechai.com.br/posts/lg-ultragear-ai-25g590b-monitor-1000hz-brasil/
-- Instagram (legenda): 1000 quadros por segundo numa tela só.
-A LG lançou no Brasil o UltraGear AI 25G590B, Full HD, IPS e 1 ms.
-O preço não foi divulgado.
-E o seu PC precisa acompanhar para valer a pena.
-#monitorgamer #lg #games
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): Um monitor de 1000 Hz chegou ao Brasil. (2 s)
-1) É o LG UltraGear AI 25G590B: Full HD, IPS, 1 ms.
-2) O "primeiro do mundo" é afirmação da LG, e o preço não saiu.
-3) Seu PC precisa entregar 1000 quadros por segundo para aproveitar.
-Chamada: ficha completa no link da bio.
-
-## 2026-12-18 · Anúncios Google Modo IA no Brasil: o que muda na busca
-Link: https://nexustechai.com.br/posts/google-anuncios-respostas-ia-busca-brasil-ai-overviews-modo-ia/
-- WhatsApp: O Google vai pôr anúncios dentro das respostas de IA da busca no Brasil (Modo IA e AI Overviews). A data de início ainda não foi confirmada. O que muda para quem pesquisa: https://nexustechai.com.br/posts/google-anuncios-respostas-ia-busca-brasil-ai-overviews-modo-ia/
-- X: O Google confirmou anúncios no Modo IA e nos AI Overviews para o Brasil e o México. Data de início e idioma ainda não foram confirmados. https://nexustechai.com.br/posts/google-anuncios-respostas-ia-busca-brasil-ai-overviews-modo-ia/
-- Instagram (legenda): A resposta da IA do Google vai ter anúncio no Brasil.
-Vale para o Modo IA e para os AI Overviews.
-Quem avisou foi o vice-presidente de anúncios do Google, em 16 de dezembro.
-A data de início ainda não saiu.
-#google #inteligenciaartificial #busca
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): A IA do Google vai passar a mostrar anúncio na resposta. (2 s)
-1) O Google confirmou anúncios no Modo IA e nos AI Overviews no Brasil.
-2) Formatos em teste incluem quadros patrocinados e recomendações de produtos.
-3) Data de início e idioma ainda não foram confirmados.
-Chamada: o que muda na sua busca no link da bio.
-
-## 2026-12-18 · App Xbox PC abre em 1,7 s com Rust: veja como testar
-Link: https://nexustechai.com.br/posts/xbox-app-pc-rust-abre-1-7-segundo-xbox-labs-como-testar/
-- WhatsApp: A Microsoft reescreveu o app do Xbox para PC em Rust e diz que ele abre em 1,7 s. Atenção: é o app, não os jogos, e a prévia é só para Insiders: https://nexustechai.com.br/posts/xbox-app-pc-rust-abre-1-7-segundo-xbox-labs-como-testar/
-- X: O app Xbox PC em Rust abre em 1,7 s e usa até 70% menos memória, segundo a Microsoft. É medição da empresa, e só Insiders testam por enquanto. https://nexustechai.com.br/posts/xbox-app-pc-rust-abre-1-7-segundo-xbox-labs-como-testar/
-- Instagram (legenda): O app do Xbox para PC agora abre em 1,7 segundo.
-Mas o tempo é de abertura do app, não dos jogos.
-A medição é da Microsoft, num ASUS ROG Ally X20.
-A prévia é só para quem é Xbox Insider.
-#xbox #pcgamer #games
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): O app do Xbox no PC ficou muito mais rápido? (2 s)
-1) Reescrito em Rust, abre em 1,7 s, segundo a Microsoft.
-2) A empresa fala em até 70% menos memória, mas são testes internos.
-3) Só abre o app mais rápido: o jogo continua dependendo de SSD e placa de vídeo.
-Chamada: como testar no link da bio.
-
-## 2026-12-18 · Fone TWS um lado mais baixo que o outro: como resolver
-Link: https://nexustechai.com.br/posts/fone-tws-um-lado-mais-baixo-que-o-outro-como-resolver/
-- WhatsApp: Seu fone Bluetooth está com um lado mais baixo que o outro? Quase sempre não é defeito: é sujeira na grade ou balanço de áudio do celular. São 6 passos: https://nexustechai.com.br/posts/fone-tws-um-lado-mais-baixo-que-o-outro-como-resolver/
-- X: Fone TWS com um lado mais baixo? Quase sempre é sujeira na grade, balanço de áudio torto no celular ou fones dessincronizados, não defeito. 6 passos: https://nexustechai.com.br/posts/fone-tws-um-lado-mais-baixo-que-o-outro-como-resolver/
-- Instagram (legenda): Um lado do fone mais baixo que o outro?
-Antes de culpar o fone, limpe a grade e confira o balanço de áudio do celular.
-Se não resolver, reseta o par.
-São 6 passos, e o post mostra como saber se é defeito.
-#fonebluetooth #tws #dicasdetecnologia
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): Fone com um lado mais baixo? Talvez não seja defeito. (2 s)
-1) Limpe a grade com cotonete seco e escova macia.
-2) Deixe o balanço de áudio do celular no meio.
-3) Resete o par de fones.
-Chamada: os 6 passos completos no link da bio.
-
-## 2026-12-18 · Power bank Baseus 20.000 mAh (Bipow 2 Pro): vale a pena?
-Link: https://nexustechai.com.br/posts/review-power-bank-baseus-bipow2-pro-20000/
-- WhatsApp: Power bank Baseus Bipow 2 Pro: 20.000 mAh com cabo USB-C na própria carcaça e visor digital. Bom para celular e fones, fraco para notebook (22,5 W): https://nexustechai.com.br/posts/review-power-bank-baseus-bipow2-pro-20000/
-- X: Baseus Bipow 2 Pro: 20.000 mAh, cabo USB-C integrado, visor digital e 22,5 W. Serve para celular e tablet, não para notebook. Para quem é, no post: https://nexustechai.com.br/posts/review-power-bank-baseus-bipow2-pro-20000/
-- Instagram (legenda): Power bank sem cabo solto na mochila.
-O Baseus Bipow 2 Pro tem 20.000 mAh e cabo USB-C na carcaça.
-Carrega até 3 aparelhos, mas a saída é de 22,5 W: notebook fica fora.
-Veja para quem vale.
-#powerbank #baseus #tecnologia
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): Power bank que já vem com cabo. (2 s)
-1) Baseus Bipow 2 Pro: 20.000 mAh e cabo USB-C na carcaça.
-2) Visor digital e até 3 aparelhos, segundo o anúncio.
-3) Só 22,5 W: bom para celular, fraco para notebook.
-Chamada: análise completa no link da bio.
-
-## 2026-12-18 · Carregador USB-C Ugreen Nexode: 30W ou 45W, qual comprar
-Link: https://nexustechai.com.br/posts/ugreen-nexode-30w-ou-45w-qual-comprar/
-- WhatsApp: Carregador Ugreen Nexode, 30 W ou 45 W? O de 45 W tem 2 portas USB-C e Anatel na ficha. O de 30 W tem 1 porta e mais avaliações. Comparação: https://nexustechai.com.br/posts/ugreen-nexode-30w-ou-45w-qual-comprar/
-- X: Ugreen Nexode 30 W ou 45 W? Um aparelho por vez: 30 W resolve. Duas portas USB-C ou notebook leve com o celular: 45 W. Comparação pela ficha: https://nexustechai.com.br/posts/ugreen-nexode-30w-ou-45w-qual-comprar/
-- Instagram (legenda): 30 W ou 45 W: qual carregador Ugreen Nexode comprar?
-A diferença é simples: 1 porta contra 2.
-O de 45 W informa homologação da Anatel na ficha.
-Comparamos pela ficha e pelas notas dos compradores.
-#ugreen #carregador #tecnologia
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): Carregador de 30 W ou de 45 W? (2 s)
-1) Ugreen Nexode 30 W: 1 porta USB-C, mais avaliações.
-2) Ugreen Nexode 45 W: 2 portas USB-C e Anatel na ficha.
-3) Um aparelho por vez, 30 W; dois, 45 W.
-Chamada: comparativo no link da bio.
-
-## 2026-12-17 · Golpe Gol no WhatsApp: taxa de embarque falsa após vazamento
-Link: https://nexustechai.com.br/posts/gol-vazamento-dados-golpe-whatsapp-taxa-embarque/
-- WhatsApp: ATENÇÃO quem vai viajar de Gol: está circulando cobrança falsa de "taxa de embarque" no WhatsApp, com seus dados reais de voo. A Gol diz que NÃO cobra isso por WhatsApp nem SMS. Não clique no link e confira a reserva só no site ou app oficial. Manda para quem tem passagem marcada: https://nexustechai.com.br/posts/gol-vazamento-dados-golpe-whatsapp-taxa-embarque/
-- X: Golpe da Gol: passageiros recebem no WhatsApp cobrança de "taxa de embarque" com dados reais do voo, após vazamento. A Gol diz que não cobra isso por WhatsApp nem SMS. Não clique. https://nexustechai.com.br/posts/gol-vazamento-dados-golpe-whatsapp-taxa-embarque/
-- Instagram (legenda): Recebeu cobrança de taxa de embarque da Gol no WhatsApp?
-É golpe, e a mensagem traz dados reais do seu voo.
-A Gol não cobra isso por WhatsApp nem SMS.
-Confira a reserva só no site ou app oficial.
-#golpe #gol #segurancadigital
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): Chegou taxa de embarque da Gol no WhatsApp? (2 s)
-1) A mensagem traz seu destino e data de verdade, por causa de um vazamento.
-2) A Gol diz que não cobra taxa por WhatsApp nem SMS.
-3) Não clique: confira a reserva só no site ou app oficial.
-Chamada: detalhes e o que fazer no link da bio.

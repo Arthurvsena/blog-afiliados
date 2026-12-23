@@ -10490,9 +10490,10 @@
   "tipo": "guia",
   "produtos_necessarios": 0,
   "motivo": "Termo sem post. Cadastrado em 17/12: 8bitdo-ultimate-2c-bluetooth. Conferir no CSV e na página oficial a compatibilidade antes de afirmar.",
-  "status": "pendente",
+  "status": "publicada",
   "criada": "2026-12-18",
-  "viral": 2
+  "viral": 2,
+  "post": "controle-nintendo-switch-pc-celular-8bitdo-ultimate-2c"
  },
  {
   "id": "review-tomada-inteligente-positivo-smart-plug-max-16a",
@@ -10510,9 +10511,10 @@
   "tipo": "review",
   "produtos_necessarios": 1,
   "motivo": "Força 2,8, sem post próprio. Produto positivo-smart-plug-max-16a ativo.",
-  "status": "pendente",
+  "status": "publicada",
   "criada": "2026-12-18",
-  "viral": 2
+  "viral": 2,
+  "post": "tomada-inteligente-positivo-smart-plug-max-16a"
  },
  {
   "id": "fone-bluetooth-esportivo-corrida-academia-o-que-olhar",
@@ -11060,10 +11062,12 @@
   "tipo": "tutorial",
   "motivo": "Termo real sem post, ótimo para quem ganha relógio no Natal. Passo genérico (app do fabricante, Bluetooth, notificações, economia de bateria), sem afirmar menus de marca sem conferir. Linkar mi-band-como-conectar-celular e melhores-smartwatches-baratos.",
   "secundarias": [],
-  "status": "pendente",
+  "status": "publicada",
   "criada": "2026-12-20",
   "produtos_necessarios": 0,
-  "prioridade": "alta"
+  "prioridade": "alta",
+  "viral": 4,
+  "post": "como-configurar-smartwatch-novo-primeira-vez-celular"
  },
  {
   "id": "como-fazer-o-celular-carregar-mais-rapido-o-que-funciona",
@@ -11080,7 +11084,8 @@
   "status": "pendente",
   "criada": "2026-12-20",
   "produtos_necessarios": 0,
-  "prioridade": "alta"
+  "prioridade": "alta",
+  "viral": 3
  },
  {
   "id": "power-bank-samsung-qual-comprar-galaxy-carregamento-rapido",
@@ -11449,5 +11454,146 @@
   "criada": "2026-12-22",
   "viral": 3,
   "post": "google-antigravity-app-android-ios-agentes-ia-controlar-codigo-celular"
+ },
+ {
+  "id": "proton-translate-tradutor-gratis-privado-75-idiomas-como-usar",
+  "titulo": "Proton Translate: tradutor grátis e privado com IA em 75 idiomas",
+  "palavra_chave": "proton translate",
+  "secundarias": [],
+  "editoria": "tecnologia",
+  "fontes": [
+   {
+    "nome": "Proton (blog oficial)",
+    "url": "https://proton.me/blog/proton-translate"
+   },
+   {
+    "nome": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+   },
+   {
+    "nome": "Canaltech",
+    "url": "https://canaltech.com.br/apps/proton-lanca-tradutor-com-foco-em-privacidade/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Concorrente do Google Tradutor, gratuito, so na web; confirmar no site se portugues esta entre os idiomas; testes de qualidade sao da propria Proton.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-23",
+  "viral": 3,
+  "post": "proton-translate-tradutor-gratis-privado-75-idiomas-como-usar"
+ },
+ {
+  "id": "meta-muse-network-agentes-conversam-entre-si-whatsapp-brasil",
+  "titulo": "Muse Network: a Meta faz agentes de IA combinarem planos entre si",
+  "palavra_chave": "muse network meta",
+  "secundarias": [],
+  "editoria": "inteligencia-artificial",
+  "fontes": [
+   {
+    "nome": "Meta (about.fb.com)",
+    "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+   },
+   {
+    "nome": "The Next Web",
+    "url": "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans"
+   },
+   {
+    "nome": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/meta-cria-rede-para-conectar-o-seu-agente-do-muse-com-o-de-outra-pessoa/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Muse ja tem post no site (meta-muse-brasil...). Meta diz que fica disponivel onde o Muse existe e que o WhatsApp vem depois, sem data; nao afirmar Brasil alem disso. Linkar os posts anteriores do Muse.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-23",
+  "viral": 2,
+  "post": "muse-network-meta-agentes-ia-combinam-planos"
+ },
+ {
+  "id": "whatsapp-lembrete-por-email-conversas-nao-lidas-beta-como-ativar",
+  "titulo": "WhatsApp testa e-mail com aviso de mensagens não lidas e chamadas perdidas",
+  "palavra_chave": "whatsapp email conversas nao lidas",
+  "secundarias": [],
+  "editoria": "tecnologia",
+  "fontes": [
+   {
+    "nome": "WABetaInfo",
+    "url": "https://wabetainfo.com/whatsapp-is-rolling-out-email-reminders-on-android-and-ios/"
+   },
+   {
+    "nome": "Canaltech",
+    "url": "https://canaltech.com.br/apps/whatsapp-vai-mandar-e-mail-sobre-conversas-nao-lidas-no-app/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "So beta (Google Play e TestFlight), desligado por padrao, e-mail so traz contagens sem conteudo; sem data nem Brasil confirmados. Cuidado: e-mail falso se passando pelo WhatsApp e brecha de golpe, reforcar.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-23",
+  "viral": 4,
+  "post": "whatsapp-lembrete-por-email-conversas-nao-lidas-beta-como-ativar"
+ },
+ {
+  "id": "super-mario-galaxy-2-port-pc-nao-oficial-faceship-path-tracing",
+  "titulo": "Super Mario Galaxy 2 ganha port para PC não oficial com path tracing",
+  "palavra_chave": "super mario galaxy 2 pc",
+  "secundarias": [],
+  "editoria": "games",
+  "fontes": [
+   {
+    "nome": "Canaltech",
+    "url": "https://canaltech.com.br/games/super-mario-galaxy-2-ganha-port-nativo-para-pc-com-path-tracing-e-ultrawide/"
+   },
+   {
+    "nome": "Wccftech",
+    "url": "https://wccftech.com/super-mario-galaxy-2-gets-a-native-pc-port-with-path-tracing-nvidia-dlss-ray-reconstruction-hdr-and-uncapped-fps/"
+   },
+   {
+    "nome": "Ubergizmo",
+    "url": "https://www.ubergizmo.com/2026/12/super-mario-galaxy-2-pc/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Projeto de fas (FaceShip), nao oficial; exige a copia do jogo do proprio usuario; Nintendo nao participa. Nao incentivar pirataria; jogo oficial roda no Switch.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-23",
+  "viral": 4,
+  "post": "super-mario-galaxy-2-pc-nao-oficial-faceship"
+ },
+ {
+  "id": "deezer-filtro-remover-musicas-ia-busca-como-ativar",
+  "titulo": "Deezer ganha botão para esconder músicas feitas por IA na busca",
+  "palavra_chave": "deezer musicas ia filtro",
+  "secundarias": [],
+  "editoria": "tecnologia",
+  "fontes": [
+   {
+    "nome": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/deezer-ganha-botao-para-remover-musicas-de-ia/"
+   },
+   {
+    "nome": "Engadget (anuncio de 14/10)",
+    "url": "https://www.engadget.com/2286898/deezer-will-let-listeners-completely-filter-out-ai-music/"
+   },
+   {
+    "nome": "TechCrunch (anuncio de 14/10)",
+    "url": "https://techcrunch.com/2026/10/14/deezer-will-soon-let-you-filter-out-ai-generated-music/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Sem comunicado oficial da Deezer encontrado: so afirmar que esta no ar se o redator confirmar na Deezer; Brasil nao confirmado. Gancho: Spotify nao tem filtro igual.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-23",
+  "viral": 3,
+  "post": "deezer-filtro-remover-musicas-ia-busca-como-ativar"
  }
 ]

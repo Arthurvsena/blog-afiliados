@@ -1,13 +1,13 @@
 {
- "ultima_execucao": "2026-12-22T07:40",
+ "ultima_execucao": "2026-12-23T07:45",
  "agentes": {
   "chefe": {
    "status": "ok",
-   "tarefa": "Coordenei a rotina: 8 posts novos, 1 atualizado e o hub do iPhone usado entregue antes de 23/12."
+   "tarefa": "Coordenei a rotina: 8 posts novos e 1 atualizado, tudo revisado por SEO, viral, vendas e design."
   },
   "pesquisador": {
    "status": "ok",
-   "tarefa": "Trouxe 5 notícias do dia, com o golpe do QR Code do Pix dentro do prazo."
+   "tarefa": "Trouxe 5 notícias do dia (WhatsApp, Mario Galaxy 2 no PC, Proton, Muse, Deezer) e limpei as pendentes velhas."
   },
   "curador": {
    "status": "ocioso",
@@ -15,27 +15,27 @@
   },
   "redator": {
    "status": "ok",
-   "tarefa": "Escrevi 5 notícias, o tutorial de eSIM no iPhone, o hub do iPhone usado e o guia de power bank com indução."
+   "tarefa": "Escrevi 5 notícias, o tutorial de smartwatch novo, o guia do controle 8BitDo e o review da tomada Positivo."
   },
   "seo": {
    "status": "ok",
-   "tarefa": "Revisei os 8 posts, liguei o Game Pass ao guia anual e o A07 a celulares de entrada, e listei 5 URLs para indexar."
+   "tarefa": "Revisei os 8 posts e ajustei palavras secundárias do tutorial de smartwatch e a abertura do Deezer."
   },
   "atualizador": {
    "status": "ok",
-   "tarefa": "Atualizei o tutorial de WhatsApp clonado com a Central de Ajuda oficial."
+   "tarefa": "Reescrevi o post de Gemini 4 Argon x Carbon com a disponibilidade e a tabela de preços de hoje."
   },
   "designer": {
    "status": "ok",
-   "tarefa": "Coloquei foto, capa e blocos nos 8 posts novos; 6 ficaram só com logo."
+   "tarefa": "Coloquei foto e capa nos 8 posts; 4 ficaram só com logo."
   },
   "vendas": {
    "status": "ok",
-   "tarefa": "Pus ofertas no hub e no guia de power bank e os cards de oferta no iPhone 11, no A07 e nos 2 posts de Game Pass."
+   "tarefa": "Pus links de oferta no guia do 8BitDo e no review da tomada; deixei as notícias sem venda forçada."
   },
   "viral": {
    "status": "ok",
-   "tarefa": "Dei a nota viral às pautas e escrevi os textos de rede dos 8 posts."
+   "tarefa": "Dei nota às pautas, afiei os compartilhamentos e escrevi os textos de redes dos 8 posts."
   },
   "produtor": {
    "status": "ok",
@@ -81,41 +81,6 @@
   }
  },
  "historico": [
-  {
-   "data": "2026-12-15",
-   "agente": "seg_testador",
-   "texto": "Testando gancho × duração: 1 vídeo medido (DR, 132 views), sem vencedor ainda"
-  },
-  {
-   "data": "2026-12-15",
-   "agente": "seg_publicador",
-   "texto": "Publiquei: Aposto que você nunca usou um extintor (16/12 12:15)"
-  },
-  {
-   "data": "2026-12-04",
-   "agente": "pesquisador",
-   "texto": "5 notícias de hoje e 6 pautas novas na fila."
-  },
-  {
-   "data": "2026-12-15",
-   "agente": "analista",
-   "texto": "Leitura diária de 14/12: sem visitas (Cloudflare pediu login); Google 70 impressões, 0 cliques"
-  },
-  {
-   "data": "2026-12-16",
-   "agente": "seg_testador",
-   "texto": "Testando gancho × duração: sem vídeo novo para medir; 20,6% das views da semana vieram da Pesquisa"
-  },
-  {
-   "data": "2026-12-16",
-   "agente": "seg_publicador",
-   "texto": "Nenhum vídeo do Segura Aí para agendar (fila sem produzido; extintor-como-usar já agendado 16/12 12:15)"
-  },
-  {
-   "data": "2026-12-16",
-   "agente": "analista",
-   "texto": "Sem visitas de 15/12 (Cloudflare pede login, 2º dia). Google: 40 impressões, 0 cliques; review do Poco na posição 1 sem clique"
-  },
   {
    "data": "2026-12-16",
    "agente": "seg_animador",
@@ -380,6 +345,41 @@
    "data": "2026-12-22",
    "agente": "atualizador",
    "texto": "Atualizei o tutorial de WhatsApp clonado com a Central de Ajuda oficial."
+  },
+  {
+   "data": "2026-12-23",
+   "agente": "pesquisador",
+   "texto": "Cinco notícias do dia com fonte."
+  },
+  {
+   "data": "2026-12-23",
+   "agente": "redator",
+   "texto": "Oito posts novos: 5 notícias, 1 tutorial e 2 guias."
+  },
+  {
+   "data": "2026-12-23",
+   "agente": "seo",
+   "texto": "Revisão dos 8 posts."
+  },
+  {
+   "data": "2026-12-23",
+   "agente": "viral",
+   "texto": "Textos de redes dos 8 posts."
+  },
+  {
+   "data": "2026-12-23",
+   "agente": "vendas",
+   "texto": "Ofertas nos 2 guias de compra."
+  },
+  {
+   "data": "2026-12-23",
+   "agente": "designer",
+   "texto": "Fotos e capas dos 8 posts."
+  },
+  {
+   "data": "2026-12-23",
+   "agente": "atualizador",
+   "texto": "Gemini 4 Argon x Carbon atualizado."
   }
  ]
 }
