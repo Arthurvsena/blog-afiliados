@@ -1,45 +1,9 @@
 {
-  "atualizado": "2026-12-20",
+  "atualizado": "2026-12-23",
   "fonte": "vidIQ (keyword research, perguntas em português; outliers de Shorts)",
-  "creditos_restantes": 25,
+  "creditos_restantes": 10,
   "como_ler": "volume_mensal = buscas estimadas por mês no YouTube; concorrencia 0-100 (menor = mais fácil aparecer); nota 0-100 (maior = melhor oportunidade). Prefira nota >= 60 e concorrência <= 50.",
   "palavras": [
-    {
-      "termo": "como usar o celular como webcam no obs",
-      "volume_mensal": 15016,
-      "concorrencia": 29,
-      "nota": 66,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: celular"
-    },
-    {
-      "termo": "como desbloquear o celular quando esquece a senha",
-      "volume_mensal": 15548,
-      "concorrencia": 26,
-      "nota": 67,
-      "crescimento_pct": -35.1,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: celular"
-    },
-    {
-      "termo": "como colocar a camera do celular no obs",
-      "volume_mensal": 11714,
-      "concorrencia": 21,
-      "nota": 68,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: celular"
-    },
-    {
-      "termo": "como criar aplicativo pelo celular com ia",
-      "volume_mensal": 52383,
-      "concorrencia": 40,
-      "nota": 66,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: celular"
-    },
     {
       "termo": "como automatizar o whatsapp",
       "volume_mensal": 65056,
@@ -408,15 +372,6 @@
       "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
     },
     {
-      "termo": "como fazer lives na twitch",
-      "volume_mensal": 7681,
-      "concorrencia": 23,
-      "nota": 66,
-      "crescimento_pct": 73.3,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
-    },
-    {
       "termo": "como formatar notebook",
       "volume_mensal": 89933,
       "concorrencia": 36,
@@ -775,9 +730,143 @@
       "quadro_sugerido": "60s",
       "pesquisa": "questions pt: iphone (2026-12-20)",
       "dia": "2026-12-20"
+    },
+    {
+      "termo": "como formatar celular samsung",
+      "volume_mensal": 29202,
+      "concorrencia": 42,
+      "nota": 63,
+      "crescimento_pct": 69.9,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "research BR: como formatar celular samsung (2026-12-23)",
+      "dia": "2026-12-23"
+    },
+    {
+      "termo": "como formatar celular",
+      "volume_mensal": 120409,
+      "concorrencia": 51,
+      "nota": 65,
+      "crescimento_pct": 87.5,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "research BR: como formatar celular samsung (2026-12-23)",
+      "dia": "2026-12-23"
+    },
+    {
+      "termo": "como formatar o celular",
+      "volume_mensal": 55811,
+      "concorrencia": 47,
+      "nota": 64,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "research BR: como formatar celular samsung (2026-12-23)",
+      "dia": "2026-12-23"
+    },
+    {
+      "termo": "como remover conta google",
+      "volume_mensal": 246420,
+      "concorrencia": 52,
+      "nota": 67,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "research BR: como formatar celular samsung (2026-12-23)",
+      "dia": "2026-12-23"
+    },
+    {
+      "termo": "conserto de celular",
+      "volume_mensal": 33477,
+      "concorrencia": 51,
+      "nota": 60,
+      "crescimento_pct": -42.4,
+      "quadro_sugerido": "fora da linha (assistência)",
+      "pesquisa": "research BR: como formatar celular samsung (2026-12-23)",
+      "dia": "2026-12-23"
     }
   ],
   "videos_referencia": [
+    {
+      "titulo": "Sistema consegue reproduzir discos de vinil usando apenas a câmera de um iPhone",
+      "canal": "Filipe Deschamps",
+      "url": "https://www.youtube.com/shorts/vVkhb-pja3Q",
+      "views": 90400,
+      "vph": 1200,
+      "breakout": 8.3,
+      "formato": "short",
+      "assunto": "iPhone / curiosidade tech",
+      "angulo": "Uma façanha improvável com um objeto que todo mundo tem, contada em 18 segundos.",
+      "dia": "2026-12-23"
+    },
+    {
+      "titulo": "SpaceX acaba de fazer HISTÓRIA (de novo)!",
+      "canal": "MEREGE",
+      "url": "https://www.youtube.com/shorts/PAcR2byOaQ8",
+      "views": 60500,
+      "vph": 4200,
+      "breakout": 2.1,
+      "formato": "short",
+      "assunto": "espaço / notícia do dia",
+      "angulo": "Notícia de ontem com 'acaba de' no título: velocidade vale mais que produção.",
+      "dia": "2026-12-23"
+    },
+    {
+      "titulo": "Quando os EUA cortaram os chips, a China não reclamou. Investiu US$ 30 bilhões...",
+      "canal": "Paulo Gala | Economista FGV",
+      "url": "https://www.youtube.com/shorts/0qqq5K9g7_c",
+      "views": 21600,
+      "vph": 962.9,
+      "breakout": 3.1,
+      "formato": "short",
+      "assunto": "chips / geopolítica",
+      "angulo": "Causa e reação em uma frase com um número grande; 8 segundos, feito para rever.",
+      "dia": "2026-12-23"
+    },
+    {
+      "titulo": "A verdade sobre AMD vs Nvidia que ninguém te conta",
+      "canal": "Síntese Tech",
+      "url": "https://www.youtube.com/shorts/uwXwrgEaXv8",
+      "views": 15300,
+      "vph": 84.7,
+      "breakout": 9.6,
+      "formato": "short",
+      "assunto": "placas de vídeo / chips",
+      "angulo": "Canal pequeno (2,6 mil inscritos) explodindo com rivalidade de marcas e promessa de bastidor.",
+      "dia": "2026-12-23"
+    },
+    {
+      "titulo": "SAMSUNG Galaxy S26 FE: um celular pra comprar e SOSSEGAR?",
+      "canal": "Gesiel Taveira",
+      "url": "https://www.youtube.com/watch?v=3co-UR2UKvs",
+      "views": 766600,
+      "vph": 3600,
+      "breakout": 6.6,
+      "formato": "longo",
+      "assunto": "celular Samsung / compra",
+      "angulo": "Pergunta de quem vai comprar no título: 'comprar e sossegar', a dúvida do fim de ano.",
+      "dia": "2026-12-23"
+    },
+    {
+      "titulo": "Removendo conta Google de celular da Samsung com Android 14, 15 ou 16 sem PC",
+      "canal": "Adamant Diferenciado",
+      "url": "https://www.youtube.com/watch?v=WAwb0mroxtA",
+      "views": 65200,
+      "vph": 38.5,
+      "breakout": 7,
+      "formato": "longo",
+      "assunto": "tutorial Samsung / conta Google",
+      "angulo": "Problema real pós-formatação com versões do Android no título; casa com 'como remover conta google' (246 mil buscas).",
+      "dia": "2026-12-23"
+    },
+    {
+      "titulo": "Melhores Celulares da SAMSUNG para comprar na BLACK FRIDAY 2026!",
+      "canal": "TUK Tips",
+      "url": "https://www.youtube.com/watch?v=T1Mn9fypMsI",
+      "views": 45400,
+      "vph": 35.7,
+      "breakout": 8.3,
+      "formato": "longo",
+      "assunto": "guia de compra Samsung",
+      "angulo": "Lista de compra presa a uma data (Black Friday); o mesmo molde serve para 'celulares para 2027'.",
+      "dia": "2026-12-23"
+    },
     {
       "titulo": "Drones plantam floresta na Amazônia: 180 sementes por minuto",
       "canal": "Augusto Salomon | IA sem complicação",
@@ -933,90 +1022,6 @@
       "assunto": "drones",
       "angulo": "Tecnologia vista pela consequência no mundo real, em 43 s.",
       "dia": "2026-12-16"
-    },
-    {
-      "titulo": "Como fazer LIVES INTERATIVAS no TIktok apenas com CELULAR - Tutorial",
-      "canal": "InteractiveLive",
-      "url": "https://www.youtube.com/watch?v=u6LiFUcOEmA",
-      "views": 78700,
-      "vph": 41.6,
-      "breakout": 9.6,
-      "formato": "longo",
-      "assunto": "live no TikTok",
-      "angulo": "Tutorial de live só com celular, canal de menos de mil inscritos fez 9,6x: confirma a demanda de 'como fazer live no tiktok'.",
-      "dia": "2026-12-16"
-    },
-    {
-      "titulo": "Guia definitivo para fazer vídeos PROFISSIONAIS com o celular",
-      "canal": "Brendo Rannov",
-      "url": "https://www.youtube.com/watch?v=wbtRbpOdh6s",
-      "views": 29300,
-      "vph": 71.6,
-      "breakout": 2.8,
-      "formato": "longo",
-      "assunto": "gravar vídeo com celular",
-      "angulo": "Guia longo e completo ('definitivo') com resultado mostrado antes; ainda ganhando views uma semana depois.",
-      "dia": "2026-12-16"
-    },
-    {
-      "titulo": "A Tecno está muito à frente quando o assunto é tecnologia",
-      "canal": "Wesley Tech4",
-      "url": "https://www.youtube.com/shorts/VKZ7bs_c40I",
-      "views": 411400,
-      "vph": 1800,
-      "breakout": 5.9,
-      "formato": "short",
-      "assunto": "câmera de celular (marca chinesa)",
-      "angulo": "Mostra um recurso de câmera surpreendente de uma marca pouco conhecida e provoca a comparação com Samsung e iPhone.",
-      "dia": "2026-12-13"
-    },
-    {
-      "titulo": "O teste da BYD deixou as montadoras sem saída",
-      "canal": "Lincoln Fracari",
-      "url": "https://www.youtube.com/shorts/yQoRnZ3j-LA",
-      "views": 184200,
-      "vph": 658.4,
-      "breakout": 7.8,
-      "formato": "short",
-      "assunto": "carros elétricos chineses",
-      "angulo": "Um teste concreto vira tese sobre a indústria; tom de 'o mercado ficou sem resposta'.",
-      "dia": "2026-12-13"
-    },
-    {
-      "titulo": "Radar com IA: ele olha DENTRO do seu carro!",
-      "canal": "Modo do Saber",
-      "url": "https://www.youtube.com/shorts/2a1r0BQFPkk",
-      "views": 147000,
-      "vph": 247,
-      "breakout": 5.8,
-      "formato": "short",
-      "assunto": "IA e fiscalização de trânsito",
-      "angulo": "Tecnologia que afeta o bolso do motorista explicada como alerta de serviço.",
-      "dia": "2026-12-13"
-    },
-    {
-      "titulo": "IA de 744 bilhões rodando num notebook sem placa de vídeo",
-      "canal": "Maestros.mp4",
-      "url": "https://www.youtube.com/shorts/W1BYFQeNr8Y",
-      "views": 53000,
-      "vph": 2.3,
-      "breakout": 96,
-      "formato": "short",
-      "assunto": "IA local / projeto open source",
-      "angulo": "Número absurdo no título (744 bilhões) contra um hardware comum: o contraste vende o clique.",
-      "dia": "2026-12-13"
-    },
-    {
-      "titulo": "Quem travou a TV do seu pai?",
-      "canal": "Fatos Rápidos",
-      "url": "https://www.youtube.com/shorts/c5yFw112Ucc",
-      "views": 30700,
-      "vph": 0.3,
-      "breakout": 13,
-      "formato": "short",
-      "assunto": "truque de controle remoto",
-      "angulo": "Situação doméstica reconhecível em 21 s, resolvida com um truque; humor de família.",
-      "dia": "2026-12-13"
     }
   ],
   "historico_consultas": [
@@ -1138,6 +1143,21 @@
     {
       "dia": "2026-12-20",
       "consulta": "outliers long pt 'tutorial iphone' threeMonths limit 15",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-23",
+      "consulta": "keyword_research research BR 'como formatar celular samsung'",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-23",
+      "consulta": "outliers short pt 'tecnologia' thisMonth limit 15",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-23",
+      "consulta": "outliers long pt 'tutorial celular samsung' threeMonths limit 15",
       "creditos": 5
     }
   ]

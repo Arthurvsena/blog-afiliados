@@ -1405,6 +1405,101 @@
       },
       "status": "nova",
       "verificar_antes": "Conferir os passos nas páginas oficiais antes de escrever; menus variam por marca."
+    },
+    {
+      "data": "2026-12-23",
+      "origem": "br",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "tipo": "longo",
+      "nota": 4.0,
+      "assunto": "Como conectar controle no PC (PS5, Xbox e genérico; com fio e Bluetooth), passo a passo",
+      "por_que_em_alta": "vidIQ: 243.419 buscas/mês, concorrência 21, nota 80.",
+      "evidencias": [
+        "data/vidiq.json: como conectar controle no pc (243419, conc 21, nota 80)"
+      ],
+      "palavra_chave": "como conectar controle no pc",
+      "angulo": "Resultado primeiro: controle funcionando no jogo em 2 minutos; cabo, Bluetooth do Windows 11, Steam reconhecendo; erros comuns (controle não aparece, botões trocados).",
+      "fontes": [
+        {
+          "nome": "Suporte da Microsoft",
+          "url": "https://support.microsoft.com"
+        },
+        {
+          "nome": "Suporte Xbox",
+          "url": "https://support.xbox.com"
+        },
+        {
+          "nome": "Suporte PlayStation",
+          "url": "https://www.playstation.com/pt-br/support/"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Ver no catálogo se há controle/gamepad ativo; senão, sem produto."
+      },
+      "status": "nova",
+      "verificar_antes": "Conferir os passos nas páginas oficiais da Microsoft, Xbox e PlayStation antes de escrever."
+    },
+    {
+      "data": "2026-12-23",
+      "origem": "br",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "tipo": "longo",
+      "nota": 4.0,
+      "assunto": "Como formatar o PC no Windows 11 sem perder arquivos (restaurar e instalação limpa), passo a passo",
+      "por_que_em_alta": "vidIQ: 270.849 buscas/mês, concorrência 39, nota 73.",
+      "evidencias": [
+        "data/vidiq.json: como formatar o pc (270849, conc 39, nota 73)"
+      ],
+      "palavra_chave": "como formatar o pc",
+      "angulo": "Continuação natural do vídeo 'Como limpar PC no Windows 11': backup antes, 'Restaurar o PC' mantendo arquivos x instalação limpa por pendrive; erros comuns.",
+      "fontes": [
+        {
+          "nome": "Suporte da Microsoft",
+          "url": "https://support.microsoft.com"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Sem produto."
+      },
+      "status": "nova",
+      "verificar_antes": "Conferir os passos na ajuda oficial da Microsoft (Recuperação no Windows 11) antes de escrever."
+    },
+    {
+      "data": "2026-12-23",
+      "origem": "br",
+      "quadro": "tutorial",
+      "formato": "tutorial",
+      "tipo": "longo",
+      "nota": 4.0,
+      "assunto": "Como gravar a tela do PC no Windows 11 de graça (com som), passo a passo",
+      "por_que_em_alta": "vidIQ: 247.803 buscas/mês, concorrência 41, nota 72.",
+      "evidencias": [
+        "data/vidiq.json: como gravar tela do pc (247803, conc 41, nota 72)"
+      ],
+      "palavra_chave": "como gravar tela do pc",
+      "angulo": "Resultado primeiro: gravação pronta sem instalar nada; Ferramenta de Captura, Xbox Game Bar e OBS para quem quer mais; como gravar com o som.",
+      "fontes": [
+        {
+          "nome": "Suporte da Microsoft",
+          "url": "https://support.microsoft.com"
+        }
+      ],
+      "imagens_oficiais": [],
+      "post_relacionado": "",
+      "produto": {
+        "id": "",
+        "como_encaixa": "Sem produto."
+      },
+      "status": "nova",
+      "verificar_antes": "Conferir os atalhos e menus na ajuda oficial da Microsoft antes de escrever."
     }
   ]
 }
