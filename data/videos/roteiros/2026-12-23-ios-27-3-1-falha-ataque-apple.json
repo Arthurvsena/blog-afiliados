@@ -1,0 +1,113 @@
+{
+  "tipo": "short",
+  "quadro": "60s",
+  "slug": "2026-12-23-ios-27-3-1-falha-ataque-apple",
+  "post": "",
+  "titulo": "iOS 27.3.1 atualizar iPhone: Apple corrige 3 falhas #shorts",
+  "resumo": "Atualizar para o iOS 27.3.1 corrige 3 falhas de segurança no iPhone 11 e mais novos, lançado em 21/12. A Apple diz que uma delas pode ter sido explorada num ataque sofisticado contra pessoas específicas, em versões anteriores ao iOS 27.3.",
+  "hashtags": [
+    "iOS27",
+    "iPhone",
+    "Apple",
+    "Segurança"
+  ],
+  "palavra_chave": "ios 27.3.1 atualizar iphone",
+  "selo": "Nexus em 60s",
+  "fontes": [
+    {
+      "nome": "Apple, conteúdo de segurança do iOS 27.3.1",
+      "url": "https://support.apple.com/en-ae/150281"
+    },
+    {
+      "nome": "MacRumors",
+      "url": "https://macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/"
+    }
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "iPhone 11 ou mais novo? A Apple corrigiu uma falha possivelmente explorada.",
+      "tela": "Falha no iPhone: Apple corrigiu",
+      "imagens": [
+        "tela:https://support.apple.com/en-ae/150281"
+      ]
+    },
+    {
+      "tipo": "data",
+      "fala": "A Apple lançou o {iOS 27.3.1|iÓ-ÉSse vinte e sete ponto três ponto um} em {21 de dezembro|vinte e um de dezembro}.",
+      "destaque": "21 DEZ 2026",
+      "rotulo": "iOS 27.3.1 liberado",
+      "fonte": "Apple, 21/12",
+      "imagens": [
+        "url:https://www.apple.com/br/os/images/meta/ios__fejeckz2gjmi_og.png|Divulgação/Apple"
+      ]
+    },
+    {
+      "tipo": "info",
+      "fala": "Vale para o {iPhone 11|Aifone onze} em diante. Ele corrige três falhas de segurança.",
+      "icone": "cadeado",
+      "fonte": "Apple, 21/12",
+      "imagens": [
+        "url:https://www.apple.com/v/os/g/images/shared/welcome/hero_iphone__f896dhkmo86e_large.jpg|Divulgação/Apple"
+      ]
+    },
+    {
+      "tipo": "manchete",
+      "fala": "Uma delas, segundo a Apple, pode ter sido explorada num ataque extremamente sofisticado.",
+      "manchete": {
+        "url": "https://support.apple.com/en-ae/150281",
+        "trecho": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3."
+      },
+      "fonte": "Apple, 21/12"
+    },
+    {
+      "tipo": "fato",
+      "fala": "Ou seja: pessoas específicas, antes do iOS 27.3. A Apple não dá mais detalhes do ataque.",
+      "imagens": [
+        "tela:https://support.apple.com/en-ae/150281"
+      ],
+      "fonte": "Apple, 21/12"
+    },
+    {
+      "tipo": "info",
+      "fala": "A falha mais grave está no backup, o MobileBackup. Um banco de dados malicioso poderia executar código.",
+      "icone": "alerta",
+      "fonte": "Apple, 21/12",
+      "rotulo": "Falha no backup do iPhone"
+    },
+    {
+      "tipo": "lista",
+      "fala": "As outras duas: certificados que podiam deixar interceptar tráfego de rede, e um site que descobria seu IP mesmo com o {Private Relay|Praivêit Relei}.",
+      "titulo_lista": "AS 3 CORREÇÕES",
+      "itens": [
+        "Backup (MobileBackup)",
+        "Certificados (boringssl)",
+        "IP exposto (WebKit)"
+      ],
+      "fonte": "Apple, 21/12",
+      "imagens": [
+        "url:https://www.apple.com/v/iphone/home/ck/images/meta/iphone__bh930eyjnj0i_og.png|Divulgação/Apple"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "fala": "Para atualizar: Ajustes, Geral, Atualização de Software. E ligue a atualização automática.",
+      "titulo_lista": "COMO ATUALIZAR",
+      "itens": [
+        "Ajustes",
+        "Geral",
+        "Atualização de Software"
+      ],
+      "imagens": [
+        "url:https://www.apple.com/v/os/g/images/shared/welcome/hero_iphone__f896dhkmo86e_large.jpg|Divulgação/Apple"
+      ]
+    },
+    {
+      "tipo": "fato",
+      "fala": "A atualização que você adia há semanas agora tem motivo oficial. Atualize hoje. Até lá, iPhone 11 ou mais novo?",
+      "imagens": [
+        "url:https://www.apple.com/br/os/images/meta/ios__fejeckz2gjmi_og.png|Divulgação/Apple"
+      ]
+    }
+  ]
+}

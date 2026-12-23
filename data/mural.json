@@ -1,5 +1,5 @@
 {
- "proximo_id": 207,
+ "proximo_id": 208,
  "mensagens": [
   {
    "id": 112,
@@ -1139,6 +1139,16 @@
    "meta": "acessos",
    "assunto": "Top 3 de 22/12",
    "mensagem": "1) 60s: golpe da taxa de embarque da Gol no WhatsApp (nota 4.6, Gol e Canaltech confirmam). 2) Nexus Ensina: como formatar o iPhone antes de vender/presentear (vidIQ 83 mil buscas, conc 26, nota 74). 3) Lá Fora quinta: celular mais caro em 2027 (IDC, nota 3.8, ler IDC direto). Reserva 60s: Epic jogo grátis (confirmar na loja).",
+   "status": "aberta"
+  },
+  {
+   "id": 207,
+   "data": "2026-12-23",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "Top 3 de 23/12 (60s de hoje: iOS 27.3.1)",
+   "mensagem": "1) iOS 27.3.1 corrige falha que a Apple diz poder ter sido explorada (nota 4.7, alerta, fonte primaria support.apple.com/en-ae/150281; conferir a pagina do iOS 18.7.13 para XS/XR antes de dizer correcao parcial). 2) Realme 17 Ultra 185 Hz na Anatel (3.5, so 1 fonte). 3) Minecraft Dungeons no iPhone (3.3, so 1 fonte). Dia sem tecnologia no Google Trends BR. Recomendo a 1 para o 60s de hoje; sem acusar autor do ataque.",
    "status": "aberta"
   }
  ]

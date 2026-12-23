@@ -1,6 +1,108 @@
 {
-  "atualizado": "2026-12-22",
+  "atualizado": "2026-12-23",
   "tendencias": [
+    {
+      "origem": "br",
+      "post_relacionado": "",
+      "status": "em_video",
+      "data": "2026-12-23",
+      "quadro": "60s",
+      "tipo": "short",
+      "formato": "alerta",
+      "nota": 4.7,
+      "assunto": "iOS 27.3.1: Apple corrige falha que pode ter sido explorada em ataque sofisticado; iPhone XS e XR só recebem correção parcial",
+      "palavra_chave": "ios 27.3.1 atualizar iphone",
+      "por_que_em_alta": "Lançado em 21/12; coberto por Oficina da Net, MacRumors, 9to5Mac e Engadget. Segurança/serviço ao consumidor e iPhone são pautas que dão view; sem termo de Google Trends hoje (nenhum item de tecnologia no top BR), nota de demanda sem dado vidIQ.",
+      "evidencias": [
+        "https://support.apple.com/en-ae/150281",
+        "https://macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
+        "https://engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
+        "https://www.oficinadanet.com.br/iphone/75110-ios-27-3-1-fecha-brecha-usada-em-ataque-contra-iphones"
+      ],
+      "angulo": "Gancho: 'Seu iPhone tem uma falha que a Apple diz que pode ter sido usada em ataque.' O que mudou no 27.3.1 (3 correções), quem recebe (iPhone 11 em diante), XS/XR ficam com iOS 18.7.x e correção parcial, como atualizar (Ajustes > Geral > Atualização de Software) e ativar atualização automática. Comentário seco: a atualização que você adiava desde o 27.3.",
+      "fontes": [
+        {
+          "nome": "Apple, conteúdo de segurança do iOS 27.3.1",
+          "url": "https://support.apple.com/en-ae/150281"
+        },
+        {
+          "nome": "MacRumors",
+          "url": "https://macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/"
+        },
+        {
+          "nome": "Oficina da Net",
+          "url": "https://www.oficinadanet.com.br/iphone/75110-ios-27-3-1-fecha-brecha-usada-em-ataque-contra-iphones"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://support.apple.com/en-ae/150281 (print do aviso de segurança, crédito Apple)"
+      ],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "verificar_antes": "Apple diz 'may have been exploited in an extremely sophisticated attack' contra pessoas específicas: não dizer que o usuário comum está sob ataque nem quem atacou. A página da Apple do iOS 18.7.13 (XS/XR) não foi aberta: conferir antes de afirmar 'correção parcial'; senão dizer só que XS/XR ficam na linha iOS 18. Não afirmar que o backup do usuário foi invadido. [Produtor 23/12: página Apple en-ae/150281 aberta. Confirmado: lançado 21/12/2026; iPhone 11 em diante; 3 correções (boringssl CVE-2026-114015 interceptar tráfego; MobileBackup CVE-2026-145459 execução de código via SQLite, com a frase 'may have been exploited in an extremely sophisticated attack against specific targeted individuals' em versões ANTERIORES ao iOS 27.3; WebKit CVE-2026-145443 IP exposto com Private Relay). A página NÃO cita iOS 18.7.x nem XS/XR: NÃO dizer 'correção parcial'; dizer só 'iPhone 11 em diante' ou omitir XS/XR.]"
+    },
+    {
+      "origem": "br",
+      "post_relacionado": "",
+      "status": "nova",
+      "data": "2026-12-23",
+      "quadro": "60s",
+      "tipo": "short",
+      "formato": "noticia",
+      "nota": 3.5,
+      "assunto": "Realme 17 Ultra com tela de 185 Hz passa pela Anatel e já pode ser vendido no Brasil",
+      "palavra_chave": "realme 17 ultra brasil",
+      "por_que_em_alta": "Oficina da Net destacou em 22/12; certificação Anatel indica chegada. Só uma fonte lida: precisa de segunda.",
+      "evidencias": [
+        "https://www.oficinadanet.com.br/realme/75107-realme-17-ultra-com-tela-de-185-hz-passa-pela-anatel-e-ja-pode-ser-vendido-no-brasil"
+      ],
+      "angulo": "Gancho: 'Um celular com tela de 185 Hz acaba de ser liberado no Brasil.' Anatel, o que é 185 Hz, preço ainda sem confirmação.",
+      "fontes": [
+        {
+          "nome": "Oficina da Net",
+          "url": "https://www.oficinadanet.com.br/realme/75107-realme-17-ultra-com-tela-de-185-hz-passa-pela-anatel-e-ja-pode-ser-vendido-no-brasil"
+        }
+      ],
+      "imagens_oficiais": [],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Sem produto."
+      },
+      "verificar_antes": "Achar a homologação na Anatel ou 2ª fonte; Anatel não é data de lançamento. Pauta de lançamento retém menos no canal."
+    },
+    {
+      "origem": "br",
+      "post_relacionado": "",
+      "status": "nova",
+      "data": "2026-12-23",
+      "quadro": "60s",
+      "tipo": "short",
+      "formato": "noticia",
+      "nota": 3.3,
+      "assunto": "Minecraft Dungeons chega ao iPhone e iPad com todas as DLCs",
+      "palavra_chave": "minecraft dungeons iphone",
+      "por_que_em_alta": "Oficina da Net 22/12; games dão view no canal. Só uma fonte lida.",
+      "evidencias": [
+        "https://www.oficinadanet.com.br/games/75097-minecraft-dungeons-iphone-ipad-lancamento"
+      ],
+      "angulo": "Gancho: 'Minecraft Dungeons agora roda no seu iPhone.' Como baixar, preço na App Store, o que vem junto.",
+      "fontes": [
+        {
+          "nome": "Oficina da Net",
+          "url": "https://www.oficinadanet.com.br/games/75097-minecraft-dungeons-iphone-ipad-lancamento"
+        }
+      ],
+      "imagens_oficiais": [
+        "Página do jogo na App Store / minecraft.net"
+      ],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Sem produto."
+      },
+      "verificar_antes": "Confirmar na App Store/Mojang preço, aparelhos compatíveis e se está disponível no Brasil."
+    },
     {
       "origem": "br",
       "post_relacionado": "",
@@ -1303,120 +1405,6 @@
       },
       "status": "nova",
       "verificar_antes": "Conferir os passos nas páginas oficiais antes de escrever; menus variam por marca."
-    },
-    {
-      "data": "2026-12-12",
-      "origem": "br",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "nota": 4.4,
-      "assunto": "Histórias Tech: a estreia da Apple na bolsa (12/12/1980): ação a US$ 22, 4,6 milhões de ações esgotadas em minutos",
-      "por_que_em_alta": "Aniversário de 46 anos hoje (12/12). Fatos conferidos em 2 fontes nesta busca: IPO em 12/12/1980 a US$ 22 por ação, cerca de US$ 100 milhões levantados, 4,6 milhões de ações, maior IPO desde a Ford (1956).",
-      "evidencias": [
-        "https://www.computerhistory.org/tdih/december/12/",
-        "https://techcrunch.com/2017/09/15/a-look-back-in-ipo-apple-the-early-pc-purveyor/",
-        "https://www.engadget.com/2013/12/12/33-years-ago-today-apple-launched-its-ipo/"
-      ],
-      "angulo": "Gancho: 'Em 12 de dezembro de 1980 a Apple vendeu 4,6 milhões de ações e esgotou tudo em minutos.' Ato 1: o maior IPO desde a Ford (1956); preço previsto US$ 14, abriu a US$ 22 (CHM: fechou a US$ 29). Ato 2: mais de 40 dos cerca de 1.000 funcionários viraram milionários (CHM). Ato 3: lição sobre valor que vem depois do produto; fechar com pergunta.",
-      "fontes": [
-        {
-          "nome": "Computer History Museum",
-          "url": "https://www.computerhistory.org/tdih/december/12/"
-        },
-        {
-          "nome": "TechCrunch",
-          "url": "https://techcrunch.com/2017/09/15/a-look-back-in-ipo-apple-the-early-pc-purveyor/"
-        }
-      ],
-      "imagens_oficiais": [
-        "Wikimedia Commons (CC) com crédito"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto."
-      },
-      "status": "em_video",
-      "verificar_antes": "NÃO usar 'mais milionários que qualquer empresa' (sem fonte). Divergências: valor de mercado US$ 1,778 bi (CHM) x US$ 1,7 bi (TechCrunch/Rabois): dizer 'cerca de 1,7 bilhão'. Total levantado: 'cerca de US$ 100 milhões' (não 101). Participação de Jobs (~15%) só citada de passagem, não usar. Fotos: Wikimedia Commons CC com crédito. Numero do episódio: 5."
-    },
-    {
-      "data": "2026-12-11",
-      "origem": "gringo",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 3.2,
-      "assunto": "Android Drop de dezembro: Gemini no Android Auto, Tap to Share e Ask Family Link chegam aos celulares",
-      "por_que_em_alta": "Android Authority, Droid-Life, Tech Advisor, Fonearena e a página oficial android.com cobrem desde 01/12 (2+ fontes de fora). Chegada ao Brasil e por modelo não confirmada.",
-      "evidencias": [
-        "https://androidauthority.com/google-december-android-drop-all-new-features-3741530/",
-        "https://www.android.com/new-features-on-android/featured/december-2026/"
-      ],
-      "angulo": "Gancho: 'O Android do seu celular ganha 7 recursos novos este mês: veja quais já podem chegar.' Só o que a página oficial confirmar para o Brasil.",
-      "fontes": [
-        {
-          "nome": "Android (oficial)",
-          "url": "https://www.android.com/new-features-on-android/featured/december-2026/"
-        },
-        {
-          "nome": "Android Authority",
-          "url": "https://androidauthority.com/google-december-android-drop-all-new-features-3741530/"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.android.com/new-features-on-android/featured/december-2026/"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto."
-      },
-      "criterios_gringo": "1 sim; 2 parcial; 3 a verificar no YouTube BR; 4 não. 2 de 4 (fraca).",
-      "status": "nova",
-      "verificar_antes": "Abrir a página oficial e ver o que vale para o Brasil; se só EUA, descartar."
-    },
-    {
-      "data": "2026-12-10",
-      "origem": "gringo",
-      "quadro": "lafora",
-      "formato": "explicador",
-      "tipo": "longo",
-      "nota": 4.3,
-      "assunto": "Óculos inteligentes do Google com Samsung, Warby Parker e Gentle Monster entram à venda hoje (10/12) a partir de US$ 395: chegam ao Brasil? por quanto?",
-      "por_que_em_alta": "9to5Google (12/11), Ars Technica, Fast Company, Inc. e vr.org cobrem; venda e envio começam hoje nos EUA (Warby Parker, a partir de US$ 395) e EUA/Coreia do Sul (Gentle Monster, US$ 449 a 489). Contas Google só dos EUA e Coreia do Sul funcionam; Brasil não citado. Pergunta natural do brasileiro. Concorrência direta com Ray-Ban Meta, que já tem público aqui.",
-      "evidencias": [
-        "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/",
-        "https://fourweekmba.com/ai-google-ai-glasses-ship-dec-10-from-395-with-warby-samsung/",
-        "https://vr.org/articles/google-intelligent-eyewear-395-preorders-december-10-compatible-phones-2026"
-      ],
-      "angulo": "Gancho: 'Os óculos com Gemini do Google começam a ser vendidos hoje, mas só nos EUA e na Coreia: dá para ter um aqui?' Câmera de 12 MP, tradução em mais de 70 idiomas, 9 h de bateria, 40 a 44 g, IPX4, compatível com Android e iPhone 13 Pro+. Brasil: contas Google só EUA/Coreia, então importar tem limite; preço convertido como estimativa com cotação e data. Alternativas já à venda aqui só do catálogo, se houver.",
-      "fontes": [
-        {
-          "nome": "9to5Google",
-          "url": "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/"
-        },
-        {
-          "nome": "Warby Parker (página oficial)",
-          "url": "https://www.warbyparker.com/collections/intelligent-eyewear/sunglasses"
-        },
-        {
-          "nome": "vr.org",
-          "url": "https://vr.org/articles/google-intelligent-eyewear-395-preorders-december-10-compatible-phones-2026"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://store.google.com/magazine/warby_parker_wren?hl=en-US",
-        "https://www.warbyparker.com/collections/intelligent-eyewear/sunglasses (crédito Divulgação/Google, Warby Parker)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Alternativa de óculos/fone de áudio do catálogo, se houver; senão veredito sem produto."
-      },
-      "criterios_gringo": "1 sim; 2 sim (curiosidade e importação; contas restritas); 3 a verificar no YouTube BR; 4 parcial. 3 de 4.",
-      "status": "em_video",
-      "verificar_antes": "Li 9to5Google (via resumo) e resultados de busca; abrir página oficial do Google/Warby Parker. Restrição de conta (EUA/Coreia, 18+) vem de um só resultado: confirmar. Não dar preço no Brasil como fato. Confirmar regra de importação vigente com data. Alternativa: Huawei Pura X Max (evento hoje) só se o Brasil entrar."
     }
   ]
 }
