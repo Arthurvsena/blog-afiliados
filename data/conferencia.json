@@ -1219,24 +1219,39 @@
    ],
    "conferido_em": "2026-12-22 10:52"
   },
-  "2026-12-23-ios-27-3-1-falha-ataque-apple": {
-   "canal": "youtube",
+  "celular-carregando-banheiro": {
+   "canal": "segura",
    "data": "2026-12-23",
-   "video": "2026-12-23-ios-27-3-1-falha-ataque-apple.mp4",
-   "caminho": "_videos/2026-12-23-ios-27-3-1-falha-ataque-apple.mp4",
-   "hash_capa": "c624729387b3333b31b30a3e59666969a41e",
+   "video": "celular-carregando-banheiro.mp4",
+   "caminho": "_segura/celular-carregando-banheiro.mp4",
+   "hash_capa": "01f00101f6439b617d53a5b9878cf95eb05b",
    "status": "aprovado",
    "automatico": {
     "problemas": [],
-    "avisos": []
+    "avisos": [
+     "54 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
    },
-   "folha": "_conferencia/2026-12-23-ios-27-3-1-falha-ataque-apple-folha.jpg",
+   "folha": "_conferencia/celular-carregando-banheiro-folha.jpg",
    "motivos": [
-    "avisos menores: cena 8 nao mostra item sobre atualizacao automatica (so Ajustes/Geral/Atualizacao de Software)",
-    "cena 1 tem texto sobre print borrado mas legivel",
-    "cena 5 reaproveita o clipe do gancho"
+    "54 s, abaixo de 1 min (sem Programa de Recompensas)",
+    "capa com legenda sobreposta ao texto da capa no 1o quadro",
+    "cena 3 escura com choque pouco visivel no quadro amostrado",
+    "celular pequeno nas cenas 1-5"
    ],
-   "conferido_em": "2026-12-23 10:40"
+   "conferido_em": "2026-12-23 10:45"
+  },
+  "escada-carregando-caixa": {
+   "status": "reprovado",
+   "motivos": [
+    "Capa: texto cortado, termina em 'VOCÊ SOBE NA ESCADA CARREGANDO UMA' sem 'caixa' (capa_texto truncado)",
+    "trocar por frase completa e curta, ex. 'Escada com caixa na mão?'. Cena 2: fala 'pegar a caixa grande com as duas mãos e subir' e etiqueta 'Duas mãos ocupadas', mas a caixa está no chão e o boneco sobe de mãos vazias",
+    "fazer o boneco carregar a caixa (momento 'duas') ou trocar a fala. Cena 4: fala 'segurando a caixa só com uma mão', mas a caixa continua no chão e nenhuma mão segura nada",
+    "pôr a caixa na mão do boneco. Cena 3: placar 1x0 cortado no topo do quadro (reposicionar dentro da área segura). Cena 8: boneco cortado na borda direita, sem a ação de chamar alguém nem outra pessoa na tela",
+    "reenquadrar e pôr o ajudante. Cena 9: fala 'caixa lá em cima, pés no chão', mas a caixa está no chão ao lado da escada e o boneco está cortado na borda",
+    "pôr a caixa no topo da escada e reenquadrar. Aviso: 53 s, abaixo de 1 minuto."
+   ],
+   "conferido_em": "2026-12-23 10:45"
   }
  }
 }

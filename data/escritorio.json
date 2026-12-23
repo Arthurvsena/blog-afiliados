@@ -1,385 +1,385 @@
 {
- "ultima_execucao": "2026-12-23T07:45",
- "agentes": {
-  "chefe": {
-   "status": "ok",
-   "tarefa": "Coordenei a rotina: 8 posts novos e 1 atualizado, tudo revisado por SEO, viral, vendas e design."
-  },
-  "pesquisador": {
-   "status": "ok",
-   "tarefa": "Trouxe 5 notícias do dia (WhatsApp, Mario Galaxy 2 no PC, Proton, Muse, Deezer) e limpei as pendentes velhas."
-  },
-  "curador": {
-   "status": "ocioso",
-   "tarefa": "Não fui chamado: o catálogo cobre as pautas."
-  },
-  "redator": {
-   "status": "ok",
-   "tarefa": "Escrevi 5 notícias, o tutorial de smartwatch novo, o guia do controle 8BitDo e o review da tomada Positivo."
-  },
-  "seo": {
-   "status": "ok",
-   "tarefa": "Revisei os 8 posts e ajustei palavras secundárias do tutorial de smartwatch e a abertura do Deezer."
-  },
-  "atualizador": {
-   "status": "ok",
-   "tarefa": "Reescrevi o post de Gemini 4 Argon x Carbon com a disponibilidade e a tabela de preços de hoje."
-  },
-  "designer": {
-   "status": "ok",
-   "tarefa": "Coloquei foto e capa nos 8 posts; 4 ficaram só com logo."
-  },
-  "vendas": {
-   "status": "ok",
-   "tarefa": "Pus links de oferta no guia do 8BitDo e no review da tomada; deixei as notícias sem venda forçada."
-  },
-  "viral": {
-   "status": "ok",
-   "tarefa": "Dei nota às pautas, afiei os compartilhamentos e escrevi os textos de redes dos 8 posts."
-  },
-  "produtor": {
-   "status": "ok",
-   "tarefa": "Aprovei o Short do ChatGPT Plus e o longo da bateria de 36 segundos, com fontes conferidas."
-  },
-  "roteirista": {
-   "status": "ok",
-   "tarefa": "Escrevi o Short do ChatGPT Plus e o longo da bateria Eve 100C, sem afirmar o que ninguém testou."
-  },
-  "analista": {
-   "status": "ok",
-   "tarefa": "Trouxe 35 cliques e 3 pedidos (8 a 14/12), melhor semana; sem visitas desde 01/12"
-  },
-  "seg_animador": {
-   "status": "erro",
-   "tarefa": "Não consegui montar o vídeo hoje (veja o log do Actions)"
-  },
-  "seg_narrador": {
-   "status": "ocioso",
-   "tarefa": "Sem vídeo para narrar hoje"
-  },
-  "seg_roteirista": {
-   "status": "ok",
-   "tarefa": "Escrevi 14 roteiros novos do Segura Aí 3D"
-  },
-  "seg_publicador": {
-   "status": "ok",
-   "tarefa": "Publiquei: Lâmpada piscando (17/12 12:15) e 3 sinais da tomada (17/12 19:15)"
-  },
-  "marketing": {
-   "status": "ok",
-   "tarefa": "2026-12-21: sem cupom novo; Natal no ar até 24/12, Ano Novo entra em 25/12; produtos conferidos (todos ativos); banners regerados; sem data nova nos próximos 21 dias",
-   "ultima_tarefa": "2026-12-21: sem cupom novo; Natal no ar até 24/12, Ano Novo entra em 25/12; produtos conferidos (todos ativos); banners regerados; sem data nova nos próximos 21 dias",
-   "ultima_acao": "2026-12-21: sem cupom novo; Natal no ar até 24/12, Ano Novo entra em 25/12; produtos conferidos (todos ativos); banners regerados; sem data nova nos próximos 21 dias"
-  },
-  "seg_testador": {
-   "status": "ok",
-   "tarefa": "Testando gancho × duração; extintor 106 views em 14 h, sem vencedor ainda"
-  },
-  "tendencias": {
-   "status": "ok",
-   "tarefa": "Achei o Wrapped (confirmado no Newsroom) e a Fujifilm X-T6 como pautas de hoje."
-  }
- },
- "historico": [
-  {
-   "data": "2026-12-16",
-   "agente": "seg_animador",
-   "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: lampada-piscando-bocal tomada-estalo-faisca "
-  },
-  {
-   "data": "2026-12-16",
-   "agente": "seg_narrador",
-   "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
-  },
-  {
-   "data": "2026-12-16",
-   "agente": "seg_roteirista",
-   "texto": "O lote de roteiros não saiu (veja o log do Actions)"
-  },
-  {
-   "data": "2026-12-17",
-   "agente": "seg_testador",
-   "texto": "Testando gancho × duração; extintor 106 views em 14 h, sem vencedor ainda"
-  },
-  {
-   "data": "2026-12-17",
-   "agente": "seg_publicador",
-   "texto": "Publiquei: Lâmpada piscando (17/12 12:15) e 3 sinais da tomada (17/12 19:15)"
-  },
-  {
-   "data": "2026-12-17",
-   "agente": "analista",
-   "texto": "Sem visitas de 16/12 (Cloudflare pede login, 3º dia). Google 15/12: 1 clique, 44 impressões; 7 dias: 4 cliques"
-  },
-  {
-   "data": "2026-12-17",
-   "agente": "curador",
-   "texto": "Cadastrei 10 produtos com link: 3 teclados brancos Redragon e 1 controle 8BitDo (gamer), 3 tomadas Intelbras e 1 controle Positivo (casa) e 2 carregadores Motorola."
-  },
-  {
-   "data": "2026-12-17",
-   "agente": "produtor",
-   "texto": "Aprovei o Short do ChatGPT Plus e o longo da bateria de 36 segundos, com fontes conferidas."
-  },
-  {
-   "data": "2026-12-17",
-   "agente": "roteirista",
-   "texto": "Escrevi o Short do ChatGPT Plus e o longo da bateria Eve 100C, sem afirmar o que ninguém testou."
-  },
-  {
-   "data": "2026-12-18",
-   "agente": "pesquisador",
-   "texto": "Achei 5 notícias com fonte e abasteci a fila com 9 pautas."
-  },
-  {
-   "data": "2026-12-18",
-   "agente": "redator",
-   "texto": "Escrevi 7 posts: 4 notícias, 1 tutorial e 2 guias de compra."
-  },
-  {
-   "data": "2026-12-18",
-   "agente": "seo",
-   "texto": "Revisei os 7 posts e liguei os tutoriais de fone TWS."
-  },
-  {
-   "data": "2026-12-18",
-   "agente": "vendas",
-   "texto": "Conferi as chamadas de compra dos guias e do smartwatch."
-  },
-  {
-   "data": "2026-12-18",
-   "agente": "designer",
-   "texto": "Coloquei foto e componentes nos 7 posts novos."
-  },
-  {
-   "data": "2026-12-18",
-   "agente": "viral",
-   "texto": "Escrevi os textos de redes dos 7 posts."
-  },
-  {
-   "data": "2026-12-18",
-   "agente": "atualizador",
-   "texto": "Atualizei os smartwatches baratos com o Redmi Watch 5 Lite."
-  },
-  {
-   "data": "2026-12-19",
-   "agente": "chefe",
-   "texto": "Coordenei a rotina: 5 notícias, 1 tutorial, 2 guias e 1 atualização no ar."
-  },
-  {
-   "data": "2026-12-19",
-   "agente": "pesquisador",
-   "texto": "Trouxe 5 notícias do dia com fontes (Nubank com IAs, Game Pass, marco legal da IA, Claude por voz, Redmi Note 18 Pro Max)."
-  },
-  {
-   "data": "2026-12-19",
-   "agente": "redator",
-   "texto": "Escrevi as 5 notícias, o tutorial de atualização do Android e os guias de fone TWS com ANC e Mi Band com GPS."
-  },
-  {
-   "data": "2026-12-19",
-   "agente": "seo",
-   "texto": "Revisei os 8 posts novos, acrescentei links internos e separei a intenção do guia de ANC do post antigo."
-  },
-  {
-   "data": "2026-12-19",
-   "agente": "vendas",
-   "texto": "Pus links de oferta no Redmi, no Game Pass e no Mi Band, e um parágrafo de Natal no guia de teclados."
-  },
-  {
-   "data": "2026-12-19",
-   "agente": "designer",
-   "texto": "Coloquei foto, capa e blocos visuais nos 8 posts e revisei o guia de teclados."
-  },
-  {
-   "data": "2026-12-19",
-   "agente": "viral",
-   "texto": "Dei nota às pautas, afiei os 8 posts e escrevi os textos de redes (Nubank e Game Pass primeiro)."
-  },
-  {
-   "data": "2026-12-19",
-   "agente": "atualizador",
-   "texto": "Atualizei o guia de teclados mecânicos até R$ 200 com links para os posts novos."
-  },
-  {
-   "data": "2026-12-19",
-   "agente": "marketing",
-   "texto": "Conferi Natal e Ano Novo, regerei os banners e não achei cupom novo."
-  },
-  {
-   "data": "2026-12-20",
-   "agente": "chefe",
-   "texto": "Coordenei a rotina: 4 notícias/tutorial, 1 análise, 2 guias e 1 atualização no ar."
-  },
-  {
-   "data": "2026-12-20",
-   "agente": "pesquisador",
-   "texto": "Trouxe 4 notícias e tutoriais do dia (ChatGPT com vídeo, Gemini Helium, PS6, espelhar celular) e 9 pautas novas na fila."
-  },
-  {
-   "data": "2026-12-20",
-   "agente": "redator",
-   "texto": "Escrevi as 4 notícias e tutorial, a análise de relógio inteligente e os guias de Mi Band Active 9 e power bank para Samsung."
-  },
-  {
-   "data": "2026-12-20",
-   "agente": "seo",
-   "texto": "Revisei os 7 posts novos: palavras-chave, links internos e conferência dos watts do Galaxy."
-  },
-  {
-   "data": "2026-12-20",
-   "agente": "vendas",
-   "texto": "Pus links de compra nos guias de relógio e Mi Band e revisei o post de tomada inteligente."
-  },
-  {
-   "data": "2026-12-20",
-   "agente": "designer",
-   "texto": "Coloquei foto e capa nos 7 posts novos; os de notícia ficaram só com logo."
-  },
-  {
-   "data": "2026-12-20",
-   "agente": "viral",
-   "texto": "Dei nota viral às pautas e escrevi os textos de redes dos 7 posts."
-  },
-  {
-   "data": "2026-12-20",
-   "agente": "atualizador",
-   "texto": "Atualizei o guia de tomada inteligente com os produtos novos do catálogo."
-  },
-  {
-   "data": "2026-12-21",
-   "agente": "redator",
-   "texto": "Escrevi as 5 notícias, o tutorial de Gmail, a análise do iOS 27 e os guias de Mi Band original e fone esportivo."
-  },
-  {
-   "data": "2026-12-21",
-   "agente": "seo",
-   "texto": "Revisei os 9 posts novos: títulos, links internos e tirei de fontes o que não foi lido."
-  },
-  {
-   "data": "2026-12-21",
-   "agente": "viral",
-   "texto": "Dei nota viral às pautas e escrevi os textos de redes dos 9 posts."
-  },
-  {
-   "data": "2026-12-21",
-   "agente": "designer",
-   "texto": "Coloquei foto e capa nos 9 posts; 7 ficaram só com logo."
-  },
-  {
-   "data": "2026-12-21",
-   "agente": "pesquisador",
-   "texto": "Trouxe 5 notícias do dia (Razr Flex, 007 First Light, GeForce NOW, ChatGPT Skydive, SynthID no iPhone) e descartei a do UFS 5.0."
-  },
-  {
-   "data": "2026-12-21",
-   "agente": "vendas",
-   "texto": "Conferi os 9 posts e troquei a âncora com preço do guia de fone esportivo."
-  },
-  {
-   "data": "2026-12-21",
-   "agente": "analista",
-   "texto": "Melhor semana até agora (8 a 14/12): 35 cliques ML (17 antes) e 3 pedidos. Visitas seguem sem dado (Cloudflare sem login)."
-  },
-  {
-   "data": "2026-12-21",
-   "agente": "chefe",
-   "texto": "Reunião semanal: apostas de oferta, hub iPhone, tutoriais pós-Natal e links internos."
-  },
-  {
-   "data": "2026-12-21",
-   "agente": "analista",
-   "texto": "Melhor semana: 35 cliques e 3 pedidos."
-  },
-  {
-   "data": "2026-12-21",
-   "agente": "seo",
-   "texto": "CTR 0,5%, impressões -53%."
-  },
-  {
-   "data": "2026-12-21",
-   "agente": "vendas",
-   "texto": "Pediu ofertas no iPhone 11, A07 e Game Pass."
-  },
-  {
-   "data": "2026-12-21",
-   "agente": "curador",
-   "texto": "Catálogo cobre as pautas."
-  },
-  {
-   "data": "2026-12-22",
-   "agente": "chefe",
-   "texto": "Coordenei a rotina: 8 posts novos, 1 atualizado e o hub do iPhone usado entregue antes de 23/12."
-  },
-  {
-   "data": "2026-12-22",
-   "agente": "pesquisador",
-   "texto": "Trouxe 5 notícias do dia, com o golpe do QR Code do Pix dentro do prazo."
-  },
-  {
-   "data": "2026-12-22",
-   "agente": "redator",
-   "texto": "Escrevi 5 notícias, o tutorial de eSIM no iPhone, o hub do iPhone usado e o guia de power bank com indução."
-  },
-  {
-   "data": "2026-12-22",
-   "agente": "seo",
-   "texto": "Revisei os 8 posts, liguei o Game Pass ao guia anual e o A07 a celulares de entrada, e listei 5 URLs para indexar."
-  },
-  {
-   "data": "2026-12-22",
-   "agente": "vendas",
-   "texto": "Pus ofertas no hub e no guia de power bank e os cards de oferta no iPhone 11, no A07 e nos 2 posts de Game Pass."
-  },
-  {
-   "data": "2026-12-22",
-   "agente": "designer",
-   "texto": "Coloquei foto, capa e blocos nos 8 posts novos; 6 ficaram só com logo."
-  },
-  {
-   "data": "2026-12-22",
-   "agente": "viral",
-   "texto": "Dei a nota viral às pautas e escrevi os textos de rede dos 8 posts."
-  },
-  {
-   "data": "2026-12-22",
-   "agente": "atualizador",
-   "texto": "Atualizei o tutorial de WhatsApp clonado com a Central de Ajuda oficial."
-  },
-  {
-   "data": "2026-12-23",
-   "agente": "pesquisador",
-   "texto": "Cinco notícias do dia com fonte."
-  },
-  {
-   "data": "2026-12-23",
-   "agente": "redator",
-   "texto": "Oito posts novos: 5 notícias, 1 tutorial e 2 guias."
-  },
-  {
-   "data": "2026-12-23",
-   "agente": "seo",
-   "texto": "Revisão dos 8 posts."
-  },
-  {
-   "data": "2026-12-23",
-   "agente": "viral",
-   "texto": "Textos de redes dos 8 posts."
-  },
-  {
-   "data": "2026-12-23",
-   "agente": "vendas",
-   "texto": "Ofertas nos 2 guias de compra."
-  },
-  {
-   "data": "2026-12-23",
-   "agente": "designer",
-   "texto": "Fotos e capas dos 8 posts."
-  },
-  {
-   "data": "2026-12-23",
-   "agente": "atualizador",
-   "texto": "Gemini 4 Argon x Carbon atualizado."
-  }
- ]
+  "ultima_execucao": "2026-12-22T07:40",
+  "agentes": {
+    "chefe": {
+      "status": "ok",
+      "tarefa": "Coordenei a rotina: 8 posts novos, 1 atualizado e o hub do iPhone usado entregue antes de 23/12."
+    },
+    "pesquisador": {
+      "status": "ok",
+      "tarefa": "Trouxe 5 notícias do dia, com o golpe do QR Code do Pix dentro do prazo."
+    },
+    "curador": {
+      "status": "ocioso",
+      "tarefa": "Não fui chamado: o catálogo cobre as pautas."
+    },
+    "redator": {
+      "status": "ok",
+      "tarefa": "Escrevi 5 notícias, o tutorial de eSIM no iPhone, o hub do iPhone usado e o guia de power bank com indução."
+    },
+    "seo": {
+      "status": "ok",
+      "tarefa": "Revisei os 8 posts, liguei o Game Pass ao guia anual e o A07 a celulares de entrada, e listei 5 URLs para indexar."
+    },
+    "atualizador": {
+      "status": "ok",
+      "tarefa": "Atualizei o tutorial de WhatsApp clonado com a Central de Ajuda oficial."
+    },
+    "designer": {
+      "status": "ok",
+      "tarefa": "Coloquei foto, capa e blocos nos 8 posts novos; 6 ficaram só com logo."
+    },
+    "vendas": {
+      "status": "ok",
+      "tarefa": "Pus ofertas no hub e no guia de power bank e os cards de oferta no iPhone 11, no A07 e nos 2 posts de Game Pass."
+    },
+    "viral": {
+      "status": "ok",
+      "tarefa": "Dei a nota viral às pautas e escrevi os textos de rede dos 8 posts."
+    },
+    "produtor": {
+      "status": "ok",
+      "tarefa": "Aprovei o Short do ChatGPT Plus e o longo da bateria de 36 segundos, com fontes conferidas."
+    },
+    "roteirista": {
+      "status": "ok",
+      "tarefa": "Escrevi o Short do ChatGPT Plus e o longo da bateria Eve 100C, sem afirmar o que ninguém testou."
+    },
+    "analista": {
+      "status": "ok",
+      "tarefa": "Trouxe 35 cliques e 3 pedidos (8 a 14/12), melhor semana; sem visitas desde 01/12"
+    },
+    "seg_animador": {
+      "status": "ok",
+      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: celular-carregando-banheiro escada-carregando-caixa "
+    },
+    "seg_narrador": {
+      "status": "ok",
+      "tarefa": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    "seg_roteirista": {
+      "status": "ok",
+      "tarefa": "Escrevi 14 roteiros novos do Segura Aí 3D"
+    },
+    "seg_publicador": {
+      "status": "ok",
+      "tarefa": "Publiquei: Lâmpada piscando (17/12 12:15) e 3 sinais da tomada (17/12 19:15)"
+    },
+    "marketing": {
+      "status": "ok",
+      "tarefa": "2026-12-21: sem cupom novo; Natal no ar até 24/12, Ano Novo entra em 25/12; produtos conferidos (todos ativos); banners regerados; sem data nova nos próximos 21 dias",
+      "ultima_tarefa": "2026-12-21: sem cupom novo; Natal no ar até 24/12, Ano Novo entra em 25/12; produtos conferidos (todos ativos); banners regerados; sem data nova nos próximos 21 dias",
+      "ultima_acao": "2026-12-21: sem cupom novo; Natal no ar até 24/12, Ano Novo entra em 25/12; produtos conferidos (todos ativos); banners regerados; sem data nova nos próximos 21 dias"
+    },
+    "seg_testador": {
+      "status": "ok",
+      "tarefa": "Testando gancho × duração; extintor 106 views em 14 h, sem vencedor ainda"
+    },
+    "tendencias": {
+      "status": "ok",
+      "tarefa": "Achei o Wrapped (confirmado no Newsroom) e a Fujifilm X-T6 como pautas de hoje."
+    }
+  },
+  "historico": [
+    {
+      "data": "2026-12-04",
+      "agente": "pesquisador",
+      "texto": "5 notícias de hoje e 6 pautas novas na fila."
+    },
+    {
+      "data": "2026-12-15",
+      "agente": "analista",
+      "texto": "Leitura diária de 14/12: sem visitas (Cloudflare pediu login); Google 70 impressões, 0 cliques"
+    },
+    {
+      "data": "2026-12-16",
+      "agente": "seg_testador",
+      "texto": "Testando gancho × duração: sem vídeo novo para medir; 20,6% das views da semana vieram da Pesquisa"
+    },
+    {
+      "data": "2026-12-16",
+      "agente": "seg_publicador",
+      "texto": "Nenhum vídeo do Segura Aí para agendar (fila sem produzido; extintor-como-usar já agendado 16/12 12:15)"
+    },
+    {
+      "data": "2026-12-16",
+      "agente": "analista",
+      "texto": "Sem visitas de 15/12 (Cloudflare pede login, 2º dia). Google: 40 impressões, 0 cliques; review do Poco na posição 1 sem clique"
+    },
+    {
+      "data": "2026-12-16",
+      "agente": "seg_animador",
+      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: lampada-piscando-bocal tomada-estalo-faisca "
+    },
+    {
+      "data": "2026-12-16",
+      "agente": "seg_narrador",
+      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-12-16",
+      "agente": "seg_roteirista",
+      "texto": "O lote de roteiros não saiu (veja o log do Actions)"
+    },
+    {
+      "data": "2026-12-17",
+      "agente": "seg_testador",
+      "texto": "Testando gancho × duração; extintor 106 views em 14 h, sem vencedor ainda"
+    },
+    {
+      "data": "2026-12-17",
+      "agente": "seg_publicador",
+      "texto": "Publiquei: Lâmpada piscando (17/12 12:15) e 3 sinais da tomada (17/12 19:15)"
+    },
+    {
+      "data": "2026-12-17",
+      "agente": "analista",
+      "texto": "Sem visitas de 16/12 (Cloudflare pede login, 3º dia). Google 15/12: 1 clique, 44 impressões; 7 dias: 4 cliques"
+    },
+    {
+      "data": "2026-12-17",
+      "agente": "curador",
+      "texto": "Cadastrei 10 produtos com link: 3 teclados brancos Redragon e 1 controle 8BitDo (gamer), 3 tomadas Intelbras e 1 controle Positivo (casa) e 2 carregadores Motorola."
+    },
+    {
+      "data": "2026-12-17",
+      "agente": "produtor",
+      "texto": "Aprovei o Short do ChatGPT Plus e o longo da bateria de 36 segundos, com fontes conferidas."
+    },
+    {
+      "data": "2026-12-17",
+      "agente": "roteirista",
+      "texto": "Escrevi o Short do ChatGPT Plus e o longo da bateria Eve 100C, sem afirmar o que ninguém testou."
+    },
+    {
+      "data": "2026-12-18",
+      "agente": "pesquisador",
+      "texto": "Achei 5 notícias com fonte e abasteci a fila com 9 pautas."
+    },
+    {
+      "data": "2026-12-18",
+      "agente": "redator",
+      "texto": "Escrevi 7 posts: 4 notícias, 1 tutorial e 2 guias de compra."
+    },
+    {
+      "data": "2026-12-18",
+      "agente": "seo",
+      "texto": "Revisei os 7 posts e liguei os tutoriais de fone TWS."
+    },
+    {
+      "data": "2026-12-18",
+      "agente": "vendas",
+      "texto": "Conferi as chamadas de compra dos guias e do smartwatch."
+    },
+    {
+      "data": "2026-12-18",
+      "agente": "designer",
+      "texto": "Coloquei foto e componentes nos 7 posts novos."
+    },
+    {
+      "data": "2026-12-18",
+      "agente": "viral",
+      "texto": "Escrevi os textos de redes dos 7 posts."
+    },
+    {
+      "data": "2026-12-18",
+      "agente": "atualizador",
+      "texto": "Atualizei os smartwatches baratos com o Redmi Watch 5 Lite."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "chefe",
+      "texto": "Coordenei a rotina: 5 notícias, 1 tutorial, 2 guias e 1 atualização no ar."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "pesquisador",
+      "texto": "Trouxe 5 notícias do dia com fontes (Nubank com IAs, Game Pass, marco legal da IA, Claude por voz, Redmi Note 18 Pro Max)."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "redator",
+      "texto": "Escrevi as 5 notícias, o tutorial de atualização do Android e os guias de fone TWS com ANC e Mi Band com GPS."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "seo",
+      "texto": "Revisei os 8 posts novos, acrescentei links internos e separei a intenção do guia de ANC do post antigo."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "vendas",
+      "texto": "Pus links de oferta no Redmi, no Game Pass e no Mi Band, e um parágrafo de Natal no guia de teclados."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "designer",
+      "texto": "Coloquei foto, capa e blocos visuais nos 8 posts e revisei o guia de teclados."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "viral",
+      "texto": "Dei nota às pautas, afiei os 8 posts e escrevi os textos de redes (Nubank e Game Pass primeiro)."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "atualizador",
+      "texto": "Atualizei o guia de teclados mecânicos até R$ 200 com links para os posts novos."
+    },
+    {
+      "data": "2026-12-19",
+      "agente": "marketing",
+      "texto": "Conferi Natal e Ano Novo, regerei os banners e não achei cupom novo."
+    },
+    {
+      "data": "2026-12-20",
+      "agente": "chefe",
+      "texto": "Coordenei a rotina: 4 notícias/tutorial, 1 análise, 2 guias e 1 atualização no ar."
+    },
+    {
+      "data": "2026-12-20",
+      "agente": "pesquisador",
+      "texto": "Trouxe 4 notícias e tutoriais do dia (ChatGPT com vídeo, Gemini Helium, PS6, espelhar celular) e 9 pautas novas na fila."
+    },
+    {
+      "data": "2026-12-20",
+      "agente": "redator",
+      "texto": "Escrevi as 4 notícias e tutorial, a análise de relógio inteligente e os guias de Mi Band Active 9 e power bank para Samsung."
+    },
+    {
+      "data": "2026-12-20",
+      "agente": "seo",
+      "texto": "Revisei os 7 posts novos: palavras-chave, links internos e conferência dos watts do Galaxy."
+    },
+    {
+      "data": "2026-12-20",
+      "agente": "vendas",
+      "texto": "Pus links de compra nos guias de relógio e Mi Band e revisei o post de tomada inteligente."
+    },
+    {
+      "data": "2026-12-20",
+      "agente": "designer",
+      "texto": "Coloquei foto e capa nos 7 posts novos; os de notícia ficaram só com logo."
+    },
+    {
+      "data": "2026-12-20",
+      "agente": "viral",
+      "texto": "Dei nota viral às pautas e escrevi os textos de redes dos 7 posts."
+    },
+    {
+      "data": "2026-12-20",
+      "agente": "atualizador",
+      "texto": "Atualizei o guia de tomada inteligente com os produtos novos do catálogo."
+    },
+    {
+      "data": "2026-12-21",
+      "agente": "redator",
+      "texto": "Escrevi as 5 notícias, o tutorial de Gmail, a análise do iOS 27 e os guias de Mi Band original e fone esportivo."
+    },
+    {
+      "data": "2026-12-21",
+      "agente": "seo",
+      "texto": "Revisei os 9 posts novos: títulos, links internos e tirei de fontes o que não foi lido."
+    },
+    {
+      "data": "2026-12-21",
+      "agente": "viral",
+      "texto": "Dei nota viral às pautas e escrevi os textos de redes dos 9 posts."
+    },
+    {
+      "data": "2026-12-21",
+      "agente": "designer",
+      "texto": "Coloquei foto e capa nos 9 posts; 7 ficaram só com logo."
+    },
+    {
+      "data": "2026-12-21",
+      "agente": "pesquisador",
+      "texto": "Trouxe 5 notícias do dia (Razr Flex, 007 First Light, GeForce NOW, ChatGPT Skydive, SynthID no iPhone) e descartei a do UFS 5.0."
+    },
+    {
+      "data": "2026-12-21",
+      "agente": "vendas",
+      "texto": "Conferi os 9 posts e troquei a âncora com preço do guia de fone esportivo."
+    },
+    {
+      "data": "2026-12-21",
+      "agente": "analista",
+      "texto": "Melhor semana até agora (8 a 14/12): 35 cliques ML (17 antes) e 3 pedidos. Visitas seguem sem dado (Cloudflare sem login)."
+    },
+    {
+      "data": "2026-12-21",
+      "agente": "chefe",
+      "texto": "Reunião semanal: apostas de oferta, hub iPhone, tutoriais pós-Natal e links internos."
+    },
+    {
+      "data": "2026-12-21",
+      "agente": "analista",
+      "texto": "Melhor semana: 35 cliques e 3 pedidos."
+    },
+    {
+      "data": "2026-12-21",
+      "agente": "seo",
+      "texto": "CTR 0,5%, impressões -53%."
+    },
+    {
+      "data": "2026-12-21",
+      "agente": "vendas",
+      "texto": "Pediu ofertas no iPhone 11, A07 e Game Pass."
+    },
+    {
+      "data": "2026-12-21",
+      "agente": "curador",
+      "texto": "Catálogo cobre as pautas."
+    },
+    {
+      "data": "2026-12-22",
+      "agente": "chefe",
+      "texto": "Coordenei a rotina: 8 posts novos, 1 atualizado e o hub do iPhone usado entregue antes de 23/12."
+    },
+    {
+      "data": "2026-12-22",
+      "agente": "pesquisador",
+      "texto": "Trouxe 5 notícias do dia, com o golpe do QR Code do Pix dentro do prazo."
+    },
+    {
+      "data": "2026-12-22",
+      "agente": "redator",
+      "texto": "Escrevi 5 notícias, o tutorial de eSIM no iPhone, o hub do iPhone usado e o guia de power bank com indução."
+    },
+    {
+      "data": "2026-12-22",
+      "agente": "seo",
+      "texto": "Revisei os 8 posts, liguei o Game Pass ao guia anual e o A07 a celulares de entrada, e listei 5 URLs para indexar."
+    },
+    {
+      "data": "2026-12-22",
+      "agente": "vendas",
+      "texto": "Pus ofertas no hub e no guia de power bank e os cards de oferta no iPhone 11, no A07 e nos 2 posts de Game Pass."
+    },
+    {
+      "data": "2026-12-22",
+      "agente": "designer",
+      "texto": "Coloquei foto, capa e blocos nos 8 posts novos; 6 ficaram só com logo."
+    },
+    {
+      "data": "2026-12-22",
+      "agente": "viral",
+      "texto": "Dei a nota viral às pautas e escrevi os textos de rede dos 8 posts."
+    },
+    {
+      "data": "2026-12-22",
+      "agente": "atualizador",
+      "texto": "Atualizei o tutorial de WhatsApp clonado com a Central de Ajuda oficial."
+    },
+    {
+      "data": "2026-12-23",
+      "agente": "seg_animador",
+      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: celular-carregando-banheiro escada-carregando-caixa "
+    },
+    {
+      "data": "2026-12-23",
+      "agente": "seg_narrador",
+      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    }
+  ]
 }
