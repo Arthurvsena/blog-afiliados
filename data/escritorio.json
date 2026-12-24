@@ -51,7 +51,7 @@
     },
     "seg_animador": {
       "status": "ok",
-      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: celular-carregando-banheiro escada-carregando-caixa "
+      "tarefa": "Animei 1 vídeo(s) em 3D do Segura Aí: incendio-cozinha-saia-193 "
     },
     "seg_narrador": {
       "status": "ok",
@@ -81,16 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-04",
-      "agente": "pesquisador",
-      "texto": "5 notícias de hoje e 6 pautas novas na fila."
-    },
-    {
-      "data": "2026-12-15",
-      "agente": "analista",
-      "texto": "Leitura diária de 14/12: sem visitas (Cloudflare pediu login); Google 70 impressões, 0 cliques"
-    },
     {
       "data": "2026-12-16",
       "agente": "seg_testador",
@@ -378,6 +368,16 @@
     },
     {
       "data": "2026-12-23",
+      "agente": "seg_narrador",
+      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-12-24",
+      "agente": "seg_animador",
+      "texto": "Animei 1 vídeo(s) em 3D do Segura Aí: incendio-cozinha-saia-193 "
+    },
+    {
+      "data": "2026-12-24",
       "agente": "seg_narrador",
       "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
     }

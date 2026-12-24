@@ -1252,6 +1252,41 @@
     "pôr a caixa no topo da escada e reenquadrar. Aviso: 53 s, abaixo de 1 minuto."
    ],
    "conferido_em": "2026-12-23 10:45"
+  },
+  "fio-sob-tapete": {
+   "canal": "segura",
+   "data": "2026-12-24",
+   "video": "fio-sob-tapete.mp4",
+   "caminho": "_segura/fio-sob-tapete.mp4",
+   "hash_capa": "00f00201f3012d109531a659e79e7903d09d",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": [
+     "56 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
+   },
+   "folha": "_conferencia/fio-sob-tapete-folha.jpg",
+   "motivos": [
+    "cena 8: fala diz 'chama um eletricista pra colocar uma tomada nova' mas o quadro mostra só um sofá azul em primeiro plano tapando tudo",
+    "não aparece tomada nem eletricista (o personagem em z=-1.4 fica atrás do sofá). Conserto: tirar o sofá da frente da câmera perto:tomada.tomada, ou pôr o personagem e a tomada visíveis com a etiqueta '2. Tomada nova' apontando para a tomada. Cena 4: fala diz 'arrasta o sofá por cima também' e não há sofá na cena",
+    "pôr objeto sofá sobre o fio ou tirar o sofá da fala. Cena 5: personagem caído pequeno ao fundo e fio rachando quase fora de foco",
+    "aproximar a câmera do fio. Avisos: duração 56 s, abaixo de 1 min sem Programa de Recompensas",
+    "cena 3 a faísca sai pela borda direita."
+   ],
+   "conferido_em": "2026-12-24 10:47"
+  },
+  "incendio-cozinha-saia-193": {
+   "status": "reprovado",
+   "motivos": [
+    "cena 8: fala 'liga 193 e diz o endereco' e etiqueta '3. Liga 193', mas nao ha celular no quadro (so tomada)",
+    "por celular perto/na mao do personagem (objeto celular na cena 8). Cena 10: fala 'salvar o 193 no celular' e o celular (x0.9,z0.9) fica fora do enquadramento da camera rosto",
+    "trocar camera ou reposicionar o celular para aparecer. Cena 2: etiqueta 'Fogo grande demais' mas a chama e pequena (aumentar o fogo ou trocar a etiqueta). Avisos: cena 3 a etiqueta ERRO 1 fica atras do placar (cortada)",
+    "56s abaixo de 1 min (sem Recompensas)",
+    "hashtags #nr10 #tst #segurancadotrabalho nao combinam com incendio domestico",
+    "cena 9 fala 'bombeiros a caminho/todos fora' sem outros personagens ou bombeiros."
+   ],
+   "conferido_em": "2026-12-24 10:47"
   }
  }
 }

@@ -763,7 +763,21 @@
   },
   {
    "slug": "fio-sob-tapete",
-   "status": "pronto"
+   "status": "revisar",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "numero",
+    "duracao": "curto",
+    "legenda": "completa",
+    "hashtags": "poucas"
+   },
+   "motivo": [
+    "cena 8: fala diz 'chama um eletricista pra colocar uma tomada nova' mas o quadro mostra só um sofá azul em primeiro plano tapando tudo",
+    "não aparece tomada nem eletricista (o personagem em z=-1.4 fica atrás do sofá). Conserto: tirar o sofá da frente da câmera perto:tomada.tomada, ou pôr o personagem e a tomada visíveis com a etiqueta '2. Tomada nova' apontando para a tomada. Cena 4: fala diz 'arrasta o sofá por cima também' e não há sofá na cena",
+    "pôr objeto sofá sobre o fio ou tirar o sofá da fala. Cena 5: personagem caído pequeno ao fundo e fio rachando quase fora de foco",
+    "aproximar a câmera do fio. Avisos: duração 56 s, abaixo de 1 min sem Programa de Recompensas",
+    "cena 3 a faísca sai pela borda direita."
+   ]
   },
   {
    "slug": "lampada-piscando-bocal",
@@ -781,7 +795,16 @@
   },
   {
    "slug": "incendio-cozinha-saia-193",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-24",
+   "release": "segura-2026-12-24",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "pergunta",
+    "duracao": "curto",
+    "legenda": "curta",
+    "hashtags": "nicho"
+   }
   },
   {
    "slug": "lampada-quebrada-bocal",
