@@ -7,7 +7,7 @@ palavras_secundarias: ["bloquear chamadas desconhecidas", "silenciar números de
 editoria: tutoriais
 tipo: tutorial
 publicado: 2026-11-06 11:00
-atualizado: 2026-11-06
+atualizado: 2026-12-24
 fontes:
   - nome: "Apple Suporte (Gerenciar números desconhecidos no iPhone)"
     url: "https://support.apple.com/es-lamr/111106"
@@ -17,6 +17,10 @@ fontes:
     url: "https://canaltech.com.br/ios/como-bloquear-chamadas-desconhecidas-iphone/"
   - nome: "Canaltech (números não salvos)"
     url: "https://canaltech.com.br/apps/como-bloquear-chamadas-de-numeros-nao-salvos/"
+  - nome: "MacMagazine (filtragem de ligações no iOS 26)"
+    url: "https://macmagazine.com.br/post/2025/10/25/como-usar-a-filtragem-de-ligacoes-do-app-telefone-iphone-ipad-e-mac/"
+  - nome: "Teletime (Anatel e chamadas abusivas)"
+    url: "https://teletime.com.br/19/10/2026/operadoras-bloqueio-chamadas-abusivas/"
   - nome: "Claro"
     url: "https://www.claro.com.br/blog/celular/como-bloquear-chamadas-desconhecidas"
 tags: ["iPhone", "Android", "golpes", "segurança digital", "chamadas"]
@@ -65,7 +69,7 @@ Segundo a página de suporte da Apple, o caminho fica em Ajustes > Apps > Telefo
 4. **Escolha** Silenciar. As chamadas de números fora da agenda serão silenciadas e enviadas à caixa postal.
 5. **Teste** pedindo a alguém com número que você não salvou que ligue para você.
 
-A Apple lista três opções para o app Telefone: Nunca, Solicitar motivo da ligação e Silenciar. A do meio faz o aparelho perguntar à pessoa por que ela está ligando antes de tocar. Segundo guias e relatos de usuários, ela depende de modelo, versão do iOS e operadora, e pode nem aparecer no seu menu.
+A Apple lista três opções para o app Telefone: Nunca, Solicitar motivo da ligação e Silenciar. A do meio faz o aparelho perguntar à pessoa por que ela está ligando e transcrever a resposta na tela antes de tocar. A MacMagazine liga esse recurso ao iOS 26. Segundo relatos de usuários, ela depende de modelo, versão do iOS e operadora, e pode nem aparecer no seu menu. Na Comunidade Apple em português também há quem diga que o filtro não funcionou depois da atualização para o iOS 26. Se for seu caso, bloqueie o número direto pelo app Telefone.
 
 Quem continua tocando? Contatos, números sugeridos pela Siri e pessoas com quem você já trocou mensagens ou e-mails, de acordo com a comunidade Apple e o Canaltech. A Apple também informa que uma ligação para serviço de emergência desativa a triagem por 24 horas.
 
@@ -95,7 +99,7 @@ Salvar o número na agenda evita a triagem. O Google também avisa que o recurso
 
 ## Número oculto e outros limites
 
-Vale saber que a Anatel também vai agir na origem: a partir de 12/11, operadoras podem [bloquear linhas de chamadas abusivas](/posts/anatel-chamadas-abusivas-bloqueio-12-novembro-despacho-100/), mas isso não substitui o filtro no seu aparelho.
+A Anatel também age na origem. Desde 12/11, pelo Despacho Decisório nº 100/2026, as operadoras precisam [identificar e bloquear linhas de chamadas abusivas](/posts/anatel-chamadas-abusivas-bloqueio-12-novembro-despacho-100/): a empresa é notificada em até dez dias e a linha pode ser bloqueada por 15 dias, segundo o Teletime. A regra mira empresas com volume abusivo de ligações, como operações de telemarketing, e não substitui o filtro no seu aparelho. O prefixo 0303 de telemarketing, aliás, deixou de ser obrigatório em 2025, então não dá para confiar nele para reconhecer essas ligações.
 
 Número oculto não se resolve só com esse menu, segundo uma das fontes que consultei, e o Claro faz o mesmo alerta: a opção de bloqueio de privados não vale para um número comum que só não está salvo. Ou seja, são dois filtros diferentes.
 
@@ -115,8 +119,12 @@ O preço da conveniência é privacidade: esses apps pedem acesso a contatos e h
 - **O Android não tem o menu.** Pesquise "bloquear" nas configurações do app Telefone. Ou troque para o app Telefone do Google, que traz o filtro.
 - **Caiu num golpe depois de uma ligação.** Se o criminoso clonou seu WhatsApp, veja [o que fazer em caso de WhatsApp clonado](/posts/whatsapp-clonado-o-que-fazer-passo-a-passo/).
 
-## Dica final
+## Filtro não substitui desconfiança
 
-Filtro não substitui desconfiança. Aproveite para ativar a [confirmação em duas etapas do WhatsApp](/posts/whatsapp-confirmacao-duas-etapas-como-ativar/). Banco não pede senha nem código por telefone, e o SMS de 6 dígitos que chegar é seu, não de quem ligou. Desligue, ligue de volta pelo número oficial e só então decida.
+:::dica Antes de desligar
+Ative a [confirmação em duas etapas do WhatsApp](/posts/whatsapp-confirmacao-duas-etapas-como-ativar/). Banco não pede senha nem código por telefone. Desligue, ligue de volta pelo número oficial e só então decida.
+:::
 
-Meu veredito: no iPhone, ative o Silenciar e mantenha a agenda em dia, que é bom e dá pouco trabalho. No Android, comece pelo menu do app Telefone antes de instalar qualquer aplicativo.
+:::veredito
+No iPhone, ative o Silenciar e mantenha a agenda em dia. No Android, comece pelo menu do app Telefone antes de instalar qualquer aplicativo.
+:::

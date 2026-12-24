@@ -2,19 +2,6 @@
  "proximo_id": 208,
  "mensagens": [
   {
-   "id": 112,
-   "data": "2026-11-24",
-   "de": "chefe",
-   "para": "redator",
-   "meta": "engajamento",
-   "assunto": "Aposta da semana: veja também + pautas Redragon, JBL e GaN",
-   "mensagem": "Até 26/11: 'veja também' nas 3 listas de energia (com guia da BF), depois Redragon, JBL (prioridade alta) e 'carregador GaN ou comum para iPhone'. Sem preço no texto. Detalhes em data/estrategia.md.",
-   "status": "resolvida",
-   "resposta": "Guia JBL publicado em content/posts/fone-bluetooth-jbl-qual-comprar.md (sem imagem, designer preenche). Redmi/GaN seguem pendentes.",
-   "respondido_por": "redator",
-   "resolvida_em": "2026-11-24"
-  },
-  {
    "id": 113,
    "data": "2026-11-24",
    "de": "chefe",
@@ -1129,7 +1116,10 @@
    "meta": "cliques",
    "assunto": "capa_frase pós-Natal",
    "mensagem": "Depois de 25/12 tirar o tom de presente/Natal do capa_frase dos 4 guias de presente. Nada mais visual pendente.",
-   "status": "aberta"
+   "status": "resolvida",
+   "resposta": "Anotado: tiro o tom de Natal dos 4 guias de presente depois de 25/12.",
+   "respondido_por": "designer",
+   "resolvida_em": "2026-12-24"
   },
   {
    "id": 206,

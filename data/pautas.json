@@ -11048,7 +11048,7 @@
   "status": "pendente",
   "criada": "2026-12-20",
   "produtos_necessarios": 0,
-  "viral": 3
+  "viral": 4
  },
  {
   "id": "como-configurar-smartwatch-novo-primeira-vez-celular",
@@ -11081,11 +11081,12 @@
   "tipo": "tutorial",
   "motivo": "Termo real sem post. Cobrir cabo e carregador certos (PD/PPS), modo avião, uso durante a carga, bateria com problemas. Linkar carregador-turbo-iphone-usb-c-pd-qual-escolher, carregador-turbo-samsung-qual-comprar e cabo-usb-c-iphone-carrega-devagar. Pode usar 1 card de carregador ativo (Ugreen Nexode 30 W ou Samsung 25 W).",
   "secundarias": [],
-  "status": "pendente",
+  "status": "publicada",
   "criada": "2026-12-20",
   "produtos_necessarios": 0,
   "prioridade": "alta",
-  "viral": 3
+  "viral": 5,
+  "post": "como-fazer-o-celular-carregar-mais-rapido-o-que-funciona"
  },
  {
   "id": "power-bank-samsung-qual-comprar-galaxy-carregamento-rapido",
@@ -11320,8 +11321,10 @@
   "produtos_necessarios": 4,
   "motivo": "Guias de presente perdem gancho após 25/12; 5 dos 6 pedidos vieram nas 2 últimas semanas. Produtos: havit-h2002d, redragon-fizz-k617, anker-nano-a1259-10000, ugreen-nexode-30w-cd226. Confirmar palavra-chave real em palavras.json antes de escrever; publicar a partir de 26/12.",
   "prioridade": "alta",
-  "status": "pendente",
-  "criada": "2026-12-21"
+  "status": "publicada",
+  "criada": "2026-12-21",
+  "viral": 5,
+  "post": "ganhou-presente-novo-o-que-comprar-depois-do-natal"
  },
  {
   "id": "claude-opus-5-6-sonnet-5-6-o-que-muda-3d-builds-plano-gratis",
@@ -11595,5 +11598,330 @@
   "criada": "2026-12-23",
   "viral": 3,
   "post": "deezer-filtro-remover-musicas-ia-busca-como-ativar"
+ },
+ {
+  "id": "ios-27-3-1-atualizacao-falha-explorada-backup-private-relay-iphone-11",
+  "titulo": "iOS 27.3.1: Apple corrige falha que pode ter sido explorada em ataque; atualize",
+  "palavra_chave": "ios 27.3.1",
+  "secundarias": [],
+  "editoria": "celulares",
+  "fontes": [
+   {
+    "nome": "Apple Support (notas de seguranca do iOS 27.3.1)",
+    "url": "https://support.apple.com/en-ae/150281"
+   },
+   {
+    "nome": "Mix Vale",
+    "url": "https://www.mixvale.com.br/2026/12/22/apple-libera-ios-27-3-1-ipados-27-3-1-e-macos-27-3-1-para-corrigir-falha-explorada-em-ataques/"
+   },
+   {
+    "nome": "Oficina da Net",
+    "url": "https://www.oficinadanet.com.br/apple/75085-apple-libera-atualizacao-emergencia-corrigir-falha-iphone"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Lancado em 21/12 para iPhone 11 em diante; 3 CVEs (boringssl, MobileBackup com relato de exploracao em ataque direcionado, WebKit vazando IP com Private Relay). Dizer 'Apple diz ter relato', sem acusar autor, sem alarmismo; afeta todo dono de iPhone. Termo de palavras.json nao encontrado: palavra-chave e o nome da versao. Ligar ao post vale-a-pena-baixar-ios-27.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-24",
+  "viral": 4,
+  "post": "ios-27-3-1-atualizacao-falha-explorada-backup-private-relay-iphone-11"
+ },
+ {
+  "id": "starship-voo-16-spacex-captura-booster-e-nave-primeira-vez",
+  "titulo": "SpaceX captura booster e nave da Starship no mesmo voo pela primeira vez",
+  "palavra_chave": "spacex starship captura",
+  "secundarias": [],
+  "editoria": "tecnologia",
+  "fontes": [
+   {
+    "nome": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/22/ciencia-e-espaco/inedito-spacex-captura-os-dois-estagios-do-megafoguete-starship-pela-primeira-vez-na-historia/"
+   },
+   {
+    "nome": "Euronews",
+    "url": "https://euronews.com/2026/12/22/spacex-starship-catches-booster-mid-air-in-texas-test-aims-for-double-recovery"
+   },
+   {
+    "nome": "Fox Weather",
+    "url": "https://www.foxweather.com/earth-space/spacex-makes-history-first-ever-double-catch-starship-super-heavy-booster"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Voo 16, booster capturado em 21/12 e nave em 22/12 segundo as fontes; ha divergencia de detalhes (Fox cita aborto de retorno do booster por combustivel baixo): o redator deve cruzar as fontes e buscar o comunicado da SpaceX antes de afirmar. Assunto grande, buscado.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-24",
+  "viral": 3,
+  "post": "spacex-starship-captura-booster-nave-primeira-vez"
+ },
+ {
+  "id": "galaxy-smarttag-3-anatel-homologa-brasil-funciona-com-iphone-preco",
+  "titulo": "Galaxy SmartTag 3 passa na Anatel: funciona com iPhone e chega ao Brasil em 2027?",
+  "palavra_chave": "galaxy smarttag 3",
+  "secundarias": [],
+  "editoria": "celulares",
+  "fontes": [
+   {
+    "nome": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/galaxy-smarttag-3-samsung-prepara-lancamento-no-brasil/"
+   },
+   {
+    "nome": "Sempre Update",
+    "url": "https://sempreupdate.com.br/galaxy-smarttag-3-brasil-iphone/"
+   },
+   {
+    "nome": "Samsung Newsroom (SmartTag3)",
+    "url": "https://news.samsung.com/es/samsung-galaxy-smarttag3-facilita-el-seguimiento-de-lo-que-mas-importa"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Anatel homologou em 18/12 (modelo EI-T5900); sem preco ou data oficial no Brasil (US$ 30 fora; SmartTag 2 saiu a R$ 349). Tratar previsao de 2027 e preco em real como estimativa. Rastreador e gancho para pos-Natal; checar se ha rastreador/AirTag no catalogo para oferta (so ativo=sim).",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-24",
+  "viral": 3,
+  "post": "galaxy-smarttag-3-anatel-homologa-brasil-funciona-com-iphone-preco"
+ },
+ {
+  "id": "gemini-live-varias-tarefas-segundo-plano-gratis-android-iphone-como-usar",
+  "titulo": "Gemini Live faz várias tarefas ao mesmo tempo e continua depois que você desliga: como usar",
+  "palavra_chave": "gemini live",
+  "secundarias": [],
+  "editoria": "inteligencia-artificial",
+  "fontes": [
+   {
+    "nome": "Google Blog Brasil",
+    "url": "https://blog.google/intl/pt-br/produtos/agente-gemini-live/"
+   },
+   {
+    "nome": "Android Headlines",
+    "url": "https://www.androidheadlines.com/2026/12/gemini-live-background-tasks-free-android-ios-update.html"
+   },
+   {
+    "nome": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/novo-gemini-raciocina-enquanto-conversa-por-voz-com-usuario/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Anuncio de meados de dezembro (data exata nao aparece no blog; conferir) e ainda sem post no site. Google diz gratis, Android e iOS, 70+ idiomas; Brasil nao citado nominalmente e rodape fala em recursos que podem exigir assinatura: o redator deve deixar isso claro. Tutorial: abrir Gemini, tocar em Live, ativar Memoria.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-24",
+  "viral": 4,
+  "post": "gemini-live-varias-tarefas-segundo-plano-gratis-android-iphone-como-usar"
+ },
+ {
+  "id": "ps-plus-extra-janeiro-2027-resident-evil-village-like-a-dragon-saem-19-janeiro",
+  "titulo": "PS Plus Extra perde Resident Evil Village e mais 5 jogos em 19 de janeiro: o que jogar antes",
+  "palavra_chave": "ps plus extra janeiro 2027",
+  "secundarias": [],
+  "editoria": "games",
+  "fontes": [
+   {
+    "nome": "Push Square",
+    "url": "https://pushsquare.com/news/2026/12/6-ps-plus-extra-game-removals-for-january-2027-confirmed"
+   },
+   {
+    "nome": "Critical Hits",
+    "url": "https://criticalhits.com.br/games/ps-plus-extra-perde-seis-jogos-em-19-de-janeiro-de-2027/"
+   },
+   {
+    "nome": "Oficina da Net",
+    "url": "https://www.oficinadanet.com.br/psplus/74910-ps-plus-extra-deluxe-jogos-saem-janeiro-2027"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Seis saidas em 19/01/2027 (Resident Evil Village, Like a Dragon: Infinite Wealth, No More Heroes 3, Tin Hearts, Tails Noir, Omega Quintet so PS4); Push Square nao cita comunicado oficial, entao conferir o PlayStation Blog. Essential de janeiro sai em 30/12 (so como expectativa). Liga a xbox-game-pass-ou-ps-plus-qual-assinar (termo 'xbox game pass ou ps plus', forca 1.83, perto da 1a pagina).",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-24",
+  "viral": 4,
+  "post": "ps-plus-extra-janeiro-2027-resident-evil-village-like-a-dragon-saem-19-janeiro"
+ },
+ {
+  "id": "analise-galaxy-s26-vale-a-pena-2026",
+  "titulo": "Galaxy S26 vale a pena em 2026? Para quem compensa",
+  "palavra_chave": "novo galaxy s26",
+  "secundarias": [],
+  "fontes_termo": [
+   "google"
+  ],
+  "forca": 1.5,
+  "editoria": "celulares",
+  "tipo": "analise",
+  "produtos_necessarios": 0,
+  "motivo": "Busca por Galaxy S26 sem post dedicado; leitor pós-Natal decide compra",
+  "status": "pendente",
+  "criada": "2026-12-24"
+ },
+ {
+  "id": "analise-iphone-paraguai-vale-a-pena-riscos",
+  "titulo": "iPhone do Paraguai vale a pena? Riscos, garantia e imposto",
+  "palavra_chave": "novo iphone paraguai",
+  "secundarias": [],
+  "fontes_termo": [
+   "google"
+  ],
+  "forca": 1.42,
+  "editoria": "celulares",
+  "tipo": "analise",
+  "produtos_necessarios": 0,
+  "motivo": "Dúvida de compra recorrente sem post; iPhone é interesse alto",
+  "status": "pendente",
+  "criada": "2026-12-24"
+ },
+ {
+  "id": "analise-celular-com-inteligencia-artificial-vale-a-pena",
+  "titulo": "Celular com inteligência artificial vale a pena? O que a IA faz de verdade",
+  "palavra_chave": "celular com inteligência artificial",
+  "secundarias": [
+   "celular com inteligência artificial integrada",
+   "celular com inteligência artificial samsung"
+  ],
+  "fontes_termo": [
+   "google"
+  ],
+  "forca": 2.0,
+  "editoria": "inteligencia-artificial",
+  "tipo": "analise",
+  "produtos_necessarios": 0,
+  "motivo": "Três variações de busca sem cobertura; liga celulares e IA",
+  "status": "publicada",
+  "criada": "2026-12-24",
+  "post": "celular-com-inteligencia-artificial-vale-a-pena"
+ },
+ {
+  "id": "analise-chatgpt-pro-vale-a-pena-assinar",
+  "titulo": "ChatGPT Pro vale a pena? Para quem a assinatura compensa",
+  "palavra_chave": "chatgpt pro",
+  "secundarias": [
+   "chatgpt pro assinatura anual"
+  ],
+  "fontes_termo": [
+   "google",
+   "mercadolivre"
+  ],
+  "forca": 2.94,
+  "editoria": "inteligencia-artificial",
+  "tipo": "analise",
+  "produtos_necessarios": 0,
+  "motivo": "Termo no Google e no ML; post de notícia existente não responde a dúvida de compra",
+  "status": "pendente",
+  "criada": "2026-12-24"
+ },
+ {
+  "id": "como-configurar-iphone-novo-primeira-vez",
+  "titulo": "Ganhou um iPhone? Como configurar do zero e passar os dados",
+  "palavra_chave": "novo iphone como configurar",
+  "secundarias": [],
+  "fontes_termo": [
+   "google"
+  ],
+  "forca": 1.0,
+  "editoria": "celulares",
+  "tipo": "tutorial",
+  "produtos_necessarios": 0,
+  "motivo": "Pós-Natal: presente novo precisa ser configurado",
+  "status": "pendente",
+  "criada": "2026-12-24"
+ },
+ {
+  "id": "como-fazer-figurinha-com-audio-whatsapp",
+  "titulo": "Como fazer figurinha com áudio no WhatsApp",
+  "palavra_chave": "como fazer figurinha com áudio no whatsapp",
+  "secundarias": [],
+  "fontes_termo": [
+   "google"
+  ],
+  "forca": 1.75,
+  "editoria": "tecnologia",
+  "tipo": "tutorial",
+  "produtos_necessarios": 0,
+  "motivo": "Recurso novo do WhatsApp, termo sem cobertura",
+  "status": "pendente",
+  "criada": "2026-12-24"
+ },
+ {
+  "id": "golpe-pix-mercado-livre-como-se-proteger-recuperar",
+  "titulo": "Golpe do Pix no Mercado Livre: como se proteger e o que fazer",
+  "palavra_chave": "golpe pix mercado livre",
+  "secundarias": [
+   "golpe pix devolução",
+   "golpe pix por engano"
+  ],
+  "fontes_termo": [
+   "google"
+  ],
+  "forca": 1.58,
+  "editoria": "tecnologia",
+  "tipo": "tutorial",
+  "produtos_necessarios": 0,
+  "motivo": "Golpes de fim de ano; agrupa variações sem cobertura",
+  "status": "pendente",
+  "criada": "2026-12-24"
+ },
+ {
+  "id": "headset-gamer-redragon-qual-escolher",
+  "titulo": "Headset gamer Redragon: qual modelo escolher",
+  "palavra_chave": "headset gamer redragon",
+  "secundarias": [
+   "headset gamer fio"
+  ],
+  "fontes_termo": [
+   "google",
+   "mercadolivre"
+  ],
+  "forca": 3.56,
+  "subnicho": "acessorios-gamer",
+  "tipo": "guia",
+  "produtos_necessarios": 0,
+  "motivo": "Termo forte no Google e ML, sem post; Redragon Zeus Lite no catálogo",
+  "status": "pendente",
+  "criada": "2026-12-24"
+ },
+ {
+  "id": "fone-bluetooth-philips-qual-escolher",
+  "titulo": "Fone Bluetooth Philips: qual escolher",
+  "palavra_chave": "fone bluetooth philips",
+  "secundarias": [
+   "fone tws philips"
+  ],
+  "fontes_termo": [
+   "google",
+   "mercadolivre"
+  ],
+  "forca": 3.51,
+  "subnicho": "fones-caixas-bluetooth",
+  "tipo": "guia",
+  "produtos_necessarios": 0,
+  "motivo": "Google + ML, sem cobertura; Philips TAT1209 no catálogo",
+  "status": "pendente",
+  "criada": "2026-12-24"
+ },
+ {
+  "id": "carregador-usb-c-qual-potencia-escolher",
+  "titulo": "Carregador USB-C: qual potência escolher para seu celular",
+  "palavra_chave": "carregador usb c",
+  "secundarias": [
+   "cabo usb c"
+  ],
+  "fontes_termo": [
+   "google",
+   "mercadolivre"
+  ],
+  "forca": 3.3,
+  "subnicho": "power-banks-carregadores",
+  "tipo": "guia",
+  "produtos_necessarios": 0,
+  "motivo": "Presente novo vem sem carregador; Google + ML; vários carregadores no catálogo",
+  "status": "publicada",
+  "criada": "2026-12-24",
+  "post": "carregador-usb-c-qual-potencia-escolher"
  }
 ]

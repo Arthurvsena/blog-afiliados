@@ -2,6 +2,107 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-24 · Carregador USB-C: quantos watts seu celular aceita (18 a 45 W)
+Link: https://nexustechai.com.br/posts/carregador-usb-c-qual-potencia-escolher/
+- WhatsApp: Celular novo sem carregador? Compre os watts que ele aceita (18 a 45 W). Pagar por mais não carrega mais rápido: https://nexustechai.com.br/posts/carregador-usb-c-qual-potencia-escolher/
+- X: Carregador de 45 W num celular que aceita 25 W entrega 25 W. Veja como descobrir os watts do seu e não pagar à toa, com 4 modelos de 18 a 45 W. https://nexustechai.com.br/posts/carregador-usb-c-qual-potencia-escolher/
+- Instagram (legenda): Ganhou celular e a caixa veio sem carregador?
+Mais watts não carregam mais rápido: o celular puxa só o que aceita.
+Veja como achar o número certo do seu em 1 minuto.
+Link na bio.
+#carregadorusbc #carregadorturbo #celular
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Carregador de 45 W não carrega mais rápido." Fato 1: o celular puxa só os watts que aceita. Fato 2: a ficha técnica mostra o limite. Fato 3: cabo ruim e falta de Anatel são os maiores riscos. Fecho: guia completo no link na bio.
+
+## 2026-12-24 · Celular com inteligência artificial vale a pena? 5 usos
+Link: https://nexustechai.com.br/posts/celular-com-inteligencia-artificial-vale-a-pena/
+- WhatsApp: Celular com IA vale a troca? Só se você usa tradução, resumo e foto todo dia. Galaxy AI exige S24; Apple, iPhone 15 Pro: https://nexustechai.com.br/posts/celular-com-inteligencia-artificial-vale-a-pena/
+- X: Celular com IA vale a pena? O Galaxy AI exige S24 ou mais novo, a Apple Intelligence pede iPhone 15 Pro. Separei os 5 usos que valem e o que é enfeite. https://nexustechai.com.br/posts/celular-com-inteligencia-artificial-vale-a-pena/
+- Instagram (legenda): Vale trocar de celular só por causa da IA?
+Galaxy AI começa no S24; Apple Intelligence, no iPhone 15 Pro.
+Tradução, resumo e foto são o que mais serve no dia a dia.
+Link na bio.
+#inteligenciaartificial #galaxyai #celular
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Não troque de celular por IA antes de ver isto." Fato 1: Galaxy AI exige S24 ou mais novo. Fato 2: Apple Intelligence exige iPhone 15 Pro ou mais novo. Fato 3: tradução, resumo e foto são os usos que servem; o resto é vitrine. Fecho: análise completa no link na bio.
+
+## 2026-12-24 · Carregador USB-C rápido: 7 jeitos de carregar mais rápido
+Link: https://nexustechai.com.br/posts/como-fazer-o-celular-carregar-mais-rapido-o-que-funciona/
+- WhatsApp: Celular lento para carregar? Veja se seu carregador é de 5 W: é o gargalo mais comum. 7 passos para resolver: https://nexustechai.com.br/posts/como-fazer-o-celular-carregar-mais-rapido-o-que-funciona/
+- X: Celular demora para carregar? Quase sempre o problema é carregador de 5 W, cabo ruim ou calor, não o aparelho. 7 passos, do que mais resolve ao que menos resolve. https://nexustechai.com.br/posts/como-fazer-o-celular-carregar-mais-rapido-o-que-funciona/
+- Instagram (legenda): Seu celular carrega devagar?
+Quase sempre a culpa é do carregador de 5 W ou do cabo.
+7 passos para carregar mais rápido, em Android e iPhone.
+Link na bio.
+#carregadorturbo #celular #tecnologia
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Seu celular carrega devagar? Não é culpa dele." Fato 1: Carregador de 5 W é o gargalo clássico. Fato 2: Cabo velho derruba a velocidade. Fato 3: Celular quente também reduz a carga. Fecho: passo a passo no link na bio.
+
+## 2026-12-24 · Carregador turbo celular: 4 itens para comprar após o Natal
+Link: https://nexustechai.com.br/posts/ganhou-presente-novo-o-que-comprar-depois-do-natal/
+- WhatsApp: Ganhou celular, console ou PC e a caixa veio sem o essencial? Estes 4 acessórios resolvem, e o guia diz quem pode pular cada um. https://nexustechai.com.br/posts/ganhou-presente-novo-o-que-comprar-depois-do-natal/
+- X: Celular novo muitas vezes vem sem carregador. O guia mostra 4 itens para comprar depois do Natal (carregador turbo, power bank, headset e teclado) e para quem vale cada um. https://nexustechai.com.br/posts/ganhou-presente-novo-o-que-comprar-depois-do-natal/
+- Instagram (legenda): Ganhou celular novo e veio sem carregador?
+4 acessórios que fazem diferença depois do Natal.
+Carregador turbo, power bank, headset e teclado.
+O guia diz para quem vale e quando pular. Link na bio.
+#presentedenatal #tecnologia #acessorios
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Ganhou celular e a caixa veio vazia?" Fato 1: Carregador turbo de 30 W atende a maioria dos celulares. Fato 2: Power bank de 10.000 mAh dá cerca de uma recarga. Fato 3: Headset e teclado só se for jogar. Fecho: guia completo no link na bio.
+
+## 2026-12-24 · SpaceX Starship captura booster e nave pela 1ª vez
+Link: https://nexustechai.com.br/posts/spacex-starship-captura-booster-nave-primeira-vez/
+- WhatsApp: A SpaceX pegou no ar o booster (21/12) e a nave (22/12) da Starship com a torre. Segundo a imprensa, é o primeiro foguete orbital recuperado inteiro. https://nexustechai.com.br/posts/spacex-starship-captura-booster-nave-primeira-vez/
+- X: A torre da SpaceX capturou o booster Super Heavy em 21/12 e a nave Starship em 22/12, no voo 16. Primeira vez que um foguete orbital volta inteiro, segundo Olhar Digital e Fox Weather. https://nexustechai.com.br/posts/spacex-starship-captura-booster-nave-primeira-vez/
+- Instagram (legenda): A SpaceX pegou o foguete inteiro no ar.
+Booster em 21/12, nave em 22/12, com os braços da torre.
+Primeira vez que um foguete orbital é recuperado por completo.
+Ainda falta reutilizar as duas peças. Link na bio.
+#spacex #starship #tecnologia
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "A SpaceX pegou o foguete inteiro no ar." Fato 1: Booster capturado pela torre em 21 de dezembro. Fato 2: A nave voltou da órbita e foi capturada em 22 de dezembro. Fato 3: Falta provar a reutilização das duas peças. Fecho: detalhes no link na bio.
+
+## 2026-12-24 · Galaxy SmartTag 3 é homologado na Anatel e roda no iPhone
+Link: https://nexustechai.com.br/posts/galaxy-smarttag-3-anatel-homologa-brasil-funciona-com-iphone-preco/
+- WhatsApp: O Galaxy SmartTag 3, rastreador da Samsung, passou na Anatel e funciona com iPhone, mas sem bússola nem alerta de esquecimento. Preço e data no Brasil: nada oficial ainda. https://nexustechai.com.br/posts/galaxy-smarttag-3-anatel-homologa-brasil-funciona-com-iphone-preco/
+- X: Galaxy SmartTag 3 foi homologado na Anatel em 18/12 e funciona com iPhone, sem bússola e sem alerta de esquecimento, segundo a Samsung. Preço e data no Brasil ainda não foram anunciados. https://nexustechai.com.br/posts/galaxy-smarttag-3-anatel-homologa-brasil-funciona-com-iphone-preco/
+- Instagram (legenda): O rastreador Galaxy SmartTag 3 passou na Anatel.
+Funciona com iPhone, mas sem bússola e sem alerta de esquecimento.
+A Samsung ainda não anunciou preço nem data no Brasil.
+Detalhes no link da bio.
+#samsung #smarttag #iphone
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "O rastreador da Samsung passou na Anatel." Fato 1: Foi homologado em 18 de dezembro. Fato 2: Funciona com iPhone, mas sem bússola e sem alerta de esquecimento. Fato 3: Preço e data no Brasil ainda não foram anunciados. Fecho: detalhes no link da bio.
+
+## 2026-12-24 · PS Plus Extra janeiro 2027: 6 jogos saem em 19/1
+Link: https://nexustechai.com.br/posts/ps-plus-extra-janeiro-2027-resident-evil-village-like-a-dragon-saem-19-janeiro/
+- WhatsApp: O PS Plus Extra perde 6 jogos em 19/1, entre eles Resident Evil Village e Like a Dragon: Infinite Wealth. Lista ainda sem comunicado oficial da Sony. https://nexustechai.com.br/posts/ps-plus-extra-janeiro-2027-resident-evil-village-like-a-dragon-saem-19-janeiro/
+- X: PS Plus Extra perde 6 jogos em 19 de janeiro, incluindo Resident Evil Village e Like a Dragon: Infinite Wealth. Lista vista na Última chance de jogar, sem aviso oficial ainda. https://nexustechai.com.br/posts/ps-plus-extra-janeiro-2027-resident-evil-village-like-a-dragon-saem-19-janeiro/
+- Instagram (legenda): 6 jogos saem do PS Plus Extra em 19 de janeiro.
+Resident Evil Village e Like a Dragon: Infinite Wealth estão na lista.
+A Sony ainda não confirmou em comunicado oficial.
+Dá tempo de jogar. Link na bio.
+#psplus #ps5 #games
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "6 jogos saem do PS Plus Extra em 19 de janeiro." Fato 1: Resident Evil Village e Like a Dragon: Infinite Wealth estão na lista. Fato 2: Também saem No More Heroes 3, Tin Hearts, Tails Noir e Omega Quintet. Fato 3: A lista apareceu no PS5, sem comunicado oficial ainda. Fecho: lista completa no link na bio.
+
+## 2026-12-24 · Gemini Live faz várias tarefas e segue com a tela bloqueada
+Link: https://nexustechai.com.br/posts/gemini-live-varias-tarefas-segundo-plano-gratis-android-iphone-como-usar/
+- WhatsApp: O Gemini Live agora faz várias tarefas ao mesmo tempo e continua com a tela bloqueada. É grátis, segundo o Google, mas a página não diz se tudo chega ao Brasil. https://nexustechai.com.br/posts/gemini-live-varias-tarefas-segundo-plano-gratis-android-iphone-como-usar/
+- X: Gemini Live agora executa várias tarefas em paralelo e segue trabalhando com o celular bloqueado, grátis no Android e iPhone, segundo o Google. Brasil não é citado. https://nexustechai.com.br/posts/gemini-live-varias-tarefas-segundo-plano-gratis-android-iphone-como-usar/
+- Instagram (legenda): O Gemini Live passou a fazer várias tarefas ao mesmo tempo.
+Ele continua com a tela bloqueada e avisa quando termina.
+Grátis no Android e iPhone, segundo o Google.
+Só não há confirmação do que chega ao Brasil.
+Link na bio.
+#gemini #inteligenciaartificial #android
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Seu assistente agora trabalha de tela bloqueada." Fato 1: O Gemini Live faz várias tarefas ao mesmo tempo. Fato 2: Segue em segundo plano e avisa quando termina, grátis segundo o Google. Fato 3: O Google não diz o que chega ao Brasil. Fecho: detalhes no link na bio.
+
+## 2026-12-24 · iOS 27.3.1: Apple corrige 3 falhas, uma com relato de ataque
+Link: https://nexustechai.com.br/posts/ios-27-3-1-atualizacao-falha-explorada-backup-private-relay-iphone-11/
+- WhatsApp: A Apple lançou o iOS 27.3.1 com 3 correções de segurança. Uma delas teve relato de ataque a alvos específicos, o risco para a maioria é baixo. Atualize em Ajustes > Geral > Atualização de Software. https://nexustechai.com.br/posts/ios-27-3-1-atualizacao-falha-explorada-backup-private-relay-iphone-11/
+- X: iOS 27.3.1 chegou com 3 correções de segurança para o iPhone 11 em diante. A Apple diz que uma falha pode ter sido explorada contra alvos específicos. Vale atualizar hoje. https://nexustechai.com.br/posts/ios-27-3-1-atualizacao-falha-explorada-backup-private-relay-iphone-11/
+- Instagram (legenda): Saiu o iOS 27.3.1.
+São 3 correções de segurança para o iPhone 11 em diante.
+A Apple diz que uma delas pode ter sido explorada contra alvos específicos.
+Para a maioria o risco é baixo, e atualizar leva poucos minutos.
+Link na bio.
+#ios #iphone #seguranca
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Seu iPhone tem atualização de segurança." Fato 1: O iOS 27.3.1 traz 3 correções, para o iPhone 11 em diante. Fato 2: A Apple diz que uma falha pode ter sido explorada contra alvos específicos. Fato 3: Ajustes, Geral, Atualização de Software. Fecho: detalhes no link na bio.
+
 ## 2026-12-23 · WhatsApp email de conversas não lidas: teste em beta
 Link: https://nexustechai.com.br/posts/whatsapp-lembrete-por-email-conversas-nao-lidas-beta-como-ativar/
 - WhatsApp: O WhatsApp está testando um e-mail que avisa das conversas não lidas, só com números, sem o texto das mensagens. É beta e não tem data para o Brasil. https://nexustechai.com.br/posts/whatsapp-lembrete-por-email-conversas-nao-lidas-beta-como-ativar/
@@ -466,34 +567,3 @@ Link na bio.
 3) Voltar à versão antiga quase nunca dá.
 Chamada: passo a passo no link da bio.
 
-## 2026-12-19 · Fone TWS ANC: o que faz de verdade e qual escolher
-Link: https://nexustechai.com.br/posts/fone-tws-anc-qual-escolher/
-- WhatsApp: Fone TWS ANC abafa o barulho que você ouve. ENC só limpa a sua voz na chamada. Veja 3 modelos com ANC confirmado. https://nexustechai.com.br/posts/fone-tws-anc-qual-escolher/
-- X: Fone TWS ANC abafa o barulho que você ouve; ENC só limpa a sua voz. 3 modelos com ANC confirmado. https://nexustechai.com.br/posts/fone-tws-anc-qual-escolher/
-- Instagram (legenda): ANC e ENC não são a mesma coisa.
-ANC abafa o barulho que chega a você.
-ENC só limpa a sua voz na chamada.
-Comparamos QCY T13 ANC, JBL Tune Buds 2 e Wave Buds 2.
-#fonebluetooth #anc #tecnologia
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): ANC ou ENC: qual a diferença? (2 s)
-1) ANC abafa o barulho que chega ao seu ouvido.
-2) ENC só limpa a sua voz na chamada.
-3) Ônibus e ar-condicionado o ANC abafa; voz de gente, pouco.
-Chamada: 3 modelos no link da bio.
-
-## 2026-12-19 · Mi Band GPS: quais Xiaomi têm GPS próprio e quais não
-Link: https://nexustechai.com.br/posts/mi-band-tem-gps-qual-modelo-xiaomi/
-- WhatsApp: A Mi Band comum não tem GPS próprio e usa o do celular. Quem quer GPS no pulso precisa olhar outro modelo. https://nexustechai.com.br/posts/mi-band-tem-gps-qual-modelo-xiaomi/
-- X: A Mi Band comum não tem GPS próprio e usa o do celular. A Smart Band 10 Pro tem GNSS independente. https://nexustechai.com.br/posts/mi-band-tem-gps-qual-modelo-xiaomi/
-- Instagram (legenda): A Mi Band tem GPS? A comum, não.
-Ela usa o GPS do celular.
-A Smart Band 10 Pro tem GNSS próprio.
-Veja qual modelo serve para correr sem o telefone.
-#miband #xiaomi #corrida
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): A Mi Band tem GPS? Depende. (2 s)
-1) A Smart Band 10 comum usa o GPS do celular.
-2) A Smart Band 10 Pro tem GNSS próprio.
-3) Para correr sem telefone, confira a ficha.
-Chamada: modelos no link da bio.
