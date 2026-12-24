@@ -1,0 +1,32 @@
+{
+ "slug": "a-parabola-dos-talentos",
+ "titulo": "Ele enterrou a fortuna do patrão num buraco. Quando o patrão voltou…",
+ "descricao": "A parábola dos talentos em menos de 1 minuto. Mateus 25.\n\n\"Muito bem, servo bom e fiel! Você foi fiel no pouco; eu o porei sobre o muito.\" (Mateus 25:21)",
+ "hashtags": ["parabolas", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Mateus 25",
+ "heroi": {"nome": "O servo fiel", "cores": ["#1f6f78", "#e0a43a", "#b4472f", "#f1e6c6"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Um servo enterrou a fortuna do patrão num buraco. E o patrão não gostou nada disso.",
+   "cenario": "campo", "hora": "por_do_sol", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "x": 540, "variante": "homem", "pose": "ajoelhado"}]},
+  {"fala": "Antes de viajar, o patrão deu cinco talentos a um servo, dois a outro e um ao terceiro. Cada um conforme a sua capacidade.",
+   "cenario": "interior", "hora": "dia", "camera": "afasta",
+   "elementos": [{"tipo": "pessoa", "x": 250, "variante": "rei", "olhar": 1}, {"tipo": "heroi", "x": 620, "olhar": -1}, {"tipo": "pessoa", "x": 820, "variante": "homem", "olhar": -1}]},
+  {"fala": "Os dois primeiros trabalharam com o dinheiro e dobraram o que receberam.",
+   "cenario": "cidade", "hora": "dia", "camera": "direita",
+   "elementos": [{"tipo": "mesa", "x": 700, "plano": "fundo"}, {"tipo": "heroi", "x": 460, "pose": "andando", "anda_ate": 600}]},
+  {"fala": "O terceiro teve medo. Cavou um buraco e escondeu o dinheiro na terra.",
+   "cenario": "campo", "hora": "noite", "camera": "desce",
+   "elementos": [{"tipo": "pessoa", "x": 540, "variante": "homem", "pose": "ajoelhado"}]},
+  {"fala": "Muito tempo depois, o patrão voltou. E chamou os servos para prestar contas.",
+   "cenario": "palacio", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "trono", "x": 540, "plano": "fundo"}, {"tipo": "pessoa", "x": 540, "variante": "rei"}, {"tipo": "heroi", "x": 250, "olhar": 1, "plano": "frente"}]},
+  {"fala": "Aos dois primeiros, ele disse: muito bem, servo bom e fiel! Mas o terceiro devolveu só o que tinha recebido.",
+   "cenario": "palacio", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "x": 760, "variante": "rei", "olhar": -1}, {"tipo": "heroi", "x": 300, "olhar": 1, "pose": "bracos_erguidos"}, {"tipo": "pessoa", "x": 540, "variante": "homem", "olhar": 1, "pose": "ajoelhado"}]},
+  {"fala": "Muito bem, servo bom e fiel! Você foi fiel no pouco; eu o porei sobre o muito.", "versiculo": true, "texto_tela": "Mateus 25:21",
+   "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

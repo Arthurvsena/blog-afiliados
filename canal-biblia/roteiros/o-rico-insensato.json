@@ -1,0 +1,32 @@
+{
+ "slug": "o-rico-insensato",
+ "titulo": "Ele construiu celeiros maiores para guardar tudo. Mas Deus disse: esta noite",
+ "descricao": "O rico insensato em menos de 1 minuto. Lucas 12.\n\n\"Assim é o que entesoura para si mesmo e não é rico para com Deus.\" (Lucas 12:21)",
+ "hashtags": ["parabolas", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Lucas 12",
+ "heroi": {"nome": "O homem rico", "cores": ["#bc6c25", "#fefae0", "#606c38", "#283618", "#dda15e"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Ele construiu celeiros maiores para guardar tudo. Mas Deus lhe disse: esta noite.",
+   "cenario": "campo", "hora": "noite", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "em_pe"}]},
+  {"fala": "Jesus contou a história de um homem rico, cujas terras deram uma colheita enorme.",
+   "cenario": "campo", "hora": "dia", "camera": "afasta",
+   "elementos": [{"tipo": "palmeira", "x": 160, "plano": "fundo"}, {"tipo": "heroi", "x": 540, "pose": "bracos_erguidos"}]},
+  {"fala": "Ele pensou: não tenho onde guardar tudo isso. Vou derrubar meus celeiros e construir maiores.",
+   "cenario": "campo", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "apontando", "olhar": 1}]},
+  {"fala": "E disse a si mesmo: alma, você tem muitos bens guardados para muitos anos. Descanse, coma, beba e alegre-se.",
+   "cenario": "interior", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "mesa", "x": 540, "plano": "fundo"}, {"tipo": "heroi", "x": 540, "pose": "sentado"}]},
+  {"fala": "Mas Deus disse: insensato! Esta mesma noite a sua vida lhe será exigida.",
+   "cenario": "interior", "hora": "noite", "camera": "zoom_forte", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "caido"}]},
+  {"fala": "E tudo o que ele juntou, para quem ficaria? Foi isso que Jesus perguntou.",
+   "cenario": "campo", "hora": "noite", "camera": "afasta",
+   "elementos": [{"tipo": "palmeira", "x": 160, "plano": "fundo"}, {"tipo": "heroi", "x": 540, "pose": "ajoelhado"}]},
+  {"fala": "Assim é o que entesoura para si mesmo e não é rico para com Deus.", "versiculo": true, "texto_tela": "Lucas 12:21",
+   "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

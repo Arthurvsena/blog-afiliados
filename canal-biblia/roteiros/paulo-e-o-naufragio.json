@@ -1,0 +1,32 @@
+{
+ "slug": "paulo-e-o-naufragio",
+ "titulo": "Catorze noites de tempestade e 276 pessoas a bordo. Só um homem não tinha medo",
+ "descricao": "Paulo e o naufrágio em menos de 1 minuto. Atos 27.\n\n\"Por isso, coragem, homens! Pois confio em Deus que acontecerá da maneira como me foi dito.\" (Atos 27:25)",
+ "hashtags": ["paulo", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Atos 27",
+ "heroi": {"nome": "Paulo", "cores": ["#1d3557", "#e6b800", "#a8dadc", "#e76f51", "#f1faee"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Catorze noites de tempestade, e 276 pessoas a bordo. Só um homem não tinha medo.",
+   "cenario": "mar", "hora": "noite", "tempestade": true, "camera": "aproxima", "texto_tela": "276 pessoas",
+   "elementos": [{"tipo": "barco", "x": 540}]},
+  {"fala": "Paulo era prisioneiro, levado de navio para Roma. O vento ficou tão forte que o capitão perdeu o controle.",
+   "cenario": "mar", "hora": "dia", "tempestade": true, "camera": "afasta", "tremor": true,
+   "elementos": [{"tipo": "barco", "x": 540}]},
+  {"fala": "Por dias não se viu sol nem estrelas. Todos já tinham perdido a esperança de se salvar.",
+   "cenario": "mar", "hora": "noite", "tempestade": true, "camera": "zoom_forte", "efeitos": ["raios"],
+   "elementos": [{"tipo": "multidao", "x": 540, "n": 8, "pose": "ajoelhado"}]},
+  {"fala": "Então Paulo se levantou e disse: um anjo de Deus apareceu a mim esta noite. Ninguém vai morrer.",
+   "cenario": "mar", "hora": "noite", "tempestade": true, "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "bracos_erguidos"}, {"tipo": "pessoa", "plano": "fundo", "x": 800, "variante": "anjo", "aparece_em": 0.2}]},
+  {"fala": "Na décima quarta noite, os marinheiros sentiram que havia terra por perto. O navio encalhou e começou a se partir.",
+   "cenario": "mar", "hora": "amanhecer", "camera": "direita", "tremor": true,
+   "elementos": [{"tipo": "barco", "x": 540, "sobe": -60, "treme": true}]},
+  {"fala": "Uns nadaram, outros se agarraram a tábuas. E todos, sem faltar ninguém, chegaram vivos à terra.",
+   "cenario": "mar", "hora": "dia", "camera": "afasta", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "multidao", "x": 540, "n": 9, "pose": "bracos_erguidos"}, {"tipo": "heroi", "x": 540, "pose": "bracos_erguidos"}]},
+  {"fala": "Por isso, coragem, homens! Pois confio em Deus que acontecerá da maneira como me foi dito.", "versiculo": true, "texto_tela": "Atos 27:25",
+   "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

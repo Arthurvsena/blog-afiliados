@@ -1,0 +1,32 @@
+{
+ "slug": "eutico-cai-da-janela",
+ "titulo": "Ele dormiu durante o sermão, caiu do terceiro andar… e a história não acabou aí",
+ "descricao": "Êutico e Paulo em menos de 1 minuto. Atos 20.\n\n\"Não se alarmem! Ele está vivo!\" (Atos 20:10)",
+ "hashtags": ["paulo", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Atos 20",
+ "heroi": {"nome": "Êutico", "cores": ["#2a9d8f", "#e9c46a", "#f4a261", "#264653"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Um rapaz dormiu no meio do sermão, caiu do terceiro andar… e a história não acabou aí.",
+   "cenario": "cidade", "hora": "noite", "camera": "desce",
+   "elementos": [{"tipo": "heroi", "variante": "crianca", "x": 540, "cai_em": 0.4, "pose": "sentado"}]},
+  {"fala": "Paulo estava de passagem em Trôade e ia viajar no dia seguinte. Por isso, falou aos irmãos até a meia-noite.",
+   "cenario": "interior", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "x": 300, "variante": "idoso", "olhar": 1, "pose": "apontando"}, {"tipo": "multidao", "plano": "fundo", "x": 760, "n": 6, "pose": "sentado"}]},
+  {"fala": "No terceiro andar, havia muitas lâmpadas. E, sentado na janela, um jovem chamado Êutico.",
+   "cenario": "interior", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "variante": "crianca", "x": 800, "pose": "sentado", "olhar": -1}, {"tipo": "multidao", "plano": "fundo", "x": 300, "n": 5, "pose": "sentado"}]},
+  {"fala": "O sono foi vencendo. E, de repente, ele caiu lá de cima.",
+   "cenario": "cidade", "hora": "noite", "camera": "desce", "tremor": true,
+   "elementos": [{"tipo": "heroi", "variante": "crianca", "x": 540, "cai_em": 0.5}]},
+  {"fala": "Quando o levantaram, ele estava morto.",
+   "cenario": "cidade", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "variante": "crianca", "x": 540, "pose": "caido"}, {"tipo": "multidao", "plano": "fundo", "x": 300, "n": 4, "pose": "ajoelhado"}]},
+  {"fala": "Paulo desceu, abraçou o rapaz e disse: não se alarmem! Ele está vivo! E o rapaz foi levado para casa, vivo.",
+   "cenario": "cidade", "hora": "amanhecer", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "pessoa", "x": 440, "variante": "idoso", "pose": "abraco"}, {"tipo": "heroi", "variante": "crianca", "x": 620, "pose": "abraco"}]},
+  {"fala": "Não se alarmem! Ele está vivo!", "versiculo": true, "texto_tela": "Atos 20:10",
+   "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "variante": "crianca", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

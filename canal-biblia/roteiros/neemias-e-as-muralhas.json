@@ -1,0 +1,32 @@
+{
+ "slug": "neemias-e-as-muralhas",
+ "titulo": "Jerusalém estava em ruínas. Um copeiro do rei decidiu reconstruir tudo",
+ "descricao": "Neemias e as muralhas em menos de 1 minuto. Neemias 2.\n\n\"Levantemo-nos e edifiquemos.\" (Neemias 2:18)",
+ "hashtags": ["neemias", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Neemias 2",
+ "heroi": {"nome": "Neemias", "cores": ["#8a3b12", "#e9b44c", "#3d5a80", "#f3e9d2", "#5e6c5b"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "A cidade de Deus estava em ruínas. As muralhas caídas, os portões queimados.",
+   "cenario": "cidade", "hora": "por_do_sol", "camera": "afasta", "efeitos": ["brasas"],
+   "elementos": [{"tipo": "muralha", "x": 540, "plano": "fundo"}]},
+  {"fala": "Neemias era copeiro do rei da Pérsia, longe de casa. Quando soube da notícia, sentou-se, chorou e orou por dias.",
+   "cenario": "palacio", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "ajoelhado"}]},
+  {"fala": "Um dia, o rei viu seu rosto abatido e perguntou: o que você quer? Neemias orou em silêncio e pediu para ir reconstruir Jerusalém.",
+   "cenario": "palacio", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "trono", "x": 740, "plano": "fundo"}, {"tipo": "pessoa", "x": 740, "variante": "rei", "olhar": -1}, {"tipo": "heroi", "x": 320, "olhar": 1}]},
+  {"fala": "O rei deixou. De noite, Neemias percorreu as ruínas, examinando tudo em segredo.",
+   "cenario": "cidade", "hora": "noite", "camera": "direita",
+   "elementos": [{"tipo": "heroi", "x": 200, "pose": "andando", "anda_ate": 700}]},
+  {"fala": "Então ele falou ao povo: vejam a nossa desgraça. Vamos reconstruir.",
+   "cenario": "cidade", "hora": "amanhecer", "camera": "aproxima",
+   "elementos": [{"tipo": "multidao", "plano": "fundo", "x": 540, "n": 10}, {"tipo": "heroi", "x": 540, "pose": "apontando"}]},
+  {"fala": "Zombaram dele e ameaçaram o povo. Mas todos trabalharam, e a muralha ficou pronta em cinquenta e dois dias.",
+   "cenario": "cidade", "hora": "dia", "camera": "afasta", "texto_tela": "52 dias",
+   "elementos": [{"tipo": "muralha", "x": 540, "plano": "fundo"}, {"tipo": "heroi", "x": 540, "pose": "bracos_erguidos"}]},
+  {"fala": "Levantemo-nos e edifiquemos.", "versiculo": true, "texto_tela": "Neemias 2:18",
+   "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

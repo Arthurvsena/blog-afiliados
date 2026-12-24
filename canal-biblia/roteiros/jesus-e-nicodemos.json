@@ -1,0 +1,32 @@
+{
+ "slug": "jesus-e-nicodemos",
+ "titulo": "Um líder religioso foi falar com Jesus de noite, escondido. E ouviu algo que não entendeu",
+ "descricao": "Nicodemos e Jesus em menos de 1 minuto. João 3.\n\n\"Digo-lhe a verdade: ninguém pode ver o Reino de Deus, a não ser que nasça de novo.\" (João 3:3)",
+ "hashtags": ["nicodemos", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "João 3",
+ "heroi": {"nome": "Nicodemos", "cores": ["#274c77", "#a3cef1", "#6096ba", "#e7ecef", "#8b8c89"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Ele era um dos maiores líderes de Israel. Mesmo assim, foi falar com Jesus escondido, de noite.",
+   "cenario": "cidade", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "variante": "idoso", "x": 300, "pose": "andando", "anda_ate": 520}]},
+  {"fala": "Seu nome era Nicodemos. Ele era fariseu, e disse a Jesus: ninguém faria esses sinais se Deus não estivesse com ele.",
+   "cenario": "interior", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "variante": "idoso", "x": 300, "olhar": 1}, {"tipo": "pessoa", "x": 780, "variante": "jesus", "olhar": -1}]},
+  {"fala": "Jesus respondeu: ninguém pode ver o Reino de Deus, a não ser que nasça de novo.",
+   "cenario": "interior", "hora": "noite", "camera": "zoom_forte", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "pessoa", "x": 700, "variante": "jesus", "olhar": -1, "pose": "apontando"}, {"tipo": "heroi", "variante": "idoso", "x": 300, "olhar": 1}]},
+  {"fala": "Nicodemos não entendeu. Como alguém já velho pode nascer de novo?",
+   "cenario": "interior", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "variante": "idoso", "x": 540, "olhar": 1}]},
+  {"fala": "Jesus explicou que era preciso nascer da água e do Espírito. E que Deus amou o mundo de tal maneira que deu o seu Filho.",
+   "cenario": "monte", "hora": "amanhecer", "camera": "sobe", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "pessoa", "x": 540, "variante": "jesus", "pose": "bracos_erguidos"}]},
+  {"fala": "Nicodemos voltou para casa com a cabeça cheia de perguntas. Mas a semente já estava plantada.",
+   "cenario": "cidade", "hora": "amanhecer", "camera": "afasta",
+   "elementos": [{"tipo": "heroi", "variante": "idoso", "x": 700, "pose": "andando", "anda_ate": 400, "olhar": -1}]},
+  {"fala": "Digo-lhe a verdade: ninguém pode ver o Reino de Deus, a não ser que nasça de novo.", "versiculo": true, "texto_tela": "João 3:3",
+   "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "variante": "idoso", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

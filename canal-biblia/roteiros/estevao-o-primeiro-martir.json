@@ -1,0 +1,32 @@
+{
+ "slug": "estevao-o-primeiro-martir",
+ "titulo": "Estavam jogando pedras nele. E as últimas palavras dele foram um pedido de perdão",
+ "descricao": "Estêvão em menos de 1 minuto. Atos 7.\n\n\"Senhor, não lhes imputes este pecado!\" (Atos 7:60)",
+ "hashtags": ["estevao", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Atos 6 e 7",
+ "heroi": {"nome": "Estêvão", "cores": ["#9d0208", "#f4d35e", "#0b3954", "#fff1d0"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Jogavam pedras nele. E as últimas palavras dele foram um pedido de perdão.",
+   "cenario": "cidade", "hora": "por_do_sol", "camera": "zoom_forte",
+   "elementos": [{"tipo": "multidao", "plano": "fundo", "x": 760, "n": 7, "pose": "bracos_erguidos"}, {"tipo": "heroi", "x": 300, "pose": "ajoelhado", "olhar": 1}]},
+  {"fala": "Estêvão era um homem cheio de fé e do Espírito Santo. Foi escolhido para servir os necessitados da igreja.",
+   "cenario": "cidade", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "em_pe"}, {"tipo": "multidao", "plano": "fundo", "x": 260, "n": 4}]},
+  {"fala": "Mas alguns líderes se irritaram com o que ele pregava. Inventaram acusações e o levaram diante do conselho.",
+   "cenario": "templo", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "plano": "fundo", "x": 820, "variante": "sacerdote", "olhar": -1}, {"tipo": "heroi", "x": 300, "olhar": 1}, {"tipo": "pessoa", "x": 560, "variante": "soldado", "olhar": 1, "plano": "fundo"}]},
+  {"fala": "Diante deles, Estêvão olhou para o céu e disse: vejo os céus abertos e Jesus de pé à direita de Deus.",
+   "cenario": "templo", "hora": "dia", "camera": "sobe", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "bracos_erguidos"}]},
+  {"fala": "A multidão tapou os ouvidos, gritou e o arrastou para fora da cidade. Um jovem chamado Saulo guardava as capas deles.",
+   "cenario": "campo", "hora": "dia", "camera": "direita", "tremor": true,
+   "elementos": [{"tipo": "multidao", "x": 760, "n": 7}, {"tipo": "heroi", "x": 300, "pose": "andando"}]},
+  {"fala": "Enquanto o apedrejavam, ele orou: Senhor Jesus, recebe o meu espírito. E de joelhos, ainda perdoou quem o matava.",
+   "cenario": "campo", "hora": "por_do_sol", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "ajoelhado"}]},
+  {"fala": "Senhor, não lhes imputes este pecado!", "versiculo": true, "texto_tela": "Atos 7:60",
+   "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

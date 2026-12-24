@@ -1,0 +1,32 @@
+{
+ "slug": "a-transfiguracao",
+ "titulo": "No alto do monte, o rosto de Jesus brilhou como o sol. E uma voz veio do céu",
+ "descricao": "A transfiguração em menos de 1 minuto. Mateus 17.\n\n\"Este é o meu Filho amado, de quem me agrado. Ouçam-no!\" (Mateus 17:5)",
+ "hashtags": ["jesus", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Mateus 17",
+ "heroi": {"nome": "Pedro", "cores": ["#b5651d", "#f0c987", "#3a7d44", "#fff3d6"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "O rosto de Jesus brilhou como o sol. E as roupas dele ficaram brancas como a luz.",
+   "cenario": "monte", "hora": "dia", "camera": "zoom_forte", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "pessoa", "x": 540, "variante": "jesus"}]},
+  {"fala": "Jesus levou três amigos, Pedro, Tiago e João, para um monte alto, só os quatro.",
+   "cenario": "monte", "hora": "dia", "camera": "sobe", "texto_tela": "3 amigos",
+   "elementos": [{"tipo": "pessoa", "x": 300, "variante": "jesus", "pose": "andando", "anda_ate": 420}, {"tipo": "heroi", "x": 200, "pose": "andando", "anda_ate": 300}, {"tipo": "pessoa", "x": 100, "variante": "homem", "pose": "andando", "anda_ate": 180}]},
+  {"fala": "Então, diante deles, Jesus foi transformado. E Moisés e Elias apareceram, conversando com ele.",
+   "cenario": "monte", "hora": "dia", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "pessoa", "x": 540, "variante": "jesus"}, {"tipo": "pessoa", "x": 250, "variante": "idoso", "olhar": 1, "aparece_em": 0.3, "entra": "fade"}, {"tipo": "pessoa", "x": 830, "variante": "idoso", "olhar": -1, "aparece_em": 0.3, "entra": "fade"}]},
+  {"fala": "Pedro, sem saber o que dizer, propôs montar três tendas, uma para cada um.",
+   "cenario": "monte", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "x": 330, "olhar": 1, "pose": "apontando"}, {"tipo": "pessoa", "plano": "fundo", "x": 800, "variante": "jesus", "olhar": -1}]},
+  {"fala": "Mas uma nuvem luminosa os cobriu. E uma voz saiu dela.",
+   "cenario": "ceu", "hora": "dia", "camera": "sobe", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "ajoelhado"}]},
+  {"fala": "Os discípulos caíram com o rosto no chão, cheios de medo. Até que Jesus tocou neles e disse: levantem-se, não tenham medo.",
+   "cenario": "monte", "hora": "amanhecer", "camera": "afasta",
+   "elementos": [{"tipo": "heroi", "x": 300, "pose": "caido"}, {"tipo": "pessoa", "x": 700, "variante": "jesus", "olhar": -1}]},
+  {"fala": "Este é o meu Filho amado, de quem me agrado. Ouçam-no!", "versiculo": true, "texto_tela": "Mateus 17:5",
+   "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

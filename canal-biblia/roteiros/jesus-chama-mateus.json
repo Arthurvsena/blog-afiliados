@@ -1,0 +1,32 @@
+{
+ "slug": "jesus-chama-mateus",
+ "titulo": "O homem mais odiado da cidade ouviu duas palavras de Jesus e largou tudo",
+ "descricao": "Jesus chama Mateus em menos de 1 minuto. Mateus 9.\n\n\"Pois eu não vim chamar justos, mas pecadores.\" (Mateus 9:13)",
+ "hashtags": ["mateus", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Mateus 9",
+ "heroi": {"nome": "Mateus", "cores": ["#7f5539", "#ddb892", "#2c6e49", "#ede0d4"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "O homem mais odiado da cidade ouviu duas palavras de Jesus… e largou tudo.",
+   "cenario": "cidade", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "x": 330, "olhar": 1}, {"tipo": "pessoa", "x": 780, "variante": "jesus", "olhar": -1}]},
+  {"fala": "Mateus era cobrador de impostos. Trabalhava para Roma e cobrava do próprio povo. Ninguém gostava dele.",
+   "cenario": "cidade", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "mesa", "x": 540, "plano": "fundo"}, {"tipo": "heroi", "x": 540, "pose": "sentado"}, {"tipo": "multidao", "plano": "fundo", "x": 220, "n": 4, "treme": true}]},
+  {"fala": "Um dia, Jesus passou pela coletoria, olhou para ele e disse apenas: siga-me.",
+   "cenario": "cidade", "hora": "dia", "camera": "zoom_forte", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 330, "pose": "sentado", "olhar": 1}, {"tipo": "pessoa", "x": 780, "variante": "jesus", "olhar": -1, "pose": "apontando"}]},
+  {"fala": "Mateus se levantou. E foi.",
+   "cenario": "cidade", "hora": "por_do_sol", "camera": "direita",
+   "elementos": [{"tipo": "heroi", "x": 200, "pose": "andando", "anda_ate": 640}, {"tipo": "pessoa", "x": 720, "variante": "jesus", "pose": "andando", "anda_ate": 900}]},
+  {"fala": "Depois, Jesus foi jantar na casa dele, com outros cobradores de impostos e pecadores.",
+   "cenario": "interior", "hora": "noite", "camera": "afasta",
+   "elementos": [{"tipo": "mesa", "x": 540, "plano": "fundo"}, {"tipo": "heroi", "x": 330, "olhar": 1}, {"tipo": "pessoa", "x": 760, "variante": "jesus", "olhar": -1}, {"tipo": "multidao", "plano": "fundo", "x": 540, "n": 5}]},
+  {"fala": "Os fariseus reclamaram. Mas Jesus respondeu: quem precisa de médico não são os saudáveis, e sim os doentes.",
+   "cenario": "interior", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "x": 280, "variante": "sacerdote", "olhar": 1}, {"tipo": "pessoa", "x": 780, "variante": "jesus", "olhar": -1, "pose": "apontando"}]},
+  {"fala": "Pois eu não vim chamar justos, mas pecadores.", "versiculo": true, "texto_tela": "Mateus 9:13",
+   "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

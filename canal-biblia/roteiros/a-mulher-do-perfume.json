@@ -1,0 +1,32 @@
+{
+ "slug": "a-mulher-do-perfume",
+ "titulo": "Ela entrou numa casa onde não era bem-vinda e chorou aos pés de Jesus",
+ "descricao": "A mulher do perfume em menos de 1 minuto. Lucas 7.\n\n\"A sua fé a salvou; vá em paz.\" (Lucas 7:50)",
+ "hashtags": ["jesus", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Lucas 7",
+ "heroi": {"nome": "A mulher", "cores": ["#9b2d5a", "#f2c6de", "#e8b04a", "#4b3f72", "#fbf1dc"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Ela entrou numa casa onde não era bem-vinda. E chorou aos pés de Jesus.",
+   "cenario": "interior", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "variante": "mulher", "x": 380, "pose": "ajoelhado", "olhar": 1}, {"tipo": "pessoa", "x": 740, "variante": "jesus", "pose": "sentado", "olhar": -1}]},
+  {"fala": "Um fariseu chamado Simão tinha convidado Jesus para jantar. Os convidados falavam baixo, desconfiados.",
+   "cenario": "interior", "hora": "dia", "camera": "afasta",
+   "elementos": [{"tipo": "mesa", "x": 540, "plano": "fundo"}, {"tipo": "pessoa", "x": 300, "variante": "sacerdote", "olhar": 1}, {"tipo": "pessoa", "x": 780, "variante": "jesus", "olhar": -1}]},
+  {"fala": "De repente, entrou uma mulher da cidade, conhecida por sua vida de pecado. Trazia um frasco de alabastro com perfume.",
+   "cenario": "interior", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "variante": "mulher", "x": 200, "pose": "andando", "anda_ate": 420, "entra": "esquerda"}, {"tipo": "pessoa", "x": 780, "variante": "jesus", "olhar": -1}]},
+  {"fala": "Ela chorou tanto que molhou os pés dele com as lágrimas. Enxugou com os próprios cabelos, e derramou o perfume.",
+   "cenario": "interior", "hora": "dia", "camera": "zoom_forte", "foco": [540, 1300],
+   "elementos": [{"tipo": "heroi", "variante": "mulher", "x": 440, "pose": "ajoelhado_costas"}, {"tipo": "pessoa", "x": 740, "variante": "jesus", "pose": "sentado", "olhar": -1}]},
+  {"fala": "Simão pensou: se esse homem fosse profeta, saberia quem ela é. Mas Jesus conhecia o coração dos dois.",
+   "cenario": "interior", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "x": 300, "variante": "sacerdote", "olhar": 1}, {"tipo": "pessoa", "x": 780, "variante": "jesus", "olhar": -1, "pose": "apontando"}]},
+  {"fala": "Jesus disse a ela: os seus pecados estão perdoados. E ela saiu dali em paz.",
+   "cenario": "interior", "hora": "amanhecer", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "variante": "mulher", "x": 400, "pose": "bracos_erguidos"}, {"tipo": "pessoa", "x": 780, "variante": "jesus", "olhar": -1}]},
+  {"fala": "A sua fé a salvou; vá em paz.", "versiculo": true, "texto_tela": "Lucas 7:50",
+   "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "variante": "mulher", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "as-dez-virgens",
+ "titulo": "Cinco ficaram do lado de fora da festa. O motivo? Faltou azeite",
+ "descricao": "A parábola das dez virgens em menos de 1 minuto. Mateus 25.\n\n\"Portanto, vigiem, porque vocês não sabem o dia nem a hora.\" (Mateus 25:13)",
+ "hashtags": ["parabolas", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Mateus 25",
+ "heroi": {"nome": "A moça prevenida", "cores": ["#c0392b", "#f4d58d", "#34495e", "#e8dcc0", "#8e5a9b"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Cinco moças ficaram do lado de fora da festa de casamento. E o motivo foi simples: faltou azeite.",
+   "cenario": "cidade", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "multidao", "x": 540, "n": 5, "variante": "mulher", "pose": "ajoelhado"}]},
+  {"fala": "Dez moças esperavam o noivo com suas lâmpadas acesas. Cinco foram prevenidas e levaram azeite extra. Cinco, não.",
+   "cenario": "cidade", "hora": "noite", "camera": "afasta", "texto_tela": "5 + 5",
+   "elementos": [{"tipo": "multidao", "plano": "fundo", "x": 300, "n": 5, "variante": "mulher"}, {"tipo": "heroi", "variante": "mulher", "x": 700, "olhar": -1}, {"tipo": "multidao", "plano": "fundo", "x": 880, "n": 4, "variante": "mulher"}]},
+  {"fala": "O noivo demorou tanto que todas acabaram dormindo.",
+   "cenario": "campo", "hora": "noite", "camera": "fixa",
+   "elementos": [{"tipo": "heroi", "variante": "mulher", "x": 540, "pose": "caido"}, {"tipo": "multidao", "plano": "fundo", "x": 300, "n": 4, "variante": "mulher", "pose": "caido"}]},
+  {"fala": "À meia-noite, um grito: o noivo chegou! As lâmpadas das cinco descuidadas estavam se apagando.",
+   "cenario": "cidade", "hora": "noite", "camera": "zoom_forte",
+   "elementos": [{"tipo": "heroi", "variante": "mulher", "x": 700, "pose": "bracos_erguidos"}, {"tipo": "multidao", "plano": "fundo", "x": 300, "n": 4, "variante": "mulher", "treme": true}]},
+  {"fala": "Elas correram para comprar azeite. Mas, quando voltaram, a porta já estava fechada.",
+   "cenario": "cidade", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "multidao", "x": 540, "n": 5, "variante": "mulher", "pose": "ajoelhado"}]},
+  {"fala": "As prevenidas entraram para a festa com o noivo. E ninguém mais pôde entrar.",
+   "cenario": "interior", "hora": "dia", "camera": "afasta", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "variante": "mulher", "x": 540, "pose": "bracos_erguidos"}, {"tipo": "pessoa", "x": 800, "variante": "homem", "olhar": -1}]},
+  {"fala": "Portanto, vigiem, porque vocês não sabem o dia nem a hora.", "versiculo": true, "texto_tela": "Mateus 25:13",
+   "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "variante": "mulher", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

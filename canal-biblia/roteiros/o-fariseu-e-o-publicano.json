@@ -1,0 +1,32 @@
+{
+ "slug": "o-fariseu-e-o-publicano",
+ "titulo": "Dois homens oraram no templo. Só um voltou para casa perdoado",
+ "descricao": "O fariseu e o publicano em menos de 1 minuto. Lucas 18.\n\n\"Quem se exalta será humilhado, e quem se humilha será exaltado.\" (Lucas 18:14)",
+ "hashtags": ["parabolas", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Lucas 18",
+ "heroi": {"nome": "O publicano", "cores": ["#6d597a", "#e56b6f", "#b56576", "#eaac8b", "#355070"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Dois homens foram orar no templo. Um saiu perdoado. O outro, não.",
+   "cenario": "templo", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "x": 330, "variante": "sacerdote", "olhar": 1}, {"tipo": "heroi", "x": 800, "plano": "fundo", "pose": "ajoelhado"}]},
+  {"fala": "Um era fariseu, respeitado por todos. Ele orava em pé, bem à frente.",
+   "cenario": "templo", "hora": "dia", "camera": "aproxima",
+   "elementos": [{"tipo": "pessoa", "x": 540, "variante": "sacerdote", "pose": "bracos_erguidos"}]},
+  {"fala": "E dizia: Deus, eu te agradeço porque não sou como os outros homens. Jejuo duas vezes por semana e dou o dízimo de tudo.",
+   "cenario": "templo", "hora": "dia", "camera": "zoom_forte", "texto_tela": "2 vezes por semana", "contar": false,
+   "elementos": [{"tipo": "pessoa", "x": 540, "variante": "sacerdote", "pose": "bracos_erguidos"}]},
+  {"fala": "O outro era publicano, cobrador de impostos, mal visto por todos. Ficou lá atrás, sem coragem nem de erguer os olhos.",
+   "cenario": "templo", "hora": "dia", "camera": "desce",
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "ajoelhado"}]},
+  {"fala": "Batendo no peito, ele só disse: Deus, tem misericórdia de mim, que sou pecador.",
+   "cenario": "templo", "hora": "por_do_sol", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "orando"}]},
+  {"fala": "E Jesus concluiu: foi este que voltou para casa justificado diante de Deus, e não o outro.",
+   "cenario": "cidade", "hora": "amanhecer", "camera": "afasta",
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "bracos_erguidos"}]},
+  {"fala": "Quem se exalta será humilhado, e quem se humilha será exaltado.", "versiculo": true, "texto_tela": "Lucas 18:14",
+   "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

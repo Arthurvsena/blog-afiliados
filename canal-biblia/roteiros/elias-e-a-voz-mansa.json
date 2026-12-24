@@ -1,0 +1,32 @@
+{
+ "slug": "elias-e-a-voz-mansa",
+ "titulo": "Vento, terremoto e fogo passaram. Mas Deus não estava em nenhum deles",
+ "descricao": "Elias e a voz mansa em menos de 1 minuto. 1 Reis 19.\n\n\"Depois do fogo, veio um suave sussurro.\" (1 Reis 19:12)",
+ "hashtags": ["elias", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "1 Reis 19",
+ "heroi": {"nome": "Elias", "cores": ["#5b3a8c", "#d9a441", "#2f7f6f", "#efe4c8"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Elias tinha acabado de ver o fogo cair do céu. E mesmo assim fugiu, com medo, pedindo para morrer.",
+   "cenario": "deserto", "hora": "por_do_sol", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "caido"}]},
+  {"fala": "Caminhou quarenta dias e quarenta noites, até o monte de Deus. E se escondeu numa caverna.",
+   "cenario": "monte", "hora": "dia", "camera": "direita", "texto_tela": "40 dias",
+   "elementos": [{"tipo": "heroi", "x": 200, "anda_ate": 560, "pose": "andando"}]},
+  {"fala": "Então Deus disse: sai e fica diante de mim. E veio um vento tão forte que partia as rochas.",
+   "cenario": "monte", "hora": "dia", "tempestade": true, "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "em_pe"}]},
+  {"fala": "Depois, um terremoto. Depois, um fogo. Mas Deus não estava em nenhum deles.",
+   "cenario": "monte", "hora": "noite", "tremor": true, "camera": "zoom_forte", "efeitos": ["brasas"],
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "ajoelhado", "treme": true}]},
+  {"fala": "E então veio o silêncio. Um sussurro suave.",
+   "cenario": "monte", "hora": "amanhecer", "camera": "aproxima", "efeitos": ["luz_divina"],
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "orando"}]},
+  {"fala": "Elias cobriu o rosto. E Deus lhe disse que ele não estava sozinho: restavam sete mil fiéis em Israel.",
+   "cenario": "monte", "hora": "amanhecer", "camera": "afasta", "texto_tela": "7.000",
+   "elementos": [{"tipo": "multidao", "plano": "fundo", "x": 540, "n": 11}, {"tipo": "heroi", "x": 540, "pose": "em_pe"}]},
+  {"fala": "Depois do fogo, veio um suave sussurro.", "versiculo": true, "texto_tela": "1 Reis 19:12",
+   "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "ezequias-e-os-quinze-anos",
+ "titulo": "O profeta disse ao rei: você vai morrer. Ele chorou… e Deus mudou a resposta",
+ "descricao": "Ezequias em menos de 1 minuto. 2 Reis 20.\n\n\"Ouvi a sua oração e vi as suas lágrimas; vou curá-lo.\" (2 Reis 20:5)",
+ "hashtags": ["ezequias", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "2 Reis 20",
+ "heroi": {"nome": "Ezequias", "cores": ["#3c096c", "#f5c04a", "#0f8b8d", "#f2efe6", "#a63d40"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "O profeta disse ao rei: você vai morrer. Mas o rei chorou… e Deus mudou a resposta.",
+   "cenario": "palacio", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "x": 330, "pose": "sentado", "olhar": 1}, {"tipo": "pessoa", "x": 780, "variante": "idoso", "olhar": -1, "pose": "apontando"}]},
+  {"fala": "Ezequias, rei de Judá, ficou doente, à beira da morte. Então o profeta Isaías foi vê-lo.",
+   "cenario": "palacio", "hora": "noite", "camera": "desce",
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "caido"}, {"tipo": "pessoa", "plano": "fundo", "x": 860, "variante": "idoso", "olhar": -1}]},
+  {"fala": "Isaías disse: ponha a sua casa em ordem, pois você vai morrer. Não vai se recuperar.",
+   "cenario": "palacio", "hora": "noite", "camera": "zoom_forte",
+   "elementos": [{"tipo": "pessoa", "x": 740, "variante": "idoso", "olhar": -1, "pose": "apontando"}, {"tipo": "heroi", "x": 320, "olhar": 1, "pose": "sentado"}]},
+  {"fala": "Ezequias virou o rosto para a parede e orou, chorando muito.",
+   "cenario": "interior", "hora": "noite", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "orando", "olhar": 1}]},
+  {"fala": "Antes de Isaías sair do pátio, Deus mandou que voltasse e dissesse: vou curá-lo, e acrescento quinze anos à sua vida.",
+   "cenario": "palacio", "hora": "amanhecer", "camera": "aproxima", "efeitos": ["luz_divina"], "texto_tela": "15 anos",
+   "elementos": [{"tipo": "pessoa", "x": 740, "variante": "idoso", "olhar": -1, "pose": "bracos_erguidos"}, {"tipo": "heroi", "x": 320, "olhar": 1, "pose": "orando"}]},
+  {"fala": "Como sinal, a sombra no relógio de sol recuou dez degraus. E o rei se levantou curado.",
+   "cenario": "palacio", "hora": "dia", "camera": "afasta", "texto_tela": "10 degraus",
+   "elementos": [{"tipo": "heroi", "x": 540, "pose": "bracos_erguidos"}]},
+  {"fala": "Ouvi a sua oração e vi as suas lágrimas; vou curá-lo.", "versiculo": true, "texto_tela": "2 Reis 20:5",
+   "cenario": "ceu", "camera": "aproxima",
+   "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}
