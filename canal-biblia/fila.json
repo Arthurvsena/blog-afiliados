@@ -570,7 +570,10 @@
   },
   {
    "slug": "o-cego-de-nascenca",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-24",
+   "release": "biblia-2026-12-24",
+   "voz": "gemini:Orus"
   }
  ],
  "ideias": []
