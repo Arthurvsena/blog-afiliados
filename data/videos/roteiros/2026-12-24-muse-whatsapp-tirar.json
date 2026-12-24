@@ -1,0 +1,105 @@
+{
+  "tipo": "short",
+  "quadro": "60s",
+  "slug": "2026-12-24-muse-whatsapp-tirar",
+  "post": "",
+  "titulo": "Como tirar o Muse do WhatsApp: a Meta não deixa #shorts",
+  "resumo": "Como tirar o Muse do WhatsApp? Hoje não dá para remover o botão: a Meta diz que usar o Muse é opcional e não planeja desativá-lo. As buscas por como removê-lo no Google subiram mais de 5.000% desde o lançamento no Brasil.",
+  "hashtags": [
+    "Muse",
+    "WhatsApp",
+    "Meta",
+    "InteligenciaArtificial"
+  ],
+  "selo": "Nexus em 60s",
+  "palavra_chave": "como tirar muse do whatsapp",
+  "fontes": [
+    {
+      "nome": "Tecnoblog",
+      "url": "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/"
+    },
+    {
+      "nome": "NC News",
+      "url": "https://ncnews.com.br/2026/12/19/muse-whatsapp-tirar-botao-meta-brasil/"
+    },
+    {
+      "nome": "Xataka Brasil",
+      "url": "https://www.xataka.com.br/diversos/atualmente-nao-e-possivel-remover-icone-do-muse-do-whatsapp-truque-que-circula-coloca-sua-conta-em-risco"
+    },
+    {
+      "nome": "Folha Vitória",
+      "url": "https://www.folhavitoria.com.br/tecnologia/muse-no-whatsapp-incomoda-usuarios-e-nao-pode-ser-removido-entenda-o-motivo/"
+    },
+    {
+      "nome": "Metricool",
+      "url": "https://metricool.com/pt/desativar-muse/"
+    }
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Todo mundo quer tirar esse bonequinho do seu WhatsApp. A Meta não deixa.",
+      "tela": "A Meta não deixa",
+      "imagens": [
+        "tela:https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/|Gravação de tela: Meta Brasil"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "fala": "As buscas no Google por como remover o Muse subiram mais de {5.000%|cinco mil por cento} desde que ele chegou ao Brasil.",
+      "destaque": "+5.000%",
+      "rotulo": "buscas por como remover o Muse",
+      "fonte": "NC News, 19/12",
+      "imagens": [
+        "tela:https://ncnews.com.br/2026/12/19/muse-whatsapp-tirar-botao-meta-brasil/|Gravação de tela: NC News"
+      ]
+    },
+    {
+      "tipo": "manchete",
+      "fala": "E o botão do Muse aparece na tela de conversas até para quem nunca ativou a ferramenta, segundo a NC News.",
+      "manchete": {
+        "url": "https://ncnews.com.br/2026/12/19/muse-whatsapp-tirar-botao-meta-brasil/",
+        "trecho": "aparece na tela de conversas do aplicativo, inclusive para pessoas que nunca ativaram o serviço"
+      }
+    },
+    {
+      "tipo": "info",
+      "fala": "Segundo o Tecnoblog, a Meta diz que usar o Muse é opcional e não planeja desativar o botão.",
+      "icone": "alerta",
+      "fonte": "Tecnoblog, 23/12"
+    },
+    {
+      "tipo": "lista",
+      "fala": "O que dá para fazer: não usar, ou desconectar o Muse da sua conta. Ele perde o acesso, mas o botão pode continuar na tela.",
+      "titulo_lista": "O QUE DÁ PARA FAZER",
+      "itens": [
+        "Não usar o Muse",
+        "Desconectar da sua conta",
+        "O botão pode continuar"
+      ],
+      "fonte": "Xataka Brasil e Folha Vitória"
+    },
+    {
+      "tipo": "fato",
+      "fala": "E o truque que circula para esconder o ícone? Segundo o Xataka, ele coloca a sua conta em risco. Fique longe.",
+      "imagens": [
+        "tela:https://www.xataka.com.br/diversos/atualmente-nao-e-possivel-remover-icone-do-muse-do-whatsapp-truque-que-circula-coloca-sua-conta-em-risco|Gravação de tela: Xataka Brasil"
+      ],
+      "fonte": "Xataka Brasil"
+    },
+    {
+      "tipo": "info",
+      "fala": "Um botão novo mais procurado para sumir do que para usar. Impressionante.",
+      "icone": "ia"
+    },
+    {
+      "tipo": "cta",
+      "fala": "Você usa o Muse ou quer ele longe? Porque, olha só:",
+      "tela": "Usa ou quer tirar?",
+      "imagens": [
+        "tela:https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/|Gravação de tela: Meta Brasil"
+      ]
+    }
+  ],
+  "capa_texto": "A Meta não deixa"
+}

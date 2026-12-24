@@ -1,6 +1,120 @@
 {
-  "atualizado": "2026-12-23",
+  "atualizado": "2026-12-24",
   "tendencias": [
+    {
+      "origem": "br",
+      "post_relacionado": "",
+      "status": "em_video",
+      "data": "2026-12-24",
+      "quadro": "60s",
+      "tipo": "short",
+      "formato": "alerta",
+      "nota": 4.3,
+      "assunto": "Muse no WhatsApp: buscas para tirar a IA da Meta sobem mais de 5.000% e a Meta não deixa remover",
+      "palavra_chave": "como tirar muse do whatsapp",
+      "por_que_em_alta": "Tecnoblog (23/12): buscas por remover o Muse no Google subiram mais de 5.000% desde o lançamento e a Meta não planeja desativar o botão. Serviço ao consumidor em app que todo brasileiro usa. Sem dado vidIQ; só uma fonte lida (página bloqueada ao WebFetch, só o resumo da busca).",
+      "evidencias": [
+        "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/"
+      ],
+      "angulo": "Gancho: 'Todo mundo quer tirar esse bonequinho do seu WhatsApp. A Meta não deixa.' O número (+5.000% nas buscas), o que a Meta respondeu e o que dá para fazer hoje (apagar a conversa, não usar). Comentário seco: o único app em que o botão novo é mais procurado para sumir do que para usar.",
+      "formato_obs": "Não repete o 60s do Muse com voz em português (descartado em 17/12): ângulo é a rejeição do usuário.",
+      "fontes": [
+        {
+          "nome": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/"
+        },
+        {
+          "nome": "Central de Ajuda do WhatsApp (conferir o que dá para ocultar)",
+          "url": "https://faq.whatsapp.com/"
+        }
+      ],
+      "imagens_oficiais": [
+        "print da matéria do Tecnoblog com o trecho grifado (cena manchete)",
+        "https://about.fb.com/br/news/ (imprensa Meta Brasil)"
+      ],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "verificar_antes": "Achar 2ª fonte (Meta, Canaltech, TecMundo) e abrir a página de ajuda do WhatsApp antes de dizer o que o usuário consegue ou não ocultar. Usar só o que a matéria disser sobre o número. [Produtor 24/12: confirmado por busca em Tecnoblog, Xataka Brasil, Folha Vitória, NC News, Metricool: sem opção oficial de remover o ícone; spike +5.000% é no Google Trends (interesse de busca, não nº de pessoas), desde o lançamento no Brasil em 3/12; Meta diz que o uso é opcional e não planeja desativar o botão; Senacon recebeu denúncia (não diga que Meta foi condenada). NÃO ensinar o \"truque\" viral de ocultar: Xataka diz que coloca a conta em risco.]"
+    },
+    {
+      "origem": "br",
+      "post_relacionado": "",
+      "status": "nova",
+      "data": "2026-12-24",
+      "quadro": "60s",
+      "tipo": "short",
+      "formato": "noticia",
+      "nota": 3.9,
+      "assunto": "Câmara aprova projeto que obriga fabricantes a manter peças de reparo por 5 anos (PL 802/2024); segue para sanção",
+      "palavra_chave": "lei direito de reparo celular peças 5 anos",
+      "por_que_em_alta": "Tecnoblog: aprovado pela Câmara em 21/12, vai à sanção presidencial. Efeito direto no bolso (conserto de celular e eletrônico). Serviço ao consumidor, tema que já deu view no canal. Uma só fonte vista.",
+      "evidencias": [
+        "https://tecnoblog.net/noticias/congresso-aprova-projeto-que-garante-pecas-de-reparo-por-cinco-anos/"
+      ],
+      "angulo": "Gancho: 'Seu celular quebrou e a peça não existe? Isso pode acabar.' O que o texto exige, quais produtos, o que falta (sanção) e o que NÃO muda ainda. Comentário seco: a lei obriga a ter a peça, não a ser barata.",
+      "fontes": [
+        {
+          "nome": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/congresso-aprova-projeto-que-garante-pecas-de-reparo-por-cinco-anos/"
+        },
+        {
+          "nome": "Câmara dos Deputados (PL 802/2024)",
+          "url": "https://www.camara.leg.br/"
+        }
+      ],
+      "imagens_oficiais": [
+        "print da matéria com trecho grifado",
+        "Agência Câmara (verificar licença)"
+      ],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "verificar_antes": "Conferir texto aprovado na página da Câmara/Agência Câmara: prazo, quais produtos, se já foi sancionado. Não prometer lei em vigor antes da sanção."
+    },
+    {
+      "origem": "gringo",
+      "post_relacionado": "",
+      "status": "em_video",
+      "data": "2026-12-24",
+      "quadro": "lafora",
+      "tipo": "longo",
+      "formato": "explicador",
+      "nota": 3.8,
+      "assunto": "Oppo A7 Ultra: o celular com bateria de 12.000 mAh que estreou hoje na China. Chega ao Brasil? Vale mais que um com 5.000 mAh?",
+      "palavra_chave": "celular bateria 12000 mah",
+      "por_que_em_alta": "Estreou hoje (24/12) na China: Gizmochina, 91mobiles, Notebookcheck, Smartprix. Maior bateria da Oppo, IP69K. Critérios gringo: 2+ fontes de fora (sim), importa ao BR (bateria é dor nº1; incerto), pouco coberto em PT (a conferir no YouTube BR), puxa post (guia de bateria/power bank, a conferir). Sem dado vidIQ para o termo: nota reduzida. Tem sobreposição parcial com o vídeo da bateria Eve Energy (17/12), então focar no celular e no preço.",
+      "evidencias": [
+        "https://www.gizmochina.com/2026/12/24/oppo-a7-ultra-launches-with-a-12000mah-battery-and-tougher-glass/",
+        "https://www.91mobiles.com/hub/oppo-a7-ultra-launch-china-december-24-12000mah/",
+        "https://www.notebookcheck.net/Oppo-set-to-launch-5G-smartphone-with-massive-12-000-mAh-battery-up-to-12-GB-RAM-and-512-GB-storage.1484977.0.html"
+      ],
+      "angulo": "Gancho: 'Um celular com 12.000 mAh acaba de sair. Dá para comprar aqui? E vale o peso?' Por que bateria gigante virou tendência (silício-carbono), o que se perde (peso, espessura), preço de lançamento 3.099 yuan convertido com cotação do dia como estimativa, e alternativas de bateria grande do catálogo.",
+      "fontes": [
+        {
+          "nome": "Gizmochina",
+          "url": "https://www.gizmochina.com/2026/12/24/oppo-a7-ultra-launches-with-a-12000mah-battery-and-tougher-glass/"
+        },
+        {
+          "nome": "91mobiles",
+          "url": "https://www.91mobiles.com/hub/oppo-a7-ultra-launch-china-december-24-12000mah/"
+        },
+        {
+          "nome": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Oppo-set-to-launch-5G-smartphone-with-massive-12-000-mAh-battery-up-to-12-GB-RAM-and-512-GB-storage.1484977.0.html"
+        }
+      ],
+      "imagens_oficiais": [
+        "https://www.oppo.com/cn/ (página do produto, crédito Divulgação/Oppo)"
+      ],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Procurar no catálogo celular ou power bank de bateria grande; o curador confirma."
+      },
+      "verificar_antes": "Abrir página oficial da Oppo para capacidade (12.000 típica, 11.640 nominal), carregamento (80W não confirmado) e preço; checar se há plano para o Brasil e regra de importação vigente. [Produtor 24/12: 12.000 mAh (nominal 11.640 segundo Weibo da Oppo), IP69K e estreia 24/12 na China confirmados em Gizmochina, 91mobiles, Notebookcheck, Smartprix. Preço 3.099 yuan e 80W NÃO confirmados em fonte lida (WebFetch bloqueado 403): só citar se o roteirista achar pós-lançamento; senão usar o A7 Pro Max (2.199 yuan, 10.000 mAh) como régua. Brasil: nada anunciado.]"
+    },
     {
       "origem": "br",
       "post_relacionado": "",
@@ -1301,205 +1415,6 @@
         "como_encaixa": "Sem produto."
       },
       "status": "nova"
-    },
-    {
-      "data": "2026-12-11",
-      "origem": "br",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 4.4,
-      "assunto": "The Game Awards 2026 aconteceu ontem (10/12): quem levou Jogo do Ano e o que GTA 6 (8 indicações) ganhou",
-      "por_que_em_alta": "Vencedores confirmados em 13/12: GTA 6 e Jogo do Ano; Canaltech, Forbes Brasil, Tecnoblog, Rolling Stone Brasil e O Povo cobriram. Fontes divergem no total (Exame: 7 de 8 categorias; Rolling Stone e Epic: 8 troféus em 9 indicações). Games é pauta que já deu view no canal.",
-      "evidencias": [
-        "https://canaltech.com.br/games/gta-6-vence-jogo-do-ano-the-game-awards-2026/",
-        "https://tecnoblog.net/noticias/gta-6-leva-o-premio-maximo-da-industria-dos-games/",
-        "https://store.epicgames.com/news/the-game-awards-2026-winners-nominees-list?lang=pt"
-      ],
-      "angulo": "Gancho: 'GTA 6 ganhou Jogo do Ano antes de existir para o público.' Abrir pelo resultado; não citar total de troféus sem conferir a lista oficial em thegameawards.com (fontes divergem).",
-      "fontes": [
-        {
-          "nome": "The Game Awards (oficial)",
-          "url": "https://thegameawards.com"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/games/gta-6-e-o-jogo-mais-indicado-no-the-game-awards-2026-veja-a-lista/"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://thegameawards.com (crédito Divulgação/The Game Awards)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto."
-      },
-      "status": "nova",
-      "verificar_antes": "Contagem de troféus diverge entre veículos: usar só a lista oficial; não repetir o roteiro de 02/12 (indicações)."
-    },
-    {
-      "data": "2026-12-11",
-      "origem": "br",
-      "quadro": "60s",
-      "formato": "noticia",
-      "tipo": "short",
-      "nota": 3.6,
-      "assunto": "Xiaomi 18 Pro Max tem previsão de chegar ao Brasil no fim de janeiro de 2027 (sem preço)",
-      "por_que_em_alta": "Showmetech diz que a Xiaomi confirmou ao site a previsão do Pro Max para o fim de janeiro de 2027; Xiaomi 18 padrão em pré-venda na China (Canaltech). Já cobrimos preço Brasil x Europa em 26/11, então o ângulo é a data.",
-      "evidencias": [
-        "https://www.showmetech.com.br/xiaomi-18-pro-pro-max-lancamento-global-brasil-janeiro-2027/",
-        "https://canaltech.com.br/smartphone/xiaomi-18-aparece-em-pre-venda-na-china-e-lancamento-pode-estar-proximo/"
-      ],
-      "angulo": "Gancho: 'O Xiaomi 18 Pro Max tem data para o Brasil: fim de janeiro.' O que já é fato (confirmação da Xiaomi) e o que é estimativa (preço).",
-      "fontes": [
-        {
-          "nome": "Showmetech",
-          "url": "https://www.showmetech.com.br/xiaomi-18-pro-pro-max-lancamento-global-brasil-janeiro-2027/"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/smartphone/oficial-xiaomi-18-pro-chega-com-bateria-gigante-e-tela-de-privacidade/"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.mi.com/br (crédito Divulgação/Xiaomi)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto; se houver Xiaomi no catálogo, citar como alternativa já à venda."
-      },
-      "status": "em_video",
-      "verificar_antes": "Confirmar a data no comunicado da Xiaomi Brasil ou em 2ª fonte (só vi resumo de busca de um site). Sem confirmação, tratar como previsão. | 11/12 Produtor: confirmado por Showmetech (Xiaomi confirmou ao site), Oficina da Net e Techload: Pro Max no fim de janeiro de 2027, sem preço e sem abertura de vendas; Xiaomi 18 Pro comum sem data. Canaltech antigo diz sem confirmação (anterior)."
-    },
-    {
-      "data": "2026-12-11",
-      "origem": "br",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.0,
-      "assunto": "Como tirar anúncios do celular (Android): notificações, pop-ups e apps que abrem propaganda, passo a passo",
-      "por_que_em_alta": "vidIQ: 12,4 mil buscas/mês, concorrência 40, nota 61. Dá para mostrar na tela do celular e conferir na ajuda oficial do Google.",
-      "evidencias": [
-        "data/vidiq.json: como tirar anuncios do celular (12436, conc 40, nota 61)"
-      ],
-      "palavra_chave": "como tirar anuncios do celular",
-      "angulo": "Resultado primeiro: celular sem propaganda no meio do app em 5 minutos; achar o app culpado, bloquear notificações do Chrome, DNS privado; erros comuns.",
-      "fontes": [
-        {
-          "nome": "Ajuda do Google Chrome",
-          "url": "https://support.google.com/chrome/answer/95472"
-        },
-        {
-          "nome": "Ajuda do Android",
-          "url": "https://support.google.com/android"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto."
-      },
-      "status": "nova",
-      "verificar_antes": "Conferir os passos nas páginas oficiais antes de escrever; menus variam por marca."
-    },
-    {
-      "data": "2026-12-23",
-      "origem": "br",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.0,
-      "assunto": "Como conectar controle no PC (PS5, Xbox e genérico; com fio e Bluetooth), passo a passo",
-      "por_que_em_alta": "vidIQ: 243.419 buscas/mês, concorrência 21, nota 80.",
-      "evidencias": [
-        "data/vidiq.json: como conectar controle no pc (243419, conc 21, nota 80)"
-      ],
-      "palavra_chave": "como conectar controle no pc",
-      "angulo": "Resultado primeiro: controle funcionando no jogo em 2 minutos; cabo, Bluetooth do Windows 11, Steam reconhecendo; erros comuns (controle não aparece, botões trocados).",
-      "fontes": [
-        {
-          "nome": "Suporte da Microsoft",
-          "url": "https://support.microsoft.com"
-        },
-        {
-          "nome": "Suporte Xbox",
-          "url": "https://support.xbox.com"
-        },
-        {
-          "nome": "Suporte PlayStation",
-          "url": "https://www.playstation.com/pt-br/support/"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Ver no catálogo se há controle/gamepad ativo; senão, sem produto."
-      },
-      "status": "nova",
-      "verificar_antes": "Conferir os passos nas páginas oficiais da Microsoft, Xbox e PlayStation antes de escrever."
-    },
-    {
-      "data": "2026-12-23",
-      "origem": "br",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.0,
-      "assunto": "Como formatar o PC no Windows 11 sem perder arquivos (restaurar e instalação limpa), passo a passo",
-      "por_que_em_alta": "vidIQ: 270.849 buscas/mês, concorrência 39, nota 73.",
-      "evidencias": [
-        "data/vidiq.json: como formatar o pc (270849, conc 39, nota 73)"
-      ],
-      "palavra_chave": "como formatar o pc",
-      "angulo": "Continuação natural do vídeo 'Como limpar PC no Windows 11': backup antes, 'Restaurar o PC' mantendo arquivos x instalação limpa por pendrive; erros comuns.",
-      "fontes": [
-        {
-          "nome": "Suporte da Microsoft",
-          "url": "https://support.microsoft.com"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto."
-      },
-      "status": "nova",
-      "verificar_antes": "Conferir os passos na ajuda oficial da Microsoft (Recuperação no Windows 11) antes de escrever."
-    },
-    {
-      "data": "2026-12-23",
-      "origem": "br",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.0,
-      "assunto": "Como gravar a tela do PC no Windows 11 de graça (com som), passo a passo",
-      "por_que_em_alta": "vidIQ: 247.803 buscas/mês, concorrência 41, nota 72.",
-      "evidencias": [
-        "data/vidiq.json: como gravar tela do pc (247803, conc 41, nota 72)"
-      ],
-      "palavra_chave": "como gravar tela do pc",
-      "angulo": "Resultado primeiro: gravação pronta sem instalar nada; Ferramenta de Captura, Xbox Game Bar e OBS para quem quer mais; como gravar com o som.",
-      "fontes": [
-        {
-          "nome": "Suporte da Microsoft",
-          "url": "https://support.microsoft.com"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto."
-      },
-      "status": "nova",
-      "verificar_antes": "Conferir os atalhos e menus na ajuda oficial da Microsoft antes de escrever."
     }
   ]
 }

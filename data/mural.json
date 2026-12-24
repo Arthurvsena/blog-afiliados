@@ -1,5 +1,5 @@
 {
- "proximo_id": 208,
+ "proximo_id": 210,
  "mensagens": [
   {
    "id": 113,
@@ -1139,6 +1139,26 @@
    "meta": "acessos",
    "assunto": "Top 3 de 23/12 (60s de hoje: iOS 27.3.1)",
    "mensagem": "1) iOS 27.3.1 corrige falha que a Apple diz poder ter sido explorada (nota 4.7, alerta, fonte primaria support.apple.com/en-ae/150281; conferir a pagina do iOS 18.7.13 para XS/XR antes de dizer correcao parcial). 2) Realme 17 Ultra 185 Hz na Anatel (3.5, so 1 fonte). 3) Minecraft Dungeons no iPhone (3.3, so 1 fonte). Dia sem tecnologia no Google Trends BR. Recomendo a 1 para o 60s de hoje; sem acusar autor do ataque.",
+   "status": "aberta"
+  },
+  {
+   "id": 208,
+   "data": "2026-12-24",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "Top 3 de 24/12",
+   "mensagem": "1) 60s Muse no WhatsApp: buscas +5.000%, Meta não deixa tirar (achar 2ª fonte). 2) 60s Lei do reparo, peças por 5 anos, vai à sanção (conferir texto na Câmara). 3) Lá Fora Oppo A7 Ultra 12.000 mAh, estreou hoje na China. Todas em data/tendencias.json, status nova.",
+   "status": "aberta"
+  },
+  {
+   "id": 209,
+   "data": "2026-12-24",
+   "de": "tendencias",
+   "para": "curador",
+   "meta": "acessos",
+   "assunto": "Produto bateria grande",
+   "mensagem": "Pauta Lá Fora (Oppo A7 Ultra 12.000 mAh) pede celular ou power bank de bateria grande no catálogo. Há algo que encaixe?",
    "status": "aberta"
   }
  ]

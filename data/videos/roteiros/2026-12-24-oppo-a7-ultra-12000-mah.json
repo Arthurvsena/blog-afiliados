@@ -1,0 +1,368 @@
+{
+ "tipo": "longo",
+ "quadro": "lafora",
+ "slug": "2026-12-24-oppo-a7-ultra-12000-mah",
+ "post": "",
+ "palavra_chave": "celular bateria 12000 mah",
+ "titulo": "Celular bateria 12000 mAh: Oppo A7 Ultra vale o peso?",
+ "titulos_opcoes": [
+  "Celular bateria 12000 mAh: Oppo A7 Ultra vale o peso?",
+  "Celular bateria 12000 mAh: dá pra comprar no Brasil?",
+  "Celular bateria 12000 mAh saiu: o que se perde?"
+ ],
+ "resumo": "O celular com bateria de 12000 mAh é o Oppo A7 Ultra, que estreou hoje na China, e por enquanto a Oppo não anunciou lançamento no Brasil. Veja como funciona o silício-carbono, o que ainda não se sabe de peso e preço e o que muda se você importar.",
+ "hashtags": [
+  "celular",
+  "bateria",
+  "Oppo",
+  "12000mAh"
+ ],
+ "selo": "Lá Fora, Aqui",
+ "capa_texto": "SÓ NA CHINA?",
+ "capa_texto_b": "E O PESO?",
+ "capa_cena": 0,
+ "fontes": [
+  {
+   "nome": "Notebookcheck: Oppo 5G phone with 12,000 mAh battery (24/12/2026)",
+   "url": "https://www.notebookcheck.net/Oppo-set-to-launch-5G-smartphone-with-massive-12-000-mAh-battery-up-to-12-GB-RAM-and-512-GB-storage.1484977.0.html"
+  },
+  {
+   "nome": "Página oficial da OPPO China: A7 Ultra (24/12/2026)",
+   "url": "https://www.oppo.com/cn/smartphones/series-a/a7-ultra/"
+  },
+  {
+   "nome": "Gizchina: Oppo A7 Ultra arrives December 24 (24/12/2026)",
+   "url": "https://www.gizchina.com/oppo-phones-2/oppo-a7-ultra-arrives-december-24-with-a-12000mah-battery-outlasting-the-10080mah-redmi-note-18-pro-max-on-paper"
+  },
+  {
+   "nome": "Smartprix: Oppo A7 Ultra and its largest battery",
+   "url": "https://www.smartprix.com/bytes/oppo-a7-ultra-to-feature-oppos-largest-battery-in-a-smartphone-at-12000mah/"
+  },
+  {
+   "nome": "Notebookcheck: Oppo A7 Pro Max (08/2026)",
+   "url": "https://www.notebookcheck.net/Oppo-A7-Pro-Max-goes-official-with-a-10-000-mAh-battery-starting-at-325.1359623.0.html"
+  },
+  {
+   "nome": "Fone Arena: Oppo A7 Pro Max (08/2026)",
+   "url": "https://www.fonearena.com/blog/?p=488792"
+  },
+  {
+   "nome": "Canaltech: taxa das blusinhas acabou (13/05/2026)",
+   "url": "https://canaltech.com.br/produtos/taxa-das-blusinhas-acabou-da-para-importar-celular-ou-fone-chines-sem-imposto/"
+  },
+  {
+   "nome": "Olhar Digital: celular não homologado pela Anatel",
+   "url": "https://olhardigital.com.br/fique_seguro/noticia/quais-sao-os-problemas-de-usar-um-celular-nao-homologado-pela-anatel/85308"
+  },
+  {
+   "nome": "Tecnoblog: bateria de silício-carbono",
+   "url": "https://tecnoblog.net/responde/bateria-de-silicio-carbono-como-funciona-e-quais-as-vantagens-e-desvantagens"
+  },
+  {
+   "nome": "Brasil 61: dólar fecha a R$ 5,65 (21/12/2026)",
+   "url": "https://brasil61.com/n/preco-do-dolar-cai-0-07-e-fecha-a-r-5-65-euro-e-cotado-a-r-6-08-bras2617665"
+  }
+ ],
+ "produtos": [
+  "anker-zolo-a110m-20000-45w",
+  "baseus-bipow2-pro-20000",
+  "xiaomi-power-bank-10000-22w"
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "capitulo": "A novidade",
+   "tela": "12.000 mAh NUM CELULAR",
+   "fala": "Um celular com {12.000 mAh|doze mil miliamperes-hora} saiu hoje. Dá pra comprar aqui?",
+   "imagens": [
+    "video:https://www.oppo.com/content/dam/oppo_com/oppo/product-asset-library/series-a/a7-ultra-cn/images/pc/tvc.mp4|Vídeo: OPPO|0",
+    "url:https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/oppo-a7-ultra-cn/listpage/480-600-white.png|Divulgação/OPPO"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Smartprix, 24/12",
+   "fala": "É o {Oppo A7 Ultra|Ópo A sete Ultra}. Estreou hoje, vinte e quatro de dezembro, na China, e traz a maior bateria que a {Oppo|Ópo} já colocou num celular.",
+   "imagens": [
+    "url:https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/oppo-a7-ultra-cn/listpage/480-600-white.png|Divulgação/OPPO",
+    "tela:https://www.oppo.com/cn/smartphones/series-a/a7-ultra/"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "Neste vídeo eu respondo três coisas: como cabe tanta bateria, o que se perde por isso, e se dá pra comprar aqui. Os links das fontes estão na descrição.",
+   "imagens": [
+    "video:https://www.oppo.com/content/dam/oppo_com/oppo/product-asset-library/series-a/a7-ultra-cn/images/pc/perf.mp4|Vídeo: OPPO|0"
+   ]
+  },
+  {
+   "tipo": "manchete",
+   "capitulo": "Por que bombou",
+   "fonte": "Notebookcheck, 24/12",
+   "fala": "O Notebookcheck confirma: a empresa garante doze mil miliamperes-hora, com capacidade nominal de onze mil, seiscentos e quarenta.",
+   "manchete": {
+    "url": "https://www.notebookcheck.net/Oppo-set-to-launch-5G-smartphone-with-massive-12-000-mAh-battery-up-to-12-GB-RAM-and-512-GB-storage.1484977.0.html",
+    "trecho": "The company has confirmed a 12,000 mAh (44.88 Wh) battery with a rated capacity of 11,640 mAh (43.54 Wh)."
+   }
+  },
+  {
+   "tipo": "barras",
+   "fonte": "Notebookcheck, Gizchina e Nexus Tech, 24/12",
+   "itens": [
+    {
+     "rotulo": "Intermediário comum",
+     "valor": 5000,
+     "unidade": "mAh"
+    },
+    {
+     "rotulo": "Oppo A7 Pro Max",
+     "valor": 10000,
+     "unidade": "mAh"
+    },
+    {
+     "rotulo": "Redmi Note 18 Pro Max",
+     "valor": 10080,
+     "unidade": "mAh"
+    },
+    {
+     "rotulo": "Oppo A7 Ultra",
+     "valor": 12000,
+     "unidade": "mAh"
+    }
+   ],
+   "fala": "Pra ter uma régua: um intermediário comum tem uns cinco mil. O {Redmi|Rédmi} Note dezoito Pro Max, da {Xiaomi|Chiaómi}, teria dez mil e oitenta, segundo o Gizchina. E o {Oppo|Ópo} vai a doze mil."
+  },
+  {
+   "tipo": "info",
+   "icone": "bateria",
+   "fonte": "Notebookcheck, 24/12",
+   "fala": "Dá quase duas vezes e meia a bateria de um intermediário comum. Mas repara: doze mil é a capacidade típica. A nominal, a das certificações, é onze mil seiscentos e quarenta. Normal, só vale saber."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Gizchina, 24/12",
+   "fala": "E tem um bônus. Segundo o Gizchina, quem reservou na China ganha garantia de bateria de dois anos. Pelo menos no papel, ajuda a tirar o medo de uma bateria fora do padrão.",
+   "imagens": [
+    "video:https://www.oppo.com/content/dam/oppo_com/oppo/product-asset-library/series-a/a7-ultra-cn/images/pc/tvclong.mp4|Vídeo: OPPO|6"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "chip",
+   "capitulo": "Como funciona",
+   "fonte": "Página oficial da OPPO, 24/12",
+   "fala": "Como cabe tudo isso? A página oficial da {Oppo|Ópo} diz: é uma célula única de silício-carbono. Numa bateria comum, o lado negativo é feito de grafite. Aqui, parte do grafite dá lugar ao silício."
+  },
+  {
+   "tipo": "comparativo",
+   "fonte": "Tecnoblog",
+   "itens": [
+    {
+     "valor": "Grafite",
+     "rotulo": "o padrão de hoje"
+    },
+    {
+     "valor": "Silício",
+     "rotulo": "guarda mais lítio"
+    }
+   ],
+   "fala": "Pensa numa estante. O silício é uma estante com mais espaço em cada prateleira. Na teoria, guarda até dez vezes mais lítio. Na prática, só uma parte do grafite é trocada, então o ganho é bem menor."
+  },
+  {
+   "tipo": "info",
+   "icone": "alerta",
+   "fonte": "Tecnoblog",
+   "fala": "Só que o silício incha quando carrega. O carbono entra pra segurar essa expansão. E é aí que mora o custo: a durabilidade e o calor, segundo o Tecnoblog."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Gizchina, 24/12",
+   "fala": "A {Xiaomi|Chiaómi} promete mil e seiscentos ciclos de carga no {Redmi|Rédmi}, uns cinco anos de uso. Nas fontes que abri, a {Oppo|Ópo} ainda não deu esse número pro A7 Ultra.",
+   "imagens": [
+    "produto:xiaomi-power-bank-10000-22w",
+    "content/imagens/redmi-note-18-pro-max-china-22-dezembro-bateria-10000-mah-brasil.jpg"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "destaque": "80 W",
+   "rotulo": "carga com fio, segundo a OPPO",
+   "fonte": "Página oficial da OPPO, 24/12",
+   "fala": "Pra recarregar, a página oficial fala em {80 W|oitenta watts} com fio. Também dá pra usar o celular como power bank, com até {27 W|vinte e sete watts}.",
+   "imagens": [
+    "video:https://www.oppo.com/content/dam/oppo_com/oppo/product-asset-library/series-a/a7-ultra-cn/images/pc/fast.mp4|Vídeo: OPPO|0"
+   ]
+  },
+  {
+   "tipo": "comparativo",
+   "fonte": "Fone Arena, 08/2026",
+   "itens": [
+    {
+     "valor": "213 g",
+     "rotulo": "A7 Pro Max, 10.000 mAh"
+    },
+    {
+     "valor": "8,25 mm",
+     "rotulo": "espessura do Pro Max"
+    },
+    {
+     "valor": "?",
+     "rotulo": "A7 Ultra: sem dado"
+    }
+   ],
+   "fala": "Agora a conta que fica no ar: o peso. A {Oppo|Ópo} não divulgou peso nem espessura do A7 Ultra. Como régua, o A7 Pro Max, de dez mil, tem duzentos e treze gramas e oito vírgula vinte e cinco milímetros, segundo a Fone Arena."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Gizchina, 24/12",
+   "fala": "O autor do Gizchina arrisca: perto de duzentos e vinte gramas seria uma boa escolha. Se chegar a duzentos e cinquenta, o {Redmi|Rédmi} pode ser melhor. É palpite dele, não dado da empresa.",
+   "imagens": [
+    "video:https://www.oppo.com/content/dam/oppo_com/oppo/product-asset-library/series-a/a7-pro-max-cn/v1/images/pc/batteryvideo.mp4|Vídeo: OPPO|0",
+    "url:https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/oppo-a7-pro-max-cn/listpage/480-600-white.png|Divulgação/OPPO"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "dinheiro",
+   "capitulo": "E no Brasil?",
+   "fala": "E o preço? Eu não achei o preço do A7 Ultra confirmado em fonte confiável. Então não vou chutar número que a empresa não deu."
+  },
+  {
+   "tipo": "fato",
+   "fonte": "Gizchina e Notebookcheck, 24/12",
+   "fala": "Sobre o Brasil: a {Oppo|Ópo} não anunciou lançamento fora da China, segundo o Gizchina e o Notebookcheck. Hoje, a resposta é que ele não está previsto pra cá.",
+   "imagens": [
+    "tela:https://www.oppo.com/cn/smartphones/series-a/a7-ultra/"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "destaque": "R$ 1.840",
+   "rotulo": "estimativa, só do irmão A7 Pro Max",
+   "fonte": "Notebookcheck e Brasil 61 (dólar a R$ 5,65, 21/12)",
+   "fala": "Como régua de preço, o irmão A7 Pro Max custou dois mil cento e noventa e nove yuans, uns trezentos e vinte e cinco dólares, segundo o Notebookcheck. Com o dólar perto de cinco e sessenta e cinco, é uma estimativa de mil oitocentos e quarenta reais. Do Pro Max, não do Ultra.",
+   "imagens": [
+    "url:https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/oppo-a7-pro-max-cn/listpage/480-600-white.png|Divulgação/OPPO"
+   ]
+  },
+  {
+   "tipo": "manchete",
+   "fonte": "Canaltech, 13/05/2026",
+   "fala": "Importando, o imposto pesa. O Canaltech explicou em maio: o imposto federal zerou só até cinquenta dólares. E lembra que a maioria dos eletrônicos passa disso.",
+   "manchete": {
+    "url": "https://canaltech.com.br/produtos/taxa-das-blusinhas-acabou-da-para-importar-celular-ou-fone-chines-sem-imposto/",
+    "trecho": "No entanto, a maioria dos eletrônicos ultrapassa os US$ 50."
+   }
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "SE IMPORTAR UM CELULAR",
+   "fonte": "Canaltech, 13/05/2026; Receita Federal",
+   "itens": [
+    "Acima de US$ 50: imposto federal",
+    "ICMS estadual",
+    "Regra muda: confira na Receita",
+    "Sem frete na conta"
+   ],
+   "fala": "Acima de cinquenta dólares, ainda tem imposto federal pesado, mais o {ICMS|ê-ci-ême-ésse} do seu estado. As regras de importação mudaram este ano e podem mudar de novo em dois mil e vinte e sete, então confira no portal da Receita antes de comprar."
+  },
+  {
+   "tipo": "numero",
+   "destaque": "Bem mais caro",
+   "rotulo": "importando, com imposto e sem frete",
+   "fonte": "Nexus Tech, a partir do Notebookcheck e da Receita",
+   "fala": "Com imposto e sem contar o frete, o preço final passa bem do valor lá de fora. Sem preço do Ultra, não dá pra cravar número. Mas importar sai mais caro que o preço da vitrine.",
+   "imagens": [
+    "content/imagens/review-celular-oppo-vale-a-pena.jpg"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "cadeado",
+   "fonte": "Olhar Digital",
+   "fala": "E tem a Anatel. Celular sem homologação pode ter o {IMEI|ai-ême-ei} bloqueado pelo programa Celular Legal, segundo o Olhar Digital. Sem revenda aqui, o Idec lembra que o conserto fica quase impossível."
+  },
+  {
+   "tipo": "fato",
+   "fala": "Então, dá pra comprar? Só importando, com imposto alto, risco de bloqueio e sem garantia local. Eu não recomendo.",
+   "imagens": [
+    "content/imagens/como-escolher-power-bank.jpg"
+   ]
+  },
+  {
+   "tipo": "info",
+   "icone": "carrinho",
+   "capitulo": "Alternativas",
+   "fala": "Se o que você quer é bateria sobrando, o caminho que já dá pra comprar aqui é o power bank. Separei três do catálogo. Em todos, veja o preço atual no link."
+  },
+  {
+   "tipo": "produto",
+   "produto": "anker-zolo-a110m-20000-45w",
+   "fala": "O {Anker|Âncker} {Zolo|Zôlo}: vinte mil miliamperes-hora, carga de até quarenta e cinco watts, dois cabos USB-C integrados e display. Contra: é um item a mais pra carregar na mochila."
+  },
+  {
+   "tipo": "produto",
+   "produto": "baseus-bipow2-pro-20000",
+   "fala": "O {Baseus|Bêiseus} {Bipow|Báipau} dois Pro: vinte mil, vinte e dois e meio watts, cabo integrado e carrega três aparelhos ao mesmo tempo. Contra: a carga é mais lenta que a do {Anker|Âncker}."
+  },
+  {
+   "tipo": "barras",
+   "fonte": "Catálogo Nexus Tech",
+   "itens": [
+    {
+     "rotulo": "Anker Zolo",
+     "valor": 20000,
+     "unidade": "mAh"
+    },
+    {
+     "rotulo": "Baseus Bipow2 Pro",
+     "valor": 20000,
+     "unidade": "mAh"
+    },
+    {
+     "rotulo": "Xiaomi",
+     "valor": 10000,
+     "unidade": "mAh"
+    },
+    {
+     "rotulo": "Oppo A7 Ultra",
+     "valor": 12000,
+     "unidade": "mAh"
+    }
+   ],
+   "fala": "Olhando só o número da caixa: dois de vinte mil e um de dez mil, contra os doze mil do {Oppo|Ópo}. A diferença é que o power bank fica fora do celular, e você escolhe quando carregar."
+  },
+  {
+   "tipo": "produto",
+   "produto": "xiaomi-power-bank-10000-22w",
+   "fala": "E o {Xiaomi|Chiaómi} de dez mil, vinte e dois e meio watts, homologado pela Anatel. É o compacto. Contra: pra quem passa o dia fora de casa, dez mil pode ficar curto."
+  },
+  {
+   "tipo": "lista",
+   "capitulo": "Veredito Nexus",
+   "titulo_lista": "VEREDITO NEXUS",
+   "itens": [
+    "Bateria enorme no papel",
+    "Peso e preço: sem dado",
+    "Brasil: nada anunciado",
+    "Importar: caro e arriscado"
+   ],
+   "fala": "Meu veredito, baseado nas fontes: doze mil é impressionante, mas hoje é um celular chinês, sem preço confirmado, sem peso e sem previsão aqui. Eu não testei o aparelho, e as fontes que li não trazem teste independente."
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "QUANDO SAIR O REVIEW, OLHE",
+   "itens": [
+    "Peso e espessura",
+    "Horas de tela reais",
+    "Preço e Brasil"
+   ],
+   "fala": "Quando saírem os testes, olha três coisas: peso e espessura, quantas horas de tela de verdade, e se tem preço e previsão pro Brasil. Aí a gente volta ao assunto."
+  },
+  {
+   "tipo": "cta",
+   "tela": "Você trocaria peso por bateria?",
+   "fala": "E você, toparia um celular mais pesado pra carregar uma vez a cada dois dias? Responde nos comentários. Se inscreve no canal pra não perder o próximo Lá Fora, Aqui, e os links estão na descrição."
+  }
+ ]
+}
