@@ -1,53 +1,7 @@
 {
-  "atualizado": "2026-12-15",
+  "atualizado": "2026-12-25",
   "nota": "Arquivo do agente marketing. Uma campanha só aparece no site entre inicio e fim (horário de Brasília) e com os banners gerados por scripts/banner.py. Banners e botões levam à página /ofertas/; os links de compra são os de afiliado do data/produtos.csv. link_afiliado da campanha (página de ofertas do Mercado Livre) só entra gerado no Gerador de Links pela skill cadastrar-produtos ou pelo dono.",
   "campanhas": [
-    {
-      "id": "natal-2026",
-      "evento": "natal",
-      "tema": "natal",
-      "nome": "Natal",
-      "titulo": "Presentes de tecnologia para o Natal",
-      "chamada": "Ideias de presente com nota alta e milhares de avaliações, de fone a caixa de som.",
-      "inicio": "2026-12-01",
-      "fim": "2026-12-24",
-      "prioridade": 8,
-      "ativo": true,
-      "fonte": "",
-      "banner": {
-        "selo": "NATAL · PRESENTES",
-        "titulo": "Presentes tech que agradam",
-        "chamada": "Escolhidos pela nota e pelas avaliações de quem já comprou.",
-        "cta": "Ver os presentes"
-      },
-      "produtos": [
-        "qcy-t13",
-        "jbl-go-4",
-        "amazon-echo-dot-5",
-        "qcy-t13-anc",
-        "havit-tw969-lite",
-        "jbl-wave-buds-2",
-        "lenovo-thinkplus-k3-pro",
-        "i2go-essential-sound-go",
-        "samsung-galaxy-fit3"
-      ],
-      "cupons": [],
-      "link_afiliado": "",
-      "lugares": [
-        "topo",
-        "artigo",
-        "lateral",
-        "lista",
-        "fim_post",
-        "ofertas"
-      ],
-      "banners": {
-        "faixa": "banners/natal-2026-faixa.jpg",
-        "faixa-m": "banners/natal-2026-faixa-m.jpg",
-        "card": "banners/natal-2026-card.jpg",
-        "quadrado": "banners/natal-2026-quadrado.jpg"
-      }
-    },
     {
       "id": "ano-novo-2026",
       "evento": "ano-novo",

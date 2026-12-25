@@ -142,6 +142,7 @@ Não serve para quem quer ficar sossegado com um ano de garantia, quer o último
 - **Android novo em oferta:** dá para ter tela rápida e carga potente por menos, sem o iOS.
 - **Bateria cansada em aparelho mais velho:** se o recondicionado vier com bateria desgastada, um power bank resolve o dia. Veja os [power banks para iPhone com USB-C PD](/posts/melhores-power-banks-iphone/), como o {{link:ugreen-pb311-10000-20w|Ugreen PB311}}.
 - **Esperar:** o aviso da Apple sobre memória cara em 2027 está explicado em [Novo iPhone preço: Apple avisa memória cara, sem preço novo](/posts/apple-memoria-mais-cara-2027-iphone-preco-brasil/), mas ninguém sabe ainda o que isso fará com o preço no Brasil.
+- **Comprar no Paraguai:** a garantia da Apple pode ficar restrita ao país da compra e o excedente da cota paga 50%. Os detalhes estão em [novo iPhone do Paraguai: garantia e imposto](/posts/novo-iphone-paraguai-vale-a-pena-garantia-imposto/).
 
 ## Veredito
 

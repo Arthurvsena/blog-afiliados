@@ -11048,7 +11048,7 @@
   "status": "pendente",
   "criada": "2026-12-20",
   "produtos_necessarios": 0,
-  "viral": 4
+  "viral": 3
  },
  {
   "id": "como-configurar-smartwatch-novo-primeira-vez-celular",
@@ -11758,7 +11758,8 @@
   "produtos_necessarios": 0,
   "motivo": "Busca por Galaxy S26 sem post dedicado; leitor pós-Natal decide compra",
   "status": "pendente",
-  "criada": "2026-12-24"
+  "criada": "2026-12-24",
+  "viral": 4
  },
  {
   "id": "analise-iphone-paraguai-vale-a-pena-riscos",
@@ -11773,8 +11774,10 @@
   "tipo": "analise",
   "produtos_necessarios": 0,
   "motivo": "Dúvida de compra recorrente sem post; iPhone é interesse alto",
-  "status": "pendente",
-  "criada": "2026-12-24"
+  "status": "publicada",
+  "criada": "2026-12-24",
+  "viral": 4,
+  "post": "novo-iphone-paraguai-vale-a-pena-garantia-imposto"
  },
  {
   "id": "analise-celular-com-inteligencia-artificial-vale-a-pena",
@@ -11813,7 +11816,8 @@
   "produtos_necessarios": 0,
   "motivo": "Termo no Google e no ML; post de notícia existente não responde a dúvida de compra",
   "status": "pendente",
-  "criada": "2026-12-24"
+  "criada": "2026-12-24",
+  "viral": 3
  },
  {
   "id": "como-configurar-iphone-novo-primeira-vez",
@@ -11828,8 +11832,10 @@
   "tipo": "tutorial",
   "produtos_necessarios": 0,
   "motivo": "Pós-Natal: presente novo precisa ser configurado",
-  "status": "pendente",
-  "criada": "2026-12-24"
+  "status": "publicada",
+  "criada": "2026-12-24",
+  "viral": 4,
+  "post": "como-configurar-iphone-novo-primeira-vez"
  },
  {
   "id": "como-fazer-figurinha-com-audio-whatsapp",
@@ -11882,8 +11888,9 @@
   "tipo": "guia",
   "produtos_necessarios": 0,
   "motivo": "Termo forte no Google e ML, sem post; Redragon Zeus Lite no catálogo",
-  "status": "pendente",
-  "criada": "2026-12-24"
+  "status": "publicada",
+  "criada": "2026-12-24",
+  "post": "headset-gamer-redragon-qual-escolher"
  },
  {
   "id": "fone-bluetooth-philips-qual-escolher",
@@ -11901,8 +11908,9 @@
   "tipo": "guia",
   "produtos_necessarios": 0,
   "motivo": "Google + ML, sem cobertura; Philips TAT1209 no catálogo",
-  "status": "pendente",
-  "criada": "2026-12-24"
+  "status": "publicada",
+  "criada": "2026-12-24",
+  "post": "fone-bluetooth-philips-qual-escolher"
  },
  {
   "id": "carregador-usb-c-qual-potencia-escolher",
@@ -11923,5 +11931,146 @@
   "status": "publicada",
   "criada": "2026-12-24",
   "post": "carregador-usb-c-qual-potencia-escolher"
+ },
+ {
+  "id": "hollow-knight-silksong-steelslayer-segunda-expansao-gratis-2027",
+  "titulo": "Hollow Knight Silksong: Steelslayer, a segunda expansão grátis, sai em 2027",
+  "palavra_chave": "hollow knight silksong steelslayer",
+  "secundarias": [],
+  "editoria": "games",
+  "fontes": [
+   {
+    "nome": "Game Informer",
+    "url": "https://gameinformer.com/2026/12/23/hollow-knight-silksongs-2nd-free-expansion-steelslayer-arrives-next-year"
+   },
+   {
+    "nome": "Canaltech",
+    "url": "https://canaltech.com.br/games/hollow-knight-silksong-tem-nova-expansao-gratuita-anunciada/"
+   },
+   {
+    "nome": "Critical Hits",
+    "url": "https://criticalhits.com.br/games/team-cherry-anuncia-expansao-gratuita-steelslayer-para-silksong-em-2027/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Anunciada pela Team Cherry (blog holiday2026) em 22-23/12; grátis, sem data nem plataformas confirmadas. Sea of Sorrow já tem post, linkar.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-25",
+  "viral": 4,
+  "post": "hollow-knight-silksong-steelslayer-segunda-expansao-gratis-2027"
+ },
+ {
+  "id": "nuuvem-arlequim-gamer-aluguel-pc-gamer-nuvem-por-hora-como-funciona",
+  "titulo": "Nuuvem passa a alugar PC gamer na nuvem por hora: como funciona",
+  "palavra_chave": "nuuvem arlequim gamer aluguel pc gamer",
+  "secundarias": [],
+  "editoria": "games",
+  "fontes": [
+   {
+    "nome": "Canaltech",
+    "url": "https://canaltech.com.br/games/nuuvem-passa-a-oferecer-aluguel-de-pc-gamer-por-hora-com-ate-16-gb-de-gpu/"
+   },
+   {
+    "nome": "PR Newswire Brasil (Arlequim)",
+    "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/arlequim-fecha-parceria-com-nuuvem-para-comercializar-tres-modelos-de-pc-gamer-virtual-302971296.html"
+   },
+   {
+    "nome": "Nuuvem",
+    "url": "https://www.nuuvem.com/-/promo/arlequim-gamer"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Brasileiro, pacotes de 2h a 3 dias, sem assinatura; preço por hora não está nas matérias: conferir na página da Nuuvem antes de citar.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-25",
+  "viral": 3,
+  "post": "nuuvem-arlequim-gamer-aluguel-pc-gamer-nuvem-por-hora-como-funciona"
+ },
+ {
+  "id": "gemini-clonar-voz-30-segundos-gemini-3-8-flash-tts-como-funciona-api",
+  "titulo": "Gemini agora clona voz com 30 segundos de áudio: como funciona e os limites",
+  "palavra_chave": "gemini clonar voz",
+  "secundarias": [],
+  "editoria": "inteligencia-artificial",
+  "fontes": [
+   {
+    "nome": "Google AI for Developers (Replicação de voz)",
+    "url": "https://ai.google.dev/gemini-api/docs/voice-replication?hl=pt-br"
+   },
+   {
+    "nome": "Canaltech",
+    "url": "https://canaltech.com.br/inteligencia-artificial/gemini-agora-clona-sua-voz-em-30-segundos-e-atua-com-risos-e-sussurros/"
+   },
+   {
+    "nome": "The Next Web",
+    "url": "https://thenextweb.com/news/gemini-tts-3-8-flash-voice-design-cloning"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Exige API paga + AI Studio, consentimento em áudio, SynthID e C2PA; bloqueado no Reino Unido, EEE, Suíça, Índia, IL e TX. Não confirmado se funciona no Brasil: dizer isso. Angulo de risco de golpe com voz clonada.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-25",
+  "viral": 4,
+  "post": "gemini-clonar-voz-30-segundos-gemini-3-8-flash-tts-como-funciona-api"
+ },
+ {
+  "id": "ataque-hacker-hospital-caism-unicamp-radioterapia-sessoes-adiadas",
+  "titulo": "Ataque hacker ao Caism da Unicamp adia sessões de radioterapia: o que se sabe",
+  "palavra_chave": "ataque hacker hospital unicamp radioterapia",
+  "secundarias": [],
+  "editoria": "tecnologia",
+  "fontes": [
+   {
+    "nome": "Canaltech",
+    "url": "https://canaltech.com.br/seguranca/ataque-hacker-contra-hospital-afeta-sessoes-de-radioterapia-no-interior-de-sp/"
+   },
+   {
+    "nome": "A Cidade ON Campinas",
+    "url": "https://www.acidadeon.com/campinas/cotidiano/ataque-hacker-afeta-radioterapia-do-caism-da-unicamp/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Ataque em 20/12 a um computador do acelerador linear; restaurado por backup, sem vazamento. Ransomware NAO confirmado para este caso: tratar como hipótese. Usar só os fatos das fontes.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-25",
+  "viral": 3,
+  "post": "ataque-hacker-hospital-caism-unicamp-radioterapia-sessoes-adiadas"
+ },
+ {
+  "id": "realme-17-ultra-anatel-brasil-tela-185-hz-celular-gamer-o-que-se-sabe",
+  "titulo": "Realme 17 Ultra passa na Anatel: tela de 185 Hz e o que se sabe do Brasil",
+  "palavra_chave": "realme 17 ultra anatel brasil",
+  "secundarias": [],
+  "editoria": "celulares",
+  "fontes": [
+   {
+    "nome": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/realme-17-ultra-celular-gamer-com-tela-de-185-hz-ja-pode-ser-vendido-no-brasil/"
+   },
+   {
+    "nome": "Oficina da Net",
+    "url": "https://www.oficinadanet.com.br/realme/75107-realme-17-ultra-com-tela-de-185-hz-passa-pela-anatel-e-ja-pode-ser-vendido-no-brasil"
+   },
+   {
+    "nome": "Canaltech (prévia)",
+    "url": "https://canaltech.com.br/smartphone/realme-17-ultra-tem-visual-gamer-revelado-e-bateria-gigante-de-9000-mah/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Só homologação, sem preço nem data oficial no Brasil; specs (Snapdragon 8 Gen 5, 12 GB, preço ~R$ 5.610 da Índia) são vazamento, tratar como rumor. Data da homologação diverge (19/11 vs reportagem recente): não afirmar dia.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-25",
+  "viral": 3,
+  "post": "realme-17-ultra-anatel-brasil-tela-185-hz-celular-gamer-o-que-se-sabe"
  }
 ]

@@ -103,6 +103,8 @@ Bateria de aparelho usado já perdeu um pouco de fôlego. Um power bank compacto
 
 Para escolher por carga, veja também os [melhores power banks para iPhone](/posts/melhores-power-banks-iphone/).
 
+Pensando em comprar fora do país? Veja o que pesa em [novo iPhone do Paraguai: garantia e imposto](/posts/novo-iphone-paraguai-vale-a-pena-garantia-imposto/).
+
 :::veredito
 No iPhone usado, confira bateria e estado do aparelho antes de fechar.
 :::

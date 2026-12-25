@@ -153,6 +153,8 @@ O Wave Buds 2, com IP54 na ficha.
 
 Na minha leitura, o Wave Buds 2 é o JBL mais completo para o dia a dia, porque junta ANC e resistência num fone que cabe no bolso. O Tune 520BT ganha quem quer bateria e conforto em casa, e o Quantum 100M2 é só para jogo com cabo.
 
+Procura outra marca? Veja o [fone Bluetooth Philips: qual escolher](/posts/fone-bluetooth-philips-qual-escolher/).
+
 :::veredito
 Wave Buds 2 para silêncio e treino, Tune 520BT para bateria longa, Quantum 100M2 para jogar com cabo.
 :::

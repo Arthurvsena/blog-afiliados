@@ -2,6 +2,105 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-25 · Novo iPhone: como configurar e passar os dados do antigo
+Link: https://nexustechai.com.br/posts/como-configurar-iphone-novo-primeira-vez/
+- WhatsApp: Ganhou iPhone no Natal? Passo a passo para configurar e levar tudo do aparelho antigo, seja iPhone ou Android: https://nexustechai.com.br/posts/como-configurar-iphone-novo-primeira-vez/
+- X: Ganhou um iPhone novo? Antes de ligar, faça o backup. Início Rápido para quem vem de iPhone, Migrar para iOS para quem vem de Android, iCloud sem aparelho antigo. https://nexustechai.com.br/posts/como-configurar-iphone-novo-primeira-vez/
+- Instagram (legenda): Ganhou iPhone no Natal?
+Antes de ligar, faça o backup do antigo.
+Início Rápido, iCloud ou Migrar para iOS: veja qual serve para você.
+Link na bio.
+#iphone #tutorial #natal
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Ganhou iPhone? Não ligue ainda." Fato 1: faça backup do aparelho antigo. Fato 2: de iPhone para iPhone, aproxime os dois (Início Rápido). Fato 3: vindo do Android, use o app Migrar para iOS. Fecho: passo a passo no link na bio.
+
+## 2026-12-25 · Hollow Knight Silksong Steelslayer: expansão grátis em 2027
+Link: https://nexustechai.com.br/posts/hollow-knight-silksong-steelslayer-segunda-expansao-gratis-2027/
+- WhatsApp: Silksong vai ganhar a segunda expansão grátis, a Steelslayer, em 2027. Ainda sem data: https://nexustechai.com.br/posts/hollow-knight-silksong-steelslayer-segunda-expansao-gratis-2027/
+- X: A Team Cherry anunciou a Steelslayer, segunda expansão grátis de Hollow Knight Silksong, para 2027. Novos chefes e ferramentas. Sem data nem plataformas. https://nexustechai.com.br/posts/hollow-knight-silksong-steelslayer-segunda-expansao-gratis-2027/
+- Instagram (legenda): Mais Silksong, e de graça.
+A Steelslayer é a segunda expansão gratuita, prevista para 2027.
+Novos chefes, novas ferramentas e trilha inédita. Data ainda não saiu.
+Link na bio.
+#silksong #hollowknight #games
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Silksong ganhou expansão grátis." Fato 1: chama Steelslayer, vem em 2027. Fato 2: novos chefes e ferramentas para a Hornet. Fato 3: sem data nem plataformas confirmadas. Fecho: detalhes no link na bio.
+
+## 2026-12-25 · Novo iPhone do Paraguai vale a pena? Garantia e imposto
+Link: https://nexustechai.com.br/posts/novo-iphone-paraguai-vale-a-pena-garantia-imposto/
+- WhatsApp: Vai comprar iPhone no Paraguai? Cota de US$ 500 por terra, 50% de imposto no excedente e garantia da Apple que pode não valer aqui: https://nexustechai.com.br/posts/novo-iphone-paraguai-vale-a-pena-garantia-imposto/
+- X: iPhone do Paraguai: cota de US$ 500 por terra, 50% sobre o excedente, e a garantia da Apple pode ficar restrita ao país de compra. Faça a conta antes. https://nexustechai.com.br/posts/novo-iphone-paraguai-vale-a-pena-garantia-imposto/
+- Instagram (legenda): iPhone barato no Paraguai?
+A cota por terra é US$ 500. O que passar paga 50%.
+E a garantia da Apple pode não valer no Brasil.
+Faça a conta antes de ir. Link na bio.
+#iphone #paraguai #receitafederal
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "iPhone do Paraguai pode sair caro." Fato 1: cota de US$ 500 por terra. Fato 2: excedente paga 50%. Fato 3: garantia da Apple pode ficar restrita ao país de compra. Fecho: análise no link na bio.
+
+## 2026-12-25 · Nuuvem Arlequim Gamer: aluguel de PC gamer na nuvem
+Link: https://nexustechai.com.br/posts/nuuvem-arlequim-gamer-aluguel-pc-gamer-nuvem-por-hora-como-funciona/
+- WhatsApp: A Nuuvem passou a alugar PC gamer na nuvem de 2 horas a 3 dias, sem mensalidade: https://nexustechai.com.br/posts/nuuvem-arlequim-gamer-aluguel-pc-gamer-nuvem-por-hora-como-funciona/
+- X: Nuuvem agora aluga PC gamer na nuvem em pacotes de 2 horas a 3 dias, com até 16 GB de GPU e servidores no Brasil. Sem mensalidade. https://nexustechai.com.br/posts/nuuvem-arlequim-gamer-aluguel-pc-gamer-nuvem-por-hora-como-funciona/
+- Instagram (legenda): PC gamer alugado por hora?
+A Nuuvem vende pacotes de 2 horas a 3 dias, sem assinatura.
+Você usa seus próprios jogos, em servidores no Brasil.
+Link na bio.
+#nuuvem #pcgamer #games
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Dá para alugar um PC gamer por 2 horas." Fato 1: pacotes de 2 horas a 3 dias. Fato 2: até 16 GB de GPU no modelo topo. Fato 3: não é catálogo de jogos, você usa os seus. Fecho: detalhes no link na bio.
+
+## 2026-12-25 · Gemini clonar voz: como funciona, limites e risco de golpe
+Link: https://nexustechai.com.br/posts/gemini-clonar-voz-30-segundos-gemini-3-8-flash-tts-como-funciona-api/
+- WhatsApp: O Google clona voz com 30 segundos de áudio. Áudio urgente pedindo Pix? Ligue de volta antes de pagar: https://nexustechai.com.br/posts/gemini-clonar-voz-30-segundos-gemini-3-8-flash-tts-como-funciona-api/
+- X: O Gemini clona uma voz com até 30 s de áudio, exige consentimento falado e marca d'água. Vale desconfiar de áudio pedindo dinheiro. https://nexustechai.com.br/posts/gemini-clonar-voz-30-segundos-gemini-3-8-flash-tts-como-funciona-api/
+- Instagram (legenda): 30 segundos de áudio bastam para clonar uma voz.
+O Google exige consentimento e põe marca d'água.
+Mesmo assim: áudio pedindo Pix, ligue de volta.
+Link na bio.
+#gemini #ia #golpe
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Sua voz pode ser copiada em 30 segundos." Fato 1: o Gemini clona voz via API. Fato 2: exige consentimento falado e marca d'água. Fato 3: não confirmamos liberação no Brasil. Fecho: como se proteger no link na bio.
+
+## 2026-12-25 · Realme 17 Ultra passa na Anatel: o que se sabe do Brasil
+Link: https://nexustechai.com.br/posts/realme-17-ultra-anatel-brasil-tela-185-hz-celular-gamer-o-que-se-sabe/
+- WhatsApp: Realme 17 Ultra, o celular gamer de tela de 185 Hz, passou na Anatel. Preço e data ainda não saíram: https://nexustechai.com.br/posts/realme-17-ultra-anatel-brasil-tela-185-hz-celular-gamer-o-que-se-sabe/
+- X: O Realme 17 Ultra (RMX5343) passou na Anatel e, em tese, já pode ser vendido aqui. Sem preço nem data oficiais. https://nexustechai.com.br/posts/realme-17-ultra-anatel-brasil-tela-185-hz-celular-gamer-o-que-se-sabe/
+- Instagram (legenda): Celular gamer da Realme a caminho do Brasil.
+O 17 Ultra passou na Anatel (RMX5343).
+Preço e data: ainda sem anúncio.
+Link na bio.
+#realme #celulargamer #anatel
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Celular gamer da Realme passou na Anatel." Fato 1: código RMX5343 homologado. Fato 2: tela de 185 Hz confirmada pela Moonton em Mobile Legends. Fato 3: sem preço nem data no Brasil. Fecho: o que se sabe no link na bio.
+
+## 2026-12-25 · Ataque hacker em hospital da Unicamp adia radioterapia
+Link: https://nexustechai.com.br/posts/ataque-hacker-hospital-caism-unicamp-radioterapia-sessoes-adiadas/
+- WhatsApp: Ataque hacker no hospital Caism, da Unicamp, adiou sessões de radioterapia. A universidade diz que restaurou por backup, sem vazamento: https://nexustechai.com.br/posts/ataque-hacker-hospital-caism-unicamp-radioterapia-sessoes-adiadas/
+- X: Ataque hacker atingiu o computador de um acelerador de radioterapia no Caism (Unicamp) e adiou sessões. A universidade diz que restaurou por backup, sem vazamento. https://nexustechai.com.br/posts/ataque-hacker-hospital-caism-unicamp-radioterapia-sessoes-adiadas/
+- Instagram (legenda): Ataque hacker adiou radioterapia em Campinas.
+A Unicamp diz que o backup restaurou o sistema, sem vazamento.
+Backup fora do alcance do invasor faz a diferença.
+Link na bio.
+#ciberseguranca #unicamp #backup
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Hacker parou a radioterapia de um hospital." Fato 1: alvo foi o computador de um acelerador linear no Caism. Fato 2: sessões entre 21 e 23/12 foram remarcadas. Fato 3: backup restaurou o sistema, diz a Unicamp. Fecho: detalhes no link na bio.
+
+## 2026-12-25 · Headset gamer Redragon: Zeus Lite e 3 alternativas
+Link: https://nexustechai.com.br/posts/headset-gamer-redragon-qual-escolher/
+- WhatsApp: Headset gamer Redragon: o Zeus Lite tem drivers de 53 mm e cabo desmontável. Serve para você? https://nexustechai.com.br/posts/headset-gamer-redragon-qual-escolher/
+- X: Headset gamer Redragon Zeus Lite: drivers de 53 mm, microfone removível, sem Bluetooth nem 7.1. Comparamos com 3 alternativas. https://nexustechai.com.br/posts/headset-gamer-redragon-qual-escolher/
+- Instagram (legenda): Redragon Zeus Lite vale a pena?
+Drivers de 53 mm, microfone removível, cabo desmontável.
+Veja para quem serve e as 3 alternativas.
+Link na bio.
+#headsetgamer #redragon #setup
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Headset gamer Redragon: vale?" Fato 1: drivers de 53 mm. Fato 2: microfone e cabo removíveis. Fato 3: sem Bluetooth nem 7.1. Fecho: comparação no link na bio.
+
+## 2026-12-25 · Fone Bluetooth Philips: qual escolher e quando olhar outro
+Link: https://nexustechai.com.br/posts/fone-bluetooth-philips-qual-escolher/
+- WhatsApp: Fone Bluetooth Philips: o TAT1209 tem IPX4 e Anatel, mas outros TWS entregam mais bateria e ANC: https://nexustechai.com.br/posts/fone-bluetooth-philips-qual-escolher/
+- X: Philips TAT1209 tem IPX4 e Anatel, mas não informa cancelamento de ruído. Comparamos com QCY, Xiaomi e JBL. https://nexustechai.com.br/posts/fone-bluetooth-philips-qual-escolher/
+- Instagram (legenda): Fone Philips ou outro TWS?
+O TAT1209 tem IPX4 e Anatel, mas a ficha não traz ANC.
+Comparamos com QCY, Xiaomi e JBL.
+Link na bio.
+#fonebluetooth #philips #tws
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Fone Philips vale a pena?" Fato 1: TAT1209 tem IPX4 e Anatel. Fato 2: a ficha não informa ANC. Fato 3: JBL, QCY e Xiaomi entregam mais em bateria ou avaliações. Fecho: comparação no link na bio.
+
 ## 2026-12-24 · Carregador USB-C: quantos watts seu celular aceita (18 a 45 W)
 Link: https://nexustechai.com.br/posts/carregador-usb-c-qual-potencia-escolher/
 - WhatsApp: Celular novo sem carregador? Compre os watts que ele aceita (18 a 45 W). Pagar por mais não carrega mais rápido: https://nexustechai.com.br/posts/carregador-usb-c-qual-potencia-escolher/
@@ -361,209 +460,13 @@ O que é oficial no link.
 #Motorola #Dobravel #CES2027
 - TikTok/Reels (roteiro de 20 s): Motorola novo. Fato 1: evento na CES em 6 de janeiro. Fato 2: teaser mostra só a silhueta. Fato 3: sem preço nem Brasil. Link na bio.
 
-## 2026-12-21 · 007 First Light sequência: IO Interactive confirma
-Link: https://nexustechai.com.br/posts/007-first-light-sequencia-confirmada-io-interactive-amazon-mgm/
-- WhatsApp: 007 First Light terá sequência, confirma a IOI. Sem título nem data. https://nexustechai.com.br/posts/007-first-light-sequencia-confirmada-io-interactive-amazon-mgm/
-- X: 007 First Light vai ter sequência, confirmou a IOI. Sem título, plataformas ou data. Switch 2 em 18/3/2027. https://nexustechai.com.br/posts/007-first-light-sequencia-confirmada-io-interactive-amazon-mgm/
-- Instagram (legenda): Bond vai ter continuação nos games.
-A IOI confirmou a sequência de 007 First Light.
-Sem título, plataformas ou data.
-O primeiro jogo chega ao Switch 2 em 18/3/2027.
-#007FirstLight #JamesBond #Games
-- TikTok/Reels (roteiro de 20 s): 007 First Light terá sequência. Fato 1: confirmada pela IOI e pela Amazon MGM. Fato 2: sem título nem data. Fato 3: Switch 2 em 18 de março. Link na bio.
 
-## 2026-12-21 · ChatGPT Skydive chega ao Windows com teste grátis até 2/1
-Link: https://nexustechai.com.br/posts/chatgpt-skydive-windows-controlar-computador-por-voz-teste-gratis/
-- WhatsApp: ChatGPT Skydive controla o PC por voz no Windows. Teste grátis até 2/1, só Plus e Business Standard. https://nexustechai.com.br/posts/chatgpt-skydive-windows-controlar-computador-por-voz-teste-gratis/
-- X: ChatGPT Skydive no Windows: controla o PC por voz ou texto. 1h grátis por semana até 2/1 no Plus e Business Standard. https://nexustechai.com.br/posts/chatgpt-skydive-windows-controlar-computador-por-voz-teste-gratis/
-- Instagram (legenda): O ChatGPT agora controla o seu PC.
-O Skydive chegou ao Windows em 18/12.
-1 hora grátis por semana até 2 de janeiro.
-Só Plus e Business Standard.
-#ChatGPT #Windows #IA
-- TikTok/Reels (roteiro de 20 s): ChatGPT controla o PC. Fato 1: Skydive chegou ao Windows. Fato 2: dá para usar por voz. Fato 3: teste grátis só no Plus e Business Standard até 2/1. Link na bio.
-
-## 2026-12-21 · iPhone marca fotos editadas por IA: como verificar
-Link: https://nexustechai.com.br/posts/iphone-ia-marca-dagua-synthid-fotos-editadas-ios-27-2-como-verificar/
-- WhatsApp: iPhone com iOS 27.2 grava marca d'água invisível em foto editada com IA. Dá para checar no synthid.com. https://nexustechai.com.br/posts/iphone-ia-marca-dagua-synthid-fotos-editadas-ios-27-2-como-verificar/
-- X: Desde o iOS 27.2, fotos criadas ou editadas com IA da Apple ganham marca invisível (SynthID). Como checar. https://nexustechai.com.br/posts/iphone-ia-marca-dagua-synthid-fotos-editadas-ios-27-2-como-verificar/
-- Instagram (legenda): Foto editada com IA no iPhone ganha selo oculto.
-Desde o iOS 27.2, o SynthID entra em 5 recursos da Apple Intelligence.
-Você não vê, mas um detector lê.
-Como verificar no link.
-#iPhone #IA #Apple
-- TikTok/Reels (roteiro de 20 s): Seu iPhone marca fotos de IA. Fato 1: iOS 27.2 grava o SynthID. Fato 2: invisível a olho nu. Fato 3: dá para checar em detector. Link na bio.
-
-## 2026-12-20 · ChatGPT voz ganha vídeo ao vivo e tela: quem tem acesso
-Link: https://nexustechai.com.br/posts/chatgpt-voz-video-ao-vivo-compartilhar-tela-gpt-live-1-2/
-- WhatsApp: ChatGPT voz agora aceita câmera e tela ao vivo, mas só em planos pagos. Free fica no áudio. https://nexustechai.com.br/posts/chatgpt-voz-video-ao-vivo-compartilhar-tela-gpt-live-1-2/
-- X: ChatGPT voz agora aceita câmera e tela ao vivo, mas só em planos pagos. Free fica no áudio. https://nexustechai.com.br/posts/chatgpt-voz-video-ao-vivo-compartilhar-tela-gpt-live-1-2/
-- Instagram (legenda): ChatGPT voz agora vê o que você mostra: câmera e tela ao vivo.
-O vídeo é só para Plus, Pro, Business e Enterprise.
-Free e Go ficam no áudio.
-Veja quem tem acesso.
-#ChatGPT #InteligenciaArtificial #Tecnologia
-- TikTok/Reels (roteiro de 20 s): ChatGPT agora enxerga. Fato 1: câmera ao vivo na conversa por voz. Fato 2: compartilha a tela. Fato 3: vídeo só em plano pago. Link na bio.
-
-## 2026-12-20 · Espelhar celular no PC: Android e iPhone, passo a passo
-Link: https://nexustechai.com.br/posts/como-espelhar-celular-no-pc-android-iphone-windows/
-- WhatsApp: Espelhar o celular no PC: Android resolve com o Phone Link, iPhone não tem espelhamento oficial no Windows. https://nexustechai.com.br/posts/como-espelhar-celular-no-pc-android-iphone-windows/
-- X: Espelhar o celular no PC: Android resolve com o Phone Link, iPhone não tem espelhamento oficial no Windows. https://nexustechai.com.br/posts/como-espelhar-celular-no-pc-android-iphone-windows/
-- Instagram (legenda): Quer espelhar o celular no PC?
-No Android, o Phone Link da Microsoft resolve em minutos.
-No iPhone, o espelhamento oficial não chega ao Windows.
-Passo a passo no link.
-#Android #iPhone #Windows
-- TikTok/Reels (roteiro de 20 s): Espelhar celular no PC. Android: Phone Link, da Microsoft. iPhone: só Apple TV, AirPlay e Mac. Passo a passo no link da bio.
-
-## 2026-12-20 · PS6 lançamento: Sony diz que não tem pressa; PS5 tem 100 mi
-Link: https://nexustechai.com.br/posts/sony-ps6-sem-pressa-ps5-100-milhoes-ceo-totoki/
-- WhatsApp: Sony diz que não tem pressa para o PS6 e já passou de 100 milhões de PS5. Sem data nem preço. https://nexustechai.com.br/posts/sony-ps6-sem-pressa-ps5-100-milhoes-ceo-totoki/
-- X: Sony diz que não tem pressa para o PS6 e já passou de 100 milhões de PS5. Sem data nem preço. https://nexustechai.com.br/posts/sony-ps6-sem-pressa-ps5-100-milhoes-ceo-totoki/
-- Instagram (legenda): O CEO da Sony disse que não tem pressa para o PS6.
-O PS5 passou de 100 milhões de unidades.
-Sem data nem preço, esperar não compensa.
-Veja o que ele falou.
-#PS6 #PS5 #Games
-- TikTok/Reels (roteiro de 20 s): Sony e o PS6. Gancho: sem pressa. Fato 1: CEO Totoki fala em entrevista de 17/12. Fato 2: PS5 passou de 100 milhões. Fato 3: nada de data ou preço. Link na bio.
-
-## 2026-12-20 · Gemini Helium: Google troca o modelo após 5 semanas
-Link: https://nexustechai.com.br/posts/gemini-helium-google-substitui-hydrogen-o-que-muda-app-gemini/
-- WhatsApp: O Google trocou o Gemini Hydrogen pelo Helium após 5 semanas. No plano grátis, vem pela seleção automática. https://nexustechai.com.br/posts/gemini-helium-google-substitui-hydrogen-o-que-muda-app-gemini/
-- X: O Google trocou o Gemini Hydrogen pelo Helium após 5 semanas. No plano grátis, vem pela seleção automática. https://nexustechai.com.br/posts/gemini-helium-google-substitui-hydrogen-o-que-muda-app-gemini/
-- Instagram (legenda): O Gemini mudou por baixo do capô.
-O Helium entrou no lugar do Hydrogen, de 12 de novembro.
-No plano grátis, ele vem pela seleção automática de modelo.
-Veja o que muda.
-#Gemini #Google #IA
-- TikTok/Reels (roteiro de 20 s): Gemini trocou de modelo. Hydrogen saiu, Helium entrou, 5 semanas depois. Chega ao app, à Busca para AI Pro e Ultra e à API. Link na bio.
-
-## 2026-12-20 · Relógio inteligente vale a pena? Quando uma smartband basta
-Link: https://nexustechai.com.br/posts/relogio-inteligente-vale-a-pena-para-quem-compensa-smartband/
-- WhatsApp: Relógio inteligente vale a pena? Para a maioria, uma smartband de entrada já resolve. Veja quando pagar mais. https://nexustechai.com.br/posts/relogio-inteligente-vale-a-pena-para-quem-compensa-smartband/
-- X: Relógio inteligente vale a pena? Para a maioria, uma smartband de entrada já resolve. Veja quando pagar mais. https://nexustechai.com.br/posts/relogio-inteligente-vale-a-pena-para-quem-compensa-smartband/
-- Instagram (legenda): Relógio inteligente vale a pena?
-Para a maioria, uma smartband de entrada já dá passos, sono e batimentos.
-Smartwatch só compensa com GPS, chamadas ou tela maior.
-Veja os modelos.
-#Smartwatch #Smartband #Tecnologia
-- TikTok/Reels (roteiro de 20 s): Relógio inteligente ou pulseira? Fato 1: smartband dá passos, sono e batimentos. Fato 2: smartwatch vale por GPS, chamadas, tela. Fato 3: decida pelo uso. Link na bio.
-
-## 2026-12-20 · Mi Band Active 9 vale a pena? Diferença para a Band 10
-Link: https://nexustechai.com.br/posts/mi-band-active-9-vale-a-pena-diferenca-para-mi-band-10/
-- WhatsApp: Mi Band Active 9 (tela TFT) ou Band 10 (AMOLED)? Veja se a diferença vale o preço. https://nexustechai.com.br/posts/mi-band-active-9-vale-a-pena-diferenca-para-mi-band-10/
-- X: Mi Band Active 9 (tela TFT) ou Band 10 (AMOLED)? Veja se a diferença vale o preço. https://nexustechai.com.br/posts/mi-band-active-9-vale-a-pena-diferenca-para-mi-band-10/
-- Instagram (legenda): Mi Band Active 9 ou Smart Band 10?
-A Active tem tela TFT de 1,47 pol. e bateria de até 18 dias.
-A Band 10 tem AMOLED de 1,72 pol.
-Veja qual vale mais.
-#MiBand #Xiaomi #Smartband
-- TikTok/Reels (roteiro de 20 s): Mi Band Active 9 contra Band 10. Fato 1: Active tem TFT de 1,47 polegada. Fato 2: bateria de até 18 dias. Fato 3: Band 10 tem AMOLED. Link na bio.
-
-## 2026-12-20 · Power bank Samsung: qual comprar para carregar o Galaxy rápido
-Link: https://nexustechai.com.br/posts/power-bank-samsung-qual-comprar-galaxy-carregamento-rapido/
-- WhatsApp: Power bank de 45 W não carrega Galaxy de 25 W mais rápido. Veja o teto do seu modelo antes de comprar. https://nexustechai.com.br/posts/power-bank-samsung-qual-comprar-galaxy-carregamento-rapido/
-- X: Power bank de 45 W não carrega Galaxy de 25 W mais rápido. Veja o teto do seu modelo antes de comprar. https://nexustechai.com.br/posts/power-bank-samsung-qual-comprar-galaxy-carregamento-rapido/
-- Instagram (legenda): Power bank mais forte não carrega seu Galaxy mais rápido.
-Se o aparelho aceita 25 W, 45 W é dinheiro perdido.
-Descubra o teto do seu modelo antes de comprar.
-5 opções no link.
-#Samsung #PowerBank #Galaxy
-- TikTok/Reels (roteiro de 20 s): Power bank para Galaxy. Fato 1: a maioria aceita 25 W ou menos. Fato 2: 45 W não acelera. Fato 3: 10.000 mAh basta para muita gente. Link na bio.
-
-## 2026-12-19 · ChatGPT no Nubank: como funciona, quem tem e se é seguro
-Link: https://nexustechai.com.br/posts/nubank-chatgpt-claude-conta-pix-como-funciona-lista-de-espera/
-- WhatsApp: O Nubank deixa ChatGPT e Claude olharem sua conta e prepararem Pix. Só você aprova o pagamento, no app. Acesso é por lista de espera. https://nexustechai.com.br/posts/nubank-chatgpt-claude-conta-pix-como-funciona-lista-de-espera/
-- X: ChatGPT e Claude no Nubank: a IA vê seus gastos e prepara o Pix, mas só você libera no app. Acesso por lista de espera. https://nexustechai.com.br/posts/nubank-chatgpt-claude-conta-pix-como-funciona-lista-de-espera/
-- Instagram (legenda): O Nubank agora conversa com ChatGPT e Claude.
-A IA consulta seus gastos e prepara Pix.
-Mas quem libera o dinheiro é você, no app.
-Acesso por lista de espera. Veja como entrar.
-#nubank #chatgpt #pix
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): Seu Nubank agora fala com o ChatGPT. (2 s)
-1) A IA consulta saldo, fatura e gastos por categoria.
-2) Ela prepara o Pix, mas só você aprova no app.
-3) O acesso é por lista de espera, gratuito.
-Chamada: como entrar na lista no link da bio.
-
-## 2026-12-19 · Xbox Game Pass jogos de janeiro de 2027: 6 já confirmados
-Link: https://nexustechai.com.br/posts/xbox-game-pass-janeiro-2027-primeira-leva-armatus-stranger-than-heaven-tropico-7/
-- WhatsApp: Game Pass de janeiro: 6 jogos confirmados, de Armatus (7/1) a Tropico 7 (28/1). A lista é parcial e Frostrail é só PC. https://nexustechai.com.br/posts/xbox-game-pass-janeiro-2027-primeira-leva-armatus-stranger-than-heaven-tropico-7/
-- X: Game Pass de janeiro de 2027: 6 jogos já confirmados, de Armatus (7/1) a Tropico 7 e Witchbrook (28/1). Lista parcial. https://nexustechai.com.br/posts/xbox-game-pass-janeiro-2027-primeira-leva-armatus-stranger-than-heaven-tropico-7/
-- Instagram (legenda): Game Pass de janeiro já tem 6 jogos.
-Armatus abre em 7/1, Tropico 7 e Witchbrook fecham em 28/1.
-Frostrail é só para PC.
-Os planos de cada jogo ainda não saíram.
-#xboxgamepass #xbox #games
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): Janeiro de 2027 já tem 6 jogos no Game Pass. (2 s)
-1) Armatus abre o mês, dia 7.
-2) Stranger Than Heaven chega dia 15.
-3) Tropico 7 e Witchbrook fecham dia 28. Frostrail é só PC.
-Chamada: tabela completa no link da bio.
-
-## 2026-12-19 · Marco legal da inteligência artificial: votação fica para 21/12
-Link: https://nexustechai.com.br/posts/marco-legal-ia-camara-votacao-adiada-segunda-21-dezembro-o-que-muda/
-- WhatsApp: Marco legal da IA: Câmara aprovou urgência por 298 a 154 sem o texto do relator. Votação foi remarcada para segunda (21). https://nexustechai.com.br/posts/marco-legal-ia-camara-votacao-adiada-segunda-21-dezembro-o-que-muda/
-- X: Marco legal da IA: urgência aprovada por 298 a 154 sem texto do relator. Votação remarcada para 21/12. Ainda não é lei. https://nexustechai.com.br/posts/marco-legal-ia-camara-votacao-adiada-segunda-21-dezembro-o-que-muda/
-- Instagram (legenda): Deputados votaram a urgência do marco da IA sem ver o texto do relator.
-Foram 298 a 154.
-A votação do mérito ficou para segunda (21).
-Cerca de 70 entidades pedem mais prazo.
-#inteligenciaartificial #pl2338 #tecnologia
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): O Brasil vai votar a lei da IA, e o texto nem saiu. (2 s)
-1) Urgência aprovada por 298 a 154.
-2) O relator ainda não divulgou o parecer.
-3) Votação marcada para segunda, 21. Ainda não é lei.
-Chamada: o que muda no link da bio.
-
-## 2026-12-19 · Claude ia como funciona agora: ditado, voz e tradução
-Link: https://nexustechai.com.br/posts/claude-voz-quick-write-live-translate-tarefas-por-voz-planos/
-- WhatsApp: O Claude agora dita texto em qualquer app, e o ditado vale até no plano grátis. Tarefas por voz pedem Pro ou Team. https://nexustechai.com.br/posts/claude-voz-quick-write-live-translate-tarefas-por-voz-planos/
-- X: Claude ganhou ditado em qualquer app (vale no grátis), tarefas por voz (Pro/Team) e tradução ao vivo em beta. https://nexustechai.com.br/posts/claude-voz-quick-write-live-translate-tarefas-por-voz-planos/
-- Instagram (legenda): O Claude agora escreve o que você fala, em quase qualquer app.
-Ditado: até no plano grátis.
-Tarefas por voz: Pro, Max, Ultra ou Team.
-Tradução ao vivo ainda é beta.
-#claude #ia #anthropic
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): O Claude agora obedece à sua voz. (2 s)
-1) Quick Write: dita em qualquer app e vale no plano grátis.
-2) Tarefas por voz pedem plano pago.
-3) Live Translate traduz conversa ao vivo, em beta.
-Chamada: tabela de planos no link da bio.
-
-## 2026-12-19 · Lançamento celular Redmi: Note 18 Pro Max chega dia 22
-Link: https://nexustechai.com.br/posts/redmi-note-18-pro-max-china-22-dezembro-bateria-10000-mah-brasil/
-- WhatsApp: Redmi Note 18 Pro Max sai dia 22 na China, com bateria perto de 10.000 mAh. Brasil: sem data nem preço. https://nexustechai.com.br/posts/redmi-note-18-pro-max-china-22-dezembro-bateria-10000-mah-brasil/
-- X: Redmi Note 18 Pro Max estreia dia 22 na China, com bateria perto de 10.000 mAh (o dobro de um intermediário). Brasil: sem data. https://nexustechai.com.br/posts/redmi-note-18-pro-max-china-22-dezembro-bateria-10000-mah-brasil/
-- Instagram (legenda): Um Redmi com bateria perto de 10.000 mAh.
-Note 18 Pro Max estreia dia 22, na China.
-É o primeiro Pro Max da linha Note por lá.
-Brasil: sem data nem preço.
-#redmi #xiaomi #celular
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): Um celular com 10.000 mAh de bateria. (2 s)
-1) Redmi Note 18 Pro Max estreia dia 22, na China.
-2) Bateria perto de 10.000 mAh, o dobro de um intermediário comum. O número exato ainda não é oficial.
-3) Brasil: sem data nem preço.
-Chamada: detalhes no link da bio.
-
-## 2026-12-19 · Atualização Android com problemas: travadas, bateria e volta
-Link: https://nexustechai.com.br/posts/atualizacao-android-com-problemas-o-que-fazer/
-- WhatsApp: Atualizou o Android e o celular travou? Antes do pânico, 5 passos sem apagar nada, e por que voltar à versão antiga quase nunca dá. https://nexustechai.com.br/posts/atualizacao-android-com-problemas-o-que-fazer/
-- X: Atualizou o Android e o celular travou ou gasta bateria? Passo a passo sem apagar nada, com modo de segurança. https://nexustechai.com.br/posts/atualizacao-android-com-problemas-o-que-fazer/
-- Instagram (legenda): Atualizou o Android e deu problema?
-Um pouco de lentidão nos primeiros dias é normal.
-O modo de segurança acha o app culpado e não apaga nada.
-Voltar à versão antiga quase nunca é possível.
-#android #dicas #celular
-Link na bio.
-- TikTok/Reels (roteiro de 20 s): Atualizou o Android e travou? Calma. (2 s)
-1) Uns dias de lentidão e bateria são normais.
-2) Modo de segurança mostra se um app é o culpado, sem apagar nada.
-3) Voltar à versão antiga quase nunca dá.
-Chamada: passo a passo no link da bio.
-
+## 2026-12-25 · Campanha Ano Novo (viagem e carga) até 02/01
+Link: https://nexustechai.com.br/ofertas/
+Imagem para postar: content/imagens/banners/ano-novo-2026-quadrado.jpg
+- WhatsApp: Vai viajar no fim de ano? Separei power banks, carregadores e smartbands com nota alta no Mercado Livre. Confira o preço atual na página: https://nexustechai.com.br/ofertas/ (links de afiliado, é publicidade)
+- X: Power bank, carregador e smartband com nota alta para a viagem de fim de ano. Veja a seleção e confira o preço atual: https://nexustechai.com.br/ofertas/ (publicidade)
+- Instagram (legenda): Leve carga para o novo ano.
+Power banks, carregadores e smartbands bem avaliados para a viagem de fim de ano.
+Preço atual na página, link na bio. Publicidade com link de afiliado.
+#PowerBank #AnoNovo #Tecnologia
