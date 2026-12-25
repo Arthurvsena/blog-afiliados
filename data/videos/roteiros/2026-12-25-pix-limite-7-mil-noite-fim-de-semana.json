@@ -1,0 +1,151 @@
+{
+  "tipo": "short",
+  "quadro": "60s",
+  "slug": "2026-12-25-pix-limite-7-mil-noite-fim-de-semana",
+  "post": "",
+  "titulo": "Limite Pix 7 mil à noite: o que muda em março #shorts",
+  "resumo": "O limite do Pix de R$ 7 mil à noite, em fins de semana e feriados vale a partir de 1º de março de 2027, segundo o Banco Central. Vale só para o dinheiro recebido nessa janela, e o que passar do teto é liberado às 6h do próximo dia útil.",
+  "hashtags": [
+    "Pix",
+    "BancoCentral",
+    "Golpe",
+    "Finanças"
+  ],
+  "fontes": [
+    {
+      "nome": "Seu Dinheiro",
+      "url": "https://www.seudinheiro.com/2026/empresas/pix-transferencias-e-pagamentos-terao-novas-travas-a-noite-e-nos-fins-de-semana-em-2027-veja-o-que-muda-miql/"
+    },
+    {
+      "nome": "NSC Total",
+      "url": "https://www.nsctotal.com.br/economia/pix-tera-limite-de-r-7-mil-para-movimentacoes-noturnas-com-nova-regra-do-banco-central-veja-quando-comeca"
+    },
+    {
+      "nome": "Rankia",
+      "url": "https://rankia.com.br/pix-limite-7-mil-noite-fim-de-semana-feriado-marco-2027/"
+    },
+    {
+      "nome": "Agência GBC",
+      "url": "https://agenciagbc.com/2026/12/20/banco-central-define-novos-limites-para-transacoes-via-pix-a-noite-finais-de-semana-e-feriados/"
+    },
+    {
+      "nome": "Diário do Pará",
+      "url": "https://diariodopara.com.br/seu-bolso/recebeu-dinheiro-a-noite-bc-cria-limite-para-transferencias-veja-o-que-muda/"
+    }
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Recebeu {R$ 10 mil|dez mil reais} num sábado? Só dá pra usar {R$ 7 mil|sete mil}.",
+      "tela": "Recebeu R$ 10 mil num sábado?",
+      "imagens": [
+        "content/imagens/golpe-pix-como-recuperar-o-dinheiro.jpg"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo_lista": "NOVO TETO DO PIX: R$ 7 MIL",
+      "itens": [
+        "Das 20h às 6h",
+        "Fins de semana",
+        "Feriados",
+        "Vale para o que você recebe"
+      ],
+      "fonte": "Seu Dinheiro e NSC Total, 21/12",
+      "fala": "É o novo teto do Banco Central para Pix recebido das {20h às 6h|vinte às seis}, em fins de semana e feriados.",
+      "imagens": [
+        "content/imagens/golpe-pix-agendado-como-funciona-como-se-proteger.jpg"
+      ]
+    },
+    {
+      "tipo": "manchete",
+      "fala": "A regra saiu em vários veículos, como o {NSC Total|ene esse cê}, a partir de um anúncio do Banco Central.",
+      "manchete": {
+        "url": "https://www.nsctotal.com.br/economia/pix-tera-limite-de-r-7-mil-para-movimentacoes-noturnas-com-nova-regra-do-banco-central-veja-quando-comeca",
+        "trecho": "Pix terá limite de R$ 7 mil para movimentações noturnas"
+      }
+    },
+    {
+      "tipo": "comparativo",
+      "fala": "Vale para pessoa física e empresário individual. Empresa não autorizada pelo BC tem teto de {R$ 30 mil|trinta mil reais}.",
+      "itens": [
+        {
+          "valor": "R$ 7 mil",
+          "rotulo": "pessoa física e empresário individual"
+        },
+        {
+          "valor": "R$ 30 mil",
+          "rotulo": "empresa não autorizada"
+        }
+      ],
+      "fonte": "Agência GBC, 20/12"
+    },
+    {
+      "tipo": "barras",
+      "fala": "O que passa do teto libera às {6h|seis horas} do próximo dia útil. Dos {R$ 10 mil|dez mil}, {R$ 3 mil|três mil} esperam.",
+      "itens": [
+        {
+          "rotulo": "Recebido",
+          "valor": 10,
+          "unidade": "mil"
+        },
+        {
+          "rotulo": "Liberado na hora",
+          "valor": 7,
+          "unidade": "mil"
+        },
+        {
+          "rotulo": "Espera até as 6h",
+          "valor": 3,
+          "unidade": "mil"
+        }
+      ],
+      "fonte": "Rankia e Diário do Pará",
+      "titulo_lista": "DOS R$ 10 MIL RECEBIDOS NO SÁBADO"
+    },
+    {
+      "tipo": "lista",
+      "titulo_lista": "O QUE FICA LIVRE",
+      "itens": [
+        "Saldo que você já tinha: livre",
+        "Recebido na janela: teto de R$ 7 mil"
+      ],
+      "fonte": "Seu Dinheiro e Rankia",
+      "fala": "O saldo que você já tinha fica livre. A trava vale só para o dinheiro recebido nessa janela.",
+      "imagens": [
+        "content/imagens/golpe-pix-errado-o-que-fazer.jpg"
+      ]
+    },
+    {
+      "tipo": "data",
+      "fala": "Começa em {1º de março de 2027|primeiro de março de dois mil e vinte e sete}. O objetivo é frear golpistas.",
+      "destaque": "MAR 2027",
+      "rotulo": "começa a valer, dia 1º",
+      "imagens": [
+        "tela:https://rankia.com.br/pix-limite-7-mil-noite-fim-de-semana-feriado-marco-2027/"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo_lista": "POR QUE A TRAVA EXISTE",
+      "itens": [
+        "Frear golpistas",
+        "Dinheiro de golpe sai rápido",
+        "Mais tempo para barrar o golpe"
+      ],
+      "fonte": "Seu Dinheiro e Rankia",
+      "fala": "Golpista agora também tem horário comercial. A trava mira o dinheiro de golpe que sai rápido.",
+      "imagens": [
+        "content/imagens/golpe-qr-code-pix-loja-falsa-natal-como-conferir-destinatario.jpg"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "fala": "Já foi alvo de golpe de Pix? Conta nos comentários. Recebeu R$ 10 mil num sábado? Só dá pra usar R$ 7 mil.",
+      "tela": "Só R$ 7 mil num sábado"
+    }
+  ],
+  "palavra_chave": "limite pix 7 mil noite",
+  "capa_texto": "Pix: 7 mil",
+  "capa_cena": 0
+}

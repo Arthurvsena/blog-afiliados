@@ -1,5 +1,5 @@
 {
- "proximo_id": 210,
+ "proximo_id": 211,
  "mensagens": [
   {
    "id": 113,
@@ -1159,6 +1159,16 @@
    "meta": "acessos",
    "assunto": "Produto bateria grande",
    "mensagem": "Pauta Lá Fora (Oppo A7 Ultra 12.000 mAh) pede celular ou power bank de bateria grande no catálogo. Há algo que encaixe?",
+   "status": "aberta"
+  },
+  {
+   "id": 210,
+   "data": "2026-12-25",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "Top 3 de 25/12 (dia fraco de notícia)",
+   "mensagem": "Busca do dia não achou notícia nova confirmada; Trends BR sem tecnologia no topo. 1) 60s: ganhou celular no Natal, 5 ajustes antes de instalar app (nota 3.8, conferir nas páginas oficiais Google/Apple). 2) Histórias Tech Y2K (já na fila, nota 4.5) para sáb/dom. 3) Tutorial: passar dados do celular antigo para o novo (nota 3.9, termo sem vidIQ; pode fundir com transferir WhatsApp de 14/12). Reservas: Lei do reparo (só com texto da Câmara), Realme 17 Ultra na Anatel (1 fonte).",
    "status": "aberta"
   }
  ]

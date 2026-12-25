@@ -1,6 +1,73 @@
 {
-  "atualizado": "2026-12-24",
+  "atualizado": "2026-12-25",
   "tendencias": [
+    {
+      "origem": "br",
+      "post_relacionado": "",
+      "status": "nova",
+      "data": "2026-12-25",
+      "imagens_oficiais": [],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "quadro": "60s",
+      "tipo": "short",
+      "formato": "guia",
+      "nota": 3.8,
+      "assunto": "Ganhou celular novo no Natal? Os 5 ajustes de segurança para fazer antes de instalar qualquer app",
+      "palavra_chave": "como configurar celular novo",
+      "por_que_em_alta": "Pico sazonal pós-Natal: busca por 'como configurar celular novo' retorna só guias de configuração (Canaltech, Showmetech, TecMundo); serviço ao consumidor, tipo de pauta que já deu view no canal. Sem dado vidIQ; Google Trends BR de hoje sem tecnologia no topo.",
+      "evidencias": [
+        "https://canaltech.com.br/android/como-configurar-seu-celular-android-novo/",
+        "https://www.showmetech.com.br/veja-como-configurar-seu-smartphone-android-novo/"
+      ],
+      "angulo": "Gancho: 'Ganhou celular hoje? Não instale nada ainda.' Cinco ajustes: atualizar o sistema, senha e biometria, verificação em duas etapas do WhatsApp, localizar aparelho, backup. Comentário seco: o primeiro app que você instala decide o resto do ano.",
+      "fontes": [
+        {
+          "nome": "Ajuda do Google (Android)",
+          "url": "https://support.google.com/android"
+        },
+        {
+          "nome": "Suporte Apple",
+          "url": "https://support.apple.com/pt-br"
+        }
+      ],
+      "verificar_antes": "Conferir cada passo nas páginas oficiais do Google e da Apple (caminhos de menu mudam por versão). Não afirmar nada sobre golpes específicos sem fonte."
+    },
+    {
+      "origem": "br",
+      "post_relacionado": "",
+      "status": "nova",
+      "data": "2026-12-25",
+      "imagens_oficiais": [],
+      "produto": {
+        "id": "",
+        "como_encaixa": "Editorial puro."
+      },
+      "quadro": "tutorial",
+      "tipo": "longo",
+      "formato": "tutorial",
+      "nota": 3.9,
+      "assunto": "Como passar tudo do celular antigo para o novo (fotos, contatos, apps e WhatsApp), passo a passo 2026",
+      "palavra_chave": "como passar dados do celular antigo para o novo",
+      "por_que_em_alta": "Demanda sazonal pós-Natal; várias páginas de guia no topo da busca. Termo ainda sem medição no vidIQ (nota menor); o termo vizinho 'como transferir conversas do whatsapp do android para iphone' tem 14,8 mil buscas, concorrência 43, nota 60. Pode ser fundido com a pauta de 14/12.",
+      "evidencias": [
+        "https://canaltech.com.br/android/como-configurar-seu-celular-android-novo/"
+      ],
+      "angulo": "Resultado primeiro: 'Em 20 minutos seu celular novo fica igual ao antigo.' Android para Android, iPhone para iPhone e entre os dois; erros comuns (backup do WhatsApp, espaço, conta Google).",
+      "fontes": [
+        {
+          "nome": "Google, trocar de celular",
+          "url": "https://support.google.com/android"
+        },
+        {
+          "nome": "Apple, transferir dados",
+          "url": "https://support.apple.com/pt-br/105118"
+        }
+      ],
+      "verificar_antes": "Confirmar passos nas páginas oficiais; medir termo no vidIQ na próxima rodada."
+    },
     {
       "origem": "br",
       "post_relacionado": "",
@@ -401,7 +468,7 @@
         "id": "",
         "como_encaixa": ""
       },
-      "status": "nova",
+      "status": "em_video",
       "data": "2026-12-21",
       "quadro": "60s",
       "tipo": "short",
@@ -416,6 +483,18 @@
       "angulo": "Gancho: 'Recebeu R$ 10 mil num sábado? Só dá pra usar R$ 7 mil.' Pessoa física R$ 7 mil e empresa não autorizada R$ 30 mil; o excedente libera às 6h do próximo dia útil; pode pedir limite maior com análise de risco. Para frear golpistas que esvaziam a conta rápido. Não confundir com o limite de envio noturno de R$ 1 mil.",
       "fontes": [
         {
+          "nome": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/empresas/pix-transferencias-e-pagamentos-terao-novas-travas-a-noite-e-nos-fins-de-semana-em-2027-veja-o-que-muda-miql/"
+        },
+        {
+          "nome": "NSC Total",
+          "url": "https://www.nsctotal.com.br/economia/pix-tera-limite-de-r-7-mil-para-movimentacoes-noturnas-com-nova-regra-do-banco-central-veja-quando-comeca"
+        },
+        {
+          "nome": "Rankia",
+          "url": "https://rankia.com.br/pix-limite-7-mil-noite-fim-de-semana-feriado-marco-2027/"
+        },
+        {
           "nome": "Agência GBC",
           "url": "https://agenciagbc.com/2026/12/20/banco-central-define-novos-limites-para-transacoes-via-pix-a-noite-finais-de-semana-e-feriados/"
         },
@@ -424,7 +503,8 @@
           "url": "https://diariodopara.com.br/seu-bolso/recebeu-dinheiro-a-noite-bc-cria-limite-para-transferencias-veja-o-que-muda/"
         }
       ],
-      "verificar_antes": "Não achei o texto da resolução no site do BC (relatos citam Res. BCB 639 e início em 1/03/2027). Roteirista: conferir no gov.br/bcb e se alcança só Pix ou TED/boleto também (fontes divergem). Se não confirmar, não publicar."
+      "verificar_antes": "Não achei o texto da resolução no site do BC (relatos citam Res. BCB 639 e início em 1/03/2027). Roteirista: conferir no gov.br/bcb e se alcança só Pix ou TED/boleto também (fontes divergem). Se não confirmar, não publicar. [Produtor 25/12: confirmado por busca em Seu Dinheiro, NSC Total, Rankia, Omie, BP Money: Res. BCB 639 de 18/12/2026, vale de 1/03/2027, janela 20h-6h, fins de semana e feriados, R$ 7 mil pessoa fisica/MEI e R$ 30 mil empresa nao autorizada, excedente liberado as 6h do proximo dia util, so vale para dinheiro recebido na janela (saldo anterior fica livre); fontes divergem sobre quem pode elevar o limite (cliente pede x banco libera apos analise): nao afirmar. Texto do BC nao aberto: o roteirista tenta gov.br/bcb; senao citar 'segundo a imprensa'.]",
+      "palavra_chave": "limite pix 7 mil noite"
     },
     {
       "origem": "br",
@@ -1348,72 +1428,6 @@
         "como_encaixa": ""
       },
       "nota": 3,
-      "status": "nova"
-    },
-    {
-      "data": "2026-12-13",
-      "origem": "br",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "nota": 4.3,
-      "assunto": "Histórias Tech: o transistor (23/12/1947), o 'presente de Natal' de Bell Labs que virou a base de todo chip e celular",
-      "por_que_em_alta": "Aniversário redondo em 10 dias (79 anos). Datas: amplificação em 16/12/1947 e demonstração aos chefes em 23/12 (Computer History Museum, ETHW, Physics Today); anúncio público em 30/06/1948; Nobel de Física 1956 para Shockley, Bardeen e Brattain. Atenção: PBS data a visita em 24/12, então dizer 'dezembro de 1947' e citar 23/12 como a demonstração.",
-      "evidencias": [
-        "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
-        "https://ethw.org/Bell_Demonstrates_Transistor",
-        "https://physicstoday.aip.org/news/demonstration-of-the-transistor"
-      ],
-      "angulo": "Gancho: 'Dois fios de ouro e um pedaço de germânio mudaram o mundo.' Ato 1 o laboratório, Ato 2 a briga de egos (Shockley), Ato 3 o que cabe hoje em um chip (conferir nº de transistores de chip atual em fonte oficial).",
-      "fontes": [
-        {
-          "nome": "Computer History Museum",
-          "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
-        },
-        {
-          "nome": "ETHW (IEEE)",
-          "url": "https://ethw.org/Bell_Demonstrates_Transistor"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto."
-      },
-      "status": "em_video",
-      "numero": 9
-    },
-    {
-      "data": "2026-12-13",
-      "origem": "br",
-      "quadro": "historias",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "nota": 3.9,
-      "assunto": "Histórias Tech: a primeira página da web (dezembro de 1990, CERN): o site que ainda está no ar em info.cern.ch",
-      "por_que_em_alta": "CERN registra dezembro de 1990 como o mês em que navegador/editor, servidor e site rodaram no CERN; abertura ao público em agosto de 1991 (CERN, History.com). Dia exato diverge (20/12 só em fonte secundária): usar só 'dezembro de 1990'. Site restaurado em 2013.",
-      "evidencias": [
-        "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
-        "https://www.history.com/articles/the-worlds-first-web-site"
-      ],
-      "angulo": "Gancho: 'Esse site tem 36 anos e você ainda pode abrir.' Ato 1 Berners-Lee e o computador NeXT; Ato 2 o aviso 'não desligue' e a abertura em 1991; Ato 3 o que virou. Imagens: print de info.cern.ch e fotos do CERN com licença.",
-      "fontes": [
-        {
-          "nome": "CERN",
-          "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
-        },
-        {
-          "nome": "History.com",
-          "url": "https://www.history.com/articles/the-worlds-first-web-site"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto."
-      },
       "status": "nova"
     }
   ]

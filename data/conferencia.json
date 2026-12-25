@@ -1272,6 +1272,26 @@
     "cenas 4 e 7 sao graficos genericos mas sem prometer imagem especifica"
    ],
    "conferido_em": "2026-12-24 10:46"
+  },
+  "2026-12-25-pix-limite-7-mil-noite-fim-de-semana": {
+   "canal": "youtube",
+   "data": "2026-12-25",
+   "video": "2026-12-25-pix-limite-7-mil-noite-fim-de-semana.mp4",
+   "caminho": "_videos/2026-12-25-pix-limite-7-mil-noite-fim-de-semana.mp4",
+   "hash_capa": "4ce4c281f03f19f13f83e89ea6850e99687a",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-25-pix-limite-7-mil-noite-fim-de-semana-folha.jpg",
+   "motivos": [
+    "cena 7 mostra calendario MAR 2027 (nao a gravacao do Rankia",
+    "coerente com a fala), mas o .txt credita Gravacao de tela",
+    "varias cenas so com poucas linhas no topo, legiveis",
+    "cena 3 com print NSC cortado embaixo (aceitavel)"
+   ],
+   "conferido_em": "2026-12-25 10:46"
   }
  }
 }
