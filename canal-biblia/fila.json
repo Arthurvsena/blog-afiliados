@@ -575,20 +575,68 @@
    "release": "biblia-2026-12-24",
    "voz": "gemini:Orus"
   },
-  {"slug": "elias-e-a-voz-mansa", "status": "pronto"},
-  {"slug": "a-parabola-dos-talentos", "status": "pronto"},
-  {"slug": "as-dez-virgens", "status": "pronto"},
-  {"slug": "jesus-e-nicodemos", "status": "pronto"},
-  {"slug": "a-transfiguracao", "status": "pronto"},
-  {"slug": "neemias-e-as-muralhas", "status": "pronto"},
-  {"slug": "o-fariseu-e-o-publicano", "status": "pronto"},
-  {"slug": "paulo-e-o-naufragio", "status": "pronto"},
-  {"slug": "eutico-cai-da-janela", "status": "pronto"},
-  {"slug": "a-mulher-do-perfume", "status": "pronto"},
-  {"slug": "jesus-chama-mateus", "status": "pronto"},
-  {"slug": "estevao-o-primeiro-martir", "status": "pronto"},
-  {"slug": "ezequias-e-os-quinze-anos", "status": "pronto"},
-  {"slug": "o-rico-insensato", "status": "pronto"}
+  {
+   "slug": "elias-e-a-voz-mansa",
+   "status": "produzido",
+   "produzido": "2026-12-25",
+   "release": "biblia-2026-12-25",
+   "voz": "gemini:Orus"
+  },
+  {
+   "slug": "a-parabola-dos-talentos",
+   "status": "produzido",
+   "produzido": "2026-12-25",
+   "release": "biblia-2026-12-25",
+   "voz": "gemini:Orus"
+  },
+  {
+   "slug": "as-dez-virgens",
+   "status": "pronto"
+  },
+  {
+   "slug": "jesus-e-nicodemos",
+   "status": "pronto"
+  },
+  {
+   "slug": "a-transfiguracao",
+   "status": "pronto"
+  },
+  {
+   "slug": "neemias-e-as-muralhas",
+   "status": "pronto"
+  },
+  {
+   "slug": "o-fariseu-e-o-publicano",
+   "status": "pronto"
+  },
+  {
+   "slug": "paulo-e-o-naufragio",
+   "status": "pronto"
+  },
+  {
+   "slug": "eutico-cai-da-janela",
+   "status": "pronto"
+  },
+  {
+   "slug": "a-mulher-do-perfume",
+   "status": "pronto"
+  },
+  {
+   "slug": "jesus-chama-mateus",
+   "status": "pronto"
+  },
+  {
+   "slug": "estevao-o-primeiro-martir",
+   "status": "pronto"
+  },
+  {
+   "slug": "ezequias-e-os-quinze-anos",
+   "status": "pronto"
+  },
+  {
+   "slug": "o-rico-insensato",
+   "status": "pronto"
+  }
  ],
  "ideias": []
 }
