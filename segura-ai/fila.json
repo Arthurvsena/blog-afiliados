@@ -808,11 +808,35 @@
   },
   {
    "slug": "lampada-quebrada-bocal",
-   "status": "pronto"
+   "status": "revisar",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "erro_chocante",
+    "duracao": "medio",
+    "legenda": "pergunta",
+    "hashtags": "amplas"
+   },
+   "motivo": [
+    "cena 4: fala cita alicate de metal no bocal e nao ha alicate (so linha pontilhada) -> por objeto alicate/metal na mao e no bocal",
+    "cena 7: fala cita chave teste no bocal e nao ha chave teste -> por objeto chave_teste tocando o bocal",
+    "cena 8: fala cita luva grossa e oculos e o personagem nao usa nenhum -> por luva e oculos no personagem",
+    "cena 3: fala cita vidro/choque e nao ha lampada nem cacos no quadro -> mostrar cacos de vidro e faisca no bocal",
+    "cena 2: lampada inteira enquanto a fala diz que estoura -> mostrar estouro",
+    "cena 9: fala cita base presa/bocal torto e nao aparece. Aviso: 61 s, no limite do Programa de Recompensas"
+   ]
   },
   {
    "slug": "poca-perto-tomada",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-25",
+   "release": "segura-2026-12-25",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "erro_chocante",
+    "duracao": "curto",
+    "legenda": "completa",
+    "hashtags": "casa"
+   }
   },
   {
    "slug": "gas-cheiro-ligar-de-fora",

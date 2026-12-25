@@ -1273,25 +1273,42 @@
    ],
    "conferido_em": "2026-12-24 10:46"
   },
-  "2026-12-25-pix-limite-7-mil-noite-fim-de-semana": {
-   "canal": "youtube",
+  "lampada-quebrada-bocal": {
+   "canal": "segura",
    "data": "2026-12-25",
-   "video": "2026-12-25-pix-limite-7-mil-noite-fim-de-semana.mp4",
-   "caminho": "_videos/2026-12-25-pix-limite-7-mil-noite-fim-de-semana.mp4",
-   "hash_capa": "4ce4c281f03f19f13f83e89ea6850e99687a",
-   "status": "aprovado",
+   "video": "lampada-quebrada-bocal.mp4",
+   "caminho": "_segura/lampada-quebrada-bocal.mp4",
+   "hash_capa": "04f05218f5898240cb5059c572330f06f09d",
+   "status": "reprovado",
    "automatico": {
     "problemas": [],
-    "avisos": []
+    "avisos": [
+     "61 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
    },
-   "folha": "_conferencia/2026-12-25-pix-limite-7-mil-noite-fim-de-semana-folha.jpg",
+   "folha": "_conferencia/lampada-quebrada-bocal-folha.jpg",
    "motivos": [
-    "cena 7 mostra calendario MAR 2027 (nao a gravacao do Rankia",
-    "coerente com a fala), mas o .txt credita Gravacao de tela",
-    "varias cenas so com poucas linhas no topo, legiveis",
-    "cena 3 com print NSC cortado embaixo (aceitavel)"
+    "cena 4: fala cita alicate de metal no bocal e nao ha alicate (so linha pontilhada) -> por objeto alicate/metal na mao e no bocal",
+    "cena 7: fala cita chave teste no bocal e nao ha chave teste -> por objeto chave_teste tocando o bocal",
+    "cena 8: fala cita luva grossa e oculos e o personagem nao usa nenhum -> por luva e oculos no personagem",
+    "cena 3: fala cita vidro/choque e nao ha lampada nem cacos no quadro -> mostrar cacos de vidro e faisca no bocal",
+    "cena 2: lampada inteira enquanto a fala diz que estoura -> mostrar estouro",
+    "cena 9: fala cita base presa/bocal torto e nao aparece. Aviso: 61 s, no limite do Programa de Recompensas"
    ],
-   "conferido_em": "2026-12-25 10:46"
+   "conferido_em": "2026-12-25 10:48"
+  },
+  "poca-perto-tomada": {
+   "status": "reprovado",
+   "motivos": [
+    "Tema e fala giram em torno de tomada, plugue e geladeira, e nenhum quadro mostra esses objetos. Cenas 1, 2, 3, 4, 6, 8, 9, 10: a tomada (x 0.8) nao aparece",
+    "a camera geral mostra so parede azul e bancada. Cena 1: fala 'poca perto da tomada' e so ha poca cortada no rodape. Cena 2: fala 'puxar o plugue da geladeira' e nao ha geladeira, plugue nem poca visivel",
+    "o boneco esta de costas e a linha da etiqueta 'Chao molhado' aponta para o nada. Cena 3: 'mao no plugue' e 'caminho pro choque', com boneco de costas, sem plugue e sem tomada. Cena 4: fala 'secar com o pano' e 'aparelho ligado na tomada'",
+    "nao ha pano nem aparelho e a etiqueta 'Aparelho ligado' nao aparece. Cena 5: choque mostrado com camera colada, sem tomada identificavel. Cena 9: 'chama um tecnico' sem tecnico nem telefone e a etiqueta '4. Chama o tecnico' nao aparece. Conserto: enquadrar a tomada junto da poca (camera mais aberta ou objeto tomada dentro do campo, ex. x menor ou camera perto:tomada.tomada) nas cenas 1 a 6",
+    "pôr objetos 'geladeira' e 'pano' nas cenas 2 e 4 ou trocar a fala por 'eletrodomestico'/'a tomada'",
+    "ajustar a cena 9 (telefone/tecnico ou fala sem tecnico). Aviso: 57 s, abaixo de 1 minuto sem Programa de Recompensas",
+    "acrescentar cerca de 4 s."
+   ],
+   "conferido_em": "2026-12-25 10:48"
   }
  }
 }
