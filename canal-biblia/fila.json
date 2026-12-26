@@ -591,11 +591,17 @@
   },
   {
    "slug": "as-dez-virgens",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-26",
+   "release": "biblia-2026-12-26",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "jesus-e-nicodemos",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-26",
+   "release": "biblia-2026-12-26",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "a-transfiguracao",
