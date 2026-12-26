@@ -171,3 +171,5 @@ Na minha leitura, o Ugreen PB311 é o caminho para quem quer um power bank barat
 - [Power banks de 20.000 mAh](/posts/melhores-power-banks-20000mah/)
 - [Como escolher um power bank](/posts/como-escolher-power-bank/)
 - Black Friday (27/11): [como não cair em preço falso na Black Friday](/posts/black-friday-2026-eletronicos-como-nao-cair-em-preco-falso/)
+
+Prefere uma marca só? Veja qual [power bank Anker comprar](/posts/power-bank-anker-qual-comprar/).

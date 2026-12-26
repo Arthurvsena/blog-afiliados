@@ -1,23 +1,23 @@
 ---
-titulo: "Black Friday 2026: como fugir do preço falso em eletrônicos"
+titulo: "Carregador USB-C turbo e eletrônicos: como fugir de preço falso"
 slug: black-friday-2026-eletronicos-como-nao-cair-em-preco-falso
-descricao: "Método de 5 passos para checar se a oferta da Black Friday é real, com exemplos de carregador USB-C turbo, power bank e fone. Sem cair em preço falso."
+descricao: "Método de 5 passos para checar se a oferta é real em qualquer época, de promoção de Ano Novo à Black Friday: carregador USB-C turbo, power bank e fone."
 palavra_chave: "carregador usb c turbo"
 palavras_secundarias: ["carregador turbo celular", "carregador turbo samsung", "power bank turbo", "melhor carregador turbo", "melhor power bank"]
 subnicho: power-banks-carregadores
 tipo: guia
-produtos: [ugreen-pb312-20000, anker-zolo-a110m-20000-45w, samsung-ep-ta800-25w, qcy-t13]
+produtos: [ugreen-pb312-20000, anker-zolo-a110m-20000-45w, samsung-ep-ta800-25w, qcy-t13, ugreen-nexode-45w-2c, baseus-gan5-30w, logitech-g203-lightsync, redragon-cobra-m711]
 publicado: 2026-11-05
-atualizado: 2026-11-05
-capa_frase: "Preço falso tem cheiro. Aprenda a sentir"
-compartilhar: "Black Friday em 27/11. Antes de comprar power bank, fone ou carregador, faça esta checagem de 5 passos para não cair em desconto de mentira."
+atualizado: 2026-12-26
+capa_frase: "Cinco passos contra preço falso"
+compartilhar: "Promoção de Ano Novo chegando? Antes de comprar power bank, fone ou carregador, faça esta checagem de 5 passos para não cair em desconto de mentira."
 faq:
-  - pergunta: "Carregador USB-C turbo barato na Black Friday é confiável?"
+  - pergunta: "Carregador USB-C turbo barato em promoção é confiável?"
     resposta: "Só com selo da Anatel no anúncio e loja de boa reputação. Carregador sem homologação pode esquentar e danificar o celular; desconfie do selo antes do preço."
-  - pergunta: "Como saber se o desconto da Black Friday é real?"
+  - pergunta: "Como saber se o desconto de uma promoção é real?"
     resposta: "Compare com o preço da mesma versão do produto nas semanas anteriores, em mais de uma loja. Se o preço de partida for inflado e o desconto só devolver o valor de sempre, a oferta é de enfeite."
-  - pergunta: "Vale comprar na Black Friday ou esperar outra data?"
-    resposta: "Vale se você já tem o produto escolhido e conhece o preço normal. Sem isso, a pressa joga contra você. Quem acompanha o preço desde já decide com calma."
+  - pergunta: "Vale comprar na promoção de Ano Novo ou esperar a próxima data?"
+    resposta: "Vale se você já tem o produto escolhido e conhece o preço normal. Sem isso, a pressa joga contra você. Quem acompanha o preço antes decide com calma, seja em janeiro ou na próxima Black Friday."
   - pergunta: "Posso devolver um eletrônico comprado na internet?"
     resposta: "Sim. Pelo Código de Defesa do Consumidor, compras feitas fora da loja física têm direito de arrependimento em até 7 dias após o recebimento. Guarde a nota e o anúncio."
   - pergunta: "Preço muito abaixo da média é sempre golpe?"
@@ -30,7 +30,7 @@ imagem:
   licenca: Divulgação
   fonte: https://www.mercadolivre.com.br/carregador-portatil-ugreen-power-bank-20000mah-carregamento-rapido-pb312/p/MLB41853409
 ---
-Na Black Friday de 2026, que cai em 27 de novembro, o **carregador USB-C turbo**, o power bank turbo e o fone sem fio são produtos muito procurados, com vários modelos parecidos e fáceis de maquiar no preço. Este guia dá um método de cinco passos para checar qualquer eletrônico, de power bank a fone, antes de pagar.
+A Black Friday de 2026 já passou, mas o preço falso não tira férias: ele reaparece nas promoções de Ano Novo, no início do ano e em toda data de "ofertão". O **carregador USB-C turbo**, o power bank turbo e o fone sem fio são produtos muito procurados, com vários modelos parecidos e fáceis de maquiar no preço. Este guia dá um método de cinco passos para checar qualquer eletrônico, de power bank a fone, antes de pagar. Se você comprou na Black Friday e ficou na dúvida, o método também serve para conferir o que já está no carrinho do próximo mês.
 
 Aviso: aqui não tem preço, de propósito. Preço muda toda hora, e o método vale mais que um número que envelhece em dois dias. Também não testei nenhum produto citado; o que digo vem da ficha técnica e das notas dos compradores.
 
@@ -48,10 +48,10 @@ Pense nisso como um funil. A oferta só passa para o próximo passo se sobrevive
 1. **Escolha o produto antes da promoção.** Quem decide pelo desconto compra o que o anúncio quer vender, não o que precisa.
 2. **Descubra o preço normal.** Olhe a mesma versão do produto em duas ou três lojas, de preferência semanas antes.
 3. **Confira se é a mesma versão.** Capacidade, potência e geração mudam o preço. Um modelo antigo vendido com nome de novo é clássico.
-4. **Cheque a loja.** Reputação, idade do site, reclamações. O Reclame AQUI tem um Detector de Sites, como explico no [guia de golpe Pix na Black Friday](/posts/golpes-black-friday-2026-golpe-pix-o-que-fazer/).
+4. **Cheque a loja.** Reputação, idade do site, reclamações. O Reclame AQUI tem um Detector de Sites, como explico no [guia de golpe Pix em datas de promoção](/posts/golpes-black-friday-2026-golpe-pix-o-que-fazer/).
 5. **Pague de forma que permita voltar atrás.** Cartão (de preferência virtual, se o banco oferecer) dá mais caminhos de contestação que Pix para loja desconhecida.
 
-Na prática, o passo 2 sozinho barra a maior parte das armadilhas. Anote o preço normal hoje, numa nota do celular, e compare no dia 27. Dá dois minutos de trabalho e evita a pior sensação do consumidor: descobrir depois que a "oferta" era o preço de sempre.
+Na prática, o passo 2 sozinho barra a maior parte das armadilhas. Anote o preço normal hoje, numa nota do celular, e compare no dia da promoção. Dá dois minutos de trabalho e evita a pior sensação do consumidor: descobrir depois que a "oferta" era o preço de sempre.
 
 ## Como funciona o preço falso
 
@@ -107,7 +107,7 @@ Mouse gamer é outro item cheio de réplicas e de "promoção". Para ter uma ré
 Desconto gigante em produto muito procurado, loja sem histórico, só Pix aceito e pressa ("restam 2 unidades") juntos são motivo para fechar a aba.
 :::
 
-## Erros comuns na Black Friday
+## Erros comuns em promoções
 
 - Comprar o que estava na lista de desejos há meses só porque "está em oferta", sem checar o preço normal.
 - Confiar no cadeado do navegador. Ele só indica conexão criptografada, não loja confiável.
@@ -128,7 +128,7 @@ Quer outras categorias? Veja também [lâmpadas inteligentes](/posts/melhores-la
 
 Se o iPhone entra na lista, leia também [iPhone novo ou usado: o que muda na garantia do recondicionado](/posts/iphone-novo-ou-recondicionado-vale-a-pena/). Para quem vai levar um power bank junto, veja os [power banks para iPhone](/posts/melhores-power-banks-iphone/).
 
-## Listas prontas para comparar antes do dia 27
+## Listas prontas para comparar antes da próxima promoção
 Se você já sabe o que quer, estes guias mostram cada produto com prós, contras e para quem não serve:
 - iPhone e carregamento: [carregador turbo para iPhone com USB-C PD](/posts/carregador-turbo-iphone-usb-c-pd-qual-escolher/).
 - Bateria portátil: [power bank de 10.000 ou 20.000 mAh](/posts/power-bank-10000-ou-20000-mah-qual-escolher/).
@@ -138,7 +138,7 @@ Se você já sabe o que quer, estes guias mostram cada produto com prós, contra
 ## O que fica
 
 :::dica Anote hoje
-Salve numa nota do celular o preço normal do produto que você quer. No dia 27, a comparação leva dois minutos.
+Salve numa nota do celular o preço normal do produto que você quer. No dia da promoção, a comparação leva dois minutos.
 :::
 
 :::veredito

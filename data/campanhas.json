@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-25",
+  "atualizado": "2026-12-26",
   "nota": "Arquivo do agente marketing. Uma campanha só aparece no site entre inicio e fim (horário de Brasília) e com os banners gerados por scripts/banner.py. Banners e botões levam à página /ofertas/; os links de compra são os de afiliado do data/produtos.csv. link_afiliado da campanha (página de ofertas do Mercado Livre) só entra gerado no Gerador de Links pela skill cadastrar-produtos ou pelo dono.",
   "campanhas": [
     {
@@ -22,6 +22,7 @@
       },
       "produtos": [
         "anker-nano-a1259-10000",
+        "anker-zolo-a110m-20000-45w",
         "ugreen-pb312-20000",
         "baseus-bipow2-pro-20000",
         "anker-maggo-a1664-10000",

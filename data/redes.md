@@ -2,6 +2,76 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-26 · Óculos Meta Ray-Ban e privacidade: Holanda proíbe a venda
+Link: https://nexustechai.com.br/posts/holanda-proibe-venda-oculos-meta-ray-ban-oakley-privacidade-brasil/
+- WhatsApp: A Justiça da Holanda mandou suspender a venda dos óculos inteligentes da Meta por risco à privacidade. No Brasil, nada muda por ora: https://nexustechai.com.br/posts/holanda-proibe-venda-oculos-meta-ray-ban-oakley-privacidade-brasil/
+- X: Tribunal de Amsterdã suspende a venda dos óculos inteligentes da Meta por risco à privacidade. Multa de 100 mil euros por dia a partir de 18/1. A Meta vai recorrer. No Brasil, nada muda por ora. https://nexustechai.com.br/posts/holanda-proibe-venda-oculos-meta-ray-ban-oakley-privacidade-brasil/
+- Instagram (legenda): Um tribunal da Holanda mandou a Meta parar de vender os óculos Ray-Ban Meta.
+O motivo é a privacidade de quem aparece nas gravações.
+A decisão vale só na Holanda, e a Meta vai recorrer. No Brasil, nada muda por ora.
+#meta #rayban #privacidade
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "A Holanda proibiu a venda dos óculos da Meta." Fato 1: liminar de Amsterdã por risco à privacidade. Fato 2: multa de 100 mil euros por dia a partir de 18 de janeiro. Fato 3: vale só na Holanda e a Meta vai recorrer. Fecho: detalhes no link na bio.
+
+## 2026-12-26 · WhatsApp beta: como entrar no Android e no iPhone, e os riscos
+Link: https://nexustechai.com.br/posts/whatsapp-beta-como-entrar-testar-recursos-android-iphone-riscos/
+- WhatsApp: Quer testar o WhatsApp antes de todo mundo? Android: Play Store. iPhone: TestFlight. As vagas são limitadas: https://nexustechai.com.br/posts/whatsapp-beta-como-entrar-testar-recursos-android-iphone-riscos/
+- X: Como entrar no WhatsApp beta: Play Store no Android, TestFlight no iPhone. Vagas limitadas e app em teste pode dar bug. Passo a passo e riscos: https://nexustechai.com.br/posts/whatsapp-beta-como-entrar-testar-recursos-android-iphone-riscos/
+- Instagram (legenda): Dá para testar os recursos do WhatsApp antes de todo mundo.
+No Android é pela Play Store; no iPhone, pelo TestFlight.
+O problema: vagas limitadas e bugs. Passo a passo no link na bio.
+#whatsapp #tutorial #android
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Dá para usar o WhatsApp do futuro hoje." Fato 1: no Android, pelo programa de testes da Play Store. Fato 2: no iPhone, pelo TestFlight. Fato 3: as vagas são limitadas e o app pode dar problema. Fecho: passo a passo no link na bio.
+
+## 2026-12-26 · O que é friendslop: o gênero de co-op barato que explodiu
+Link: https://nexustechai.com.br/posts/friendslop-o-que-e-genero-jogos-cooperativos-2026/
+- WhatsApp: Você já ouviu falar em friendslop? É o rótulo dos jogos co-op baratos e caóticos que dominaram a Steam: https://nexustechai.com.br/posts/friendslop-o-que-e-genero-jogos-cooperativos-2026/
+- X: Friendslop: o rótulo para jogos co-op baratos e caóticos que dominaram a Steam. A palavra nasceu de uma piada no X em março de 2025. Explico o termo e os jogos: https://nexustechai.com.br/posts/friendslop-o-que-e-genero-jogos-cooperativos-2026/
+- Instagram (legenda): Friendslop é o nome dos jogos cooperativos baratos, caóticos e feitos para jogar com amigos.
+O termo nasceu de uma piada no X em 2025 e hoje descreve uma das maiores tendências da Steam.
+Origem e jogos no link na bio.
+#friendslop #steam #games
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Friendslop: a palavra que define o jogo que você joga com os amigos." Fato 1: rótulo informal para co-op barato e caótico. Fato 2: surgiu de uma piada no X em março de 2025. Fato 3: PEAK e R.E.P.O. estão entre os exemplos. Fecho: lista no link na bio.
+
+## 2026-12-26 · Como configurar TV Samsung nova pela primeira vez
+Link: https://nexustechai.com.br/posts/como-configurar-tv-samsung-primeira-vez/
+- WhatsApp: Ganhou uma TV Samsung? Ordem certa para configurar: controle, Wi-Fi, conta, canais e atualização: https://nexustechai.com.br/posts/como-configurar-tv-samsung-primeira-vez/
+- X: Ganhou TV Samsung? Ordem certa: controle, Wi-Fi, conta, canais da antena e atualização. Controle não pareou? Segure Voltar + Play/Pause por 3 s: https://nexustechai.com.br/posts/como-configurar-tv-samsung-primeira-vez/
+- Instagram (legenda): TV Samsung nova na sala?
+A ordem certa: controle, Wi-Fi, conta, canais da antena e atualização de software.
+A etapa da conta dá para pular e fazer depois. Passo a passo no link na bio.
+#samsung #smarttv #tutorial
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Ganhou uma TV Samsung? Faça nesta ordem." Fato 1: controle e Wi-Fi primeiro. Fato 2: conta Samsung pode ser pulada e feita depois. Fato 3: busca de canais da antena e atualização no final. Fecho: passo a passo no link na bio.
+
+## 2026-12-26 · Fone Bluetooth Lenovo: qual comprar entre GM2 Pro e K3 Pro
+Link: https://nexustechai.com.br/posts/fone-bluetooth-lenovo-qual-comprar-gm2-pro-thinkplus/
+- WhatsApp: Cuidado: a Lenovo ThinkPlus K3 Pro aparece na busca de fone, mas é caixa de som. O fone é o GM2 Pro: https://nexustechai.com.br/posts/fone-bluetooth-lenovo-qual-comprar-gm2-pro-thinkplus/
+- X: Fone Bluetooth Lenovo: o GM2 Pro é fone (até 5 h de bateria, nota 4,7 no Mercado Livre). A ThinkPlus K3 Pro é caixa de som. Não testei, vai pela ficha: https://nexustechai.com.br/posts/fone-bluetooth-lenovo-qual-comprar-gm2-pro-thinkplus/
+- Instagram (legenda): Procurando fone Bluetooth Lenovo?
+O GM2 Pro é fone de ouvido, com até 5 h de bateria. A ThinkPlus K3 Pro é uma caixa de som.
+O nome confunde. Comparativo no link na bio.
+#lenovo #fonebluetooth #tecnologia
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Esse fone Lenovo não é fone." Fato 1: a ThinkPlus K3 Pro é caixa de som, com até 6 h de bateria. Fato 2: o fone de verdade é o GM2 Pro, até 5 h de bateria. Fato 3: nota 4,7 no Mercado Livre, segundo a ficha. Fecho: comparativo no link na bio.
+
+## 2026-12-26 · Power bank Anker: qual comprar entre 10.000 e 20.000 mAh
+Link: https://nexustechai.com.br/posts/power-bank-anker-qual-comprar/
+- WhatsApp: Power bank Anker: Nano para o dia a dia, MagGo para iPhone, A110E para viagem, Zolo de 45 W para vários aparelhos: https://nexustechai.com.br/posts/power-bank-anker-qual-comprar/
+- X: Power bank Anker: 4 modelos, 10.000 a 20.000 mAh. Nano para o dia a dia, MagGo para iPhone (Qi2 15 W), Zolo 45 W para mais de um aparelho: https://nexustechai.com.br/posts/power-bank-anker-qual-comprar/
+- Instagram (legenda): Qual power bank Anker comprar?
+Nano de 10.000 mAh para o dia a dia, MagGo com carga magnética para iPhone, A110E de 20.000 mAh para viagem e Zolo de 45 W.
+Comparativo no link na bio.
+#anker #powerbank #tecnologia
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Qual power bank Anker comprar?" Fato 1: Nano de 10.000 mAh, compacto, para o dia a dia. Fato 2: MagGo tem carga magnética Qi2 de 15 W para iPhone. Fato 3: Zolo de 45 W carrega mais de um aparelho. Fecho: comparativo no link na bio.
+
+## 2026-12-26 · Filme Zelda trailer: elenco completo e estreia em abril
+Link: https://nexustechai.com.br/posts/filme-zelda-primeiro-trailer-elenco-estreia-brasil-abril-2027/
+- WhatsApp: Saiu o trailer do filme de Zelda: 2 minutos sem diálogos, elenco completo e estreia no fim de abril de 2027: https://nexustechai.com.br/posts/filme-zelda-primeiro-trailer-elenco-estreia-brasil-abril-2027/
+- X: Primeiro trailer do filme de Zelda: 2 minutos sem uma fala, Link, Zelda e Ganondorf em cena, Sam Neill e Simon Helberg no elenco. Estreia no fim de abril de 2027 (data no Brasil ainda não confirmada). https://nexustechai.com.br/posts/filme-zelda-primeiro-trailer-elenco-estreia-brasil-abril-2027/
+- Instagram (legenda): O primeiro trailer do filme de Zelda saiu.
+Dois minutos, sem nenhuma fala, com referências a Breath of the Wild e Tears of the Kingdom.
+Estreia no fim de abril de 2027. Elenco e detalhes no link na bio.
+#zelda #nintendo #filme
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "O filme de Zelda tem trailer, e ninguém fala nada." Fato 1: 2 minutos sem diálogos, com Ganondorf, Impa e a Master Sword. Fato 2: elenco inclui Sam Neill e Simon Helberg. Fato 3: estreia no fim de abril de 2027, data brasileira ainda sem confirmação oficial. Fecho: elenco completo no link na bio.
+
 ## 2026-12-25 · Novo iPhone: como configurar e passar os dados do antigo
 Link: https://nexustechai.com.br/posts/como-configurar-iphone-novo-primeira-vez/
 - WhatsApp: Ganhou iPhone no Natal? Passo a passo para configurar e levar tudo do aparelho antigo, seja iPhone ou Android: https://nexustechai.com.br/posts/como-configurar-iphone-novo-primeira-vez/
@@ -381,92 +451,3 @@ Nenhum tem Apple Intelligence.
 Link na bio.
 #iphone #iphoneusado #custobeneficio
 - TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Qual iPhone usado compensa." Fato 1: Os cinco recebem o iOS 27. Fato 2: Nenhum tem Apple Intelligence. Fato 3: 15 é a aposta; 11 e 12 só em oferta. Fecho: leia no link na bio.
-
-## 2026-12-22 · Power bank por indução: carrega sem cabo e vale a pena?
-Link: https://nexustechai.com.br/posts/power-bank-inducao-sem-fio-vale-a-pena/
-- WhatsApp: Power bank por indução vale a pena? Mais prático, porém mais caro e lento que o de cabo. https://nexustechai.com.br/posts/power-bank-inducao-sem-fio-vale-a-pena/
-- X: Power bank por indução: gruda no iPhone e carrega sem cabo, mas perde em potência e preço. https://nexustechai.com.br/posts/power-bank-inducao-sem-fio-vale-a-pena/
-- Instagram (legenda): Sem cabo, mas com custo.
-Gruda atrás do iPhone e carrega sem cabo.
-Perde em potência e custa mais.
-O de cabo USB-C ainda ganha em custo-benefício.
-Link na bio.
-#powerbank #carregador #tecnologia
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Sem cabo, mas com custo." Fato 1: Gruda atrás do iPhone e carrega sem cabo. Fato 2: Perde em potência e custa mais. Fato 3: O de cabo USB-C ainda ganha em custo-benefício. Fecho: leia no link na bio.
-
-## ## 2026-12-21 · Fone Bluetooth esportivo: o que olhar para correr e treinar
-Link: https://nexustechai.com.br/posts/fone-bluetooth-esportivo-corrida-academia-o-que-olhar/
-- WhatsApp: Antes de comprar fone para correr: IPX, encaixe e bateria por carga decidem tudo. https://nexustechai.com.br/posts/fone-bluetooth-esportivo-corrida-academia-o-que-olhar/
-- X: Fone esportivo: 3 coisas decidem. IPX, encaixe e bateria por carga. Guia com exemplos. https://nexustechai.com.br/posts/fone-bluetooth-esportivo-corrida-academia-o-que-olhar/
-- Instagram (legenda): Vai comprar fone para treinar?
-IPX4 é o piso para suor e chuva leve.
-O que conta é a bateria por carga, sem o estojo.
-Guia completo no link.
-#Fones #Corrida #Tecnologia
-- TikTok/Reels (roteiro de 20 s): Fone para correr. Fato 1: IPX4 aguenta suor, não mergulho. Fato 2: encaixe importa mais que marca. Fato 3: olhe a bateria por carga. Link na bio.
-
-## 2026-12-21 · Mi Band original: como identificar uma falsificada
-Link: https://nexustechai.com.br/posts/mi-band-original-como-identificar-falsa/
-- WhatsApp: Mi Band original ou falsa? 4 checagens em fonte oficial: app, Anatel, loja e nota. https://nexustechai.com.br/posts/mi-band-original-como-identificar-falsa/
-- X: Mi Band original ou falsa? 4 checagens: app Mi Fitness, Anatel, loja e nota fiscal. https://nexustechai.com.br/posts/mi-band-original-como-identificar-falsa/
-- Instagram (legenda): Comprou uma Mi Band e ficou na dúvida?
-A Smart Band 10 só pareia no Mi Fitness.
-O selo da Anatel na caixa sozinho não prova nada.
-4 checagens no link.
-#MiBand #Xiaomi #Smartband
-- TikTok/Reels (roteiro de 20 s): Mi Band falsa? Fato 1: a Band 10 só pareia no Mi Fitness. Fato 2: selo impresso pode ser copiado. Fato 3: confira a homologação na Anatel. Link na bio.
-
-## 2026-12-21 · Vale a pena baixar o iOS 27? Quais iPhones recebem a versão
-Link: https://nexustechai.com.br/posts/vale-a-pena-baixar-ios-27-quais-iphones-recebem-o-que-considerar/
-- WhatsApp: Vale baixar o iOS 27? Do iPhone 11 em diante entra na lista da Apple. Faça backup antes. https://nexustechai.com.br/posts/vale-a-pena-baixar-ios-27-quais-iphones-recebem-o-que-considerar/
-- X: Vale baixar o iOS 27? A Apple lista do iPhone 11 em diante. XS e XR ficam de fora. https://nexustechai.com.br/posts/vale-a-pena-baixar-ios-27-quais-iphones-recebem-o-que-considerar/
-- Instagram (legenda): O seu iPhone recebe o iOS 27?
-A lista da Apple começa no iPhone 11.
-XS e XR não aparecem.
-Faça backup antes de atualizar.
-#iOS27 #iPhone #Apple
-- TikTok/Reels (roteiro de 20 s): iOS 27: o seu iPhone entra? Fato 1: lista começa no iPhone 11. Fato 2: XS e XR ficam fora. Fato 3: backup antes. Link na bio.
-
-## 2026-12-21 · Como fazer outro e-mail no Gmail sem perder o atual
-Link: https://nexustechai.com.br/posts/como-criar-outro-email-gmail-conta-nova/
-- WhatsApp: Precisa de outro e-mail sem largar o atual? Dá para ter duas contas Gmail e alternar em um toque. https://nexustechai.com.br/posts/como-criar-outro-email-gmail-conta-nova/
-- X: Como ter um segundo Gmail sem perder o atual: criar no PC e no celular e alternar entre contas. https://nexustechai.com.br/posts/como-criar-outro-email-gmail-conta-nova/
-- Instagram (legenda): Precisa de um segundo e-mail?
-Criar outra conta Gmail não apaga a atual.
-Você alterna entre as duas em um toque.
-Passo a passo no link.
-#Gmail #Tutorial #Tecnologia
-- TikTok/Reels (roteiro de 20 s): Segundo Gmail. Fato 1: a conta nova não mexe na antiga. Fato 2: dá para alternar em um toque. Fato 3: remover do celular não apaga a conta online. Link na bio.
-
-## 2026-12-21 · GeForce NOW HDR10+ chega às TVs Samsung em 2027: o que muda
-Link: https://nexustechai.com.br/posts/geforce-now-hdr10-plus-samsung-tvs-primeiro-semestre-2027/
-- WhatsApp: GeForce NOW terá HDR10+ nas TVs Samsung no 1º semestre de 2027, só em TVs e jogos compatíveis. https://nexustechai.com.br/posts/geforce-now-hdr10-plus-samsung-tvs-primeiro-semestre-2027/
-- X: GeForce NOW terá HDR10+ GAMING em TVs Samsung no 1º semestre de 2027. Sem data exata nem Brasil confirmado. https://nexustechai.com.br/posts/geforce-now-hdr10-plus-samsung-tvs-primeiro-semestre-2027/
-- Instagram (legenda): Jogo na nuvem com HDR10+ na TV Samsung.
-Previsto para o 1º semestre de 2027.
-Só TVs e jogos compatíveis.
-Brasil ainda não confirmado.
-#GeForceNOW #Samsung #Games
-- TikTok/Reels (roteiro de 20 s): GeForce NOW na TV Samsung. Fato 1: HDR10+ GAMING no 1º semestre de 2027. Fato 2: só TVs e jogos compatíveis. Fato 3: Brasil sem confirmação. Link na bio.
-
-## 2026-12-21 · Motorola lançamento novo: dobrável na CES em 6 de janeiro
-Link: https://nexustechai.com.br/posts/motorola-razr-flex-27-ces-6-janeiro-teaser-o-que-se-sabe/
-- WhatsApp: Motorola vai mostrar um dobrável na CES em 6 de janeiro. Preço e Brasil ainda sem confirmação. https://nexustechai.com.br/posts/motorola-razr-flex-27-ces-6-janeiro-teaser-o-que-se-sabe/
-- X: Motorola confirma evento na CES em 6/1 com teaser de dobrável. Nome Razr Flex 27 ainda é dedução, sem preço. https://nexustechai.com.br/posts/motorola-razr-flex-27-ces-6-janeiro-teaser-o-que-se-sabe/
-- Instagram (legenda): Motorola mostra um dobrável na CES em 6 de janeiro.
-O nome Razr Flex 27 ainda não foi confirmado.
-Preço e Brasil: sem informação.
-O que é oficial no link.
-#Motorola #Dobravel #CES2027
-- TikTok/Reels (roteiro de 20 s): Motorola novo. Fato 1: evento na CES em 6 de janeiro. Fato 2: teaser mostra só a silhueta. Fato 3: sem preço nem Brasil. Link na bio.
-
-
-## 2026-12-25 · Campanha Ano Novo (viagem e carga) até 02/01
-Link: https://nexustechai.com.br/ofertas/
-Imagem para postar: content/imagens/banners/ano-novo-2026-quadrado.jpg
-- WhatsApp: Vai viajar no fim de ano? Separei power banks, carregadores e smartbands com nota alta no Mercado Livre. Confira o preço atual na página: https://nexustechai.com.br/ofertas/ (links de afiliado, é publicidade)
-- X: Power bank, carregador e smartband com nota alta para a viagem de fim de ano. Veja a seleção e confira o preço atual: https://nexustechai.com.br/ofertas/ (publicidade)
-- Instagram (legenda): Leve carga para o novo ano.
-Power banks, carregadores e smartbands bem avaliados para a viagem de fim de ano.
-Preço atual na página, link na bio. Publicidade com link de afiliado.
-#PowerBank #AnoNovo #Tecnologia

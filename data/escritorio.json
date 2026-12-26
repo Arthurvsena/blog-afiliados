@@ -1,41 +1,41 @@
 {
- "ultima_execucao": "2026-12-25T07:43",
+ "ultima_execucao": "2026-12-26T07:40",
  "agentes": {
   "chefe": {
    "status": "ok",
-   "tarefa": "Coordenei o dia de Natal: 5 notícias, 1 tutorial, 1 análise e 2 guias de compra, tudo revisado antes de publicar."
+   "tarefa": "Coordenei o sábado pós-Natal: 4 notícias, 1 tutorial, 1 análise-explicativo, 2 guias de compra e 1 post atualizado."
   },
   "pesquisador": {
    "status": "ok",
-   "tarefa": "Achei 5 notícias com fonte (Silksong, Nuuvem, Gemini clonando voz, ataque ao hospital da Unicamp e Realme 17 Ultra)."
+   "tarefa": "Achei 5 pautas (Zelda, óculos da Meta, WhatsApp Beta, friendslop e robôs de IA) e enchi a fila com 9 pautas novas; a dos robôs caiu sem a fonte original."
   },
   "curador": {
    "status": "ocioso",
-   "tarefa": "Não fui chamado: nenhuma pauta travada por produto. Fica a sugestão de rastreador e de power bank de bateria grande."
+   "tarefa": "Não fui chamado: nenhuma pauta travada por produto."
   },
   "redator": {
    "status": "ok",
-   "tarefa": "Escrevi 9 posts: 5 notícias, o tutorial do iPhone novo, a análise do iPhone do Paraguai e os guias de headset Redragon e fone Philips."
+   "tarefa": "Escrevi 7 posts: Zelda, óculos da Meta, WhatsApp Beta, friendslop, TV Samsung, fone Lenovo e power bank Anker. Descartei os robôs de IA por falta da fonte original."
   },
   "seo": {
    "status": "ok",
-   "tarefa": "Revisei os 9 posts, ajustei links internos e ligações de volta nos guias antigos."
+   "tarefa": "Revisei os 7 posts, corrigi uma frase do Warby Parker e liguei o guia da Anker aos guias antigos de power bank."
   },
   "atualizador": {
    "status": "ok",
-   "tarefa": "Atualizei o guia de headsets gamer baratos, tirando o tom de Natal."
+   "tarefa": "Reposicionei o guia de preço falso, que era de Black Friday, para as promoções de Ano Novo."
   },
   "designer": {
    "status": "ok",
-   "tarefa": "Pus foto e componentes nos 9 posts; Realme e Gemini ficaram só com logo."
+   "tarefa": "Pus foto e componentes nos 7 posts e revisei a capa do guia de preço falso; WhatsApp e Samsung ficaram só com logo."
   },
   "vendas": {
    "status": "ok",
-   "tarefa": "Pus chamadas de compra nos guias e acessórios nos posts de iPhone; nas notícias só liguei aos guias."
+   "tarefa": "Conferi os cards dos guias Lenovo e Anker, pus um fone gamer no friendslop e completei os produtos do guia de preço falso."
   },
   "viral": {
    "status": "ok",
-   "tarefa": "Dei nota às pautas, afiei os 9 posts e escrevi os textos das redes em data/redes.md."
+   "tarefa": "Dei nota às pautas e escrevi os textos das redes dos 7 posts em data/redes.md."
   },
   "produtor": {
    "status": "ok",
@@ -67,9 +67,9 @@
   },
   "marketing": {
    "status": "ok",
-   "tarefa": "Natal saiu do ar; Ano Novo no topo ate 02/01; banners e redes prontos.",
-   "ultima_tarefa": "2026-12-25: Natal tirado do JSON (encerrou 24/12); Ano Novo no ar ate 02/01 (8 produtos ativos, banners regerados e conferidos); sem cupom novo; texto de redes escrito; sem data de varejo nova em 21 dias",
-   "ultima_acao": "2026-12-25: Natal tirado do JSON (encerrou 24/12); Ano Novo no ar ate 02/01 (8 produtos ativos, banners regerados e conferidos); sem cupom novo; texto de redes escrito; sem data de varejo nova em 21 dias"
+   "tarefa": "2026-12-26: Ano Novo no topo ate 02/01; troquei produtos (entrou Anker Zolo 45W, 9 no total); banners regerados e conferidos; sem cupom novo; sem data de varejo nova em 21 dias",
+   "ultima_tarefa": "2026-12-26: Ano Novo no topo ate 02/01; troquei produtos (entrou Anker Zolo 45W, 9 no total); banners regerados e conferidos; sem cupom novo; sem data de varejo nova em 21 dias",
+   "ultima_acao": "2026-12-26: Ano Novo no topo ate 02/01; troquei produtos (entrou Anker Zolo 45W, 9 no total); banners regerados e conferidos; sem cupom novo; sem data de varejo nova em 21 dias"
   },
   "seg_testador": {
    "status": "ok",
@@ -81,41 +81,6 @@
   }
  },
  "historico": [
-  {
-   "data": "2026-12-17",
-   "agente": "curador",
-   "texto": "Cadastrei 10 produtos com link: 3 teclados brancos Redragon e 1 controle 8BitDo (gamer), 3 tomadas Intelbras e 1 controle Positivo (casa) e 2 carregadores Motorola."
-  },
-  {
-   "data": "2026-12-17",
-   "agente": "produtor",
-   "texto": "Aprovei o Short do ChatGPT Plus e o longo da bateria de 36 segundos, com fontes conferidas."
-  },
-  {
-   "data": "2026-12-17",
-   "agente": "roteirista",
-   "texto": "Escrevi o Short do ChatGPT Plus e o longo da bateria Eve 100C, sem afirmar o que ninguém testou."
-  },
-  {
-   "data": "2026-12-18",
-   "agente": "pesquisador",
-   "texto": "Achei 5 notícias com fonte e abasteci a fila com 9 pautas."
-  },
-  {
-   "data": "2026-12-18",
-   "agente": "redator",
-   "texto": "Escrevi 7 posts: 4 notícias, 1 tutorial e 2 guias de compra."
-  },
-  {
-   "data": "2026-12-18",
-   "agente": "seo",
-   "texto": "Revisei os 7 posts e liguei os tutoriais de fone TWS."
-  },
-  {
-   "data": "2026-12-18",
-   "agente": "vendas",
-   "texto": "Conferi as chamadas de compra dos guias e do smartwatch."
-  },
   {
    "data": "2026-12-18",
    "agente": "designer",
@@ -380,6 +345,41 @@
    "data": "2026-12-25",
    "agente": "atualizador",
    "texto": "Guia de headsets gamer baratos atualizado."
+  },
+  {
+   "data": "2026-12-26",
+   "agente": "pesquisador",
+   "texto": "5 pautas do dia e 9 pautas novas na fila."
+  },
+  {
+   "data": "2026-12-26",
+   "agente": "redator",
+   "texto": "7 posts novos, incluindo Zelda e o guia de power bank Anker."
+  },
+  {
+   "data": "2026-12-26",
+   "agente": "seo",
+   "texto": "Revisão dos 7 posts e links de volta nos guias de power bank."
+  },
+  {
+   "data": "2026-12-26",
+   "agente": "vendas",
+   "texto": "Cards conferidos e fone gamer no friendslop."
+  },
+  {
+   "data": "2026-12-26",
+   "agente": "designer",
+   "texto": "Fotos e componentes nos 7 posts."
+  },
+  {
+   "data": "2026-12-26",
+   "agente": "viral",
+   "texto": "Textos de redes dos 7 posts."
+  },
+  {
+   "data": "2026-12-26",
+   "agente": "atualizador",
+   "texto": "Guia de preço falso reposicionado para o Ano Novo."
   }
  ]
 }

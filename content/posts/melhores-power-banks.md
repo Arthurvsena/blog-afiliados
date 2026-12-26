@@ -124,3 +124,5 @@ Na minha leitura, o Ugreen PB311 é a escolha certa para o dia a dia, e o Anker 
 - [Power banks com USB-C PD para iPhone](/posts/melhores-power-banks-iphone/)
 - [Como escolher um power bank](/posts/como-escolher-power-bank/)
 - Black Friday (27/11): [como não cair em preço falso na Black Friday](/posts/black-friday-2026-eletronicos-como-nao-cair-em-preco-falso/)
+
+Prefere uma marca só? Veja qual [power bank Anker comprar](/posts/power-bank-anker-qual-comprar/).

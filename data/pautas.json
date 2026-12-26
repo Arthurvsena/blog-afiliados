@@ -11851,7 +11851,8 @@
   "produtos_necessarios": 0,
   "motivo": "Recurso novo do WhatsApp, termo sem cobertura",
   "status": "pendente",
-  "criada": "2026-12-24"
+  "criada": "2026-12-24",
+  "viral": 4
  },
  {
   "id": "golpe-pix-mercado-livre-como-se-proteger-recuperar",
@@ -11870,7 +11871,8 @@
   "produtos_necessarios": 0,
   "motivo": "Golpes de fim de ano; agrupa variações sem cobertura",
   "status": "pendente",
-  "criada": "2026-12-24"
+  "criada": "2026-12-24",
+  "viral": 4
  },
  {
   "id": "headset-gamer-redragon-qual-escolher",
@@ -12072,5 +12074,292 @@
   "criada": "2026-12-25",
   "viral": 3,
   "post": "realme-17-ultra-anatel-brasil-tela-185-hz-celular-gamer-o-que-se-sabe"
+ },
+ {
+  "id": "holanda-proibe-venda-oculos-meta-ray-ban-oakley-privacidade-brasil",
+  "titulo": "Justiça da Holanda proíbe venda dos óculos da Meta: o que muda e como fica no Brasil",
+  "palavra_chave": "óculos meta ray-ban privacidade",
+  "secundarias": [],
+  "editoria": "tecnologia",
+  "fontes": [
+   {
+    "nome": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/24/seguranca/oculos-da-meta-sao-proibidos-na-holanda-por-risco-a-privacidade/"
+   },
+   {
+    "nome": "Exame",
+    "url": "https://exame.com/tecnologia/justica-da-holanda-proibe-venda-de-oculos-inteligentes-da-meta/"
+   },
+   {
+    "nome": "InfoMoney",
+    "url": "https://infomoney.com.br/consumo/justica-holandesa-manda-suspender-vendas-de-oculos-inteligentes-da-meta"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "prioridade": "hoje",
+  "motivo": "Liminar de Amsterdã de 24/12 (multa de 100 mil euros/dia a partir de 18/01, teto 10 mi; Meta vai recorrer; EssilorLuxottica isentada). Tema de privacidade que interessa a quem usa Ray-Ban Meta. Confirmar se os óculos são vendidos no Brasil antes de afirmar.",
+  "status": "publicada",
+  "criada": "2026-12-26",
+  "viral": 4,
+  "post": "holanda-proibe-venda-oculos-meta-ray-ban-oakley-privacidade-brasil"
+ },
+ {
+  "id": "filme-zelda-primeiro-trailer-elenco-estreia-brasil-abril-2027",
+  "titulo": "Filme de Zelda ganha primeiro trailer: elenco, Ganondorf e data de estreia",
+  "palavra_chave": "filme zelda trailer",
+  "secundarias": [
+   "zelda filme elenco",
+   "zelda filme data de estreia"
+  ],
+  "editoria": "games",
+  "fontes": [
+   {
+    "nome": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/22/games-e-consoles/filme-zelda-primeiro-trailer-elenco-data-estreia/"
+   },
+   {
+    "nome": "Game Informer",
+    "url": "https://gameinformer.com/nintendo-direct/2026/12/22/check-out-the-first-trailer-for-the-legend-of-zelda-movie"
+   },
+   {
+    "nome": "Video Games Chronicle",
+    "url": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "prioridade": "hoje",
+  "motivo": "Trailer na Nintendo Direct de 22/12; elenco Link/Zelda/Ganondorf/Impa/Sam Neill. ATENCAO data: Olhar Digital diz 29/04/2027 no Brasil, veículos gringos 30/04 (EUA); um relato isolado fala em 7/05, sem confirmação. Escrever 'Brasil 29/04, EUA 30/04' só se o redator confirmar na fonte oficial; senão dizer 'fim de abril'. Termo de games 'nintendo switch edição zelda' já coberto, pauta nova.",
+  "status": "publicada",
+  "criada": "2026-12-26",
+  "viral": 5,
+  "post": "filme-zelda-primeiro-trailer-elenco-estreia-brasil-abril-2027"
+ },
+ {
+  "id": "robos-ia-sobrecarregam-sites-museus-bibliotecas-acervos-brasil-bloqueio",
+  "titulo": "Robôs de IA derrubam sites de museus e arquivos: 2 bilhões de acessos por mês e bloqueio de países como o Brasil",
+  "palavra_chave": "robôs de ia sobrecarregam sites",
+  "secundarias": [],
+  "editoria": "inteligencia-artificial",
+  "fontes": [
+   {
+    "nome": "The Guardian (citado pelo Olhar Digital)",
+    "url": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/robos-de-ia-sobrecarregam-sites-e-dificultam-acesso-a-acervos/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "prioridade": "hoje",
+  "motivo": "Gancho brasileiro: National Archives (UK) considera restringir acesso de países como China, Índia e Brasil. Dados: legislation.gov.uk de 500 mil para quase 2 bilhões de pedidos/mês; Wellcome 2,5 mi em 4 dias. FONTE UNICA via Olhar Digital: o redator deve abrir a matéria original do Guardian (24/12, 'AI bots threaten public access archives') e citá-la antes de publicar; se não achar, tratar como relato do Guardian e baixar a prioridade.",
+  "status": "descartada",
+  "criada": "2026-12-26",
+  "viral": 2
+ },
+ {
+  "id": "whatsapp-beta-como-entrar-testar-recursos-android-iphone-riscos",
+  "titulo": "WhatsApp Beta: como entrar no programa de testes no Android e no iPhone (e os riscos)",
+  "palavra_chave": "whatsapp beta como entrar",
+  "secundarias": [
+   "entrar no whatsapp beta",
+   "whatsapp beta android"
+  ],
+  "editoria": "celulares",
+  "fontes": [
+   {
+    "nome": "Canaltech",
+    "url": "https://canaltech.com.br/apps/whatsapp-beta-como-entrar-testar-recursos-antecipados/"
+   }
+  ],
+  "tipo": "tutorial",
+  "produtos_necessarios": 0,
+  "prioridade": "hoje",
+  "motivo": "Tutorial com termo de busca, alinhado à aposta 3 (tutorial pós-Natal). Já temos 3 posts de recursos em beta do WhatsApp, então serve de hub interno: linkar whatsapp-lembrete-por-email..., whatsapp-agendar-mensagens-beta... Passos: Android (Google Play, programa de testes), iPhone (TestFlight, vagas limitadas), Web (Configurações > Ajuda e feedback). Avisar que WhatsApp GB não é beta oficial. Redator: conferir os passos na Central de Ajuda oficial do WhatsApp (faq.whatsapp.com), pois só há uma fonte.",
+  "status": "publicada",
+  "criada": "2026-12-26",
+  "viral": 4,
+  "post": "whatsapp-beta-como-entrar-testar-recursos-android-iphone-riscos"
+ },
+ {
+  "id": "friendslop-o-que-e-genero-jogos-cooperativos-2026",
+  "titulo": "Friendslop: o que é o gênero que atraiu milhões de jogadores em 2026",
+  "palavra_chave": "o que é friendslop",
+  "secundarias": [],
+  "editoria": "games",
+  "fontes": [
+   {
+    "nome": "Canaltech",
+    "url": "https://canaltech.com.br/games/o-que-e-friendslop-genero-jogo/"
+   }
+  ],
+  "tipo": "analise",
+  "produtos_necessarios": 0,
+  "prioridade": "hoje",
+  "motivo": "Explicativo de termo em alta (Canaltech, 25/12). Fonte única de explicação de gênero (não é fato sensível); o redator deve citar ao menos 2 jogos do gênero confirmados em páginas oficiais ou Steam antes de publicar. Termo não consta em palavras.json: checar autocompletar antes; se fraco, trocar por tutorial 'como jogar online com amigos no celular'.",
+  "status": "publicada",
+  "criada": "2026-12-26",
+  "viral": 3,
+  "post": "friendslop-o-que-e-genero-jogos-cooperativos-2026"
+ },
+ {
+  "id": "como-configurar-tv-samsung-primeira-vez",
+  "titulo": "Como configurar a TV Samsung nova pela primeira vez",
+  "palavra_chave": "como configurar tv samsung",
+  "secundarias": [],
+  "fontes_termo": [
+   "google"
+  ],
+  "forca": 1.0,
+  "editoria": "tecnologia",
+  "tipo": "tutorial",
+  "produtos_necessarios": 0,
+  "motivo": "TV ganha de presente no Natal; busca real pós-Natal, sem post nosso.",
+  "status": "publicada",
+  "criada": "2026-12-26",
+  "prioridade": "alta",
+  "post": "como-configurar-tv-samsung-primeira-vez"
+ },
+ {
+  "id": "como-configurar-joystick-no-pc-controle-xbox-ps5-bluetooth",
+  "titulo": "Como configurar joystick no PC: controle de Xbox, PS5 ou genérico",
+  "palavra_chave": "como configurar joystick no pc",
+  "secundarias": [],
+  "fontes_termo": [
+   "google"
+  ],
+  "forca": 1.0,
+  "editoria": "games",
+  "tipo": "tutorial",
+  "produtos_necessarios": 0,
+  "motivo": "Controle ganho de presente; ligar ao PC é dúvida comum. Liga ao 8bitdo ativo.",
+  "status": "pendente",
+  "criada": "2026-12-26",
+  "prioridade": "alta"
+ },
+ {
+  "id": "como-configurar-fone-de-ouvido-sem-fio-no-celular-android-iphone",
+  "titulo": "Como configurar fone de ouvido sem fio no celular (Android e iPhone)",
+  "palavra_chave": "como configurar fone de ouvido sem fio no celular",
+  "secundarias": [],
+  "fontes_termo": [
+   "google"
+  ],
+  "forca": 1.0,
+  "editoria": "tecnologia",
+  "tipo": "tutorial",
+  "produtos_necessarios": 0,
+  "motivo": "Fone TWS é a maior página fora da home (estratégia); pós-Natal, ângulo Android e iPhone com link ao guia de fones.",
+  "status": "pendente",
+  "criada": "2026-12-26",
+  "prioridade": "alta"
+ },
+ {
+  "id": "como-fazer-outro-instagram-no-mesmo-celular",
+  "titulo": "Como ter duas contas de Instagram no mesmo celular",
+  "palavra_chave": "como fazer outro instagram no mesmo celular",
+  "secundarias": [
+   "como fazer outra conta no instagram"
+  ],
+  "fontes_termo": [
+   "google"
+  ],
+  "forca": 0.92,
+  "editoria": "tecnologia",
+  "tipo": "tutorial",
+  "produtos_necessarios": 0,
+  "motivo": "Dúvida recorrente de quem ganha celular novo; cauda longa sem post nosso.",
+  "status": "pendente",
+  "criada": "2026-12-26",
+  "prioridade": "alta"
+ },
+ {
+  "id": "analise-vale-a-pena-desbloquear-ps5",
+  "titulo": "Vale a pena desbloquear o PS5? Riscos, garantia e ban",
+  "palavra_chave": "vale a pena desbloquear o ps5",
+  "secundarias": [],
+  "fontes_termo": [
+   "google"
+  ],
+  "forca": 0.92,
+  "editoria": "games",
+  "tipo": "analise",
+  "produtos_necessarios": 0,
+  "motivo": "Complementa o post de Switch desbloqueado (já publicado); sem concorrência de portais fortes na cauda longa.",
+  "status": "pendente",
+  "criada": "2026-12-26",
+  "prioridade": "alta"
+ },
+ {
+  "id": "analise-novo-iphone-vale-a-pena-iphone-17",
+  "titulo": "Novo iPhone vale a pena? iPhone 17 contra os anteriores",
+  "palavra_chave": "novo iphone vale a pena",
+  "secundarias": [],
+  "fontes_termo": [
+   "google"
+  ],
+  "forca": 1.33,
+  "editoria": "celulares",
+  "tipo": "analise",
+  "produtos_necessarios": 0,
+  "motivo": "Análises de iPhone são a maior fonte de impressões; liga ao hub qual-iphone-usado-comprar-2026.",
+  "status": "pendente",
+  "criada": "2026-12-26",
+  "prioridade": "alta"
+ },
+ {
+  "id": "fone-bluetooth-lenovo-qual-comprar-gm2-pro-thinkplus",
+  "titulo": "Fone Bluetooth Lenovo: qual comprar (GM2 Pro, ThinkPlus K3 Pro)",
+  "palavra_chave": "fone bluetooth lenovo",
+  "secundarias": [
+   "fone bluetooth lenovo thinkplus",
+   "fone bluetooth lenovo gm2 pro"
+  ],
+  "fontes_termo": [
+   "google",
+   "mercadolivre"
+  ],
+  "forca": 3.75,
+  "subnicho": "fones-caixas-bluetooth",
+  "tipo": "lista",
+  "produtos_necessarios": 2,
+  "motivo": "Termo com forca 3,75 em Google e ML, sem cobertura; produtos lenovo-gm2-pro e lenovo-thinkplus-k3-pro ativos.",
+  "status": "publicada",
+  "criada": "2026-12-26",
+  "post": "fone-bluetooth-lenovo-qual-comprar-gm2-pro-thinkplus"
+ },
+ {
+  "id": "power-bank-anker-qual-comprar",
+  "titulo": "Power bank Anker: qual modelo comprar (10.000 e 20.000 mAh)",
+  "palavra_chave": "power bank anker",
+  "secundarias": [],
+  "fontes_termo": [
+   "google",
+   "mercadolivre"
+  ],
+  "forca": 2.3,
+  "subnicho": "power-banks-carregadores",
+  "tipo": "lista",
+  "produtos_necessarios": 4,
+  "motivo": "Busca de marca em Google e ML sem post; 4 Anker ativos (a110e, zolo, nano, maggo).",
+  "status": "publicada",
+  "criada": "2026-12-26",
+  "post": "power-bank-anker-qual-comprar"
+ },
+ {
+  "id": "nintendo-switch-pro-controller-vale-a-pena-alternativas",
+  "titulo": "Controle Pro do Switch: vale a pena ou há alternativa mais barata?",
+  "palavra_chave": "nintendo switch pro controller",
+  "secundarias": [],
+  "fontes_termo": [
+   "google",
+   "mercadolivre"
+  ],
+  "forca": 1.94,
+  "subnicho": "acessorios-gamer",
+  "tipo": "guia",
+  "produtos_necessarios": 0,
+  "motivo": "Acessório de quem ganhou Switch; alternativa 8bitdo-ultimate-2c-bluetooth ativa no catálogo.",
+  "status": "pendente",
+  "criada": "2026-12-26"
  }
 ]
