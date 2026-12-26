@@ -1,0 +1,135 @@
+{
+ "tipo": "short",
+ "quadro": "historias",
+ "numero": 12,
+ "slug": "2026-12-26-historias-tech-10-bug-do-milenio",
+ "post": "",
+ "titulo": "Bug do milênio: o dia que nada quebrou | Tech #12 #shorts",
+ "titulos_opcoes": [
+  "Bug do milênio: o dia que nada quebrou | Tech #12 #shorts",
+  "Bug do milênio (Y2K): centenas de bilhões e nada quebrou #shorts",
+  "Y2K: o mundo esperou o colapso em 1999. E agora? #shorts"
+ ],
+ "palavra_chave": "bug do milênio",
+ "resumo": "O bug do milênio (Y2K) custou centenas de bilhões de dólares em prevenção no mundo, segundo estimativas, e em 1/1/2000 nada quebrou. O bug de 2038 vem aí. Histórias Tech #12.",
+ "hashtags": [
+  "BugDoMilênio",
+  "Y2K",
+  "HistóriasTech",
+  "Tecnologia"
+ ],
+ "selo": "Histórias Tech #12",
+ "fontes": [
+  {
+   "nome": "Computerworld: Senate: Y2K fixes worth the billions spent (06/03/2000)",
+   "url": "https://www.computerworld.com/article/1377517/senate-y2k-fixes-worth-the-billions-spent.html"
+  },
+  {
+   "nome": "Computerworld: Y2K, the good, the bad and the crazy (IDC, Texaco)",
+   "url": "https://www.computerworld.com/article/1557998/y2k-the-good-the-bad-and-the-crazy.html"
+  },
+  {
+   "nome": "Canaltech: O que foi o bug do milênio",
+   "url": "https://canaltech.com.br/produtos/o-que-foi-o-bug-do-milenio-que-aterrorizou-os-anos-2000/"
+  },
+  {
+   "nome": "ESET Brasil: Bug do milênio, o dia em que o mundo temeu um colapso tecnológico",
+   "url": "https://www.eset.com/br/blog/cultura/bug-do-milenio-o-dia-em-que-o-mundo-temeu-um-colapso-tecnologico/"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Em {31/12/1999|31 de dezembro de 1999} o mundo esperou os computadores quebrarem. Não quebraram.",
+   "tela": "Esperaram o colapso",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/2/2f/Times_Square_on_New_Years%27_Eve_1999-2000%2C_New_York%2C_USA.jpg|Paul Mannix, CC BY 2.0, via Wikimedia Commons"
+   ]
+  },
+  {
+   "tipo": "data",
+   "fala": "Memória era cara. Para economizar, o ano 1999 era guardado só como 99.",
+   "destaque": "1999 = 99",
+   "rotulo": "só dois dígitos para o ano",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/1/1b/Y2K_compliant.jpg|Someone Not Awful, CC BY-SA 4.0, via Wikimedia Commons"
+   ],
+   "fonte": "Canaltech e Computerworld"
+  },
+  {
+   "tipo": "fato",
+   "fala": "O medo era simples. O ano 2000 virava 00, e o sistema podia entender 1900.",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/f/fb/Bug_de_l%27an_2000.jpg|Bug de l'an 2000, CC BY-SA 3.0, via Wikimedia Commons"
+   ],
+   "fonte": "Canaltech"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Previam apagões e até aparelhos de casa parando. Governos e empresas correram para revisar tudo.",
+   "imagens": [
+    "estoque:server room data center",
+    "url:https://upload.wikimedia.org/wikipedia/commons/5/5d/Y2K_%283379799942%29.jpg|Y2K, CC BY 2.0, via Wikimedia Commons"
+   ],
+   "fonte": "ESET Brasil"
+  },
+  {
+   "tipo": "data",
+   "fala": "A conta veio: centenas de bilhões de dólares gastos no mundo para prevenir o problema. Ninguém sabe o valor exato, cada estimativa diz um número.",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/2/2f/Times_Square_on_New_Years%27_Eve_1999-2000%2C_New_York%2C_USA.jpg|Paul Mannix, CC BY 2.0, via Wikimedia Commons"
+   ],
+   "fonte": "Canaltech - estimativas divergem",
+   "destaque": "100+ bi",
+   "rotulo": "de dólares gastos no mundo (estimativa)"
+  },
+  {
+   "tipo": "data",
+   "fala": "Aí chegou o dia. {1º de janeiro de 2000|primeiro de janeiro de dois mil}. E foi um dia como outro qualquer.",
+   "destaque": "1 JAN 2000",
+   "rotulo": "um dia como outro qualquer",
+   "fonte": "Computerworld",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/2/2f/Times_Square_on_New_Years%27_Eve_1999-2000%2C_New_York%2C_USA.jpg|Paul Mannix, CC BY 2.0, via Wikimedia Commons"
+   ]
+  },
+  {
+   "tipo": "data",
+   "fala": "Um gerente da {Texaco|Téxaco} chamou a falta de problemas de um grande sucesso. Só que esse sucesso não aparece.",
+   "destaque": "TEXACO",
+   "rotulo": "\"falta de problemas = grande sucesso\"",
+   "fonte": "Computerworld",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/1/1b/Y2K_compliant.jpg|Someone Not Awful, CC BY-SA 4.0, via Wikimedia Commons"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "A lição é incômoda. Quando o desastre é evitado, parece que foi exagero. Prevenir sempre parece caro demais.",
+   "imagens": [
+    "estoque:businessman shrugging office"
+   ],
+   "fonte": "Computerworld"
+  },
+  {
+   "tipo": "data",
+   "fala": "E tem outro relógio correndo. Em {19 de janeiro de 2038|dezenove de janeiro de dois mil e trinta e oito}, sistemas de {32 bits|trinta e dois bits} podem ter um problema parecido.",
+   "destaque": "19 JAN 2038",
+   "rotulo": "limite dos sistemas de 32 bits",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/5/5d/Y2K_%283379799942%29.jpg|Y2K, CC BY 2.0, via Wikimedia Commons"
+   ],
+   "fonte": "Canaltech e ESET Brasil"
+  },
+  {
+   "tipo": "cta",
+   "fala": "Você acha que o mundo vai estar preparado para o bug de {2038|dois mil e trinta e oito}? Conta nos comentários. Em 1999, o mundo esperou os computadores quebrarem.",
+   "tela": "E o bug de 2038?",
+   "imagens": [
+    "url:https://upload.wikimedia.org/wikipedia/commons/2/2f/Times_Square_on_New_Years%27_Eve_1999-2000%2C_New_York%2C_USA.jpg|Paul Mannix, CC BY 2.0, via Wikimedia Commons"
+   ]
+  }
+ ],
+ "capa_texto": "NADA QUEBROU",
+ "capa_cena": 2
+}

@@ -1,1434 +1,1438 @@
 {
-  "atualizado": "2026-12-25",
-  "tendencias": [
+ "atualizado": "2026-12-26",
+ "tendencias": [
+  {
+   "origem": "br",
+   "post_relacionado": "",
+   "status": "nova",
+   "data": "2026-12-26",
+   "imagens_oficiais": [],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "noticia",
+   "nota": 3.4,
+   "assunto": "Harry Potter da HBO Max estreou no Natal: 2 episódios liberados e o resto sai aos domingos",
+   "palavra_chave": "harry potter hbo max episódios horário",
+   "por_que_em_alta": "Item de streaming com 20 mil+ buscas no Google Trends BR em 26/12 (maior tráfego da lista). Fit médio: é streaming, não tecnologia dura.",
+   "evidencias": [
+    "https://www.showmetech.com.br/serie-harry-potter-hbo-max-calendario-episodios/",
+    "https://www.oficinadanet.com.br/hbo-max/75133-harry-potter-estreia-natal-hbo-max"
+   ],
+   "angulo": "Gancho: 'A série de Harry Potter já está no ar, mas só 2 episódios.' Calendário semanal aos domingos 22h (Brasília) e preço do HBO Max (ligar com a pauta de aumento de 16/12).",
+   "fontes": [
     {
-      "origem": "br",
-      "post_relacionado": "",
-      "status": "nova",
-      "data": "2026-12-25",
-      "imagens_oficiais": [],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "quadro": "60s",
-      "tipo": "short",
-      "formato": "guia",
-      "nota": 3.8,
-      "assunto": "Ganhou celular novo no Natal? Os 5 ajustes de segurança para fazer antes de instalar qualquer app",
-      "palavra_chave": "como configurar celular novo",
-      "por_que_em_alta": "Pico sazonal pós-Natal: busca por 'como configurar celular novo' retorna só guias de configuração (Canaltech, Showmetech, TecMundo); serviço ao consumidor, tipo de pauta que já deu view no canal. Sem dado vidIQ; Google Trends BR de hoje sem tecnologia no topo.",
-      "evidencias": [
-        "https://canaltech.com.br/android/como-configurar-seu-celular-android-novo/",
-        "https://www.showmetech.com.br/veja-como-configurar-seu-smartphone-android-novo/"
-      ],
-      "angulo": "Gancho: 'Ganhou celular hoje? Não instale nada ainda.' Cinco ajustes: atualizar o sistema, senha e biometria, verificação em duas etapas do WhatsApp, localizar aparelho, backup. Comentário seco: o primeiro app que você instala decide o resto do ano.",
-      "fontes": [
-        {
-          "nome": "Ajuda do Google (Android)",
-          "url": "https://support.google.com/android"
-        },
-        {
-          "nome": "Suporte Apple",
-          "url": "https://support.apple.com/pt-br"
-        }
-      ],
-      "verificar_antes": "Conferir cada passo nas páginas oficiais do Google e da Apple (caminhos de menu mudam por versão). Não afirmar nada sobre golpes específicos sem fonte."
+     "nome": "Showmetech",
+     "url": "https://www.showmetech.com.br/serie-harry-potter-hbo-max-calendario-episodios/"
     },
     {
-      "origem": "br",
-      "post_relacionado": "",
-      "status": "nova",
-      "data": "2026-12-25",
-      "imagens_oficiais": [],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "quadro": "tutorial",
-      "tipo": "longo",
-      "formato": "tutorial",
-      "nota": 3.9,
-      "assunto": "Como passar tudo do celular antigo para o novo (fotos, contatos, apps e WhatsApp), passo a passo 2026",
-      "palavra_chave": "como passar dados do celular antigo para o novo",
-      "por_que_em_alta": "Demanda sazonal pós-Natal; várias páginas de guia no topo da busca. Termo ainda sem medição no vidIQ (nota menor); o termo vizinho 'como transferir conversas do whatsapp do android para iphone' tem 14,8 mil buscas, concorrência 43, nota 60. Pode ser fundido com a pauta de 14/12.",
-      "evidencias": [
-        "https://canaltech.com.br/android/como-configurar-seu-celular-android-novo/"
-      ],
-      "angulo": "Resultado primeiro: 'Em 20 minutos seu celular novo fica igual ao antigo.' Android para Android, iPhone para iPhone e entre os dois; erros comuns (backup do WhatsApp, espaço, conta Google).",
-      "fontes": [
-        {
-          "nome": "Google, trocar de celular",
-          "url": "https://support.google.com/android"
-        },
-        {
-          "nome": "Apple, transferir dados",
-          "url": "https://support.apple.com/pt-br/105118"
-        }
-      ],
-      "verificar_antes": "Confirmar passos nas páginas oficiais; medir termo no vidIQ na próxima rodada."
-    },
-    {
-      "origem": "br",
-      "post_relacionado": "",
-      "status": "em_video",
-      "data": "2026-12-24",
-      "quadro": "60s",
-      "tipo": "short",
-      "formato": "alerta",
-      "nota": 4.3,
-      "assunto": "Muse no WhatsApp: buscas para tirar a IA da Meta sobem mais de 5.000% e a Meta não deixa remover",
-      "palavra_chave": "como tirar muse do whatsapp",
-      "por_que_em_alta": "Tecnoblog (23/12): buscas por remover o Muse no Google subiram mais de 5.000% desde o lançamento e a Meta não planeja desativar o botão. Serviço ao consumidor em app que todo brasileiro usa. Sem dado vidIQ; só uma fonte lida (página bloqueada ao WebFetch, só o resumo da busca).",
-      "evidencias": [
-        "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/"
-      ],
-      "angulo": "Gancho: 'Todo mundo quer tirar esse bonequinho do seu WhatsApp. A Meta não deixa.' O número (+5.000% nas buscas), o que a Meta respondeu e o que dá para fazer hoje (apagar a conversa, não usar). Comentário seco: o único app em que o botão novo é mais procurado para sumir do que para usar.",
-      "formato_obs": "Não repete o 60s do Muse com voz em português (descartado em 17/12): ângulo é a rejeição do usuário.",
-      "fontes": [
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/"
-        },
-        {
-          "nome": "Central de Ajuda do WhatsApp (conferir o que dá para ocultar)",
-          "url": "https://faq.whatsapp.com/"
-        }
-      ],
-      "imagens_oficiais": [
-        "print da matéria do Tecnoblog com o trecho grifado (cena manchete)",
-        "https://about.fb.com/br/news/ (imprensa Meta Brasil)"
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "verificar_antes": "Achar 2ª fonte (Meta, Canaltech, TecMundo) e abrir a página de ajuda do WhatsApp antes de dizer o que o usuário consegue ou não ocultar. Usar só o que a matéria disser sobre o número. [Produtor 24/12: confirmado por busca em Tecnoblog, Xataka Brasil, Folha Vitória, NC News, Metricool: sem opção oficial de remover o ícone; spike +5.000% é no Google Trends (interesse de busca, não nº de pessoas), desde o lançamento no Brasil em 3/12; Meta diz que o uso é opcional e não planeja desativar o botão; Senacon recebeu denúncia (não diga que Meta foi condenada). NÃO ensinar o \"truque\" viral de ocultar: Xataka diz que coloca a conta em risco.]"
-    },
-    {
-      "origem": "br",
-      "post_relacionado": "",
-      "status": "nova",
-      "data": "2026-12-24",
-      "quadro": "60s",
-      "tipo": "short",
-      "formato": "noticia",
-      "nota": 3.9,
-      "assunto": "Câmara aprova projeto que obriga fabricantes a manter peças de reparo por 5 anos (PL 802/2024); segue para sanção",
-      "palavra_chave": "lei direito de reparo celular peças 5 anos",
-      "por_que_em_alta": "Tecnoblog: aprovado pela Câmara em 21/12, vai à sanção presidencial. Efeito direto no bolso (conserto de celular e eletrônico). Serviço ao consumidor, tema que já deu view no canal. Uma só fonte vista.",
-      "evidencias": [
-        "https://tecnoblog.net/noticias/congresso-aprova-projeto-que-garante-pecas-de-reparo-por-cinco-anos/"
-      ],
-      "angulo": "Gancho: 'Seu celular quebrou e a peça não existe? Isso pode acabar.' O que o texto exige, quais produtos, o que falta (sanção) e o que NÃO muda ainda. Comentário seco: a lei obriga a ter a peça, não a ser barata.",
-      "fontes": [
-        {
-          "nome": "Tecnoblog",
-          "url": "https://tecnoblog.net/noticias/congresso-aprova-projeto-que-garante-pecas-de-reparo-por-cinco-anos/"
-        },
-        {
-          "nome": "Câmara dos Deputados (PL 802/2024)",
-          "url": "https://www.camara.leg.br/"
-        }
-      ],
-      "imagens_oficiais": [
-        "print da matéria com trecho grifado",
-        "Agência Câmara (verificar licença)"
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "verificar_antes": "Conferir texto aprovado na página da Câmara/Agência Câmara: prazo, quais produtos, se já foi sancionado. Não prometer lei em vigor antes da sanção."
-    },
-    {
-      "origem": "gringo",
-      "post_relacionado": "",
-      "status": "em_video",
-      "data": "2026-12-24",
-      "quadro": "lafora",
-      "tipo": "longo",
-      "formato": "explicador",
-      "nota": 3.8,
-      "assunto": "Oppo A7 Ultra: o celular com bateria de 12.000 mAh que estreou hoje na China. Chega ao Brasil? Vale mais que um com 5.000 mAh?",
-      "palavra_chave": "celular bateria 12000 mah",
-      "por_que_em_alta": "Estreou hoje (24/12) na China: Gizmochina, 91mobiles, Notebookcheck, Smartprix. Maior bateria da Oppo, IP69K. Critérios gringo: 2+ fontes de fora (sim), importa ao BR (bateria é dor nº1; incerto), pouco coberto em PT (a conferir no YouTube BR), puxa post (guia de bateria/power bank, a conferir). Sem dado vidIQ para o termo: nota reduzida. Tem sobreposição parcial com o vídeo da bateria Eve Energy (17/12), então focar no celular e no preço.",
-      "evidencias": [
-        "https://www.gizmochina.com/2026/12/24/oppo-a7-ultra-launches-with-a-12000mah-battery-and-tougher-glass/",
-        "https://www.91mobiles.com/hub/oppo-a7-ultra-launch-china-december-24-12000mah/",
-        "https://www.notebookcheck.net/Oppo-set-to-launch-5G-smartphone-with-massive-12-000-mAh-battery-up-to-12-GB-RAM-and-512-GB-storage.1484977.0.html"
-      ],
-      "angulo": "Gancho: 'Um celular com 12.000 mAh acaba de sair. Dá para comprar aqui? E vale o peso?' Por que bateria gigante virou tendência (silício-carbono), o que se perde (peso, espessura), preço de lançamento 3.099 yuan convertido com cotação do dia como estimativa, e alternativas de bateria grande do catálogo.",
-      "fontes": [
-        {
-          "nome": "Gizmochina",
-          "url": "https://www.gizmochina.com/2026/12/24/oppo-a7-ultra-launches-with-a-12000mah-battery-and-tougher-glass/"
-        },
-        {
-          "nome": "91mobiles",
-          "url": "https://www.91mobiles.com/hub/oppo-a7-ultra-launch-china-december-24-12000mah/"
-        },
-        {
-          "nome": "Notebookcheck",
-          "url": "https://www.notebookcheck.net/Oppo-set-to-launch-5G-smartphone-with-massive-12-000-mAh-battery-up-to-12-GB-RAM-and-512-GB-storage.1484977.0.html"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.oppo.com/cn/ (página do produto, crédito Divulgação/Oppo)"
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Procurar no catálogo celular ou power bank de bateria grande; o curador confirma."
-      },
-      "verificar_antes": "Abrir página oficial da Oppo para capacidade (12.000 típica, 11.640 nominal), carregamento (80W não confirmado) e preço; checar se há plano para o Brasil e regra de importação vigente. [Produtor 24/12: 12.000 mAh (nominal 11.640 segundo Weibo da Oppo), IP69K e estreia 24/12 na China confirmados em Gizmochina, 91mobiles, Notebookcheck, Smartprix. Preço 3.099 yuan e 80W NÃO confirmados em fonte lida (WebFetch bloqueado 403): só citar se o roteirista achar pós-lançamento; senão usar o A7 Pro Max (2.199 yuan, 10.000 mAh) como régua. Brasil: nada anunciado.]"
-    },
-    {
-      "origem": "br",
-      "post_relacionado": "",
-      "status": "em_video",
-      "data": "2026-12-23",
-      "quadro": "60s",
-      "tipo": "short",
-      "formato": "alerta",
-      "nota": 4.7,
-      "assunto": "iOS 27.3.1: Apple corrige falha que pode ter sido explorada em ataque sofisticado; iPhone XS e XR só recebem correção parcial",
-      "palavra_chave": "ios 27.3.1 atualizar iphone",
-      "por_que_em_alta": "Lançado em 21/12; coberto por Oficina da Net, MacRumors, 9to5Mac e Engadget. Segurança/serviço ao consumidor e iPhone são pautas que dão view; sem termo de Google Trends hoje (nenhum item de tecnologia no top BR), nota de demanda sem dado vidIQ.",
-      "evidencias": [
-        "https://support.apple.com/en-ae/150281",
-        "https://macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
-        "https://engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
-        "https://www.oficinadanet.com.br/iphone/75110-ios-27-3-1-fecha-brecha-usada-em-ataque-contra-iphones"
-      ],
-      "angulo": "Gancho: 'Seu iPhone tem uma falha que a Apple diz que pode ter sido usada em ataque.' O que mudou no 27.3.1 (3 correções), quem recebe (iPhone 11 em diante), XS/XR ficam com iOS 18.7.x e correção parcial, como atualizar (Ajustes > Geral > Atualização de Software) e ativar atualização automática. Comentário seco: a atualização que você adiava desde o 27.3.",
-      "fontes": [
-        {
-          "nome": "Apple, conteúdo de segurança do iOS 27.3.1",
-          "url": "https://support.apple.com/en-ae/150281"
-        },
-        {
-          "nome": "MacRumors",
-          "url": "https://macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/"
-        },
-        {
-          "nome": "Oficina da Net",
-          "url": "https://www.oficinadanet.com.br/iphone/75110-ios-27-3-1-fecha-brecha-usada-em-ataque-contra-iphones"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://support.apple.com/en-ae/150281 (print do aviso de segurança, crédito Apple)"
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "verificar_antes": "Apple diz 'may have been exploited in an extremely sophisticated attack' contra pessoas específicas: não dizer que o usuário comum está sob ataque nem quem atacou. A página da Apple do iOS 18.7.13 (XS/XR) não foi aberta: conferir antes de afirmar 'correção parcial'; senão dizer só que XS/XR ficam na linha iOS 18. Não afirmar que o backup do usuário foi invadido. [Produtor 23/12: página Apple en-ae/150281 aberta. Confirmado: lançado 21/12/2026; iPhone 11 em diante; 3 correções (boringssl CVE-2026-114015 interceptar tráfego; MobileBackup CVE-2026-145459 execução de código via SQLite, com a frase 'may have been exploited in an extremely sophisticated attack against specific targeted individuals' em versões ANTERIORES ao iOS 27.3; WebKit CVE-2026-145443 IP exposto com Private Relay). A página NÃO cita iOS 18.7.x nem XS/XR: NÃO dizer 'correção parcial'; dizer só 'iPhone 11 em diante' ou omitir XS/XR.]"
-    },
-    {
-      "origem": "br",
-      "post_relacionado": "",
-      "status": "nova",
-      "data": "2026-12-23",
-      "quadro": "60s",
-      "tipo": "short",
-      "formato": "noticia",
-      "nota": 3.5,
-      "assunto": "Realme 17 Ultra com tela de 185 Hz passa pela Anatel e já pode ser vendido no Brasil",
-      "palavra_chave": "realme 17 ultra brasil",
-      "por_que_em_alta": "Oficina da Net destacou em 22/12; certificação Anatel indica chegada. Só uma fonte lida: precisa de segunda.",
-      "evidencias": [
-        "https://www.oficinadanet.com.br/realme/75107-realme-17-ultra-com-tela-de-185-hz-passa-pela-anatel-e-ja-pode-ser-vendido-no-brasil"
-      ],
-      "angulo": "Gancho: 'Um celular com tela de 185 Hz acaba de ser liberado no Brasil.' Anatel, o que é 185 Hz, preço ainda sem confirmação.",
-      "fontes": [
-        {
-          "nome": "Oficina da Net",
-          "url": "https://www.oficinadanet.com.br/realme/75107-realme-17-ultra-com-tela-de-185-hz-passa-pela-anatel-e-ja-pode-ser-vendido-no-brasil"
-        }
-      ],
-      "imagens_oficiais": [],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto."
-      },
-      "verificar_antes": "Achar a homologação na Anatel ou 2ª fonte; Anatel não é data de lançamento. Pauta de lançamento retém menos no canal."
-    },
-    {
-      "origem": "br",
-      "post_relacionado": "",
-      "status": "nova",
-      "data": "2026-12-23",
-      "quadro": "60s",
-      "tipo": "short",
-      "formato": "noticia",
-      "nota": 3.3,
-      "assunto": "Minecraft Dungeons chega ao iPhone e iPad com todas as DLCs",
-      "palavra_chave": "minecraft dungeons iphone",
-      "por_que_em_alta": "Oficina da Net 22/12; games dão view no canal. Só uma fonte lida.",
-      "evidencias": [
-        "https://www.oficinadanet.com.br/games/75097-minecraft-dungeons-iphone-ipad-lancamento"
-      ],
-      "angulo": "Gancho: 'Minecraft Dungeons agora roda no seu iPhone.' Como baixar, preço na App Store, o que vem junto.",
-      "fontes": [
-        {
-          "nome": "Oficina da Net",
-          "url": "https://www.oficinadanet.com.br/games/75097-minecraft-dungeons-iphone-ipad-lancamento"
-        }
-      ],
-      "imagens_oficiais": [
-        "Página do jogo na App Store / minecraft.net"
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Sem produto."
-      },
-      "verificar_antes": "Confirmar na App Store/Mojang preço, aparelhos compatíveis e se está disponível no Brasil."
-    },
-    {
-      "origem": "br",
-      "post_relacionado": "",
-      "status": "em_video",
-      "data": "2026-12-22",
-      "quadro": "60s",
-      "tipo": "short",
-      "formato": "alerta",
-      "nota": 4.6,
-      "assunto": "Golpe da 'taxa de embarque' da Gol no WhatsApp: golpistas usam dados vazados reais da sua reserva e cobram Pix",
-      "palavra_chave": "golpe taxa de embarque gol whatsapp",
-      "por_que_em_alta": "Canaltech, Brasilturis, Diário do Pará, Seu Dinheiro e Kaspersky cobrem; a Gol confirmou acesso indevido em 10/12 e a Anac alertou. Semana de viagens de Natal. Golpe/serviço ao consumidor é a pauta que mais deu view no canal.",
-      "evidencias": [
-        "https://canaltech.com.br/apps/dados-vazados-da-gol-sao-usados-por-golpistas-em-cobranca-falsa-pelo-whatsapp/",
-        "https://www.voegol.com.br/pt-PT/w/sobre-a-gol/imprensa/golpe-whatsapp-aviso-aos-clientes"
-      ],
-      "angulo": "Gancho: 'Chegou uma taxa de embarque da Gol no seu WhatsApp, com o número certo da sua reserva? É golpe.' Por que parece real (dados vazados), a regra da Gol (não cobra por WhatsApp), e o que fazer (conferir só no app/site, não pagar Pix, trocar senhas se informou). Comentário seco: golpista também sabe seu assento.",
-      "fontes": [
-        {
-          "nome": "Gol (aviso oficial)",
-          "url": "https://www.voegol.com.br/pt-PT/w/sobre-a-gol/imprensa/golpe-whatsapp-aviso-aos-clientes"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/apps/dados-vazados-da-gol-sao-usados-por-golpistas-em-cobranca-falsa-pelo-whatsapp/"
-        },
-        {
-          "nome": "Passageiro de Primeira (Gol e Anac alertam)",
-          "url": "https://passageirodeprimeira.com/gol-e-anac-alertam-sobre-golpes-no-whatsapp-envolvendo-falsa-cobranca-de-taxa-de-embarque/"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.voegol.com.br/pt-PT/w/sobre-a-gol/imprensa/golpe-whatsapp-aviso-aos-clientes (print do aviso, crédito Gol)"
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "verificar_antes": "Abrir o aviso da Gol para ler o texto exato. Número de afetados não foi divulgado; dados de passaporte só pela Kaspersky: não afirmar. Não dizer quem atacou."
-    },
-    {
-      "origem": "br",
-      "post_relacionado": "",
-      "status": "nova",
-      "data": "2026-12-22",
-      "quadro": "60s",
-      "tipo": "short",
-      "formato": "noticia",
-      "nota": 3.6,
-      "assunto": "Epic Games: jogos misteriosos grátis de Natal (Demonic Mahjong até 22/12) e o que resgatar hoje",
-      "palavra_chave": "epic games jogo grátis hoje",
-      "por_que_em_alta": "'epic games jogos grátis' em alta no Google Trends BR hoje (22/12, 500+), com Estadão, TudoCelular e Eurogamer.pt. Games e preço dão view.",
-      "evidencias": [
-        "https://trends.google.com/trending/rss?geo=BR",
-        "https://store.epicgames.com/pt-BR/free-games"
-      ],
-      "angulo": "Gancho: 'A Epic está dando jogo de graça todo dia até o Natal, e o de hoje some em 24 horas.' Só gravar com a página da Epic aberta no dia (título, prazo).",
-      "fontes": [
-        {
-          "nome": "Epic Games Store",
-          "url": "https://store.epicgames.com/pt-BR/free-games"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://store.epicgames.com/pt-BR/free-games"
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "verificar_antes": "Não consegui confirmar o jogo de hoje nas buscas (resultados de outros dias). Abrir a página oficial antes; sem confirmação, descartar. Pauta de reserva do 60s."
-    },
-    {
-      "origem": "br",
-      "post_relacionado": "",
-      "status": "em_video",
-      "data": "2026-12-22",
-      "quadro": "tutorial",
-      "tipo": "longo",
-      "formato": "tutorial",
-      "nota": 4.4,
-      "assunto": "Como formatar o iPhone antes de vender, dar de presente ou trocar (passo a passo 2026)",
-      "palavra_chave": "como formatar iphone",
-      "por_que_em_alta": "vidIQ: 'como formatar iphone' 83 mil buscas/mês, concorrência 26, nota 74; 'como resetar iphone' 55 mil, conc. 26, nota 72. Época de Natal e troca de aparelho; DougTech tem tutorial de iPhone com 104x a média (vidIQ 20/12).",
-      "evidencias": [
-        "data/vidiq.json (vidIQ): como formatar iphone 83000, concorrência 26, nota 74"
-      ],
-      "angulo": "Resultado primeiro: 'iPhone zerado e seguro para vender em 5 minutos'. Passos: backup, sair do Apple ID e desligar Buscar, Ajustes > Geral > Transferir ou Redefinir > Apagar Conteúdo e Ajustes; erros: pede senha do Apple ID, Bloqueio de Ativação. Para quem não serve: iPhone sem acesso ao Apple ID (caminho de recuperação). Gravação de tela da página de suporte da Apple.",
-      "fontes": [
-        {
-          "nome": "Suporte Apple (Apagar o iPhone)",
-          "url": "https://support.apple.com/pt-br/108931"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://support.apple.com/pt-br (gravação de tela, crédito Apple)"
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "verificar_antes": "Conferir na página oficial os caminhos do iOS atual antes de escrever os passos (o URL do artigo pode ter mudado; ache pela busca no suporte da Apple)."
-    },
-    {
-      "origem": "gringo",
-      "post_relacionado": "",
-      "status": "nova",
-      "data": "2026-12-22",
-      "quadro": "lafora",
-      "tipo": "longo",
-      "formato": "explicador",
-      "nota": 3.8,
-      "assunto": "Celular vai ficar até 30% mais caro em 2027? O que a IDC diz e como não ser pego de surpresa no Brasil",
-      "palavra_chave": "celular mais caro 2027",
-      "por_que_em_alta": "IDC (02/12) prevê preço médio +16,5% em 2027 (US$ 682), embarques de 953 milhões (-12,6%) e altas de 10% a 30% por marca; Android Authority, Android Central, KitGuru, ChannelNews e SCMP cobrem. Fontes divergem sobre quando a memória estabiliza (2028 x meados de 2027).",
-      "evidencias": [
-        "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027",
-        "https://androidauthority.com/idc-report-smartphone-pc-shipments-2027-ram-crisis-3742430",
-        "https://www.androidcentral.com/phones/idc-casts-grim-outlook-on-2027-for-phones-and-android-prices-might-take-a-major-hit"
-      ],
-      "angulo": "Gancho: 'A IDC avisa: celular fica mais caro em 2027. E no Brasil?' Por que (memória disputada pela IA), números da IDC com fonte, o que já subiu aqui (Canaltech sobre PCs e Windows), e 3 alternativas do catálogo que já dá para comprar. Sempre 'previsão', nunca 'vai custar'.",
-      "fontes": [
-        {
-          "nome": "IDC",
-          "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027"
-        },
-        {
-          "nome": "Android Authority",
-          "url": "https://androidauthority.com/idc-report-smartphone-pc-shipments-2027-ram-crisis-3742430"
-        },
-        {
-          "nome": "Android Central",
-          "url": "https://www.androidcentral.com/phones/idc-casts-grim-outlook-on-2027-for-phones-and-android-prices-might-take-a-major-hit"
-        }
-      ],
-      "imagens_oficiais": [
-        "Gráficos nossos (barras de preço médio e embarques)"
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Celulares custo-benefício do catálogo como alternativas para comprar antes da alta."
-      },
-      "criterios_gringo": "1 sim (5+ fontes de fora em 20 dias); 2 sim (afeta o bolso de quem vai trocar de celular); 3 a verificar no YouTube BR; 4 sim (guias de celular do blog). 3 de 4. Para a quinta, 'verificar_antes': abrir a página da IDC e ler os números de lá, não de repetidoras.",
-      "verificar_antes": "Li só resumos de busca. Conferir na IDC: 16,5%, US$ 682, 953 mi e faixa de 10% a 30% (um site trata 30% como alta de preço de celular, outro como teto por marca)."
-    },
-    {
-      "origem": "gringo",
-      "post_relacionado": "",
-      "status": "nova",
-      "data": "2026-12-22",
-      "quadro": "lafora",
-      "tipo": "longo",
-      "formato": "explicador",
-      "nota": 3.0,
-      "assunto": "Huawei Pura X: o celular largo que bomba na busca, e chega ao Brasil?",
-      "palavra_chave": "huawei pura x",
-      "por_que_em_alta": "vidIQ: 'huawei pura x' 223 mil buscas/mês (concorrência 60, nota 64) e 'huawei pura x max' 77 mil (conc. 60, nota 60): termo no limite do critério de concorrência.",
-      "evidencias": [
-        "data/vidiq.json: huawei pura x 223072, concorrência 60, nota 64"
-      ],
-      "angulo": "Gancho: 'O celular de tela larga da Huawei tem 223 mil buscas por mês. Chega aqui? Por quanto?' Só avançar se 2+ fontes de fora de dezembro confirmarem modelo, preço e disponibilidade; nenhuma fonte lida ainda.",
-      "fontes": [
-        {
-          "nome": "Huawei (página oficial a conferir)",
-          "url": "https://consumer.huawei.com/en/phones/"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://consumer.huawei.com/en/phones/ (página oficial, a conferir)"
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "verificar_antes": "Pauta sem nenhuma fonte lida: o roteirista/pesquisador precisa achar notícia recente de GSMArena/Android Authority e checar Anatel/venda no Brasil. Sem isso, descartar."
-    },
-    {
-      "origem": "br",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": ""
-      },
-      "status": "em_video",
-      "data": "2026-12-21",
-      "quadro": "60s",
-      "tipo": "short",
-      "formato": "alerta",
-      "nota": 4.8,
-      "assunto": "Banco Central limita a R$ 7 mil o uso de dinheiro recebido por Pix à noite, fins de semana e feriados (vale a partir de 1/03/2027)",
-      "por_que_em_alta": "3º termo em alta no Google Trends BR hoje ('dinheiro', 500+) com G1 e CNN Brasil cobrindo; anunciada em 18/12. Serviço ao consumidor + golpe, tema que já deu view no canal.",
-      "evidencias": [
-        "https://agenciagbc.com/2026/12/20/banco-central-define-novos-limites-para-transacoes-via-pix-a-noite-finais-de-semana-e-feriados/",
-        "https://diariodopara.com.br/seu-bolso/recebeu-dinheiro-a-noite-bc-cria-limite-para-transferencias-veja-o-que-muda/"
-      ],
-      "angulo": "Gancho: 'Recebeu R$ 10 mil num sábado? Só dá pra usar R$ 7 mil.' Pessoa física R$ 7 mil e empresa não autorizada R$ 30 mil; o excedente libera às 6h do próximo dia útil; pode pedir limite maior com análise de risco. Para frear golpistas que esvaziam a conta rápido. Não confundir com o limite de envio noturno de R$ 1 mil.",
-      "fontes": [
-        {
-          "nome": "Seu Dinheiro",
-          "url": "https://www.seudinheiro.com/2026/empresas/pix-transferencias-e-pagamentos-terao-novas-travas-a-noite-e-nos-fins-de-semana-em-2027-veja-o-que-muda-miql/"
-        },
-        {
-          "nome": "NSC Total",
-          "url": "https://www.nsctotal.com.br/economia/pix-tera-limite-de-r-7-mil-para-movimentacoes-noturnas-com-nova-regra-do-banco-central-veja-quando-comeca"
-        },
-        {
-          "nome": "Rankia",
-          "url": "https://rankia.com.br/pix-limite-7-mil-noite-fim-de-semana-feriado-marco-2027/"
-        },
-        {
-          "nome": "Agência GBC",
-          "url": "https://agenciagbc.com/2026/12/20/banco-central-define-novos-limites-para-transacoes-via-pix-a-noite-finais-de-semana-e-feriados/"
-        },
-        {
-          "nome": "Diário do Pará",
-          "url": "https://diariodopara.com.br/seu-bolso/recebeu-dinheiro-a-noite-bc-cria-limite-para-transferencias-veja-o-que-muda/"
-        }
-      ],
-      "verificar_antes": "Não achei o texto da resolução no site do BC (relatos citam Res. BCB 639 e início em 1/03/2027). Roteirista: conferir no gov.br/bcb e se alcança só Pix ou TED/boleto também (fontes divergem). Se não confirmar, não publicar. [Produtor 25/12: confirmado por busca em Seu Dinheiro, NSC Total, Rankia, Omie, BP Money: Res. BCB 639 de 18/12/2026, vale de 1/03/2027, janela 20h-6h, fins de semana e feriados, R$ 7 mil pessoa fisica/MEI e R$ 30 mil empresa nao autorizada, excedente liberado as 6h do proximo dia util, so vale para dinheiro recebido na janela (saldo anterior fica livre); fontes divergem sobre quem pode elevar o limite (cliente pede x banco libera apos analise): nao afirmar. Texto do BC nao aberto: o roteirista tenta gov.br/bcb; senao citar 'segundo a imprensa'.]",
-      "palavra_chave": "limite pix 7 mil noite"
-    },
-    {
-      "origem": "br",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": ""
-      },
-      "status": "nova",
-      "data": "2026-12-21",
-      "quadro": "tutorial",
-      "tipo": "longo",
-      "formato": "tutorial",
-      "nota": 4.0,
-      "assunto": "Como usar o celular como webcam no OBS (Android e iPhone), passo a passo 2026",
-      "por_que_em_alta": "vidIQ: 'como usar o celular como webcam no obs' 15 mil buscas/mês, concorrência 29, nota 66; 'como colocar a camera do celular no obs' 11,7 mil, concorrência 21, nota 68.",
-      "palavra_chave": "como usar o celular como webcam no obs",
-      "evidencias": [
-        "data/vidiq.json (vidIQ 2026-12-20)"
-      ],
-      "angulo": "Resultado primeiro: câmera do celular no OBS em 5 minutos, de graça. Gravação de tela da página oficial do OBS e do app escolhido; conferir os passos na documentação. Combina com o tutorial de OBS já na fila.",
-      "fontes": [
-        {
-          "nome": "OBS Project",
-          "url": "https://obsproject.com/kb"
-        }
-      ]
-    },
-    {
-      "origem": "br",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": ""
-      },
-      "status": "nova",
-      "data": "2026-12-21",
-      "quadro": "tutorial",
-      "tipo": "longo",
-      "formato": "tutorial",
-      "nota": 3.9,
-      "assunto": "Como criar um grupo de ofertas no WhatsApp (passo a passo 2026)",
-      "por_que_em_alta": "vidIQ: 'como criar grupo de ofertas no whatsapp' 36,9 mil buscas/mês, concorrência 29, nota 69; 'como criar um grupo de promoção no whatsapp' 20,9 mil, concorrência 16, nota 72. Puxa o blog de ofertas.",
-      "palavra_chave": "como criar grupo de ofertas no whatsapp",
-      "evidencias": [
-        "data/vidiq.json (vidIQ 2026-12-20)"
-      ],
-      "angulo": "Mostrar canal x grupo, limite de membros e regras do WhatsApp com a central de ajuda oficial; sem vender, só ensinar. Conferir termos do WhatsApp Business.",
-      "fontes": [
-        {
-          "nome": "Central de Ajuda do WhatsApp",
-          "url": "https://faq.whatsapp.com"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-20",
-      "origem": "br",
-      "tipo": "short",
-      "formato": "curiosidade",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": ""
-      },
-      "status": "nova",
-      "quadro": "historias",
-      "nota": 4.5,
-      "assunto": "Histórias Tech: o bug do milênio (Y2K): o dia 31/12/1999 em que o mundo gastou centenas de bilhões para nada acontecer",
-      "por_que_em_alta": "Virada do ano em 11 dias: o tema volta à conversa todo fim de ano. Evergreen com tensão e final inesperado. Estimativas divergem (US$ 100 bi Senado EUA; US$ 134 bi IDC EUA; ~US$ 300 bi global): usar faixa e citar a fonte de cada número.",
-      "evidencias": [
-        "https://canaltech.com.br/produtos/o-que-foi-o-bug-do-milenio-que-aterrorizou-os-anos-2000/",
-        "https://www.eset.com/br/blog/cultura/bug-do-milenio-o-dia-em-que-o-mundo-temeu-um-colapso-tecnologico/",
-        "https://www.computerworld.com/article/1377517/senate-y2k-fixes-worth-the-billions-spent.html"
-      ],
-      "angulo": "Gancho: 'Em 31/12/1999 o mundo inteiro esperou os computadores quebrarem. Não quebraram.' Auge: anos de medo do ano com 2 dígitos (COBOL). Virada: bilhões gastos em correção e a virada sem incidente grave. Lição: o desastre evitado parece exagero (paradoxo da prevenção). Publicar perto de 27 a 31/12. Imagens: Wikimedia/CC e gráficos nossos, nunca cenas de TV/filme.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/produtos/o-que-foi-o-bug-do-milenio-que-aterrorizou-os-anos-2000/"
-        },
-        {
-          "nome": "ESET Brasil",
-          "url": "https://www.eset.com/br/blog/cultura/bug-do-milenio-o-dia-em-que-o-mundo-temeu-um-colapso-tecnologico/"
-        },
-        {
-          "nome": "Computerworld",
-          "url": "https://www.computerworld.com/article/1377517/senate-y2k-fixes-worth-the-billions-spent.html"
-        }
-      ],
-      "verificar_antes": "Produtor 20/12: reservada para 26 ou 27/12 (fim de semana antes da virada). Usar faixas de custo com a fonte de cada número."
-    },
-    {
-      "data": "2026-12-20",
-      "origem": "br",
-      "tipo": "short",
-      "formato": "curiosidade",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": ""
-      },
-      "status": "em_video",
-      "quadro": "historias",
-      "nota": 4.2,
-      "assunto": "Histórias Tech: a Kodak inventou a câmera digital em 1975 e engavetou (Steve Sasson, dezembro de 1975)",
-      "por_que_em_alta": "Tema clássico de queda (Kodak está na lista do manual) e aniversário de 51 anos em dezembro. Dia exato diverge (9 ou 12/12/1975): dizer só 'dezembro de 1975'. Sensor 100x100 px (0,01 MP) e cerca de 3,6 kg: conferir em IEEE Spectrum e PetaPixel antes de roteirizar.",
-      "evidencias": [
-        "https://spectrum.ieee.org/first-digital-camera-history",
-        "https://petapixel.com/how-steve-sasson-invented-the-digital-camera/",
-        "https://historyofinformation.com/detail.php?entryid=2408"
-      ],
-      "angulo": "Gancho: 'O engenheiro da Kodak que criou a câmera digital ouviu: guarde isso.' Auge: Kodak dona do filme; virada: protótipo de 1975 sem apoio; lição: inovar contra o próprio negócio. Fecha com pergunta ligada a celular. Imagens: Wikimedia/CC e Smithsonian/Kodak oficial com crédito.",
-      "fontes": [
-        {
-          "nome": "IEEE Spectrum",
-          "url": "https://spectrum.ieee.org/first-digital-camera-history"
-        },
-        {
-          "nome": "PetaPixel",
-          "url": "https://petapixel.com/how-steve-sasson-invented-the-digital-camera/"
-        },
-        {
-          "nome": "History of Information",
-          "url": "https://historyofinformation.com/detail.php?entryid=2408"
-        }
-      ],
-      "verificar_antes": "Produtor 20/12: IEEE Spectrum lido (100x100 px, P&B, ~3,6 kg, fita cassete com 30 imagens, 23 s para gravar, ~30 s para ver na TV, executivos não viram mercado, patente 1978). Dizer só dezembro de 1975. Falta 2ª fonte aberta (PetaPixel deu 403; usar History of Information ou Smithsonian) para cada número. Ano da falência da Kodak só com 2 fontes."
-    },
-    {
-      "data": "2026-12-20",
-      "origem": "br",
-      "tipo": "short",
-      "formato": "curiosidade",
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": ""
-      },
-      "status": "nova",
-      "quadro": "historias",
-      "nota": 3.6,
-      "assunto": "Histórias Tech: o episódio de Pokémon que mandou centenas de crianças ao hospital (16/12/1997): como uma tela piscando mudou as regras da TV e dos jogos",
-      "por_que_em_alta": "Aniversário de 29 anos na semana passada (16/12). Número diverge (685 na maioria das fontes, 618 em outra): dizer 'mais de 600 crianças'. Risco: imagens do anime são de terceiros, então usar só gráficos nossos e texto; sem trecho do episódio.",
-      "evidencias": [
-        "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon",
-        "https://kotaku.com/the-banned-pokemon-episode-that-gave-children-seizures-5757570",
-        "https://www.ggrecon.com/articles/experts-explain-pokemon-episode-that-hospitalised-thousands"
-      ],
-      "angulo": "Gancho: 'Uma cena de 4 segundos mandou mais de 600 crianças ao hospital.' Auge: Pokémon no topo no Japão; virada: o flash vermelho e azul, a transmissão única; lição: acessibilidade e aviso de luz piscante hoje em jogos e apps. Confirmar com fonte oficial/imprensa de peso antes.",
-      "fontes": [
-        {
-          "nome": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon"
-        },
-        {
-          "nome": "Kotaku",
-          "url": "https://kotaku.com/the-banned-pokemon-episode-that-gave-children-seizures-5757570"
-        },
-        {
-          "nome": "GGRecon",
-          "url": "https://www.ggrecon.com/articles/experts-explain-pokemon-episode-that-hospitalised-thousands"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-20",
-      "origem": "br",
-      "tipo": "short",
-      "formato": "noticia",
-      "imagens_oficiais": [
-        "https://store.epicgames.com/pt-BR/free-games"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": ""
-      },
-      "status": "nova",
-      "quadro": "60s",
-      "nota": 3.4,
-      "assunto": "Epic Games Store: jogo grátis misterioso e os jogos grátis de Natal",
-      "por_que_em_alta": "'epic games jogo grátis' aparece com 2000+ buscas no Google Trends BR hoje (20/12). Falta confirmar qual jogo e as datas na página oficial da Epic antes do roteiro.",
-      "evidencias": [
-        "https://trends.google.com/trending/rss?geo=BR"
-      ],
-      "angulo": "Gancho: o jogo grátis de hoje na Epic e até quando dá para resgatar. Só publicar com a página da Epic Games Store como fonte.",
-      "fontes": [
-        {
-          "nome": "Epic Games Store",
-          "url": "https://store.epicgames.com/pt-BR/free-games"
-        }
-      ]
-    },
-    {
-      "data": "2026-12-19",
-      "assunto": "Histórias Tech: o primeiro SMS da história (3/12/1992): 'Merry Christmas', enviado a um celular que não conseguia responder",
-      "quadro": "historias",
-      "por_que_em_alta": "Evergreen de Natal (tema sazonal, aniversário de 34 anos em 3/12); nostalgia é pauta que já deu view no canal (Tamagotchi, Orkut); 3 fontes confirmam data e texto da mensagem; vídeo ainda não coberto no canal.",
-      "evidencias": [
-        "https://www.vodafone.com/news/technology/25-anniversary-text-message",
-        "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years",
-        "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
-      ],
-      "angulo": "Gancho: a primeira mensagem de texto do mundo foi um recado de Natal que ninguém pôde responder, porque os celulares da época só recebiam. Auge: Neil Papworth (Sema Group) digita no PC e Richard Jarvis (Vodafone) lê no Orbitel 901; virada: levou anos para virar febre e hoje morreu para o WhatsApp; lição: o recurso 'de bônus' vira o produto. Conferir: cargo de Jarvis e se a 1ª foi 'test' variam entre fontes; usar só o que as 2 fontes primárias confirmam.",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "fontes": [
-        {
-          "nome": "Vodafone (25 anos do SMS)",
-          "url": "https://www.vodafone.com/news/technology/25-anniversary-text-message"
-        },
-        {
-          "nome": "NPR",
-          "url": "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
-        },
-        {
-          "nome": "History.com",
-          "url": "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": ""
-      },
-      "nota": 4,
-      "status": "em_video"
-    },
-    {
-      "data": "2026-12-19",
-      "assunto": "Histórias Tech: Netscape Navigator 1.0 (15/12/1994): o navegador que apresentou a web a milhões e perdeu a guerra para o Internet Explorer",
-      "quadro": "historias",
-      "por_que_em_alta": "Aniversário do mês (15/12); ótimo par com a página da web de 1990 e com o Orkut; mas share de mercado diverge entre fontes: nota menor.",
-      "evidencias": [
-        "https://ebsco.com/research-starters/computer-science/release-netscape-navigator-10",
-        "https://www.techspot.com/article/2077-netscape-navigator/",
-        "https://en.wikipedia.org/wiki/Netscape_Navigator"
-      ],
-      "angulo": "Gancho: um navegador grátis em beta virou o dono da internet em poucos meses e a empresa foi vendida em 1998. Auge: ano de 1994/95, ex-Mosaic, IPO em 1995; virada: Microsoft embutiu o Internet Explorer no Windows; lição: quem controla a porta de entrada vence. ATENÇÃO: participação de mercado varia (75% a 90% conforme a fonte): NÃO usar número de share sem 2 fontes que concordem; usar só datas (lançamento 15/12/1994).",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "fontes": [
-        {
-          "nome": "EBSCO Research Starters",
-          "url": "https://ebsco.com/research-starters/computer-science/release-netscape-navigator-10"
-        },
-        {
-          "nome": "TechSpot",
-          "url": "https://www.techspot.com/article/2077-netscape-navigator/"
-        },
-        {
-          "nome": "Wikipedia (licença livre para fotos/arquivo)",
-          "url": "https://en.wikipedia.org/wiki/Netscape_Navigator"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": ""
-      },
-      "nota": 3,
-      "status": "nova"
-    },
-    {
-      "data": "2026-12-19",
-      "assunto": "Histórias Tech: PlayStation chega ao Japão (3/12/1994): a Sony entra num mercado de Nintendo e Sega depois de ser deixada na mão",
-      "quadro": "historias",
-      "por_que_em_alta": "Games e nostalgia são as pautas que deram views; aniversário de 32 anos em 3/12; só 2 fontes encontradas até aqui, falta 3ª fonte (Sony) para números.",
-      "evidencias": [
-        "https://www.hardware.com.br/noticias/1994-tecnologia-games/amp/",
-        "https://querobolsa.com.br/revista/calendario-dezembro-2026-datas-tecnologia"
-      ],
-      "angulo": "Gancho: a Sony só fez um console porque a Nintendo a abandonou. Auge: 3/12/1994, lançamento no Japão; virada: parceria desfeita com a Nintendo (SNES CD), decisão por CD e 3D; lição: o rejeitado vira rival. Nota: nostalgia de games é pauta forte no canal. Conferir preço/vendas de lançamento em fonte oficial da Sony (playstation.com 'história') e Nintendo Life/IGN antes de gravar.",
-      "formato": "curiosidade",
-      "tipo": "short",
-      "fontes": [
-        {
-          "nome": "Hardware.com.br (1994)",
-          "url": "https://www.hardware.com.br/noticias/1994-tecnologia-games/amp/"
-        },
-        {
-          "nome": "QueroBolsa (calendário tech dezembro)",
-          "url": "https://querobolsa.com.br/revista/calendario-dezembro-2026-datas-tecnologia"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": ""
-      },
-      "nota": 4,
-      "status": "nova"
-    },
-    {
-      "data": "2026-12-19",
-      "assunto": "Como usar o notebook como monitor (segunda tela) no Windows 11 sem cabo e sem comprar nada, passo a passo 2026",
-      "quadro": "tutorial",
-      "palavra_chave": "como usar notebook como monitor",
-      "por_que_em_alta": "Demanda medida (nota 67, concorrência 36), 100% mostrável com gravação de tela; sem repetir os tutoriais de PC já feitos (limpar, controle); liga com o grupo 'notebook' do vidIQ (formatar, limpar, monitor).",
-      "evidencias": [
-        "vidIQ 16/12/2026: termo 'como usar notebook como monitor' 37,8 mil buscas/mês, concorrência 36, nota 67",
-        "vidIQ: 'como usar notebook como segundo monitor' 13,4 mil, concorrência 26, nota 67"
-      ],
-      "angulo": "Resultado primeiro: 'transforme o notebook parado numa segunda tela em 2 minutos'. Passos com gravação de tela das Configurações do Windows 11 (Sistema > Projetar neste PC) e a página oficial de ajuda da Microsoft; erros: mesma rede Wi-Fi, recurso opcional não instalado, placa Wi-Fi sem Miracast; para quem NÃO serve (Windows 10 antigo, Mac).",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "fontes": [
-        {
-          "nome": "Microsoft Suporte (Projetar neste PC) a conferir antes de roteirizar",
-          "url": "https://support.microsoft.com/pt-br"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": ""
-      },
-      "nota": 5,
-      "status": "em_video"
-    },
-    {
-      "data": "2026-12-19",
-      "assunto": "Como espelhar a tela do celular no PC (Android e iPhone) de graça, passo a passo 2026",
-      "quadro": "tutorial",
-      "palavra_chave": "como espelhar a tela do celular no pc",
-      "por_que_em_alta": "Volume alto (41 mil) e termo-irmão com concorrência 40; nota um pouco menor por concorrência 55; alternativa: usar o título 'espelhar o celular no notebook' (nota 61, concorrência 40).",
-      "evidencias": [
-        "vidIQ 16/12/2026: 41,3 mil buscas/mês, concorrência 55, nota 60 (no limite do critério; concorrência acima de 50)",
-        "vidIQ: 'como espelhar o celular no notebook' 15,5 mil, concorrência 40, nota 61"
-      ],
-      "angulo": "Resultado primeiro: ver o celular numa janela do PC em 3 minutos. Opções: Windows 11 'Vincular ao celular/Link to Windows' (Microsoft), Projetar neste PC (Miracast) e cabo USB; para iPhone, limites reais (o que a Apple permite). Erros: Wi-Fi diferente, driver, permissão. Cuidado: confirmar o passo atual na página oficial da Microsoft/Samsung (o recurso mudou de nome ao longo dos anos).",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "fontes": [
-        {
-          "nome": "Microsoft Suporte (a conferir)",
-          "url": "https://support.microsoft.com/pt-br"
-        },
-        {
-          "nome": "Samsung Suporte Brasil (espelhamento)",
-          "url": "https://www.samsung.com/br/support/"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": ""
-      },
-      "nota": 4,
-      "status": "nova"
-    },
-    {
-      "data": "2026-12-18",
-      "origem": "brasil",
-      "tipo": "short",
-      "quadro": "60s",
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "nova",
-      "imagens_oficiais": [
-        "https://store.steampowered.com (print/gravação de tela da loja, crédito Valve/Steam)"
-      ],
-      "formato": "noticia",
-      "nota": 4.3,
-      "palavra_chave": "steam winter sale 2026",
-      "assunto": "Steam Winter Sale 2026 começou ontem (17/12) e vai até 4/01: o que já está barato em reais",
-      "por_que_em_alta": "Oficina da Net (17/12) lista 5 jogos abaixo de R$ 25 (Astroneer R$ 8,89, Icarus R$ 10,99, AC Valhalla R$ 19,99); datas confirmadas por SteamDB, ComicBook e calendário Steamworks (17/12 a 04/01/2027). Games e preço é pauta que já deu view; sem dado vidIQ (nota menor). Prazo de 18 dias: serve hoje ou no fim de semana.",
-      "evidencias": [
-        "https://www.oficinadanet.com.br/steam/74974-steam-winter-sale-comeca-hoje",
-        "https://steamdb.com/en/steam/steam-winter-sale-2026"
-      ],
-      "angulo": "Gancho: 'A Steam abriu a liquidação de fim de ano e tem jogo por menos de R$ 10.' Abrir com a barra de preços (de/por), 3 jogos mais baratos, aviso para conferir o preço na loja (muda por região e hora) e o prazo (até 4/01, 15h de Brasília). Comentário seco: a pilha de jogos não jogados agradece.",
-      "fontes": [
-        {
-          "nome": "Steam (loja oficial, ofertas)",
-          "url": "https://store.steampowered.com/specials"
-        },
-        {
-          "nome": "Oficina da Net",
-          "url": "https://www.oficinadanet.com.br/steam/74974-steam-winter-sale-comeca-hoje"
-        },
-        {
-          "nome": "SteamDB",
-          "url": "https://steamdb.com/en/steam/steam-winter-sale-2026"
-        }
-      ],
-      "verificar_antes": "Preços do Oficina eram das ofertas ANTES da abertura (acabavam às 15h do dia 17): abrir a loja Steam e usar só preços lidos hoje, com data e hora. Não citar preço sem conferir."
-    },
-    {
-      "data": "2026-12-18",
-      "origem": "brasil",
-      "tipo": "short",
-      "quadro": "60s",
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "em_video",
-      "imagens_oficiais": [
-        "https://www.rockstargames.com/VI (crédito Divulgação/Rockstar Games)"
-      ],
-      "formato": "curiosidade",
-      "nota": 4.1,
-      "palavra_chave": "gta 6 speedrun recorde",
-      "assunto": "GTA 6 zerado em 21h38 no PS5: o recorde de speedrun contra as 80 horas que a Rockstar levou",
-      "por_que_em_alta": "Oficina da Net (17/12), Critical Hits, EGW e VGTimes noticiam o recorde Any% de EBen, registrado em 16/12. GTA 6 é o assunto que mais deu view no canal e nas buscas do Brasil; o jogo saiu em 19/11.",
-      "evidencias": [
-        "https://www.oficinadanet.com.br/games/74982-gta6-zerado-21horas",
-        "https://criticalhits.com.br/games/speedrun-de-gta-6-termina-em-21-horas-e-38-minutos/"
-      ],
-      "angulo": "Gancho: 'Zeraram o GTA 6 em menos de 22 horas, e a Rockstar levou 80.' Barras 21h38 x 24h41 (recorde anterior) x 80 h (chefe da Rockstar North ao NYT), em PS5 base. Um fato, sem ensinar glitch. Comentário seco: o sono é opcional.",
-      "fontes": [
-        {
-          "nome": "Oficina da Net",
-          "url": "https://www.oficinadanet.com.br/games/74982-gta6-zerado-21horas"
-        },
-        {
-          "nome": "Critical Hits",
-          "url": "https://criticalhits.com.br/games/speedrun-de-gta-6-termina-em-21-horas-e-38-minutos/"
-        },
-        {
-          "nome": "Speedrun.com (placar oficial)",
-          "url": "https://www.speedrun.com/"
-        }
-      ],
-      "verificar_antes": "Fontes divergem nos segundos (21:38:06 Oficina/VGTimes x 21:38:14 EGW): dizer '21 horas e 38 minutos'. Abrir o placar no Speedrun.com para confirmar tempo e data. Um relato diz que o site ainda definia regras de submissão: checar. A frase das 80 h vem do NYT via Oficina: confirmar ou atribuir ('segundo o NYT'). Ignorar a corrida de 39 h não reconhecida."
-    },
-    {
-      "data": "2026-12-18",
-      "origem": "brasil",
-      "tipo": "short",
-      "quadro": "60s",
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "nova",
-      "imagens_oficiais": [
-        "https://www.gov.br/receitafederal (crédito Divulgação/Receita Federal)"
-      ],
-      "formato": "alerta",
-      "nota": 4.0,
-      "palavra_chave": "pix taxado 2027",
-      "assunto": "'Pix vai ser taxado em 2027?' O boato voltou: o que a Receita realmente disse e o golpe que vem junto",
-      "por_que_em_alta": "'pix' é o termo de tecnologia em alta no Google Trends BR hoje (18/12, 10 mil+), com reportagem sobre a fake news da taxação em 2027 (A Gazeta) e o iG sobre regras do BC para 2027. Receita nega (TecMundo, Canaltech, Aos Fatos). Serviço ao consumidor/golpe é tema que já deu view.",
-      "evidencias": [
-        "https://trends.google.com/trending/rss?geo=BR",
-        "https://www.tecmundo.com.br/mercado/409887-receita-federal-desmente-novos-boatos-sobre-taxacao-do-pix.htm",
-        "https://www.aosfatos.org/noticias/nao-e-verdade-que-nova-norma-da-receita-federal-abre-brecha-para-taxacao-do-pix/"
-      ],
-      "angulo": "Gancho: 'Dizem que o Pix vai ser taxado em 2027. A Receita já respondeu.' O que é o boato (leitura errada da IN 2.278/2025, dados acima de R$ 5 mil), o que a Receita diz (Pix não gera tributo sozinho, não recebe dados individuais), e o golpe do falso 'imposto do Pix' (nunca pague boleto ou link recebido por mensagem).",
-      "fontes": [
-        {
-          "nome": "Receita Federal (gov.br)",
-          "url": "https://www.gov.br/receitafederal/pt-br"
-        },
-        {
-          "nome": "TecMundo",
-          "url": "https://www.tecmundo.com.br/mercado/409887-receita-federal-desmente-novos-boatos-sobre-taxacao-do-pix.htm"
-        },
-        {
-          "nome": "Aos Fatos",
-          "url": "https://www.aosfatos.org/noticias/nao-e-verdade-que-nova-norma-da-receita-federal-abre-brecha-para-taxacao-do-pix/"
-        }
-      ],
-      "verificar_antes": "Não achei nota oficial da Receita/BC datada de dezembro/2026: abrir a nota no gov.br e a matéria da Gazeta citada no Trends. Sem nota oficial, tratar como 'desmentido recorrente' com data da nota. Não afirmar mudanças do Pix em 2027 sem ler o BC. Pauta diferente da do vazamento de chaves (17/12, descartada)."
-    },
-    {
-      "data": "2026-12-18",
-      "origem": "brasil",
-      "tipo": "short",
-      "quadro": "60s",
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "nova",
-      "imagens_oficiais": [
-        "https://www.apple.com/br/ios/ (crédito Divulgação/Apple)"
-      ],
-      "formato": "alerta",
-      "nota": 3.8,
-      "palavra_chave": "atualizar iphone ios 27.3",
-      "assunto": "Atualize o iPhone: o iOS 27.3 corrige falha que deixava outro app ver o que você digita em campo de senha",
-      "por_que_em_alta": "Oficina da Net (17/12) cobre a correção da Apple (CVE-2026-145401, componente BackBoardServices, mais de 100 falhas no pacote); vale para iPhone 11 em diante. Alerta de segurança com ação clara, tipo serviço ao consumidor.",
-      "evidencias": [
-        "https://www.oficinadanet.com.br/apple/74958-apple-corrige-falha-poderia-expor-senhas",
-        "https://support.apple.com/en-ca/150141"
-      ],
-      "angulo": "Gancho: 'Seu iPhone podia entregar a senha que você digita. A Apple já corrigiu.' O que era (app sem permissão especial gravando toques em campo de senha), como atualizar (Ajustes > Geral > Atualização de Software) e por que trocar senhas salvas. Sem dizer que alguém foi atacado (a Apple não disse).",
-      "fontes": [
-        {
-          "nome": "Apple (notas de segurança do iOS 27.3)",
-          "url": "https://support.apple.com/en-ca/150141"
-        },
-        {
-          "nome": "Oficina da Net",
-          "url": "https://www.oficinadanet.com.br/apple/74958-apple-corrige-falha-poderia-expor-senhas"
-        }
-      ],
-      "verificar_antes": "Só uma matéria lida (Oficina da Net): abrir a página de segurança da Apple e conferir CVE, versão (iOS 27.3), aparelhos compatíveis e se há exploração conhecida. Sem 2ª fonte ou nota Apple, descartar."
-    },
-    {
-      "data": "2026-12-17",
-      "tipo": "short",
-      "quadro": "60s",
-      "post_relacionado": "",
-      "status": "descartada",
-      "origem": "brasil",
-      "formato": "noticia",
-      "nota": 4.0,
-      "assunto": "Muse, a IA da Meta, ganha modo de voz em português no Brasil, com 19 vozes, a partir de hoje no app",
-      "palavra_chave": "muse meta voz português",
-      "por_que_em_alta": "Canaltech publicou ontem (16/12, 18h03) e a matéria é destaque da home hoje (17/12). O Muse chegou ao Brasil em 03/12 só em texto (Meta Brasil); a voz estava só nos EUA desde 05/11. Efeito direto: milhões de usuários de WhatsApp/Instagram. Termo sem dado no vidIQ: nota menor.",
-      "evidencias": [
-        "https://canaltech.com.br/inteligencia-artificial/muse-da-meta-vai-conversar-por-voz-em-portugues-e-reagir-em-tempo-real/",
-        "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/"
-      ],
-      "angulo": "Gancho: 'A IA da Meta agora fala português com você, de graça.' (conferir se é grátis na página da Meta). O que mudou (voz, 19 vozes, mascote que reage), como ativar (ícone de telefone no canto superior direito do app) e onde aparece (WhatsApp, Instagram, Facebook). Comentário seco sobre o microfone aberto. Tratar tudo como 'segundo a Meta'.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/inteligencia-artificial/muse-da-meta-vai-conversar-por-voz-em-portugues-e-reagir-em-tempo-real/"
-        },
-        {
-          "nome": "Meta Brasil (Muse chega ao Brasil, 03/12)",
-          "url": "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/ (crédito Divulgação/Meta)"
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "verificar_antes": "Só o Canaltech (sem fonte externa) afirma voz em português e 19 vozes; o roteirista deve achar o comunicado da Meta ou 2ª fonte antes de gravar. Minha busca não achou aviso oficial de voz em português. Não afirmar gratuidade nem disponibilidade em WhatsApp para voz sem conferir. [Produtor 17/12: sem 2ª fonte/nota oficial; descartada.]"
-    },
-    {
-      "data": "2026-12-17",
-      "tipo": "short",
-      "quadro": "60s",
-      "post_relacionado": "",
-      "status": "descartada",
-      "origem": "brasil",
-      "formato": "alerta",
-      "nota": 3.9,
-      "assunto": "Banco Central avisa de incidente com dados de chaves Pix expostos em sistema do MP do Paraná; senhas e saldos não foram afetados",
-      "palavra_chave": "vazamento chave pix",
-      "por_que_em_alta": "'banco central' está entre as buscas em alta do Google Trends BR hoje (17/12, 100+) com manchetes de G1, CNN Brasil e nota do MPPR. Pix e golpe é serviço ao consumidor, tema que já deu view no canal.",
-      "evidencias": [
-        "https://trends.google.com/trending/rss?geo=BR"
-      ],
-      "angulo": "Gancho: 'Dados de chaves Pix vazaram de novo: o que o Banco Central diz que NÃO foi exposto.' O que foi (cadastro, não senha nem saldo), a regra do BC (nem BC nem MP vão contatar por SMS, ligação ou e-mail) e o que fazer contra golpe de falso aviso. Tratar números só depois de ler a nota oficial.",
-      "fontes": [
-        {
-          "nome": "G1 (via Google Trends BR, 17/12)",
-          "url": "https://trends.google.com/trending/rss?geo=BR"
-        },
-        {
-          "nome": "Banco Central, comunicados de incidentes Pix",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/pix"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.bcb.gov.br/ (crédito Divulgação/Banco Central)"
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "verificar_antes": "Só vi as MANCHETES do Trends (G1, CNN Brasil, MPPR); minhas buscas não acharam a matéria nem o comunicado do BC sobre o Paraná. Abrir a nota do BC (lista 'BC comunica ocorrência Pix') e a do MPPR para número de chaves, data e dados expostos. Se não houver nota oficial, descartar. Orientação 'BC não entra em contato' vem de comunicados de casos anteriores: conferir se vale neste. [Produtor 17/12: sem 2ª fonte/nota oficial; descartada.]"
-    },
-    {
-      "data": "2026-12-17",
-      "tipo": "longo",
-      "quadro": "lafora",
-      "post_relacionado": "",
-      "status": "em_video",
-      "origem": "gringo",
-      "formato": "explicador",
-      "nota": 3.5,
-      "assunto": "A bateria chinesa que 'carrega em 36 segundos' (Eve Energy, 100C): o que é verdade, e chega ao carro do brasileiro?",
-      "palavra_chave": "bateria carrega em 36 segundos",
-      "por_que_em_alta": "Eve Energy (fornecedora da BMW, segundo CarNewsChina) apresentou a célula 100C em 09/12; Electrek (09/12), electrive (10/12), Digital Trends, Notebookcheck, Interesting Engineering e CarNewsChina cobrem, e o Canaltech (16/12) é destaque na home. Carro elétrico chinês é tema que vem dando view nos Shorts de referência do vidIQ (BYD, 184 mil views).",
-      "evidencias": [
-        "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/",
-        "https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/",
-        "https://carnewschina.com/2026/12/09/bmw-supplier-eve-energy-reveals-the-impossible-100c-battery-that-can-be-fully-charged-in-36-seconds/",
-        "https://canaltech.com.br/carros/fabricante-chinesa-cria-bateria-que-recarrega-carro-eletrico-em-menos-de-1-minuto/"
-      ],
-      "angulo": "Gancho: 'Uma fabricante chinesa diz que carrega um carro elétrico em 36 segundos. A conta fecha, mas tem pegadinha.' 100C = 1 hora dividida por 100 = 36 s (conta teórica, não teste); célula de corrida (motorsport), sem teste independente; comparação com CATL Shenxing 3 (10% a 80% em 3 min 44 s, 15C de pico) e com a recarga real no Brasil. Resposta ao brasileiro: não, é célula de corrida, sem previsão de carro de rua. Alternativas do catálogo só se houver (power bank/carregador rápido).",
-      "fontes": [
-        {
-          "nome": "Electrek",
-          "url": "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/"
-        },
-        {
-          "nome": "electrive",
-          "url": "https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/"
-        },
-        {
-          "nome": "CarNewsChina",
-          "url": "https://carnewschina.com/2026/12/09/bmw-supplier-eve-energy-reveals-the-impossible-100c-battery-that-can-be-fully-charged-in-36-seconds/"
-        },
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/carros/fabricante-chinesa-cria-bateria-que-recarrega-carro-eletrico-em-menos-de-1-minuto/"
-        }
-      ],
-      "imagens_oficiais": [
-        "Gráficos nossos (conta 100C e barras de tempo de recarga); fotos só com licença livre ou página oficial da Eve Energy"
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Carregador/power bank de carga rápida do catálogo, se houver; senão sem produto."
-      },
-      "criterios_gringo": "1 sim (4+ fontes de fora em 8 dias); 2 parcial (afeta o futuro do carro elétrico, não dá para comprar); 3 parcial (Canaltech cobriu em texto; vídeo BR a verificar); 4 não. 2 a 3 de 4: pauta de reserva, aceitável pelo Lá Fora desta quinta se nenhuma melhor aparecer.",
-      "verificar_antes": "Li só resumos de busca e o Canaltech. Os 36 s são conta teórica da taxa 100C anunciada pela empresa (WeChat), sem teste independente; a ligação com a BMW e a Mercedes F1 é de 'fontes do setor' sem confirmação: NÃO afirmar. Abrir o Electrek e o electrive para os dados da célula (espessura do eletrodo, uso em motorsport). Atenção: a imagem do Canaltech vem com crédito Nyobolt, empresa diferente; não misturar. Alternativa mais forte para o Brasil: 'Xiaomi 18 padrão' (nova de 14/12, nota 3.0, com post no blog)."
-    },
-    {
-      "data": "2026-12-16",
-      "tipo": "short",
-      "quadro": "60s",
-      "post_relacionado": "",
-      "status": "em_video",
-      "origem": "brasil",
-      "formato": "alerta",
-      "nota": 4.1,
-      "assunto": "HBO Max fica mais cara no Brasil: Básico vai a R$ 36,90, Standard a R$ 51,90 e Platinum a R$ 66,90, às vésperas da série de Harry Potter",
-      "palavra_chave": "hbo max aumento de preço",
-      "por_que_em_alta": "Canaltech publicou ontem (15/12, 16h35) o reajuste; novos valores já valem para novas assinaturas e, para quem já assina, a partir de janeiro de 2027. Serviço ao consumidor/preço é pauta que já deu view no canal; streaming mais caro afeta milhões. Sem dado vidIQ: nota menor.",
-      "evidencias": [
-        "https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/"
-      ],
-      "angulo": "Gancho: 'A HBO Max subiu o preço e quem já assina paga mais a partir de janeiro.' Tabela antes x depois dos 3 planos (barras), quando começa a valer para cada público, e o que fazer (conferir o plano, anual x mensal). Comentário seco: o bruxo cobra por mês. Preço sempre com data e fonte.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/"
-        },
-        {
-          "nome": "Central de ajuda HBO Max Brasil (planos e preços, oficial, lida em 16/12/2026)",
-          "url": "https://help.hbomax.com/br-pt/Answer/Detail/000002547"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.hbomax.com/br (crédito Divulgação/HBO Max)"
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "verificar_antes": "CONFIRMADO em 16/12 na Central de ajuda oficial (help.hbomax.com/br-pt/Answer/Detail/000002547): Básico R$ 36,90 (anual R$ 334,80), Standard R$ 51,90 (R$ 466,80), Platinum R$ 66,90 (R$ 598,80); aumento para novas assinaturas em 15/12/2026; quem já assina paga o novo valor na primeira cobrança a partir de 14/01/2027; quem tem promoção só sobe quando ela acabar. Anteriores: 29,90/44,90/55,90 (Olhar Digital, ago/2025). A página diz 'países selecionados' sem listar o Brasil, mas os valores são em R$ no site br-pt. NÃO afirmar data de estreia de Harry Potter."
-    },
-    {
-      "data": "2026-12-16",
-      "tipo": "short",
-      "quadro": "60s",
-      "post_relacionado": "",
-      "status": "em_video",
-      "origem": "brasil",
-      "formato": "explicador",
-      "nota": 3.7,
-      "assunto": "ChatGPT agora liga o raciocínio avançado sozinho e isso gasta a cota do plano Plus: como desligar",
-      "palavra_chave": "chatgpt plus limite",
-      "por_que_em_alta": "Canaltech (15/12, 15h30) é o destaque do portal: OpenAI unificou as abas Chat e Work (liberação desde 14/12) e usuários relatam cota acabando mais rápido desde 07/12. Efeito direto no bolso de quem paga. Referência vidIQ não verificada: termo sem dado.",
-      "evidencias": [
-        "https://canaltech.com.br/inteligencia-artificial/chatgpt-volta-a-ativar-raciocinio-avancado-sozinho-e-consome-limite-do-plano-plus/",
-        "https://help.openai.com/pt-br/articles/12003714-chatgpt-business-models-and-limits"
-      ],
-      "angulo": "Gancho: 'Seu ChatGPT pode estar gastando o seu limite sem você pedir.' O que mudou, o que conta na cota (raciocínio, imagem, voz) e o que não conta (chat Instant), e o caminho Configurações > Geral > desligar 'Inteligência superior'.",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-volta-a-ativar-raciocinio-avancado-sozinho-e-consome-limite-do-plano-plus/"
-        },
-        {
-          "nome": "OpenAI Central de Ajuda (limites)",
-          "url": "https://help.openai.com/pt-br/articles/12003714-chatgpt-business-models-and-limits"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://chatgpt.com/pt-BR/plans/plus/ (crédito Divulgação/OpenAI)"
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "verificar_antes": "Abrir a ajuda da OpenAI e o ChatGPT para confirmar o nome exato da opção ('Inteligência superior'/'Higher Intelligence') e o caminho do menu. Relato de cota acabando vem de fórum de usuários citado pelo Canaltech: tratar como relato, não como fato. Não citar nome de modelo (GPT-6.3 Astra) sem 2ª fonte; minha busca mostrou nomes de modelo diferentes. Não afirmar que a OpenAI reduziu a cota."
-    },
-    {
-      "data": "2026-12-16",
-      "tipo": "short",
-      "quadro": "60s",
-      "post_relacionado": "",
-      "status": "nova",
-      "origem": "brasil",
-      "formato": "noticia",
-      "nota": 3.3,
-      "assunto": "A 'Starlink chinesa' (SpaceSail) atrasa a chegada ao Brasil: Telebras diz que ainda não está pronta; prazo pode chegar a 2 anos",
-      "palavra_chave": "starlink chinesa brasil",
-      "por_que_em_alta": "Canaltech (15/12) com base em Bloomberg Línea/Telebras: SpaceSail tem 274 satélites contra meta de 324 em 2026 e autorização da Anatel desde fev/2026 (até 2 anos para operar). Starlink tem mais de 11 mil satélites e 13 milhões de clientes (segundo a matéria). Nicho: internet por satélite no Brasil.",
-      "evidencias": [
-        "https://canaltech.com.br/telecom/elon-musk-agradece-starlink-chinesa-atrasa-chegada-ao-mercado-brasileiro/"
-      ],
-      "angulo": "Gancho: 'A rival chinesa da Starlink tinha data para chegar ao Brasil e atrasou.' 274 de 324 satélites, antena já certificada pela Anatel mas sem venda, e o que isso muda hoje: nada, a Starlink segue sozinha (planos de R$ 49 a R$ 619 segundo o Canaltech).",
-      "fontes": [
-        {
-          "nome": "Canaltech",
-          "url": "https://canaltech.com.br/telecom/elon-musk-agradece-starlink-chinesa-atrasa-chegada-ao-mercado-brasileiro/"
-        },
-        {
-          "nome": "Bloomberg Línea (citada pelo Canaltech, localizar)",
-          "url": "https://www.bloomberglinea.com.br/"
-        }
-      ],
-      "imagens_oficiais": [
-        "Wikimedia Commons (satélite/foguete, conferir licença) ou gráfico nosso"
-      ],
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "verificar_antes": "Só li o Canaltech; achar a matéria original da Bloomberg Línea ou 2ª fonte e a nota da Anatel (autorização fev/2026). Manchete cita Elon Musk 'agradece': não usar sem ler. Números de satélites e de planos vêm só do Canaltech. Público menor: serve como reserva se HBO Max não fechar."
-    },
-    {
-      "data": "2026-12-15",
-      "origem": "brasil",
-      "quadro": "60s",
-      "formato": "alerta",
-      "tipo": "short",
-      "nota": 3.8,
-      "assunto": "Anatel Protege: você vai poder bloquear novas linhas de celular no seu CPF pelo gov.br (minuta circula entre as operadoras, regulamento previsto para janeiro de 2027)",
-      "palavra_chave": "bloquear linha de celular no cpf",
-      "por_que_em_alta": "Mobile Time (04/12) revelou a minuta; Anatel debateu com as operadoras em 11/12. Cai na pauta de serviço ao consumidor/golpe que mais deu view no canal; irmão do BC Protege+ (bloqueio de contas, dez/2025). Sem dado vidIQ direto: nota menor.",
-      "evidencias": [
-        "https://mobiletime.com.br/noticias/04/12/2026/anatel-protege-90-dias",
-        "https://teletime.com.br/04/09/2026/anatel-protege-cpf/"
-      ],
-      "angulo": "Gancho: 'Dá para abrir uma linha de celular no seu nome sem você saber. A Anatel quer um botão para travar isso.' O que é, login gov.br prata/ouro, 90 dias para as operadoras, e o que fazer HOJE (BC Protege+). Tratar como proposta, nunca como regra em vigor.",
-      "fontes": [
-        {
-          "nome": "Mobile Time",
-          "url": "https://mobiletime.com.br/noticias/04/12/2026/anatel-protege-90-dias"
-        },
-        {
-          "nome": "TeleTime",
-          "url": "https://teletime.com.br/04/09/2026/anatel-protege-cpf/"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.gov.br/anatel (crédito Divulgação/Anatel)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "em_video",
-      "verificar_antes": "Confirmar na Anatel/Mobile Time se a minuta mudou após a reunião de 11/12; não afirmar data de vigência."
-    },
-    {
-      "data": "2026-12-15",
-      "origem": "brasil",
-      "quadro": "tutorial",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "nota": 4.3,
-      "assunto": "Como formatar celular Samsung (restaurar o padrão de fábrica) sem perder fotos e contas, passo a passo 2026",
-      "palavra_chave": "como formatar celular samsung",
-      "por_que_em_alta": "vidIQ: 12 mil buscas/mês, concorrência 36, nota 62. Tutorial de celular, evergreen, que dá para mostrar na página oficial de ajuda da Samsung. Alternativa à pauta 'limpar PC' (mais buscas, mas concorrência 49).",
-      "evidencias": [
-        "data/vidiq.json: como formatar celular samsung",
-        "https://www.samsung.com/br/support/"
-      ],
-      "angulo": "Resultado primeiro: 'Em 5 minutos seu Galaxy volta ao zero, e você não perde nada se fizer o backup antes.' Backup (Samsung Cloud/Google), reset em Configurações > Gerenciamento geral, remover contas antes (FRP), erros comuns.",
-      "fontes": [
-        {
-          "nome": "Suporte Samsung Brasil",
-          "url": "https://www.samsung.com/br/support/"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.samsung.com/br/support/ (gravação de tela, crédito Samsung)"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "Editorial puro."
-      },
-      "status": "nova",
-      "verificar_antes": "Conferir caminhos do menu na página oficial (One UI atual) antes de escrever os passos."
-    },
-    {
-      "data": "2026-12-14",
-      "assunto": "GTA 6 no PC: a Take-Two citou um 'lançamento comercial' em pedidos ao GitHub e 7.855 repositórios de portes piratas caíram, mas não há versão oficial nem data",
-      "por_que_em_alta": "'gta vi' está entre as buscas em alta do Google Trends BR hoje (14/12); vídeo 'GTA VI NO PC' de canal pequeno fez 26 mil views (49x a média, vidIQ 09/12); 'como jogar gta no pc' tem 410 mil buscas/mês no vidIQ (concorrência 41)",
-      "evidencias": [
-        "https://www.mixvale.com.br/2026/12/03/gta-6-on-pc-take-two-interactive-cites-a-commercial-release-in-github/",
-        "https://trends.google.com/trending/rss?geo=BR",
-        "vidIQ: 'como jogar gta no pc' 410 mil buscas/mês, concorrência 41"
-      ],
-      "angulo": "'Seu GTA 6 no PC não existe ainda': o que a Take-Two disse de verdade (só cita lançamento comercial futuro, sem data), por que os 'GTA 6 PC' do YouTube são porte pirata/golpe e o que fazer hoje. ATENÇÃO: só gravar se o roteirista achar 2ª fonte confiável (só a Mix Vale foi lida) e tratar o relatório de 1T/2027 como rumor.",
-      "formato": "alerta",
-      "tipo": "short",
-      "quadro": "60s",
-      "fontes": [
-        {
-          "nome": "Mix Vale (resumo dos pedidos DMCA da Take-Two ao GitHub, 01/12)",
-          "url": "https://www.mixvale.com.br/2026/12/03/gta-6-on-pc-take-two-interactive-cites-a-commercial-release-in-github/"
-        },
-        {
-          "nome": "GamesRadar",
-          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"
-        },
-        {
-          "nome": "Notebookcheck",
-          "url": "https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html"
-        },
-        {
-          "nome": "TweakTown",
-          "url": "https://tweaktown.com/news/115044/take-two-is-playing-whack-a-mole-with-gta-6-pc-ports-and-it-just-swung-its-biggest-hammer-yet"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.rockstargames.com/VI"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": ""
-      },
-      "nota": 4,
-      "status": "em_video",
-      "verificar_antes": "14/12 Produtor: 2a fonte confirmada (GamesRadar, Notebookcheck, TweakTown, Hypebeast). Contagem diverge (7.855 Mix Vale; ~7.800 em 11 notificacoes TweakTown/Notebookcheck; GamesRadar 11 avisos, games.gg 10): dizer 'mais de 7 mil repositorios'. Rockstar/Take-Two NAO anunciaram PC; a frase 'commercial release' esta nos avisos, nao e confirmacao de versao PC. Relatorio de 1T/2027 = rumor, nao citar como fato."
-    },
-    {
-      "data": "2026-12-14",
-      "assunto": "Xiaomi 18 (versão base) estreou na China por 5.499 yuan: chega ao Brasil e por quanto?",
-      "por_que_em_alta": "Lançado em 10/12 na China (Gizmochina, GCN, BornCity noticiam); Xiaomi 18 Pro e Pro Max já viraram vídeo nosso, e o público BR tem procurado a linha; sem anúncio global do modelo base",
-      "evidencias": [
-        "https://gcn.com/xiaomi-18-launches-china-flagship/23906/",
-        "https://borncity.com/news/xiaomi-18-kostet-in-china-5-499-yuan-deutschlandstart-bleibt-offen/",
-        "https://gizmochina.com/2026/11/29/xiaomi-18-release-date-price-specs-and-everything-we-know/"
-      ],
-      "angulo": "O Xiaomi 18 'normal' custa 5.499 yuan na China e a Xiaomi não prometeu versão global: o que a Pro Max do Brasil (janeiro) diz sobre ele chegar. Confirmar câmeras (Leica 200 MP segundo Oficina da Net) e bateria na página oficial antes de gravar. Cotação do yuan com data, sempre 'estimativa'.",
-      "formato": "comparativo",
-      "tipo": "longo",
-      "quadro": "lafora",
-      "origem": "gringo",
-      "fontes": [
-        {
-          "nome": "Xiaomi (página oficial do produto)",
-          "url": "https://www.mi.com/global/"
-        },
-        {
-          "nome": "GCN",
-          "url": "https://gcn.com/xiaomi-18-launches-china-flagship/23906/"
-        },
-        {
-          "nome": "BornCity",
-          "url": "https://borncity.com/news/xiaomi-18-kostet-in-china-5-499-yuan-deutschlandstart-bleibt-offen/"
-        }
-      ],
-      "imagens_oficiais": [
-        "https://www.mi.com/global/"
-      ],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": "alternativas do catálogo Xiaomi/Samsung na faixa premium, se existirem"
-      },
-      "nota": 3,
-      "status": "nova",
-      "vidiq": "termo sem dado no vidIQ; nota menor"
-    },
-    {
-      "data": "2026-12-14",
-      "assunto": "Como transferir conversas do WhatsApp do Android para o iPhone (e o contrário), passo a passo 2026",
-      "por_que_em_alta": "Fim de ano é época de troca de celular e presente; vidIQ: 14,8 mil buscas/mês, concorrência 43, nota 60. Nosso tutorial de WhatsApp (vários números no iOS) teve CTR 4,7%, o dobro do canal",
-      "evidencias": [
-        "vidIQ: 'como transferir conversas do whatsapp do android para iphone' 14.821 buscas/mês, concorrência 43, nota 60"
-      ],
-      "angulo": "'Trocou de celular sem perder nenhuma conversa': mostrar o caminho oficial (Mover para iOS / página de ajuda do WhatsApp) e os 3 erros que fazem o backup falhar. Conferir passos na página oficial da Apple e do WhatsApp.",
-      "formato": "tutorial",
-      "tipo": "longo",
-      "quadro": "tutorial",
-      "palavra_chave": "como transferir conversas do whatsapp do android para iphone",
-      "fontes": [
-        {
-          "nome": "Central de Ajuda do WhatsApp",
-          "url": "https://faq.whatsapp.com/"
-        },
-        {
-          "nome": "Suporte Apple",
-          "url": "https://support.apple.com/pt-br"
-        }
-      ],
-      "imagens_oficiais": [],
-      "post_relacionado": "",
-      "produto": {
-        "id": "",
-        "como_encaixa": ""
-      },
-      "nota": 3,
-      "status": "nova"
+     "nome": "Oficina da Net",
+     "url": "https://www.oficinadanet.com.br/hbo-max/75133-harry-potter-estreia-natal-hbo-max"
     }
-  ]
+   ],
+   "verificar_antes": "Confirmar calendário no site oficial da HBO Max; sem fonte oficial aberta nesta rodada."
+  },
+  {
+   "origem": "br",
+   "post_relacionado": "",
+   "status": "nova",
+   "data": "2026-12-25",
+   "imagens_oficiais": [],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "guia",
+   "nota": 3.8,
+   "assunto": "Ganhou celular novo no Natal? Os 5 ajustes de segurança para fazer antes de instalar qualquer app",
+   "palavra_chave": "como configurar celular novo",
+   "por_que_em_alta": "Pico sazonal pós-Natal: busca por 'como configurar celular novo' retorna só guias de configuração (Canaltech, Showmetech, TecMundo); serviço ao consumidor, tipo de pauta que já deu view no canal. Sem dado vidIQ; Google Trends BR de hoje sem tecnologia no topo.",
+   "evidencias": [
+    "https://canaltech.com.br/android/como-configurar-seu-celular-android-novo/",
+    "https://www.showmetech.com.br/veja-como-configurar-seu-smartphone-android-novo/"
+   ],
+   "angulo": "Gancho: 'Ganhou celular hoje? Não instale nada ainda.' Cinco ajustes: atualizar o sistema, senha e biometria, verificação em duas etapas do WhatsApp, localizar aparelho, backup. Comentário seco: o primeiro app que você instala decide o resto do ano.",
+   "fontes": [
+    {
+     "nome": "Ajuda do Google (Android)",
+     "url": "https://support.google.com/android"
+    },
+    {
+     "nome": "Suporte Apple",
+     "url": "https://support.apple.com/pt-br"
+    }
+   ],
+   "verificar_antes": "Conferir cada passo nas páginas oficiais do Google e da Apple (caminhos de menu mudam por versão). Não afirmar nada sobre golpes específicos sem fonte."
+  },
+  {
+   "origem": "br",
+   "post_relacionado": "",
+   "status": "em_video",
+   "data": "2026-12-25",
+   "imagens_oficiais": [],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "quadro": "tutorial",
+   "tipo": "longo",
+   "formato": "tutorial",
+   "nota": 4.3,
+   "assunto": "Como passar tudo do celular antigo para o novo (fotos, contatos, apps e WhatsApp), passo a passo 2026",
+   "palavra_chave": "como passar dados do celular antigo para o novo",
+   "por_que_em_alta": "Demanda sazonal pós-Natal; várias páginas de guia no topo da busca. Termo ainda sem medição no vidIQ (nota menor); o termo vizinho 'como transferir conversas do whatsapp do android para iphone' tem 14,8 mil buscas, concorrência 43, nota 60. Pode ser fundido com a pauta de 14/12. Reforço 26/12: pico pós-Natal; vidIQ 'como transferir whatsapp do iphone para android' 31,3 mil buscas, concorrência 42, nota 64 (use como termo secundário/capítulo).",
+   "evidencias": [
+    "https://canaltech.com.br/android/como-configurar-seu-celular-android-novo/",
+    "data/vidiq.json (vidIQ 2026-12-23)"
+   ],
+   "angulo": "Resultado primeiro: 'Em 20 minutos seu celular novo fica igual ao antigo.' Capítulos: Android para Android (Google), Samsung Smart Switch, iPhone para iPhone, e WhatsApp entre os dois sistemas. Erros: backup incompleto, falta de espaço, conta Google, não formatar o antigo antes de conferir. Gravação de tela das páginas oficiais.",
+   "fontes": [
+    {
+     "nome": "Google, trocar de celular",
+     "url": "https://support.google.com/android"
+    },
+    {
+     "nome": "Apple, transferir dados",
+     "url": "https://support.apple.com/pt-br/105118"
+    }
+   ],
+   "verificar_antes": "Confirmar passos nas páginas oficiais; medir termo no vidIQ na próxima rodada."
+  },
+  {
+   "origem": "br",
+   "post_relacionado": "",
+   "status": "em_video",
+   "data": "2026-12-24",
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "alerta",
+   "nota": 4.3,
+   "assunto": "Muse no WhatsApp: buscas para tirar a IA da Meta sobem mais de 5.000% e a Meta não deixa remover",
+   "palavra_chave": "como tirar muse do whatsapp",
+   "por_que_em_alta": "Tecnoblog (23/12): buscas por remover o Muse no Google subiram mais de 5.000% desde o lançamento e a Meta não planeja desativar o botão. Serviço ao consumidor em app que todo brasileiro usa. Sem dado vidIQ; só uma fonte lida (página bloqueada ao WebFetch, só o resumo da busca).",
+   "evidencias": [
+    "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/"
+   ],
+   "angulo": "Gancho: 'Todo mundo quer tirar esse bonequinho do seu WhatsApp. A Meta não deixa.' O número (+5.000% nas buscas), o que a Meta respondeu e o que dá para fazer hoje (apagar a conversa, não usar). Comentário seco: o único app em que o botão novo é mais procurado para sumir do que para usar.",
+   "formato_obs": "Não repete o 60s do Muse com voz em português (descartado em 17/12): ângulo é a rejeição do usuário.",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "url": "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/"
+    },
+    {
+     "nome": "Central de Ajuda do WhatsApp (conferir o que dá para ocultar)",
+     "url": "https://faq.whatsapp.com/"
+    }
+   ],
+   "imagens_oficiais": [
+    "print da matéria do Tecnoblog com o trecho grifado (cena manchete)",
+    "https://about.fb.com/br/news/ (imprensa Meta Brasil)"
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Achar 2ª fonte (Meta, Canaltech, TecMundo) e abrir a página de ajuda do WhatsApp antes de dizer o que o usuário consegue ou não ocultar. Usar só o que a matéria disser sobre o número. [Produtor 24/12: confirmado por busca em Tecnoblog, Xataka Brasil, Folha Vitória, NC News, Metricool: sem opção oficial de remover o ícone; spike +5.000% é no Google Trends (interesse de busca, não nº de pessoas), desde o lançamento no Brasil em 3/12; Meta diz que o uso é opcional e não planeja desativar o botão; Senacon recebeu denúncia (não diga que Meta foi condenada). NÃO ensinar o \"truque\" viral de ocultar: Xataka diz que coloca a conta em risco.]"
+  },
+  {
+   "origem": "br",
+   "post_relacionado": "",
+   "status": "nova",
+   "data": "2026-12-24",
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "noticia",
+   "nota": 3.9,
+   "assunto": "Câmara aprova projeto que obriga fabricantes a manter peças de reparo por 5 anos (PL 802/2024); segue para sanção",
+   "palavra_chave": "lei direito de reparo celular peças 5 anos",
+   "por_que_em_alta": "Tecnoblog: aprovado pela Câmara em 21/12, vai à sanção presidencial. Efeito direto no bolso (conserto de celular e eletrônico). Serviço ao consumidor, tema que já deu view no canal. Uma só fonte vista.",
+   "evidencias": [
+    "https://tecnoblog.net/noticias/congresso-aprova-projeto-que-garante-pecas-de-reparo-por-cinco-anos/"
+   ],
+   "angulo": "Gancho: 'Seu celular quebrou e a peça não existe? Isso pode acabar.' O que o texto exige, quais produtos, o que falta (sanção) e o que NÃO muda ainda. Comentário seco: a lei obriga a ter a peça, não a ser barata.",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "url": "https://tecnoblog.net/noticias/congresso-aprova-projeto-que-garante-pecas-de-reparo-por-cinco-anos/"
+    },
+    {
+     "nome": "Câmara dos Deputados (PL 802/2024)",
+     "url": "https://www.camara.leg.br/"
+    }
+   ],
+   "imagens_oficiais": [
+    "print da matéria com trecho grifado",
+    "Agência Câmara (verificar licença)"
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Conferir texto aprovado na página da Câmara/Agência Câmara: prazo, quais produtos, se já foi sancionado. Não prometer lei em vigor antes da sanção."
+  },
+  {
+   "origem": "gringo",
+   "post_relacionado": "",
+   "status": "em_video",
+   "data": "2026-12-24",
+   "quadro": "lafora",
+   "tipo": "longo",
+   "formato": "explicador",
+   "nota": 3.8,
+   "assunto": "Oppo A7 Ultra: o celular com bateria de 12.000 mAh que estreou hoje na China. Chega ao Brasil? Vale mais que um com 5.000 mAh?",
+   "palavra_chave": "celular bateria 12000 mah",
+   "por_que_em_alta": "Estreou hoje (24/12) na China: Gizmochina, 91mobiles, Notebookcheck, Smartprix. Maior bateria da Oppo, IP69K. Critérios gringo: 2+ fontes de fora (sim), importa ao BR (bateria é dor nº1; incerto), pouco coberto em PT (a conferir no YouTube BR), puxa post (guia de bateria/power bank, a conferir). Sem dado vidIQ para o termo: nota reduzida. Tem sobreposição parcial com o vídeo da bateria Eve Energy (17/12), então focar no celular e no preço.",
+   "evidencias": [
+    "https://www.gizmochina.com/2026/12/24/oppo-a7-ultra-launches-with-a-12000mah-battery-and-tougher-glass/",
+    "https://www.91mobiles.com/hub/oppo-a7-ultra-launch-china-december-24-12000mah/",
+    "https://www.notebookcheck.net/Oppo-set-to-launch-5G-smartphone-with-massive-12-000-mAh-battery-up-to-12-GB-RAM-and-512-GB-storage.1484977.0.html"
+   ],
+   "angulo": "Gancho: 'Um celular com 12.000 mAh acaba de sair. Dá para comprar aqui? E vale o peso?' Por que bateria gigante virou tendência (silício-carbono), o que se perde (peso, espessura), preço de lançamento 3.099 yuan convertido com cotação do dia como estimativa, e alternativas de bateria grande do catálogo.",
+   "fontes": [
+    {
+     "nome": "Gizmochina",
+     "url": "https://www.gizmochina.com/2026/12/24/oppo-a7-ultra-launches-with-a-12000mah-battery-and-tougher-glass/"
+    },
+    {
+     "nome": "91mobiles",
+     "url": "https://www.91mobiles.com/hub/oppo-a7-ultra-launch-china-december-24-12000mah/"
+    },
+    {
+     "nome": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Oppo-set-to-launch-5G-smartphone-with-massive-12-000-mAh-battery-up-to-12-GB-RAM-and-512-GB-storage.1484977.0.html"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.oppo.com/cn/ (página do produto, crédito Divulgação/Oppo)"
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Procurar no catálogo celular ou power bank de bateria grande; o curador confirma."
+   },
+   "verificar_antes": "Abrir página oficial da Oppo para capacidade (12.000 típica, 11.640 nominal), carregamento (80W não confirmado) e preço; checar se há plano para o Brasil e regra de importação vigente. [Produtor 24/12: 12.000 mAh (nominal 11.640 segundo Weibo da Oppo), IP69K e estreia 24/12 na China confirmados em Gizmochina, 91mobiles, Notebookcheck, Smartprix. Preço 3.099 yuan e 80W NÃO confirmados em fonte lida (WebFetch bloqueado 403): só citar se o roteirista achar pós-lançamento; senão usar o A7 Pro Max (2.199 yuan, 10.000 mAh) como régua. Brasil: nada anunciado.]"
+  },
+  {
+   "origem": "br",
+   "post_relacionado": "",
+   "status": "em_video",
+   "data": "2026-12-23",
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "alerta",
+   "nota": 4.7,
+   "assunto": "iOS 27.3.1: Apple corrige falha que pode ter sido explorada em ataque sofisticado; iPhone XS e XR só recebem correção parcial",
+   "palavra_chave": "ios 27.3.1 atualizar iphone",
+   "por_que_em_alta": "Lançado em 21/12; coberto por Oficina da Net, MacRumors, 9to5Mac e Engadget. Segurança/serviço ao consumidor e iPhone são pautas que dão view; sem termo de Google Trends hoje (nenhum item de tecnologia no top BR), nota de demanda sem dado vidIQ.",
+   "evidencias": [
+    "https://support.apple.com/en-ae/150281",
+    "https://macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
+    "https://engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
+    "https://www.oficinadanet.com.br/iphone/75110-ios-27-3-1-fecha-brecha-usada-em-ataque-contra-iphones"
+   ],
+   "angulo": "Gancho: 'Seu iPhone tem uma falha que a Apple diz que pode ter sido usada em ataque.' O que mudou no 27.3.1 (3 correções), quem recebe (iPhone 11 em diante), XS/XR ficam com iOS 18.7.x e correção parcial, como atualizar (Ajustes > Geral > Atualização de Software) e ativar atualização automática. Comentário seco: a atualização que você adiava desde o 27.3.",
+   "fontes": [
+    {
+     "nome": "Apple, conteúdo de segurança do iOS 27.3.1",
+     "url": "https://support.apple.com/en-ae/150281"
+    },
+    {
+     "nome": "MacRumors",
+     "url": "https://macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/"
+    },
+    {
+     "nome": "Oficina da Net",
+     "url": "https://www.oficinadanet.com.br/iphone/75110-ios-27-3-1-fecha-brecha-usada-em-ataque-contra-iphones"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://support.apple.com/en-ae/150281 (print do aviso de segurança, crédito Apple)"
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Apple diz 'may have been exploited in an extremely sophisticated attack' contra pessoas específicas: não dizer que o usuário comum está sob ataque nem quem atacou. A página da Apple do iOS 18.7.13 (XS/XR) não foi aberta: conferir antes de afirmar 'correção parcial'; senão dizer só que XS/XR ficam na linha iOS 18. Não afirmar que o backup do usuário foi invadido. [Produtor 23/12: página Apple en-ae/150281 aberta. Confirmado: lançado 21/12/2026; iPhone 11 em diante; 3 correções (boringssl CVE-2026-114015 interceptar tráfego; MobileBackup CVE-2026-145459 execução de código via SQLite, com a frase 'may have been exploited in an extremely sophisticated attack against specific targeted individuals' em versões ANTERIORES ao iOS 27.3; WebKit CVE-2026-145443 IP exposto com Private Relay). A página NÃO cita iOS 18.7.x nem XS/XR: NÃO dizer 'correção parcial'; dizer só 'iPhone 11 em diante' ou omitir XS/XR.]"
+  },
+  {
+   "origem": "br",
+   "post_relacionado": "",
+   "status": "nova",
+   "data": "2026-12-23",
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "noticia",
+   "nota": 3.5,
+   "assunto": "Realme 17 Ultra com tela de 185 Hz passa pela Anatel e já pode ser vendido no Brasil",
+   "palavra_chave": "realme 17 ultra brasil",
+   "por_que_em_alta": "Oficina da Net destacou em 22/12; certificação Anatel indica chegada. Só uma fonte lida: precisa de segunda.",
+   "evidencias": [
+    "https://www.oficinadanet.com.br/realme/75107-realme-17-ultra-com-tela-de-185-hz-passa-pela-anatel-e-ja-pode-ser-vendido-no-brasil"
+   ],
+   "angulo": "Gancho: 'Um celular com tela de 185 Hz acaba de ser liberado no Brasil.' Anatel, o que é 185 Hz, preço ainda sem confirmação.",
+   "fontes": [
+    {
+     "nome": "Oficina da Net",
+     "url": "https://www.oficinadanet.com.br/realme/75107-realme-17-ultra-com-tela-de-185-hz-passa-pela-anatel-e-ja-pode-ser-vendido-no-brasil"
+    }
+   ],
+   "imagens_oficiais": [],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Sem produto."
+   },
+   "verificar_antes": "Achar a homologação na Anatel ou 2ª fonte; Anatel não é data de lançamento. Pauta de lançamento retém menos no canal."
+  },
+  {
+   "origem": "br",
+   "post_relacionado": "",
+   "status": "nova",
+   "data": "2026-12-23",
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "noticia",
+   "nota": 3.3,
+   "assunto": "Minecraft Dungeons chega ao iPhone e iPad com todas as DLCs",
+   "palavra_chave": "minecraft dungeons iphone",
+   "por_que_em_alta": "Oficina da Net 22/12; games dão view no canal. Só uma fonte lida.",
+   "evidencias": [
+    "https://www.oficinadanet.com.br/games/75097-minecraft-dungeons-iphone-ipad-lancamento"
+   ],
+   "angulo": "Gancho: 'Minecraft Dungeons agora roda no seu iPhone.' Como baixar, preço na App Store, o que vem junto.",
+   "fontes": [
+    {
+     "nome": "Oficina da Net",
+     "url": "https://www.oficinadanet.com.br/games/75097-minecraft-dungeons-iphone-ipad-lancamento"
+    }
+   ],
+   "imagens_oficiais": [
+    "Página do jogo na App Store / minecraft.net"
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Sem produto."
+   },
+   "verificar_antes": "Confirmar na App Store/Mojang preço, aparelhos compatíveis e se está disponível no Brasil."
+  },
+  {
+   "origem": "br",
+   "post_relacionado": "",
+   "status": "em_video",
+   "data": "2026-12-22",
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "alerta",
+   "nota": 4.6,
+   "assunto": "Golpe da 'taxa de embarque' da Gol no WhatsApp: golpistas usam dados vazados reais da sua reserva e cobram Pix",
+   "palavra_chave": "golpe taxa de embarque gol whatsapp",
+   "por_que_em_alta": "Canaltech, Brasilturis, Diário do Pará, Seu Dinheiro e Kaspersky cobrem; a Gol confirmou acesso indevido em 10/12 e a Anac alertou. Semana de viagens de Natal. Golpe/serviço ao consumidor é a pauta que mais deu view no canal.",
+   "evidencias": [
+    "https://canaltech.com.br/apps/dados-vazados-da-gol-sao-usados-por-golpistas-em-cobranca-falsa-pelo-whatsapp/",
+    "https://www.voegol.com.br/pt-PT/w/sobre-a-gol/imprensa/golpe-whatsapp-aviso-aos-clientes"
+   ],
+   "angulo": "Gancho: 'Chegou uma taxa de embarque da Gol no seu WhatsApp, com o número certo da sua reserva? É golpe.' Por que parece real (dados vazados), a regra da Gol (não cobra por WhatsApp), e o que fazer (conferir só no app/site, não pagar Pix, trocar senhas se informou). Comentário seco: golpista também sabe seu assento.",
+   "fontes": [
+    {
+     "nome": "Gol (aviso oficial)",
+     "url": "https://www.voegol.com.br/pt-PT/w/sobre-a-gol/imprensa/golpe-whatsapp-aviso-aos-clientes"
+    },
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/apps/dados-vazados-da-gol-sao-usados-por-golpistas-em-cobranca-falsa-pelo-whatsapp/"
+    },
+    {
+     "nome": "Passageiro de Primeira (Gol e Anac alertam)",
+     "url": "https://passageirodeprimeira.com/gol-e-anac-alertam-sobre-golpes-no-whatsapp-envolvendo-falsa-cobranca-de-taxa-de-embarque/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.voegol.com.br/pt-PT/w/sobre-a-gol/imprensa/golpe-whatsapp-aviso-aos-clientes (print do aviso, crédito Gol)"
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Abrir o aviso da Gol para ler o texto exato. Número de afetados não foi divulgado; dados de passaporte só pela Kaspersky: não afirmar. Não dizer quem atacou."
+  },
+  {
+   "origem": "br",
+   "post_relacionado": "",
+   "status": "nova",
+   "data": "2026-12-22",
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "noticia",
+   "nota": 3.6,
+   "assunto": "Epic Games: jogos misteriosos grátis de Natal (Demonic Mahjong até 22/12) e o que resgatar hoje",
+   "palavra_chave": "epic games jogo grátis hoje",
+   "por_que_em_alta": "'epic games jogos grátis' em alta no Google Trends BR hoje (22/12, 500+), com Estadão, TudoCelular e Eurogamer.pt. Games e preço dão view.",
+   "evidencias": [
+    "https://trends.google.com/trending/rss?geo=BR",
+    "https://store.epicgames.com/pt-BR/free-games"
+   ],
+   "angulo": "Gancho: 'A Epic está dando jogo de graça todo dia até o Natal, e o de hoje some em 24 horas.' Só gravar com a página da Epic aberta no dia (título, prazo).",
+   "fontes": [
+    {
+     "nome": "Epic Games Store",
+     "url": "https://store.epicgames.com/pt-BR/free-games"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://store.epicgames.com/pt-BR/free-games"
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Não consegui confirmar o jogo de hoje nas buscas (resultados de outros dias). Abrir a página oficial antes; sem confirmação, descartar. Pauta de reserva do 60s."
+  },
+  {
+   "origem": "br",
+   "post_relacionado": "",
+   "status": "em_video",
+   "data": "2026-12-22",
+   "quadro": "tutorial",
+   "tipo": "longo",
+   "formato": "tutorial",
+   "nota": 4.4,
+   "assunto": "Como formatar o iPhone antes de vender, dar de presente ou trocar (passo a passo 2026)",
+   "palavra_chave": "como formatar iphone",
+   "por_que_em_alta": "vidIQ: 'como formatar iphone' 83 mil buscas/mês, concorrência 26, nota 74; 'como resetar iphone' 55 mil, conc. 26, nota 72. Época de Natal e troca de aparelho; DougTech tem tutorial de iPhone com 104x a média (vidIQ 20/12).",
+   "evidencias": [
+    "data/vidiq.json (vidIQ): como formatar iphone 83000, concorrência 26, nota 74"
+   ],
+   "angulo": "Resultado primeiro: 'iPhone zerado e seguro para vender em 5 minutos'. Passos: backup, sair do Apple ID e desligar Buscar, Ajustes > Geral > Transferir ou Redefinir > Apagar Conteúdo e Ajustes; erros: pede senha do Apple ID, Bloqueio de Ativação. Para quem não serve: iPhone sem acesso ao Apple ID (caminho de recuperação). Gravação de tela da página de suporte da Apple.",
+   "fontes": [
+    {
+     "nome": "Suporte Apple (Apagar o iPhone)",
+     "url": "https://support.apple.com/pt-br/108931"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://support.apple.com/pt-br (gravação de tela, crédito Apple)"
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Conferir na página oficial os caminhos do iOS atual antes de escrever os passos (o URL do artigo pode ter mudado; ache pela busca no suporte da Apple)."
+  },
+  {
+   "origem": "gringo",
+   "post_relacionado": "",
+   "status": "nova",
+   "data": "2026-12-22",
+   "quadro": "lafora",
+   "tipo": "longo",
+   "formato": "explicador",
+   "nota": 3.8,
+   "assunto": "Celular vai ficar até 30% mais caro em 2027? O que a IDC diz e como não ser pego de surpresa no Brasil",
+   "palavra_chave": "celular mais caro 2027",
+   "por_que_em_alta": "IDC (02/12) prevê preço médio +16,5% em 2027 (US$ 682), embarques de 953 milhões (-12,6%) e altas de 10% a 30% por marca; Android Authority, Android Central, KitGuru, ChannelNews e SCMP cobrem. Fontes divergem sobre quando a memória estabiliza (2028 x meados de 2027).",
+   "evidencias": [
+    "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027",
+    "https://androidauthority.com/idc-report-smartphone-pc-shipments-2027-ram-crisis-3742430",
+    "https://www.androidcentral.com/phones/idc-casts-grim-outlook-on-2027-for-phones-and-android-prices-might-take-a-major-hit"
+   ],
+   "angulo": "Gancho: 'A IDC avisa: celular fica mais caro em 2027. E no Brasil?' Por que (memória disputada pela IA), números da IDC com fonte, o que já subiu aqui (Canaltech sobre PCs e Windows), e 3 alternativas do catálogo que já dá para comprar. Sempre 'previsão', nunca 'vai custar'.",
+   "fontes": [
+    {
+     "nome": "IDC",
+     "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027"
+    },
+    {
+     "nome": "Android Authority",
+     "url": "https://androidauthority.com/idc-report-smartphone-pc-shipments-2027-ram-crisis-3742430"
+    },
+    {
+     "nome": "Android Central",
+     "url": "https://www.androidcentral.com/phones/idc-casts-grim-outlook-on-2027-for-phones-and-android-prices-might-take-a-major-hit"
+    }
+   ],
+   "imagens_oficiais": [
+    "Gráficos nossos (barras de preço médio e embarques)"
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Celulares custo-benefício do catálogo como alternativas para comprar antes da alta."
+   },
+   "criterios_gringo": "1 sim (5+ fontes de fora em 20 dias); 2 sim (afeta o bolso de quem vai trocar de celular); 3 a verificar no YouTube BR; 4 sim (guias de celular do blog). 3 de 4. Para a quinta, 'verificar_antes': abrir a página da IDC e ler os números de lá, não de repetidoras.",
+   "verificar_antes": "Li só resumos de busca. Conferir na IDC: 16,5%, US$ 682, 953 mi e faixa de 10% a 30% (um site trata 30% como alta de preço de celular, outro como teto por marca)."
+  },
+  {
+   "origem": "gringo",
+   "post_relacionado": "",
+   "status": "nova",
+   "data": "2026-12-22",
+   "quadro": "lafora",
+   "tipo": "longo",
+   "formato": "explicador",
+   "nota": 3.0,
+   "assunto": "Huawei Pura X: o celular largo que bomba na busca, e chega ao Brasil?",
+   "palavra_chave": "huawei pura x",
+   "por_que_em_alta": "vidIQ: 'huawei pura x' 223 mil buscas/mês (concorrência 60, nota 64) e 'huawei pura x max' 77 mil (conc. 60, nota 60): termo no limite do critério de concorrência.",
+   "evidencias": [
+    "data/vidiq.json: huawei pura x 223072, concorrência 60, nota 64"
+   ],
+   "angulo": "Gancho: 'O celular de tela larga da Huawei tem 223 mil buscas por mês. Chega aqui? Por quanto?' Só avançar se 2+ fontes de fora de dezembro confirmarem modelo, preço e disponibilidade; nenhuma fonte lida ainda.",
+   "fontes": [
+    {
+     "nome": "Huawei (página oficial a conferir)",
+     "url": "https://consumer.huawei.com/en/phones/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://consumer.huawei.com/en/phones/ (página oficial, a conferir)"
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Pauta sem nenhuma fonte lida: o roteirista/pesquisador precisa achar notícia recente de GSMArena/Android Authority e checar Anatel/venda no Brasil. Sem isso, descartar."
+  },
+  {
+   "origem": "br",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": ""
+   },
+   "status": "em_video",
+   "data": "2026-12-21",
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "alerta",
+   "nota": 4.8,
+   "assunto": "Banco Central limita a R$ 7 mil o uso de dinheiro recebido por Pix à noite, fins de semana e feriados (vale a partir de 1/03/2027)",
+   "por_que_em_alta": "3º termo em alta no Google Trends BR hoje ('dinheiro', 500+) com G1 e CNN Brasil cobrindo; anunciada em 18/12. Serviço ao consumidor + golpe, tema que já deu view no canal.",
+   "evidencias": [
+    "https://agenciagbc.com/2026/12/20/banco-central-define-novos-limites-para-transacoes-via-pix-a-noite-finais-de-semana-e-feriados/",
+    "https://diariodopara.com.br/seu-bolso/recebeu-dinheiro-a-noite-bc-cria-limite-para-transferencias-veja-o-que-muda/"
+   ],
+   "angulo": "Gancho: 'Recebeu R$ 10 mil num sábado? Só dá pra usar R$ 7 mil.' Pessoa física R$ 7 mil e empresa não autorizada R$ 30 mil; o excedente libera às 6h do próximo dia útil; pode pedir limite maior com análise de risco. Para frear golpistas que esvaziam a conta rápido. Não confundir com o limite de envio noturno de R$ 1 mil.",
+   "fontes": [
+    {
+     "nome": "Seu Dinheiro",
+     "url": "https://www.seudinheiro.com/2026/empresas/pix-transferencias-e-pagamentos-terao-novas-travas-a-noite-e-nos-fins-de-semana-em-2027-veja-o-que-muda-miql/"
+    },
+    {
+     "nome": "NSC Total",
+     "url": "https://www.nsctotal.com.br/economia/pix-tera-limite-de-r-7-mil-para-movimentacoes-noturnas-com-nova-regra-do-banco-central-veja-quando-comeca"
+    },
+    {
+     "nome": "Rankia",
+     "url": "https://rankia.com.br/pix-limite-7-mil-noite-fim-de-semana-feriado-marco-2027/"
+    },
+    {
+     "nome": "Agência GBC",
+     "url": "https://agenciagbc.com/2026/12/20/banco-central-define-novos-limites-para-transacoes-via-pix-a-noite-finais-de-semana-e-feriados/"
+    },
+    {
+     "nome": "Diário do Pará",
+     "url": "https://diariodopara.com.br/seu-bolso/recebeu-dinheiro-a-noite-bc-cria-limite-para-transferencias-veja-o-que-muda/"
+    }
+   ],
+   "verificar_antes": "Não achei o texto da resolução no site do BC (relatos citam Res. BCB 639 e início em 1/03/2027). Roteirista: conferir no gov.br/bcb e se alcança só Pix ou TED/boleto também (fontes divergem). Se não confirmar, não publicar. [Produtor 25/12: confirmado por busca em Seu Dinheiro, NSC Total, Rankia, Omie, BP Money: Res. BCB 639 de 18/12/2026, vale de 1/03/2027, janela 20h-6h, fins de semana e feriados, R$ 7 mil pessoa fisica/MEI e R$ 30 mil empresa nao autorizada, excedente liberado as 6h do proximo dia util, so vale para dinheiro recebido na janela (saldo anterior fica livre); fontes divergem sobre quem pode elevar o limite (cliente pede x banco libera apos analise): nao afirmar. Texto do BC nao aberto: o roteirista tenta gov.br/bcb; senao citar 'segundo a imprensa'.]",
+   "palavra_chave": "limite pix 7 mil noite"
+  },
+  {
+   "origem": "br",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": ""
+   },
+   "status": "nova",
+   "data": "2026-12-21",
+   "quadro": "tutorial",
+   "tipo": "longo",
+   "formato": "tutorial",
+   "nota": 4.0,
+   "assunto": "Como usar o celular como webcam no OBS (Android e iPhone), passo a passo 2026",
+   "por_que_em_alta": "vidIQ: 'como usar o celular como webcam no obs' 15 mil buscas/mês, concorrência 29, nota 66; 'como colocar a camera do celular no obs' 11,7 mil, concorrência 21, nota 68.",
+   "palavra_chave": "como usar o celular como webcam no obs",
+   "evidencias": [
+    "data/vidiq.json (vidIQ 2026-12-20)"
+   ],
+   "angulo": "Resultado primeiro: câmera do celular no OBS em 5 minutos, de graça. Gravação de tela da página oficial do OBS e do app escolhido; conferir os passos na documentação. Combina com o tutorial de OBS já na fila.",
+   "fontes": [
+    {
+     "nome": "OBS Project",
+     "url": "https://obsproject.com/kb"
+    }
+   ]
+  },
+  {
+   "origem": "br",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": ""
+   },
+   "status": "nova",
+   "data": "2026-12-21",
+   "quadro": "tutorial",
+   "tipo": "longo",
+   "formato": "tutorial",
+   "nota": 3.9,
+   "assunto": "Como criar um grupo de ofertas no WhatsApp (passo a passo 2026)",
+   "por_que_em_alta": "vidIQ: 'como criar grupo de ofertas no whatsapp' 36,9 mil buscas/mês, concorrência 29, nota 69; 'como criar um grupo de promoção no whatsapp' 20,9 mil, concorrência 16, nota 72. Puxa o blog de ofertas.",
+   "palavra_chave": "como criar grupo de ofertas no whatsapp",
+   "evidencias": [
+    "data/vidiq.json (vidIQ 2026-12-20)"
+   ],
+   "angulo": "Mostrar canal x grupo, limite de membros e regras do WhatsApp com a central de ajuda oficial; sem vender, só ensinar. Conferir termos do WhatsApp Business.",
+   "fontes": [
+    {
+     "nome": "Central de Ajuda do WhatsApp",
+     "url": "https://faq.whatsapp.com"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "origem": "br",
+   "tipo": "short",
+   "formato": "curiosidade",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": ""
+   },
+   "status": "em_video",
+   "quadro": "historias",
+   "nota": 4.7,
+   "assunto": "Histórias Tech: o bug do milênio (Y2K): o dia 31/12/1999 em que o mundo gastou centenas de bilhões para nada acontecer",
+   "por_que_em_alta": "Virada do ano em 11 dias: o tema volta à conversa todo fim de ano. Evergreen com tensão e final inesperado. Estimativas divergem (US$ 100 bi Senado EUA; US$ 134 bi IDC EUA; ~US$ 300 bi global): usar faixa e citar a fonte de cada número. Atualizado 26/12: virada em 5 dias; Google Trends BR de hoje sem tema de tecnologia no topo, então o gancho sazonal pesa. Parente do que já deu view (nostalgia). Episódio pede numero = maior em videos.json + 1.",
+   "evidencias": [
+    "https://canaltech.com.br/produtos/o-que-foi-o-bug-do-milenio-que-aterrorizou-os-anos-2000/",
+    "https://www.eset.com/br/blog/cultura/bug-do-milenio-o-dia-em-que-o-mundo-temeu-um-colapso-tecnologico/",
+    "https://www.computerworld.com/article/1377517/senate-y2k-fixes-worth-the-billions-spent.html"
+   ],
+   "angulo": "Gancho (até 14 palavras): 'Em 31/12/1999 o mundo esperou os computadores quebrarem. Não quebraram.' Auge (data/linha): medo do ano de 2 dígitos. Virada (barras): custo em faixa com fonte de cada número. Lição: desastre evitado parece exagero; fecha com pergunta ('e o bug de 2038?'). Fotos Wikimedia/CC e gráficos nossos.",
+   "fontes": [
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/produtos/o-que-foi-o-bug-do-milenio-que-aterrorizou-os-anos-2000/"
+    },
+    {
+     "nome": "ESET Brasil",
+     "url": "https://www.eset.com/br/blog/cultura/bug-do-milenio-o-dia-em-que-o-mundo-temeu-um-colapso-tecnologico/"
+    },
+    {
+     "nome": "Computerworld",
+     "url": "https://www.computerworld.com/article/1377517/senate-y2k-fixes-worth-the-billions-spent.html"
+    }
+   ],
+   "verificar_antes": "Produtor 20/12: reservada para 26 ou 27/12 (fim de semana antes da virada). Usar faixas de custo com a fonte de cada número."
+  },
+  {
+   "data": "2026-12-20",
+   "origem": "br",
+   "tipo": "short",
+   "formato": "curiosidade",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": ""
+   },
+   "status": "em_video",
+   "quadro": "historias",
+   "nota": 4.2,
+   "assunto": "Histórias Tech: a Kodak inventou a câmera digital em 1975 e engavetou (Steve Sasson, dezembro de 1975)",
+   "por_que_em_alta": "Tema clássico de queda (Kodak está na lista do manual) e aniversário de 51 anos em dezembro. Dia exato diverge (9 ou 12/12/1975): dizer só 'dezembro de 1975'. Sensor 100x100 px (0,01 MP) e cerca de 3,6 kg: conferir em IEEE Spectrum e PetaPixel antes de roteirizar.",
+   "evidencias": [
+    "https://spectrum.ieee.org/first-digital-camera-history",
+    "https://petapixel.com/how-steve-sasson-invented-the-digital-camera/",
+    "https://historyofinformation.com/detail.php?entryid=2408"
+   ],
+   "angulo": "Gancho: 'O engenheiro da Kodak que criou a câmera digital ouviu: guarde isso.' Auge: Kodak dona do filme; virada: protótipo de 1975 sem apoio; lição: inovar contra o próprio negócio. Fecha com pergunta ligada a celular. Imagens: Wikimedia/CC e Smithsonian/Kodak oficial com crédito.",
+   "fontes": [
+    {
+     "nome": "IEEE Spectrum",
+     "url": "https://spectrum.ieee.org/first-digital-camera-history"
+    },
+    {
+     "nome": "PetaPixel",
+     "url": "https://petapixel.com/how-steve-sasson-invented-the-digital-camera/"
+    },
+    {
+     "nome": "History of Information",
+     "url": "https://historyofinformation.com/detail.php?entryid=2408"
+    }
+   ],
+   "verificar_antes": "Produtor 20/12: IEEE Spectrum lido (100x100 px, P&B, ~3,6 kg, fita cassete com 30 imagens, 23 s para gravar, ~30 s para ver na TV, executivos não viram mercado, patente 1978). Dizer só dezembro de 1975. Falta 2ª fonte aberta (PetaPixel deu 403; usar History of Information ou Smithsonian) para cada número. Ano da falência da Kodak só com 2 fontes."
+  },
+  {
+   "data": "2026-12-20",
+   "origem": "br",
+   "tipo": "short",
+   "formato": "curiosidade",
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": ""
+   },
+   "status": "nova",
+   "quadro": "historias",
+   "nota": 3.6,
+   "assunto": "Histórias Tech: o episódio de Pokémon que mandou centenas de crianças ao hospital (16/12/1997): como uma tela piscando mudou as regras da TV e dos jogos",
+   "por_que_em_alta": "Aniversário de 29 anos na semana passada (16/12). Número diverge (685 na maioria das fontes, 618 em outra): dizer 'mais de 600 crianças'. Risco: imagens do anime são de terceiros, então usar só gráficos nossos e texto; sem trecho do episódio.",
+   "evidencias": [
+    "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon",
+    "https://kotaku.com/the-banned-pokemon-episode-that-gave-children-seizures-5757570",
+    "https://www.ggrecon.com/articles/experts-explain-pokemon-episode-that-hospitalised-thousands"
+   ],
+   "angulo": "Gancho: 'Uma cena de 4 segundos mandou mais de 600 crianças ao hospital.' Auge: Pokémon no topo no Japão; virada: o flash vermelho e azul, a transmissão única; lição: acessibilidade e aviso de luz piscante hoje em jogos e apps. Confirmar com fonte oficial/imprensa de peso antes.",
+   "fontes": [
+    {
+     "nome": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon"
+    },
+    {
+     "nome": "Kotaku",
+     "url": "https://kotaku.com/the-banned-pokemon-episode-that-gave-children-seizures-5757570"
+    },
+    {
+     "nome": "GGRecon",
+     "url": "https://www.ggrecon.com/articles/experts-explain-pokemon-episode-that-hospitalised-thousands"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "origem": "br",
+   "tipo": "short",
+   "formato": "noticia",
+   "imagens_oficiais": [
+    "https://store.epicgames.com/pt-BR/free-games"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": ""
+   },
+   "status": "nova",
+   "quadro": "60s",
+   "nota": 3.4,
+   "assunto": "Epic Games Store: jogo grátis misterioso e os jogos grátis de Natal",
+   "por_que_em_alta": "'epic games jogo grátis' aparece com 2000+ buscas no Google Trends BR hoje (20/12). Falta confirmar qual jogo e as datas na página oficial da Epic antes do roteiro.",
+   "evidencias": [
+    "https://trends.google.com/trending/rss?geo=BR"
+   ],
+   "angulo": "Gancho: o jogo grátis de hoje na Epic e até quando dá para resgatar. Só publicar com a página da Epic Games Store como fonte.",
+   "fontes": [
+    {
+     "nome": "Epic Games Store",
+     "url": "https://store.epicgames.com/pt-BR/free-games"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "assunto": "Histórias Tech: o primeiro SMS da história (3/12/1992): 'Merry Christmas', enviado a um celular que não conseguia responder",
+   "quadro": "historias",
+   "por_que_em_alta": "Evergreen de Natal (tema sazonal, aniversário de 34 anos em 3/12); nostalgia é pauta que já deu view no canal (Tamagotchi, Orkut); 3 fontes confirmam data e texto da mensagem; vídeo ainda não coberto no canal.",
+   "evidencias": [
+    "https://www.vodafone.com/news/technology/25-anniversary-text-message",
+    "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years",
+    "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
+   ],
+   "angulo": "Gancho: a primeira mensagem de texto do mundo foi um recado de Natal que ninguém pôde responder, porque os celulares da época só recebiam. Auge: Neil Papworth (Sema Group) digita no PC e Richard Jarvis (Vodafone) lê no Orbitel 901; virada: levou anos para virar febre e hoje morreu para o WhatsApp; lição: o recurso 'de bônus' vira o produto. Conferir: cargo de Jarvis e se a 1ª foi 'test' variam entre fontes; usar só o que as 2 fontes primárias confirmam.",
+   "formato": "curiosidade",
+   "tipo": "short",
+   "fontes": [
+    {
+     "nome": "Vodafone (25 anos do SMS)",
+     "url": "https://www.vodafone.com/news/technology/25-anniversary-text-message"
+    },
+    {
+     "nome": "NPR",
+     "url": "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
+    },
+    {
+     "nome": "History.com",
+     "url": "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": ""
+   },
+   "nota": 4,
+   "status": "em_video"
+  },
+  {
+   "data": "2026-12-19",
+   "assunto": "Histórias Tech: Netscape Navigator 1.0 (15/12/1994): o navegador que apresentou a web a milhões e perdeu a guerra para o Internet Explorer",
+   "quadro": "historias",
+   "por_que_em_alta": "Aniversário do mês (15/12); ótimo par com a página da web de 1990 e com o Orkut; mas share de mercado diverge entre fontes: nota menor.",
+   "evidencias": [
+    "https://ebsco.com/research-starters/computer-science/release-netscape-navigator-10",
+    "https://www.techspot.com/article/2077-netscape-navigator/",
+    "https://en.wikipedia.org/wiki/Netscape_Navigator"
+   ],
+   "angulo": "Gancho: um navegador grátis em beta virou o dono da internet em poucos meses e a empresa foi vendida em 1998. Auge: ano de 1994/95, ex-Mosaic, IPO em 1995; virada: Microsoft embutiu o Internet Explorer no Windows; lição: quem controla a porta de entrada vence. ATENÇÃO: participação de mercado varia (75% a 90% conforme a fonte): NÃO usar número de share sem 2 fontes que concordem; usar só datas (lançamento 15/12/1994).",
+   "formato": "curiosidade",
+   "tipo": "short",
+   "fontes": [
+    {
+     "nome": "EBSCO Research Starters",
+     "url": "https://ebsco.com/research-starters/computer-science/release-netscape-navigator-10"
+    },
+    {
+     "nome": "TechSpot",
+     "url": "https://www.techspot.com/article/2077-netscape-navigator/"
+    },
+    {
+     "nome": "Wikipedia (licença livre para fotos/arquivo)",
+     "url": "https://en.wikipedia.org/wiki/Netscape_Navigator"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": ""
+   },
+   "nota": 3,
+   "status": "nova"
+  },
+  {
+   "data": "2026-12-19",
+   "assunto": "Histórias Tech: PlayStation chega ao Japão (3/12/1994): a Sony entra num mercado de Nintendo e Sega depois de ser deixada na mão",
+   "quadro": "historias",
+   "por_que_em_alta": "Games e nostalgia são as pautas que deram views; aniversário de 32 anos em 3/12; só 2 fontes encontradas até aqui, falta 3ª fonte (Sony) para números.",
+   "evidencias": [
+    "https://www.hardware.com.br/noticias/1994-tecnologia-games/amp/",
+    "https://querobolsa.com.br/revista/calendario-dezembro-2026-datas-tecnologia"
+   ],
+   "angulo": "Gancho: a Sony só fez um console porque a Nintendo a abandonou. Auge: 3/12/1994, lançamento no Japão; virada: parceria desfeita com a Nintendo (SNES CD), decisão por CD e 3D; lição: o rejeitado vira rival. Nota: nostalgia de games é pauta forte no canal. Conferir preço/vendas de lançamento em fonte oficial da Sony (playstation.com 'história') e Nintendo Life/IGN antes de gravar.",
+   "formato": "curiosidade",
+   "tipo": "short",
+   "fontes": [
+    {
+     "nome": "Hardware.com.br (1994)",
+     "url": "https://www.hardware.com.br/noticias/1994-tecnologia-games/amp/"
+    },
+    {
+     "nome": "QueroBolsa (calendário tech dezembro)",
+     "url": "https://querobolsa.com.br/revista/calendario-dezembro-2026-datas-tecnologia"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": ""
+   },
+   "nota": 4,
+   "status": "nova"
+  },
+  {
+   "data": "2026-12-19",
+   "assunto": "Como usar o notebook como monitor (segunda tela) no Windows 11 sem cabo e sem comprar nada, passo a passo 2026",
+   "quadro": "tutorial",
+   "palavra_chave": "como usar notebook como monitor",
+   "por_que_em_alta": "Demanda medida (nota 67, concorrência 36), 100% mostrável com gravação de tela; sem repetir os tutoriais de PC já feitos (limpar, controle); liga com o grupo 'notebook' do vidIQ (formatar, limpar, monitor).",
+   "evidencias": [
+    "vidIQ 16/12/2026: termo 'como usar notebook como monitor' 37,8 mil buscas/mês, concorrência 36, nota 67",
+    "vidIQ: 'como usar notebook como segundo monitor' 13,4 mil, concorrência 26, nota 67"
+   ],
+   "angulo": "Resultado primeiro: 'transforme o notebook parado numa segunda tela em 2 minutos'. Passos com gravação de tela das Configurações do Windows 11 (Sistema > Projetar neste PC) e a página oficial de ajuda da Microsoft; erros: mesma rede Wi-Fi, recurso opcional não instalado, placa Wi-Fi sem Miracast; para quem NÃO serve (Windows 10 antigo, Mac).",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "fontes": [
+    {
+     "nome": "Microsoft Suporte (Projetar neste PC) a conferir antes de roteirizar",
+     "url": "https://support.microsoft.com/pt-br"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": ""
+   },
+   "nota": 5,
+   "status": "em_video"
+  },
+  {
+   "data": "2026-12-19",
+   "assunto": "Como espelhar a tela do celular no PC (Android e iPhone) de graça, passo a passo 2026",
+   "quadro": "tutorial",
+   "palavra_chave": "como espelhar a tela do celular no pc",
+   "por_que_em_alta": "Volume alto (41 mil) e termo-irmão com concorrência 40; nota um pouco menor por concorrência 55; alternativa: usar o título 'espelhar o celular no notebook' (nota 61, concorrência 40).",
+   "evidencias": [
+    "vidIQ 16/12/2026: 41,3 mil buscas/mês, concorrência 55, nota 60 (no limite do critério; concorrência acima de 50)",
+    "vidIQ: 'como espelhar o celular no notebook' 15,5 mil, concorrência 40, nota 61"
+   ],
+   "angulo": "Resultado primeiro: ver o celular numa janela do PC em 3 minutos. Opções: Windows 11 'Vincular ao celular/Link to Windows' (Microsoft), Projetar neste PC (Miracast) e cabo USB; para iPhone, limites reais (o que a Apple permite). Erros: Wi-Fi diferente, driver, permissão. Cuidado: confirmar o passo atual na página oficial da Microsoft/Samsung (o recurso mudou de nome ao longo dos anos).",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "fontes": [
+    {
+     "nome": "Microsoft Suporte (a conferir)",
+     "url": "https://support.microsoft.com/pt-br"
+    },
+    {
+     "nome": "Samsung Suporte Brasil (espelhamento)",
+     "url": "https://www.samsung.com/br/support/"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": ""
+   },
+   "nota": 4,
+   "status": "nova"
+  },
+  {
+   "data": "2026-12-18",
+   "origem": "brasil",
+   "tipo": "short",
+   "quadro": "60s",
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "status": "nova",
+   "imagens_oficiais": [
+    "https://store.steampowered.com (print/gravação de tela da loja, crédito Valve/Steam)"
+   ],
+   "formato": "noticia",
+   "nota": 4.3,
+   "palavra_chave": "steam winter sale 2026",
+   "assunto": "Steam Winter Sale 2026 começou ontem (17/12) e vai até 4/01: o que já está barato em reais",
+   "por_que_em_alta": "Oficina da Net (17/12) lista 5 jogos abaixo de R$ 25 (Astroneer R$ 8,89, Icarus R$ 10,99, AC Valhalla R$ 19,99); datas confirmadas por SteamDB, ComicBook e calendário Steamworks (17/12 a 04/01/2027). Games e preço é pauta que já deu view; sem dado vidIQ (nota menor). Prazo de 18 dias: serve hoje ou no fim de semana.",
+   "evidencias": [
+    "https://www.oficinadanet.com.br/steam/74974-steam-winter-sale-comeca-hoje",
+    "https://steamdb.com/en/steam/steam-winter-sale-2026"
+   ],
+   "angulo": "Gancho: 'A Steam abriu a liquidação de fim de ano e tem jogo por menos de R$ 10.' Abrir com a barra de preços (de/por), 3 jogos mais baratos, aviso para conferir o preço na loja (muda por região e hora) e o prazo (até 4/01, 15h de Brasília). Comentário seco: a pilha de jogos não jogados agradece.",
+   "fontes": [
+    {
+     "nome": "Steam (loja oficial, ofertas)",
+     "url": "https://store.steampowered.com/specials"
+    },
+    {
+     "nome": "Oficina da Net",
+     "url": "https://www.oficinadanet.com.br/steam/74974-steam-winter-sale-comeca-hoje"
+    },
+    {
+     "nome": "SteamDB",
+     "url": "https://steamdb.com/en/steam/steam-winter-sale-2026"
+    }
+   ],
+   "verificar_antes": "Preços do Oficina eram das ofertas ANTES da abertura (acabavam às 15h do dia 17): abrir a loja Steam e usar só preços lidos hoje, com data e hora. Não citar preço sem conferir."
+  },
+  {
+   "data": "2026-12-18",
+   "origem": "brasil",
+   "tipo": "short",
+   "quadro": "60s",
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "status": "em_video",
+   "imagens_oficiais": [
+    "https://www.rockstargames.com/VI (crédito Divulgação/Rockstar Games)"
+   ],
+   "formato": "curiosidade",
+   "nota": 4.1,
+   "palavra_chave": "gta 6 speedrun recorde",
+   "assunto": "GTA 6 zerado em 21h38 no PS5: o recorde de speedrun contra as 80 horas que a Rockstar levou",
+   "por_que_em_alta": "Oficina da Net (17/12), Critical Hits, EGW e VGTimes noticiam o recorde Any% de EBen, registrado em 16/12. GTA 6 é o assunto que mais deu view no canal e nas buscas do Brasil; o jogo saiu em 19/11.",
+   "evidencias": [
+    "https://www.oficinadanet.com.br/games/74982-gta6-zerado-21horas",
+    "https://criticalhits.com.br/games/speedrun-de-gta-6-termina-em-21-horas-e-38-minutos/"
+   ],
+   "angulo": "Gancho: 'Zeraram o GTA 6 em menos de 22 horas, e a Rockstar levou 80.' Barras 21h38 x 24h41 (recorde anterior) x 80 h (chefe da Rockstar North ao NYT), em PS5 base. Um fato, sem ensinar glitch. Comentário seco: o sono é opcional.",
+   "fontes": [
+    {
+     "nome": "Oficina da Net",
+     "url": "https://www.oficinadanet.com.br/games/74982-gta6-zerado-21horas"
+    },
+    {
+     "nome": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/speedrun-de-gta-6-termina-em-21-horas-e-38-minutos/"
+    },
+    {
+     "nome": "Speedrun.com (placar oficial)",
+     "url": "https://www.speedrun.com/"
+    }
+   ],
+   "verificar_antes": "Fontes divergem nos segundos (21:38:06 Oficina/VGTimes x 21:38:14 EGW): dizer '21 horas e 38 minutos'. Abrir o placar no Speedrun.com para confirmar tempo e data. Um relato diz que o site ainda definia regras de submissão: checar. A frase das 80 h vem do NYT via Oficina: confirmar ou atribuir ('segundo o NYT'). Ignorar a corrida de 39 h não reconhecida."
+  },
+  {
+   "data": "2026-12-18",
+   "origem": "brasil",
+   "tipo": "short",
+   "quadro": "60s",
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "status": "nova",
+   "imagens_oficiais": [
+    "https://www.gov.br/receitafederal (crédito Divulgação/Receita Federal)"
+   ],
+   "formato": "alerta",
+   "nota": 4.0,
+   "palavra_chave": "pix taxado 2027",
+   "assunto": "'Pix vai ser taxado em 2027?' O boato voltou: o que a Receita realmente disse e o golpe que vem junto",
+   "por_que_em_alta": "'pix' é o termo de tecnologia em alta no Google Trends BR hoje (18/12, 10 mil+), com reportagem sobre a fake news da taxação em 2027 (A Gazeta) e o iG sobre regras do BC para 2027. Receita nega (TecMundo, Canaltech, Aos Fatos). Serviço ao consumidor/golpe é tema que já deu view.",
+   "evidencias": [
+    "https://trends.google.com/trending/rss?geo=BR",
+    "https://www.tecmundo.com.br/mercado/409887-receita-federal-desmente-novos-boatos-sobre-taxacao-do-pix.htm",
+    "https://www.aosfatos.org/noticias/nao-e-verdade-que-nova-norma-da-receita-federal-abre-brecha-para-taxacao-do-pix/"
+   ],
+   "angulo": "Gancho: 'Dizem que o Pix vai ser taxado em 2027. A Receita já respondeu.' O que é o boato (leitura errada da IN 2.278/2025, dados acima de R$ 5 mil), o que a Receita diz (Pix não gera tributo sozinho, não recebe dados individuais), e o golpe do falso 'imposto do Pix' (nunca pague boleto ou link recebido por mensagem).",
+   "fontes": [
+    {
+     "nome": "Receita Federal (gov.br)",
+     "url": "https://www.gov.br/receitafederal/pt-br"
+    },
+    {
+     "nome": "TecMundo",
+     "url": "https://www.tecmundo.com.br/mercado/409887-receita-federal-desmente-novos-boatos-sobre-taxacao-do-pix.htm"
+    },
+    {
+     "nome": "Aos Fatos",
+     "url": "https://www.aosfatos.org/noticias/nao-e-verdade-que-nova-norma-da-receita-federal-abre-brecha-para-taxacao-do-pix/"
+    }
+   ],
+   "verificar_antes": "Não achei nota oficial da Receita/BC datada de dezembro/2026: abrir a nota no gov.br e a matéria da Gazeta citada no Trends. Sem nota oficial, tratar como 'desmentido recorrente' com data da nota. Não afirmar mudanças do Pix em 2027 sem ler o BC. Pauta diferente da do vazamento de chaves (17/12, descartada)."
+  },
+  {
+   "data": "2026-12-18",
+   "origem": "brasil",
+   "tipo": "short",
+   "quadro": "60s",
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "status": "nova",
+   "imagens_oficiais": [
+    "https://www.apple.com/br/ios/ (crédito Divulgação/Apple)"
+   ],
+   "formato": "alerta",
+   "nota": 3.8,
+   "palavra_chave": "atualizar iphone ios 27.3",
+   "assunto": "Atualize o iPhone: o iOS 27.3 corrige falha que deixava outro app ver o que você digita em campo de senha",
+   "por_que_em_alta": "Oficina da Net (17/12) cobre a correção da Apple (CVE-2026-145401, componente BackBoardServices, mais de 100 falhas no pacote); vale para iPhone 11 em diante. Alerta de segurança com ação clara, tipo serviço ao consumidor.",
+   "evidencias": [
+    "https://www.oficinadanet.com.br/apple/74958-apple-corrige-falha-poderia-expor-senhas",
+    "https://support.apple.com/en-ca/150141"
+   ],
+   "angulo": "Gancho: 'Seu iPhone podia entregar a senha que você digita. A Apple já corrigiu.' O que era (app sem permissão especial gravando toques em campo de senha), como atualizar (Ajustes > Geral > Atualização de Software) e por que trocar senhas salvas. Sem dizer que alguém foi atacado (a Apple não disse).",
+   "fontes": [
+    {
+     "nome": "Apple (notas de segurança do iOS 27.3)",
+     "url": "https://support.apple.com/en-ca/150141"
+    },
+    {
+     "nome": "Oficina da Net",
+     "url": "https://www.oficinadanet.com.br/apple/74958-apple-corrige-falha-poderia-expor-senhas"
+    }
+   ],
+   "verificar_antes": "Só uma matéria lida (Oficina da Net): abrir a página de segurança da Apple e conferir CVE, versão (iOS 27.3), aparelhos compatíveis e se há exploração conhecida. Sem 2ª fonte ou nota Apple, descartar."
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "short",
+   "quadro": "60s",
+   "post_relacionado": "",
+   "status": "descartada",
+   "origem": "brasil",
+   "formato": "noticia",
+   "nota": 4.0,
+   "assunto": "Muse, a IA da Meta, ganha modo de voz em português no Brasil, com 19 vozes, a partir de hoje no app",
+   "palavra_chave": "muse meta voz português",
+   "por_que_em_alta": "Canaltech publicou ontem (16/12, 18h03) e a matéria é destaque da home hoje (17/12). O Muse chegou ao Brasil em 03/12 só em texto (Meta Brasil); a voz estava só nos EUA desde 05/11. Efeito direto: milhões de usuários de WhatsApp/Instagram. Termo sem dado no vidIQ: nota menor.",
+   "evidencias": [
+    "https://canaltech.com.br/inteligencia-artificial/muse-da-meta-vai-conversar-por-voz-em-portugues-e-reagir-em-tempo-real/",
+    "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/"
+   ],
+   "angulo": "Gancho: 'A IA da Meta agora fala português com você, de graça.' (conferir se é grátis na página da Meta). O que mudou (voz, 19 vozes, mascote que reage), como ativar (ícone de telefone no canto superior direito do app) e onde aparece (WhatsApp, Instagram, Facebook). Comentário seco sobre o microfone aberto. Tratar tudo como 'segundo a Meta'.",
+   "fontes": [
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/inteligencia-artificial/muse-da-meta-vai-conversar-por-voz-em-portugues-e-reagir-em-tempo-real/"
+    },
+    {
+     "nome": "Meta Brasil (Muse chega ao Brasil, 03/12)",
+     "url": "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/ (crédito Divulgação/Meta)"
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Só o Canaltech (sem fonte externa) afirma voz em português e 19 vozes; o roteirista deve achar o comunicado da Meta ou 2ª fonte antes de gravar. Minha busca não achou aviso oficial de voz em português. Não afirmar gratuidade nem disponibilidade em WhatsApp para voz sem conferir. [Produtor 17/12: sem 2ª fonte/nota oficial; descartada.]"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "short",
+   "quadro": "60s",
+   "post_relacionado": "",
+   "status": "descartada",
+   "origem": "brasil",
+   "formato": "alerta",
+   "nota": 3.9,
+   "assunto": "Banco Central avisa de incidente com dados de chaves Pix expostos em sistema do MP do Paraná; senhas e saldos não foram afetados",
+   "palavra_chave": "vazamento chave pix",
+   "por_que_em_alta": "'banco central' está entre as buscas em alta do Google Trends BR hoje (17/12, 100+) com manchetes de G1, CNN Brasil e nota do MPPR. Pix e golpe é serviço ao consumidor, tema que já deu view no canal.",
+   "evidencias": [
+    "https://trends.google.com/trending/rss?geo=BR"
+   ],
+   "angulo": "Gancho: 'Dados de chaves Pix vazaram de novo: o que o Banco Central diz que NÃO foi exposto.' O que foi (cadastro, não senha nem saldo), a regra do BC (nem BC nem MP vão contatar por SMS, ligação ou e-mail) e o que fazer contra golpe de falso aviso. Tratar números só depois de ler a nota oficial.",
+   "fontes": [
+    {
+     "nome": "G1 (via Google Trends BR, 17/12)",
+     "url": "https://trends.google.com/trending/rss?geo=BR"
+    },
+    {
+     "nome": "Banco Central, comunicados de incidentes Pix",
+     "url": "https://www.bcb.gov.br/estabilidadefinanceira/pix"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.bcb.gov.br/ (crédito Divulgação/Banco Central)"
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Só vi as MANCHETES do Trends (G1, CNN Brasil, MPPR); minhas buscas não acharam a matéria nem o comunicado do BC sobre o Paraná. Abrir a nota do BC (lista 'BC comunica ocorrência Pix') e a do MPPR para número de chaves, data e dados expostos. Se não houver nota oficial, descartar. Orientação 'BC não entra em contato' vem de comunicados de casos anteriores: conferir se vale neste. [Produtor 17/12: sem 2ª fonte/nota oficial; descartada.]"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "longo",
+   "quadro": "lafora",
+   "post_relacionado": "",
+   "status": "em_video",
+   "origem": "gringo",
+   "formato": "explicador",
+   "nota": 3.5,
+   "assunto": "A bateria chinesa que 'carrega em 36 segundos' (Eve Energy, 100C): o que é verdade, e chega ao carro do brasileiro?",
+   "palavra_chave": "bateria carrega em 36 segundos",
+   "por_que_em_alta": "Eve Energy (fornecedora da BMW, segundo CarNewsChina) apresentou a célula 100C em 09/12; Electrek (09/12), electrive (10/12), Digital Trends, Notebookcheck, Interesting Engineering e CarNewsChina cobrem, e o Canaltech (16/12) é destaque na home. Carro elétrico chinês é tema que vem dando view nos Shorts de referência do vidIQ (BYD, 184 mil views).",
+   "evidencias": [
+    "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/",
+    "https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/",
+    "https://carnewschina.com/2026/12/09/bmw-supplier-eve-energy-reveals-the-impossible-100c-battery-that-can-be-fully-charged-in-36-seconds/",
+    "https://canaltech.com.br/carros/fabricante-chinesa-cria-bateria-que-recarrega-carro-eletrico-em-menos-de-1-minuto/"
+   ],
+   "angulo": "Gancho: 'Uma fabricante chinesa diz que carrega um carro elétrico em 36 segundos. A conta fecha, mas tem pegadinha.' 100C = 1 hora dividida por 100 = 36 s (conta teórica, não teste); célula de corrida (motorsport), sem teste independente; comparação com CATL Shenxing 3 (10% a 80% em 3 min 44 s, 15C de pico) e com a recarga real no Brasil. Resposta ao brasileiro: não, é célula de corrida, sem previsão de carro de rua. Alternativas do catálogo só se houver (power bank/carregador rápido).",
+   "fontes": [
+    {
+     "nome": "Electrek",
+     "url": "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/"
+    },
+    {
+     "nome": "electrive",
+     "url": "https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/"
+    },
+    {
+     "nome": "CarNewsChina",
+     "url": "https://carnewschina.com/2026/12/09/bmw-supplier-eve-energy-reveals-the-impossible-100c-battery-that-can-be-fully-charged-in-36-seconds/"
+    },
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/carros/fabricante-chinesa-cria-bateria-que-recarrega-carro-eletrico-em-menos-de-1-minuto/"
+    }
+   ],
+   "imagens_oficiais": [
+    "Gráficos nossos (conta 100C e barras de tempo de recarga); fotos só com licença livre ou página oficial da Eve Energy"
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Carregador/power bank de carga rápida do catálogo, se houver; senão sem produto."
+   },
+   "criterios_gringo": "1 sim (4+ fontes de fora em 8 dias); 2 parcial (afeta o futuro do carro elétrico, não dá para comprar); 3 parcial (Canaltech cobriu em texto; vídeo BR a verificar); 4 não. 2 a 3 de 4: pauta de reserva, aceitável pelo Lá Fora desta quinta se nenhuma melhor aparecer.",
+   "verificar_antes": "Li só resumos de busca e o Canaltech. Os 36 s são conta teórica da taxa 100C anunciada pela empresa (WeChat), sem teste independente; a ligação com a BMW e a Mercedes F1 é de 'fontes do setor' sem confirmação: NÃO afirmar. Abrir o Electrek e o electrive para os dados da célula (espessura do eletrodo, uso em motorsport). Atenção: a imagem do Canaltech vem com crédito Nyobolt, empresa diferente; não misturar. Alternativa mais forte para o Brasil: 'Xiaomi 18 padrão' (nova de 14/12, nota 3.0, com post no blog)."
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "short",
+   "quadro": "60s",
+   "post_relacionado": "",
+   "status": "em_video",
+   "origem": "brasil",
+   "formato": "alerta",
+   "nota": 4.1,
+   "assunto": "HBO Max fica mais cara no Brasil: Básico vai a R$ 36,90, Standard a R$ 51,90 e Platinum a R$ 66,90, às vésperas da série de Harry Potter",
+   "palavra_chave": "hbo max aumento de preço",
+   "por_que_em_alta": "Canaltech publicou ontem (15/12, 16h35) o reajuste; novos valores já valem para novas assinaturas e, para quem já assina, a partir de janeiro de 2027. Serviço ao consumidor/preço é pauta que já deu view no canal; streaming mais caro afeta milhões. Sem dado vidIQ: nota menor.",
+   "evidencias": [
+    "https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/"
+   ],
+   "angulo": "Gancho: 'A HBO Max subiu o preço e quem já assina paga mais a partir de janeiro.' Tabela antes x depois dos 3 planos (barras), quando começa a valer para cada público, e o que fazer (conferir o plano, anual x mensal). Comentário seco: o bruxo cobra por mês. Preço sempre com data e fonte.",
+   "fontes": [
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/"
+    },
+    {
+     "nome": "Central de ajuda HBO Max Brasil (planos e preços, oficial, lida em 16/12/2026)",
+     "url": "https://help.hbomax.com/br-pt/Answer/Detail/000002547"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.hbomax.com/br (crédito Divulgação/HBO Max)"
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "CONFIRMADO em 16/12 na Central de ajuda oficial (help.hbomax.com/br-pt/Answer/Detail/000002547): Básico R$ 36,90 (anual R$ 334,80), Standard R$ 51,90 (R$ 466,80), Platinum R$ 66,90 (R$ 598,80); aumento para novas assinaturas em 15/12/2026; quem já assina paga o novo valor na primeira cobrança a partir de 14/01/2027; quem tem promoção só sobe quando ela acabar. Anteriores: 29,90/44,90/55,90 (Olhar Digital, ago/2025). A página diz 'países selecionados' sem listar o Brasil, mas os valores são em R$ no site br-pt. NÃO afirmar data de estreia de Harry Potter."
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "short",
+   "quadro": "60s",
+   "post_relacionado": "",
+   "status": "em_video",
+   "origem": "brasil",
+   "formato": "explicador",
+   "nota": 3.7,
+   "assunto": "ChatGPT agora liga o raciocínio avançado sozinho e isso gasta a cota do plano Plus: como desligar",
+   "palavra_chave": "chatgpt plus limite",
+   "por_que_em_alta": "Canaltech (15/12, 15h30) é o destaque do portal: OpenAI unificou as abas Chat e Work (liberação desde 14/12) e usuários relatam cota acabando mais rápido desde 07/12. Efeito direto no bolso de quem paga. Referência vidIQ não verificada: termo sem dado.",
+   "evidencias": [
+    "https://canaltech.com.br/inteligencia-artificial/chatgpt-volta-a-ativar-raciocinio-avancado-sozinho-e-consome-limite-do-plano-plus/",
+    "https://help.openai.com/pt-br/articles/12003714-chatgpt-business-models-and-limits"
+   ],
+   "angulo": "Gancho: 'Seu ChatGPT pode estar gastando o seu limite sem você pedir.' O que mudou, o que conta na cota (raciocínio, imagem, voz) e o que não conta (chat Instant), e o caminho Configurações > Geral > desligar 'Inteligência superior'.",
+   "fontes": [
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-volta-a-ativar-raciocinio-avancado-sozinho-e-consome-limite-do-plano-plus/"
+    },
+    {
+     "nome": "OpenAI Central de Ajuda (limites)",
+     "url": "https://help.openai.com/pt-br/articles/12003714-chatgpt-business-models-and-limits"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://chatgpt.com/pt-BR/plans/plus/ (crédito Divulgação/OpenAI)"
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Abrir a ajuda da OpenAI e o ChatGPT para confirmar o nome exato da opção ('Inteligência superior'/'Higher Intelligence') e o caminho do menu. Relato de cota acabando vem de fórum de usuários citado pelo Canaltech: tratar como relato, não como fato. Não citar nome de modelo (GPT-6.3 Astra) sem 2ª fonte; minha busca mostrou nomes de modelo diferentes. Não afirmar que a OpenAI reduziu a cota."
+  },
+  {
+   "data": "2026-12-16",
+   "tipo": "short",
+   "quadro": "60s",
+   "post_relacionado": "",
+   "status": "nova",
+   "origem": "brasil",
+   "formato": "noticia",
+   "nota": 3.3,
+   "assunto": "A 'Starlink chinesa' (SpaceSail) atrasa a chegada ao Brasil: Telebras diz que ainda não está pronta; prazo pode chegar a 2 anos",
+   "palavra_chave": "starlink chinesa brasil",
+   "por_que_em_alta": "Canaltech (15/12) com base em Bloomberg Línea/Telebras: SpaceSail tem 274 satélites contra meta de 324 em 2026 e autorização da Anatel desde fev/2026 (até 2 anos para operar). Starlink tem mais de 11 mil satélites e 13 milhões de clientes (segundo a matéria). Nicho: internet por satélite no Brasil.",
+   "evidencias": [
+    "https://canaltech.com.br/telecom/elon-musk-agradece-starlink-chinesa-atrasa-chegada-ao-mercado-brasileiro/"
+   ],
+   "angulo": "Gancho: 'A rival chinesa da Starlink tinha data para chegar ao Brasil e atrasou.' 274 de 324 satélites, antena já certificada pela Anatel mas sem venda, e o que isso muda hoje: nada, a Starlink segue sozinha (planos de R$ 49 a R$ 619 segundo o Canaltech).",
+   "fontes": [
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/telecom/elon-musk-agradece-starlink-chinesa-atrasa-chegada-ao-mercado-brasileiro/"
+    },
+    {
+     "nome": "Bloomberg Línea (citada pelo Canaltech, localizar)",
+     "url": "https://www.bloomberglinea.com.br/"
+    }
+   ],
+   "imagens_oficiais": [
+    "Wikimedia Commons (satélite/foguete, conferir licença) ou gráfico nosso"
+   ],
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Só li o Canaltech; achar a matéria original da Bloomberg Línea ou 2ª fonte e a nota da Anatel (autorização fev/2026). Manchete cita Elon Musk 'agradece': não usar sem ler. Números de satélites e de planos vêm só do Canaltech. Público menor: serve como reserva se HBO Max não fechar."
+  },
+  {
+   "data": "2026-12-15",
+   "origem": "brasil",
+   "quadro": "60s",
+   "formato": "alerta",
+   "tipo": "short",
+   "nota": 3.8,
+   "assunto": "Anatel Protege: você vai poder bloquear novas linhas de celular no seu CPF pelo gov.br (minuta circula entre as operadoras, regulamento previsto para janeiro de 2027)",
+   "palavra_chave": "bloquear linha de celular no cpf",
+   "por_que_em_alta": "Mobile Time (04/12) revelou a minuta; Anatel debateu com as operadoras em 11/12. Cai na pauta de serviço ao consumidor/golpe que mais deu view no canal; irmão do BC Protege+ (bloqueio de contas, dez/2025). Sem dado vidIQ direto: nota menor.",
+   "evidencias": [
+    "https://mobiletime.com.br/noticias/04/12/2026/anatel-protege-90-dias",
+    "https://teletime.com.br/04/09/2026/anatel-protege-cpf/"
+   ],
+   "angulo": "Gancho: 'Dá para abrir uma linha de celular no seu nome sem você saber. A Anatel quer um botão para travar isso.' O que é, login gov.br prata/ouro, 90 dias para as operadoras, e o que fazer HOJE (BC Protege+). Tratar como proposta, nunca como regra em vigor.",
+   "fontes": [
+    {
+     "nome": "Mobile Time",
+     "url": "https://mobiletime.com.br/noticias/04/12/2026/anatel-protege-90-dias"
+    },
+    {
+     "nome": "TeleTime",
+     "url": "https://teletime.com.br/04/09/2026/anatel-protege-cpf/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.gov.br/anatel (crédito Divulgação/Anatel)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "status": "em_video",
+   "verificar_antes": "Confirmar na Anatel/Mobile Time se a minuta mudou após a reunião de 11/12; não afirmar data de vigência."
+  },
+  {
+   "data": "2026-12-15",
+   "origem": "brasil",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "nota": 4.3,
+   "assunto": "Como formatar celular Samsung (restaurar o padrão de fábrica) sem perder fotos e contas, passo a passo 2026",
+   "palavra_chave": "como formatar celular samsung",
+   "por_que_em_alta": "vidIQ: 12 mil buscas/mês, concorrência 36, nota 62. Tutorial de celular, evergreen, que dá para mostrar na página oficial de ajuda da Samsung. Alternativa à pauta 'limpar PC' (mais buscas, mas concorrência 49).",
+   "evidencias": [
+    "data/vidiq.json: como formatar celular samsung",
+    "https://www.samsung.com/br/support/"
+   ],
+   "angulo": "Resultado primeiro: 'Em 5 minutos seu Galaxy volta ao zero, e você não perde nada se fizer o backup antes.' Backup (Samsung Cloud/Google), reset em Configurações > Gerenciamento geral, remover contas antes (FRP), erros comuns.",
+   "fontes": [
+    {
+     "nome": "Suporte Samsung Brasil",
+     "url": "https://www.samsung.com/br/support/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.samsung.com/br/support/ (gravação de tela, crédito Samsung)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "status": "nova",
+   "verificar_antes": "Conferir caminhos do menu na página oficial (One UI atual) antes de escrever os passos."
+  },
+  {
+   "data": "2026-12-14",
+   "assunto": "GTA 6 no PC: a Take-Two citou um 'lançamento comercial' em pedidos ao GitHub e 7.855 repositórios de portes piratas caíram, mas não há versão oficial nem data",
+   "por_que_em_alta": "'gta vi' está entre as buscas em alta do Google Trends BR hoje (14/12); vídeo 'GTA VI NO PC' de canal pequeno fez 26 mil views (49x a média, vidIQ 09/12); 'como jogar gta no pc' tem 410 mil buscas/mês no vidIQ (concorrência 41)",
+   "evidencias": [
+    "https://www.mixvale.com.br/2026/12/03/gta-6-on-pc-take-two-interactive-cites-a-commercial-release-in-github/",
+    "https://trends.google.com/trending/rss?geo=BR",
+    "vidIQ: 'como jogar gta no pc' 410 mil buscas/mês, concorrência 41"
+   ],
+   "angulo": "'Seu GTA 6 no PC não existe ainda': o que a Take-Two disse de verdade (só cita lançamento comercial futuro, sem data), por que os 'GTA 6 PC' do YouTube são porte pirata/golpe e o que fazer hoje. ATENÇÃO: só gravar se o roteirista achar 2ª fonte confiável (só a Mix Vale foi lida) e tratar o relatório de 1T/2027 como rumor.",
+   "formato": "alerta",
+   "tipo": "short",
+   "quadro": "60s",
+   "fontes": [
+    {
+     "nome": "Mix Vale (resumo dos pedidos DMCA da Take-Two ao GitHub, 01/12)",
+     "url": "https://www.mixvale.com.br/2026/12/03/gta-6-on-pc-take-two-interactive-cites-a-commercial-release-in-github/"
+    },
+    {
+     "nome": "GamesRadar",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"
+    },
+    {
+     "nome": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html"
+    },
+    {
+     "nome": "TweakTown",
+     "url": "https://tweaktown.com/news/115044/take-two-is-playing-whack-a-mole-with-gta-6-pc-ports-and-it-just-swung-its-biggest-hammer-yet"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.rockstargames.com/VI"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": ""
+   },
+   "nota": 4,
+   "status": "em_video",
+   "verificar_antes": "14/12 Produtor: 2a fonte confirmada (GamesRadar, Notebookcheck, TweakTown, Hypebeast). Contagem diverge (7.855 Mix Vale; ~7.800 em 11 notificacoes TweakTown/Notebookcheck; GamesRadar 11 avisos, games.gg 10): dizer 'mais de 7 mil repositorios'. Rockstar/Take-Two NAO anunciaram PC; a frase 'commercial release' esta nos avisos, nao e confirmacao de versao PC. Relatorio de 1T/2027 = rumor, nao citar como fato."
+  },
+  {
+   "data": "2026-12-14",
+   "assunto": "Xiaomi 18 (versão base) estreou na China por 5.499 yuan: chega ao Brasil e por quanto?",
+   "por_que_em_alta": "Lançado em 10/12 na China (Gizmochina, GCN, BornCity noticiam); Xiaomi 18 Pro e Pro Max já viraram vídeo nosso, e o público BR tem procurado a linha; sem anúncio global do modelo base",
+   "evidencias": [
+    "https://gcn.com/xiaomi-18-launches-china-flagship/23906/",
+    "https://borncity.com/news/xiaomi-18-kostet-in-china-5-499-yuan-deutschlandstart-bleibt-offen/",
+    "https://gizmochina.com/2026/11/29/xiaomi-18-release-date-price-specs-and-everything-we-know/"
+   ],
+   "angulo": "O Xiaomi 18 'normal' custa 5.499 yuan na China e a Xiaomi não prometeu versão global: o que a Pro Max do Brasil (janeiro) diz sobre ele chegar. Confirmar câmeras (Leica 200 MP segundo Oficina da Net) e bateria na página oficial antes de gravar. Cotação do yuan com data, sempre 'estimativa'.",
+   "formato": "comparativo",
+   "tipo": "longo",
+   "quadro": "lafora",
+   "origem": "gringo",
+   "fontes": [
+    {
+     "nome": "Xiaomi (página oficial do produto)",
+     "url": "https://www.mi.com/global/"
+    },
+    {
+     "nome": "GCN",
+     "url": "https://gcn.com/xiaomi-18-launches-china-flagship/23906/"
+    },
+    {
+     "nome": "BornCity",
+     "url": "https://borncity.com/news/xiaomi-18-kostet-in-china-5-499-yuan-deutschlandstart-bleibt-offen/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.mi.com/global/"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "alternativas do catálogo Xiaomi/Samsung na faixa premium, se existirem"
+   },
+   "nota": 3,
+   "status": "nova",
+   "vidiq": "termo sem dado no vidIQ; nota menor"
+  }
+ ]
 }

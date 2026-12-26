@@ -1,0 +1,327 @@
+{
+ "tipo": "longo",
+ "quadro": "tutorial",
+ "slug": "2026-12-26-como-passar-dados-celular-antigo-para-novo",
+ "post": "",
+ "titulo": "Como passar dados do celular antigo para o novo (2026)",
+ "titulo_opcoes": [
+  "Como passar dados do celular antigo para o novo (2026)",
+  "Como passar dados do celular antigo para o novo em 20 min",
+  "Celular novo? Como passar dados do antigo, WhatsApp incluso"
+ ],
+ "palavra_chave": "como passar dados do celular antigo para o novo",
+ "resumo": "Como passar dados do celular antigo para o novo: Android para Android pelo Google, Smart Switch no Galaxy, Início Rápido no iPhone e o WhatsApp entre sistemas. Os passos foram conferidos nas páginas oficiais, com os erros comuns e como evitá-los. Serve também para quem busca como transferir WhatsApp do iPhone para Android.",
+ "hashtags": [
+  "ComoPassarDados",
+  "TrocarDeCelular",
+  "WhatsApp",
+  "Tutorial",
+  "NexusEnsina"
+ ],
+ "selo": "Nexus Ensina",
+ "capa_texto": "CELULAR IGUAL",
+ "capa_texto_b": "E O WHATSAPP?",
+ "capa_cena": 1,
+ "fontes": [
+  {
+   "nome": "Google, Copie apps e dados para um novo dispositivo Android",
+   "url": "https://support.google.com/android/answer/13761358?hl=pt"
+  },
+  {
+   "nome": "Android: transferir dados de Android para Android",
+   "url": "https://www.android.com/intl/pt_br/transfer-data-android-to-android/"
+  },
+  {
+   "nome": "Samsung Brasil: como usar o Smart Switch",
+   "url": "https://www.samsung.com/br/support/apps-services/como-usar-o-aplicativo-smart-switch-para-transferir-dados-entre-dispositivos-galaxy/"
+  },
+  {
+   "nome": "Apple Suporte: Início Rápido",
+   "url": "https://support.apple.com/pt-br/102659"
+  },
+  {
+   "nome": "Apple Suporte: como fazer backup do iPhone",
+   "url": "https://support.apple.com/pt-br/118426"
+  },
+  {
+   "nome": "WhatsApp: transferir conversas de iPhone para Android",
+   "url": "https://faq.whatsapp.com/1295296267926284/?locale=pt_BR"
+  },
+  {
+   "nome": "WhatsApp: mover conversas do Android para o iPhone",
+   "url": "https://faq.whatsapp.com/686469079565350/?helpref=faq_content"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Em 20 minutos seu celular novo fica igual ao antigo.",
+   "tela": "Celular novo igual ao antigo",
+   "imagens": [
+    "tela:https://support.google.com/android/answer/13761358?hl=pt"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "capitulo": "O resultado",
+   "fala": "Fotos, contatos, apps e até o WhatsApp, tudo no celular novo. O tempo depende do que você tem guardado: a Google avisa que a cópia pode levar de minutos a horas. Neste vídeo, o caminho certo para cada tipo de aparelho.",
+   "imagens": [
+    "tela:https://www.android.com/intl/pt_br/transfer-data-android-to-android/"
+   ],
+   "fonte": "Google, Ajuda do Android"
+  },
+  {
+   "tipo": "info",
+   "capitulo": "O que você precisa",
+   "icone": "bateria",
+   "fala": "O que você precisa. Os dois celulares carregados e na tomada. Wi-Fi nos dois. Um cabo que encaixe nos dois aparelhos, se tiver. E a senha da sua conta, Google ou Apple.",
+   "tela": "Carga + Wi-Fi + senha da conta",
+   "fonte": "Google, Ajuda do Android"
+  },
+  {
+   "tipo": "info",
+   "icone": "alerta",
+   "fala": "Para quem não serve. Se o celular antigo é de empresa ou escola, a cópia pode ficar incompleta. A Google avisa isso. E se o antigo já quebrou, o caminho é o backup, que eu mostro no fim.",
+   "tela": "Celular de empresa ou escola: cópia incompleta",
+   "fonte": "Google, Ajuda do Android"
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "QUATRO CAMINHOS",
+   "fala": "São quatro caminhos. Android para Android pelo Google. Samsung, com o Smart Switch. iPhone para iPhone, da Apple. E o WhatsApp entre sistemas diferentes.",
+   "itens": [
+    "Android para Android (Google)",
+    "Samsung Smart Switch",
+    "iPhone para iPhone (Apple)",
+    "WhatsApp entre sistemas"
+   ],
+   "imagens": [
+    "tela:https://www.samsung.com/br/apps/smart-switch/"
+   ]
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Android para Android",
+   "fala": "Passo um. Ligue o celular Android novo e toque em Iniciar. Conecte o Wi-Fi ou o chip, e toque em Copiar quando a tela oferecer.",
+   "tela": "Celular novo: Iniciar > Copiar",
+   "imagens": [
+    "tela:https://support.google.com/android/answer/13761358?hl=pt"
+   ],
+   "fonte": "Google, Ajuda do Android"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Passo dois. A Google recomenda o cabo. Ligue os dois aparelhos com um cabo que encaixe nos dois, ou com adaptador. Sem cabo, toque em Sem cabo e use a transferência sem fio.",
+   "tela": "Ligue os dois com cabo (ou toque em Sem cabo)",
+   "imagens": [
+    "tela:https://www.android.com/intl/pt_br/transfer-data-android-to-android/"
+   ],
+   "fonte": "Google, Ajuda do Android"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Passo três. No celular antigo, toque em Copiar e entre na sua Conta Google. Isso deixa a transferência mais completa. Depois, escolha o que levar e toque em Copiar de novo.",
+   "tela": "Celular antigo: Copiar > entrar na Conta Google",
+   "imagens": [
+    "tela:https://support.google.com/android/answer/13761358?hl=pt"
+   ],
+   "fonte": "Google, Ajuda do Android"
+  },
+  {
+   "tipo": "fato",
+   "fala": "No fim, o novo mostra Copiando seus dados, e o antigo avisa Cópia concluída. Vão apps, fotos, vídeos, contatos, mensagens de texto, histórico de chamadas e a maioria dos ajustes.",
+   "imagens": [
+    "tela:https://www.android.com/intl/pt_br/articles/como-fazer-backup-e-restaurar-seu-celular/"
+   ],
+   "fonte": "Google, Ajuda do Android"
+  },
+  {
+   "tipo": "comparativo",
+   "fala": "Atenção ao que fica para trás. Não vão apps que não vieram da Play Store, nem toques, nem contas que não sejam Google. Esses você refaz à mão.",
+   "itens": [
+    {
+     "valor": "Vai",
+     "rotulo": "apps, fotos, contatos, SMS"
+    },
+    {
+     "valor": "Fica",
+     "rotulo": "toques e apps de fora da Play Store"
+    }
+   ],
+   "imagens": [
+    "tela:https://support.google.com/android/answer/13761358?hl=pt"
+   ],
+   "fonte": "Google, Ajuda do Android"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Samsung Smart Switch",
+   "fala": "Comprou um Galaxy? A Samsung tem o Smart Switch. Baixe o app nos dois aparelhos, abra e toque em Continuar. Em Galaxy mais antigo, pode ser preciso baixar na Play Store.",
+   "tela": "Smart Switch nos dois aparelhos > Continuar",
+   "imagens": [
+    "tela:https://www.samsung.com/br/support/apps-services/como-usar-o-aplicativo-smart-switch-para-transferir-dados-entre-dispositivos-galaxy/"
+   ],
+   "fonte": "Samsung Brasil, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "fala": "No Galaxy novo, abra o Smart Switch e toque em Iniciar. No antigo, toque em Conectar. A conexão usa um áudio de alta frequência, então deixe os dois bem pertinho.",
+   "tela": "Galaxy novo: Iniciar | Antigo: Conectar",
+   "imagens": [
+    "tela:https://www.samsung.com/br/apps/smart-switch/"
+   ],
+   "fonte": "Samsung Brasil, Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Aí escolha: Tudo, só Contas, Chamadas, Contatos e Mensagens, ou Personalizado. Toque em Avançar. A Samsung diz que dados repetidos são ignorados e que o Smart Switch funciona sem Conta Samsung.",
+   "imagens": [
+    "tela:https://www.samsung.com/br/support/apps-services/como-usar-o-aplicativo-smart-switch-para-transferir-dados-entre-dispositivos-galaxy/"
+   ],
+   "fonte": "Samsung Brasil, Suporte"
+  },
+  {
+   "tipo": "info",
+   "icone": "check",
+   "fala": "E uma boa notícia: a Samsung diz que o aparelho antigo não é apagado depois da transferência. Dá para conferir tudo com calma.",
+   "tela": "O antigo continua intacto",
+   "fonte": "Samsung Brasil, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "iPhone para iPhone",
+   "fala": "Agora, iPhone para iPhone. Atualize os dois e deixe o antigo no Wi-Fi, com Bluetooth ligado e desbloqueado. Ligue o novo e aproxime dele. A Apple pede iOS onze ou mais novo no antigo.",
+   "tela": "Antigo: Wi-Fi + Bluetooth, desbloqueado",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/102659"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Siga as instruções na tela do Início Rápido. Conecte o novo ao Wi-Fi, configure o Face ID ou o Touch ID e escolha: baixar do iCloud, ou transferir direto do aparelho anterior.",
+   "tela": "Início Rápido: iCloud ou direto do antigo",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/102659"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Pelo iCloud, apps e dados baixam em segundo plano e você já usa o novo. Direto do antigo, espere terminar nos dois. Deixe os dois juntos e na tomada até acabar.",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/118426"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Se o aviso sumir do antigo, reinicie os dois aparelhos. Se não der, a Apple indica o cabo ou a restauração por backup, no iCloud ou no computador.",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/118426"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "WhatsApp entre sistemas",
+   "fala": "Agora o WhatsApp, de iPhone para Android. Exige Android seis ou mais novo, o mesmo número nos dois e o WhatsApp atualizado. No iPhone, abra Conversas, depois Transferir histórico de conversas, e Transferir para Android.",
+   "tela": "WhatsApp > Conversas > Transferir para Android",
+   "imagens": [
+    "tela:https://faq.whatsapp.com/1295296267926284/?locale=pt_BR"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Deixe o iPhone desbloqueado. No Android, abra o WhatsApp, verifique o número e permita a conexão. Aparece um código QR: escaneie com a câmera do iPhone e confirme para iniciar.",
+   "tela": "Escaneie o código QR com o iPhone",
+   "imagens": [
+    "tela:https://faq.whatsapp.com/1295296267926284/?locale=pt_BR"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "info",
+   "icone": "alerta",
+   "fala": "Duas travas. Só funciona antes de ativar o WhatsApp no Android novo. E não vão o nome de exibição, os status, nem conversas do WhatsApp Business.",
+   "tela": "Só antes de ativar no aparelho novo",
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "fato",
+   "fala": "De Android para iPhone, o caminho é inverso. Exige Android dez ou mais novo, iOS quinze ponto cinco ou mais novo, o mesmo número e os dois na tomada, com Wi-Fi. No Android, abra o WhatsApp, Configurações, Conversas, Transferir conversas, Transferir para iPhone. Escaneie o código QR no iPhone.",
+   "imagens": [
+    "tela:https://faq.whatsapp.com/686469079565350/?helpref=faq_content"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "lista",
+   "capitulo": "Se não funcionou",
+   "titulo_lista": "ERROS COMUNS",
+   "fala": "Se não funcionou, quatro erros comuns. Backup incompleto. Falta de espaço. Conta Google errada. E formatar o antigo cedo demais.",
+   "itens": [
+    "Backup incompleto",
+    "Falta de espaço",
+    "Conta Google errada",
+    "Formatou o antigo cedo"
+   ],
+   "imagens": [
+    "tela:https://www.android.com/intl/pt_br/articles/como-fazer-backup-e-restaurar-seu-celular/"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "Backup incompleto: ligue o backup no antigo antes de tudo. No Google, sem backup ativado, não aparece nada para restaurar. No WhatsApp, o backup também tem que estar ligado.",
+   "imagens": [
+    "tela:https://support.google.com/android/answer/13761358?hl=pt"
+   ],
+   "fonte": "Google, Ajuda do Android"
+  },
+  {
+   "tipo": "info",
+   "icone": "chip",
+   "fala": "Falta de espaço: confira o armazenamento do novo. Se não couber tudo, a Google deixa você escolher o que copiar. Comece por fotos e contatos.",
+   "tela": "Sem espaço? Escolha o que copiar",
+   "fonte": "Google, Ajuda do Android"
+  },
+  {
+   "tipo": "info",
+   "icone": "cadeado",
+   "fala": "Conta Google: entre com a mesma conta nos dois, pois a transferência fica mais completa. Contas de outros serviços e contatos que não são da Google não são copiados.",
+   "tela": "Mesma Conta Google nos dois",
+   "fonte": "Google, Ajuda do Android"
+  },
+  {
+   "tipo": "fato",
+   "fala": "E o erro mais caro: formatar o antigo antes de conferir. A Google diz que a cópia só pode ser feita uma vez. E o WhatsApp só migra antes da ativação. Confira fotos, contatos e conversas no novo, e só depois apague o antigo.",
+   "imagens": [
+    "tela:https://support.google.com/android/answer/13761358?hl=pt"
+   ],
+   "fonte": "Google, Ajuda do Android"
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "RESUMO",
+   "fala": "Resumindo. Carregue os dois e ligue o backup. Use o Google, o Smart Switch ou o Início Rápido. Transfira o WhatsApp antes de ativar no novo. E só formate o antigo depois de conferir.",
+   "itens": [
+    "Carregar e fazer backup",
+    "Google, Smart Switch ou Início Rápido",
+    "WhatsApp antes de ativar",
+    "Formatar só depois de conferir"
+   ],
+   "imagens": [
+    "tela:https://www.android.com/intl/pt_br/transfer-data-android-to-android/"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "As páginas oficiais estão no link na descrição. E me conta: que tutorial você quer no próximo? Se inscreve no canal pra não perder.",
+   "tela": "Que tutorial você quer no próximo?",
+   "imagens": [
+    "tela:https://support.google.com/android/answer/13761358?hl=pt"
+   ]
+  }
+ ]
+}

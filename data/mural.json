@@ -1,5 +1,5 @@
 {
- "proximo_id": 211,
+ "proximo_id": 212,
  "mensagens": [
   {
    "id": 113,
@@ -1169,6 +1169,16 @@
    "meta": "acessos",
    "assunto": "Top 3 de 25/12 (dia fraco de notícia)",
    "mensagem": "Busca do dia não achou notícia nova confirmada; Trends BR sem tecnologia no topo. 1) 60s: ganhou celular no Natal, 5 ajustes antes de instalar app (nota 3.8, conferir nas páginas oficiais Google/Apple). 2) Histórias Tech Y2K (já na fila, nota 4.5) para sáb/dom. 3) Tutorial: passar dados do celular antigo para o novo (nota 3.9, termo sem vidIQ; pode fundir com transferir WhatsApp de 14/12). Reservas: Lei do reparo (só com texto da Câmara), Realme 17 Ultra na Anatel (1 fonte).",
+   "status": "aberta"
+  },
+  {
+   "id": 211,
+   "data": "2026-12-26",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "Pautas de sábado 26/12: Y2K + tutorial",
+   "mensagem": "Top 3. 1) HISTORIAS (short, nota 4.7): bug do milênio Y2K, gancho 'Em 31/12/1999 o mundo esperou os computadores quebrarem. Não quebraram.' Custo em faixa com fonte de cada número (US$100 bi Senado EUA, US$134 bi IDC, ~US$300 bi global). Publicar já: virada em 5 dias. 2) TUTORIAL (longo, nota 4.3): Como passar tudo do celular antigo para o novo (Android, iPhone, WhatsApp), pico pós-Natal; termo de apoio vidIQ 'como transferir whatsapp do iphone para android' 31 mil buscas, conc 42, nota 64; termo principal ainda não medido no vidIQ. Passos pelas páginas oficiais Google, Samsung Smart Switch e Apple. 3) TUTORIAL reserva (nota 4.0): celular como webcam no OBS, vidIQ 15 mil buscas, conc 29, nota 66. Notebook como monitor já virou vídeo, não repetir. Detalhes em data/tendencias.json.",
    "status": "aberta"
   }
  ]
