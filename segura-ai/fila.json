@@ -840,7 +840,21 @@
   },
   {
    "slug": "gas-cheiro-ligar-de-fora",
-   "status": "pronto"
+   "status": "revisar",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "pergunta",
+    "duracao": "curto",
+    "legenda": "curta",
+    "hashtags": "poucas"
+   },
+   "motivo": [
+    "cena 4: fala diz 'celular na mão' e o título gira em torno do celular, mas o quadro mostra só um celular minúsculo no chão, longe da mão do personagem",
+    "pôr o celular na mão (ou perto dela, em destaque) e o personagem 'ligando'. Cena 8 (fala 'liga pros bombeiros, 193'): não há celular nem porta na cena, só o personagem saindo de quadro cortado na borda",
+    "pôr objeto celular/porta e manter o personagem inteiro na tela. Cena 7: fala manda 'abrir portas e janelas pra ventilar' (8,9s) e a cozinha não tem porta nem janela",
+    "pôr objeto janela/porta ou encurtar a fala. Avisos: cena 3 a faísca aparece fora do interruptor (ele não está no quadro)",
+    "cena 5 o personagem deitado fica quase todo fora do quadro. Capa ok, número do placar confere."
+   ]
   },
   {
    "slug": "tomada-estalo-faisca",
@@ -858,7 +872,16 @@
   },
   {
    "slug": "mina-de-ferro-por-dentro",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-26",
+   "release": "segura-2026-12-26",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "erro_chocante",
+    "duracao": "curto",
+    "legenda": "pergunta",
+    "hashtags": "nicho"
+   }
   },
   {
    "slug": "siderurgica-por-dentro",
