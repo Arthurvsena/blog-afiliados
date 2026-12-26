@@ -59,7 +59,7 @@
     },
     "seg_roteirista": {
       "status": "ok",
-      "tarefa": "Escrevi 14 roteiros novos do Segura Aí 3D"
+      "tarefa": "Escrevi 1 roteiros novos do Segura Aí 3D"
     },
     "seg_publicador": {
       "status": "ok",
@@ -81,11 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-17",
-      "agente": "roteirista",
-      "texto": "Escrevi o Short do ChatGPT Plus e o longo da bateria Eve 100C, sem afirmar o que ninguém testou."
-    },
     {
       "data": "2026-12-18",
       "agente": "pesquisador",
@@ -380,6 +375,11 @@
       "data": "2026-12-26",
       "agente": "seg_narrador",
       "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-12-26",
+      "agente": "seg_roteirista",
+      "texto": "Escrevi 1 roteiros novos do Segura Aí 3D"
     }
   ]
 }

@@ -191,22 +191,14 @@
   },
   {
    "slug": "gas-cheiro-interruptor",
-   "status": "revisar",
+   "status": "pronto",
    "voz": "gemini:Orus",
    "teste": {
     "gancho": "erro_chocante",
     "duracao": "curto",
     "legenda": "pergunta",
     "hashtags": "amplas"
-   },
-   "motivo": [
-    "cena 4: fala cita exaustor e não há exaustor",
-    "trocar por \"ligar a luz ou um aparelho\"",
-    "cenas 7 e 9: o botijão não aparece e as etiquetas \"Ventila e fecha o registro\" e \"Espuma de sabão\" apontam para o forno",
-    "dar x -1.2 ao botijão e afastar o personagem do close",
-    "cena 7: fala diz \"abre janelas e portas\" e não há janela",
-    "trocar por \"ventila a cozinha\""
-   ]
+   }
   },
   {
    "slug": "incendio-eletrico-agua",
