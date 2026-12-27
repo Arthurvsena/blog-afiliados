@@ -605,11 +605,17 @@
   },
   {
    "slug": "a-transfiguracao",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-27",
+   "release": "biblia-2026-12-27",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "neemias-e-as-muralhas",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-27",
+   "release": "biblia-2026-12-27",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "o-fariseu-e-o-publicano",
