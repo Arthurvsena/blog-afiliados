@@ -1,6 +1,51 @@
 {
- "atualizado": "2026-12-26",
+ "atualizado": "2026-12-27",
  "tendencias": [
+  {
+   "origem": "br",
+   "data": "2026-12-27",
+   "quadro": "historias",
+   "tipo": "short",
+   "formato": "curiosidade",
+   "nota": 4.4,
+   "assunto": "Histórias Tech: BlackBerry viu o iPhone em 2007 e disse 'vamos ficar bem': da metade do mercado a menos de 1% em 8 anos",
+   "por_que_em_alta": "iPhone faz 20 anos em 9/01/2027 (13 dias): a conversa volta em janeiro. Queda de empresa é tema do manual (Nokia, BlackBerry); fontes: Apple Newsroom (9/1/2007), WBUR, Fortune, InformationWeek (trecho do livro Losing the Signal). Relatos divergem sobre as falas exatas; fatias de mercado variam por fonte.",
+   "evidencias": [
+    "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html",
+    "https://www.wbur.org/hereandnow/2015/05/28/losing-the-signal-blackberry",
+    "https://fortune.com/2015/05/25/what-the-blackberry-guys-said-when-they-saw-apples-iphone/"
+   ],
+   "angulo": "Gancho (até 14 palavras): 'Em 2007 a BlackBerry viu o iPhone e concluiu: vamos ficar bem.' Auge: teclado, e-mail e metade do mercado de smartphones. Virada: o iPhone com navegador completo; operadoras que não deixavam a BlackBerry fazer o mesmo; o Storm. Lição: quem decide o que o cliente quer perde para quem mostra. Pergunta final ligada ao celular de hoje. Só citar falas atribuídas ('segundo o livro/relato'); número de mercado só em faixa e com fonte.",
+   "fontes": [
+    {
+     "nome": "Apple Newsroom (anúncio do iPhone, 9/1/2007)",
+     "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html"
+    },
+    {
+     "nome": "WBUR",
+     "url": "https://www.wbur.org/hereandnow/2015/05/28/losing-the-signal-blackberry"
+    },
+    {
+     "nome": "Fortune",
+     "url": "https://fortune.com/2015/05/25/what-the-blackberry-guys-said-when-they-saw-apples-iphone/"
+    },
+    {
+     "nome": "InformationWeek",
+     "url": "https://www.informationweek.com/mobile/mobile-devices/blackberry-doomed-by-first-iphone-storm-failure/a/d-id/1320558"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html (foto de imprensa, crédito Apple)",
+    "Wikimedia Commons: BlackBerry (licença livre)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Falas divergem entre fontes: atribuir a quem relatou. Participação 'metade do mercado' (mid-2000s) e '<1% em 2015' vêm de um resumo: achar 2ª fonte numérica (IDC/Gartner) ou omitir. Não usar cenas do filme BlackBerry (2023).",
+   "status": "nova"
+  },
   {
    "origem": "br",
    "post_relacionado": "",
@@ -815,22 +860,32 @@
    "data": "2026-12-19",
    "assunto": "Histórias Tech: PlayStation chega ao Japão (3/12/1994): a Sony entra num mercado de Nintendo e Sega depois de ser deixada na mão",
    "quadro": "historias",
-   "por_que_em_alta": "Games e nostalgia são as pautas que deram views; aniversário de 32 anos em 3/12; só 2 fontes encontradas até aqui, falta 3ª fonte (Sony) para números.",
+   "por_que_em_alta": "Games e nostalgia são as pautas que deram view; 32 anos em 3/12/1994. Agora com 4 fontes abertas em 27/12 (Sony, History.com, Time, Wikipedia): data do lançamento no Japão (3/12/1994), fracasso do acordo SNES-CD com a Nintendo e 102 milhões de unidades até 2006 (Sony). Escolha de hoje (domingo, Histórias Tech #11). Sem dado de vendas do 1º dia: não citar.",
    "evidencias": [
-    "https://www.hardware.com.br/noticias/1994-tecnologia-games/amp/",
-    "https://querobolsa.com.br/revista/calendario-dezembro-2026-datas-tecnologia"
+    "https://www.playstation.com/en-us/playstation-history/",
+    "https://history.com/this-day-in-history/december-3/sony-playstation-released",
+    "https://time.com/3613610/sony-playstation/",
+    "https://en.wikipedia.org/wiki/PlayStation_(console)"
    ],
    "angulo": "Gancho: a Sony só fez um console porque a Nintendo a abandonou. Auge: 3/12/1994, lançamento no Japão; virada: parceria desfeita com a Nintendo (SNES CD), decisão por CD e 3D; lição: o rejeitado vira rival. Nota: nostalgia de games é pauta forte no canal. Conferir preço/vendas de lançamento em fonte oficial da Sony (playstation.com 'história') e Nintendo Life/IGN antes de gravar.",
    "formato": "curiosidade",
    "tipo": "short",
    "fontes": [
     {
-     "nome": "Hardware.com.br (1994)",
-     "url": "https://www.hardware.com.br/noticias/1994-tecnologia-games/amp/"
+     "nome": "PlayStation, 30 anos de história (Sony)",
+     "url": "https://www.playstation.com/en-us/playstation-history/"
     },
     {
-     "nome": "QueroBolsa (calendário tech dezembro)",
-     "url": "https://querobolsa.com.br/revista/calendario-dezembro-2026-datas-tecnologia"
+     "nome": "History.com",
+     "url": "https://history.com/this-day-in-history/december-3/sony-playstation-released"
+    },
+    {
+     "nome": "Time",
+     "url": "https://time.com/3613610/sony-playstation/"
+    },
+    {
+     "nome": "Wikipedia (fotos livres)",
+     "url": "https://en.wikipedia.org/wiki/PlayStation_(console)"
     }
    ],
    "imagens_oficiais": [],
@@ -839,8 +894,11 @@
     "id": "",
     "como_encaixa": ""
    },
-   "nota": 4,
-   "status": "nova"
+   "nota": 4.6,
+   "status": "nova",
+   "verificar_antes": "Citar só: 3/12/1994 Japão, 9/9/1995 EUA, 29/9/1995 Europa, 102 milhões até 2006 (Sony), Nintendo saiu do acordo Super Disc. Detalhes do anúncio da Nintendo (maio/1991 e 1992) conferir em 2 fontes. Fotos: Wikimedia/CC e imprensa Sony com crédito.",
+   "numero_sugerido": 11,
+   "hoje": true
   },
   {
    "data": "2026-12-19",
@@ -1393,46 +1451,6 @@
    "nota": 4,
    "status": "em_video",
    "verificar_antes": "14/12 Produtor: 2a fonte confirmada (GamesRadar, Notebookcheck, TweakTown, Hypebeast). Contagem diverge (7.855 Mix Vale; ~7.800 em 11 notificacoes TweakTown/Notebookcheck; GamesRadar 11 avisos, games.gg 10): dizer 'mais de 7 mil repositorios'. Rockstar/Take-Two NAO anunciaram PC; a frase 'commercial release' esta nos avisos, nao e confirmacao de versao PC. Relatorio de 1T/2027 = rumor, nao citar como fato."
-  },
-  {
-   "data": "2026-12-14",
-   "assunto": "Xiaomi 18 (versão base) estreou na China por 5.499 yuan: chega ao Brasil e por quanto?",
-   "por_que_em_alta": "Lançado em 10/12 na China (Gizmochina, GCN, BornCity noticiam); Xiaomi 18 Pro e Pro Max já viraram vídeo nosso, e o público BR tem procurado a linha; sem anúncio global do modelo base",
-   "evidencias": [
-    "https://gcn.com/xiaomi-18-launches-china-flagship/23906/",
-    "https://borncity.com/news/xiaomi-18-kostet-in-china-5-499-yuan-deutschlandstart-bleibt-offen/",
-    "https://gizmochina.com/2026/11/29/xiaomi-18-release-date-price-specs-and-everything-we-know/"
-   ],
-   "angulo": "O Xiaomi 18 'normal' custa 5.499 yuan na China e a Xiaomi não prometeu versão global: o que a Pro Max do Brasil (janeiro) diz sobre ele chegar. Confirmar câmeras (Leica 200 MP segundo Oficina da Net) e bateria na página oficial antes de gravar. Cotação do yuan com data, sempre 'estimativa'.",
-   "formato": "comparativo",
-   "tipo": "longo",
-   "quadro": "lafora",
-   "origem": "gringo",
-   "fontes": [
-    {
-     "nome": "Xiaomi (página oficial do produto)",
-     "url": "https://www.mi.com/global/"
-    },
-    {
-     "nome": "GCN",
-     "url": "https://gcn.com/xiaomi-18-launches-china-flagship/23906/"
-    },
-    {
-     "nome": "BornCity",
-     "url": "https://borncity.com/news/xiaomi-18-kostet-in-china-5-499-yuan-deutschlandstart-bleibt-offen/"
-    }
-   ],
-   "imagens_oficiais": [
-    "https://www.mi.com/global/"
-   ],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": "alternativas do catálogo Xiaomi/Samsung na faixa premium, se existirem"
-   },
-   "nota": 3,
-   "status": "nova",
-   "vidiq": "termo sem dado no vidIQ; nota menor"
   }
  ]
 }

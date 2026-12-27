@@ -1,0 +1,144 @@
+{
+  "tipo": "short",
+  "quadro": "historias",
+  "numero": 11,
+  "slug": "2026-12-27-historias-tech-11-playstation-japao",
+  "post": "",
+  "titulo": "História do PlayStation: o fora da Nintendo | Tech #11 #shorts",
+  "titulos_opcoes": [
+    "História do PlayStation: o fora da Nintendo | Tech #11 #shorts",
+    "História do PlayStation: o acordo que a Nintendo desfez #shorts",
+    "PlayStation no Japão: 102 milhões depois de um fora #shorts"
+  ],
+  "palavra_chave": "história do playstation",
+  "resumo": "A história do PlayStation começa com um acordo desfeito: a Nintendo largou a Sony, que então fez o próprio console e o lançou no Japão em 3/12/1994. Histórias Tech #11.",
+  "hashtags": [
+    "PlayStation",
+    "HistóriasTech",
+    "Sony",
+    "Nintendo"
+  ],
+  "selo": "Histórias Tech #11",
+  "fontes": [
+    {
+      "nome": "PlayStation: história do PlayStation (consulta)",
+      "url": "https://www.playstation.com/en-us/playstation-history"
+    },
+    {
+      "nome": "History.com: Sony PlayStation released (3 de dezembro)",
+      "url": "https://www.history.com/this-day-in-history/december-3/sony-playstation-released"
+    },
+    {
+      "nome": "Time: Sony PlayStation",
+      "url": "https://time.com/3613610/sony-playstation/"
+    },
+    {
+      "nome": "Wikipedia: PlayStation (console)",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(console)"
+    }
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "A Nintendo largou a Sony no meio do caminho. Dali nasceu o PlayStation.",
+      "tela": "A Nintendo largou a Sony",
+      "imagens": [
+        "url:https://upload.wikimedia.org/wikipedia/commons/6/60/PlayStation-SCPH-1000-with-Controller.jpg|Evan-Amos, domínio público, via Wikimedia Commons"
+      ]
+    },
+    {
+      "tipo": "fato",
+      "fala": "A Sony ia fazer um leitor de CD para o Super Nintendo. O projeto se chamava {Play Station|Plêi Stêishon}.",
+      "imagens": [
+        "tela:https://www.history.com/this-day-in-history/december-3/sony-playstation-released"
+      ],
+      "fonte": "History.com"
+    },
+    {
+      "tipo": "fato",
+      "fala": "Só que a Nintendo desistiu do acordo. Segundo a History, temia perder direitos e parte do lucro.",
+      "imagens": [
+        "url:https://upload.wikimedia.org/wikipedia/commons/d/d6/PlayStation_SCPH_1000_with_Controller.png|Evan-Amos, domínio público, via Wikimedia Commons"
+      ],
+      "fonte": "History.com"
+    },
+    {
+      "tipo": "comparativo",
+      "fala": "A Sony podia ter deixado o projeto morrer. Em vez disso, decidiu fazer o próprio console, só com CD.",
+      "imagens": [
+        "url:https://upload.wikimedia.org/wikipedia/commons/1/19/Sony-PlayStation-SCPH-1000-Motherboard-Top.jpg|Evan-Amos, domínio público, via Wikimedia Commons"
+      ],
+      "fonte": "History.com e Wikipedia",
+      "itens": [
+        {
+          "valor": "Chip",
+          "rotulo": "Nintendo: cartucho"
+        },
+        {
+          "valor": "CD",
+          "rotulo": "PlayStation"
+        }
+      ]
+    },
+    {
+      "tipo": "data",
+      "fala": "{3/12/1994|três de dezembro de mil novecentos e noventa e quatro}. O PlayStation chega às lojas do Japão.",
+      "destaque": "3 DEZ 1994",
+      "rotulo": "PlayStation lançado no Japão",
+      "imagens": [
+        "url:https://upload.wikimedia.org/wikipedia/commons/d/de/PlayStation_SCPH-1000_and_PlayStation_Controller_20070713.jpg|Nicholas Wang, CC BY-SA 2.0, via Wikimedia Commons"
+      ],
+      "fonte": "History.com, Time e Wikipedia"
+    },
+    {
+      "tipo": "linha",
+      "fala": "Nos Estados Unidos, veio em {9/9/1995|nove de setembro de mil novecentos e noventa e cinco}. Na Europa, vinte dias depois.",
+      "itens": [
+        {
+          "data": "3/12/1994",
+          "texto": "Japão"
+        },
+        {
+          "data": "9/9/1995",
+          "texto": "Estados Unidos"
+        },
+        {
+          "data": "29/9/1995",
+          "texto": "Europa"
+        }
+      ],
+      "imagens": [
+        "url:https://upload.wikimedia.org/wikipedia/commons/6/61/BEST_HIT_CHRONICLE_PlayStation_SCPH-1000_%2850199864032%29.jpg|Mayuki Sawatari, CC BY 2.0, via Wikimedia Commons"
+      ],
+      "fonte": "Time e Wikipedia"
+    },
+    {
+      "tipo": "numero",
+      "fala": "Até {2006|dois mil e seis}, a Sony informou mais de {102 milhões|cento e dois milhões} de consoles vendidos no mundo.",
+      "destaque": "102 milhões",
+      "rotulo": "de PlayStation vendidos até 2006",
+      "imagens": [
+        "url:https://upload.wikimedia.org/wikipedia/commons/d/d3/PlayStation_SCPH-1000_outputs_20070713.jpg|Nicholas Wang, CC BY-SA 2.0, via Wikimedia Commons"
+      ],
+      "fonte": "History.com (Sony)"
+    },
+    {
+      "tipo": "fato",
+      "fala": "A lição é curiosa. O não da Nintendo deu à Sony um motivo para fazer o que ela não faria.",
+      "imagens": [
+        "url:https://upload.wikimedia.org/wikipedia/commons/6/60/PlayStation-SCPH-1000-with-Controller.jpg|Evan-Amos, domínio público, via Wikimedia Commons"
+      ],
+      "fonte": "History.com"
+    },
+    {
+      "tipo": "cta",
+      "fala": "Qual foi o seu primeiro PlayStation? Conta nos comentários. A Nintendo largou a Sony no meio do caminho.",
+      "tela": "Qual foi o seu primeiro PlayStation?",
+      "imagens": [
+        "url:https://upload.wikimedia.org/wikipedia/commons/d/d6/PlayStation_SCPH_1000_with_Controller.png|Evan-Amos, domínio público, via Wikimedia Commons"
+      ]
+    }
+  ],
+  "capa_texto": "NINTENDO LARGOU",
+  "capa_cena": 0
+}
