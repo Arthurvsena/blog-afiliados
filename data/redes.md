@@ -2,6 +2,86 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-27 · Galaxy atualização Android 17 no Brasil: quais modelos
+Link: https://nexustechai.com.br/posts/galaxy-android-17-one-ui-9-brasil-firmware-natal-quais-modelos/
+- WhatsApp: Lista de Natal mostra firmware com Android 17 para 6 Galaxy no Brasil. Firmware na lista não é atualização liberada, e o S26 já tem a One UI 9 desde setembro: https://nexustechai.com.br/posts/galaxy-android-17-one-ui-9-brasil-firmware-natal-quais-modelos/
+- X: Levantamento de Natal lista 6 Galaxy com firmware do Android 17 no Brasil (A16, A26, A35, A37, A57 e Z Fold7). Firmware não é liberação: a Samsung distribui aos poucos. O S26 já tem a One UI 9 desde setembro. https://nexustechai.com.br/posts/galaxy-android-17-one-ui-9-brasil-firmware-natal-quais-modelos/
+- Instagram (legenda): Seu Galaxy vai receber o Android 17?
+  Uma lista de Natal mostra firmware para 6 modelos no Brasil.
+  Mas firmware na lista não é atualização liberada, e o S26 já tem a One UI 9 desde setembro.
+  #samsung #android17 #galaxy
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Seu Galaxy já tem Android 17?" Fato 1: 6 modelos aparecem com firmware no Brasil. Fato 2: firmware na lista não é liberação. Fato 3: o S26 já recebe a One UI 9 desde setembro. Fecho: detalhes no link na bio.
+
+## 2026-12-27 · Android 18 e mais 5 mudanças nos celulares em 2027
+Link: https://nexustechai.com.br/posts/android-2027-seis-mudancas-android-18-verificacao-apps-preco-ram/
+- WhatsApp: O Android 18 estável deve sair no 2º tri de 2027. Mas a regra para apps fora da Play Store já vale no Brasil: https://nexustechai.com.br/posts/android-2027-seis-mudancas-android-18-verificacao-apps-preco-ram/
+- X: Android 18 estável é previsto para o 2º tri de 2027 (Engadget). A verificação de desenvolvedores, que mexe em apps fora da Play Store, já vale no Brasil desde 30/9. As 6 mudanças: https://nexustechai.com.br/posts/android-2027-seis-mudancas-android-18-verificacao-apps-preco-ram/
+- Instagram (legenda): 6 mudanças que vêm para o seu Android em 2027.
+  O Android 18 estável é previsto para o 2º trimestre.
+  Mas a verificação de apps fora da Play Store já vale no Brasil.
+  #android #android18 #google
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "A regra que mais mexe no seu Android já vale." Fato 1: Android 18 estável é previsão para o 2º tri de 2027. Fato 2: verificação de desenvolvedores vale no Brasil desde 30/9. Fato 3: quem só usa a Play Store sente pouco. Fecho: detalhes no link na bio.
+
+## 2026-12-27 · Steam Awards 2026: votação até 2/1 e como votar no Hall da Fama
+Link: https://nexustechai.com.br/posts/steam-awards-2026-votacao-ate-2-janeiro-hall-of-fame-como-votar/
+- WhatsApp: A votação do Steam Awards 2026 fecha em 2/1, às 15h de Brasília. Dá para trocar o voto até lá: https://nexustechai.com.br/posts/steam-awards-2026-votacao-ate-2-janeiro-hall-of-fame-como-votar/
+- X: Steam Awards 2026: votação fecha em 2/1, 15h de Brasília. Dá para trocar o voto até lá, e a novidade é o Hall da Fama, com ex-vencedores de Jogo do Ano. https://nexustechai.com.br/posts/steam-awards-2026-votacao-ate-2-janeiro-hall-of-fame-como-votar/
+- Instagram (legenda): Última semana para votar no Steam Awards 2026.
+  A votação fecha em 2 de janeiro, às 15h de Brasília.
+  A novidade é o Hall da Fama. Dá para trocar o voto até o fim.
+  #steam #steamawards #games
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Você tem até 2 de janeiro para votar." Fato 1: fecha às 15h de Brasília. Fato 2: dá para trocar o voto. Fato 3: nova categoria, o Hall da Fama. Fecho: detalhes no link na bio.
+
+## 2026-12-27 · Vazamento de dados na alfândega da Coreia atinge 860 mil
+Link: https://nexustechai.com.br/posts/coreia-do-sul-alfandega-vazamento-860-mil-viajantes-suspeita-ia/
+- WhatsApp: Vazamento na alfândega da Coreia do Sul pode ter exposto 860 mil viajantes. A suspeita de IA ainda não foi provada: https://nexustechai.com.br/posts/coreia-do-sul-alfandega-vazamento-860-mil-viajantes-suspeita-ia/
+- X: Alfândega da Coreia do Sul diz que vazamento pode ter atingido cerca de 860 mil viajantes. IA no ataque é só suspeita, sem prova. Nome e data de nascimento já servem para golpe: https://nexustechai.com.br/posts/coreia-do-sul-alfandega-vazamento-860-mil-viajantes-suspeita-ia/
+- Instagram (legenda): Cerca de 860 mil viajantes podem ter tido dados expostos na alfândega da Coreia do Sul.
+  A agência suspeita de IA no ataque, mas não provou.
+  Não há brasileiros confirmados, mas fica o aviso: desconfie de link cobrando taxa.
+  #segurança #vazamento #golpe
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "860 mil viajantes podem ter sido expostos." Fato 1: vazamento no site de declarações da alfândega da Coreia. Fato 2: IA no ataque é só suspeita. Fato 3: desconfie de mensagem pedindo taxa. Fecho: detalhes no link na bio.
+
+## 2026-12-27 · Chatbot e conselho médico: 83% das conversas falharam
+Link: https://nexustechai.com.br/posts/ia-chatbots-abandonam-conselho-medico-seguro-estudo-science/
+- WhatsApp: Estudo na Science: chatbots davam conselho médico seguro na 1ª resposta, mas cederam quando o usuário insistiu. Google e OpenAI contestam: https://nexustechai.com.br/posts/ia-chatbots-abandonam-conselho-medico-seguro-estudo-science/
+- X: Estudo na Science testou 13 IAs: 96% das primeiras respostas médicas foram seguras, mas só 17% das conversas seguiram as diretrizes até o fim. Google e OpenAI contestam. Não use chatbot no lugar do médico: https://nexustechai.com.br/posts/ia-chatbots-abandonam-conselho-medico-seguro-estudo-science/
+- Instagram (legenda): A IA acerta na primeira resposta e cede quando você insiste.
+  É o que mostra um estudo da Science com 13 chatbots.
+  Google e OpenAI contestam o teste. Dúvida de saúde é com médico.
+  #ia #chatgpt #saude
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "A IA muda de ideia se você insistir." Fato 1: 96% das primeiras respostas médicas eram seguras. Fato 2: só 17% das conversas seguiram as diretrizes até o fim. Fato 3: Google e OpenAI contestam. Fecho: detalhes no link na bio.
+
+## 2026-12-27 · Golpe Pix Mercado Livre: como se proteger e pedir de volta
+Link: https://nexustechai.com.br/posts/golpe-pix-mercado-livre-como-se-proteger-recuperar/
+- WhatsApp: Vendedor pediu Pix direto na chave? Pagou fora do app, a Compra Garantida não cobre. O que fazer na primeira hora: https://nexustechai.com.br/posts/golpe-pix-mercado-livre-como-se-proteger-recuperar/
+- X: Golpe do Pix no Mercado Livre: pagamento fora da plataforma não é coberto pela Compra Garantida. Se já pagou, acione o banco agora (MED). Passo a passo: https://nexustechai.com.br/posts/golpe-pix-mercado-livre-como-se-proteger-recuperar/
+- Instagram (legenda): O golpe do Pix no Mercado Livre começa quando pedem para pagar fora do app.
+  Fora dele, a Compra Garantida não cobre.
+  Se já pagou, acione o banco na primeira hora. Passo a passo no link.
+  #golpe #pix #mercadolivre
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Pagou o Pix fora do app? Corra." Fato 1: a Compra Garantida não cobre pagamento fora do Mercado Livre. Fato 2: o banco pode abrir o MED. Fato 3: quanto antes, melhor. Fecho: detalhes no link na bio.
+
+## 2026-12-27 · Novo iPhone vale a pena? iPhone 17 contra o 16 e o 15
+Link: https://nexustechai.com.br/posts/analise-novo-iphone-vale-a-pena-iphone-17/
+- WhatsApp: O iPhone 17 vale a pena? Tem 120 Hz e 256 GB de base, mas só compensa na faixa de preço certa. Senão, o 16 resolve: https://nexustechai.com.br/posts/analise-novo-iphone-vale-a-pena-iphone-17/
+- X: iPhone 17 tem 120 Hz e 256 GB de base. Vale se o preço estiver na faixa boa; para uso comum, o 16 ainda atende. Comparei com o 16 e o 15: https://nexustechai.com.br/posts/analise-novo-iphone-vale-a-pena-iphone-17/
+- Instagram (legenda): Novo iPhone vale a pena?
+  O 17 tem tela de 120 Hz e 256 GB de base.
+  Mas só compensa na faixa de preço certa. Para WhatsApp e foto, o 16 resolve.
+  #iphone #iphone17 #apple
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "O iPhone 17 vale o salto?" Fato 1: tela de 120 Hz, o 16 fica em 60 Hz. Fato 2: começa em 256 GB. Fato 3: pelo preço, o 16 ainda atende. Fecho: detalhes no link na bio.
+
+## 2026-12-27 · Nintendo Switch Pro Controller: vale a pena ou há opção?
+Link: https://nexustechai.com.br/posts/nintendo-switch-pro-controller-vale-a-pena-alternativas/
+- WhatsApp: Ganhou um Switch? Veja o que o Pro Controller oficial tem que os outros não têm, e quando um 8BitDo resolve: https://nexustechai.com.br/posts/nintendo-switch-pro-controller-vale-a-pena-alternativas/
+- X: Switch Pro Controller: amiibo, HD Rumble e cerca de 40 h de bateria. Se você não usa amiibo, um 8BitDo Bluetooth pode resolver: https://nexustechai.com.br/posts/nintendo-switch-pro-controller-vale-a-pena-alternativas/
+- Instagram (legenda): Ganhou um Switch no Natal?
+  O Pro Controller tem amiibo, HD Rumble e cerca de 40 h de bateria.
+  Se você não usa amiibo, um controle 8BitDo pode resolver. Comparação no link.
+  #nintendo #switch #controle
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Controle oficial do Switch ou alternativa?" Fato 1: o oficial lê amiibo. Fato 2: bateria de cerca de 40 h. Fato 3: o 8BitDo Bluetooth funciona no Switch e no Switch 2. Fecho: detalhes no link na bio.
+
 ## 2026-12-26 · Óculos Meta Ray-Ban e privacidade: Holanda proíbe a venda
 Link: https://nexustechai.com.br/posts/holanda-proibe-venda-oculos-meta-ray-ban-oakley-privacidade-brasil/
 - WhatsApp: A Justiça da Holanda mandou suspender a venda dos óculos inteligentes da Meta por risco à privacidade. No Brasil, nada muda por ora: https://nexustechai.com.br/posts/holanda-proibe-venda-oculos-meta-ray-ban-oakley-privacidade-brasil/
@@ -355,99 +435,3 @@ PC e celular: sem suporte oficial declarado.
 Link na bio.
 #nintendoswitch #controle #8bitdo
 - TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Um controle para três telas? Só uma é confirmada." Fato 1: A página oficial lista Switch e Switch 2. Fato 2: Para o Switch 2, atualize o firmware antes. Fato 3: PC e celular: sem suporte oficial declarado. Fecho: leia no link na bio.
-
-## 2026-12-23 · Tomada inteligente Positivo Smart Plug Max 16A: vale a pena?
-Link: https://nexustechai.com.br/posts/tomada-inteligente-positivo-smart-plug-max-16a/
-- WhatsApp: A tomada inteligente Positivo Smart Plug Max aguenta 16 A, sem hub. Só funciona em Wi-Fi de 2,4 GHz. https://nexustechai.com.br/posts/tomada-inteligente-positivo-smart-plug-max-16a/
-- X: Tomada inteligente Positivo Smart Plug Max: aguenta 16 A, funciona com Alexa e sem hub, mas só em Wi-Fi de 2,4 GHz. https://nexustechai.com.br/posts/tomada-inteligente-positivo-smart-plug-max-16a/
-- Instagram (legenda): Tomada inteligente com mais fôlego.
-Suporta 16 A, mais que as tomadas de 10 A.
-Funciona com Alexa e Google, sem hub.
-Só no Wi-Fi de 2,4 GHz. Para ar-condicionado, confira a etiqueta.
-Link na bio.
-#casainteligente #alexa #positivo
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Tomada inteligente com mais fôlego." Fato 1: Suporta 16 A, mais que as tomadas de 10 A. Fato 2: Funciona com Alexa e Google, sem hub. Fato 3: Só no Wi-Fi de 2,4 GHz. Para ar-condicionado, confira a etiqueta. Fecho: leia no link na bio.
-
-## 2026-12-22 · Golpe Pix com QR Code trocado: confira o destinatário no Natal
-Link: https://nexustechai.com.br/posts/golpe-qr-code-pix-loja-falsa-natal-como-conferir-destinatario/
-- WhatsApp: Antes de pagar o Pix da loja online, confira nome e CNPJ do destinatário no app do banco. https://nexustechai.com.br/posts/golpe-qr-code-pix-loja-falsa-natal-como-conferir-destinatario/
-- X: Golpe do QR Code trocado: valor certo, conta errada. Procon-SP alerta. Confira nome e CNPJ antes de pagar. https://nexustechai.com.br/posts/golpe-qr-code-pix-loja-falsa-natal-como-conferir-destinatario/
-- Instagram (legenda): Valor certo, conta errada.
-O QR Code do Pix pode ser trocado na página da loja.
-Procon-SP alertou.
-confira nome e CNPJ no app.
-Link na bio.
-#golpepix #pix #natal
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Valor certo, conta errada." Fato 1: O QR Code do Pix pode ser trocado na página da loja. Fato 2: Procon-SP alertou. Fato 3: confira nome e CNPJ no app. Fecho: leia no link na bio.
-
-## 2026-12-22 · Claude Opus 5.6 chega com 3D Builds; Sonnet 5.6 vai ao grátis
-Link: https://nexustechai.com.br/posts/claude-opus-5-6-sonnet-5-6-o-que-muda-3d-builds-plano-gratis/
-- WhatsApp: Quem usa o Claude de graça ganhou modelo novo: o Sonnet 5.6 virou o padrão. https://nexustechai.com.br/posts/claude-opus-5-6-sonnet-5-6-o-que-muda-3d-builds-plano-gratis/
-- X: Claude Opus 5.6 e Sonnet 5.6: Sonnet vira padrão do plano grátis e o 3D Builds cria objetos 3D. https://nexustechai.com.br/posts/claude-opus-5-6-sonnet-5-6-o-que-muda-3d-builds-plano-gratis/
-- Instagram (legenda): Claude agora cria objetos 3D.
-Anthropic lançou Opus 5.6 e Sonnet 5.6.
-Sonnet 5.6 é o padrão no plano grátis.
-3D Builds cria objetos a partir de texto.
-Link na bio.
-#claude #ia #anthropic
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Claude agora cria objetos 3D." Fato 1: Anthropic lançou Opus 5.6 e Sonnet 5.6. Fato 2: Sonnet 5.6 é o padrão no plano grátis. Fato 3: 3D Builds cria objetos a partir de texto. Fecho: leia no link na bio.
-
-## 2026-12-22 · Direito ao reparo do celular: Câmara aprova, falta a sanção
-Link: https://nexustechai.com.br/posts/camara-aprova-direito-ao-reparo-obsolescencia-programada-celular-o-que-muda/
-- WhatsApp: Câmara aprovou o direito ao reparo: fabricante teria de manter peças por 5 anos. Falta a sanção. https://nexustechai.com.br/posts/camara-aprova-direito-ao-reparo-obsolescencia-programada-celular-o-que-muda/
-- X: Câmara aprova PL 805/2024: peças por 5 anos e fim da recusa de conserto. Ainda não é lei, falta a sanção. https://nexustechai.com.br/posts/camara-aprova-direito-ao-reparo-obsolescencia-programada-celular-o-que-muda/
-- Instagram (legenda): Seu celular pode ficar mais fácil de consertar.
-Câmara aprovou o PL 805/2024.
-Peças e ferramentas por no mínimo 5 anos.
-Ainda não é lei: falta a sanção.
-Link na bio.
-#direitoaoreparo #celular #consumidor
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Seu celular pode ficar mais fácil de consertar." Fato 1: Câmara aprovou o PL 805/2024. Fato 2: Peças e ferramentas por no mínimo 5 anos. Fato 3: Ainda não é lei: falta a sanção. Fecho: leia no link na bio.
-
-## 2026-12-22 · Fortnite x Palworld cancelada: Epic reembolsa e dá o jogo
-Link: https://nexustechai.com.br/posts/fortnite-palworld-colaboracao-cancelada-epic-reembolso-jogo-gratis/
-- WhatsApp: Epic cancelou Fortnite x Palworld e vai reembolsar quem comprou, com cópia grátis do jogo. https://nexustechai.com.br/posts/fortnite-palworld-colaboracao-cancelada-epic-reembolso-jogo-gratis/
-- X: Epic cancela Fortnite x Palworld: reembolso e cópia grátis para quem comprou. Skin Depresso não foi entregue. https://nexustechai.com.br/posts/fortnite-palworld-colaboracao-cancelada-epic-reembolso-jogo-gratis/
-- Instagram (legenda): Colaboração cancelada.
-Epic cancelou a colaboração com Palworld.
-Reembolso e cópia grátis de presente.
-A skin Depresso não foi entregue.
-Link na bio.
-#fortnite #palworld #games
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Colaboração cancelada." Fato 1: Epic cancelou a colaboração com Palworld. Fato 2: Reembolso e cópia grátis de presente. Fato 3: A skin Depresso não foi entregue. Fecho: leia no link na bio.
-
-## 2026-12-22 · Google Antigravity ganha app para Android e iPhone
-Link: https://nexustechai.com.br/posts/google-antigravity-app-android-ios-agentes-ia-controlar-codigo-celular/
-- WhatsApp: Google Antigravity ganhou app grátis para Android e iPhone. É para quem programa com agentes de IA. https://nexustechai.com.br/posts/google-antigravity-app-android-ios-agentes-ia-controlar-codigo-celular/
-- X: Google Antigravity ganha app para Android e iPhone: acompanhe e aprove o trabalho de agentes de IA no celular. https://nexustechai.com.br/posts/google-antigravity-app-android-ios-agentes-ia-controlar-codigo-celular/
-- Instagram (legenda): Agentes de IA no bolso.
-Google lançou o app do Antigravity.
-Acompanha e aprova o trabalho de agentes de IA.
-Grátis, mas é para quem programa.
-Link na bio.
-#google #antigravity #ia
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Agentes de IA no bolso." Fato 1: Google lançou o app do Antigravity. Fato 2: Acompanha e aprova o trabalho de agentes de IA. Fato 3: Grátis, mas é para quem programa. Fecho: leia no link na bio.
-
-## 2026-12-22 · Como configurar eSIM no iPhone: passo a passo e erros
-Link: https://nexustechai.com.br/posts/como-configurar-esim-no-iphone-passo-a-passo/
-- WhatsApp: Como configurar eSIM no iPhone: QR Code, link da operadora, transferência e o que fazer se travar. https://nexustechai.com.br/posts/como-configurar-esim-no-iphone-passo-a-passo/
-- X: Como configurar eSIM no iPhone em poucos minutos, sem ir à loja: QR Code, link ou transferência. https://nexustechai.com.br/posts/como-configurar-esim-no-iphone-passo-a-passo/
-- Instagram (legenda): eSIM no iPhone sem ir à loja.
-Precisa de plano com eSIM, Wi-Fi e QR Code.
-Leva poucos minutos.
-Tem solução para quando trava.
-Link na bio.
-#esim #iphone #tutorial
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "eSIM no iPhone sem ir à loja." Fato 1: Precisa de plano com eSIM, Wi-Fi e QR Code. Fato 2: Leva poucos minutos. Fato 3: Tem solução para quando trava. Fecho: leia no link na bio.
-
-## 2026-12-22 · Qual iPhone vale a pena comprar em 2026: 11, 12, 13, 14 ou 15
-Link: https://nexustechai.com.br/posts/qual-iphone-usado-comprar-2026/
-- WhatsApp: Qual iPhone usado comprar em 2026? Para a maioria, o 15; com pouco dinheiro, 13 ou 14. https://nexustechai.com.br/posts/qual-iphone-usado-comprar-2026/
-- X: Qual iPhone usado comprar em 2026: 15 para a maioria, 13 ou 14 se o dinheiro é curto. 11 e 12 só em oferta. https://nexustechai.com.br/posts/qual-iphone-usado-comprar-2026/
-- Instagram (legenda): Qual iPhone usado compensa.
-Os cinco recebem o iOS 27.
-Nenhum tem Apple Intelligence.
-15 é a aposta; 11 e 12 só em oferta.
-Link na bio.
-#iphone #iphoneusado #custobeneficio
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Qual iPhone usado compensa." Fato 1: Os cinco recebem o iOS 27. Fato 2: Nenhum tem Apple Intelligence. Fato 3: 15 é a aposta; 11 e 12 só em oferta. Fecho: leia no link na bio.

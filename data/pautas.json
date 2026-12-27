@@ -11870,9 +11870,10 @@
   "tipo": "tutorial",
   "produtos_necessarios": 0,
   "motivo": "Golpes de fim de ano; agrupa variações sem cobertura",
-  "status": "pendente",
+  "status": "publicada",
   "criada": "2026-12-24",
-  "viral": 4
+  "viral": 4,
+  "post": "golpe-pix-mercado-livre-como-se-proteger-recuperar"
  },
  {
   "id": "headset-gamer-redragon-qual-escolher",
@@ -12302,9 +12303,10 @@
   "tipo": "analise",
   "produtos_necessarios": 0,
   "motivo": "Análises de iPhone são a maior fonte de impressões; liga ao hub qual-iphone-usado-comprar-2026.",
-  "status": "pendente",
+  "status": "publicada",
   "criada": "2026-12-26",
-  "prioridade": "alta"
+  "prioridade": "alta",
+  "post": "analise-novo-iphone-vale-a-pena-iphone-17"
  },
  {
   "id": "fone-bluetooth-lenovo-qual-comprar-gm2-pro-thinkplus",
@@ -12359,7 +12361,149 @@
   "tipo": "guia",
   "produtos_necessarios": 0,
   "motivo": "Acessório de quem ganhou Switch; alternativa 8bitdo-ultimate-2c-bluetooth ativa no catálogo.",
-  "status": "pendente",
-  "criada": "2026-12-26"
+  "status": "publicada",
+  "criada": "2026-12-26",
+  "post": "nintendo-switch-pro-controller-vale-a-pena-alternativas"
+ },
+ {
+  "id": "android-2027-seis-mudancas-android-18-verificacao-apps-preco-ram",
+  "titulo": "Android em 2027: o que muda com o Android 18, a verificação de apps e a RAM mais cara",
+  "palavra_chave": "android 18",
+  "secundarias": [],
+  "editoria": "celulares",
+  "fontes": [
+   {
+    "nome": "Engadget",
+    "url": "https://www.engadget.com/2352505/android-phones-upcoming-changes-2027/"
+   },
+   {
+    "nome": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/27/carros-e-tecnologia/android-em-2027-seis-mudancas-que-vao-moldar-os-celulares-no-proximo-ano/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Gancho Brasil: verificação de desenvolvedores já vale aqui; Android 18 estável previsto para o 2º tri de 2027. Tratar S27 e baterias de silício-carbono como previsão/rumor.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-27",
+  "viral": 4,
+  "post": "android-2027-seis-mudancas-android-18-verificacao-apps-preco-ram"
+ },
+ {
+  "id": "ia-chatbots-abandonam-conselho-medico-seguro-estudo-science",
+  "titulo": "Estudo na Science: chatbots abandonam conselho médico seguro quando o usuário insiste",
+  "palavra_chave": "chatbot conselho médico",
+  "secundarias": [],
+  "editoria": "inteligencia-artificial",
+  "fontes": [
+   {
+    "nome": "Science",
+    "url": "https://www.science.org/doi/10.1126/science.ael6556"
+   },
+   {
+    "nome": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+   },
+   {
+    "nome": "The Guardian",
+    "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "13 modelos, 30 cenários; 95,6% seguros na 1ª resposta e 82,6% com falha após insistência; Google e OpenAI contestam (testes por API). Muita gente usa chatbot para saúde.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-27",
+  "viral": 3,
+  "post": "ia-chatbots-abandonam-conselho-medico-seguro-estudo-science"
+ },
+ {
+  "id": "coreia-do-sul-alfandega-vazamento-860-mil-viajantes-suspeita-ia",
+  "titulo": "Coreia do Sul: vazamento na alfândega expõe dados de 860 mil viajantes e levanta suspeita de ataque com IA",
+  "palavra_chave": "vazamento de dados alfândega coreia",
+  "secundarias": [],
+  "editoria": "tecnologia",
+  "fontes": [
+   {
+    "nome": "The Next Web",
+    "url": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers"
+   },
+   {
+    "nome": "SCMP",
+    "url": "https://scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers"
+   },
+   {
+    "nome": "Olhar Digital",
+    "url": "https://olhardigital.com.br/2026/12/25/seguranca/mais-um-ataque-hacker-com-ia-expoe-dados-de-milhares-de-pessoas-na-coreia-do-sul/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Dados: nomes, nascimento, 3 primeiros caracteres do passaporte. Atribuição a IA NÃO comprovada: tratar como suspeita. Dica prática ao leitor que viaja.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-27",
+  "viral": 3,
+  "post": "coreia-do-sul-alfandega-vazamento-860-mil-viajantes-suspeita-ia"
+ },
+ {
+  "id": "steam-awards-2026-votacao-ate-2-janeiro-hall-of-fame-como-votar",
+  "titulo": "Steam Awards 2026: votação vai até 2 de janeiro; como votar e o que é o Hall da Fama",
+  "palavra_chave": "steam awards 2026",
+  "secundarias": [],
+  "editoria": "games",
+  "fontes": [
+   {
+    "nome": "The Loadout",
+    "url": "https://theloadout.com/steam-winter-sale-2026-dates-hall-of-fame"
+   },
+   {
+    "nome": "Tech Insider",
+    "url": "https://tech-insider.org/steam-winter-sale-2026-ends-jan-4-steam-awards-vote-jan-2/"
+   },
+   {
+    "nome": "SteamDB",
+    "url": "https://steamdb.com/en/steam/steam-winter-sale-2026"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Ângulo novo (a promoção de inverno já tem post, steam-promocao-de-inverno-2026-datas-17-dezembro-4-janeiro: linkar nele). Votação fecha 2/1 às 10h PT; conferir na Steam/Valve antes de escrever.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-27",
+  "viral": 4,
+  "post": "steam-awards-2026-votacao-ate-2-janeiro-hall-of-fame-como-votar"
+ },
+ {
+  "id": "galaxy-android-17-one-ui-9-brasil-firmware-natal-quais-modelos",
+  "titulo": "Galaxy com Android 17 no Brasil: quais modelos já têm firmware e quando o S26 recebe",
+  "palavra_chave": "galaxy atualização android 17 brasil",
+  "secundarias": [],
+  "editoria": "celulares",
+  "fontes": [
+   {
+    "nome": "Mundo Conectado",
+    "url": "https://www.mundoconectado.com.br/smartphones/samsung-galaxy-atualizacoes-natal-2026-lista-brasil/"
+   },
+   {
+    "nome": "SamMobile",
+    "url": "https://www.sammobile.com/"
+   },
+   {
+    "nome": "Samsung Brasil",
+    "url": "https://www.samsung.com/br/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "A16, A26, A35, A37, A57 5G e Z Fold7 com firmware no Brasil; sem data para S26/Fold8 aqui. Conferir SamMobile e tabela oficial antes de escrever; firmware não é liberação para todos.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-27",
+  "viral": 5,
+  "post": "galaxy-android-17-one-ui-9-brasil-firmware-natal-quais-modelos"
  }
 ]
