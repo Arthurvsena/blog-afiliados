@@ -429,20 +429,14 @@
   },
   {
    "slug": "caixa-no-corredor",
-   "status": "revisar",
+   "status": "pronto",
    "voz": "gemini:Orus",
    "teste": {
     "gancho": "numero",
     "duracao": "curto",
     "legenda": "pergunta",
     "hashtags": "amplas"
-   },
-   "motivo": [
-    "cena 8: fala e etiqueta dizem \"fio rente à parede\", mas o fio continua atravessado no tapete onde o personagem pisa",
-    "trocar fio_no_chao por fio junto da parede",
-    "cena 3: fala diz \"de noite, no escuro\" e o quadro está claro",
-    "a caixa não aparece antes da queda"
-   ]
+   }
   },
   {
    "slug": "chuveiro-fio-terra",

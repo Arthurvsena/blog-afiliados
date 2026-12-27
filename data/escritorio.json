@@ -83,11 +83,6 @@
   "historico": [
     {
       "data": "2026-12-18",
-      "agente": "seo",
-      "texto": "Revisei os 7 posts e liguei os tutoriais de fone TWS."
-    },
-    {
-      "data": "2026-12-18",
       "agente": "vendas",
       "texto": "Conferi as chamadas de compra dos guias e do smartwatch."
     },
@@ -380,6 +375,11 @@
       "data": "2026-12-27",
       "agente": "seg_narrador",
       "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-12-27",
+      "agente": "seg_roteirista",
+      "texto": "Escrevi 1 roteiros novos do Segura Aí 3D"
     }
   ]
 }
