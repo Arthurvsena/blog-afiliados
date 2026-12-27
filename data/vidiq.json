@@ -1,39 +1,9 @@
 {
-  "atualizado": "2026-12-23",
+  "atualizado": "2026-12-27",
   "fonte": "vidIQ (keyword research, perguntas em português; outliers de Shorts)",
-  "creditos_restantes": 10,
+  "creditos_restantes": 5,
   "como_ler": "volume_mensal = buscas estimadas por mês no YouTube; concorrencia 0-100 (menor = mais fácil aparecer); nota 0-100 (maior = melhor oportunidade). Prefira nota >= 60 e concorrência <= 50.",
   "palavras": [
-    {
-      "termo": "como automatizar o whatsapp",
-      "volume_mensal": 65056,
-      "concorrencia": 44,
-      "nota": 66,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: whatsapp",
-      "dia": "2026-11-08"
-    },
-    {
-      "termo": "como vender por grupos de whatsapp",
-      "volume_mensal": 49416,
-      "concorrencia": 35,
-      "nota": 68,
-      "crescimento_pct": 95.1,
-      "quadro_sugerido": "fora da linha (negócio)",
-      "pesquisa": "questions: whatsapp",
-      "dia": "2026-11-08"
-    },
-    {
-      "termo": "como criar grupo de ofertas no whatsapp",
-      "volume_mensal": 36906,
-      "concorrencia": 29,
-      "nota": 69,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: whatsapp",
-      "dia": "2026-11-08"
-    },
     {
       "termo": "como sistematizar whatsapp business",
       "volume_mensal": 30240,
@@ -45,124 +15,14 @@
       "dia": "2026-11-08"
     },
     {
-      "termo": "como vender pelo whatsapp",
-      "volume_mensal": 21654,
-      "concorrencia": 45,
-      "nota": 61,
-      "crescimento_pct": -56.3,
-      "quadro_sugerido": "fora da linha (negócio)",
-      "pesquisa": "questions: whatsapp",
-      "dia": "2026-11-08"
-    },
-    {
-      "termo": "como criar um grupo de promoção no whatsapp",
-      "volume_mensal": 20892,
-      "concorrencia": 16,
-      "nota": 72,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: whatsapp",
-      "dia": "2026-11-08"
-    },
-    {
-      "termo": "como automatizar whatsapp business",
-      "volume_mensal": 18313,
-      "concorrencia": 47,
-      "nota": 59,
-      "crescimento_pct": 48.7,
-      "quadro_sugerido": "fora da linha (negócio)",
-      "pesquisa": "questions: whatsapp",
-      "dia": "2026-11-08"
-    },
-    {
-      "termo": "como ver mensagem apagada do whatsapp",
-      "volume_mensal": 15549,
-      "concorrencia": 57,
-      "nota": 55,
-      "crescimento_pct": -32.7,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: whatsapp",
-      "dia": "2026-11-08"
-    },
-    {
-      "termo": "como criar um grupo no whatsapp",
-      "volume_mensal": 15066,
-      "concorrencia": 59,
-      "nota": 54,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: whatsapp",
-      "dia": "2026-11-08"
-    },
-    {
       "termo": "como transferir conversas do whatsapp do android para iphone",
-      "volume_mensal": 14821,
-      "concorrencia": 43,
-      "nota": 60,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: whatsapp",
-      "dia": "2026-11-08"
-    },
-    {
-      "termo": "como criar pixel para whatsapp",
-      "volume_mensal": 14261,
-      "concorrencia": 13,
-      "nota": 72,
-      "crescimento_pct": null,
-      "quadro_sugerido": "fora da linha (negócio)",
-      "pesquisa": "questions: whatsapp",
-      "dia": "2026-11-08"
-    },
-    {
-      "termo": "como fazer backup do whatsapp",
-      "volume_mensal": 13980,
-      "concorrencia": 56,
-      "nota": 55,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: whatsapp",
-      "dia": "2026-11-08"
-    },
-    {
-      "termo": "como recuperar mensagens apagadas do whatsapp",
-      "volume_mensal": 13245,
-      "concorrencia": 52,
-      "nota": 56,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: whatsapp",
-      "dia": "2026-11-08"
-    },
-    {
-      "termo": "como ter varios whatsapp no ios",
-      "volume_mensal": 12853,
-      "concorrencia": 16,
-      "nota": 70,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: whatsapp",
-      "dia": "2026-11-08"
-    },
-    {
-      "termo": "como extrair leads do whatsapp",
-      "volume_mensal": 11756,
-      "concorrencia": 15,
-      "nota": 71,
-      "crescimento_pct": null,
-      "quadro_sugerido": "fora da linha (negócio)",
-      "pesquisa": "questions: whatsapp",
-      "dia": "2026-11-08"
-    },
-    {
-      "termo": "como criar grupos de ofertas no whatsapp",
-      "volume_mensal": 11742,
+      "volume_mensal": 23352,
       "concorrencia": 30,
-      "nota": 65,
-      "crescimento_pct": null,
+      "nota": 67,
+      "crescimento_pct": -61.3,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: whatsapp",
-      "dia": "2026-11-08"
+      "pesquisa": "questions pt: android (2026-12-27)",
+      "dia": "2026-12-27"
     },
     {
       "termo": "como conectar controle no pc",
@@ -171,7 +31,8 @@
       "nota": 80,
       "crescimento_pct": null,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: pc (2026-12-06)"
+      "pesquisa": "questions: pc (2026-12-06)",
+      "dia": "2026-12-06"
     },
     {
       "termo": "como fazer live pelo pc",
@@ -180,7 +41,8 @@
       "nota": 79,
       "crescimento_pct": null,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: pc (2026-12-06); remedido em research BR 2026-12-09 (290.203 no Brasil)"
+      "pesquisa": "questions: pc (2026-12-06); remedido em research BR 2026-12-09 (290.203 no Brasil)",
+      "dia": "2026-12-06"
     },
     {
       "termo": "como usar capcut pc",
@@ -189,7 +51,8 @@
       "nota": 76,
       "crescimento_pct": -43.1,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: pc (2026-12-06)"
+      "pesquisa": "questions: pc (2026-12-06)",
+      "dia": "2026-12-06"
     },
     {
       "termo": "como editar capcut pc",
@@ -198,7 +61,8 @@
       "nota": 76,
       "crescimento_pct": null,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: pc (2026-12-06)"
+      "pesquisa": "questions: pc (2026-12-06)",
+      "dia": "2026-12-06"
     },
     {
       "termo": "como editar no pc",
@@ -207,7 +71,8 @@
       "nota": 74,
       "crescimento_pct": 38.9,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: pc (2026-12-06)"
+      "pesquisa": "questions: pc (2026-12-06)",
+      "dia": "2026-12-06"
     },
     {
       "termo": "como fazer live tiktok pc",
@@ -216,7 +81,8 @@
       "nota": 74,
       "crescimento_pct": 75.9,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: pc (2026-12-06)"
+      "pesquisa": "questions: pc (2026-12-06)",
+      "dia": "2026-12-06"
     },
     {
       "termo": "como jogar gta no pc",
@@ -225,7 +91,8 @@
       "nota": 74,
       "crescimento_pct": null,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: pc (2026-12-06)"
+      "pesquisa": "questions: pc (2026-12-06)",
+      "dia": "2026-12-06"
     },
     {
       "termo": "como formatar o pc",
@@ -234,7 +101,8 @@
       "nota": 73,
       "crescimento_pct": null,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: pc (2026-12-06)"
+      "pesquisa": "questions: pc (2026-12-06)",
+      "dia": "2026-12-06"
     },
     {
       "termo": "como gravar tela do pc",
@@ -243,7 +111,8 @@
       "nota": 72,
       "crescimento_pct": -49.8,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: pc (2026-12-06)"
+      "pesquisa": "questions: pc (2026-12-06)",
+      "dia": "2026-12-06"
     },
     {
       "termo": "como gravar a tela do pc",
@@ -252,7 +121,8 @@
       "nota": 71,
       "crescimento_pct": -51.6,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: pc (2026-12-06)"
+      "pesquisa": "questions: pc (2026-12-06)",
+      "dia": "2026-12-06"
     },
     {
       "termo": "como formatar pc",
@@ -261,7 +131,8 @@
       "nota": 70,
       "crescimento_pct": null,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: pc (2026-12-06)"
+      "pesquisa": "questions: pc (2026-12-06)",
+      "dia": "2026-12-06"
     },
     {
       "termo": "como limpar pc",
@@ -270,7 +141,8 @@
       "nota": 70,
       "crescimento_pct": null,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: pc (2026-12-06)"
+      "pesquisa": "questions: pc (2026-12-06)",
+      "dia": "2026-12-06"
     },
     {
       "termo": "como otimizar pc",
@@ -279,7 +151,8 @@
       "nota": 69,
       "crescimento_pct": null,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: pc (2026-12-06)"
+      "pesquisa": "questions: pc (2026-12-06)",
+      "dia": "2026-12-06"
     },
     {
       "termo": "como jogar gta 6 no pc",
@@ -288,7 +161,8 @@
       "nota": 70,
       "crescimento_pct": null,
       "quadro_sugerido": "60s",
-      "pesquisa": "questions: pc (2026-12-06)"
+      "pesquisa": "questions: pc (2026-12-06)",
+      "dia": "2026-12-06"
     },
     {
       "termo": "como fazer live",
@@ -297,7 +171,8 @@
       "nota": 87,
       "crescimento_pct": -33.9,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)",
+      "dia": "2026-12-09"
     },
     {
       "termo": "como fazer live no tiktok",
@@ -306,7 +181,8 @@
       "nota": 81,
       "crescimento_pct": -32.3,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)",
+      "dia": "2026-12-09"
     },
     {
       "termo": "fazer live no youtube",
@@ -315,7 +191,8 @@
       "nota": 80,
       "crescimento_pct": -36.7,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)",
+      "dia": "2026-12-09"
     },
     {
       "termo": "como fazer live no youtube",
@@ -324,7 +201,8 @@
       "nota": 80,
       "crescimento_pct": -39.9,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)",
+      "dia": "2026-12-09"
     },
     {
       "termo": "como fazer live no obs",
@@ -333,7 +211,8 @@
       "nota": 80,
       "crescimento_pct": null,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)",
+      "dia": "2026-12-09"
     },
     {
       "termo": "como fazer live na twitch",
@@ -342,7 +221,8 @@
       "nota": 77,
       "crescimento_pct": -53.8,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)",
+      "dia": "2026-12-09"
     },
     {
       "termo": "como configurar obs para live",
@@ -351,7 +231,8 @@
       "nota": 78,
       "crescimento_pct": -54.9,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)",
+      "dia": "2026-12-09"
     },
     {
       "termo": "como fazer live no youtube pelo pc",
@@ -360,7 +241,8 @@
       "nota": 69,
       "crescimento_pct": null,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)",
+      "dia": "2026-12-09"
     },
     {
       "termo": "como fazer live na twitch pelo pc",
@@ -369,7 +251,8 @@
       "nota": 68,
       "crescimento_pct": null,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)"
+      "pesquisa": "research BR: como fazer live pelo pc (2026-12-09)",
+      "dia": "2026-12-09"
     },
     {
       "termo": "como formatar notebook",
@@ -683,13 +566,13 @@
     },
     {
       "termo": "como transferir whatsapp do iphone para android",
-      "volume_mensal": 31275,
+      "volume_mensal": 36812,
       "concorrencia": 42,
       "nota": 64,
-      "crescimento_pct": -77.7,
+      "crescimento_pct": null,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions pt: iphone (2026-12-20)",
-      "dia": "2026-12-20"
+      "pesquisa": "questions pt: android (2026-12-27)",
+      "dia": "2026-12-27"
     },
     {
       "termo": "como desbloquear iphone",
@@ -780,32 +663,280 @@
       "quadro_sugerido": "fora da linha (assistência)",
       "pesquisa": "research BR: como formatar celular samsung (2026-12-23)",
       "dia": "2026-12-23"
+    },
+    {
+      "termo": "como transferir android para ios",
+      "volume_mensal": 44064,
+      "concorrencia": 25,
+      "nota": 71,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: android (2026-12-27)",
+      "dia": "2026-12-27"
+    },
+    {
+      "termo": "como configurar android",
+      "volume_mensal": 39521,
+      "concorrencia": 18,
+      "nota": 74,
+      "crescimento_pct": -81.6,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: android (2026-12-27)",
+      "dia": "2026-12-27"
+    },
+    {
+      "termo": "como transferir do ios para android",
+      "volume_mensal": 23701,
+      "concorrencia": 37,
+      "nota": 65,
+      "crescimento_pct": -31.4,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: android (2026-12-27)",
+      "dia": "2026-12-27"
+    },
+    {
+      "termo": "como transferir conversas do whatsapp do iphone para android",
+      "volume_mensal": 23352,
+      "concorrencia": 41,
+      "nota": 63,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: android (2026-12-27)",
+      "dia": "2026-12-27"
+    },
+    {
+      "termo": "como passar do iphone para o android",
+      "volume_mensal": 18964,
+      "concorrencia": 35,
+      "nota": 64,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: android (2026-12-27)",
+      "dia": "2026-12-27"
+    },
+    {
+      "termo": "como usar android auto",
+      "volume_mensal": 17352,
+      "concorrencia": 42,
+      "nota": 61,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: android (2026-12-27)",
+      "dia": "2026-12-27"
+    },
+    {
+      "termo": "como usar android studio",
+      "volume_mensal": 17189,
+      "concorrencia": 16,
+      "nota": 72,
+      "crescimento_pct": 40.7,
+      "quadro_sugerido": "fora da linha (programação)",
+      "pesquisa": "questions pt: android (2026-12-27)",
+      "dia": "2026-12-27"
+    },
+    {
+      "termo": "como instalar android studio",
+      "volume_mensal": 20057,
+      "concorrencia": 32,
+      "nota": 66,
+      "crescimento_pct": null,
+      "quadro_sugerido": "fora da linha (programação)",
+      "pesquisa": "questions pt: android (2026-12-27)",
+      "dia": "2026-12-27"
+    },
+    {
+      "termo": "como instalar windows 11 no android",
+      "volume_mensal": 15604,
+      "concorrencia": 43,
+      "nota": 60,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: android (2026-12-27)",
+      "dia": "2026-12-27"
+    },
+    {
+      "termo": "como transferir dados do whatsapp do android para ios",
+      "volume_mensal": 15865,
+      "concorrencia": 50,
+      "nota": 58,
+      "crescimento_pct": -60.0,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: android (2026-12-27)",
+      "dia": "2026-12-27"
+    },
+    {
+      "termo": "como transferir dados do android para o iphone",
+      "volume_mensal": 13784,
+      "concorrencia": 41,
+      "nota": 61,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: android (2026-12-27)",
+      "dia": "2026-12-27"
+    },
+    {
+      "termo": "como transferir whatsapp do android para o iphone",
+      "volume_mensal": 13462,
+      "concorrencia": 58,
+      "nota": 54,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: android (2026-12-27)",
+      "dia": "2026-12-27"
+    },
+    {
+      "termo": "como restaurar android de fabrica",
+      "volume_mensal": 12892,
+      "concorrencia": 35,
+      "nota": 63,
+      "crescimento_pct": -30.4,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: android (2026-12-27)",
+      "dia": "2026-12-27"
+    },
+    {
+      "termo": "como usar dois whatsapp no mesmo aparelho android",
+      "volume_mensal": 12042,
+      "concorrencia": 44,
+      "nota": 59,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial",
+      "pesquisa": "questions pt: android (2026-12-27)",
+      "dia": "2026-12-27"
     }
   ],
   "videos_referencia": [
     {
-      "titulo": "Sistema consegue reproduzir discos de vinil usando apenas a câmera de um iPhone",
+      "titulo": "📢VOCÊ TEM ALEXA NA SUA CASA? #alexa #inteligenciaartificial #tecnologia #ia #shorts",
+      "canal": "Dr. Cripto",
+      "url": "https://www.youtube.com/shorts/wbtTC2-5RbE",
+      "views": 280100,
+      "vph": 33.5,
+      "breakout": 164,
+      "formato": "short",
+      "assunto": "assistente de voz / privacidade",
+      "angulo": "Pergunta direta a quem tem o aparelho em casa e revela algo que ele faz sem a pessoa saber.",
+      "dia": "2026-12-27"
+    },
+    {
+      "titulo": "Computação quântica vai quebrar o Bitcoin? Olhe o código⚡ #quantix",
+      "canal": "Quantíx™ | O Futuro Agora",
+      "url": "https://www.youtube.com/shorts/ljgTPJoJzCM",
+      "views": 24700,
+      "vph": 4.6,
+      "breakout": 184,
+      "formato": "short",
+      "assunto": "computação quântica",
+      "angulo": "Medo grande (perder dinheiro) explicado com prova na tela, canal pequeno explodindo.",
+      "dia": "2026-12-27"
+    },
+    {
+      "titulo": "Você vai querer comprar esse carro #dica #curiosidade #carro #tecnologia #byd",
+      "canal": "FranciscoDicas",
+      "url": "https://www.youtube.com/shorts/dBYI82tC-IM",
+      "views": 941400,
+      "vph": 2200,
+      "breakout": 113,
+      "formato": "short",
+      "assunto": "carro elétrico / gadgets",
+      "angulo": "Recurso inesperado mostrado em uso, com o desejo de compra como gancho.",
+      "dia": "2026-12-27"
+    },
+    {
+      "titulo": "Como funciona a TAG do pedágio? #shorts",
+      "canal": "PHZ Studios",
+      "url": "https://www.youtube.com/shorts/qYRAk3rMvoM",
+      "views": 101300,
+      "vph": 1.4,
+      "breakout": 18,
+      "formato": "short",
+      "assunto": "como funciona por dentro",
+      "angulo": "Objeto do dia a dia explicado por dentro em animação, canal de 6,8 mil inscritos.",
+      "dia": "2026-12-27"
+    },
+    {
+      "titulo": "Por que todos os relógios smart tem luz verde?",
+      "canal": "Nunca vi 1 cientista",
+      "url": "https://www.youtube.com/shorts/V8fFQvd9E2Q",
+      "views": 358500,
+      "vph": 4500,
+      "breakout": 3,
+      "formato": "short",
+      "assunto": "smartwatch / ciência",
+      "angulo": "Pergunta que todo dono de relógio já se fez, resposta científica em menos de 2 minutos.",
+      "dia": "2026-12-27"
+    },
+    {
+      "titulo": "Sistema 6.3-astra consegue reproduzir discos de vinil usando apenas a câmera de um iPhone",
       "canal": "Filipe Deschamps",
       "url": "https://www.youtube.com/shorts/vVkhb-pja3Q",
-      "views": 90400,
-      "vph": 1200,
-      "breakout": 8.3,
+      "views": 160900,
+      "vph": 39.6,
+      "breakout": 14,
       "formato": "short",
       "assunto": "iPhone / curiosidade tech",
       "angulo": "Uma façanha improvável com um objeto que todo mundo tem, contada em 18 segundos.",
-      "dia": "2026-12-23"
+      "dia": "2026-12-27"
     },
     {
-      "titulo": "SpaceX acaba de fazer HISTÓRIA (de novo)!",
+      "titulo": "SpaceX acaba de fazer HISTÓRIA (de novo)! 🤯",
       "canal": "MEREGE",
       "url": "https://www.youtube.com/shorts/PAcR2byOaQ8",
-      "views": 60500,
-      "vph": 4200,
-      "breakout": 2.1,
+      "views": 77500,
+      "vph": 13.8,
+      "breakout": 11,
       "formato": "short",
-      "assunto": "espaço / notícia do dia",
-      "angulo": "Notícia de ontem com 'acaba de' no título: velocidade vale mais que produção.",
-      "dia": "2026-12-23"
+      "assunto": "espaço",
+      "angulo": "Notícia de feito histórico com reação no título, um dia depois do fato.",
+      "dia": "2026-12-27"
+    },
+    {
+      "titulo": "SteamOS no Android: Seu celular agora roda jogos da Steam (é sério) + Tutorial",
+      "canal": "Oficina da Net",
+      "url": "https://www.youtube.com/watch?v=SlJrMNZnL7s",
+      "views": 331800,
+      "vph": 124.7,
+      "breakout": 5.1,
+      "formato": "longo",
+      "assunto": "Android / jogos de PC no celular",
+      "angulo": "Promessa difícil de acreditar ('é sério') + tutorial que prova na prática.",
+      "dia": "2026-12-27"
+    },
+    {
+      "titulo": "Droidian: O Debian Mobile que Quer Substituir seu Android 📱",
+      "canal": "Rikerlinux",
+      "url": "https://www.youtube.com/watch?v=pONazUDErec",
+      "views": 116000,
+      "vph": 77.8,
+      "breakout": 22,
+      "formato": "longo",
+      "assunto": "sistema alternativo ao Android",
+      "angulo": "Apresenta uma alternativa desconhecida ao sistema que todo mundo usa.",
+      "dia": "2026-12-27"
+    },
+    {
+      "titulo": "Dicas e Novidades do Android 17 pros Celulares Motorola",
+      "canal": "Mobizoo",
+      "url": "https://www.youtube.com/watch?v=Pr7qKarE2S8",
+      "views": 98600,
+      "vph": 26.5,
+      "breakout": 14,
+      "formato": "longo",
+      "assunto": "atualização Android por marca",
+      "angulo": "Atualização do sistema recortada para os donos de uma marca específica.",
+      "dia": "2026-12-27"
+    },
+    {
+      "titulo": "TUTORIAL COMPLETO COMO JOGAR NEED FOR SPEED MOST WANTED PORT NATIVO PARA ANDROID!",
+      "canal": "Meu Nerd OFC",
+      "url": "https://www.youtube.com/watch?v=E-nVoLM7VL8",
+      "views": 18700,
+      "vph": 9.5,
+      "breakout": 13,
+      "formato": "longo",
+      "assunto": "jogos clássicos no Android",
+      "angulo": "Nostalgia de jogo de PC + passo a passo para rodar no celular.",
+      "dia": "2026-12-27"
     },
     {
       "titulo": "Quando os EUA cortaram os chips, a China não reclamou. Investiu US$ 30 bilhões...",
@@ -914,114 +1045,6 @@
       "assunto": "tutorial iPhone",
       "angulo": "Tutorial curto (5 min) de tarefa de fim de ano: trocar de celular sem perder nada.",
       "dia": "2026-12-20"
-    },
-    {
-      "titulo": "iPhone com tela piscando? Como resolver",
-      "canal": "DougTech",
-      "url": "https://www.youtube.com/watch?v=PvG6Cdnet88",
-      "views": 2600,
-      "vph": 3.7,
-      "breakout": 30,
-      "formato": "longo",
-      "assunto": "tutorial iPhone",
-      "angulo": "Problema específico em forma de pergunta + solução em 3 minutos.",
-      "dia": "2026-12-20"
-    },
-    {
-      "titulo": "O iPhone que virou um problema pra Apple",
-      "canal": "Diogo Filipe",
-      "url": "https://www.youtube.com/watch?v=V4p7SaK6jk8",
-      "views": 233000,
-      "vph": 0.3,
-      "breakout": 28,
-      "formato": "longo",
-      "assunto": "Apple/história de produto",
-      "angulo": "Mini-documentário sobre um modelo que deu errado, canal pequeno (12,7 mil).",
-      "dia": "2026-12-20"
-    },
-    {
-      "titulo": "O iPhone Mais Barato do Brasil: iPhone 16e Vale a Pena?",
-      "canal": "Mr Zoreta",
-      "url": "https://www.youtube.com/watch?v=4X6n2IBD_y0",
-      "views": 9600,
-      "vph": 90.8,
-      "breakout": 7.2,
-      "formato": "longo",
-      "assunto": "iPhone 16e",
-      "angulo": "'Vale a pena?' para o iPhone mais barato no Brasil, pegando a onda de preço de fim de ano.",
-      "dia": "2026-12-20"
-    },
-    {
-      "titulo": "iOS 27: Ajustes para MELHORAR A BATERIA do iPhone",
-      "canal": "Leonardo Santos",
-      "url": "https://www.youtube.com/watch?v=yKMEnuWlpmk",
-      "views": 74100,
-      "vph": 66.9,
-      "breakout": 4.2,
-      "formato": "longo",
-      "assunto": "bateria iPhone",
-      "angulo": "Lista de ajustes ligada à versão nova do sistema; continua ganhando views meses depois.",
-      "dia": "2026-12-20"
-    },
-    {
-      "titulo": "Apenas uma empresa no planeta fabrica as máquinas de litografia ultravioleta extrema",
-      "canal": "EngenheiraMente",
-      "url": "https://www.youtube.com/shorts/H42nYTOxBvI",
-      "views": 217300,
-      "vph": 1500,
-      "breakout": 68,
-      "formato": "short",
-      "assunto": "chips/ASML",
-      "angulo": "'Só uma empresa no mundo faz isso': monopólio tecnológico explicado em 3 min; canal de 5,9 mil inscritos fez 68x.",
-      "dia": "2026-12-16"
-    },
-    {
-      "titulo": "A máquina holandesa da ASML que EUA e China não conseguem copiar",
-      "canal": "Izabela Anholett",
-      "url": "https://www.youtube.com/shorts/Urq23tBSuOk",
-      "views": 449100,
-      "vph": 17,
-      "breakout": 2.2,
-      "formato": "short",
-      "assunto": "chips/ASML",
-      "angulo": "Mesmo assunto da ASML em outro canal: o tema (máquina que ninguém copia) se repete com sucesso, sinal de pauta forte para Histórias Tech.",
-      "dia": "2026-12-16"
-    },
-    {
-      "titulo": "NOVO CARREGADOR INSANO DA BYD #carros #byd",
-      "canal": "DZK Resenhas automotivas",
-      "url": "https://www.youtube.com/shorts/YJegOJp_xYs",
-      "views": 548800,
-      "vph": 21.6,
-      "breakout": 43,
-      "formato": "short",
-      "assunto": "carro elétrico/recarga",
-      "angulo": "Número absurdo de recarga em 42 s; BYD segue puxando views em tecnologia no Brasil.",
-      "dia": "2026-12-16"
-    },
-    {
-      "titulo": "Você vai querer comprar esse carro #dica #curiosidade #carro #tecnologia #byd",
-      "canal": "FranciscoDicas",
-      "url": "https://www.youtube.com/shorts/dBYI82tC-IM",
-      "views": 330200,
-      "vph": 1100,
-      "breakout": 39,
-      "formato": "short",
-      "assunto": "carro elétrico/BYD",
-      "angulo": "Recurso tecnológico de carro mostrado como 'você vai querer': desejo de consumo + curiosidade.",
-      "dia": "2026-12-16"
-    },
-    {
-      "titulo": "Drones FPV estão mudando as regras da guerra",
-      "canal": "Mercado Binário",
-      "url": "https://www.youtube.com/shorts/oo8NAjJ8iCQ",
-      "views": 52600,
-      "vph": 182.4,
-      "breakout": 2.9,
-      "formato": "short",
-      "assunto": "drones",
-      "angulo": "Tecnologia vista pela consequência no mundo real, em 43 s.",
-      "dia": "2026-12-16"
     }
   ],
   "historico_consultas": [
@@ -1158,6 +1181,22 @@
     {
       "dia": "2026-12-23",
       "consulta": "outliers long pt 'tutorial celular samsung' threeMonths limit 15",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-27",
+      "consulta": "keyword_research questions 'android' pt",
+      "creditos": 5,
+      "obs": "saldo 0 no início; +20 créditos diários resgatados (grátis) antes das consultas"
+    },
+    {
+      "dia": "2026-12-27",
+      "consulta": "outliers short pt 'tecnologia' thisMonth limit 15",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-27",
+      "consulta": "outliers long pt 'tutorial android' threeMonths limit 15",
       "creditos": 5
     }
   ]

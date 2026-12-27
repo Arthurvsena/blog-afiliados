@@ -1451,6 +1451,102 @@
    "nota": 4,
    "status": "em_video",
    "verificar_antes": "14/12 Produtor: 2a fonte confirmada (GamesRadar, Notebookcheck, TweakTown, Hypebeast). Contagem diverge (7.855 Mix Vale; ~7.800 em 11 notificacoes TweakTown/Notebookcheck; GamesRadar 11 avisos, games.gg 10): dizer 'mais de 7 mil repositorios'. Rockstar/Take-Two NAO anunciaram PC; a frase 'commercial release' esta nos avisos, nao e confirmacao de versao PC. Relatorio de 1T/2027 = rumor, nao citar como fato."
+  },
+  {
+   "data": "2026-12-27",
+   "origem": "brasil",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "nota": 4.3,
+   "assunto": "Como transferir tudo do Android para o iPhone (app Mover para iOS), passo a passo 2026",
+   "palavra_chave": "como transferir android para ios",
+   "por_que_em_alta": "vidIQ (questions pt: android. 2026-12-27): 44.064 buscas/mês. concorrência 25. nota 71. Tutorial evergreen de celular.",
+   "evidencias": [
+    "data/vidiq.json: como transferir android para ios (volume_mensal 44064, concorrencia 25, nota 71)",
+    "https://support.apple.com/pt-br/118670"
+   ],
+   "angulo": "Resultado primeiro: fotos, contatos e WhatsApp no iPhone novo sem perder nada. App Mover para iOS, o que passa e o que não passa, erros comuns (Wi-Fi, bateria, espaço).",
+   "fontes": [
+    {
+     "nome": "Suporte Apple Brasil",
+     "url": "https://support.apple.com/pt-br/118670"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://support.apple.com/pt-br/118670 (gravação de tela, crédito Suporte Apple Brasil)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "status": "nova",
+   "verificar_antes": "Conferir na página oficial da Apple os passos atuais do Mover para iOS e o que é transferido."
+  },
+  {
+   "data": "2026-12-27",
+   "origem": "brasil",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "nota": 4.3,
+   "assunto": "Como configurar um celular Android novo do zero (contas, backup, segurança), passo a passo 2026",
+   "palavra_chave": "como configurar android",
+   "por_que_em_alta": "vidIQ (questions pt: android. 2026-12-27): 39.521 buscas/mês. concorrência 18. nota 74. Tutorial evergreen de celular.",
+   "evidencias": [
+    "data/vidiq.json: como configurar android (volume_mensal 39521, concorrencia 18, nota 74)",
+    "https://support.google.com/android/"
+   ],
+   "angulo": "Os 10 primeiros minutos com o Android novo: conta Google, restaurar backup, bloqueio de tela, Encontre meu dispositivo e os ajustes que ninguém mexe e deveria.",
+   "fontes": [
+    {
+     "nome": "Ajuda do Android (Google)",
+     "url": "https://support.google.com/android/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://support.google.com/android/ (gravação de tela, crédito Ajuda do Android (Google))"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "status": "nova",
+   "verificar_antes": "Demanda caiu 81,6% (vidIQ); conferir menus no Android atual na ajuda oficial do Google antes de escrever."
+  },
+  {
+   "data": "2026-12-27",
+   "origem": "brasil",
+   "quadro": "tutorial",
+   "formato": "tutorial",
+   "tipo": "longo",
+   "nota": 4.3,
+   "assunto": "Como usar o Android Auto no carro (conectar, apps e comandos de voz), passo a passo 2026",
+   "palavra_chave": "como usar android auto",
+   "por_que_em_alta": "vidIQ (questions pt: android. 2026-12-27): 17.352 buscas/mês. concorrência 42. nota 61. Tutorial evergreen de celular.",
+   "evidencias": [
+    "data/vidiq.json: como usar android auto (volume_mensal 17352, concorrencia 42, nota 61)",
+    "https://support.google.com/androidauto/"
+   ],
+   "angulo": "Do cabo ao sem fio: como conectar, quais apps funcionam (mapas, música, mensagens), comandos de voz e o que fazer quando não conecta.",
+   "fontes": [
+    {
+     "nome": "Ajuda do Android Auto (Google)",
+     "url": "https://support.google.com/androidauto/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://support.google.com/androidauto/ (gravação de tela, crédito Ajuda do Android Auto (Google))"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "status": "nova",
+   "verificar_antes": "Conferir requisitos e passos na ajuda oficial do Android Auto."
   }
  ]
 }
