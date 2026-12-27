@@ -191,14 +191,16 @@
   },
   {
    "slug": "gas-cheiro-interruptor",
-   "status": "pronto",
+   "status": "produzido",
    "voz": "gemini:Orus",
    "teste": {
     "gancho": "erro_chocante",
     "duracao": "curto",
-    "legenda": "pergunta",
+    "legenda": "completa",
     "hashtags": "amplas"
-   }
+   },
+   "produzido": "2026-12-27",
+   "release": "segura-2026-12-27"
   },
   {
    "slug": "incendio-eletrico-agua",
@@ -877,7 +879,16 @@
   },
   {
    "slug": "siderurgica-por-dentro",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-27",
+   "release": "segura-2026-12-27",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "numero",
+    "duracao": "curto",
+    "legenda": "pergunta",
+    "hashtags": "amplas"
+   }
   },
   {
    "slug": "tapete-solto-escada",
