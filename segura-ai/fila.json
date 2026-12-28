@@ -429,14 +429,21 @@
   },
   {
    "slug": "caixa-no-corredor",
-   "status": "pronto",
-   "voz": "gemini:Orus",
+   "status": "revisar",
+   "voz": "gemini:Fenrir",
    "teste": {
     "gancho": "numero",
     "duracao": "curto",
-    "legenda": "pergunta",
-    "hashtags": "amplas"
-   }
+    "legenda": "curta",
+    "hashtags": "casa"
+   },
+   "motivo": [
+    "Capa: o texto sai cortado ('3 JEITOS DE SE JOGAR NO', capa_texto termina em 'no'), sem a palavra final, e o personagem fica cortado na borda direita",
+    "usar capa_texto completo e curto, ex. '3 jeitos de tropeçar em casa'. Cena 11 (fala 'chegou ao sofá em pé'): nao ha sofa em cena",
+    "pôr objeto sofa ou trocar a fala. Cena 9 (fio rente à parede): na imagem o fio atravessa o chão na frente do personagem, longe da parede, e a etiqueta 'Fio rente à parede' nao aponta para o fio",
+    "ajustar x/z do fio_no_chao para encostar na parede de fundo. Cena 3: a tag 'OBSTACULO 1' fica escondida atrás do placar (texto cortado)",
+    "mover placar ou tag. Cena 1: fala 'três coisas largadas' mostra só uma caixa. Aviso: 56 s, abaixo de 1 min sem Recompensas."
+   ]
   },
   {
    "slug": "chuveiro-fio-terra",
@@ -886,7 +893,16 @@
   },
   {
    "slug": "tapete-solto-escada",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-28",
+   "release": "segura-2026-12-28",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "desafio",
+    "duracao": "curto",
+    "legenda": "pergunta",
+    "hashtags": "amplas"
+   }
   },
   {
    "slug": "barragem-monitoramento",

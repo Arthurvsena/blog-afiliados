@@ -409,12 +409,13 @@
    },
    "folha": "_conferencia/caixa-no-corredor-folha.jpg",
    "motivos": [
-    "cena 8: fala e etiqueta dizem \"fio rente à parede\", mas o fio continua atravessado no tapete onde o personagem pisa",
-    "trocar fio_no_chao por fio junto da parede",
-    "cena 3: fala diz \"de noite, no escuro\" e o quadro está claro",
-    "a caixa não aparece antes da queda"
+    "Capa: o texto sai cortado ('3 JEITOS DE SE JOGAR NO', capa_texto termina em 'no'), sem a palavra final, e o personagem fica cortado na borda direita",
+    "usar capa_texto completo e curto, ex. '3 jeitos de tropeçar em casa'. Cena 11 (fala 'chegou ao sofá em pé'): nao ha sofa em cena",
+    "pôr objeto sofa ou trocar a fala. Cena 9 (fio rente à parede): na imagem o fio atravessa o chão na frente do personagem, longe da parede, e a etiqueta 'Fio rente à parede' nao aponta para o fio",
+    "ajustar x/z do fio_no_chao para encostar na parede de fundo. Cena 3: a tag 'OBSTACULO 1' fica escondida atrás do placar (texto cortado)",
+    "mover placar ou tag. Cena 1: fala 'três coisas largadas' mostra só uma caixa. Aviso: 56 s, abaixo de 1 min sem Recompensas."
    ],
-   "conferido_em": "2026-12-13 02:27"
+   "conferido_em": "2026-12-28 11:02"
   },
   "chuveiro-chave-ligado": {
    "canal": "segura",
@@ -1340,24 +1341,28 @@
    ],
    "conferido_em": "2026-12-27 10:50"
   },
-  "2026-12-28-playstation-politica-privacidade-ia": {
-   "canal": "youtube",
+  "tapete-solto-escada": {
+   "canal": "segura",
    "data": "2026-12-28",
-   "video": "2026-12-28-playstation-politica-privacidade-ia.mp4",
-   "caminho": "_videos/2026-12-28-playstation-politica-privacidade-ia.mp4",
-   "hash_capa": "4f9cfc2770710f32736515e76ae1f6157ec8",
+   "video": "tapete-solto-escada.mp4",
+   "caminho": "_segura/tapete-solto-escada.mp4",
+   "hash_capa": "80f83f9cfda5c95c4ca5b38368561a21a491",
    "status": "aprovado",
    "automatico": {
-    "problemas": [],
-    "avisos": []
+    "problemas": [
+     "cena 4: fala cita 'de meia': use personagem.pes = \"meia\" nessa cena"
+    ],
+    "avisos": [
+     "60 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+    ]
    },
-   "folha": "_conferencia/2026-12-28-playstation-politica-privacidade-ia-folha.jpg",
+   "folha": "_conferencia/tapete-solto-escada-folha.jpg",
    "motivos": [
-    "capa nova 'Seu PS5 treina IA?' inteira, sem corte, com foto do PS5",
-    "aviso menor: cena 6 legenda 'SE ELA TE VIRA TREINO' com contraste baixo sobre a pagina juridica",
-    "cenas 1 e 7 reusam a mesma foto do PS5"
+    "avisos: alerta automatico da cena 4 e falso positivo (pes=meia ja esta no json e as meias brancas aparecem no quadro)",
+    "escada nao aparece na cena 4 (so na 5)",
+    "duracao 59,5 s, abaixo de 1 min para o Programa de Recompensas"
    ],
-   "conferido_em": "2026-12-28 10:39"
+   "conferido_em": "2026-12-28 11:02"
   }
  }
 }
