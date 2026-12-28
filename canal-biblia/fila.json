@@ -619,11 +619,17 @@
   },
   {
    "slug": "o-fariseu-e-o-publicano",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-28",
+   "release": "biblia-2026-12-28",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "paulo-e-o-naufragio",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-28",
+   "release": "biblia-2026-12-28",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "eutico-cai-da-janela",
