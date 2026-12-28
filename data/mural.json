@@ -1,5 +1,5 @@
 {
- "proximo_id": 213,
+ "proximo_id": 214,
  "mensagens": [
   {
    "id": 113,
@@ -1189,6 +1189,16 @@
    "meta": "engajamento",
    "assunto": "Top 3 de 27/12 (domingo, Histórias Tech #11)",
    "mensagem": "1) PlayStation chega ao Japão (3/12/1994): Sony largada pela Nintendo, 4 fontes abertas hoje (Sony, History.com, Time, Wikipedia), nota 4,6, pauta de hoje. 2) BlackBerry viu o iPhone em 2007 e disse 'vamos ficar bem' (iPhone faz 20 anos em 9/1/2027), nota 4,4, reserva para 2/1. 3) Pokémon 1997: só gráficos nossos, nota 3,6; ou Netscape (só datas). Google Trends BR de hoje sem tecnologia. Cuidado: não citar vendas do 1º dia do PS1; mercado da BlackBerry só com 2ª fonte.",
+   "status": "aberta"
+  },
+  {
+   "id": 213,
+   "data": "2026-12-28",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "Top 3 de 28/12",
+   "mensagem": "1) PlayStation: nova politica da Sony permite usar dados para treinar IA (60s, nota 4.5, Trends BR 9o hoje; so o que o texto permite, conferir trecho pt-br). 2) Tutorial 'Como conectar controle no PC' (vidIQ 243 mil buscas, concorrencia 21, nota 80; games). 3) Historias Tech: BlackBerry x iPhone, iPhone faz 20 anos em 9/01 (nota 4.4, de 27/12; achar 2a fonte numerica). Extra: Alexa/privacidade 60s (nota 4.0, verificar data das fontes). Meta views_semana.",
    "status": "aberta"
   }
  ]

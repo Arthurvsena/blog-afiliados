@@ -1339,6 +1339,25 @@
     "capa com texto sobre o personagem mas legivel."
    ],
    "conferido_em": "2026-12-27 10:50"
+  },
+  "2026-12-28-playstation-politica-privacidade-ia": {
+   "canal": "youtube",
+   "data": "2026-12-28",
+   "video": "2026-12-28-playstation-politica-privacidade-ia.mp4",
+   "caminho": "_videos/2026-12-28-playstation-politica-privacidade-ia.mp4",
+   "hash_capa": "4f9cfc2770710f32736515e76ae1f6157ec8",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-28-playstation-politica-privacidade-ia-folha.jpg",
+   "motivos": [
+    "capa nova 'Seu PS5 treina IA?' inteira, sem corte, com foto do PS5",
+    "aviso menor: cena 6 legenda 'SE ELA TE VIRA TREINO' com contraste baixo sobre a pagina juridica",
+    "cenas 1 e 7 reusam a mesma foto do PS5"
+   ],
+   "conferido_em": "2026-12-28 10:39"
   }
  }
 }

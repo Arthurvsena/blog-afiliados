@@ -1,6 +1,107 @@
 {
- "atualizado": "2026-12-27",
+ "atualizado": "2026-12-28",
  "tendencias": [
+  {
+   "origem": "br",
+   "data": "2026-12-28",
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "alerta",
+   "nota": 4.5,
+   "assunto": "PlayStation: a nova política de privacidade da Sony permite usar seus dados pessoais para treinar IA, e não tem botão para recusar",
+   "por_que_em_alta": "'playstation' é o 9º no Google Trends BR hoje (100+ buscas); TudoCelular e GameHall cobrem hoje; Inven Global detalha a Versão 10 (08/2026), em vigor desde 29/09/2026. Games + privacidade = pauta que já deu view no canal. Vídeo de referência vidIQ sobre privacidade de aparelho em casa (Alexa) tem breakout 164.",
+   "evidencias": [
+    "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai",
+    "https://playstation.com/pt-br/legal/privacy-policy"
+   ],
+   "angulo": "Gancho (até 14 palavras): 'Seu PS5 pode estar treinando uma IA da Sony com seus dados.' O que a política diz (trecho oficial), o que NÃO diz (quais dados), quais configurações existem (dados limitados x completos) e o que checar no console. Sem afirmar que a Sony já usa chats ou voz: só o que o texto permite.",
+   "fontes": [
+    {
+     "nome": "Sony PlayStation, Política de privacidade (pt-br)",
+     "url": "https://playstation.com/pt-br/legal/privacy-policy"
+    },
+    {
+     "nome": "Inven Global",
+     "url": "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.playstation.com/pt-br/legal/privacy-policy (tela com trecho grifado; crédito PlayStation)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Conferir o trecho exato na versão pt-br da política e a manchete do TudoCelular/GameHall (não abertas nesta execução). Não afirmar que chats e voz são usados sem a fonte.",
+   "status": "em_video"
+  },
+  {
+   "origem": "br",
+   "data": "2026-12-28",
+   "quadro": "tutorial",
+   "tipo": "longo",
+   "formato": "tutorial",
+   "nota": 4.6,
+   "assunto": "Como conectar controle no PC (PS5, Xbox e genérico, cabo e Bluetooth), passo a passo 2026",
+   "por_que_em_alta": "vidIQ: 'como conectar controle no pc' 243 mil buscas/mês, concorrência 21, nota 80. Games é a linha que mais rendeu view; Natal acabou de render controles novos.",
+   "evidencias": [
+    "data/vidiq.json: como conectar controle no pc, 243.419 buscas/mês, concorrência 21, nota 80"
+   ],
+   "palavra_chave": "como conectar controle no pc",
+   "angulo": "Resultado primeiro: 'em 2 minutos o controle jogando no PC'. Passos com gravação de tela do Windows 11 e Steam Input; erros comuns (controle não reconhecido, Bluetooth, DS4Windows desnecessário). Conferir páginas oficiais da Sony, Microsoft e Steam.",
+   "fontes": [
+    {
+     "nome": "Suporte PlayStation (conectar DualSense ao PC)",
+     "url": "https://www.playstation.com/pt-br/support/"
+    },
+    {
+     "nome": "Suporte Xbox",
+     "url": "https://support.xbox.com/pt-BR"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Se houver controle no catálogo, entra como opção no fim."
+   },
+   "verificar_antes": "Conferir os passos nas páginas oficiais antes do roteiro.",
+   "status": "nova"
+  },
+  {
+   "origem": "br",
+   "data": "2026-12-28",
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "alerta",
+   "nota": 4.0,
+   "assunto": "Alexa: o que muda no Brasil com a Alexa+ e como apagar suas gravações de voz",
+   "por_que_em_alta": "Short de referência vidIQ sobre Alexa em casa: 280 mil views, breakout 164 (dia 27/12). Alexa+ no Brasil em acesso antecipado desde 18/06/2026 (CNN Brasil, Correio Braziliense cobriram a mudança de privacidade).",
+   "evidencias": [
+    "https://www.cnnbrasil.com.br/tecnologia/amazon-altera-configuracoes-de-privacidade-da-alexa-o-que-muda-no-brasil/",
+    "https://www.correiobraziliense.com.br/cbradar/o-que-muda-no-brasil-com-as-novas-regras-de-privacidade-da-alexa/"
+   ],
+   "angulo": "Gancho: 'Você tem Alexa em casa? Então leia isto.' O que a Amazon guarda, onde apagar (app Alexa > Privacidade) e o que vale no Brasil. Pegar o ângulo de pergunta direta, sem copiar o vídeo.",
+   "fontes": [
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/tecnologia/amazon-altera-configuracoes-de-privacidade-da-alexa-o-que-muda-no-brasil/"
+    },
+    {
+     "nome": "Correio Braziliense",
+     "url": "https://www.correiobraziliense.com.br/cbradar/o-que-muda-no-brasil-com-as-novas-regras-de-privacidade-da-alexa/"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "As matérias têm data incerta; confirmar o que vale hoje na página oficial de privacidade da Amazon Brasil antes de roteirizar. Não é notícia do dia: tratar como serviço.",
+   "status": "nova"
+  },
   {
    "origem": "br",
    "data": "2026-12-27",
@@ -1340,213 +1441,6 @@
     "como_encaixa": "Editorial puro."
    },
    "verificar_antes": "Só li o Canaltech; achar a matéria original da Bloomberg Línea ou 2ª fonte e a nota da Anatel (autorização fev/2026). Manchete cita Elon Musk 'agradece': não usar sem ler. Números de satélites e de planos vêm só do Canaltech. Público menor: serve como reserva se HBO Max não fechar."
-  },
-  {
-   "data": "2026-12-15",
-   "origem": "brasil",
-   "quadro": "60s",
-   "formato": "alerta",
-   "tipo": "short",
-   "nota": 3.8,
-   "assunto": "Anatel Protege: você vai poder bloquear novas linhas de celular no seu CPF pelo gov.br (minuta circula entre as operadoras, regulamento previsto para janeiro de 2027)",
-   "palavra_chave": "bloquear linha de celular no cpf",
-   "por_que_em_alta": "Mobile Time (04/12) revelou a minuta; Anatel debateu com as operadoras em 11/12. Cai na pauta de serviço ao consumidor/golpe que mais deu view no canal; irmão do BC Protege+ (bloqueio de contas, dez/2025). Sem dado vidIQ direto: nota menor.",
-   "evidencias": [
-    "https://mobiletime.com.br/noticias/04/12/2026/anatel-protege-90-dias",
-    "https://teletime.com.br/04/09/2026/anatel-protege-cpf/"
-   ],
-   "angulo": "Gancho: 'Dá para abrir uma linha de celular no seu nome sem você saber. A Anatel quer um botão para travar isso.' O que é, login gov.br prata/ouro, 90 dias para as operadoras, e o que fazer HOJE (BC Protege+). Tratar como proposta, nunca como regra em vigor.",
-   "fontes": [
-    {
-     "nome": "Mobile Time",
-     "url": "https://mobiletime.com.br/noticias/04/12/2026/anatel-protege-90-dias"
-    },
-    {
-     "nome": "TeleTime",
-     "url": "https://teletime.com.br/04/09/2026/anatel-protege-cpf/"
-    }
-   ],
-   "imagens_oficiais": [
-    "https://www.gov.br/anatel (crédito Divulgação/Anatel)"
-   ],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "status": "em_video",
-   "verificar_antes": "Confirmar na Anatel/Mobile Time se a minuta mudou após a reunião de 11/12; não afirmar data de vigência."
-  },
-  {
-   "data": "2026-12-15",
-   "origem": "brasil",
-   "quadro": "tutorial",
-   "formato": "tutorial",
-   "tipo": "longo",
-   "nota": 4.3,
-   "assunto": "Como formatar celular Samsung (restaurar o padrão de fábrica) sem perder fotos e contas, passo a passo 2026",
-   "palavra_chave": "como formatar celular samsung",
-   "por_que_em_alta": "vidIQ: 12 mil buscas/mês, concorrência 36, nota 62. Tutorial de celular, evergreen, que dá para mostrar na página oficial de ajuda da Samsung. Alternativa à pauta 'limpar PC' (mais buscas, mas concorrência 49).",
-   "evidencias": [
-    "data/vidiq.json: como formatar celular samsung",
-    "https://www.samsung.com/br/support/"
-   ],
-   "angulo": "Resultado primeiro: 'Em 5 minutos seu Galaxy volta ao zero, e você não perde nada se fizer o backup antes.' Backup (Samsung Cloud/Google), reset em Configurações > Gerenciamento geral, remover contas antes (FRP), erros comuns.",
-   "fontes": [
-    {
-     "nome": "Suporte Samsung Brasil",
-     "url": "https://www.samsung.com/br/support/"
-    }
-   ],
-   "imagens_oficiais": [
-    "https://www.samsung.com/br/support/ (gravação de tela, crédito Samsung)"
-   ],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "status": "nova",
-   "verificar_antes": "Conferir caminhos do menu na página oficial (One UI atual) antes de escrever os passos."
-  },
-  {
-   "data": "2026-12-14",
-   "assunto": "GTA 6 no PC: a Take-Two citou um 'lançamento comercial' em pedidos ao GitHub e 7.855 repositórios de portes piratas caíram, mas não há versão oficial nem data",
-   "por_que_em_alta": "'gta vi' está entre as buscas em alta do Google Trends BR hoje (14/12); vídeo 'GTA VI NO PC' de canal pequeno fez 26 mil views (49x a média, vidIQ 09/12); 'como jogar gta no pc' tem 410 mil buscas/mês no vidIQ (concorrência 41)",
-   "evidencias": [
-    "https://www.mixvale.com.br/2026/12/03/gta-6-on-pc-take-two-interactive-cites-a-commercial-release-in-github/",
-    "https://trends.google.com/trending/rss?geo=BR",
-    "vidIQ: 'como jogar gta no pc' 410 mil buscas/mês, concorrência 41"
-   ],
-   "angulo": "'Seu GTA 6 no PC não existe ainda': o que a Take-Two disse de verdade (só cita lançamento comercial futuro, sem data), por que os 'GTA 6 PC' do YouTube são porte pirata/golpe e o que fazer hoje. ATENÇÃO: só gravar se o roteirista achar 2ª fonte confiável (só a Mix Vale foi lida) e tratar o relatório de 1T/2027 como rumor.",
-   "formato": "alerta",
-   "tipo": "short",
-   "quadro": "60s",
-   "fontes": [
-    {
-     "nome": "Mix Vale (resumo dos pedidos DMCA da Take-Two ao GitHub, 01/12)",
-     "url": "https://www.mixvale.com.br/2026/12/03/gta-6-on-pc-take-two-interactive-cites-a-commercial-release-in-github/"
-    },
-    {
-     "nome": "GamesRadar",
-     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"
-    },
-    {
-     "nome": "Notebookcheck",
-     "url": "https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html"
-    },
-    {
-     "nome": "TweakTown",
-     "url": "https://tweaktown.com/news/115044/take-two-is-playing-whack-a-mole-with-gta-6-pc-ports-and-it-just-swung-its-biggest-hammer-yet"
-    }
-   ],
-   "imagens_oficiais": [
-    "https://www.rockstargames.com/VI"
-   ],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": ""
-   },
-   "nota": 4,
-   "status": "em_video",
-   "verificar_antes": "14/12 Produtor: 2a fonte confirmada (GamesRadar, Notebookcheck, TweakTown, Hypebeast). Contagem diverge (7.855 Mix Vale; ~7.800 em 11 notificacoes TweakTown/Notebookcheck; GamesRadar 11 avisos, games.gg 10): dizer 'mais de 7 mil repositorios'. Rockstar/Take-Two NAO anunciaram PC; a frase 'commercial release' esta nos avisos, nao e confirmacao de versao PC. Relatorio de 1T/2027 = rumor, nao citar como fato."
-  },
-  {
-   "data": "2026-12-27",
-   "origem": "brasil",
-   "quadro": "tutorial",
-   "formato": "tutorial",
-   "tipo": "longo",
-   "nota": 4.3,
-   "assunto": "Como transferir tudo do Android para o iPhone (app Mover para iOS), passo a passo 2026",
-   "palavra_chave": "como transferir android para ios",
-   "por_que_em_alta": "vidIQ (questions pt: android. 2026-12-27): 44.064 buscas/mês. concorrência 25. nota 71. Tutorial evergreen de celular.",
-   "evidencias": [
-    "data/vidiq.json: como transferir android para ios (volume_mensal 44064, concorrencia 25, nota 71)",
-    "https://support.apple.com/pt-br/118670"
-   ],
-   "angulo": "Resultado primeiro: fotos, contatos e WhatsApp no iPhone novo sem perder nada. App Mover para iOS, o que passa e o que não passa, erros comuns (Wi-Fi, bateria, espaço).",
-   "fontes": [
-    {
-     "nome": "Suporte Apple Brasil",
-     "url": "https://support.apple.com/pt-br/118670"
-    }
-   ],
-   "imagens_oficiais": [
-    "https://support.apple.com/pt-br/118670 (gravação de tela, crédito Suporte Apple Brasil)"
-   ],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "status": "nova",
-   "verificar_antes": "Conferir na página oficial da Apple os passos atuais do Mover para iOS e o que é transferido."
-  },
-  {
-   "data": "2026-12-27",
-   "origem": "brasil",
-   "quadro": "tutorial",
-   "formato": "tutorial",
-   "tipo": "longo",
-   "nota": 4.3,
-   "assunto": "Como configurar um celular Android novo do zero (contas, backup, segurança), passo a passo 2026",
-   "palavra_chave": "como configurar android",
-   "por_que_em_alta": "vidIQ (questions pt: android. 2026-12-27): 39.521 buscas/mês. concorrência 18. nota 74. Tutorial evergreen de celular.",
-   "evidencias": [
-    "data/vidiq.json: como configurar android (volume_mensal 39521, concorrencia 18, nota 74)",
-    "https://support.google.com/android/"
-   ],
-   "angulo": "Os 10 primeiros minutos com o Android novo: conta Google, restaurar backup, bloqueio de tela, Encontre meu dispositivo e os ajustes que ninguém mexe e deveria.",
-   "fontes": [
-    {
-     "nome": "Ajuda do Android (Google)",
-     "url": "https://support.google.com/android/"
-    }
-   ],
-   "imagens_oficiais": [
-    "https://support.google.com/android/ (gravação de tela, crédito Ajuda do Android (Google))"
-   ],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "status": "nova",
-   "verificar_antes": "Demanda caiu 81,6% (vidIQ); conferir menus no Android atual na ajuda oficial do Google antes de escrever."
-  },
-  {
-   "data": "2026-12-27",
-   "origem": "brasil",
-   "quadro": "tutorial",
-   "formato": "tutorial",
-   "tipo": "longo",
-   "nota": 4.3,
-   "assunto": "Como usar o Android Auto no carro (conectar, apps e comandos de voz), passo a passo 2026",
-   "palavra_chave": "como usar android auto",
-   "por_que_em_alta": "vidIQ (questions pt: android. 2026-12-27): 17.352 buscas/mês. concorrência 42. nota 61. Tutorial evergreen de celular.",
-   "evidencias": [
-    "data/vidiq.json: como usar android auto (volume_mensal 17352, concorrencia 42, nota 61)",
-    "https://support.google.com/androidauto/"
-   ],
-   "angulo": "Do cabo ao sem fio: como conectar, quais apps funcionam (mapas, música, mensagens), comandos de voz e o que fazer quando não conecta.",
-   "fontes": [
-    {
-     "nome": "Ajuda do Android Auto (Google)",
-     "url": "https://support.google.com/androidauto/"
-    }
-   ],
-   "imagens_oficiais": [
-    "https://support.google.com/androidauto/ (gravação de tela, crédito Ajuda do Android Auto (Google))"
-   ],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "status": "nova",
-   "verificar_antes": "Conferir requisitos e passos na ajuda oficial do Android Auto."
   }
  ]
 }

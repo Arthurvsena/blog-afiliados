@@ -1,0 +1,93 @@
+{
+ "tipo": "short",
+ "quadro": "60s",
+ "slug": "2026-12-28-playstation-politica-privacidade-ia",
+ "post": "",
+ "palavra_chave": "playstation política de privacidade ia",
+ "titulo": "PlayStation política de privacidade: seus dados em IA? #shorts",
+ "resumo": "A nova política de privacidade do PlayStation (Versão 10, agosto de 2026) permite usar informações pessoais para treinar modelos de IA. Segundo o Inven Global, a lista de escolhas do usuário não traz uma opção específica para recusar. O texto não diz quais dados entram.",
+ "hashtags": [
+  "PlayStation",
+  "PS5",
+  "Privacidade",
+  "InteligenciaArtificial"
+ ],
+ "selo": "Games",
+ "fontes": [
+  {
+   "nome": "Sony PlayStation, Política de privacidade (pt-br)",
+   "url": "https://playstation.com/pt-br/legal/privacy-policy"
+  },
+  {
+   "nome": "Inven Global",
+   "url": "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Seu PS5 pode estar treinando uma IA da Sony com seus dados.",
+   "tela": "Seu PS5 treina IA da Sony?",
+   "imagens": [
+    "url:https://gmedia.playstation.com/is/image/SIEPDC/ps5-product-thumbnail-01-en-14sep21?$facebook$|Divulgação/PlayStation"
+   ]
+  },
+  {
+   "tipo": "manchete",
+   "fala": "A política de privacidade do PlayStation, Versão 10, de agosto de 2026, permite usar informações pessoais para treinar modelos de inteligência artificial.",
+   "manchete": {
+    "url": "https://playstation.com/pt-br/legal/privacy-policy",
+    "trecho": "incluindo o desenvolvimento e o treinamento de modelos de inteligência artificial e aprendizado de máquina"
+   },
+   "fonte": "PlayStation, Versão 10 (08/2026)"
+  },
+  {
+   "tipo": "info",
+   "fala": "Repare: o texto diz que a Sony pode. Não diz que já está usando.",
+   "icone": "alerta",
+   "imagens": [
+    "tela:https://www.playstation.com/pt-br/legal/privacy-policy"
+   ]
+  },
+  {
+   "tipo": "manchete",
+   "fala": "E o detalhe: segundo o Inven Global, as escolhas listadas na política não incluem uma opção específica para recusar esse uso.",
+   "manchete": {
+    "url": "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai",
+    "trecho": "does not include a specific choice or opt-out"
+   },
+   "fonte": "Inven Global"
+  },
+  {
+   "tipo": "lista",
+   "fala": "Também não fica claro quais dados entram nisso. Vale olhar as configurações de privacidade da sua conta.",
+   "titulo_lista": "O QUE NÃO FICOU CLARO",
+   "itens": [
+    "Quais dados entram",
+    "Como recusar",
+    "Se já é usado"
+   ],
+   "imagens": [
+    "tela:https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai"
+   ],
+   "fonte": "Inven Global"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Você aceitou os termos para jogar. A letra miúda aceitou o resto. Se ela te vira treino de IA, é outra história.",
+   "imagens": [
+    "url:https://gmedia.playstation.com/is/image/SIEPDC/ps5-product-thumbnail-01-en-14sep21?$facebook$|Divulgação/PlayStation",
+    "tela:https://www.playstation.com/pt-br/legal/"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "Você leu a política antes de aceitar? Seu PS5 pode estar treinando uma IA da Sony com seus dados.",
+   "tela": "Você leu antes de aceitar?",
+   "imagens": [
+    "url:https://gmedia.playstation.com/is/image/SIEPDC/ps5-product-thumbnail-01-en-14sep21?$facebook$|Divulgação/PlayStation"
+   ]
+  }
+ ],
+ "capa_texto": "Seu PS5 treina IA?"
+}
