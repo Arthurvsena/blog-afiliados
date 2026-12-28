@@ -153,3 +153,5 @@ Não vale para quem quer guardar o aparelho por muitos anos, usar a IA da Apple,
 ## Veredito
 
 O iPhone 12 é compra de oportunidade, não de primeira escolha. Com bateria boa, nota fiscal e preço de aparelho antigo, vale. Pagando perto do valor de um mais novo, espere ou vá de iPhone 13 ou 15.
+
+Está em dúvida entre modelos? Veja [qual iPhone vale a pena comprar em 2026: 11, 12, 13, 14 ou 15](/posts/qual-iphone-usado-comprar-2026/).

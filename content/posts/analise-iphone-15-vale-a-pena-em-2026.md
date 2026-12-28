@@ -139,3 +139,5 @@ Resumo da série: compare todos na ordem, do [iPhone 11](/posts/analise-iphone-1
 O iPhone 15 é o primeiro da série que ainda dá para recomendar sem muita ressalva. Com preço perto de R$ 3.500, vale. Pagando perto de um iPhone 16, não: a falta de Apple Intelligence pesa.
 
 Se vai de iPhone 15, veja os [melhores power banks para iPhone](/posts/melhores-power-banks-iphone/) e o [carregador USB-C para iPhone](/posts/carregador-usb-c-apple-qual-comprar/).
+
+Está em dúvida entre modelos? Veja [qual iPhone vale a pena comprar em 2026: 11, 12, 13, 14 ou 15](/posts/qual-iphone-usado-comprar-2026/).

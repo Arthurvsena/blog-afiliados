@@ -146,3 +146,5 @@ Não vale para quem quer guardar o aparelho por muitos anos, usar a IA da Apple 
 ## Veredito
 
 O iPhone 14 virou compra de oportunidade. Com preço bem abaixo dos novos, bateria boa, nota fiscal e garantia, vale. Pagando perto de um iPhone mais novo, espere ou vá de 15 ou 16.
+
+Está em dúvida entre modelos? Veja [qual iPhone vale a pena comprar em 2026: 11, 12, 13, 14 ou 15](/posts/qual-iphone-usado-comprar-2026/).

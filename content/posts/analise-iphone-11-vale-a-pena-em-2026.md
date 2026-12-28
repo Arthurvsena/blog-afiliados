@@ -156,6 +156,8 @@ Não vale para quem quer guardar o aparelho por muitos anos, usar a IA da Apple,
 
 O iPhone 11 virou compra de oportunidade, não de primeira escolha. Com bateria boa, nota fiscal e preço de aparelho antigo, vale. Pagando perto do valor de um mais novo, espere ou vá de iPhone 13 ou 15.
 
+Em dúvida entre modelos? Veja [qual iPhone vale a pena comprar em 2026: 11, 12, 13, 14 ou 15](/posts/qual-iphone-usado-comprar-2026/).
+
 Vai comprar na Black Friday? Antes, leia [como não cair em preço falso em eletrônicos](/posts/black-friday-2026-eletronicos-como-nao-cair-em-preco-falso/). Se o orçamento aperta, veja [como a memória mais cara pode encarecer o iPhone](/posts/apple-memoria-mais-cara-2027-iphone-preco-brasil/).
 
 :::dica Se for ficar com o iPhone 11

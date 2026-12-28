@@ -153,3 +153,5 @@ Pensando em comprar um aparelho mais velho? Antes, leia [iPhone novo ou usado: g
 O iPhone 13 não morreu, mas virou compra de oportunidade, não de primeira escolha. Com preço baixo, bateria boa, nota fiscal e garantia, vale. Pagando o que se paga por um mais novo, espere ou vá de iPhone 15.
 
 Quer saber se o seu iPhone entra na lista? Veja [quais iPhones recebem o iOS 27](/posts/vale-a-pena-baixar-ios-27-quais-iphones-recebem-o-que-considerar/).
+
+Está em dúvida entre modelos? Veja [qual iPhone vale a pena comprar em 2026: 11, 12, 13, 14 ou 15](/posts/qual-iphone-usado-comprar-2026/).

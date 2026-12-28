@@ -1,4 +1,23 @@
-# Relatório SEO: 2026-12-15 (Popo)
+# Relatório SEO: 2026-12-28 (Popo)
+
+## Reunião de 28/12
+Base: `palavras.json` (28/12), `visitas.json` (Google só até 16/12; sem Cloudflare desde 01/12) e o plano de 21/12. Volume pequeno: direção, não prova.
+
+**Aposta 4 (links internos e indexação): entregue.** Hub `qual-iphone-usado-comprar-2026` (palavra-chave "qual iphone vale a pena comprar custo beneficio", existe em `palavras.json`) linka as 5 análises; Game Pass x PS Plus linka o guia anual com a âncora "Xbox Game Pass Ultimate 12 meses"; A07 linka celulares até R$ 2.000 e A57. Lista de 5 URLs de indexação está em 22/12 abaixo. **Pendência fechada hoje:** as 5 análises (iPhone 11 a 15) não linkavam de volta ao hub; agora linkam, e `verificar.py` passa nas 5.
+
+**Oportunidades (sem `coberto_por`, ignorando WhatsApp):** cabo usb c (4,05; hub de energia, sem produto novo), cabo usb c apple (3,83; fundir com `cabo-usb-c-lightning-qual-comprar-iphone`), tomada inteligente ekaza (3,64), cabo usb c baseus (3,49), teclado gamer magnético (3,42), fone tws m25 (3,30), tomada inteligente novadigital (3,26), inteligência artificial para celular grátis (3,25), teclado gamer logitech (3,21), fone bluetooth samsung (3,13). A maioria depende de produto no catálogo; sem pauta nova hoje.
+
+**Quase na 1ª página (Google até 16/12):** sem dado novo por consulta: dias 14 a 16/12 têm só 44 a 70 impressões e consultas isoladas (poco celular é bom, pos. 11; review-celular-poco, 11 impressões). Mantém o que o plano já lê: iPhone 11, Game Pass x PS Plus e Game Pass 12 meses, Galaxy A07 (126 impressões, pos. 18,5). Falta ler 17 a 28/12 no Search Console.
+
+**Clusters:** iPhone usado completo (hub + 5 análises, ligados nos dois sentidos); falta oferta de iPhone no catálogo. Energia/cabos: falta hub "cabo usb c". Sem subnicho de roteador.
+
+**Sazonalidade (8 semanas):** pós-Natal (configurar presente novo), Ano Novo, CES (janeiro), volta às aulas (fim de jan e fev); tirar tom de presente dos guias.
+
+**Ações do dono:** pedir indexação das 5 URLs; entrar no Cloudflare e rodar `metricas-semanais`; decidir iPhone 11 a 14 no catálogo.
+
+**Top 5 da semana:** 1) ler Google 17 a 28/12; 2) hub "cabo usb c"; 3) tutoriais pós-Natal; 4) tirar menção a presente dos guias; 5) oferta no hub do iPhone.
+
+---
 
 Base: `data/metricas.json` (última semana fechada: 23/11, com 1.570 impressões, 4 cliques, CTR 0,3%, posição 14,3), `data/visitas.json` (diário até 01/12; 02 a 07/12 ainda sem dado de Search Console no arquivo), `data/palavras.json` (atualizado 08/12), `data/pautas.json` e os posts. Volume pequeno (menos de 100 visitas por semana): é direção, não prova. Dados de 01/12 estão marcados como preliminares.
 

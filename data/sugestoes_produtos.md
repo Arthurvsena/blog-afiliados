@@ -2,6 +2,30 @@
 
 O curador escreve aqui os produtos que vale cadastrar em data/produtos.csv.
 
+## Sugestões de 2026-12-28 (reunião semanal; mural #209)
+
+**Aviso:** o ML não foi aberto aqui (só resultados de busca). Nota, avaliações e preço do ML NÃO conferidos; nenhum link inventado. Critério no cadastro: 4,5+ e 200+ avaliações, loja oficial, Anatel.
+Pautas pendentes: todas com `produtos_necessarios` 0 ou já cobertas por produtos `ativo=sim`; nada travado por produto.
+
+### power-banks-carregadores: cabo USB-C (oportunidade de palavra; catálogo só tem 2 cabos Lightning)
+- **Cabo USB-C para USB-C Anker, kit com 2, 1,8 m, 100 W PD** (Anker). Por que: marca conhecida; o anúncio da loja AnkerOficial no ML aparece na busca "cabo usb c" com nota 5,0 (nº de avaliações não visto). A página da Anker Brasil que abri (a8753) é OUTRO modelo (60 W, nylon, 12.000 dobras) e trazia dados conflitantes de comprimento: não use esses destaques para o kit de 100 W. Confirmar potência e comprimento no anúncio.
+  Busca no ML: `Cabo USB-C Anker 1,8m kit com 2 100W PD`
+  Linha para o CSV (só falta o link; preencha PRECO, NOTA, AVAL e destaques com o que o anúncio mostrar):
+  `anker-cabo-usbc-usbc-100w-kit2,power-banks-carregadores,Cabo USB-C para USB-C Anker 100 W Kit com 2,Anker,PRECO,NOTA,AVAL,COLE_O_LINK,,Kit com 2 cabos;Carregamento PD (confirmar potência no anúncio),sim`
+- Alternativa vista (KaBuM, não ML): Cabo USB-C Ugreen 100 W 1 m. Sem ficha lida.
+  Busca no ML: `Cabo USB-C Ugreen 100W 1m`
+
+### Sem sugestão nova (catálogo já cobre)
+- Tomada inteligente: Tapo P110, Positivo Max 16A, Novadigital 20A, 3 Intelbras ativas.
+- Teclado gamer: 9 teclados Redragon/Machenike ativos. Fone TWS: QCY T13/T17, Philips, JBL, Havit, Redmi Buds.
+
+### Mural #209: Oppo A7 Ultra (bateria grande)
+- Fato (Notebookcheck, GSMChina, Oficina da Net): lançado na China em 24/12 com bateria de 12.000 mAh e carga de 80 W; sem previsão oficial no Brasil e sem Anatel vista. Não há celular dele para vender: não sugiro celular.
+- Para a pauta, o encaixe é o power bank grande já ativo: `anker-zolo-a110m-20000-45w`, `ugreen-pb312-20000`, `baseus-bipow2-pro-20000`, `anker-a110e-20000-22w`. Não cadastrar celular sem Anatel.
+
+### Resumo de 12-28
+Novas: power-banks-carregadores 1 com linha de CSV (cabo Anker USB-C, sem nota do ML) mais 1 alternativa sem linha; demais subnichos 0.
+
 ## Cadastro de 2026-12-17 (Chrome, ML conferido)
 
 Lido no ML hoje (nota, avaliações e loja na página do produto). Preço só no CSV.
