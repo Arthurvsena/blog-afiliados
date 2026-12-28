@@ -112,3 +112,5 @@ Na minha leitura, o método oficial é bom e de graça, mas exige planejamento: 
 :::dica Antes de começar
 Se o Android tem conversas importantes, confirme que o WhatsApp está atualizado e que o número do chip é o que você vai usar no iPhone. Só então ligue o aparelho novo.
 :::
+
+→ Quer levar também fotos e contatos? Veja [como passar dados do celular antigo para o novo](/posts/como-passar-dados-do-celular-antigo-para-o-novo-android-iphone-samsung/).

@@ -2,6 +2,67 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-28 · Power bank turbo: 5 modelos de 22,5 W a 45 W e qual escolher
+Link: https://nexustechai.com.br/posts/melhores-power-banks-carregamento-rapido-turbo/
+- WhatsApp: Power bank de 45 W não carrega seu celular mais rápido se ele só aceita 25 W. 5 modelos de 22,5 W a 45 W e qual escolher: https://nexustechai.com.br/posts/melhores-power-banks-carregamento-rapido-turbo/
+- X: Pagar por power bank de 45 W adianta pouco se o celular limita a carga em 25 W. Comparativo de 5 modelos (22,5 W a 45 W, 10.000 e 20.000 mAh) e para quem cada um serve. https://nexustechai.com.br/posts/melhores-power-banks-carregamento-rapido-turbo/
+- Instagram (legenda): Power bank mais potente nem sempre carrega mais rápido.
+  Quem decide é o seu celular.
+  5 modelos de 22,5 W a 45 W, com prós, contras e para quem não servem.
+  #powerbank #carregamentorapido #tecnologia
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "45 W no power bank pode ser dinheiro jogado fora." Fato 1: o celular só aceita o que o carregador dele aceita. Fato 2: 45 W só compensa para notebook e tablet. Fato 3: para o dia a dia, 30 W em 10.000 mAh resolve. Fecho: lista completa no link na bio.
+
+## 2026-12-28 · Mouse gamer com fio: 5 modelos de 70 g a 12.000 DPI em 2026
+Link: https://nexustechai.com.br/posts/melhores-mouses-gamer-com-fio/
+- WhatsApp: 5 mouses gamer com fio, do mais leve (70 g) ao de 12.000 DPI, e para quem cada um não serve. O Logitech G203 tem nota 4,9 em mais de 60 mil avaliações: https://nexustechai.com.br/posts/melhores-mouses-gamer-com-fio/
+- X: Mouse gamer com fio: o G203 tem nota 4,9 em 60 mil avaliações, o Invader pesa 70 g e o Cobra chega a 12.000 DPI (que quase ninguém usa). Guia com 5 modelos. https://nexustechai.com.br/posts/melhores-mouses-gamer-com-fio/
+- Instagram (legenda): 12.000 DPI na caixa não faz o mouse melhor.
+  Peso, botões e tamanho da mão pesam mais.
+  Cinco mouses gamer com fio, de 70 g ao mais sensível, e para quem cada um não serve.
+  #mousegamer #setupgamer #pcgamer
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "12.000 DPI não faz o mouse melhor." Fato 1: acima de 3.200 DPI é mais marketing que uso. Fato 2: o mais leve da lista tem 70 g. Fato 3: o G203 tem nota 4,9 em mais de 60 mil avaliações. Fecho: guia completo no link na bio.
+
+## 2026-12-28 · Novo Galaxy S26 vale a pena? Só abaixo de R$ 7.499
+Link: https://nexustechai.com.br/posts/analise-galaxy-s26-vale-a-pena-2026/
+- WhatsApp: Galaxy S26 é bom, mas custou R$ 7.499 no lançamento e o Brasil recebe o Exynos, que durou 6h48 contra 9h26 do Snapdragon num teste isolado. Só compensa com desconto: https://nexustechai.com.br/posts/analise-galaxy-s26-vale-a-pena-2026/
+- X: Galaxy S26 vale a pena? Tela e 7 anos de updates sim, mas o preço de lançamento foi R$ 7.499 e a versão brasileira (Exynos 2600) perdeu num teste de bateria, que é só um indício. Espere desconto. https://nexustechai.com.br/posts/analise-galaxy-s26-vale-a-pena-2026/
+- Instagram (legenda): Galaxy S26: bom celular, preço difícil.
+  Lançou no Brasil por R$ 7.499 (256 GB).
+  Tela excelente e 7 anos de suporte prometidos, mas câmeras iguais às do S25.
+  Só vale com desconto de verdade.
+  #galaxys26 #samsung #celular
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Galaxy S26 por R$ 7.499 vale a pena?" Fato 1: tela e 7 anos de updates. Fato 2: câmeras iguais às do S25. Fato 3: o Exynos vendido aqui durou menos que o Snapdragon num teste de bateria. Fecho: análise completa no link na bio.
+
+## 2026-12-28 · Como passar dados do celular antigo para o novo sem perder fotos
+Link: https://nexustechai.com.br/posts/como-passar-dados-do-celular-antigo-para-o-novo-android-iphone-samsung/
+- WhatsApp: Ganhou celular novo? Não pule a tela de copiar do aparelho antigo: depois de configurado, alguns métodos exigem apagar tudo. Passo a passo para Android, Samsung e iPhone: https://nexustechai.com.br/posts/como-passar-dados-do-celular-antigo-para-o-novo-android-iphone-samsung/
+- X: Celular novo de Natal? Copie os dados na primeira configuração: em alguns métodos, depois de configurado só dá com o aparelho apagado. Passo a passo para Android, Samsung (Smart Switch) e iPhone. https://nexustechai.com.br/posts/como-passar-dados-do-celular-antigo-para-o-novo-android-iphone-samsung/
+- Instagram (legenda): Ganhou celular novo? Não pule esta tela.
+  Na primeira configuração dá para copiar tudo do aparelho antigo. Depois, alguns métodos pedem para apagar o novo.
+  O guia traz Android, Samsung e iPhone, e o que fica de fora da cópia.
+  #celularnovo #android #iphone
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Ganhou celular novo? Não pule esta tela." Fato 1: copie do antigo na primeira configuração. Fato 2: depois, alguns métodos exigem apagar o novo. Fato 3: não apague o antigo antes de conferir fotos, banco e WhatsApp. Fecho: passo a passo no link na bio.
+
+## 2026-12-28 · Motorola GrapheneOS: celular deve custar mais que um Pixel
+Link: https://nexustechai.com.br/posts/motorola-grapheneos-celular-android-superseguro-preco-acima-pixel-2027/
+- WhatsApp: O 1º celular não Pixel com GrapheneOS (Android superseguro) deve custar mais que um Pixel e só em 2027, segundo o próprio projeto. Sem preço nem data no Brasil: https://nexustechai.com.br/posts/motorola-grapheneos-celular-android-superseguro-preco-acima-pixel-2027/
+- X: A Motorola fará celular com GrapheneOS, mas quem fala em 2027 e preço acima do Pixel é o projeto GrapheneOS, não a Motorola. Sem preço, data ou confirmação para o Brasil. https://nexustechai.com.br/posts/motorola-grapheneos-celular-android-superseguro-preco-acima-pixel-2027/
+- Instagram (legenda): Android superseguro da Motorola a caminho.
+  Hoje o GrapheneOS só roda em Pixel. O projeto diz que o 1º celular de outra marca chega em 2027 e custa mais que um Pixel.
+  A Motorola ainda não confirmou preço, data nem Brasil.
+  #motorola #grapheneos #android
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Um Android sem Google, da Motorola." Fato 1: o GrapheneOS hoje só roda em Pixel. Fato 2: o projeto diz que o primeiro aparelho da Motorola vem em 2027 e deve custar mais que um Pixel. Fato 3: Motorola não confirmou preço, data nem Brasil. Fecho: detalhes no link na bio.
+
+## 2026-12-28 · Limite Pix à noite e no fim de semana: R$ 7 mil em março
+Link: https://nexustechai.com.br/posts/limite-pix-noite-fim-de-semana-7-mil-1-marco/
+- WhatsApp: Pix recebido à noite, no fim de semana ou em feriado só poderá sair até R$ 7 mil, a partir de 1º de março. Quem vende no sábado precisa se programar: https://nexustechai.com.br/posts/limite-pix-noite-fim-de-semana-7-mil-1-marco/
+- X: Resolução BCB 639: a partir de 1º/3, dinheiro que entrar por Pix entre 20h e 6h, em fins de semana e feriados só poderá sair até R$ 7 mil (R$ 30 mil para empresas autorizadas pelo BC). Dá para pedir limite maior ao banco. https://nexustechai.com.br/posts/limite-pix-noite-fim-de-semana-7-mil-1-marco/
+- Instagram (legenda): O Pix vai ganhar teto para dinheiro recém-recebido.
+  A partir de 1º de março, o que entrar entre 20h e 6h, no fim de semana ou em feriado só sai até R$ 7 mil.
+  O saldo que já estava na conta não muda. Quem movimenta valor alto deve pedir aumento de limite ao banco.
+  #pix #bancocentral #financas
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "O Pix vai ter teto à noite e no fim de semana." Fato 1: dinheiro recebido entre 20h e 6h, sábado, domingo e feriado só sai até R$ 7 mil. Fato 2: vale o que entrou, não o saldo antigo. Fato 3: começa em 1º de março; dá para pedir limite maior ao banco. Fecho: detalhes no link na bio.
+
 ## 2026-12-27 · Galaxy atualização Android 17 no Brasil: quais modelos
 Link: https://nexustechai.com.br/posts/galaxy-android-17-one-ui-9-brasil-firmware-natal-quais-modelos/
 - WhatsApp: Lista de Natal mostra firmware com Android 17 para 6 Galaxy no Brasil. Firmware na lista não é atualização liberada, e o S26 já tem a One UI 9 desde setembro: https://nexustechai.com.br/posts/galaxy-android-17-one-ui-9-brasil-firmware-natal-quais-modelos/
@@ -375,63 +436,3 @@ Você precisa da sua própria cópia do jogo de Wii.
 Link na bio.
 #supermario #games #pc
 - TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Mario Galaxy 2 no PC, sem a Nintendo." Fato 1: O FaceShip é projeto de fãs, não oficial. Fato 2: Tem ultrawide, HDR, FPS sem trava e path tracing experimental. Fato 3: Você precisa da sua própria cópia do jogo de Wii. Fecho: leia no link na bio.
-
-## 2026-12-23 · Proton Translate: tradutor grátis e privado em 75 idiomas
-Link: https://nexustechai.com.br/posts/proton-translate-tradutor-gratis-privado-75-idiomas-como-usar/
-- WhatsApp: A Proton lançou um tradutor grátis que promete não guardar o que você traduz. Sem conta, vai até 2.000 caracteres. https://nexustechai.com.br/posts/proton-translate-tradutor-gratis-privado-75-idiomas-como-usar/
-- X: Proton lançou tradutor grátis que promete não guardar logs: 75 idiomas, sem conta até 2.000 caracteres. Português não confirmado. https://nexustechai.com.br/posts/proton-translate-tradutor-gratis-privado-75-idiomas-como-usar/
-- Instagram (legenda): Um tradutor que promete não guardar o que você escreve.
-A Proton lançou o Proton Translate, grátis.
-Sem conta: 2.000 caracteres; conta grátis: 5.000.
-Segundo a empresa, não guarda logs. A lista de idiomas não saiu.
-Link na bio.
-#proton #privacidade #tradutor
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Um tradutor que promete não guardar o que você escreve." Fato 1: A Proton lançou o Proton Translate, grátis. Fato 2: Sem conta: 2.000 caracteres; conta grátis: 5.000. Fato 3: Segundo a empresa, não guarda logs. A lista de idiomas não saiu. Fecho: leia no link na bio.
-
-## 2026-12-23 · Muse Network: Meta faz agentes de IA combinarem planos
-Link: https://nexustechai.com.br/posts/muse-network-meta-agentes-ia-combinam-planos/
-- WhatsApp: A Meta lançou a Muse Network: seu agente de IA combina agenda e viagem direto com o agente dos amigos. WhatsApp entra depois, sem data. https://nexustechai.com.br/posts/muse-network-meta-agentes-ia-combinam-planos/
-- X: A Meta lançou a Muse Network: o seu agente de IA combina agenda e viagem direto com o agente dos amigos. https://nexustechai.com.br/posts/muse-network-meta-agentes-ia-combinam-planos/
-- Instagram (legenda): Seu agente de IA fala com o do seu amigo.
-Seu Muse conversa com o Muse de quem aceitar o convite.
-Eles comparam agendas e cuidam de acompanhamentos.
-Você vê a conversa em tempo real. WhatsApp: depois, sem data.
-Link na bio.
-#meta #ia #agentesdeia
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Seu agente de IA fala com o do seu amigo." Fato 1: Seu Muse conversa com o Muse de quem aceitar o convite. Fato 2: Eles comparam agendas e cuidam de acompanhamentos. Fato 3: Você vê a conversa em tempo real. WhatsApp: depois, sem data. Fecho: leia no link na bio.
-
-## 2026-12-23 · Deezer ativa filtro para esconder músicas feitas por IA
-Link: https://nexustechai.com.br/posts/deezer-filtro-remover-musicas-ia-busca-como-ativar/
-- WhatsApp: A Deezer ativou o filtro que esconde músicas 100% geradas por IA. O comunicado não confirma o Brasil nem o caminho no menu. https://nexustechai.com.br/posts/deezer-filtro-remover-musicas-ia-busca-como-ativar/
-- X: Deezer ativou o filtro que esconde músicas 100% feitas por IA, segundo a empresa. O comunicado não confirma o Brasil. https://nexustechai.com.br/posts/deezer-filtro-remover-musicas-ia-busca-como-ativar/
-- Instagram (legenda): Música de IA, só se você quiser.
-A Deezer ativou o filtro de músicas de IA em 21/12.
-Ele mira faixas 100% geradas, de ferramentas como Suno e Udio.
-Brasil e caminho no menu: não confirmados.
-Link na bio.
-#deezer #musica #ia
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Música de IA, só se você quiser." Fato 1: A Deezer ativou o filtro de músicas de IA em 21/12. Fato 2: Ele mira faixas 100% geradas, de ferramentas como Suno e Udio. Fato 3: Brasil e caminho no menu: não confirmados. Fecho: leia no link na bio.
-
-## 2026-12-23 · Como configurar smartwatch novo: pareamento e bateria
-Link: https://nexustechai.com.br/posts/como-configurar-smartwatch-novo-primeira-vez-celular/
-- WhatsApp: Ganhou smartwatch no Natal? Passo a passo para parear com Android ou iPhone, liberar notificações e ajustar a bateria. https://nexustechai.com.br/posts/como-configurar-smartwatch-novo-primeira-vez-celular/
-- X: Ganhou smartwatch no Natal? Passo a passo para parear com Android ou iPhone e ajustar a bateria. https://nexustechai.com.br/posts/como-configurar-smartwatch-novo-primeira-vez-celular/
-- Instagram (legenda): Ganhou um relógio inteligente? Comece por aqui.
-Você precisa do app do fabricante, Bluetooth ligado e o relógio carregado.
-Um relógio fica ligado a um celular por vez.
-Apple Watch só funciona com iPhone.
-Link na bio.
-#smartwatch #tutorial #natal
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Ganhou um relógio inteligente? Comece por aqui." Fato 1: Você precisa do app do fabricante, Bluetooth ligado e o relógio carregado. Fato 2: Um relógio fica ligado a um celular por vez. Fato 3: Apple Watch só funciona com iPhone. Fecho: leia no link na bio.
-
-## 2026-12-23 · Nintendo Switch controle: quando o 8BitDo Ultimate 2C vale
-Link: https://nexustechai.com.br/posts/controle-nintendo-switch-pc-celular-8bitdo-ultimate-2c/
-- WhatsApp: Controle 8BitDo Ultimate 2C Bluetooth: a fabricante confirma Switch e Switch 2. PC e celular, não. Expliquei o que vale. https://nexustechai.com.br/posts/controle-nintendo-switch-pc-celular-8bitdo-ultimate-2c/
-- X: O 8BitDo Ultimate 2C Bluetooth serve no Switch e no Switch 2. No PC e no celular, a fabricante não confirma. Veja o que vale. https://nexustechai.com.br/posts/controle-nintendo-switch-pc-celular-8bitdo-ultimate-2c/
-- Instagram (legenda): Um controle para três telas? Só uma é confirmada.
-A página oficial lista Switch e Switch 2.
-Para o Switch 2, atualize o firmware antes.
-PC e celular: sem suporte oficial declarado.
-Link na bio.
-#nintendoswitch #controle #8bitdo
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Um controle para três telas? Só uma é confirmada." Fato 1: A página oficial lista Switch e Switch 2. Fato 2: Para o Switch 2, atualize o firmware antes. Fato 3: PC e celular: sem suporte oficial declarado. Fecho: leia no link na bio.

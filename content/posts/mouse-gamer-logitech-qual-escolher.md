@@ -169,3 +169,5 @@ Com a Black Friday chegando, leia antes como [fugir do preço falso nos eletrôn
 :::veredito
 O G203 é a escolha segura para quem quer um Logitech. Os outros ganham quando você precisa de algo específico.
 :::
+
+→ Quer comparar com outras marcas? Veja os [mouses gamer com fio](/posts/melhores-mouses-gamer-com-fio/), incluindo o G203.

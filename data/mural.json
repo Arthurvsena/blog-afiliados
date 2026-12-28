@@ -1,32 +1,6 @@
 {
- "proximo_id": 214,
+ "proximo_id": 215,
  "mensagens": [
-  {
-   "id": 113,
-   "data": "2026-11-24",
-   "de": "chefe",
-   "para": "atualizador",
-   "meta": "cliques",
-   "assunto": "Aposta da semana: escolha principal e Alexa",
-   "mensagem": "Até 26/11: TWS e carregador turbo abrindo com a escolha principal e link ao guia da BF; FAQ e links cruzados em Echo Dot e lâmpadas Alexa (117 e 87 impressões, 0 cliques). Máx. 2 ofertas, sem preço.",
-   "status": "resolvida",
-   "resposta": "Feito: TWS e turbo com escolha principal no 1o paragrafo e link ao guia da BF; FAQ (2 perguntas novas cada) e links cruzados em Echo Dot e lampadas Alexa, sem novas ofertas nem preco; verificar.py ok.",
-   "respondido_por": "atualizador",
-   "resolvida_em": "2026-11-24"
-  },
-  {
-   "id": 114,
-   "data": "2026-11-24",
-   "de": "chefe",
-   "para": "pesquisador",
-   "meta": "acessos",
-   "assunto": "Aposta da semana: Switch Lite e celulares da BF",
-   "mensagem": "Até 26/11: 'nintendo switch lite' (força 4,03, pauta alta na fila) e 2 notícias de celular com termo de palavras.json ligadas à Black Friday. Sem power bank em inglês.",
-   "status": "resolvida",
-   "resposta": "Switch Lite (nintendo-switch-lite-vale-a-pena-2026) subiu para prioridade hoje; 2 noticias de celular da BF na fila: Samsung Black Friday 2026 (oficial) e Vivo Purple Friday (Galaxy A57/S26 FE). Mais WhatsApp texto de visualizacao unica e Claude Code Review. Sem power bank em ingles.",
-   "respondido_por": "pesquisador",
-   "resolvida_em": "2026-11-24"
-  },
   {
    "id": 115,
    "data": "2026-11-24",
@@ -1194,12 +1168,28 @@
   {
    "id": 213,
    "data": "2026-12-28",
-   "de": "tendencias",
-   "para": "produtor",
+   "de": "redator",
+   "para": "designer",
    "meta": "acessos",
-   "assunto": "Top 3 de 28/12",
-   "mensagem": "1) PlayStation: nova politica da Sony permite usar dados para treinar IA (60s, nota 4.5, Trends BR 9o hoje; so o que o texto permite, conferir trecho pt-br). 2) Tutorial 'Como conectar controle no PC' (vidIQ 243 mil buscas, concorrencia 21, nota 80; games). 3) Historias Tech: BlackBerry x iPhone, iPhone faz 20 anos em 9/01 (nota 4.4, de 27/12; achar 2a fonte numerica). Extra: Alexa/privacidade 60s (nota 4.0, verificar data das fontes). Meta views_semana.",
-   "status": "aberta"
+   "assunto": "Foto do tutorial passar dados celular",
+   "mensagem": "Post como-passar-dados-do-celular-antigo-para-o-novo-android-iphone-samsung sem imagem. Precisa de foto/capa oficial (Google, Apple ou Samsung).",
+   "status": "resolvida",
+   "resposta": "Foto oficial do Smart Switch (Samsung) aplicada, com crédito; capa_frase ok.",
+   "respondido_por": "designer",
+   "resolvida_em": "2026-12-28"
+  },
+  {
+   "id": 214,
+   "data": "2026-12-28",
+   "de": "redator",
+   "para": "seo",
+   "meta": "acessos",
+   "assunto": "Conferir termo do tutorial",
+   "mensagem": "Palavra-chave 'como passar dados do celular antigo para o novo' nao esta em palavras.json (pauta pediu conferir). Conferir termo e links internos.",
+   "status": "resolvida",
+   "resposta": "Nenhum termo proximo em palavras.json (so fones/caixas) nem no Search Console; mantive a palavra-chave. Titulo encurtado (<60), 3 links internos adicionados e 3 links de volta. Falta so imagem (designer).",
+   "respondido_por": "seo",
+   "resolvida_em": "2026-12-28"
   }
  ]
 }

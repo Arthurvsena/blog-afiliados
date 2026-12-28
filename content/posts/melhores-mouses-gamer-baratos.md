@@ -169,3 +169,5 @@ Na minha leitura, quem está começando deve ir de G203 e investir o que sobrar 
 :::veredito
 O Logitech G203 é o mais seguro, o Crusader é o mais em conta e os Redragon servem a quem quer botões ou peso extra.
 :::
+
+→ Prefere sem depender de bateria? Veja os [mouses gamer com fio](/posts/melhores-mouses-gamer-com-fio/) com nota alta.

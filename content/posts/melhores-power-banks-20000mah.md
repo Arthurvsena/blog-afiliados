@@ -181,3 +181,5 @@ Baseus Bipow2 Pro para uso comum; Anker Zolo se você carrega tablet ou notebook
 - [Power banks com USB-C PD para iPhone](/posts/melhores-power-banks-iphone/)
 - [Como escolher um power bank](/posts/como-escolher-power-bank/)
 - Black Friday (27/11): [como não cair em preço falso na Black Friday](/posts/black-friday-2026-eletronicos-como-nao-cair-em-preco-falso/)
+
+Veja também a lista de [power banks turbo de carregamento rápido](/posts/melhores-power-banks-carregamento-rapido-turbo/).

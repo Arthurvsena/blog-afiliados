@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-27",
+  "atualizado": "2026-12-28",
   "nota": "Arquivo do agente marketing. Uma campanha só aparece no site entre inicio e fim (horário de Brasília) e com os banners gerados por scripts/banner.py. Banners e botões levam à página /ofertas/; os links de compra são os de afiliado do data/produtos.csv. link_afiliado da campanha (página de ofertas do Mercado Livre) só entra gerado no Gerador de Links pela skill cadastrar-produtos ou pelo dono.",
   "campanhas": [
     {
@@ -8,7 +8,7 @@
       "tema": "ano-novo",
       "nome": "Ano Novo",
       "titulo": "Tecnologia para viajar e virar o ano",
-      "chamada": "Power bank, carregador e smartband com nota alta para a viagem de fim de ano.",
+      "chamada": "Power bank, carregador e acessórios com nota alta para a viagem e para o presente novo.",
       "inicio": "2026-12-25",
       "fim": "2027-01-02",
       "prioridade": 7,
@@ -22,14 +22,14 @@
       },
       "produtos": [
         "anker-nano-a1259-10000",
-        "anker-zolo-a110m-20000-45w",
-        "ugreen-pb312-20000",
         "baseus-bipow2-pro-20000",
-        "anker-maggo-a1664-10000",
-        "baseus-gan5-30w",
+        "ugreen-nexode-30w-cd226",
         "samsung-ep-ta800-25w",
+        "anker-zolo-a110m-20000-45w",
         "xiaomi-smart-band-9-active",
-        "samsung-galaxy-fit3"
+        "samsung-galaxy-fit3",
+        "havit-h2002d",
+        "redragon-fizz-k617"
       ],
       "cupons": [],
       "link_afiliado": "",

@@ -92,3 +92,5 @@ Faça a configuração com calma, em casa, com Wi-Fi e bateria cheia, e não no 
 :::dica
 Configure em casa, com Wi-Fi e bateria cheia: boa parte dos problemas de pareamento vem de pressa.
 :::
+
+→ Trocou de celular? Veja [como passar dados do celular antigo para o novo](/posts/como-passar-dados-do-celular-antigo-para-o-novo-android-iphone-samsung/).

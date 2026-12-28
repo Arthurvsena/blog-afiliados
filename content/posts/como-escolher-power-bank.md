@@ -196,3 +196,5 @@ Carga sem fio Qi2 de 15 W:
 Mais opções por capacidade: [melhores power banks](/posts/melhores-power-banks/), [power banks de 20000mAh](/posts/melhores-power-banks-20000mah/) e [10.000 ou 20.000 mAh, qual escolher](/posts/power-bank-10000-ou-20000-mah-qual-escolher/). Usa iPhone? O cabo muda a escolha: veja os [power banks para iPhone com USB-C PD](/posts/melhores-power-banks-iphone/).
 
 Quer saber mais sobre o exemplo da primeira categoria? Leia nossa [review do power bank Ugreen PB311 de 10.000 mAh e 20 W](/posts/review-power-bank-ugreen-pb311-10000/).
+
+Veja também a lista de [power banks turbo de carregamento rápido](/posts/melhores-power-banks-carregamento-rapido-turbo/).

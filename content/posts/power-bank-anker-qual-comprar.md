@@ -141,3 +141,5 @@ O quarto é esquecer o cabo. Os quatro modelos têm cabo integrado ou carga sem 
 :::veredito
 Para a maioria, o Anker Nano. Vá de MagGo se tem iPhone, de A110E se quer duas cargas, e de Zolo se carrega mais de um aparelho.
 :::
+
+→ Veja também a lista de [power banks turbo de carregamento rápido](/posts/melhores-power-banks-carregamento-rapido-turbo/).

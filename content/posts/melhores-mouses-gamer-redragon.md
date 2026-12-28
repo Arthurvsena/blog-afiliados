@@ -181,3 +181,5 @@ Na minha leitura, o Cobra M711 é a compra segura para quem quer gastar pouco e 
 :::veredito
 Cobra M711 para começar, King Pro para jogar leve, Storm Pro ou Cobra Pro para sem fio com 8 botões.
 :::
+
+→ Para comparar com outra marca, veja o guia de [mouse gamer com fio](/posts/melhores-mouses-gamer-com-fio/).

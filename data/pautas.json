@@ -11757,9 +11757,10 @@
   "tipo": "analise",
   "produtos_necessarios": 0,
   "motivo": "Busca por Galaxy S26 sem post dedicado; leitor pós-Natal decide compra",
-  "status": "pendente",
+  "status": "publicada",
   "criada": "2026-12-24",
-  "viral": 4
+  "viral": 4,
+  "post": "analise-galaxy-s26-vale-a-pena-2026"
  },
  {
   "id": "analise-iphone-paraguai-vale-a-pena-riscos",
@@ -12235,7 +12236,8 @@
   "motivo": "Controle ganho de presente; ligar ao PC é dúvida comum. Liga ao 8bitdo ativo.",
   "status": "pendente",
   "criada": "2026-12-26",
-  "prioridade": "alta"
+  "prioridade": "alta",
+  "viral": 4
  },
  {
   "id": "como-configurar-fone-de-ouvido-sem-fio-no-celular-android-iphone",
@@ -12505,5 +12507,235 @@
   "criada": "2026-12-27",
   "viral": 5,
   "post": "galaxy-android-17-one-ui-9-brasil-firmware-natal-quais-modelos"
+ },
+ {
+  "id": "pix-limite-r-7-mil-noite-fim-de-semana-resolucao-bcb-639-1-marco",
+  "titulo": "Pix à noite e no fim de semana: novo limite de R$ 7 mil começa a valer em 1º de março",
+  "palavra_chave": "limite pix noite fim de semana",
+  "secundarias": [],
+  "fontes_termo": [],
+  "forca": 0.0,
+  "editoria": "tecnologia",
+  "fontes": [
+   {
+    "nome": "Banco Central (Resolução BCB nº 639, de 18/12/2026)",
+    "url": "https://www.bcb.gov.br/estabilidadefinanceira/pix"
+   },
+   {
+    "nome": "Exame",
+    "url": "https://exame.com/brasil/o-que-muda-no-seu-banco-entre-janeiro-e-marco-com-a-regra-do-bc-para-pix-a-noite/"
+   },
+   {
+    "nome": "Jovem Pan",
+    "url": "https://jovempan.com.br/economia/bc-muda-regras-de-regulamentacao-do-pix-veja-o-que-muda/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Afeta todo usuário de Pix; adaptação de 1/1 a 28/2/2027, obrigatório em 1/3. R$ 7 mil PF, R$ 30 mil demais empresas; saldo anterior livre; aumento por pedido ao banco. Termo 'limite pix noite fim de semana' NÃO está em palavras.json (usar 'golpe pix' como secundária só se couber). Abrir a resolução no site do BC e confirmar texto antes de escrever (a URL do BC é a página geral do Pix; trocar pela da resolução se achar). Sem 'gancho de golpe do Pix de Natal' (já passou).",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-28",
+  "viral": 5,
+  "post": "limite-pix-noite-fim-de-semana-7-mil-1-marco"
+ },
+ {
+  "id": "motorola-grapheneos-celular-android-superseguro-preco-acima-pixel-2027",
+  "titulo": "Motorola com GrapheneOS: o celular de Android superseguro vai custar mais que um Pixel",
+  "palavra_chave": "motorola grapheneos",
+  "secundarias": [],
+  "fontes_termo": [],
+  "forca": 0.0,
+  "editoria": "celulares",
+  "fontes": [
+   {
+    "nome": "Tecnoblog",
+    "url": "https://tecnoblog.net/noticias/motorola-com-suporte-a-android-superseguro-sem-google-vai-custar-caro/"
+   },
+   {
+    "nome": "Canaltech",
+    "url": "https://canaltech.com.br/smartphone/motorola-signature-27-ganha-suporte-a-sistema-android-ultrasseguro/"
+   },
+   {
+    "nome": "9to5Google (parceria confirmada pela Motorola, MWC 2026)",
+    "url": "https://9to5google.com/2026/03/01/motorola-confirms-grapheneos-partnership-for-a-future-smartphone-porting-features/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "Tecnoblog publicou ontem (27/12). Fontes divergem: primeiro aparelho (Signature 27 segundo Canaltech) e se virá com GrapheneOS pré-instalado; sem preço nem data oficial no Brasil. Tratar como informação da GrapheneOS Foundation, não da Motorola, e não afirmar chegada ao Brasil. Ligar ao post motorola-signature-27-chega-ao-brasil-preco-versoes. Termo fora do palavras.json.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-28",
+  "viral": 4,
+  "post": "motorola-grapheneos-celular-android-superseguro-preco-acima-pixel-2027"
+ },
+ {
+  "id": "ps-plus-essential-janeiro-2027-jogos-revelados-30-dezembro",
+  "titulo": "PS Plus Essential de janeiro de 2027: os jogos do mês e quando resgatar",
+  "palavra_chave": "ps plus janeiro 2027",
+  "secundarias": [],
+  "fontes_termo": [],
+  "forca": 0.0,
+  "editoria": "games",
+  "fontes": [
+   {
+    "nome": "PlayStation Blog",
+    "url": "https://blog.playstation.com/"
+   },
+   {
+    "nome": "Critical Hits (revelação prevista para 30/12)",
+    "url": "https://criticalhits.com.br/games/ps-plus-extra-perde-seis-jogos-em-19-de-janeiro-de-2027/"
+   }
+  ],
+  "tipo": "noticia",
+  "produtos_necessarios": 0,
+  "motivo": "AGENDADA: a Sony revela os jogos Essential em 30/12 (segundo Critical Hits). NÃO escrever antes: só publicar com a lista oficial do PlayStation Blog em mãos e a data de resgate. Linkar ao post ps-plus-extra-janeiro-2027-resident-evil-village-like-a-dragon-saem-19-janeiro e ao xbox-game-pass-ou-ps-plus-qual-assinar (Game Pass x PS Plus tem 198 impressões, pos. 11). Confirmar o termo em palavras.json antes (não achei).",
+  "prioridade": "hoje",
+  "status": "pendente",
+  "criada": "2026-12-28",
+  "liberar_em": "2026-12-30",
+  "viral": 5
+ },
+ {
+  "id": "como-passar-dados-do-celular-antigo-para-o-novo-android-iphone-samsung",
+  "titulo": "Como passar tudo do celular antigo para o novo: Android, iPhone e Samsung, passo a passo",
+  "palavra_chave": "como passar dados do celular antigo para o novo",
+  "secundarias": [],
+  "fontes_termo": [],
+  "forca": 0.0,
+  "editoria": "tutoriais",
+  "fontes": [
+   {
+    "nome": "Google (Ajuda do Android)",
+    "url": "https://support.google.com/android/answer/6193424?hl=pt-BR"
+   },
+   {
+    "nome": "Apple Support (Início Rápido)",
+    "url": "https://support.apple.com/en-us/102659"
+   },
+   {
+    "nome": "Apple Support (Migrar para iOS)",
+    "url": "https://support.apple.com/en-us/104965"
+   },
+   {
+    "nome": "Samsung Brasil (Smart Switch)",
+    "url": "https://www.samsung.com/br/support/apps-services/como-usar-o-smart-switch/"
+   }
+  ],
+  "tipo": "tutorial",
+  "produtos_necessarios": 0,
+  "motivo": "Aposta 3 do plano (pós-Natal). Pico de busca depois do Natal; tendencias #211 aponta o tema e o vidIQ de apoio ('como transferir whatsapp do iphone para android', 31 mil). Termo principal NÃO medido nem presente em palavras.json: usar como título e pedir ao seo conferir. Linkar como-transferir-whatsapp-android-para-iphone e como-configurar-esim-no-iphone-passo-a-passo. Não repetir o WhatsApp, só apontar. Oferta: cabo/ power bank só se ativo=sim.",
+  "prioridade": "hoje",
+  "status": "publicada",
+  "criada": "2026-12-28",
+  "viral": 4,
+  "post": "como-passar-dados-do-celular-antigo-para-o-novo-android-iphone-samsung"
+ },
+ {
+  "id": "melhores-mouses-gamer-com-fio",
+  "titulo": "Os melhores mouses gamer com fio: 5 opções para PC e notebook",
+  "palavra_chave": "mouse gamer com fio",
+  "secundarias": [
+   "mouse gamer fio"
+  ],
+  "fontes_termo": [
+   "google",
+   "mercadolivre"
+  ],
+  "forca": 2.58,
+  "subnicho": "acessorios-gamer",
+  "fontes": [],
+  "tipo": "lista",
+  "produtos_necessarios": 5,
+  "produtos_sugeridos": [
+   "logitech-g203-lightsync",
+   "redragon-cobra-m711",
+   "redragon-griffin-m607",
+   "fortrek-crusader-preto",
+   "redragon-invader-m719-rgb"
+  ],
+  "motivo": "Pós-Natal: quem ganhou PC/notebook gamer ou quer trocar o mouse. Termo no Google e no ML; os posts atuais cobrem barato, Redragon, Logitech e sem fio, mas nenhum o recorte 'com fio'. Linkar melhores-mouses-gamer-baratos e mouse-gamer-logitech-qual-escolher.",
+  "prioridade": "alta",
+  "status": "publicada",
+  "criada": "2026-12-28",
+  "post": "melhores-mouses-gamer-com-fio"
+ },
+ {
+  "id": "melhores-power-banks-carregamento-rapido-turbo",
+  "titulo": "Power bank turbo: 5 modelos de carregamento rápido que valem a compra",
+  "palavra_chave": "power bank turbo",
+  "secundarias": [
+   "power bank carregamento rapido"
+  ],
+  "fontes_termo": [
+   "google",
+   "mercadolivre"
+  ],
+  "forca": 2.3,
+  "subnicho": "power-banks-carregadores",
+  "fontes": [],
+  "tipo": "lista",
+  "produtos_necessarios": 5,
+  "produtos_sugeridos": [
+   "anker-zolo-a110m-20000-45w",
+   "anker-nano-a1259-10000",
+   "anker-a110e-20000-22w",
+   "baseus-bipow2-pro-20000",
+   "xiaomi-power-bank-10000-22w"
+  ],
+  "motivo": "Quem ganhou celular novo agora quer carga rápida na rua. Termo Google+ML sem post; recorte por potência (22,5 a 45 W), distinto de melhores-power-banks e power-bank-10000-ou-20000. Não citar preço no texto; linkar como-escolher-power-bank.",
+  "prioridade": "alta",
+  "status": "publicada",
+  "criada": "2026-12-28",
+  "post": "melhores-power-banks-carregamento-rapido-turbo"
+ },
+ {
+  "id": "tomada-inteligente-ar-condicionado-qual-escolher",
+  "titulo": "Tomada inteligente para ar condicionado: qual aguenta e qual evitar",
+  "palavra_chave": "tomada inteligente ar condicionado",
+  "secundarias": [],
+  "fontes_termo": [
+   "google",
+   "mercadolivre"
+  ],
+  "forca": 2.11,
+  "subnicho": "casa-inteligente",
+  "fontes": [],
+  "tipo": "guia",
+  "produtos_necessarios": 0,
+  "produtos_sugeridos": [
+   "novadigital-tomada-20a-t20mc",
+   "positivo-smart-plug-max-16a"
+  ],
+  "motivo": "Termo Google+ML sem post; em dezembro o ar-condicionado está em uso máximo. Explicar corrente (16 A e 20 A) e por que modelos de 10 A não servem. Linkar tomada-inteligente-16a-ou-20a-qual-escolher e alexa-compativel-ar-condicionado-como-controlar. Produtos 2 a 3 no máximo.",
+  "prioridade": "media",
+  "status": "pendente",
+  "criada": "2026-12-28"
+ },
+ {
+  "id": "headset-gamer-jbl-quantum-100m2-vale-a-pena",
+  "titulo": "Headset gamer JBL Quantum 100M2 vale a pena? Para quem serve e para quem não",
+  "palavra_chave": "headset gamer jbl",
+  "secundarias": [
+   "headset gamer jbl quantum 100m2",
+   "headset gamer jbl quantum 100"
+  ],
+  "fontes_termo": [
+   "google",
+   "mercadolivre"
+  ],
+  "forca": 2.3,
+  "subnicho": "acessorios-gamer",
+  "fontes": [],
+  "tipo": "review",
+  "produtos_necessarios": 1,
+  "produtos_sugeridos": [
+   "jbl-quantum-100m2"
+  ],
+  "motivo": "Termos de marca com Google+ML e nenhum post de JBL gamer (os de headset são Havit, Redragon, PS5, PC). Review a partir dos dados do CSV, sem afirmar teste pessoal. Linkar melhores-headsets-gamer-pc-ate-200.",
+  "prioridade": "media",
+  "status": "pendente",
+  "criada": "2026-12-28"
  }
 ]

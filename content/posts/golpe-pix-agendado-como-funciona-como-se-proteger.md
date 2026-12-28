@@ -89,7 +89,7 @@ Se o seu caso for outro, com Pix de verdade enviado a golpista (e dúvida sobre 
 
 ## Dica final
 
-Hoje o site noticiou que o [alerta de golpe com IA do WhatsApp ainda não chega ao Brasil](/posts/whatsapp-alerta-de-golpe-ia-nao-chega-brasil-ainda/). Na minha leitura, isso reforça o óbvio: enquanto não existe filtro automático por aqui, a checagem é sua. A regra é simples e não depende de tecnologia nova. Não olhe a imagem, olhe o extrato. Dez segundos no app valem mais do que qualquer detalhe de layout que você tente reconhecer.
+Hoje o site noticiou que o [alerta de golpe com IA do WhatsApp ainda não chega ao Brasil](/posts/whatsapp-alerta-de-golpe-ia-nao-chega-brasil-ainda/). Na minha leitura, isso reforça o óbvio: enquanto não existe filtro automático por aqui, a checagem é sua. A regra é simples e não depende de tecnologia nova. Não olhe a imagem, olhe o extrato. Dez segundos no app valem mais do que qualquer detalhe de layout que você tente reconhecer. O Banco Central também vai limitar o uso de dinheiro recebido à noite e em fins de semana: veja o [limite do Pix de R$ 7 mil a partir de março](/posts/limite-pix-noite-fim-de-semana-7-mil-1-marco/).
 
 :::veredito
 Não olhe a imagem, olhe o extrato.

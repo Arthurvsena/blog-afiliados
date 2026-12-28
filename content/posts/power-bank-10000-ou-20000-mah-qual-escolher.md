@@ -168,3 +168,5 @@ Veja o preço atual nos botões da tabela. O valor muda com frequência no Merca
 :::veredito
 Na minha leitura, 10.000 mAh basta para a maioria e pesa menos. Só suba para 20.000 mAh se você viaja ou carrega mais de um aparelho, e olhe os watts antes dos mAh.
 :::
+
+→ Veja também a lista de [power banks turbo de carregamento rápido](/posts/melhores-power-banks-carregamento-rapido-turbo/).

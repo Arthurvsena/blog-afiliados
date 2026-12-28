@@ -120,3 +120,5 @@ Só apague ou venda o iPhone antigo depois de confirmar que fotos, contatos e co
 ## Fica a dica
 
 Na minha leitura, o erro mais comum é a pressa: configurar no meio da ceia, com 20% de bateria e Wi-Fi fraco. Reserve uma hora, ligue na tomada e escolha o método certo. Com outro iPhone, vá de Início Rápido. Sem ele, o backup do iCloud. Vindo do Android, Migrar para iOS. É só seguir a ordem das telas.
+
+Vai trocar de celular e quer levar tudo? Veja [como passar dados do celular antigo para o novo](/posts/como-passar-dados-do-celular-antigo-para-o-novo-android-iphone-samsung/).
