@@ -1,0 +1,101 @@
+{
+ "tipo": "short",
+ "quadro": "60s",
+ "slug": "2026-12-29-golpe-pix-virada-de-ano-3-golpes-med",
+ "post": "golpe-pix-agendado-como-funciona-como-se-proteger",
+ "palavra_chave": "golpe pix virada de ano",
+ "titulo": "Golpe Pix virada de ano: 3 mais comuns #shorts",
+ "resumo": "Golpe Pix na virada de ano: os mais comuns são o falso parente, a conta de WhatsApp clonada e a cobrança falsa com ameaça de bloquear o CPF. Antes de transferir, confirme por outro canal. Se já pagou, procure o banco e peça o MED, que não garante devolução.",
+ "hashtags": [
+  "golpepix",
+  "pix",
+  "whatsapp",
+  "segurancadigital"
+ ],
+ "selo": "Segurança",
+ "fontes": [
+  {
+   "nome": "Brasil 247 (21/12)",
+   "url": "https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/"
+  },
+  {
+   "nome": "Banco Central, Pix",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/pix"
+  },
+  {
+   "nome": "Canaltech, MED",
+   "url": "https://canaltech.com.br/apps/pix-o-que-e-o-mecanismo-especial-de-devolucao-med/"
+  },
+  {
+   "nome": "CNN Brasil, levantamento Exa",
+   "url": "https://www.cnnbrasil.com.br/nacional/brasil/lojas-falsas-pix-e-boletos-levantamento-aponta-principais-golpes-no-fim-de-ano/"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Antes da virada, 3 golpes de Pix miram você.",
+   "tela": "3 golpes no Pix da virada",
+   "imagens": [
+    "content/imagens/golpe-pix-agendado-como-funciona-como-se-proteger.jpg"
+   ]
+  },
+  {
+   "tipo": "manchete",
+   "fala": "Primeiro golpe: o falso parente. Foto de familiar, número novo e um Pix urgente.",
+   "manchete": {
+    "url": "https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/",
+    "trecho": "Pedidos urgentes de Pix por mensagem podem vir de perfis falsos que imitam familiares"
+   }
+  },
+  {
+   "tipo": "lista",
+   "fala": "Segundo: a conta clonada. O criminoso assume o perfil e pede dinheiro aos contatos. Terceiro: a cobrança falsa, com ameaça de bloquear o {CPF|cê-pê-éfe}.",
+   "titulo_lista": "3 GOLPES DA VIRADA",
+   "itens": [
+    "Falso parente",
+    "Conta clonada",
+    "Cobrança falsa"
+   ],
+   "fonte": "Brasil 247, 21/12",
+   "imagens": [
+    "content/imagens/golpe-pix-como-recuperar-o-dinheiro.jpg"
+   ]
+  },
+  {
+   "tipo": "info",
+   "fala": "Urgência, ameaça de bloqueio e desconto para pagar na hora são sinais clássicos de fraude.",
+   "icone": "alerta",
+   "fonte": "Secom, via Brasil 247",
+   "imagens": [
+    "content/imagens/golpe-pix-errado-o-que-fazer.jpg"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "Ligue para a pessoa no número de sempre. Confira o nome de quem vai receber. E ative a verificação em duas etapas no {WhatsApp|uatszap}.",
+   "tela": "Ligue antes de transferir",
+   "imagens": [
+    "tela:https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/"
+   ],
+   "fonte": "Brasil 247, 21/12"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Já transferiu? Procure o banco na hora e peça o {MED|ê-mê-dê}, o Mecanismo Especial de Devolução. Ele não garante a devolução.",
+   "tela": "Pediu o MED?",
+   "imagens": [
+    "tela:https://www.bcb.gov.br/estabilidadefinanceira/pix"
+   ],
+   "fonte": "Banco Central e Canaltech"
+  },
+  {
+   "tipo": "cta",
+   "fala": "Guia completo no link da bio. Qual desses quase te pegou? E lembre: na dúvida, confirme por outro canal. Antes da virada,",
+   "tela": "Qual quase te pegou?",
+   "imagens": [
+    "content/imagens/golpe-pix-falso-advogado-como-identificar.jpg"
+   ]
+  }
+ ]
+}

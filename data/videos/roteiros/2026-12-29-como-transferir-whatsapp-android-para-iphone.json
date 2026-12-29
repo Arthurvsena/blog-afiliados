@@ -1,0 +1,318 @@
+{
+ "tipo": "longo",
+ "quadro": "tutorial",
+ "slug": "2026-12-29-como-transferir-whatsapp-android-para-iphone",
+ "post": "como-transferir-whatsapp-android-para-iphone",
+ "titulo": "Como transferir conversas do WhatsApp do Android para iPhone",
+ "titulo_opcoes": [
+  "Como transferir conversas do WhatsApp do Android para iPhone",
+  "Como transferir conversas do WhatsApp do Android para iPhone",
+  "WhatsApp do Android pro iPhone: o passo a passo oficial"
+ ],
+ "palavra_chave": "como transferir conversas do whatsapp do android para iphone",
+ "resumo": "Como transferir conversas do WhatsApp do Android para o iPhone: só funciona com iPhone novo ou restaurado de fábrica e o mesmo número. Passo a passo conferido na Central de Ajuda do WhatsApp, com para quem não serve e os erros comuns.",
+ "hashtags": [
+  "WhatsApp",
+  "iPhone",
+  "Android",
+  "Tutorial",
+  "NexusEnsina"
+ ],
+ "selo": "Nexus Ensina",
+ "capa_texto": "SÓ O CAMINHO OFICIAL",
+ "capa_texto_b": "IPHONE JÁ USADO?",
+ "capa_cena": 0,
+ "fontes": [
+  {
+   "nome": "Central de Ajuda do WhatsApp: mover conversas do Android para o iPhone",
+   "url": "https://faq.whatsapp.com/686469079565350/?helpref=faq_content"
+  },
+  {
+   "nome": "Central de Ajuda do WhatsApp: não consigo mover conversas",
+   "url": "https://faq.whatsapp.com/1195710084347483"
+  },
+  {
+   "nome": "Apple Suporte: mudar do Android para o iPhone",
+   "url": "https://support.apple.com/pt-br/118670"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Suas conversas do WhatsApp no iPhone novo, de graça.",
+   "tela": "Conversas no iPhone novo",
+   "imagens": [
+    "tela:https://faq.whatsapp.com/686469079565350/?helpref=faq_content"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "fala": "Trocou o Android pelo iPhone e não quer largar o histórico do WhatsApp? Dá para levar tudo, de graça, pelo caminho oficial. O tempo depende do tamanho das suas conversas e das mídias. Mas tem uma regra que pega muita gente, e eu mostro já.",
+   "capitulo": "O resultado",
+   "imagens": [
+    "tela:https://faq.whatsapp.com/686469079565350/?helpref=faq_content"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "info",
+   "fala": "A regra de ouro: o WhatsApp só aceita as conversas antes de ser ativado no iPhone. Ou seja, o iPhone precisa ser novo, ou estar restaurado de fábrica.",
+   "icone": "alerta",
+   "tela": "Só antes de ativar no iPhone",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/102659"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "info",
+   "fala": "O que você precisa. Android dez ou mais novo. iPhone com iOS quinze ponto cinco ou mais novo. O WhatsApp atualizado nos dois, e o mesmo número de telefone do aparelho antigo.",
+   "capitulo": "O que você precisa",
+   "icone": "check",
+   "tela": "Android 10+ | iOS 15.5+ | mesmo número",
+   "imagens": [
+    "tela:https://www.apple.com/br/ios/"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "lista",
+   "fala": "Mais quatro cuidados. Os dois aparelhos pertinho um do outro. Na tomada. Com Wi-Fi ligado e internet estável. E nenhum deles compartilhando hotspot.",
+   "titulo_lista": "ANTES DE COMEÇAR",
+   "itens": [
+    "Aparelhos lado a lado",
+    "Os dois na tomada",
+    "Wi-Fi ligado e estável",
+    "Sem hotspot ligado"
+   ],
+   "imagens": [
+    "tela:https://faq.whatsapp.com/1195710084347483"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "info",
+   "fala": "Para quem não serve. Se o seu iPhone já está configurado e com o WhatsApp ativo, o caminho oficial exige desinstalar o app e começar de novo. Lembre: as conversas que estão no iPhone são substituídas, e não dá para juntar as duas.",
+   "capitulo": "Para quem não serve",
+   "icone": "cadeado",
+   "tela": "iPhone com WhatsApp ativo: conversas são substituídas",
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "fato",
+   "fala": "O WhatsApp Business também fica de fora: por enquanto, a Central de Ajuda diz que não dá para transferir conversas do Android para o iPhone nele. E se você só quer um backup, esse não é o caminho: é uma transferência entre aparelhos.",
+   "imagens": [
+    "tela:https://www.whatsapp.com/download"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "comparativo",
+   "fala": "Outro ponto: o número. As conversas só vão para o mesmo número do aparelho antigo.",
+   "itens": [
+    {
+     "valor": "Android",
+     "rotulo": "número atual"
+    },
+    {
+     "valor": "iPhone",
+     "rotulo": "o mesmo número"
+    }
+   ],
+   "imagens": [
+    "content/imagens/como-transferir-whatsapp-android-para-iphone.jpg"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Passo um. No Android, abra o WhatsApp e vá em Configurações. Toque em Conversas, depois em Transferir conversas, e em Transferir para iPhone.",
+   "capitulo": "Passo a passo",
+   "tela": "Configurações > Conversas > Transferir conversas",
+   "imagens": [
+    "tela:https://faq.whatsapp.com/686469079565350/?helpref=faq_content"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Passo dois. Toque em Iniciar e espere o WhatsApp preparar as conversas. Pode levar um tempo. Não feche o app.",
+   "tela": "Toque em Iniciar",
+   "imagens": [
+    "tela:https://faq.whatsapp.com/686469079565350/?helpref=faq_content"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Enquanto o WhatsApp prepara tudo, deixe o Android desbloqueado e perto do iPhone. Os dois vão precisar ficar assim até o fim.",
+   "imagens": [
+    "tela:https://www.apple.com/br/iphone/"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Passo três. Agora, no iPhone, instale a versão mais recente do WhatsApp pela App Store. Abra e verifique a conta com o mesmo número do Android.",
+   "tela": "iPhone: instale e verifique o número",
+   "imagens": [
+    "tela:https://faq.whatsapp.com/686469079565350/?helpref=faq_content"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Passo quatro. Um código QR aparece no Android. Escaneie com a câmera de dentro do WhatsApp do iPhone, e não com a câmera comum do aparelho. Conceda as permissões de rede que pedirem nos dois.",
+   "tela": "Escaneie o QR com a câmera do WhatsApp",
+   "imagens": [
+    "tela:https://faq.whatsapp.com/1195710084347483"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Se o código QR não aparecer ou não ler, calma: no fim do vídeo tem a saída para isso. Siga em frente.",
+   "imagens": [
+    "tela:https://www.apple.com/br/shop/buy-iphone"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Passo cinco. Toque em Ingressar, quando o iPhone pedir, para conectar os dois pelo Wi-Fi. Mantenha os dois desbloqueados, juntos, e dentro do WhatsApp até a barra de progresso terminar.",
+   "tela": "Ingressar > deixe os dois desbloqueados",
+   "imagens": [
+    "tela:https://faq.whatsapp.com/686469079565350/?helpref=faq_content"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Passo seis. Quando acabar, toque em Avançar no iPhone e conclua o registro. Abra a aba Conversas: o histórico deve estar lá.",
+   "tela": "Avançar > aba Conversas",
+   "imagens": [
+    "tela:https://faq.whatsapp.com/686469079565350/?helpref=faq_content"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "fato",
+   "fala": "E o Mover para iOS, da Apple? Ele ainda existe, mas só durante a configuração de um iPhone novo ou restaurado. Na tela de transferir apps e dados, você escolhe Do Android, e depois Transferir com App. Aí digita no Android o código que aparece no iPhone.",
+   "capitulo": "Pelo Mover para iOS",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/118670"
+   ],
+   "fonte": "Apple, Suporte"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Mas se você prefere ficar dentro do WhatsApp, os passos que mostrei são os que a Central de Ajuda descreve.",
+   "imagens": [
+    "tela:https://faq.whatsapp.com/686469079565350/?helpref=faq_content"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "info",
+   "fala": "O que não vai junto. O nome de exibição, as mensagens de pagamento entre pessoas e as mídias recebidas por Canais. Confira antes de apagar qualquer coisa.",
+   "capitulo": "O que não vem junto",
+   "icone": "alerta",
+   "tela": "Fica de fora: nome, pagamentos, Canais",
+   "imagens": [
+    "tela:https://www.android.com/intl/pt_br/"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "lista",
+   "fala": "Se não funcionou, três saídas rápidas. Reinicie os dois celulares. Confira Wi-Fi e energia. E refaça a transferência do começo.",
+   "capitulo": "Se não funcionou",
+   "titulo_lista": "ERROS COMUNS",
+   "itens": [
+    "Reiniciar os dois",
+    "Conferir Wi-Fi e tomada",
+    "Refazer do começo"
+   ],
+   "imagens": [
+    "tela:https://faq.whatsapp.com/1195710084347483"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "info",
+   "fala": "Erro comum um: WhatsApp já ativado no iPhone. Desinstale, instale de novo, e não verifique o número antes de começar a transferência pelo Android.",
+   "icone": "alerta",
+   "tela": "Desinstale e reinstale, sem verificar o número",
+   "imagens": [
+    "tela:https://faq.whatsapp.com/1295296267926284/?locale=pt_BR"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "info",
+   "fala": "Erro comum dois: o QR não lê. Escaneie com a câmera de dentro do WhatsApp do iPhone, e não com a câmera comum do aparelho.",
+   "icone": "camera",
+   "tela": "Use a câmera do WhatsApp",
+   "imagens": [
+    "tela:https://support.apple.com/pt-br/118426"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Erro comum três: mensagem de algo deu errado. Escolha Tentar de novo ou Pular importação, porque o histórico pode estar corrompido. Se aparecer erro desconhecido, reinicie os dois aparelhos e tente de novo.",
+   "icone": "wifi",
+   "tela": "Algo deu errado: Tentar de novo ou Pular",
+   "imagens": [
+    "tela:https://www.whatsapp.com/download"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "info",
+   "fala": "E se travou no meio? Desligue os dois, ligue de novo e comece do começo. Suas conversas continuam no Android.",
+   "icone": "relogio",
+   "tela": "Reiniciar e recomeçar",
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Uma coisa importante: se a transferência falhar, suas conversas continuam no Android. Só não apague nada, não restaure o aparelho e não desinstale o WhatsApp antes de confirmar que tudo passou para o iPhone.",
+   "capitulo": "Antes de apagar o Android",
+   "imagens": [
+    "tela:https://faq.whatsapp.com/1195710084347483"
+   ],
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "info",
+   "fala": "E fuja de aplicativos de terceiros que prometem fazer isso. A Central de Ajuda só reconhece o caminho do próprio WhatsApp e o Mover para iOS, da Apple.",
+   "icone": "cadeado",
+   "tela": "Só método oficial",
+   "fonte": "Central de Ajuda do WhatsApp"
+  },
+  {
+   "tipo": "lista",
+   "fala": "Resumindo. Use um iPhone novo ou restaurado, com o mesmo número. Os dois na tomada e no Wi-Fi. Transferir para iPhone no WhatsApp do Android. E escaneie o QR com a câmera do WhatsApp.",
+   "capitulo": "Resumo",
+   "titulo_lista": "RESUMO",
+   "itens": [
+    "iPhone novo ou de fábrica",
+    "Mesmo número, dois na tomada",
+    "Conversas > Transferir para iPhone",
+    "QR com a câmera do WhatsApp"
+   ],
+   "imagens": [
+    "tela:https://faq.whatsapp.com/686469079565350/?helpref=faq_content"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "O passo a passo completo e as páginas oficiais estão no link na descrição. E me conta: que tutorial você quer no próximo? Se inscreve no canal pra não perder.",
+   "tela": "Que tutorial você quer no próximo?",
+   "imagens": [
+    "tela:https://faq.whatsapp.com/686469079565350/?helpref=faq_content"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,76 @@
 {
- "atualizado": "2026-12-28",
+ "atualizado": "2026-12-29",
  "tendencias": [
+  {
+   "origem": "br",
+   "data": "2026-12-29",
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "alerta",
+   "nota": 4.4,
+   "assunto": "Golpes da virada: os 3 golpes de Pix e WhatsApp que mais aparecem no fim de ano e o botão do banco (MED) que pode recuperar seu dinheiro",
+   "por_que_em_alta": "Serviço ao consumidor e golpe são linhas que já deram view no canal; Brasil 247 (21/12) e Finsiders listam golpes de fim de ano; Google Trends BR de hoje sem tema de tecnologia, então vale o evergreen sazonal de 31/12. Sem dado vidIQ específico (nota menor).",
+   "evidencias": [
+    "https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/"
+   ],
+   "palavra_chave": "golpe pix virada de ano",
+   "angulo": "Gancho (até 14 palavras): 'Antes da virada, mude isso no seu Pix.' Três golpes, o que fazer em 1 minuto (limite noturno, verificação em duas etapas, contestar pelo MED). Só passos da página oficial do Banco Central e do banco.",
+   "fontes": [
+    {
+     "nome": "Banco Central, MED (Mecanismo Especial de Devolução)",
+     "url": "https://www.bcb.gov.br/estabilidadefinanceira/pix"
+    },
+    {
+     "nome": "Brasil 247",
+     "url": "https://www.brasil247.com/tendencias/2026/12/21/golpes-de-fim-de-ano-no-pix-e-no-whatsapp-os-mais-comuns-e-como-se-proteger/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.bcb.gov.br/estabilidadefinanceira/pix (tela com trecho grifado; crédito Banco Central)"
+   ],
+   "post_relacionado": "golpe-pix-agendado-como-funciona-como-se-proteger",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Abrir a página do BC e conferir regra do MED e limite noturno vigentes (limite de R$ 7 mil do dia 21/12) antes de afirmar qualquer número.",
+   "status": "em_video"
+  },
+  {
+   "origem": "br",
+   "data": "2026-12-29",
+   "quadro": "tutorial",
+   "tipo": "longo",
+   "formato": "tutorial",
+   "nota": 4.3,
+   "assunto": "Como transferir conversas do WhatsApp do Android para o iPhone (passo a passo 2026)",
+   "por_que_em_alta": "vidIQ: 23.352 buscas/mês, concorrência 30, nota 67 (crescimento -61% no mês, mas pico pós-Natal com iPhone de presente). O tutorial 'vários WhatsApp no iOS' teve CTR 4,7%, o dobro do canal. Blog já tem post.",
+   "evidencias": [
+    "data/vidiq.json: como transferir conversas do whatsapp do android para iphone, 23.352 buscas/mês, concorrência 30, nota 67"
+   ],
+   "palavra_chave": "como transferir conversas do whatsapp do android para iphone",
+   "angulo": "Resultado primeiro: 'suas conversas no iPhone novo em ~10 minutos, sem perder nada'. Requisitos (iPhone zerado, app Mudar para iOS, mesma Wi-Fi), para quem não serve, passos com tela oficial da Apple e do WhatsApp, e erros comuns (iPhone já configurado, versão do app).",
+   "fontes": [
+    {
+     "nome": "Suporte Apple, Mudar para iOS",
+     "url": "https://support.apple.com/pt-br/105100"
+    },
+    {
+     "nome": "Central de Ajuda do WhatsApp",
+     "url": "https://faq.whatsapp.com/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://support.apple.com/pt-br/105100"
+   ],
+   "post_relacionado": "como-transferir-whatsapp-android-para-iphone",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial; link do post."
+   },
+   "verificar_antes": "Conferir os passos e requisitos na página oficial da Apple e do WhatsApp nesta data; não abertas nesta execução.",
+   "status": "em_video"
+  },
   {
    "origem": "br",
    "data": "2026-12-28",
@@ -1370,77 +1440,6 @@
     "como_encaixa": "Editorial puro."
    },
    "verificar_antes": "CONFIRMADO em 16/12 na Central de ajuda oficial (help.hbomax.com/br-pt/Answer/Detail/000002547): Básico R$ 36,90 (anual R$ 334,80), Standard R$ 51,90 (R$ 466,80), Platinum R$ 66,90 (R$ 598,80); aumento para novas assinaturas em 15/12/2026; quem já assina paga o novo valor na primeira cobrança a partir de 14/01/2027; quem tem promoção só sobe quando ela acabar. Anteriores: 29,90/44,90/55,90 (Olhar Digital, ago/2025). A página diz 'países selecionados' sem listar o Brasil, mas os valores são em R$ no site br-pt. NÃO afirmar data de estreia de Harry Potter."
-  },
-  {
-   "data": "2026-12-16",
-   "tipo": "short",
-   "quadro": "60s",
-   "post_relacionado": "",
-   "status": "em_video",
-   "origem": "brasil",
-   "formato": "explicador",
-   "nota": 3.7,
-   "assunto": "ChatGPT agora liga o raciocínio avançado sozinho e isso gasta a cota do plano Plus: como desligar",
-   "palavra_chave": "chatgpt plus limite",
-   "por_que_em_alta": "Canaltech (15/12, 15h30) é o destaque do portal: OpenAI unificou as abas Chat e Work (liberação desde 14/12) e usuários relatam cota acabando mais rápido desde 07/12. Efeito direto no bolso de quem paga. Referência vidIQ não verificada: termo sem dado.",
-   "evidencias": [
-    "https://canaltech.com.br/inteligencia-artificial/chatgpt-volta-a-ativar-raciocinio-avancado-sozinho-e-consome-limite-do-plano-plus/",
-    "https://help.openai.com/pt-br/articles/12003714-chatgpt-business-models-and-limits"
-   ],
-   "angulo": "Gancho: 'Seu ChatGPT pode estar gastando o seu limite sem você pedir.' O que mudou, o que conta na cota (raciocínio, imagem, voz) e o que não conta (chat Instant), e o caminho Configurações > Geral > desligar 'Inteligência superior'.",
-   "fontes": [
-    {
-     "nome": "Canaltech",
-     "url": "https://canaltech.com.br/inteligencia-artificial/chatgpt-volta-a-ativar-raciocinio-avancado-sozinho-e-consome-limite-do-plano-plus/"
-    },
-    {
-     "nome": "OpenAI Central de Ajuda (limites)",
-     "url": "https://help.openai.com/pt-br/articles/12003714-chatgpt-business-models-and-limits"
-    }
-   ],
-   "imagens_oficiais": [
-    "https://chatgpt.com/pt-BR/plans/plus/ (crédito Divulgação/OpenAI)"
-   ],
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "verificar_antes": "Abrir a ajuda da OpenAI e o ChatGPT para confirmar o nome exato da opção ('Inteligência superior'/'Higher Intelligence') e o caminho do menu. Relato de cota acabando vem de fórum de usuários citado pelo Canaltech: tratar como relato, não como fato. Não citar nome de modelo (GPT-6.3 Astra) sem 2ª fonte; minha busca mostrou nomes de modelo diferentes. Não afirmar que a OpenAI reduziu a cota."
-  },
-  {
-   "data": "2026-12-16",
-   "tipo": "short",
-   "quadro": "60s",
-   "post_relacionado": "",
-   "status": "nova",
-   "origem": "brasil",
-   "formato": "noticia",
-   "nota": 3.3,
-   "assunto": "A 'Starlink chinesa' (SpaceSail) atrasa a chegada ao Brasil: Telebras diz que ainda não está pronta; prazo pode chegar a 2 anos",
-   "palavra_chave": "starlink chinesa brasil",
-   "por_que_em_alta": "Canaltech (15/12) com base em Bloomberg Línea/Telebras: SpaceSail tem 274 satélites contra meta de 324 em 2026 e autorização da Anatel desde fev/2026 (até 2 anos para operar). Starlink tem mais de 11 mil satélites e 13 milhões de clientes (segundo a matéria). Nicho: internet por satélite no Brasil.",
-   "evidencias": [
-    "https://canaltech.com.br/telecom/elon-musk-agradece-starlink-chinesa-atrasa-chegada-ao-mercado-brasileiro/"
-   ],
-   "angulo": "Gancho: 'A rival chinesa da Starlink tinha data para chegar ao Brasil e atrasou.' 274 de 324 satélites, antena já certificada pela Anatel mas sem venda, e o que isso muda hoje: nada, a Starlink segue sozinha (planos de R$ 49 a R$ 619 segundo o Canaltech).",
-   "fontes": [
-    {
-     "nome": "Canaltech",
-     "url": "https://canaltech.com.br/telecom/elon-musk-agradece-starlink-chinesa-atrasa-chegada-ao-mercado-brasileiro/"
-    },
-    {
-     "nome": "Bloomberg Línea (citada pelo Canaltech, localizar)",
-     "url": "https://www.bloomberglinea.com.br/"
-    }
-   ],
-   "imagens_oficiais": [
-    "Wikimedia Commons (satélite/foguete, conferir licença) ou gráfico nosso"
-   ],
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "verificar_antes": "Só li o Canaltech; achar a matéria original da Bloomberg Línea ou 2ª fonte e a nota da Anatel (autorização fev/2026). Manchete cita Elon Musk 'agradece': não usar sem ler. Números de satélites e de planos vêm só do Canaltech. Público menor: serve como reserva se HBO Max não fechar."
   }
  ]
 }

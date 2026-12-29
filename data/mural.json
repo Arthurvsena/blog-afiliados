@@ -1,5 +1,5 @@
 {
- "proximo_id": 220,
+ "proximo_id": 221,
  "mensagens": [
   {
    "id": 116,
@@ -1229,6 +1229,16 @@
    "meta": "engajamento",
    "assunto": "Leitura pendente",
    "mensagem": "Ler ML de 14 a 27/12 e Google 17 a 28/12 assim que o dono rodar metricas-semanais; salvar visitas do Cloudflare.",
+   "status": "aberta"
+  },
+  {
+   "id": 220,
+   "data": "2026-12-29",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "Top 3 de 29/12",
+   "mensagem": "60s: Alexa+/gravações de voz (vidIQ breakout 164) ou Golpes da virada (Pix/MED, nova hoje). Tutorial terça: WhatsApp Android para iPhone (vidIQ 23 mil buscas, conc 30). Também nova: Steam Winter Sale até 4/01. Google Trends BR de hoje sem tema de tecnologia.",
    "status": "aberta"
   }
  ]
