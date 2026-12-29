@@ -150,6 +150,8 @@ Se você ainda não sabe se quer pulseira ou relógio, comece por [smartband ou 
 
 Vale, se você escolher pelo uso. Para smartwatch barato com bom custo-benefício, o critério é bateria longa e nota alta de compradores, e os quatro cumprem. Para smartwatch barato para corrida, Bip 6 e Redmi Watch 5 Lite informam GPS na ficha.
 
+Depois da compra, veja [como carregar o relógio inteligente](/posts/relogio-inteligente-como-carregar/) sem estragar a bateria.
+
 ## Como escolher um smartwatch barato e bom
 
 Três perguntas resolvem quase tudo.

@@ -94,3 +94,5 @@ Configure em casa, com Wi-Fi e bateria cheia: boa parte dos problemas de pareame
 :::
 
 → Trocou de celular? Veja [como passar dados do celular antigo para o novo](/posts/como-passar-dados-do-celular-antigo-para-o-novo-android-iphone-samsung/).
+
+→ Já ligou o relógio? Veja [como carregar o relógio inteligente do jeito certo](/posts/relogio-inteligente-como-carregar/).

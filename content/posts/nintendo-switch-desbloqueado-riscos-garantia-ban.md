@@ -107,6 +107,8 @@ Outro ponto é o Switch Lite desbloqueado, termo que muita gente busca. O contra
 
 Não conecte o aparelho a atualizações sem saber o que isso pode causar, e guarde a nota fiscal. Se foi comprado como "de fábrica" e veio modificado, você pode reclamar com o vendedor, e o CDC está do seu lado nesse caso.
 
+Quem tem dúvida parecida sobre o console da Sony pode ler [vale a pena desbloquear o PS5?](/posts/analise-vale-a-pena-desbloquear-ps5/).
+
 Na minha leitura, a conta não fecha. A economia no começo some no primeiro bloqueio, e o conselho é simples: compre o console original, com nota, de quem aceita devolução.
 
 :::veredito

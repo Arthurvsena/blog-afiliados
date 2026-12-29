@@ -140,7 +140,7 @@ O cabo é parte da corrente. Um cabo fraco limita qualquer carregador, igual man
 
 Para até 60 W, o cabo USB-C padrão costuma bastar, segundo o padrão USB-IF. Acima disso, o cabo precisa de um chip que informe a potência suportada. Prefira cabo que diga a potência na embalagem.
 
-Em dúvida entre carregador comum e GaN, o texto [carregador GaN ou comum](/posts/carregador-gan-ou-comum-iphone/) explica. Se o seu celular carrega devagar mesmo com carregador bom, o cabo é o primeiro suspeito. Veja [como saber qual cabo USB-C usar](/posts/cabo-usb-c-iphone-carrega-devagar-como-saber-qual-usar/).
+Em dúvida entre carregador comum e GaN, o texto [carregador GaN ou comum](/posts/carregador-gan-ou-comum-iphone/) explica. Se o seu celular carrega devagar mesmo com carregador bom, o cabo é o primeiro suspeito. Veja [como saber qual cabo USB-C usar](/posts/cabo-usb-c-iphone-carrega-devagar-como-saber-qual-usar/). Para escolher o fio em si, leia [cabo USB-C: qual comprar](/posts/cabo-usb-c-qual-comprar-celular-carregador-notebook/).
 
 Se o carregador também vai alimentar o notebook, confira [qual carregador USB-C de notebook comprar e quantos watts](/posts/carregador-usb-c-notebook-qual-comprar-watts/). Entre 30 W e 45 W, a comparação [Ugreen Nexode 30W ou 45W](/posts/ugreen-nexode-30w-ou-45w-qual-comprar/) ajuda.
 

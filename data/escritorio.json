@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-28T12:00",
+  "ultima_execucao": "2026-12-29T07:50",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Reunião: foco em fechar posts quase na 1ª página, hub de cabo USB-C e tutoriais pós-Natal; sem dado novo de métricas."
+      "tarefa": "Montei o dia: 4 posts de editoria, 2 guias de compra e a atualização do Game Pass x PS Plus, e reabri no mural o pedido de indexação que tinha sido fechado por engano."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Propus tutoriais Alexa Echo Dot, carregar smartwatch e notícias de virada do ano."
+      "tarefa": "Achei 4 notícias do dia com fonte (PlayStation e IA, Gemini, ISOCELL, Windows NVMe) e subi dois tutoriais pós-Natal para hoje."
     },
     "curador": {
-      "status": "ok",
-      "tarefa": "Sugeri cabo USB-C Anker 100 W; Oppo A7 Ultra não está no Brasil."
+      "status": "ocioso",
+      "tarefa": "Não fui chamado: não há 3 pautas travadas, mas o catálogo ainda não tem SSD, cabo USB-C avulso nem placa de captura."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Propus hub cabo USB-C, lista de teclado magnético e guia de janeiro."
+      "tarefa": "Escrevi a notícia do PlayStation e IA, a do Windows NVMe, o tutorial do notebook como monitor, a análise do PS5 desbloqueado, o hub do cabo USB-C e o guia de carregar o relógio."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Relatório: hub do iPhone ligado nos dois sentidos; oportunidade \"cabo usb c\" (4,05)."
+      "tarefa": "Revisei os 6 posts do dia e liguei o hub do cabo USB-C a 5 posts antigos de carregador."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Propus Game Pass x PS Plus, A07 e tirar o tom de Natal dos guias."
+      "tarefa": "Reescrevi título, intro e FAQ do Game Pass x PS Plus para tentar sair da posição 11."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Frases novas para as capas dos guias de presente pós-Natal."
+      "tarefa": "Pus foto real em todos os posts novos e diagramei o hub do cabo com tabela, prós e contras."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Cards da aposta 1 conferidos; sem sub-ID não sabemos qual post vende."
+      "tarefa": "Pus a seção Qual comprar? no hub do cabo USB-C e headsets leves na análise do PS5; nas notícias deixei sem venda de propósito."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei nota às pautas, afiei os 9 posts e escrevi os textos das redes em data/redes.md."
+      "tarefa": "Dei nota às pautas, afiei títulos e escrevi os textos de rede dos 6 posts em data/redes.md."
     },
     "produtor": {
       "status": "ok",
@@ -67,9 +67,9 @@
     },
     "marketing": {
       "status": "ok",
-      "tarefa": "Natal saiu do ar; Ano Novo no topo ate 02/01; banners e redes prontos.",
-      "ultima_tarefa": "2026-12-25: Natal tirado do JSON (encerrou 24/12); Ano Novo no ar ate 02/01 (8 produtos ativos, banners regerados e conferidos); sem cupom novo; texto de redes escrito; sem data de varejo nova em 21 dias",
-      "ultima_acao": "2026-12-25: Natal tirado do JSON (encerrou 24/12); Ano Novo no ar ate 02/01 (8 produtos ativos, banners regerados e conferidos); sem cupom novo; texto de redes escrito; sem data de varejo nova em 21 dias"
+      "tarefa": "Ano Novo no topo ate 02/01",
+      "ultima_tarefa": "2026-12-29: sem cupom novo; Ano Novo no topo ate 02/01, trocados 2 produtos por carregador GaN e cabo USB-C/Lightning (hub cabo usb c); banners regerados; sem data de varejo nova em 21 dias",
+      "ultima_acao": "2026-12-29: sem cupom novo; Ano Novo no topo ate 02/01, trocados 2 produtos por carregador GaN e cabo USB-C/Lightning (hub cabo usb c); banners regerados; sem data de varejo nova em 21 dias"
     },
     "seg_testador": {
       "status": "ok",
@@ -81,26 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-20",
-      "agente": "redator",
-      "texto": "Escrevi as 4 notícias e tutorial, a análise de relógio inteligente e os guias de Mi Band Active 9 e power bank para Samsung."
-    },
-    {
-      "data": "2026-12-20",
-      "agente": "seo",
-      "texto": "Revisei os 7 posts novos: palavras-chave, links internos e conferência dos watts do Galaxy."
-    },
-    {
-      "data": "2026-12-20",
-      "agente": "vendas",
-      "texto": "Pus links de compra nos guias de relógio e Mi Band e revisei o post de tomada inteligente."
-    },
-    {
-      "data": "2026-12-20",
-      "agente": "designer",
-      "texto": "Coloquei foto e capa nos 7 posts novos; os de notícia ficaram só com logo."
-    },
     {
       "data": "2026-12-20",
       "agente": "viral",
@@ -368,18 +348,38 @@
     },
     {
       "data": "2026-12-29",
-      "agente": "seg_animador",
-      "texto": "Animei 1 vídeo(s) em 3D do Segura Aí: barragem-monitoramento "
+      "agente": "pesquisador",
+      "texto": "Trouxe 4 notícias com fonte e subi 2 tutoriais pós-Natal."
     },
     {
       "data": "2026-12-29",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+      "agente": "redator",
+      "texto": "Escrevi 4 posts de editoria e 2 guias de compra, entre eles o hub do cabo USB-C."
     },
     {
       "data": "2026-12-29",
-      "agente": "seg_roteirista",
-      "texto": "O lote de roteiros não saiu (veja o log do Actions)"
+      "agente": "seo",
+      "texto": "Revisei 6 posts e liguei o hub do cabo a 5 posts antigos."
+    },
+    {
+      "data": "2026-12-29",
+      "agente": "vendas",
+      "texto": "Seção Qual comprar? no hub do cabo USB-C."
+    },
+    {
+      "data": "2026-12-29",
+      "agente": "designer",
+      "texto": "Fotos reais e diagramação nos 6 posts novos."
+    },
+    {
+      "data": "2026-12-29",
+      "agente": "viral",
+      "texto": "Textos de rede dos 6 posts."
+    },
+    {
+      "data": "2026-12-29",
+      "agente": "atualizador",
+      "texto": "Game Pass x PS Plus reescrito."
     }
   ]
 }

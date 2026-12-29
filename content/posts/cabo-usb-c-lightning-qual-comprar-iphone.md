@@ -128,7 +128,7 @@ O pulo do gato para durar mais: puxe pelo conector, não pelo fio, e evite dobra
 - O vendedor é a loja oficial da marca ou tem boa reputação?
 - O carregador é USB-C com Power Delivery?
 
-Se o carregador USB-C Lightning ainda falta, comece pelo [guia de carregador turbo para iPhone](/posts/carregador-turbo-iphone-usb-c-pd-qual-escolher/) ou veja a lista de [melhores carregadores turbo](/posts/melhores-carregadores-turbo/). Para carregar na rua, o cabo também entra na conta dos [power banks para iPhone](/posts/melhores-power-banks-iphone/).
+Se o carregador USB-C Lightning ainda falta, comece pelo [guia de carregador turbo para iPhone](/posts/carregador-turbo-iphone-usb-c-pd-qual-escolher/) ou veja a lista de [melhores carregadores turbo](/posts/melhores-carregadores-turbo/). Para carregar na rua, o cabo também entra na conta dos [power banks para iPhone](/posts/melhores-power-banks-iphone/). Para Android e notebook, o guia geral de [cabo USB-C](/posts/cabo-usb-c-qual-comprar-celular-carregador-notebook/) mostra o que muda.
 
 ## FAQ
 

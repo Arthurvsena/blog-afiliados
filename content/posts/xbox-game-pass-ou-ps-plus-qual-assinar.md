@@ -1,13 +1,13 @@
 ---
-titulo: "Xbox Game Pass ou PS Plus: qual assinatura vale mais"
+titulo: "Xbox Game Pass ou PS Plus em 2026: qual assinar e por quê"
 slug: xbox-game-pass-ou-ps-plus-qual-assinar
-descricao: "Xbox Game Pass ou PlayStation Plus? Compare planos, catálogo, lançamentos no dia 1 e nuvem e veja qual assinatura faz mais sentido para você."
+descricao: "Xbox Game Pass ou PS Plus? Compare planos, catálogo, lançamentos no dia 1 e nuvem e veja qual assinatura serve ao seu perfil de jogador."
 palavra_chave: "xbox game pass ou ps plus"
 palavras_secundarias: ["xbox game pass vale a pena", "xbox game pass", "playstation plus", "playstation plus extra", "xbox game pass ultimate", "xbox game pass essential"]
 editoria: analises
 tipo: analise
 publicado: 2026-11-20 10:00
-atualizado: 2026-11-21
+atualizado: 2026-12-29
 fontes:
   - nome: "Xbox Game Pass (site oficial Brasil)"
     url: "https://www.xbox.com/pt-BR/xbox-game-pass"
@@ -18,19 +18,19 @@ capa_frase: "Lançamentos no dia 1: Xbox"
 compartilhar: "Game Pass Ultimate tem lançamentos no dia 1; no PS Plus, o catálogo só começa no Extra. Veja qual plano compensa."
 faq:
   - pergunta: "Xbox Game Pass ou PS Plus: qual é melhor?"
-    resposta: "Depende do que você quer. O Game Pass Ultimate leva a vantagem em lançamentos no dia 1 e em tamanho de catálogo. O PS Plus faz mais sentido para quem tem PS5 e quer o multiplayer online com benefícios próprios da Sony."
-  - pergunta: "Como funciona o Xbox Game Pass?"
-    resposta: "É uma assinatura recorrente com planos para console, PC e nuvem. Cada plano libera um tamanho de catálogo e benefícios diferentes, e o Ultimate inclui lançamentos no dia 1, segundo a página oficial."
+    resposta: "Depende de como você joga. O Game Pass Ultimate leva a vantagem em lançamentos no dia 1 e em tamanho de catálogo (mais de 400 jogos, segundo a página oficial). O PS Plus faz mais sentido para quem já tem PS5 e quer multiplayer, descontos e, a partir do Extra, o catálogo da Sony."
+  - pergunta: "Qual é o plano mais barato para jogar online no console?"
+    resposta: "O Essential, nos dois serviços, inclui o multiplayer online. Os valores mudam, então veja o preço atual nas páginas oficiais do Xbox e do PlayStation."
   - pergunta: "Xbox Game Pass vale a pena?"
     resposta: "Vale para quem joga muitos títulos por ano, principalmente no Ultimate. Quem joga um ou dois jogos o ano todo costuma gastar menos comprando o jogo em promoção."
-  - pergunta: "Preciso de assinatura para jogar online no console?"
-    resposta: "Sim, nos dois ecossistemas. Segundo as páginas oficiais, o multiplayer online em console está incluído nos planos de entrada de cada serviço (Essential, nos dois casos)."
+  - pergunta: "Qual a diferença entre Game Pass Essential, Premium e Ultimate?"
+    resposta: "Segundo a página oficial: Essential tem mais de 50 jogos e 5 horas de nuvem por mês; Premium, mais de 200 jogos e 10 horas; Ultimate, mais de 400 jogos, 15 horas, EA Play, Fortnite Crew e lançamentos no dia 1. Call of Duty fica fora do dia 1."
   - pergunta: "O Game Pass Essential tem jogos lançados no dia 1?"
-    resposta: "Não. Segundo a página oficial, o lançamento no dia 1 aparece no Ultimate e no PC Game Pass."
-  - pergunta: "Dá para usar o Game Pass sem ter um Xbox?"
-    resposta: "Em parte. A página oficial cita jogo na nuvem com horas mensais por plano e um plano específico para PC. Qualidade depende da sua internet."
+    resposta: "Não. Segundo a página oficial, o lançamento no dia 1 aparece no Ultimate e no PC Game Pass. O Premium recebe jogos publicados pela Xbox até um ano após o lançamento."
   - pergunta: "O PS Plus Essential tem catálogo de jogos?"
-    resposta: "Não. A própria Sony informa que o Catálogo de Jogos e os Clássicos não estão no Essential. Eles começam no Extra."
+    resposta: "Não. A Sony informa que o Catálogo de Jogos e os Clássicos não estão no Essential. Eles começam no Extra, e o Deluxe soma Clássicos e Experimentação de Jogos."
+  - pergunta: "Dá para usar o Game Pass sem ter um Xbox?"
+    resposta: "Em parte. A nuvem está nos planos Essential, Premium e Ultimate, com horas mensais por plano, e existe o PC Game Pass para computador. A qualidade depende da sua internet."
 imagem:
   arquivo: xbox-game-pass-ou-ps-plus-qual-assinar.jpg
   credito: InclusiveGameLab/Wikimedia Commons
@@ -38,9 +38,17 @@ imagem:
   fonte: https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Current_Console_Generation_CC-BY-SA.jpg
 ---
 
-**Xbox Game Pass ou PS Plus?** A diferença que decide está nos planos: só o Game Pass Ultimate traz lançamentos no dia 1, e o catálogo do PS Plus só começa no Extra (o Essential não tem). Quem joga muito tende a se dar melhor no Xbox; quem vive no PS5 fica com a Sony. Abaixo, plano por plano.
+**Xbox Game Pass ou PS Plus: qual assinar?** Se você joga muito e quer estreias sem pagar o jogo cheio, o Game Pass Ultimate é a melhor aposta. Se o seu console é o PS5 e você quer principalmente jogar online com amigos, o PS Plus Essential resolve, e o catálogo de jogos só começa no Extra. O que decide é o plano, não a marca: **só o Ultimate e o PC Game Pass trazem lançamentos no dia 1**, e o Essential dos dois serviços serve só para o multiplayer.
 
-Vale lembrar uma coisa antes de tudo: eu não testei nenhum dos dois serviços. A comparação abaixo vem das páginas oficiais de cada plano, reabertas neste sábado (21/11/2026).
+Um detalhe que muda a conta: a página oficial do Xbox avisa que os títulos de Call of Duty ficam fora do lançamento no dia 1. Abaixo, plano por plano, com um jeito rápido de escolher.
+
+Vale lembrar uma coisa antes de tudo: eu não testei nenhum dos dois serviços. A comparação vem das páginas oficiais de cada plano, reabertas em 29/12/2026.
+
+**Escolha rápida**
+- Joga muito, em console ou PC, e quer estreias: Game Pass Ultimate (ou PC Game Pass, se for só no computador).
+- Tem PS5 e quer só o online: PS Plus Essential.
+- Tem PS5 e quer biblioteca de jogos: PS Plus Extra ou Deluxe.
+- Joga pouco: nenhum dos dois, comprar o jogo em promoção costuma sair melhor.
 
 ## Xbox Game Pass ou PS Plus: comparativo rápido
 
@@ -54,7 +62,7 @@ Vale lembrar uma coisa antes de tudo: eu não testei nenhum dos dois serviços. 
 | PS Plus Essential | Jogos mensais, multiplayer e descontos | Quem só quer jogar online no PS5 |
 
 :::atencao Sobre preços
-Nas páginas oficiais que abri hoje, os valores em reais dos planos não apareceram (a do Game Pass mostrava apenas um espaço reservado no lugar do preço). Por isso não vou citar valor de mensalidade aqui. Confira o preço atual direto no site de cada serviço antes de assinar.
+Os valores mudam com frequência (o Game Pass teve reajustes no Brasil em 2026) e as páginas oficiais que abri hoje não mostravam o valor em reais dos planos. Por isso não cito mensalidade aqui: veja o preço atual direto no site de cada serviço antes de assinar.
 :::
 
 ## Xbox Game Pass: Essential, Ultimate e os outros planos
@@ -82,7 +90,7 @@ Resumindo: o Essential é o ingresso para jogar online. O catálogo de verdade s
 
 ## Lançamentos no dia 1: o grande divisor
 
-Este é o ponto em que as duas assinaturas mais se afastam. Pela página do Xbox, o Ultimate e o PC Game Pass trazem lançamentos no dia 1. Na página do PlayStation Plus que abri, não há menção a esse benefício em nenhum dos três planos.
+Este é o ponto em que as duas assinaturas mais se afastam. Pela página do Xbox, o Ultimate e o PC Game Pass trazem lançamentos no dia 1. Na página do PlayStation Plus que abri, não há menção a esse benefício em nenhum dos três planos. Mesmo no Xbox, a página informa que os jogos de Call of Duty ficam de fora dessa regra.
 
 É a diferença entre assinar uma locadora que recebe o filme na estreia e outra que recebe meses depois. Quem joga muito lançamento economiza mais no modelo da Microsoft.
 
@@ -107,7 +115,7 @@ O PS Plus, por sua vez, brilha dentro do ecossistema Sony: armazenamento em nuve
 - Game Pass Essential e Premium não trazem lançamentos no dia 1.
 - PS Plus Essential não inclui catálogo de jogos.
 - Os dois dependem de pagamento recorrente: parou de pagar, perde o acesso aos jogos do catálogo.
-- Os preços em reais não estavam visíveis nas páginas oficiais que abri.
+- Os preços mudam: veja o preço atual no site oficial antes de assinar.
 :::
 
 **Assine o Game Pass Ultimate se:** você joga muitos títulos por ano, quer experimentar antes de comprar e gosta de ver lançamentos sem desembolsar o preço cheio de cada um.

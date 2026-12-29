@@ -138,7 +138,7 @@ Não testei nenhum carregador. A opinião vem da ficha do catálogo, das notas d
 4. Procure homologação da Anatel.
 5. Se o notebook é de uso pesado, não fique abaixo do original.
 
-Para ver mais opções de potência, leia os [melhores carregadores turbo](/posts/melhores-carregadores-turbo/). Se também tem iPhone, o guia de [carregador USB-C Apple](/posts/carregador-usb-c-apple-qual-comprar/) mostra o caminho, e [carregador GaN ou comum](/posts/carregador-gan-ou-comum-iphone/) explica a diferença do material.
+Para ver mais opções de potência, leia os [melhores carregadores turbo](/posts/melhores-carregadores-turbo/). Se também tem iPhone, o guia de [carregador USB-C Apple](/posts/carregador-usb-c-apple-qual-comprar/) mostra o caminho, e [carregador GaN ou comum](/posts/carregador-gan-ou-comum-iphone/) explica a diferença do material. O cabo também precisa aguentar a potência: veja [cabo USB-C: qual comprar](/posts/cabo-usb-c-qual-comprar-celular-carregador-notebook/).
 
 ## Veredito
 

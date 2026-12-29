@@ -93,3 +93,5 @@ Windows 11 26H2 e 25H2 (todas as edições) e 24H2 Enterprise e Education, confo
 
 **O erro 0x800f081f já tem solução?**
 Na última atualização da página, a Microsoft dizia que investiga. Confira a página oficial antes de forçar a instalação.
+
+Sobre o que vem a seguir para SSDs no sistema, veja também o [driver NVMe nativo do Windows 11](/posts/windows-11-driver-nvme-nativo-ssd/), que a Microsoft ainda não datou.

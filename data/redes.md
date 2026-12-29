@@ -2,6 +2,67 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-29 · Relógio inteligente como carregar: 3 regras e 5 erros
+Link: https://nexustechai.com.br/posts/relogio-inteligente-como-carregar/
+- WhatsApp: Ganhou smartwatch no Natal? 3 regras para carregar sem estragar a bateria: carregador da caixa, verso alinhado e relógio seco. https://nexustechai.com.br/posts/relogio-inteligente-como-carregar/
+- X: Smartwatch novo? Use o carregador da caixa, alinhe o verso no centro da base e nunca carregue molhado. Guia com os 5 erros mais comuns (Apple, Galaxy e Pixel Watch). https://nexustechai.com.br/posts/relogio-inteligente-como-carregar/
+- Instagram (legenda): Ganhou um smartwatch e não sabe carregar direito?
+  São 3 regras: carregador da caixa, verso alinhado e relógio seco.
+  Tem também o truque de carregar o Galaxy Watch pelo celular.
+  #smartwatch #applewatch #tecnologia
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Você pode estar carregando seu smartwatch errado." Fato 1: use só o carregador da marca. Fato 2: nunca carregue molhado. Fato 3: bateria zerada pode levar até 30 minutos para mostrar o ícone. Fecho: guia completo no link na bio.
+
+## 2026-12-29 · Cabo USB-C: 3 coisas a conferir antes de comprar
+Link: https://nexustechai.com.br/posts/cabo-usb-c-qual-comprar-celular-carregador-notebook/
+- WhatsApp: Todo cabo USB-C tem o mesmo plugue, mas nem todo aguenta a potência de um notebook. 3 coisas para conferir antes de comprar: https://nexustechai.com.br/posts/cabo-usb-c-qual-comprar-celular-carregador-notebook/
+- X: Cabo USB-C parece tudo igual, mas o plugue não diz quantos watts o fio aguenta. Confira potência, tipo de ponta e comprimento antes de comprar. https://nexustechai.com.br/posts/cabo-usb-c-qual-comprar-celular-carregador-notebook/
+- Instagram (legenda): Dois cabos USB-C iguais por fora podem carregar de formas bem diferentes.
+  O plugue é só o formato: a potência está no fio.
+  Cheque os watts, a ponta (USB-C ou Lightning) e o comprimento.
+  Para iPhone com Lightning, procure o selo MFi.
+  #usbc #carregador #celular
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Seu cabo USB-C pode estar travando o carregador." Fato 1: o plugue é igual, mas a potência que o cabo aguenta muda. Fato 2: sem watts no anúncio, trate como cabo básico. Fato 3: iPhone com Lightning pede cabo com selo MFi. Fecho: checklist completo no link na bio.
+
+## 2026-12-29 · Vale a pena desbloquear o PS5? Riscos, garantia e ban
+Link: https://nexustechai.com.br/posts/analise-vale-a-pena-desbloquear-ps5/
+- WhatsApp: Pelos termos da Sony, PS5 desbloqueado pode ter o console suspenso, a PSN cortada e a garantia negada. Banimento em massa não está documentado, mas o risco está no contrato: https://nexustechai.com.br/posts/analise-vale-a-pena-desbloquear-ps5/
+- X: PS5 desbloqueado vale a pena? Os termos da Sony preveem suspender console e conta, cortar a PSN e negar garantia. Não há banimento em massa documentado, mas o risco é real e a frequência é desconhecida. https://nexustechai.com.br/posts/analise-vale-a-pena-desbloquear-ps5/
+- Instagram (legenda): PS5 desbloqueado sai mais barato, mas pode custar a PSN.
+  Os termos da Sony preveem suspender o console e negar garantia.
+  Banimento em massa não está documentado: o risco existe, a frequência é desconhecida.
+  #ps5 #playstation #games
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "PS5 desbloqueado: a economia pode sair cara." Fato 1: os termos da Sony permitem suspender console e conta. Fato 2: garantia e reparo podem ser negados. Fato 3: banimento em massa não está documentado, mas trocar de conta não resolve console suspenso. Fecho: análise completa no link na bio.
+
+## 2026-12-29 · Notebook como monitor do PC no Windows 11, sem cabo
+Link: https://nexustechai.com.br/posts/como-usar-notebook-como-monitor-segunda-tela-windows-11/
+- WhatsApp: Dá para usar o notebook como monitor do PC sem cabo no Windows 11. Com cabo HDMI comum, não: a porta só envia imagem. Passo a passo: https://nexustechai.com.br/posts/como-usar-notebook-como-monitor-segunda-tela-windows-11/
+- X: Notebook como segunda tela do PC: no Windows 11 funciona sem cabo, pelo Vídeo Sem Fio (Miracast), em uns 5 minutos. Cabo HDMI comum não resolve, porque a porta do notebook costuma ser só de saída. https://nexustechai.com.br/posts/como-usar-notebook-como-monitor-segunda-tela-windows-11/
+- Instagram (legenda): Seu notebook velho pode virar segunda tela do PC.
+  Sem cabo, pelo Vídeo Sem Fio do Windows 11.
+  O cabo HDMI não funciona: a porta do notebook costuma só enviar imagem.
+  #windows11 #notebook #produtividade
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Não ligue o HDMI no seu notebook. Não vai funcionar." Fato 1: a porta HDMI do notebook costuma ser só de saída. Fato 2: no Windows 11 o recurso Vídeo Sem Fio (Miracast) faz o notebook receber a imagem. Fato 3: no PC, aperte Windows + K e depois Windows + P e escolha Estender. Fecho: passo a passo no link na bio.
+
+## 2026-12-29 · Windows 11 driver NVMe nativo: 34% é de servidor, não de PC
+Link: https://nexustechai.com.br/posts/windows-11-driver-nvme-nativo-ssd/
+- WhatsApp: A Microsoft quer levar o driver NVMe nativo ao Windows 11, mas os 34% de ganho vêm de teste em servidor e não há data para o PC comum: https://nexustechai.com.br/posts/windows-11-driver-nvme-nativo-ssd/
+- X: Driver NVMe nativo no Windows 11: o "até 34% mais rápido" vem de testes em servidor com 4 SSDs, não de PC. A Microsoft não deu data e as prévias esperadas em 2026 não saíram. https://nexustechai.com.br/posts/windows-11-driver-nvme-nativo-ssd/
+- Instagram (legenda): Seu SSD não vai ficar 34% mais rápido tão cedo.
+  O driver NVMe nativo existe no Windows Server, e o número vem de teste em servidor.
+  Para o Windows 11 comum, a Microsoft ainda não deu data.
+  #windows11 #ssd #tecnologia
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Seu SSD não ficará 34% mais rápido. Ainda." Fato 1: o driver NVMe nativo da Microsoft já existe no Windows Server. Fato 2: os 34% vêm de testes em servidor, não de PC. Fato 3: não há data para o Windows 11 comum. Fecho: detalhes no link na bio.
+
+## 2026-12-29 · PlayStation: política de privacidade e IA sem opção de recusa
+Link: https://nexustechai.com.br/posts/playstation-politica-privacidade-ia-dados-jogadores-sony-sem-opt-out/
+- WhatsApp: A Sony agora pode usar dados de quem joga PlayStation para treinar IA, e a política não tem opção de recusa. Ela não diz se já faz: https://nexustechai.com.br/posts/playstation-politica-privacidade-ia-dados-jogadores-sony-sem-opt-out/
+- X: A política do PlayStation (vigente desde 29/09) permite usar dados de jogadores para treinar IA. Aviso por e-mail só na semana do Natal e sem opção de recusa. A Sony não confirmou se já usa. https://nexustechai.com.br/posts/playstation-politica-privacidade-ia-dados-jogadores-sony-sem-opt-out/
+- Instagram (legenda): Seus dados do PlayStation podem treinar IA.
+  A regra vale desde 29/09, o aviso veio no Natal.
+  Não há botão para recusar, e a Sony não disse se já usa.
+  #playstation #privacidade #ps5
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "A Sony pode treinar IA com os seus dados do PlayStation." Fato 1: a regra vale desde 29 de setembro. Fato 2: o aviso só chegou na semana do Natal. Fato 3: não existe opção de recusa e a Sony não disse se já usa. Fecho: detalhes no link na bio.
+
 ## 2026-12-28 · Power bank turbo: 5 modelos de 22,5 W a 45 W e qual escolher
 Link: https://nexustechai.com.br/posts/melhores-power-banks-carregamento-rapido-turbo/
 - WhatsApp: Power bank de 45 W não carrega seu celular mais rápido se ele só aceita 25 W. 5 modelos de 22,5 W a 45 W e qual escolher: https://nexustechai.com.br/posts/melhores-power-banks-carregamento-rapido-turbo/
@@ -366,73 +427,3 @@ Primeira vez que um foguete orbital é recuperado por completo.
 Ainda falta reutilizar as duas peças. Link na bio.
 #spacex #starship #tecnologia
 - TikTok/Reels (roteiro de 20 s): Gancho (2 s): "A SpaceX pegou o foguete inteiro no ar." Fato 1: Booster capturado pela torre em 21 de dezembro. Fato 2: A nave voltou da órbita e foi capturada em 22 de dezembro. Fato 3: Falta provar a reutilização das duas peças. Fecho: detalhes no link na bio.
-
-## 2026-12-24 · Galaxy SmartTag 3 é homologado na Anatel e roda no iPhone
-Link: https://nexustechai.com.br/posts/galaxy-smarttag-3-anatel-homologa-brasil-funciona-com-iphone-preco/
-- WhatsApp: O Galaxy SmartTag 3, rastreador da Samsung, passou na Anatel e funciona com iPhone, mas sem bússola nem alerta de esquecimento. Preço e data no Brasil: nada oficial ainda. https://nexustechai.com.br/posts/galaxy-smarttag-3-anatel-homologa-brasil-funciona-com-iphone-preco/
-- X: Galaxy SmartTag 3 foi homologado na Anatel em 18/12 e funciona com iPhone, sem bússola e sem alerta de esquecimento, segundo a Samsung. Preço e data no Brasil ainda não foram anunciados. https://nexustechai.com.br/posts/galaxy-smarttag-3-anatel-homologa-brasil-funciona-com-iphone-preco/
-- Instagram (legenda): O rastreador Galaxy SmartTag 3 passou na Anatel.
-Funciona com iPhone, mas sem bússola e sem alerta de esquecimento.
-A Samsung ainda não anunciou preço nem data no Brasil.
-Detalhes no link da bio.
-#samsung #smarttag #iphone
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "O rastreador da Samsung passou na Anatel." Fato 1: Foi homologado em 18 de dezembro. Fato 2: Funciona com iPhone, mas sem bússola e sem alerta de esquecimento. Fato 3: Preço e data no Brasil ainda não foram anunciados. Fecho: detalhes no link da bio.
-
-## 2026-12-24 · PS Plus Extra janeiro 2027: 6 jogos saem em 19/1
-Link: https://nexustechai.com.br/posts/ps-plus-extra-janeiro-2027-resident-evil-village-like-a-dragon-saem-19-janeiro/
-- WhatsApp: O PS Plus Extra perde 6 jogos em 19/1, entre eles Resident Evil Village e Like a Dragon: Infinite Wealth. Lista ainda sem comunicado oficial da Sony. https://nexustechai.com.br/posts/ps-plus-extra-janeiro-2027-resident-evil-village-like-a-dragon-saem-19-janeiro/
-- X: PS Plus Extra perde 6 jogos em 19 de janeiro, incluindo Resident Evil Village e Like a Dragon: Infinite Wealth. Lista vista na Última chance de jogar, sem aviso oficial ainda. https://nexustechai.com.br/posts/ps-plus-extra-janeiro-2027-resident-evil-village-like-a-dragon-saem-19-janeiro/
-- Instagram (legenda): 6 jogos saem do PS Plus Extra em 19 de janeiro.
-Resident Evil Village e Like a Dragon: Infinite Wealth estão na lista.
-A Sony ainda não confirmou em comunicado oficial.
-Dá tempo de jogar. Link na bio.
-#psplus #ps5 #games
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "6 jogos saem do PS Plus Extra em 19 de janeiro." Fato 1: Resident Evil Village e Like a Dragon: Infinite Wealth estão na lista. Fato 2: Também saem No More Heroes 3, Tin Hearts, Tails Noir e Omega Quintet. Fato 3: A lista apareceu no PS5, sem comunicado oficial ainda. Fecho: lista completa no link na bio.
-
-## 2026-12-24 · Gemini Live faz várias tarefas e segue com a tela bloqueada
-Link: https://nexustechai.com.br/posts/gemini-live-varias-tarefas-segundo-plano-gratis-android-iphone-como-usar/
-- WhatsApp: O Gemini Live agora faz várias tarefas ao mesmo tempo e continua com a tela bloqueada. É grátis, segundo o Google, mas a página não diz se tudo chega ao Brasil. https://nexustechai.com.br/posts/gemini-live-varias-tarefas-segundo-plano-gratis-android-iphone-como-usar/
-- X: Gemini Live agora executa várias tarefas em paralelo e segue trabalhando com o celular bloqueado, grátis no Android e iPhone, segundo o Google. Brasil não é citado. https://nexustechai.com.br/posts/gemini-live-varias-tarefas-segundo-plano-gratis-android-iphone-como-usar/
-- Instagram (legenda): O Gemini Live passou a fazer várias tarefas ao mesmo tempo.
-Ele continua com a tela bloqueada e avisa quando termina.
-Grátis no Android e iPhone, segundo o Google.
-Só não há confirmação do que chega ao Brasil.
-Link na bio.
-#gemini #inteligenciaartificial #android
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Seu assistente agora trabalha de tela bloqueada." Fato 1: O Gemini Live faz várias tarefas ao mesmo tempo. Fato 2: Segue em segundo plano e avisa quando termina, grátis segundo o Google. Fato 3: O Google não diz o que chega ao Brasil. Fecho: detalhes no link na bio.
-
-## 2026-12-24 · iOS 27.3.1: Apple corrige 3 falhas, uma com relato de ataque
-Link: https://nexustechai.com.br/posts/ios-27-3-1-atualizacao-falha-explorada-backup-private-relay-iphone-11/
-- WhatsApp: A Apple lançou o iOS 27.3.1 com 3 correções de segurança. Uma delas teve relato de ataque a alvos específicos, o risco para a maioria é baixo. Atualize em Ajustes > Geral > Atualização de Software. https://nexustechai.com.br/posts/ios-27-3-1-atualizacao-falha-explorada-backup-private-relay-iphone-11/
-- X: iOS 27.3.1 chegou com 3 correções de segurança para o iPhone 11 em diante. A Apple diz que uma falha pode ter sido explorada contra alvos específicos. Vale atualizar hoje. https://nexustechai.com.br/posts/ios-27-3-1-atualizacao-falha-explorada-backup-private-relay-iphone-11/
-- Instagram (legenda): Saiu o iOS 27.3.1.
-São 3 correções de segurança para o iPhone 11 em diante.
-A Apple diz que uma delas pode ter sido explorada contra alvos específicos.
-Para a maioria o risco é baixo, e atualizar leva poucos minutos.
-Link na bio.
-#ios #iphone #seguranca
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Seu iPhone tem atualização de segurança." Fato 1: O iOS 27.3.1 traz 3 correções, para o iPhone 11 em diante. Fato 2: A Apple diz que uma falha pode ter sido explorada contra alvos específicos. Fato 3: Ajustes, Geral, Atualização de Software. Fecho: detalhes no link na bio.
-
-## 2026-12-23 · WhatsApp email de conversas não lidas: teste em beta
-Link: https://nexustechai.com.br/posts/whatsapp-lembrete-por-email-conversas-nao-lidas-beta-como-ativar/
-- WhatsApp: O WhatsApp está testando um e-mail que avisa das conversas não lidas, só com números, sem o texto das mensagens. É beta e não tem data para o Brasil. https://nexustechai.com.br/posts/whatsapp-lembrete-por-email-conversas-nao-lidas-beta-como-ativar/
-- X: WhatsApp testa e-mail de conversas não lidas: só contagens, sem texto. É beta, vem desligado e não há data para o Brasil. https://nexustechai.com.br/posts/whatsapp-lembrete-por-email-conversas-nao-lidas-beta-como-ativar/
-- Instagram (legenda): Seu WhatsApp pode te mandar e-mail.
-O WhatsApp testa um e-mail de lembrete.
-Ele traz só números: conversas, chamadas perdidas e grupos novos.
-É beta, vem desligado e não há confirmação para o Brasil.
-Link na bio.
-#whatsapp #tecnologia #beta
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Seu WhatsApp pode te mandar e-mail." Fato 1: O WhatsApp testa um e-mail de lembrete. Fato 2: Ele traz só números: conversas, chamadas perdidas e grupos novos. Fato 3: É beta, vem desligado e não há confirmação para o Brasil. Fecho: leia no link na bio.
-
-## 2026-12-23 · Super Mario Galaxy 2 PC: port de fãs traz path tracing
-Link: https://nexustechai.com.br/posts/super-mario-galaxy-2-pc-nao-oficial-faceship/
-- WhatsApp: Super Mario Galaxy 2 ganhou versão nativa para PC, mas feita por fãs e sem a Nintendo. Precisa da sua própria cópia do jogo. https://nexustechai.com.br/posts/super-mario-galaxy-2-pc-nao-oficial-faceship/
-- X: Super Mario Galaxy 2 ganhou port nativo para PC feito por fãs (FaceShip): ultrawide, HDR e FPS livre. Não vem com o jogo. https://nexustechai.com.br/posts/super-mario-galaxy-2-pc-nao-oficial-faceship/
-- Instagram (legenda): Mario Galaxy 2 no PC, sem a Nintendo.
-O FaceShip é projeto de fãs, não oficial.
-Tem ultrawide, HDR, FPS sem trava e path tracing experimental.
-Você precisa da sua própria cópia do jogo de Wii.
-Link na bio.
-#supermario #games #pc
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Mario Galaxy 2 no PC, sem a Nintendo." Fato 1: O FaceShip é projeto de fãs, não oficial. Fato 2: Tem ultrawide, HDR, FPS sem trava e path tracing experimental. Fato 3: Você precisa da sua própria cópia do jogo de Wii. Fecho: leia no link na bio.

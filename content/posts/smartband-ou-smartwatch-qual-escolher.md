@@ -51,6 +51,8 @@ Isso pesa mais do que parece. Quem dorme com o relógio para medir o sono não q
 
 O detalhe que importa: o número de dias varia por modelo, tela sempre acesa e uso do GPS. Trate as faixas como referência, não como promessa.
 
+Se já tem um smartwatch, aprenda [como carregar o relógio inteligente](/posts/relogio-inteligente-como-carregar/) do jeito certo.
+
 ## Tela e tamanho: o que você enxerga no pulso
 
 O smartwatch costuma ter tela maior, colorida e de alta resolução, segundo o Canaltech. Isso ajuda a ler mensagem, ver mapa e mexer em apps. A smartband tem display menor e mostra o básico, em formato mais retangular.

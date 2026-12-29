@@ -10887,9 +10887,10 @@
     "motivo": "Mural #196 (Tendências): 37,8 mil buscas/mês no vidIQ, sem post. Passos: Configurações > Sistema > Projetando para este PC no notebook; Win+K no PC principal; requer Miracast, mesma rede. Alternativa por cabo/captura. Linkar o post de duas telas no Windows e de monitor. Responder #196.",
     "produtos_necessarios": 0,
     "prioridade": "hoje",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-20",
-    "viral": 3
+    "viral": 4,
+    "post": "como-usar-notebook-como-monitor-segunda-tela-windows-11"
   },
   {
     "id": "como-espelhar-celular-no-pc-android-iphone-windows",
@@ -12254,7 +12255,8 @@
     "motivo": "Fone TWS é a maior página fora da home (estratégia); pós-Natal, ângulo Android e iPhone com link ao guia de fones.",
     "status": "pendente",
     "criada": "2026-12-26",
-    "prioridade": "alta"
+    "prioridade": "alta",
+    "viral": 4
   },
   {
     "id": "como-fazer-outro-instagram-no-mesmo-celular",
@@ -12288,9 +12290,10 @@
     "tipo": "analise",
     "produtos_necessarios": 0,
     "motivo": "Complementa o post de Switch desbloqueado (já publicado); sem concorrência de portais fortes na cauda longa.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-26",
-    "prioridade": "alta"
+    "prioridade": "alta",
+    "post": "analise-vale-a-pena-desbloquear-ps5"
   },
   {
     "id": "analise-novo-iphone-vale-a-pena-iphone-17",
@@ -12757,8 +12760,9 @@
     ],
     "motivo": "Reunião 28/12: termo com força 4,05 sem post. Avisar que não há cabo USB-C para USB-C ativo no catálogo; linkar post do cabo para iPhone e guias de carregador.",
     "prioridade": "alta",
-    "status": "pendente",
-    "criada": "2026-12-28"
+    "status": "publicada",
+    "criada": "2026-12-28",
+    "post": "cabo-usb-c-qual-comprar-hub"
   },
   {
     "id": "como-configurar-alexa-echo-dot",
@@ -12771,9 +12775,11 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Reunião 28/12: força 1,92 (Google); pós-Natal, recuperar impressões. Passos pela página oficial da Amazon.",
-    "prioridade": "alta",
-    "status": "pendente",
-    "criada": "2026-12-28"
+    "prioridade": "hoje",
+    "status": "descartada",
+    "criada": "2026-12-28",
+    "viral": 4,
+    "motivo_descarte": "duplica como-configurar-alexa-echo-dot-primeira-vez (já publicado); reforçar via atualizador"
   },
   {
     "id": "relogio-inteligente-como-carregar",
@@ -12786,8 +12792,116 @@
     "tipo": "guia",
     "produtos_necessarios": 0,
     "motivo": "Reunião 28/12: força 1,17; engajamento. Linkar guias de smartwatch e power bank.",
-    "prioridade": "alta",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-28",
+    "viral": 3,
+    "post": "relogio-inteligente-como-carregar"
+  },
+  {
+    "id": "playstation-politica-privacidade-ia-dados-jogadores-sony-sem-opt-out",
+    "titulo": "PlayStation muda política de privacidade e Sony pode usar seus dados para treinar IA",
+    "palavra_chave": "playstation política de privacidade ia",
+    "editoria": "games",
+    "tipo": "noticia",
+    "fontes": [
+      {
+        "nome": "PlayStation: Política de Privacidade",
+        "url": "https://www.playstation.com/pt-br/legal/privacy-policy/"
+      },
+      {
+        "nome": "TechPowerUp",
+        "url": "https://www.techpowerup.com/356175/playstations-new-privacy-policy-lets-sony-train-ai-on-player-data"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/seus-dados-no-playstation-agora-podem-ajudar-a-sony-a-treinar-modelos-de-ia/"
+      }
+    ],
+    "produtos_necessarios": 0,
+    "motivo": "Vale desde 29/09, aviso por e-mail só na semana do Natal; sem opt-out de IA dito nas matérias; PlayStation Brasil não respondeu. Dizer o que a política diz e o que não está confirmado (se já treina).",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-29",
+    "viral": 4,
+    "post": "playstation-politica-privacidade-ia-dados-jogadores-sony-sem-opt-out"
+  },
+  {
+    "id": "google-gemini-trava-pedidos-quebrar-criptografia-carbon-neon",
+    "titulo": "Google limita o Gemini para impedir que a IA ajude a quebrar criptografia",
+    "palavra_chave": "gemini criptografia restrição google",
+    "editoria": "inteligencia-artificial",
+    "tipo": "noticia",
+    "fontes": [
+      {
+        "nome": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/inteligencia-artificial/medo-de-colapso-na-seguranca-leva-google-a-limitar-alguns-recursos-do-gemini/"
+      },
+      {
+        "nome": "Anadolu Agency",
+        "url": "https://aa.com.tr/en/science-technology/google-tightens-restrictions-on-use-of-gemini-to-break-encryption/4172749"
+      }
+    ],
+    "produtos_necessarios": 0,
+    "motivo": "Anunciado em 27/12 nos modelos Gemini 4 Carbon e Neon; afeta poucos pedidos, estudo e defesa seguem liberados; mudança de política de uso ainda não concluída. Explicar ao leitor que WhatsApp e banco não ficam menos seguros por isso, sem exagero.",
+    "prioridade": "hoje",
     "status": "pendente",
-    "criada": "2026-12-28"
+    "criada": "2026-12-29",
+    "viral": 2
+  },
+  {
+    "id": "samsung-isocell-hpu-200-mp-sensor-fotos-noite-galaxy-s27-ultra",
+    "titulo": "Samsung anuncia o sensor ISOCELL HPU de 200 MP para fotos noturnas: em qual celular vai?",
+    "palavra_chave": "isocell hpu samsung",
+    "editoria": "celulares",
+    "tipo": "noticia",
+    "fontes": [
+      {
+        "nome": "Samsung Semiconductor: ISOCELL HPU",
+        "url": "https://semiconductor.samsung.com/image-sensor/mobile-image-sensor/isocell-hpu/"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/smartphone/samsung-anuncia-camera-que-tira-fotos-melhores-a-noite-mas-s27-ultra-pode-ficar-sem/"
+      }
+    ],
+    "produtos_necessarios": 0,
+    "motivo": "Sensor 1/1,1 pol, pixels 0,7 µm, +36% de luz vs HPC (dado da Samsung), em produção em massa. Qual celular usa: Samsung não disse; S27 Ultra com HP6 é vazamento. Conferir a página oficial antes de escrever.",
+    "prioridade": "hoje",
+    "status": "pendente",
+    "criada": "2026-12-29",
+    "viral": 2
+  },
+  {
+    "id": "windows-11-driver-nvme-nativo-ssd-mais-rapido-quando-chega",
+    "titulo": "Windows 11 vai ganhar driver NVMe nativo para SSDs: o que muda e quando chega",
+    "palavra_chave": "windows 11 driver nvme nativo ssd",
+    "editoria": "tecnologia",
+    "tipo": "noticia",
+    "fontes": [
+      {
+        "nome": "Tom's Hardware",
+        "url": "https://tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/hardware/microsoft-prepara-driver-nativo-para-deixar-ssds-ate-34-mais-rapidos-no-windows-11/"
+      },
+      {
+        "nome": "Neowin",
+        "url": "https://www.neowin.net/news/windows-11-27h2-getting-native-nvme-and-more-ssd-features-bringing-big-performance-benefits/"
+      }
+    ],
+    "produtos_necessarios": 0,
+    "motivo": "Ganho de 34% em leitura vem de teste da Microsoft em servidor, não de PC; sem data para o Windows 11 comum (Insider no começo de 2027 é relato, não anúncio). Tentar achar o blog oficial da Microsoft antes de escrever; tratar data como não confirmada.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-29",
+    "viral": 3,
+    "post": "windows-11-driver-nvme-nativo-ssd-mais-rapido-quando-chega"
   }
 ]

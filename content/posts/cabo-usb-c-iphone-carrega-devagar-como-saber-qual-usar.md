@@ -60,7 +60,7 @@ Para o iPhone 15 ou mais novo, a Apple diz que a carga rápida pede um cabo USB-
 
 O cabo é o elo mais barato, então vale ser exigente. Para iPhone com USB-C, procure cabo USB-C para USB-C de marca conhecida, que informe a potência que suporta (de preferência acima dos 18 W que a Apple pede). Para quem ainda tem Lightning, o selo MFi (Made for iPhone) é o que garante que o acessório segue o padrão da Apple.
 
-Se quiser comparar opções, o guia de [cabo USB-C Lightning para iPhone](/posts/cabo-usb-c-lightning-qual-comprar-iphone/) mostra o que checar antes de comprar. E, para escolher o adaptador, o texto sobre [carregador USB-C Apple](/posts/carregador-usb-c-apple-qual-comprar/) explica as potências.
+Se quiser comparar opções, o guia de [cabo USB-C Lightning para iPhone](/posts/cabo-usb-c-lightning-qual-comprar-iphone/) mostra o que checar antes de comprar. E, para escolher o adaptador, o texto sobre [carregador USB-C Apple](/posts/carregador-usb-c-apple-qual-comprar/) explica as potências. Para a visão geral de qualquer aparelho, veja o guia de [cabo USB-C: qual comprar para celular, carregador e notebook](/posts/cabo-usb-c-qual-comprar-celular-carregador-notebook/).
 
 :::dica Exemplos do catálogo
 Para iPhone com Lightning, dois cabos USB-C para Lightning com selo MFi: o {{link:anker-322-usbc-lightning-1m|Anker 322}} e o {{link:ugreen-us171-usbc-lightning-1m|Ugreen US171}}. Para o adaptador, um exemplo é o {{link:ugreen-nexode-30w-cd226|Ugreen Nexode 30 W}}. Confira a compatibilidade com o seu modelo no anúncio.

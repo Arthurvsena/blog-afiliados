@@ -171,7 +171,7 @@ Em resumo, você precisa de Power Delivery e de uma potência que combine com o 
 - **Decida entre tomada e power bank.** Em casa, o de parede. Na rua, o power bank turbo. Muita gente acaba com os dois.
 - **Confira a Anatel e o vendedor.** Desconfie de preço fora da curva.
 
-Tem iPhone? Veja [carregador USB-C para iPhone: GaN ou comum](/posts/carregador-gan-ou-comum-iphone/). Para a mochila, veja também o [guia para escolher power bank](/posts/como-escolher-power-bank/) e compare as listas de [melhores power banks](/posts/melhores-power-banks/) e de [power banks de 20000mAh](/posts/melhores-power-banks-20000mah/).
+Tem iPhone? Veja [carregador USB-C para iPhone: GaN ou comum](/posts/carregador-gan-ou-comum-iphone/). Para a mochila, veja também o [guia para escolher power bank](/posts/como-escolher-power-bank/) e compare as listas de [melhores power banks](/posts/melhores-power-banks/) e de [power banks de 20000mAh](/posts/melhores-power-banks-20000mah/). Falta o fio? O guia de [cabo USB-C para celular, carregador e notebook](/posts/cabo-usb-c-qual-comprar-celular-carregador-notebook/) explica o que checar.
 
 ## Erros comuns
 
