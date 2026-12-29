@@ -1363,6 +1363,58 @@
     "duracao 59,5 s, abaixo de 1 min para o Programa de Recompensas"
    ],
    "conferido_em": "2026-12-28 11:02"
+  },
+  "barragem-monitoramento": {
+   "canal": "segura",
+   "data": "2026-12-29",
+   "video": "barragem-monitoramento.mp4",
+   "caminho": "_segura/barragem-monitoramento.mp4",
+   "hash_capa": "1a71a703f0c02c52b31d61c6c21c3924f01f",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [
+     "cena 2: fala cita 'barragem', mas o motor 3D não tem esse objeto",
+     "cena 3: fala cita 'barragem', mas o motor 3D não tem esse objeto",
+     "cena 3: fala cita 'piezometro', mas o motor 3D não tem esse objeto",
+     "cena 6: fala cita 'barragem', mas o motor 3D não tem esse objeto",
+     "cena 8: fala cita 'sirene', mas o motor 3D não tem esse objeto",
+     "cena 12: fala cita 'barragem', mas o motor 3D não tem esse objeto"
+    ],
+    "avisos": [
+     "cena 1: fala cita 'barragem', mas o motor 3D não tem esse objeto (figura de linguagem?)"
+    ]
+   },
+   "folha": "_conferencia/barragem-monitoramento-folha.jpg",
+   "motivos": [
+    "Avisos automaticos de 'barragem/piezometro/sirene' sao falsos positivos: a maquete da barragem em corte aparece e cada etiqueta (reservatorio, piezometros, dreno, radar, sirene, rota de fuga, cidade) aponta para o objeto certo. Menores: cena 6 o radar aparece sem a barragem no quadro",
+    "cena 12 so o personagem em close",
+    "na capa o capacete toca a palavra HORAS."
+   ],
+   "conferido_em": "2026-12-29 10:46"
+  },
+  "vertedouro-por-que-abre": {
+   "canal": "segura",
+   "data": "2026-12-29",
+   "video": "vertedouro-por-que-abre.mp4",
+   "caminho": "_segura/vertedouro-por-que-abre.mp4",
+   "hash_capa": "1a71870037552ab2ab0ed48c6c9cd1cb721f",
+   "status": "reprovado",
+   "automatico": {
+    "problemas": [
+     "cena 3: fala cita 'turbina', mas o motor 3D não tem esse objeto",
+     "cena 9: fala cita 'barragem', mas o motor 3D não tem esse objeto"
+    ],
+    "avisos": []
+   },
+   "folha": "_conferencia/vertedouro-por-que-abre-folha.jpg",
+   "motivos": [
+    "cena 3: fala cita 'turbina' e o quadro mostra só parede de concreto e um poste, sem turbina nem casa de força",
+    "pôr objeto 'turbina' na cena 3 ou trocar a fala por 'mais água do que a usina consegue aproveitar'. Cena 2: fala cita lago/reservatório e o quadro mostra só parede e céu, sem a água do reservatório",
+    "mostrar o lago na cena. Cena 9: fala cita 'barragem' e não há objeto rotulado",
+    "a parede ao fundo ajuda, mas rotular como barragem ou ajustar a fala. Cena 7: etiqueta 'PERTO DA USINA, NÃO' sem rio visível no quadro e o personagem fora da tela",
+    "mostrar rio e personagem. Cenas 2 e 3 são closes de parede quase iguais, sem o personagem."
+   ],
+   "conferido_em": "2026-12-29 10:46"
   }
  }
 }

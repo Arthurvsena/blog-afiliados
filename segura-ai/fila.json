@@ -906,11 +906,34 @@
   },
   {
    "slug": "barragem-monitoramento",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-29",
+   "release": "segura-2026-12-29",
+   "voz": "gemini:Orus",
+   "teste": {
+    "gancho": "pergunta",
+    "duracao": "curto",
+    "legenda": "pergunta",
+    "hashtags": "poucas"
+   }
   },
   {
    "slug": "vertedouro-por-que-abre",
-   "status": "pronto"
+   "status": "revisar",
+   "voz": "gemini:Fenrir",
+   "teste": {
+    "gancho": "numero",
+    "duracao": "curto",
+    "legenda": "completa",
+    "hashtags": "nicho"
+   },
+   "motivo": [
+    "cena 3: fala cita 'turbina' e o quadro mostra só parede de concreto e um poste, sem turbina nem casa de força",
+    "pôr objeto 'turbina' na cena 3 ou trocar a fala por 'mais água do que a usina consegue aproveitar'. Cena 2: fala cita lago/reservatório e o quadro mostra só parede e céu, sem a água do reservatório",
+    "mostrar o lago na cena. Cena 9: fala cita 'barragem' e não há objeto rotulado",
+    "a parede ao fundo ajuda, mas rotular como barragem ou ajustar a fala. Cena 7: etiqueta 'PERTO DA USINA, NÃO' sem rio visível no quadro e o personagem fora da tela",
+    "mostrar rio e personagem. Cenas 2 e 3 são closes de parede quase iguais, sem o personagem."
+   ]
   }
  ],
  "ideias": [

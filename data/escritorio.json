@@ -51,7 +51,7 @@
     },
     "seg_animador": {
       "status": "ok",
-      "tarefa": "Animei 2 vídeo(s) em 3D do Segura Aí: caixa-no-corredor tapete-solto-escada "
+      "tarefa": "Animei 1 vídeo(s) em 3D do Segura Aí: barragem-monitoramento "
     },
     "seg_narrador": {
       "status": "ok",
@@ -81,16 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-19",
-      "agente": "marketing",
-      "texto": "Conferi Natal e Ano Novo, regerei os banners e não achei cupom novo."
-    },
-    {
-      "data": "2026-12-20",
-      "agente": "chefe",
-      "texto": "Coordenei a rotina: 4 notícias/tutorial, 1 análise, 2 guias e 1 atualização no ar."
-    },
     {
       "data": "2026-12-20",
       "agente": "pesquisador",
@@ -380,6 +370,16 @@
       "data": "2026-12-28",
       "agente": "atualizador",
       "texto": "Propostas de atualização"
+    },
+    {
+      "data": "2026-12-29",
+      "agente": "seg_animador",
+      "texto": "Animei 1 vídeo(s) em 3D do Segura Aí: barragem-monitoramento "
+    },
+    {
+      "data": "2026-12-29",
+      "agente": "seg_narrador",
+      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
     }
   ]
 }
