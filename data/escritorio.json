@@ -83,11 +83,6 @@
   "historico": [
     {
       "data": "2026-12-20",
-      "agente": "pesquisador",
-      "texto": "Trouxe 4 notícias e tutoriais do dia (ChatGPT com vídeo, Gemini Helium, PS6, espelhar celular) e 9 pautas novas na fila."
-    },
-    {
-      "data": "2026-12-20",
       "agente": "redator",
       "texto": "Escrevi as 4 notícias e tutorial, a análise de relógio inteligente e os guias de Mi Band Active 9 e power bank para Samsung."
     },
@@ -380,6 +375,11 @@
       "data": "2026-12-29",
       "agente": "seg_narrador",
       "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+    },
+    {
+      "data": "2026-12-29",
+      "agente": "seg_roteirista",
+      "texto": "O lote de roteiros não saiu (veja o log do Actions)"
     }
   ]
 }
