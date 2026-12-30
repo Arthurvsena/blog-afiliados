@@ -1,19 +1,9 @@
 {
-  "atualizado": "2026-12-27",
+  "atualizado": "2026-12-30",
   "fonte": "vidIQ (keyword research, perguntas em português; outliers de Shorts)",
-  "creditos_restantes": 5,
+  "creditos_restantes": 10,
   "como_ler": "volume_mensal = buscas estimadas por mês no YouTube; concorrencia 0-100 (menor = mais fácil aparecer); nota 0-100 (maior = melhor oportunidade). Prefira nota >= 60 e concorrência <= 50.",
   "palavras": [
-    {
-      "termo": "como sistematizar whatsapp business",
-      "volume_mensal": 30240,
-      "concorrencia": 17,
-      "nota": 73,
-      "crescimento_pct": null,
-      "quadro_sugerido": "fora da linha (negócio)",
-      "pesquisa": "questions: whatsapp",
-      "dia": "2026-11-08"
-    },
     {
       "termo": "como transferir conversas do whatsapp do android para iphone",
       "volume_mensal": 23352,
@@ -26,13 +16,13 @@
     },
     {
       "termo": "como conectar controle no pc",
-      "volume_mensal": 243419,
+      "volume_mensal": 224866,
       "concorrencia": 21,
-      "nota": 80,
+      "nota": 79,
       "crescimento_pct": null,
       "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: pc (2026-12-06)",
-      "dia": "2026-12-06"
+      "pesquisa": "questions: pc (2026-12-06); remedido em research BR: como conectar controle no pc (2026-12-30)",
+      "dia": "2026-12-30"
     },
     {
       "termo": "como fazer live pelo pc",
@@ -139,16 +129,6 @@
       "volume_mensal": 302382,
       "concorrencia": 49,
       "nota": 70,
-      "crescimento_pct": null,
-      "quadro_sugerido": "tutorial",
-      "pesquisa": "questions: pc (2026-12-06)",
-      "dia": "2026-12-06"
-    },
-    {
-      "termo": "como otimizar pc",
-      "volume_mensal": 200447,
-      "concorrencia": 47,
-      "nota": 69,
       "crescimento_pct": null,
       "quadro_sugerido": "tutorial",
       "pesquisa": "questions: pc (2026-12-06)",
@@ -803,9 +783,149 @@
       "quadro_sugerido": "tutorial",
       "pesquisa": "questions pt: android (2026-12-27)",
       "dia": "2026-12-27"
+    },
+    {
+      "termo": "controle para pc",
+      "volume_mensal": 246177,
+      "concorrencia": 64,
+      "nota": 63,
+      "crescimento_pct": null,
+      "quadro_sugerido": "fora (intenção de compra; guia do blog)",
+      "pesquisa": "research BR: como conectar controle no pc (2026-12-30)",
+      "dia": "2026-12-30"
+    },
+    {
+      "termo": "controle de ps4 no pc",
+      "volume_mensal": 119086,
+      "concorrencia": 41,
+      "nota": 69,
+      "crescimento_pct": null,
+      "quadro_sugerido": "tutorial (já coberto pelo roteiro de controle no PC)",
+      "pesquisa": "research BR: como conectar controle no pc (2026-12-30)",
+      "dia": "2026-12-30"
     }
   ],
   "videos_referencia": [
+    {
+      "titulo": "Por que todos os relógios smart tem luz verde?",
+      "canal": "Nunca vi 1 cientista",
+      "url": "https://www.youtube.com/shorts/V8fFQvd9E2Q",
+      "views": 505300,
+      "vph": 2600,
+      "breakout": 5.1,
+      "formato": "short",
+      "assunto": "sensor de smartwatch / como funciona",
+      "angulo": "Pergunta sobre um detalhe que todo mundo já viu no próprio pulso e explica o porquê em menos de 2 minutos.",
+      "dia": "2026-12-30"
+    },
+    {
+      "titulo": "Apenas uma empresa no planeta fabrica as máquinas de litografia ultravioleta extrema #curiosidades",
+      "canal": "EngenheiraMente",
+      "url": "https://www.youtube.com/shorts/H42nYTOxBvI",
+      "views": 234900,
+      "vph": 4.4,
+      "breakout": 103,
+      "formato": "short",
+      "assunto": "chips / monopólio industrial",
+      "angulo": "Fato de escala ('só uma empresa no mundo') como gancho para explicar a máquina por trás de todo chip.",
+      "dia": "2026-12-30"
+    },
+    {
+      "titulo": "Nem todo carro híbrido é igual...",
+      "canal": "Gaiola de Tesla - Elétrica",
+      "url": "https://www.youtube.com/shorts/D8EHRDt4KUk",
+      "views": 130200,
+      "vph": 23.5,
+      "breakout": 77,
+      "formato": "short",
+      "assunto": "carro híbrido / serviço ao consumidor",
+      "angulo": "Desfaz uma confusão de compra comum separando os tipos em categorias simples.",
+      "dia": "2026-12-30"
+    },
+    {
+      "titulo": "A Tecno está muito à frente quando o assunto é tecnologia.",
+      "canal": "Wesley Tech4",
+      "url": "https://www.youtube.com/shorts/VKZ7bs_c40I",
+      "views": 488800,
+      "vph": 44.7,
+      "breakout": 4.8,
+      "formato": "short",
+      "assunto": "câmera de celular / marca pouco conhecida",
+      "angulo": "Mostra um recurso de câmera de marca pouco conhecida que as grandes não têm.",
+      "dia": "2026-12-30"
+    },
+    {
+      "titulo": "Esse canhão dispara metal sem usar explosivo",
+      "canal": "Sanderbox",
+      "url": "https://www.youtube.com/shorts/m096y9Pt53o",
+      "views": 52000,
+      "vph": 100.3,
+      "breakout": 2.1,
+      "formato": "short",
+      "assunto": "railgun / engenharia",
+      "angulo": "Short de 25 s com uma frase de paradoxo ('sem explosivo') e o mecanismo mostrado em seguida.",
+      "dia": "2026-12-30"
+    },
+    {
+      "titulo": "Montando meu primeiro PC: peças, montagem e resultado final",
+      "canal": "Yasmin Ranzi",
+      "url": "https://www.youtube.com/watch?v=eXQjN8n1mwQ",
+      "views": 76700,
+      "vph": 36.6,
+      "breakout": 232,
+      "formato": "longo",
+      "assunto": "montar PC / primeira vez",
+      "angulo": "Jornada de iniciante do zero ao resultado, peça por peça, sem pressupor conhecimento.",
+      "dia": "2026-12-30"
+    },
+    {
+      "titulo": "GameSir G7 Pro 8K Aimlabs é o MELHOR controle do PC GAMER",
+      "canal": "Rk Play",
+      "url": "https://www.youtube.com/watch?v=_jfn22naSNc",
+      "views": 304800,
+      "vph": 370.1,
+      "breakout": 11,
+      "formato": "longo",
+      "assunto": "controle para PC",
+      "angulo": "Review de um controle específico no momento em que muita gente ganhou controle no Natal.",
+      "dia": "2026-12-30"
+    },
+    {
+      "titulo": "Como Baixar e Jogar BOMBA PATCH no PC 2027! (CONFIGURAÇÃO CONTROLE + GRÁFICOS ATUALIZADO)",
+      "canal": "Jota Player",
+      "url": "https://www.youtube.com/watch?v=Wt882_VlTn8",
+      "views": 20000,
+      "vph": 21.4,
+      "breakout": 6.3,
+      "formato": "longo",
+      "assunto": "jogo no PC + configurar controle",
+      "angulo": "Tutorial que junta baixar o jogo e configurar o controle, com o ano seguinte no título.",
+      "dia": "2026-12-30"
+    },
+    {
+      "titulo": "PCSX2 2.9 - como jogar PS2 no PC FRACO / PC FORTE / MÉDIO - Tutorial Completo e Atualizado 2026",
+      "canal": "FLASHPOINT GAMES",
+      "url": "https://www.youtube.com/watch?v=0cdkZl9LmbU",
+      "views": 50600,
+      "vph": 17.3,
+      "breakout": 4.5,
+      "formato": "longo",
+      "assunto": "emulador / nostalgia de console",
+      "angulo": "Tutorial segmentado por tipo de PC, para cada espectador achar o caso dele.",
+      "dia": "2026-12-30"
+    },
+    {
+      "titulo": "TUTORIAL FRAME PERFECT: Como Baixar, Criar Conta e Configurar o Controle (Arcade/Pad)",
+      "canal": "Marcinho30",
+      "url": "https://www.youtube.com/watch?v=O5R8SxpLUjo",
+      "views": 2100,
+      "vph": 1.2,
+      "breakout": 8.6,
+      "formato": "longo",
+      "assunto": "configurar controle em jogo de luta",
+      "angulo": "Tutorial de nicho que resolve uma dúvida única (controle no jogo) do começo ao fim.",
+      "dia": "2026-12-30"
+    },
     {
       "titulo": "📢VOCÊ TEM ALEXA NA SUA CASA? #alexa #inteligenciaartificial #tecnologia #ia #shorts",
       "canal": "Dr. Cripto",
@@ -852,18 +972,6 @@
       "formato": "short",
       "assunto": "como funciona por dentro",
       "angulo": "Objeto do dia a dia explicado por dentro em animação, canal de 6,8 mil inscritos.",
-      "dia": "2026-12-27"
-    },
-    {
-      "titulo": "Por que todos os relógios smart tem luz verde?",
-      "canal": "Nunca vi 1 cientista",
-      "url": "https://www.youtube.com/shorts/V8fFQvd9E2Q",
-      "views": 358500,
-      "vph": 4500,
-      "breakout": 3,
-      "formato": "short",
-      "assunto": "smartwatch / ciência",
-      "angulo": "Pergunta que todo dono de relógio já se fez, resposta científica em menos de 2 minutos.",
       "dia": "2026-12-27"
     },
     {
@@ -937,114 +1045,6 @@
       "assunto": "jogos clássicos no Android",
       "angulo": "Nostalgia de jogo de PC + passo a passo para rodar no celular.",
       "dia": "2026-12-27"
-    },
-    {
-      "titulo": "Quando os EUA cortaram os chips, a China não reclamou. Investiu US$ 30 bilhões...",
-      "canal": "Paulo Gala | Economista FGV",
-      "url": "https://www.youtube.com/shorts/0qqq5K9g7_c",
-      "views": 21600,
-      "vph": 962.9,
-      "breakout": 3.1,
-      "formato": "short",
-      "assunto": "chips / geopolítica",
-      "angulo": "Causa e reação em uma frase com um número grande; 8 segundos, feito para rever.",
-      "dia": "2026-12-23"
-    },
-    {
-      "titulo": "A verdade sobre AMD vs Nvidia que ninguém te conta",
-      "canal": "Síntese Tech",
-      "url": "https://www.youtube.com/shorts/uwXwrgEaXv8",
-      "views": 15300,
-      "vph": 84.7,
-      "breakout": 9.6,
-      "formato": "short",
-      "assunto": "placas de vídeo / chips",
-      "angulo": "Canal pequeno (2,6 mil inscritos) explodindo com rivalidade de marcas e promessa de bastidor.",
-      "dia": "2026-12-23"
-    },
-    {
-      "titulo": "SAMSUNG Galaxy S26 FE: um celular pra comprar e SOSSEGAR?",
-      "canal": "Gesiel Taveira",
-      "url": "https://www.youtube.com/watch?v=3co-UR2UKvs",
-      "views": 766600,
-      "vph": 3600,
-      "breakout": 6.6,
-      "formato": "longo",
-      "assunto": "celular Samsung / compra",
-      "angulo": "Pergunta de quem vai comprar no título: 'comprar e sossegar', a dúvida do fim de ano.",
-      "dia": "2026-12-23"
-    },
-    {
-      "titulo": "Removendo conta Google de celular da Samsung com Android 14, 15 ou 16 sem PC",
-      "canal": "Adamant Diferenciado",
-      "url": "https://www.youtube.com/watch?v=WAwb0mroxtA",
-      "views": 65200,
-      "vph": 38.5,
-      "breakout": 7,
-      "formato": "longo",
-      "assunto": "tutorial Samsung / conta Google",
-      "angulo": "Problema real pós-formatação com versões do Android no título; casa com 'como remover conta google' (246 mil buscas).",
-      "dia": "2026-12-23"
-    },
-    {
-      "titulo": "Melhores Celulares da SAMSUNG para comprar na BLACK FRIDAY 2026!",
-      "canal": "TUK Tips",
-      "url": "https://www.youtube.com/watch?v=T1Mn9fypMsI",
-      "views": 45400,
-      "vph": 35.7,
-      "breakout": 8.3,
-      "formato": "longo",
-      "assunto": "guia de compra Samsung",
-      "angulo": "Lista de compra presa a uma data (Black Friday); o mesmo molde serve para 'celulares para 2027'.",
-      "dia": "2026-12-23"
-    },
-    {
-      "titulo": "Drones plantam floresta na Amazônia: 180 sementes por minuto",
-      "canal": "Augusto Salomon | IA sem complicação",
-      "url": "https://www.youtube.com/shorts/zCuhllZiiGo",
-      "views": 37100,
-      "vph": 54.2,
-      "breakout": 149,
-      "formato": "short",
-      "assunto": "drones e meio ambiente",
-      "angulo": "Tecnologia aplicada a um problema brasileiro, com um número concreto no título.",
-      "dia": "2026-12-20"
-    },
-    {
-      "titulo": "Mini LED de R$700 vs OLED de R$2.700",
-      "canal": "Imports Tech!",
-      "url": "https://www.youtube.com/shorts/0yEoZzTLsCw",
-      "views": 23300,
-      "vph": 49.6,
-      "breakout": 12,
-      "formato": "short",
-      "assunto": "TVs/monitores",
-      "angulo": "Comparação lado a lado barato vs caro em 26 s, o contraste de preço é o gancho.",
-      "dia": "2026-12-20"
-    },
-    {
-      "titulo": "Nem todo carro híbrido é igual...",
-      "canal": "Gaiola de Tesla - Elétrica",
-      "url": "https://www.youtube.com/shorts/D8EHRDt4KUk",
-      "views": 77400,
-      "vph": 709.3,
-      "breakout": 15,
-      "formato": "short",
-      "assunto": "carros elétricos e híbridos",
-      "angulo": "Desfaz uma confusão comum de quem vai comprar (tipos de híbrido).",
-      "dia": "2026-12-20"
-    },
-    {
-      "titulo": "Como transferir tudo de um iPhone para outro",
-      "canal": "DougTech",
-      "url": "https://www.youtube.com/watch?v=D-qicHm_2XM",
-      "views": 7000,
-      "vph": 15,
-      "breakout": 104,
-      "formato": "longo",
-      "assunto": "tutorial iPhone",
-      "angulo": "Tutorial curto (5 min) de tarefa de fim de ano: trocar de celular sem perder nada.",
-      "dia": "2026-12-20"
     }
   ],
   "historico_consultas": [
@@ -1197,6 +1197,22 @@
     {
       "dia": "2026-12-27",
       "consulta": "outliers long pt 'tutorial android' threeMonths limit 15",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-30",
+      "consulta": "keyword_research research BR 'como conectar controle no pc'",
+      "creditos": 5,
+      "obs": "saldo 5 no início; +20 créditos diários resgatados (grátis) antes das consultas"
+    },
+    {
+      "dia": "2026-12-30",
+      "consulta": "outliers short pt 'tecnologia' thisMonth limit 15",
+      "creditos": 5
+    },
+    {
+      "dia": "2026-12-30",
+      "consulta": "outliers long pt 'tutorial controle pc' threeMonths limit 15",
       "creditos": 5
     }
   ]
