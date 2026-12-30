@@ -204,26 +204,14 @@
   },
   {
    "slug": "incendio-eletrico-agua",
-   "status": "revisar",
+   "status": "pronto",
    "voz": "gemini:Fenrir",
    "teste": {
     "gancho": "desafio",
     "duracao": "curto",
     "legenda": "completa",
     "hashtags": "casa"
-   },
-   "motivo": [
-    "cenas 1, 2 e 4: tomada e benjamim escondidos atrás do personagem",
-    "sem aparelho, fogo, balde ou poça",
-    "etiquetas apontam para o boneco",
-    "personagem em pos [1.6, 0.8] ou tomada em x -0.3 e câmera perto:benjamim com faísca",
-    "cena 3: choque não aparece (personagem de costas)",
-    "câmera de frente",
-    "cena 5: fala diz \"sai correndo\" e o personagem está deitado",
-    "cena 9: \"Fogo controlado!\" sem fogo no vídeo",
-    "capa: boneco parado na sala, quase igual à de tomada-quente-plug-derretido",
-    "capa com close do benjamim soltando faísca"
-   ]
+   }
   },
   {
    "slug": "fumaca-incendio-agachar",
