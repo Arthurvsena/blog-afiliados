@@ -1,0 +1,19 @@
+{
+ "slug": "o-servo-sem-compaixao",
+ "titulo": "Foi perdoado de uma dívida enorme… e logo sufocou quem lhe devia pouco",
+ "descricao": "Foi perdoado de uma dívida enorme… e logo sufocou quem lhe devia pouco. Mateus 18:21-35 em menos de 1 minuto.\n\n\"Não devias tu compadecer-te do teu conservo, como eu me compadeci de ti?\" (Mateus 18:33)",
+ "hashtags": ["perdao", "parabola", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Mateus 18:21-35",
+ "heroi": {"nome": "O servo perdoado", "cores": ["#8f3f5a", "#d6aa45", "#3f7a6a", "#efe3c8"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Foi perdoado de uma dívida enorme. E logo depois sufocou quem lhe devia pouco.", "cenario": "palacio", "hora": "dia", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 320, "olhar": 1, "pose": "ajoelhado"}, {"tipo": "pessoa", "variante": "rei", "x": 760, "olhar": -1}]},
+  {"fala": "Pedro perguntou quantas vezes deveria perdoar. Jesus respondeu: não sete, mas setenta vezes sete.", "cenario": "campo", "hora": "dia", "camera": "aproxima", "elementos": [{"tipo": "pessoa", "variante": "jesus", "x": 700, "olhar": -1}, {"tipo": "pessoa", "variante": "homem", "x": 340, "olhar": 1}], "texto_tela": "70 x 7", "contar": false},
+  {"fala": "E contou: um rei quis acertar contas, e um servo lhe devia dez mil talentos.", "cenario": "palacio", "hora": "dia", "camera": "afasta", "elementos": [{"tipo": "pessoa", "variante": "rei", "x": 760, "olhar": -1}, {"tipo": "heroi", "x": 320, "olhar": 1}], "texto_tela": "10.000 talentos", "contar": false},
+  {"fala": "Sem ter como pagar, o servo se prostrou diante do rei: tem paciência comigo, e eu te pagarei tudo.", "cenario": "palacio", "hora": "por_do_sol", "camera": "zoom_forte", "elementos": [{"tipo": "heroi", "x": 380, "pose": "ajoelhado", "olhar": 1}, {"tipo": "pessoa", "variante": "rei", "x": 760, "olhar": -1}]},
+  {"fala": "O rei teve compaixão e perdoou toda a dívida.", "cenario": "palacio", "hora": "amanhecer", "camera": "aproxima", "elementos": [{"tipo": "pessoa", "variante": "rei", "x": 700, "olhar": -1, "pose": "apontando"}, {"tipo": "heroi", "x": 340, "pose": "bracos_erguidos"}], "efeitos": ["luz_divina"]},
+  {"fala": "Ao sair, o servo encontrou um companheiro que lhe devia cem denários, e o sufocou: paga o que me deves!", "cenario": "cidade", "hora": "por_do_sol", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 380, "olhar": 1, "pose": "apontando"}, {"tipo": "pessoa", "variante": "homem", "x": 700, "olhar": -1, "pose": "ajoelhado"}], "texto_tela": "100 denários", "contar": false},
+  {"fala": "O rei soube. Furioso, chamou o servo e o entregou aos carcereiros, até pagar tudo.", "cenario": "prisao", "hora": "noite", "camera": "desce", "elementos": [{"tipo": "pessoa", "variante": "rei", "x": 700, "olhar": -1}, {"tipo": "heroi", "x": 340, "pose": "ajoelhado"}]},
+  {"fala": "Não devias tu compadecer-te do teu conservo, como eu me compadeci de ti?", "versiculo": true, "texto_tela": "Mateus 18:33", "cenario": "ceu", "camera": "aproxima", "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

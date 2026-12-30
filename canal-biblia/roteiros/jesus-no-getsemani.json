@@ -1,0 +1,19 @@
+{
+ "slug": "jesus-no-getsemani",
+ "titulo": "A noite mais difícil da vida de Jesus… e os amigos dele dormiram",
+ "descricao": "A noite mais difícil da vida de Jesus… e os amigos dele dormiram. Mateus 26:36-46 em menos de 1 minuto.\n\n\"Não seja como eu quero, mas como tu queres.\" (Mateus 26:39)",
+ "hashtags": ["jesus", "getsemani", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Mateus 26:36-46",
+ "heroi": {"nome": "Jesus", "cores": ["#5a3f8a", "#e0b94a", "#2f6f86", "#f3e8cc"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "A noite mais difícil da vida de Jesus. E os amigos dele dormiram.", "cenario": "jardim", "hora": "noite", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 380, "veste": "branca", "pose": "ajoelhado", "olhar": 1}, {"tipo": "multidao", "x": 800, "n": 3, "pose": "caido", "plano": "fundo"}]},
+  {"fala": "Jesus foi com os discípulos a um lugar chamado Getsêmani. Ali havia um jardim.", "cenario": "jardim", "hora": "noite", "camera": "direita", "elementos": [{"tipo": "heroi", "x": 300, "veste": "branca", "pose": "andando", "anda_ate": 420}, {"tipo": "multidao", "x": 760, "n": 5, "pose": "andando", "plano": "fundo"}]},
+  {"fala": "Disse a eles: a minha alma está profundamente triste, até a morte. Ficai aqui e vigiai comigo.", "cenario": "jardim", "hora": "noite", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 400, "veste": "branca", "olhar": 1}, {"tipo": "multidao", "x": 780, "n": 3, "plano": "fundo", "olhar": -1}]},
+  {"fala": "Foi um pouco adiante, prostrou-se com o rosto em terra e orou.", "cenario": "jardim", "hora": "noite", "camera": "desce", "elementos": [{"tipo": "heroi", "x": 540, "veste": "branca", "pose": "ajoelhado"}], "efeitos": ["luz_divina"]},
+  {"fala": "Em angústia, pediu ao Pai que afastasse dele aquele cálice. Mas entregou tudo à vontade de Deus.", "cenario": "jardim", "hora": "noite", "camera": "zoom_forte", "elementos": [{"tipo": "heroi", "x": 540, "veste": "branca", "pose": "orando"}], "efeitos": ["luz_divina"]},
+  {"fala": "Voltou e achou os discípulos dormindo. Disse a Pedro: não pudestes vigiar uma hora comigo?", "cenario": "jardim", "hora": "noite", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 340, "veste": "branca", "olhar": 1}, {"tipo": "multidao", "x": 760, "n": 3, "pose": "caido"}]},
+  {"fala": "Orou assim três vezes. Depois disse: eis que é chegada a hora.", "cenario": "jardim", "hora": "amanhecer", "camera": "afasta", "elementos": [{"tipo": "heroi", "x": 540, "veste": "branca", "pose": "bracos_erguidos"}], "efeitos": ["luz_divina"]},
+  {"fala": "Não seja como eu quero, mas como tu queres.", "versiculo": true, "texto_tela": "Mateus 26:39", "cenario": "ceu", "camera": "aproxima", "elementos": [{"tipo": "heroi", "veste": "branca", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "slug": "filipe-e-o-eunuco",
+ "titulo": "Um homem lia a Bíblia no meio do deserto… e não entendia nada",
+ "descricao": "Um homem lia a Bíblia no meio do deserto… e não entendia nada. Atos 8:26-39 em menos de 1 minuto.\n\n\"Compreendes o que vens lendo?\" (Atos 8:30)",
+ "hashtags": ["filipe", "atos", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Atos 8:26-39",
+ "heroi": {"nome": "Filipe", "cores": ["#3b6f9a", "#e6c15a", "#b4553f", "#efe3c2"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Um anjo mandou Filipe para uma estrada deserta. Lá, um homem lia a Bíblia sem entender.", "cenario": "deserto", "hora": "dia", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 260, "pose": "andando", "anda_ate": 380}, {"tipo": "pessoa", "variante": "homem", "x": 760, "pose": "sentado", "olhar": -1}, {"tipo": "camelo", "x": 900, "plano": "fundo", "olhar": -1}]},
+  {"fala": "Era um oficial da Etiópia, tesoureiro da rainha, voltando de Jerusalém para casa.", "cenario": "deserto", "hora": "dia", "camera": "direita", "elementos": [{"tipo": "pessoa", "variante": "homem", "x": 600, "pose": "sentado"}, {"tipo": "camelo", "x": 820, "olhar": 1}]},
+  {"fala": "O Espírito disse a Filipe: aproxima-te daquele carro. E Filipe correu até ele.", "cenario": "deserto", "hora": "por_do_sol", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 150, "pose": "andando", "anda_ate": 450}, {"tipo": "pessoa", "variante": "homem", "x": 760, "olhar": -1, "pose": "sentado"}], "efeitos": ["luz_divina"]},
+  {"fala": "O homem lia o profeta Isaías em voz alta. Filipe perguntou se ele entendia.", "cenario": "deserto", "hora": "dia", "camera": "zoom_forte", "elementos": [{"tipo": "heroi", "x": 380, "olhar": 1, "pose": "apontando"}, {"tipo": "pessoa", "variante": "homem", "x": 720, "olhar": -1, "pose": "sentado"}]},
+  {"fala": "Ele respondeu: como poderei entender, se alguém não me explicar? E convidou Filipe a subir.", "cenario": "deserto", "hora": "dia", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 400, "olhar": 1}, {"tipo": "pessoa", "variante": "homem", "x": 700, "olhar": -1, "pose": "sentado"}]},
+  {"fala": "Começando naquela escritura, Filipe anunciou a ele a boa notícia de Jesus.", "cenario": "deserto", "hora": "por_do_sol", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 400, "olhar": 1, "pose": "apontando"}, {"tipo": "pessoa", "variante": "homem", "x": 700, "olhar": -1, "pose": "sentado"}], "efeitos": ["luz_divina"]},
+  {"fala": "Chegando a uma água, o etíope pediu para ser batizado. E seguiu seu caminho cheio de alegria.", "cenario": "mar", "hora": "dia", "camera": "afasta", "elementos": [{"tipo": "heroi", "x": 380, "olhar": 1}, {"tipo": "pessoa", "variante": "homem", "x": 640, "olhar": -1, "pose": "bracos_erguidos"}]},
+  {"fala": "Compreendes o que vens lendo?", "versiculo": true, "texto_tela": "Atos 8:30", "cenario": "ceu", "camera": "aproxima", "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

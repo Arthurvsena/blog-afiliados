@@ -1,0 +1,19 @@
+{
+ "slug": "eliseu-e-os-exercitos-de-fogo",
+ "titulo": "Ele viu um exército inimigo e entrou em pânico… até Deus abrir seus olhos",
+ "descricao": "Ele viu um exército inimigo e entrou em pânico… até Deus abrir seus olhos. 2 Reis 6:8-17 em menos de 1 minuto.\n\n\"Não tenhas medo, porque mais são os que estão conosco do que os que estão com eles.\" (2 Reis 6:16)",
+ "hashtags": ["eliseu", "fe", "historiasdabiblia", "biblia", "shorts"],
+ "referencia": "2 Reis 6:8-17",
+ "heroi": {"nome": "Eliseu", "cores": ["#5a3d8a", "#e0b246", "#2f7f74", "#efe2c4"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "O servo acordou cercado por um exército inimigo. Então Eliseu orou: Senhor, abre os olhos dele.", "cenario": "monte", "hora": "amanhecer", "camera": "aproxima", "elementos": [{"tipo": "heroi", "variante": "idoso", "x": 380, "pose": "orando"}, {"tipo": "pessoa", "variante": "homem", "x": 700, "olhar": -1, "pose": "ajoelhado"}]},
+  {"fala": "O rei da Síria queria capturar Eliseu. Mandou cavalos, carros e um grande exército.", "cenario": "deserto", "hora": "noite", "camera": "afasta", "elementos": [{"tipo": "multidao", "x": 540, "n": 12, "variante": "soldado", "plano": "fundo"}], "tremor": true},
+  {"fala": "De manhã, o servo de Eliseu saiu e viu a cidade cercada. Ai, meu senhor, que faremos?", "cenario": "cidade", "hora": "amanhecer", "camera": "aproxima", "elementos": [{"tipo": "pessoa", "variante": "homem", "x": 640, "olhar": -1, "pose": "bracos_erguidos"}, {"tipo": "heroi", "variante": "idoso", "x": 340, "olhar": 1}, {"tipo": "multidao", "x": 900, "n": 4, "variante": "soldado", "plano": "fundo", "olhar": -1}]},
+  {"fala": "Eliseu respondeu: não tenhas medo, porque os que estão conosco são mais do que os que estão com eles.", "cenario": "cidade", "hora": "amanhecer", "camera": "zoom_forte", "elementos": [{"tipo": "heroi", "variante": "idoso", "x": 400, "olhar": 1, "pose": "apontando"}, {"tipo": "pessoa", "variante": "homem", "x": 700, "olhar": -1}]},
+  {"fala": "E orou: Senhor, abre os olhos dele para que veja.", "cenario": "cidade", "hora": "amanhecer", "camera": "aproxima", "elementos": [{"tipo": "heroi", "variante": "idoso", "x": 380, "pose": "orando"}, {"tipo": "pessoa", "variante": "homem", "x": 700, "olhar": -1}], "efeitos": ["luz_divina"]},
+  {"fala": "O Senhor abriu os olhos do moço. E ele viu o monte cheio de cavalos e carros de fogo ao redor de Eliseu.", "cenario": "monte", "hora": "amanhecer", "camera": "afasta", "elementos": [{"tipo": "heroi", "variante": "idoso", "x": 540}, {"tipo": "fogo", "x": 200, "plano": "fundo"}, {"tipo": "fogo", "x": 880, "plano": "fundo"}], "efeitos": ["fogo_do_ceu", "brasas"]},
+  {"fala": "O maior exército não era o que ele via.", "cenario": "monte", "hora": "por_do_sol", "camera": "sobe", "elementos": [{"tipo": "heroi", "variante": "idoso", "x": 540, "pose": "bracos_erguidos"}], "efeitos": ["luz_divina"]},
+  {"fala": "Não tenhas medo, porque mais são os que estão conosco do que os que estão com eles.", "versiculo": true, "texto_tela": "2 Reis 6:16", "cenario": "ceu", "camera": "aproxima", "elementos": [{"tipo": "heroi", "variante": "idoso", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

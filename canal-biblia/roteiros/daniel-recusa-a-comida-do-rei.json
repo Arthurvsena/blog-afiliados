@@ -1,0 +1,19 @@
+{
+ "slug": "daniel-recusa-a-comida-do-rei",
+ "titulo": "Quatro jovens recusaram a comida do rei… e ficaram mais fortes que todos",
+ "descricao": "Quatro jovens recusaram a comida do rei… e ficaram mais fortes que todos. Daniel 1 em menos de 1 minuto.\n\n\"Daniel propôs no seu coração não se contaminar com as iguarias do rei.\" (Daniel 1:8)",
+ "hashtags": ["daniel", "babilonia", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Daniel 1",
+ "heroi": {"nome": "Daniel", "cores": ["#2d6a4f", "#e8b84a", "#b5503a", "#f2e6c8"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Quatro jovens recusaram a comida do rei. E ficaram mais fortes que todos.", "cenario": "palacio", "hora": "dia", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 380, "olhar": 1}, {"tipo": "pessoa", "variante": "rei", "x": 760, "olhar": -1}, {"tipo": "mesa", "x": 560}]},
+  {"fala": "Daniel foi levado cativo para a Babilônia e escolhido para servir no palácio do rei.", "cenario": "palacio", "hora": "dia", "camera": "afasta", "elementos": [{"tipo": "heroi", "x": 300, "olhar": 1}, {"tipo": "pessoa", "variante": "soldado", "x": 600, "olhar": 1}, {"tipo": "pessoa", "variante": "rei", "x": 860, "olhar": -1}]},
+  {"fala": "O rei mandou dar a eles comida e vinho da sua própria mesa. Mas Daniel decidiu não se contaminar.", "cenario": "palacio", "hora": "por_do_sol", "camera": "aproxima", "elementos": [{"tipo": "mesa", "x": 700}, {"tipo": "heroi", "x": 340, "olhar": 1, "pose": "em_pe"}]},
+  {"fala": "Ele pediu ao chefe: prova os teus servos por dez dias. Que nos deem só legumes e água.", "cenario": "palacio", "hora": "dia", "camera": "zoom_forte", "elementos": [{"tipo": "heroi", "x": 340, "olhar": 1, "pose": "apontando"}, {"tipo": "pessoa", "variante": "homem", "x": 740, "olhar": -1}]},
+  {"fala": "O chefe temia o rei, mas aceitou o teste.", "cenario": "palacio", "hora": "dia", "camera": "aproxima", "elementos": [{"tipo": "pessoa", "variante": "homem", "x": 640, "olhar": -1}, {"tipo": "heroi", "x": 340, "olhar": 1}]},
+  {"fala": "Passados os dez dias, eles estavam com melhor aparência e mais robustos que todos os outros.", "cenario": "palacio", "hora": "amanhecer", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 380, "pose": "bracos_erguidos"}, {"tipo": "multidao", "x": 720, "n": 4, "variante": "soldado", "plano": "fundo"}], "texto_tela": "10 dias"},
+  {"fala": "Deus deu a esses jovens conhecimento e sabedoria. E o rei não achou ninguém igual a eles.", "cenario": "palacio", "hora": "amanhecer", "camera": "afasta", "elementos": [{"tipo": "heroi", "x": 380}, {"tipo": "pessoa", "variante": "rei", "x": 760, "olhar": -1}], "efeitos": ["luz_divina"]},
+  {"fala": "Daniel propôs no seu coração não se contaminar com as iguarias do rei.", "versiculo": true, "texto_tela": "Daniel 1:8", "cenario": "ceu", "camera": "aproxima", "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "slug": "josafa-e-a-batalha-de-louvor",
+ "titulo": "Mandaram os cantores na frente do exército… e a batalha acabou sem espada",
+ "descricao": "Mandaram os cantores na frente do exército… e a batalha acabou sem espada. 2 Crônicas 20 em menos de 1 minuto.\n\n\"Não temais, nem vos assusteis, porque a peleja não é vossa, mas de Deus.\" (2 Crônicas 20:15)",
+ "hashtags": ["josafa", "louvor", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "2 Crônicas 20",
+ "heroi": {"nome": "Josafá", "cores": ["#2c5f8a", "#d9a441", "#8a3f4a", "#efe2bf"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "O rei mandou os cantores na frente do exército. E foi assim que Judá venceu.", "cenario": "deserto", "hora": "amanhecer", "camera": "afasta", "elementos": [{"tipo": "multidao", "x": 300, "n": 7, "plano": "fundo", "pose": "bracos_erguidos"}, {"tipo": "heroi", "x": 640, "coroa": true, "pose": "bracos_erguidos"}]},
+  {"fala": "Um enorme exército marchava contra Judá. Josafá teve medo, mas buscou ao Senhor e proclamou jejum.", "cenario": "deserto", "hora": "por_do_sol", "camera": "aproxima", "elementos": [{"tipo": "multidao", "x": 800, "n": 9, "variante": "soldado", "plano": "fundo", "olhar": -1}, {"tipo": "heroi", "x": 300, "coroa": true, "pose": "ajoelhado"}], "tremor": true},
+  {"fala": "Orou: nós não sabemos o que fazer, mas os nossos olhos estão em ti.", "cenario": "templo", "hora": "dia", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 540, "coroa": true, "pose": "orando"}, {"tipo": "multidao", "x": 540, "n": 8, "plano": "fundo", "pose": "ajoelhado"}], "efeitos": ["luz_divina"]},
+  {"fala": "Então uma voz disse ao povo: não tenham medo. Fiquem parados e vejam o livramento do Senhor.", "cenario": "templo", "hora": "dia", "camera": "aproxima", "elementos": [{"tipo": "pessoa", "variante": "sacerdote", "x": 540, "olhar": 1}, {"tipo": "multidao", "x": 540, "n": 8, "plano": "fundo", "olhar": 1}], "efeitos": ["luz_divina"]},
+  {"fala": "De manhã, Josafá colocou os cantores diante do exército, louvando ao Senhor.", "cenario": "deserto", "hora": "amanhecer", "camera": "direita", "elementos": [{"tipo": "multidao", "x": 380, "n": 6, "pose": "bracos_erguidos"}, {"tipo": "heroi", "x": 700, "coroa": true}]},
+  {"fala": "Quando começaram a cantar, o Senhor pôs emboscadas contra os inimigos, e eles se destruíram uns aos outros.", "cenario": "deserto", "hora": "por_do_sol", "camera": "fixa", "elementos": [{"tipo": "multidao", "x": 760, "n": 8, "variante": "soldado", "cai_em": 0.5}], "efeitos": ["fogo_do_ceu"], "tremor": true},
+  {"fala": "Judá nem precisou lutar. Voltou a Jerusalém com alegria, cantando.", "cenario": "cidade", "hora": "dia", "camera": "afasta", "elementos": [{"tipo": "multidao", "x": 320, "n": 7, "pose": "bracos_erguidos", "plano": "fundo"}, {"tipo": "heroi", "x": 640, "coroa": true, "pose": "bracos_erguidos"}], "efeitos": ["arco_iris"]},
+  {"fala": "Não temais, nem vos assusteis, porque a peleja não é vossa, mas de Deus.", "versiculo": true, "texto_tela": "2 Crônicas 20:15", "cenario": "ceu", "camera": "aproxima", "elementos": [{"tipo": "heroi", "coroa": true, "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

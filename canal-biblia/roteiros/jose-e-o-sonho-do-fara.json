@@ -1,0 +1,19 @@
+{
+ "slug": "jose-e-o-sonho-do-fara",
+ "titulo": "De prisioneiro esquecido a governador do Egito, por causa de um sonho do rei",
+ "descricao": "De prisioneiro esquecido a governador do Egito, por causa de um sonho do rei. Gênesis 41 em menos de 1 minuto.\n\n\"Não eu; mas Deus será quem dará resposta favorável a Faraó.\" (Gênesis 41:16)",
+ "hashtags": ["jose", "egito", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Gênesis 41",
+ "heroi": {"nome": "José", "cores": ["#2f7a8f", "#e2b04a", "#a8453a", "#f1e5c4"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "De prisioneiro esquecido a governador do Egito. Tudo por causa de um sonho do rei.", "cenario": "palacio", "hora": "dia", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 320, "olhar": 1}, {"tipo": "pessoa", "variante": "farao", "x": 760, "olhar": -1}]},
+  {"fala": "O faraó sonhou com sete vacas gordas devoradas por sete vacas magras. E ninguém soube explicar.", "cenario": "palacio", "hora": "noite", "camera": "aproxima", "elementos": [{"tipo": "pessoa", "variante": "farao", "x": 540, "pose": "sentado"}, {"tipo": "ovelha", "x": 200, "n": 2, "plano": "fundo"}]},
+  {"fala": "Então o copeiro lembrou de José, que ainda estava na prisão.", "cenario": "prisao", "hora": "noite", "camera": "desce", "elementos": [{"tipo": "heroi", "x": 540, "pose": "sentado"}]},
+  {"fala": "José foi trazido às pressas. O faraó disse que ele interpretava sonhos. José respondeu: não eu, mas Deus.", "cenario": "palacio", "hora": "dia", "camera": "zoom_forte", "elementos": [{"tipo": "heroi", "x": 330, "olhar": 1, "pose": "apontando"}, {"tipo": "pessoa", "variante": "farao", "x": 760, "olhar": -1}]},
+  {"fala": "Sete anos de grande fartura virão. Depois, sete anos de fome tão grande que a fartura será esquecida.", "cenario": "campo", "hora": "dia", "camera": "afasta", "elementos": [{"tipo": "palmeira", "x": 200, "plano": "fundo"}, {"tipo": "heroi", "x": 540, "pose": "apontando"}], "texto_tela": "7 + 7 anos", "contar": false},
+  {"fala": "José aconselhou: escolha um homem sábio e guarde o grão nos anos bons.", "cenario": "palacio", "hora": "por_do_sol", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 330, "olhar": 1}, {"tipo": "pessoa", "variante": "farao", "x": 760, "olhar": -1}]},
+  {"fala": "O faraó perguntou: acharemos alguém como este, em quem está o Espírito de Deus? E o pôs sobre todo o Egito.", "cenario": "palacio", "hora": "amanhecer", "camera": "aproxima", "elementos": [{"tipo": "pessoa", "variante": "farao", "x": 700, "olhar": -1, "pose": "apontando"}, {"tipo": "heroi", "x": 340, "pose": "bracos_erguidos"}], "efeitos": ["luz_divina"]},
+  {"fala": "Não eu; mas Deus será quem dará resposta favorável a Faraó.", "versiculo": true, "texto_tela": "Gênesis 41:16", "cenario": "ceu", "camera": "aproxima", "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

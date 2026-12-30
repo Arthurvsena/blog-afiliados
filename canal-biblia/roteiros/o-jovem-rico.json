@@ -1,0 +1,19 @@
+{
+ "slug": "o-jovem-rico",
+ "titulo": "Ele tinha tudo e perguntou o que faltava… e foi embora triste",
+ "descricao": "Ele tinha tudo e perguntou o que faltava… e foi embora triste. Mateus 19:16-26 em menos de 1 minuto.\n\n\"Isto é impossível aos homens, mas para Deus tudo é possível.\" (Mateus 19:26)",
+ "hashtags": ["jovemrico", "jesus", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Mateus 19:16-26",
+ "heroi": {"nome": "O jovem rico", "cores": ["#2f5f8f", "#c9a13f", "#9a4a3a", "#f0e6cc"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Ele tinha tudo. Mesmo assim, perguntou a Jesus o que faltava. E foi embora triste.", "cenario": "cidade", "hora": "dia", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 320, "olhar": 1}, {"tipo": "pessoa", "variante": "jesus", "x": 760, "olhar": -1}]},
+  {"fala": "Um jovem chegou a Jesus: Mestre, que bem farei para ter a vida eterna?", "cenario": "cidade", "hora": "dia", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 340, "olhar": 1, "pose": "apontando"}, {"tipo": "pessoa", "variante": "jesus", "x": 760, "olhar": -1}]},
+  {"fala": "Jesus lembrou os mandamentos. O jovem disse: tudo isso eu guardei. Que me falta ainda?", "cenario": "cidade", "hora": "dia", "camera": "zoom_forte", "elementos": [{"tipo": "heroi", "x": 340, "olhar": 1}, {"tipo": "pessoa", "variante": "jesus", "x": 760, "olhar": -1}]},
+  {"fala": "Jesus respondeu: vai, vende o que tens e dá aos pobres. Terás um tesouro no céu. Depois, vem e segue-me.", "cenario": "cidade", "hora": "por_do_sol", "camera": "aproxima", "elementos": [{"tipo": "pessoa", "variante": "jesus", "x": 700, "olhar": -1, "pose": "apontando"}, {"tipo": "heroi", "x": 340, "olhar": 1}], "efeitos": ["luz_divina"]},
+  {"fala": "Ao ouvir isso, o jovem saiu triste, porque possuía muitas riquezas.", "cenario": "cidade", "hora": "por_do_sol", "camera": "direita", "elementos": [{"tipo": "heroi", "x": 540, "pose": "andando", "anda_ate": 900, "olhar": 1}, {"tipo": "pessoa", "variante": "jesus", "x": 200, "olhar": 1, "plano": "fundo"}]},
+  {"fala": "Jesus disse: é mais fácil um camelo passar pelo fundo de uma agulha do que um rico entrar no reino de Deus.", "cenario": "deserto", "hora": "dia", "camera": "afasta", "elementos": [{"tipo": "camelo", "x": 640, "olhar": -1}, {"tipo": "pessoa", "variante": "jesus", "x": 300, "olhar": 1}]},
+  {"fala": "Os discípulos ficaram espantados. Mas Jesus olhou para eles.", "cenario": "cidade", "hora": "amanhecer", "camera": "aproxima", "elementos": [{"tipo": "pessoa", "variante": "jesus", "x": 700, "olhar": -1}, {"tipo": "multidao", "x": 300, "n": 4, "plano": "fundo"}], "efeitos": ["luz_divina"]},
+  {"fala": "Isto é impossível aos homens, mas para Deus tudo é possível.", "versiculo": true, "texto_tela": "Mateus 19:26", "cenario": "ceu", "camera": "aproxima", "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

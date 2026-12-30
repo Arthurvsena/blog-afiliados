@@ -1,0 +1,19 @@
+{
+ "slug": "o-endemoninhado-geraseno",
+ "titulo": "Ninguém conseguia dominá-lo, nem com correntes… até Jesus chegar",
+ "descricao": "Ninguém conseguia dominá-lo, nem com correntes… até Jesus chegar. Marcos 5:1-20 em menos de 1 minuto.\n\n\"Vai para tua casa, para os teus, e anuncia-lhes quanto o Senhor te fez.\" (Marcos 5:19)",
+ "hashtags": ["jesus", "libertacao", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Marcos 5:1-20",
+ "heroi": {"nome": "O homem de Gerasa", "cores": ["#b0503a", "#3f7fa0", "#e2bb55", "#f0e5c8"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Ninguém conseguia dominá-lo, nem com correntes. Até que Jesus chegou.", "cenario": "monte", "hora": "noite", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 700, "pose": "bracos_erguidos"}, {"tipo": "pessoa", "variante": "jesus", "x": 260, "olhar": 1}], "tremor": true},
+  {"fala": "Jesus atravessou o mar e chegou à terra dos gerasenos. Um homem possuído por espírito imundo veio ao encontro dele.", "cenario": "mar", "hora": "por_do_sol", "camera": "direita", "elementos": [{"tipo": "barco", "x": 300}, {"tipo": "heroi", "x": 760, "olhar": -1, "pose": "andando"}]},
+  {"fala": "Vivia nos túmulos, gritando dia e noite e ferindo-se com pedras. Ninguém conseguia dominá-lo.", "cenario": "monte", "hora": "noite", "camera": "aproxima", "elementos": [{"tipo": "tumulo", "x": 300, "plano": "fundo"}, {"tipo": "heroi", "x": 640, "pose": "ajoelhado"}], "tremor": true},
+  {"fala": "Ao ver Jesus, correu e se prostrou. Jesus mandou: espírito imundo, sai desse homem!", "cenario": "monte", "hora": "por_do_sol", "camera": "zoom_forte", "elementos": [{"tipo": "pessoa", "variante": "jesus", "x": 340, "olhar": 1}, {"tipo": "heroi", "x": 740, "olhar": -1, "pose": "ajoelhado"}], "efeitos": ["luz_divina"]},
+  {"fala": "Os espíritos pediram para entrar numa manada de porcos. Jesus permitiu, e a manada se lançou no mar.", "cenario": "monte", "hora": "por_do_sol", "camera": "afasta", "elementos": [{"tipo": "porco", "x": 760, "n": 6, "olhar": 1}], "efeitos": ["luz_divina"]},
+  {"fala": "O povo veio ver e achou o homem sentado, vestido e em perfeito juízo.", "cenario": "campo", "hora": "dia", "camera": "aproxima", "elementos": [{"tipo": "heroi", "x": 520, "pose": "sentado"}, {"tipo": "multidao", "x": 800, "n": 5, "plano": "fundo", "olhar": -1}]},
+  {"fala": "Ele quis ir com Jesus. Mas Jesus o mandou de volta para sua gente.", "cenario": "mar", "hora": "dia", "camera": "direita", "elementos": [{"tipo": "barco", "x": 700}, {"tipo": "heroi", "x": 300, "olhar": 1, "pose": "apontando"}]},
+  {"fala": "Vai para tua casa, para os teus, e anuncia-lhes quanto o Senhor te fez.", "versiculo": true, "texto_tela": "Marcos 5:19", "cenario": "ceu", "camera": "aproxima", "elementos": [{"tipo": "heroi", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

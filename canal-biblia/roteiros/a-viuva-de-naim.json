@@ -1,0 +1,19 @@
+{
+ "slug": "a-viuva-de-naim",
+ "titulo": "Era o enterro do único filho dela… até que Jesus tocou no caixão",
+ "descricao": "Era o enterro do único filho dela… até que Jesus tocou no caixão. Lucas 7:11-17 em menos de 1 minuto.\n\n\"Todos ficaram com medo e glorificavam a Deus: Deus visitou o seu povo.\" (Lucas 7:16)",
+ "hashtags": ["naim", "viuva", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Lucas 7:11-17",
+ "heroi": {"nome": "A viúva de Naim", "cores": ["#6a4a8a", "#d4a84a", "#3f7a7a", "#efe4cc"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Era o enterro do único filho de uma viúva. E então Jesus tocou no caixão.", "cenario": "cidade", "hora": "dia", "camera": "aproxima", "elementos": [{"tipo": "heroi", "variante": "mulher", "x": 400, "pose": "ajoelhado"}, {"tipo": "pessoa", "variante": "jesus", "x": 780, "olhar": -1}]},
+  {"fala": "Na cidade de Naim, uma mulher que já era viúva perdeu o filho. O único que tinha.", "cenario": "cidade", "hora": "por_do_sol", "camera": "aproxima", "elementos": [{"tipo": "heroi", "variante": "mulher", "x": 540, "pose": "ajoelhado"}]},
+  {"fala": "Uma grande multidão a acompanhava, e levavam o rapaz para ser sepultado.", "cenario": "cidade", "hora": "por_do_sol", "camera": "direita", "elementos": [{"tipo": "multidao", "x": 360, "n": 8, "pose": "andando", "anda_ate": 480}, {"tipo": "heroi", "variante": "mulher", "x": 700, "pose": "andando"}]},
+  {"fala": "Jesus a viu, teve compaixão e disse: não chores.", "cenario": "cidade", "hora": "por_do_sol", "camera": "zoom_forte", "elementos": [{"tipo": "pessoa", "variante": "jesus", "x": 360, "olhar": 1}, {"tipo": "heroi", "variante": "mulher", "x": 740, "olhar": -1}], "efeitos": ["luz_divina"]},
+  {"fala": "Então tocou no caixão, e os que o levavam pararam.", "cenario": "cidade", "hora": "por_do_sol", "camera": "aproxima", "elementos": [{"tipo": "pessoa", "variante": "jesus", "x": 440, "olhar": 1}, {"tipo": "mesa", "x": 700}]},
+  {"fala": "E disse: jovem, eu te mando: levanta-te! O morto sentou-se e começou a falar.", "cenario": "cidade", "hora": "amanhecer", "camera": "sobe", "elementos": [{"tipo": "pessoa", "variante": "jesus", "x": 360, "olhar": 1}, {"tipo": "pessoa", "variante": "homem", "x": 700, "pose": "sentado"}], "efeitos": ["luz_divina"]},
+  {"fala": "E Jesus o entregou à sua mãe.", "cenario": "cidade", "hora": "dia", "camera": "afasta", "elementos": [{"tipo": "heroi", "variante": "mulher", "x": 520, "pose": "abraco"}, {"tipo": "pessoa", "variante": "homem", "x": 650}], "efeitos": ["luz_divina"]},
+  {"fala": "Todos ficaram com medo e glorificavam a Deus: Deus visitou o seu povo.", "versiculo": true, "texto_tela": "Lucas 7:16", "cenario": "ceu", "camera": "aproxima", "elementos": [{"tipo": "heroi", "variante": "mulher", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}

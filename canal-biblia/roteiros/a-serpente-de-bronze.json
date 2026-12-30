@@ -1,0 +1,19 @@
+{
+ "slug": "a-serpente-de-bronze",
+ "titulo": "Serpentes venenosas atacavam o povo… e a cura era só olhar",
+ "descricao": "Serpentes venenosas atacavam o povo… e a cura era só olhar. Números 21:4-9 em menos de 1 minuto.\n\n\"Todo mordido que olhar para ela viverá.\" (Números 21:8)",
+ "hashtags": ["moises", "deserto", "historiasdabiblia", "biblia", "fe", "shorts"],
+ "referencia": "Números 21:4-9",
+ "heroi": {"nome": "Moisés", "cores": ["#7a5a2e", "#d8a94a", "#3f6f6a", "#a23f3a"]},
+ "estilo_voz": "contador de histórias bíblicas brasileiro, sotaque do Brasil, voz grave, calorosa e emocionante, ritmo de Shorts (cerca de 150 palavras por minuto), com pausas dramáticas nas viradas da história",
+ "cenas": [
+  {"fala": "Serpentes venenosas atacavam o povo. E a cura era só olhar.", "cenario": "deserto", "hora": "por_do_sol", "camera": "aproxima", "elementos": [{"tipo": "cobra", "x": 300}, {"tipo": "multidao", "x": 760, "n": 6, "pose": "caido"}]},
+  {"fala": "No deserto, o povo se cansou do caminho e falou contra Deus e contra Moisés.", "cenario": "deserto", "hora": "dia", "camera": "aproxima", "elementos": [{"tipo": "heroi", "variante": "idoso", "x": 300, "pose": "andando", "olhar": 1}, {"tipo": "multidao", "x": 760, "n": 8, "pose": "apontando", "olhar": -1}]},
+  {"fala": "Então o Senhor enviou serpentes venenosas, que mordiam o povo. E muitos morreram.", "cenario": "deserto", "hora": "noite", "camera": "zoom_forte", "elementos": [{"tipo": "cobra", "x": 260}, {"tipo": "cobra", "x": 800, "olhar": -1}, {"tipo": "multidao", "x": 540, "n": 5, "pose": "caido", "plano": "fundo"}], "tremor": true},
+  {"fala": "O povo reconheceu: pecamos. Peçam ao Senhor que tire de nós as serpentes.", "cenario": "deserto", "hora": "noite", "camera": "aproxima", "elementos": [{"tipo": "multidao", "x": 700, "n": 6, "pose": "ajoelhado"}, {"tipo": "heroi", "variante": "idoso", "x": 300, "pose": "orando"}]},
+  {"fala": "Moisés orou. E Deus mandou: faça uma serpente e coloque-a sobre uma haste.", "cenario": "deserto", "hora": "amanhecer", "camera": "aproxima", "elementos": [{"tipo": "heroi", "variante": "idoso", "x": 540, "pose": "orando"}], "efeitos": ["luz_divina"]},
+  {"fala": "Moisés fez uma serpente de bronze e a pôs sobre a haste.", "cenario": "deserto", "hora": "amanhecer", "camera": "sobe", "elementos": [{"tipo": "heroi", "variante": "idoso", "x": 300, "pose": "apontando", "olhar": 1}, {"tipo": "cobra", "x": 700, "dy": -200, "escala": 1.2}], "efeitos": ["luz_divina"]},
+  {"fala": "Quem fosse mordido e olhasse para ela, vivia.", "cenario": "deserto", "hora": "dia", "camera": "afasta", "elementos": [{"tipo": "multidao", "x": 300, "n": 6, "pose": "bracos_erguidos"}, {"tipo": "cobra", "x": 800, "dy": -200, "escala": 1.2}], "efeitos": ["luz_divina"]},
+  {"fala": "Todo mordido que olhar para ela viverá.", "versiculo": true, "texto_tela": "Números 21:8", "cenario": "ceu", "camera": "aproxima", "elementos": [{"tipo": "heroi", "variante": "idoso", "plano": "fundo", "x": 540, "dy": 260, "escala": 1.4, "pose": "bracos_erguidos"}]}
+ ]
+}
