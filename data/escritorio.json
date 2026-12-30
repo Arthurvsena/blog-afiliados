@@ -50,12 +50,12 @@
       "tarefa": "Resumo: sem leitura nova desde 14/12; medição depende do dono (Cloudflare e sub-ID)."
     },
     "seg_animador": {
-      "status": "ok",
-      "tarefa": "Animei 1 vídeo(s) em 3D do Segura Aí: barragem-monitoramento "
+      "status": "erro",
+      "tarefa": "Não consegui montar o vídeo hoje (veja o log do Actions)"
     },
     "seg_narrador": {
-      "status": "ok",
-      "tarefa": "Narrei com a voz do Gemini e mixei efeitos e trilha"
+      "status": "ocioso",
+      "tarefa": "Sem vídeo para narrar hoje"
     },
     "seg_roteirista": {
       "status": "erro",
@@ -81,11 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-20",
-      "agente": "viral",
-      "texto": "Dei nota viral às pautas e escrevi os textos de redes dos 7 posts."
-    },
     {
       "data": "2026-12-20",
       "agente": "atualizador",
@@ -380,6 +375,11 @@
       "data": "2026-12-29",
       "agente": "atualizador",
       "texto": "Game Pass x PS Plus reescrito."
+    },
+    {
+      "data": "2026-12-30",
+      "agente": "seg_animador",
+      "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
     }
   ]
 }
