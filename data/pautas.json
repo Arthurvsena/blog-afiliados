@@ -11817,9 +11817,10 @@
     "tipo": "analise",
     "produtos_necessarios": 0,
     "motivo": "Termo no Google e no ML; post de notícia existente não responde a dúvida de compra",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-24",
-    "viral": 3
+    "viral": 3,
+    "post": "chatgpt-pro-vale-a-pena-assinar"
   },
   {
     "id": "como-configurar-iphone-novo-primeira-vez",
@@ -12273,9 +12274,11 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Dúvida recorrente de quem ganha celular novo; cauda longa sem post nosso.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-26",
-    "prioridade": "alta"
+    "prioridade": "alta",
+    "viral": 4,
+    "post": "como-fazer-outro-instagram-no-mesmo-celular"
   },
   {
     "id": "analise-vale-a-pena-desbloquear-ps5",
@@ -12593,7 +12596,7 @@
     ],
     "tipo": "noticia",
     "produtos_necessarios": 0,
-    "motivo": "AGENDADA: a Sony revela os jogos Essential em 30/12 (segundo Critical Hits). NÃO escrever antes: só publicar com a lista oficial do PlayStation Blog em mãos e a data de resgate. Linkar ao post ps-plus-extra-janeiro-2027-resident-evil-village-like-a-dragon-saem-19-janeiro e ao xbox-game-pass-ou-ps-plus-qual-assinar (Game Pass x PS Plus tem 198 impressões, pos. 11). Confirmar o termo em palavras.json antes (não achei).",
+    "motivo": "AGENDADA: a Sony revela os jogos Essential em 30/12 (segundo Critical Hits). NÃO escrever antes: só publicar com a lista oficial do PlayStation Blog em mãos e a data de resgate. Linkar ao post ps-plus-extra-janeiro-2027-resident-evil-village-like-a-dragon-saem-19-janeiro e ao xbox-game-pass-ou-ps-plus-qual-assinar (Game Pass x PS Plus tem 198 impressões, pos. 11). Confirmar o termo em palavras.json antes (não achei). Reconfirmado 30/12: lista Essential ainda não publicada nas buscas; manter e só escrever com o PlayStation Blog.",
     "prioridade": "hoje",
     "status": "pendente",
     "criada": "2026-12-28",
@@ -12713,8 +12716,10 @@
     ],
     "motivo": "Termo Google+ML sem post; em dezembro o ar-condicionado está em uso máximo. Explicar corrente (16 A e 20 A) e por que modelos de 10 A não servem. Linkar tomada-inteligente-16a-ou-20a-qual-escolher e alexa-compativel-ar-condicionado-como-controlar. Produtos 2 a 3 no máximo.",
     "prioridade": "media",
-    "status": "pendente",
-    "criada": "2026-12-28"
+    "status": "publicada",
+    "criada": "2026-12-28",
+    "viral": 3,
+    "post": "tomada-inteligente-ar-condicionado-qual-escolher"
   },
   {
     "id": "headset-gamer-jbl-quantum-100m2-vale-a-pena",
@@ -12738,8 +12743,10 @@
     ],
     "motivo": "Termos de marca com Google+ML e nenhum post de JBL gamer (os de headset são Havit, Redragon, PS5, PC). Review a partir dos dados do CSV, sem afirmar teste pessoal. Linkar melhores-headsets-gamer-pc-ate-200.",
     "prioridade": "media",
-    "status": "pendente",
-    "criada": "2026-12-28"
+    "status": "publicada",
+    "criada": "2026-12-28",
+    "viral": 2,
+    "post": "headset-gamer-jbl-quantum-100m2-vale-a-pena"
   },
   {
     "id": "cabo-usb-c-qual-comprar-hub",
@@ -12903,5 +12910,61 @@
     "criada": "2026-12-29",
     "viral": 3,
     "post": "windows-11-driver-nvme-nativo-ssd-mais-rapido-quando-chega"
+  },
+  {
+    "id": "openai-voyager-gpt-ada-programa-acesso-restrito-o-que-e",
+    "titulo": "OpenAI lança o Voyager: o que é o GPT-Ada e por que você não pode usar",
+    "palavra_chave": "openai voyager gpt-ada",
+    "editoria": "inteligencia-artificial",
+    "tipo": "noticia",
+    "fontes": [
+      {
+        "nome": "OpenAI: Voyager",
+        "url": "https://openai.com/index/voyager/"
+      },
+      {
+        "nome": "Olhar Digital",
+        "url": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/openai-libera-acesso-a-modelos-avancados-pelo-programa-voyager/"
+      },
+      {
+        "nome": "Bloomberg Línea",
+        "url": "https://www.bloomberglinea.com.br/tech/openai-dara-acesso-antecipado-a-novos-modelos-de-ia-a-empresas-selecionadas/"
+      }
+    ],
+    "produtos_necessarios": 0,
+    "motivo": "Anunciado em 21/12: programa por convite, GPT-Ada via Codex/API/parceiros, sem data nem preço públicos (preço não divulgado). Ressalva: não acessível a usuários comuns do ChatGPT; lista de parceiros diverge entre fontes, citar só os da OpenAI. Linkar a openai-gpt-6-cyber-acesso-restrito-seguranca-daybreak e google-gemini-4-carbon-acesso-restrito.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-30",
+    "viral": 3,
+    "post": "openai-voyager-gpt-ada-programa-acesso-restrito-o-que-e"
+  },
+  {
+    "id": "ces-2027-o-que-esperar-samsung-first-look-notebooks-ia",
+    "titulo": "CES 2027 começa em 6 de janeiro: o que esperar de celulares, notebooks e IA",
+    "palavra_chave": "ces 2027",
+    "editoria": "tecnologia",
+    "tipo": "noticia",
+    "fontes": [
+      {
+        "nome": "Engadget",
+        "url": "https://engadget.com/2348055/what-to-expect-at-ces-2027"
+      },
+      {
+        "nome": "Android Authority",
+        "url": "https://androidauthority.com/ces-2027-what-to-expect-3748244"
+      },
+      {
+        "nome": "Micro Center",
+        "url": "https://www.microcenter.com/site/mc-news/article/ces-2027-preview-what-to-expect.aspx"
+      }
+    ],
+    "produtos_necessarios": 0,
+    "motivo": "Feira de 6 a 9/01 em Las Vegas (60 anos); Samsung 'The First Look 2027' em 4/01 (5/01 0h em Brasília), conferir no site da Samsung antes de cravar. Tudo é expectativa, não anúncio: rotular como previsão. Linkar motorola-razr-flex-27-ces-6-janeiro-teaser-o-que-se-sabe.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2026-12-30",
+    "viral": 4,
+    "post": "ces-2027-o-que-esperar-samsung-first-look-notebooks-ia"
   }
 ]

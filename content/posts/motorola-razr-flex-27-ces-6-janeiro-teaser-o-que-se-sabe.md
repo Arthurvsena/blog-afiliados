@@ -68,6 +68,8 @@ Na minha leitura, vale esperar só quem já queria um dobrável da Motorola. Se 
 
 A dica é simples: espere o dia 6 e só tire a carteira do bolso quando a Motorola disser quanto custa aqui.
 
+Veja também o panorama da feira em [CES 2027: o que esperar](/posts/ces-2027-o-que-esperar-samsung-first-look-notebooks-ia/).
+
 :::veredito
 Espere o dia 6 e só considere comprar quando a Motorola der o preço no Brasil.
 :::

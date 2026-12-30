@@ -69,6 +69,8 @@ O pulo do gato é abrir a tela de Uso nas primeiras semanas e ver quanto você g
 
 Para comparar assistentes antes de pagar, veja [ChatGPT ou Gemini: qual o melhor](/posts/chatgpt-ou-gemini-qual-o-melhor/). Outras mudanças no app: [voz avançada sai em 11 de dezembro](/posts/chatgpt-voz-avancada-padrao-saem-11-dezembro-live-voice/) e [fim do ChatGPT Classic](/posts/chatgpt-classic-fim-30-janeiro-2027-app-desktop/).
 
+Quer saber se compensa pagar mais? Veja [ChatGPT Pro: vale a pena assinar](/posts/chatgpt-pro-vale-a-pena-assinar/).
+
 :::veredito
 Até a OpenAI publicar os números, não contrate nada por susto.
 :::

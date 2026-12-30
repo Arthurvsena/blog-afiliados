@@ -1,13 +1,13 @@
 ---
-titulo: "Review celular Samsung Galaxy A07: vale a pena? Sem NFC"
+titulo: "Review celular Samsung Galaxy A07: vale a pena? 4G ou 5G"
 slug: galaxy-a07-vale-a-pena-review
-descricao: "Review celular Samsung Galaxy A07: vale se você quer básico que dure, com 6 anos de atualizações e bateria de 5.000 mAh. Sem NFC."
+descricao: "Review celular Samsung Galaxy A07: 6 anos de atualizações e bateria de 5.000 mAh, mas sem NFC. Veja a ficha, 4 GB ou 8 GB e a diferença para o A07 5G."
 palavra_chave: "review celular samsung galaxy a07"
 produtos: [samsung-ep-ta800-25w]
 editoria: analises
 tipo: analise
 publicado: 2026-11-19 10:00
-atualizado: 2026-12-16
+atualizado: 2026-12-30
 fontes:
   - nome: "Samsung Brasil (página do Galaxy A07)"
     url: "https://shop.samsung.com/br/galaxy-a07/p"
@@ -15,6 +15,8 @@ fontes:
     url: "https://tecnoblog.net/noticias/samsung-traz-galaxy-a17-e-a07-ao-brasil-estes-sao-os-precos/"
   - nome: "TechTudo: Galaxy A07 é bom?"
     url: "https://www.techtudo.com.br/guia/2026/04/galaxy-a07-e-bom-veja-pros-contras-e-analise-completa-edmobile.ghtml"
+  - nome: "Samsung Newsroom Brasil: Galaxy A07 5G"
+    url: "https://news.samsung.com/br/samsung-apresenta-galaxy-a07-5g-no-brasil"
   - nome: "Tecnoblog: Galaxy A07 5G no Brasil"
     url: "https://tecnoblog.net/noticias/samsung-finalmente-lanca-galaxy-a07-5g-no-brasil-veja-recursos-e-preco/"
 tags: ["Samsung", "Galaxy A07", "celular barato", "celular de entrada"]
@@ -27,8 +29,14 @@ faq:
     resposta: "A versão original, de setembro de 2025, é 4G. O A07 5G chegou depois, em maio de 2026, segundo o Tecnoblog."
   - pergunta: "Quantos anos de atualização o Galaxy A07 recebe?"
     resposta: "Até 6 atualizações do Android e 6 anos de patches de segurança, segundo a Samsung."
+  - pergunta: "O Galaxy A07 vale a pena em 2026?"
+    resposta: "Vale para uso básico (WhatsApp, vídeo, mapas) e para quem quer suporte longo de software. Não vale se você paga por aproximação, joga pesado ou quer câmera forte."
+  - pergunta: "Qual a diferença entre o Galaxy A07 4G e o A07 5G?"
+    resposta: "O 4G usa o Helio G99 e bateria de 5.000 mAh. O 5G, lançado em maio de 2026, usa o Dimensity 6300, tem bateria de 6.000 mAh e tela de até 120 Hz, segundo o Tecnoblog. Confirme o NFC na página do anúncio, porque não encontrei confirmação."
+  - pergunta: "Galaxy A07 de 4 GB ou de 8 GB de RAM?"
+    resposta: "Para mensagem e vídeo, 4 GB resolve. Se a diferença de preço for pequena, 8 GB tende a envelhecer melhor e engasga menos com vários apps abertos."
   - pergunta: "Quanto custa o Galaxy A07?"
-    resposta: "O preço varia bastante entre lojas e promoções, então confira o valor atual antes de comprar. Compare a versão de 4 GB e a de 8 GB de RAM."
+    resposta: "O preço varia bastante entre lojas e promoções, então confira o valor atual antes de comprar. Compare as versões de 4 GB e 8 GB e desconfie de preço muito abaixo do normal."
 imagem:
   arquivo: galaxy-a07-vale-a-pena-review.jpg
   credito: Divulgação/Samsung
@@ -36,7 +44,7 @@ imagem:
   fonte: https://shop.samsung.com/br/galaxy-a07/p
 ---
 
-O Galaxy A07 vale a pena? Vale se você quer um celular barato, com bateria que dura e suporte de software longo da Samsung. Não vale se você paga tudo por aproximação, joga pesado ou tira muita foto. Nesta review do celular Samsung Galaxy A07, você vê a ficha, os pontos fracos e qual versão escolher.
+O Galaxy A07 vale a pena? Vale se você quer um celular barato, com bateria para o dia todo e 6 anos de atualizações da Samsung, coisa rara nessa faixa. Não vale se você paga tudo por aproximação (ele não tem NFC), joga pesado ou tira muita foto. Nesta review do celular Samsung Galaxy A07, você vê a ficha, os pontos fracos, a escolha entre 4 GB e 8 GB de RAM e a diferença para o A07 5G, que chegou em 2026.
 
 Esta análise parte da ficha técnica e do que a imprensa e os compradores relatam. Eu não testei o aparelho.
 
@@ -121,7 +129,7 @@ Se a diferença de preço entre as duas versões for pequena, a de 8 GB e 256 GB
 
 O TechTudo compara a bateria do A07 com a do Galaxy A17 e do Galaxy A26, que a perderam no teste do GSMArena. Se o orçamento esticar, vale olhar esses dois, e o A07 5G, se 5G pesar para você.
 
-Antes de comprar na Black Friday, leia [como não cair em preço falso](/posts/black-friday-2026-eletronicos-como-nao-cair-em-preco-falso/) e veja como anda o [Galaxy S26 em oferta](/posts/galaxy-s26-oferta-mais-barato-que-iphone-17-antes-da-black-friday/).
+Antes de fechar a compra, leia [como não cair em preço falso](/posts/black-friday-2026-eletronicos-como-nao-cair-em-preco-falso/) e veja como anda o [Galaxy S26 em oferta](/posts/galaxy-s26-oferta-mais-barato-que-iphone-17-antes-da-black-friday/).
 
 Se o teto é maior, veja os [celulares até R$ 2.000 para olhar](/posts/celular-ate-2000-reais-black-friday-2026-modelos-para-olhar/) e o [Galaxy A57 e as faixas de preço](/posts/galaxy-a57-black-friday-2026-quanto-pagar-faixas-de-preco/). Para comparar com outra marca, veja [qual celular barato da Motorola comprar](/posts/motorola-lancamento-barato-qual-celular-comprar/).
 

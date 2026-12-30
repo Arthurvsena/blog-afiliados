@@ -100,6 +100,8 @@ Anote o e-mail de recuperação da conta nova em um lugar seguro e, assim que pu
 
 Na minha leitura, vale ter duas contas: uma para o que importa (banco, trabalho, loja) e outra para cadastro em site e promoção. Quando o spam chegar, ele cai só na segunda.
 
+Precisa de uma segunda conta de rede social? Veja [como fazer outro Instagram no mesmo celular](/posts/como-fazer-outro-instagram-no-mesmo-celular/).
+
 :::dica
 Anote o e-mail de recuperação da conta nova e ative a verificação em duas etapas.
 :::

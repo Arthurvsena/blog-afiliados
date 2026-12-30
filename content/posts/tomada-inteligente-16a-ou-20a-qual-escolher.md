@@ -6,9 +6,9 @@ palavra_chave: "tomada inteligente 16a ou 20a"
 palavras_secundarias: ["qual a melhor tomada inteligente para ar condicionado", "tomada inteligente ar condicionado", "tomada inteligente 20a", "tomada inteligente bivolt"]
 subnicho: casa-inteligente
 tipo: guia
-produtos: [tplink-tapo-p110]
+produtos: [tplink-tapo-p110, positivo-smart-plug-max-16a, novadigital-tomada-20a-t20mc]
 publicado: 2026-11-15
-atualizado: 2026-11-15
+atualizado: 2026-12-30
 capa_frase: "1.500 W em 127 V = 12 A"
 compartilhar: "Aparelho de 1.500 W em 127 V puxa cerca de 12 A, mais que tomada inteligente de 10 A aguenta. Veja a conta."
 faq:
@@ -32,7 +32,7 @@ Tomada inteligente 16A ou 20A: para ar-condicionado, qualquer uma das duas é ma
 
 Um aparelho de 1.500 W em 127 V já puxa cerca de 12 A, mais do que uma tomada de 10 A deve levar. Quem decide é a etiqueta do aparelho, não a embalagem da tomada.
 
-Se você quer só a resposta: para ar-condicionado, só 16 A ou 20 A com aval do fabricante (ainda não temos modelo assim no catálogo). Para abajur, ventilador e roteador, a de 10 A resolve, como a {{link:tplink-tapo-p110|Tapo P110}}.
+Se você quer só a resposta: para ar-condicionado, só 16 A ou 20 A com aval do fabricante. No catálogo, há a {{link:positivo-smart-plug-max-16a|Positivo Smart Plug Max 16 A}} e a {{link:novadigital-tomada-20a-t20mc|Novadigital 20 A de embutir}}. Para abajur, ventilador e roteador, a de 10 A resolve, como a {{link:tplink-tapo-p110|Tapo P110}}.
 
 ## Tomada inteligente 16A ou 20A: o que muda
 
@@ -68,7 +68,7 @@ Uma tomada de 16 A ou 20 A não vira automaticamente "compatível com ar-condici
 
 Se o plano é automatizar abajur, ventilador pequeno, roteador ou carregador, a de 10 A resolve, e não custa o preço de uma de 20 A. Com a regra do uso contínuo: a Tapo recomenda manter a carga em até 80% do máximo.
 
-Hoje, no nosso catálogo, a única tomada inteligente que temos cadastrada é de 10 A, a Tapo P110. Não temos modelo de 16 A nem de 20 A, e prefiro dizer isso a fingir que a P110 serve para ar-condicionado. Não serve.
+A Tapo P110 é de 10 A e não serve para ar-condicionado. Para carga maior, o catálogo tem dois modelos, que comparo mais abaixo.
 
 {{produto:tplink-tapo-p110}}
 
@@ -84,6 +84,18 @@ Pela ficha, ela tem Wi-Fi, 10 A bivolt e padrão brasileiro de 3 pinos. A nota �
 - Você quer ligar ar-condicionado, geladeira ou máquina de lavar
 - Precisa de pino grosso de 20 A
 :::
+
+## Tomada inteligente de 16 A e de 20 A do catálogo
+
+{{produto:positivo-smart-plug-max-16a}}
+
+A Positivo Smart Plug Max tem 16 A, é bivolt (127/220 V), funciona com Alexa e Google Assistente e segue o padrão NBR 14136, segundo a ficha. Nota 4,9 em 1.013 avaliações.
+
+{{produto:novadigital-tomada-20a-t20mc}}
+
+A Novadigital T20MC é de **embutir**: vai na caixinha da parede, no lugar da tomada, e não é de plugar. Tem 20 A, funciona com Alexa e Google, usa os apps Smart Life e Tuya e é bivolt e homologada pela Anatel. Nota 4,9 em 1.523 avaliações. Como mexe na instalação, chame um eletricista.
+
+Atenção: a ficha do catálogo não diz que nenhuma das duas aceita carga de motor. Antes de ligar um ar-condicionado, confirme isso no manual ou no anúncio do fabricante. Se não constar, não use.
 
 ## Como escolher sem errar
 
@@ -117,7 +129,7 @@ Quer entender o básico antes? Leia [tomada inteligente: vale a pena e como func
 ## Qual comprar?
 
 - Se você quer automatizar abajur, ventilador, roteador ou carregador, vá de {{link:tplink-tapo-p110|ver a Tapo P110}}.
-- Se o alvo é ar-condicionado, geladeira ou máquina de lavar, não use a P110: procure 16 A ou 20 A com aval do fabricante para carga de motor, ou o Wi-Fi do próprio aparelho.
+- Se o alvo é ar-condicionado, geladeira ou máquina de lavar, não use a P110. Veja a {{link:positivo-smart-plug-max-16a|Positivo de 16 A}} (de plugar) ou a {{link:novadigital-tomada-20a-t20mc|Novadigital de 20 A}} (de embutir), só se o fabricante aceitar carga de motor, ou use o Wi-Fi do próprio aparelho.
 
 ## Veredito
 
@@ -130,3 +142,5 @@ Ar-condicionado pede 16 A ou 20 A e aval do fabricante. Para abajur e roteador, 
 ## Para decidir
 
 Quer comparar modelos compatíveis com a Alexa lado a lado? Veja as [3 tomadas inteligentes compatíveis com Alexa](/posts/melhores-tomadas-inteligentes-alexa/).
+
+Para o caso específico do split, leia [tomada inteligente para ar-condicionado: qual aguenta](/posts/tomada-inteligente-ar-condicionado-qual-escolher/).

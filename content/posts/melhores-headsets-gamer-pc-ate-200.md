@@ -169,6 +169,8 @@ Todos usam P3 de 3,5 mm. Veja no seu PC se a entrada é dupla ou única antes de
 
 **O Redragon tem cabo removível?** Sim, o Zeus Lite tem cabo desmontável de 1,8 m.
 
+Review individual: [headset gamer JBL Quantum 100M2](/posts/headset-gamer-jbl-quantum-100m2-vale-a-pena/).
+
 :::veredito
 Para PC, o Havit H2002d é o mais tranquilo. Se o jogo é tiro, o HyperX Cloud Stinger 2 justifica o extra, e o Zeus Lite é o melhor para quem quer cabo trocável.
 :::

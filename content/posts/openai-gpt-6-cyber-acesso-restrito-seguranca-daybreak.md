@@ -66,6 +66,8 @@ Empresas brasileiras podem pedir acesso ao Daybreak pelo site da OpenAI, sujeito
 
 Na minha leitura, o GPT-6 Cyber mostra o caminho que as big techs seguem para IAs poderosas: modelo forte, porta estreita. O Google fez algo parecido com o [Gemini 4 Carbon](/posts/google-gemini-4-carbon-acesso-restrito/), também de acesso restrito. Já o [GPT-6.1 Terra](/posts/openai-gpt-6-1-terra-preco-recursos/) é o lado aberto da OpenAI, com preço público de API.
 
+Outro caso do tipo: [OpenAI Voyager e o GPT-Ada](/posts/openai-voyager-gpt-ada-programa-acesso-restrito-o-que-e/).
+
 :::veredito
 Para o usuário comum, não muda nada hoje. Se a promessa se confirmar, o efeito chega indireto: menos falhas no navegador e no sistema que você já usa. Vale acompanhar, não vale esperar para usar.
 :::

@@ -1,16 +1,16 @@
 ---
-titulo: "Melhores caixa de som Bluetooth custo benefício de presente"
+titulo: "Melhores caixas de som Bluetooth custo-benefício por perfil"
 slug: presente-natal-caixa-som-bluetooth-ate-100-reais
-descricao: "Melhores caixa de som Bluetooth custo benefício para presente de Natal: i2GO, QCY, Lenovo e Xiaomi por perfil de quem recebe, com prós e contras."
+descricao: "Melhores caixas de som Bluetooth custo-benefício: i2GO, QCY, Lenovo e Xiaomi por perfil de uso, para você ou para presentear, com prós e contras."
 palavra_chave: "melhores caixa de som bluetooth custo beneficio"
-palavras_secundarias: ["presente de natal caixa de som bluetooth", "caixa de som bluetooth presente", "caixa de som bluetooth pequena", "caixa de som bluetooth até 100 reais"]
+palavras_secundarias: ["caixa de som bluetooth presente", "caixa de som bluetooth pequena", "caixa de som bluetooth até 100 reais"]
 subnicho: fones-caixas-bluetooth
 tipo: guia
 produtos: [i2go-essential-sound-go, qcy-sp2-mini, lenovo-thinkplus-k3-pro, xiaomi-mi-compact-speaker-2]
 publicado: 2026-12-08
-atualizado: 2026-12-08
-capa_frase: "Caixa de som de presente sem erro"
-compartilhar: "Caixa de som de presente: 2 W e 10 W não são do mesmo mundo. A i2GO tem 10 W e nota 4,7 em 1.039 avaliações."
+atualizado: 2026-12-30
+capa_frase: "Caixa Bluetooth: 10 W ou 2 W?"
+compartilhar: "Caixa de som Bluetooth: 2 W e 10 W não são do mesmo mundo. A i2GO tem 10 W e nota 4,7 em 1.039 avaliações."
 faq:
   - pergunta: "Qual a melhor caixa de som Bluetooth custo benefício para dar de presente?"
     resposta: "Na dúvida, a i2GO Essential Sound GO: 10 W RMS declarados, resistência à água segundo a ficha e nota 4,7 em 1.039 avaliações. Confirme o preço atual no botão, porque ele muda."
@@ -28,7 +28,7 @@ imagem:
   licenca: Divulgação
   fonte: https://www.mercadolivre.com.br/p/MLB28478101
 ---
-Entre as melhores caixa de som Bluetooth custo benefício para dar de presente, a escolha segura é a {{link:i2go-essential-sound-go|i2GO Essential Sound GO}}: 10 W RMS declarados, a maior potência das quatro, com nota 4,7 em 1.039 avaliações. O erro comum é dar uma caixa de 2 W a quem queria som alto, ou o contrário. Abaixo, uma caixa para cada perfil.
+Entre as melhores caixas de som Bluetooth custo-benefício, para uso próprio ou para presentear, a escolha segura é a {{link:i2go-essential-sound-go|i2GO Essential Sound GO}}: 10 W RMS declarados, a maior potência das quatro, com nota 4,7 em 1.039 avaliações. O erro comum é dar uma caixa de 2 W a quem queria som alto, ou o contrário. Abaixo, uma caixa para cada perfil.
 
 {{produto:i2go-essential-sound-go}}
 
@@ -36,7 +36,7 @@ Entre as melhores caixa de som Bluetooth custo benefício para dar de presente, 
 
 Tudo aqui vem da ficha dos produtos e das avaliações de quem comprou. Eu não testei nenhuma. Preço muda toda semana, então o valor atual está no card e no botão. Quer comparar sem foco em presente? Veja a [lista de caixas de som Bluetooth até 100 reais](/posts/melhores-caixas-de-som-bluetooth-ate-100/).
 
-## Presente de Natal: qual caixa de som Bluetooth custo benefício para cada perfil
+## Qual caixa de som Bluetooth custo-benefício para cada perfil
 
 | Perfil de quem recebe | Caixa | Potência | Bateria | Botão |
 |---|---|---|---|---|

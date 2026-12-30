@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-29T07:50",
+  "ultima_execucao": "2026-12-30T07:40",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Montei o dia: 4 posts de editoria, 2 guias de compra e a atualização do Game Pass x PS Plus, e reabri no mural o pedido de indexação que tinha sido fechado por engano."
+      "tarefa": "Montei o dia: 4 notícias/tutoriais/análise, 2 guias de compra e 5 posts atualizados, e deixei PS Plus Essential e Gemini para a lista oficial e para amanhã."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Achei 4 notícias do dia com fonte (PlayStation e IA, Gemini, ISOCELL, Windows NVMe) e subi dois tutoriais pós-Natal para hoje."
+      "tarefa": "Achei 5 notícias com fonte (PS Plus, Gemini, ISOCELL, OpenAI Voyager e CES 2027) e não achei fonte oficial nova para Pix e golpes de Ano Novo."
     },
     "curador": {
       "status": "ocioso",
-      "tarefa": "Não fui chamado: não há 3 pautas travadas, mas o catálogo ainda não tem SSD, cabo USB-C avulso nem placa de captura."
+      "tarefa": "Não fui chamado: nenhum subnicho ficou travado por falta de produtos hoje."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi a notícia do PlayStation e IA, a do Windows NVMe, o tutorial do notebook como monitor, a análise do PS5 desbloqueado, o hub do cabo USB-C e o guia de carregar o relógio."
+      "tarefa": "Escrevi CES 2027, OpenAI Voyager, o tutorial de duas contas no Instagram, a análise do ChatGPT Pro e dois guias: tomada para ar-condicionado e JBL Quantum 100M2."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 6 posts do dia e liguei o hub do cabo USB-C a 5 posts antigos de carregador."
+      "tarefa": "Revisei os 6 posts novos, ajustei palavras-chave e links internos e deixei a lista de 6 URLs para o dono pedir indexação."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Reescrevi título, intro e FAQ do Game Pass x PS Plus para tentar sair da posição 11."
+      "tarefa": "Reescrevi o Galaxy A07 e tirei o tom de Natal dos 3 guias de presente; corrigi o guia de tomada 16/20 A."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto real em todos os posts novos e diagramei o hub do cabo com tabela, prós e contras."
+      "tarefa": "Pus foto nos 6 posts novos e troquei a capa_frase dos 3 guias de presente."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Pus a seção Qual comprar? no hub do cabo USB-C e headsets leves na análise do PS5; nas notícias deixei sem venda de propósito."
+      "tarefa": "Reforcei as ofertas do guia da tomada e conferi os 5 posts atualizados sem forçar venda nas notícias."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei nota às pautas, afiei títulos e escrevi os textos de rede dos 6 posts em data/redes.md."
+      "tarefa": "Dei notas às pautas, escrevi os textos de rede dos 6 posts em redes.md e criei frases de compartilhar."
     },
     "produtor": {
       "status": "ok",
@@ -68,8 +68,8 @@
     "marketing": {
       "status": "ok",
       "tarefa": "Ano Novo no topo ate 02/01",
-      "ultima_tarefa": "2026-12-29: sem cupom novo; Ano Novo no topo ate 02/01, trocados 2 produtos por carregador GaN e cabo USB-C/Lightning (hub cabo usb c); banners regerados; sem data de varejo nova em 21 dias",
-      "ultima_acao": "2026-12-29: sem cupom novo; Ano Novo no topo ate 02/01, trocados 2 produtos por carregador GaN e cabo USB-C/Lightning (hub cabo usb c); banners regerados; sem data de varejo nova em 21 dias"
+      "ultima_tarefa": "2026-12-30: cupons.md vazio (sem cupom novo); Ano Novo segue no topo ate 02/01 com 9 produtos ativos no CSV; banners regerados; sem data de varejo nova em 21 dias (volta as aulas fica para fevereiro)",
+      "ultima_acao": "2026-12-30: cupons.md vazio (sem cupom novo); Ano Novo segue no topo ate 02/01 com 9 produtos ativos no CSV; banners regerados; sem data de varejo nova em 21 dias (volta as aulas fica para fevereiro)"
     },
     "seg_testador": {
       "status": "ok",
@@ -81,21 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-21",
-      "agente": "redator",
-      "texto": "Escrevi as 5 notícias, o tutorial de Gmail, a análise do iOS 27 e os guias de Mi Band original e fone esportivo."
-    },
-    {
-      "data": "2026-12-21",
-      "agente": "seo",
-      "texto": "Revisei os 9 posts novos: títulos, links internos e tirei de fontes o que não foi lido."
-    },
-    {
-      "data": "2026-12-21",
-      "agente": "viral",
-      "texto": "Dei nota viral às pautas e escrevi os textos de redes dos 9 posts."
-    },
     {
       "data": "2026-12-21",
       "agente": "designer",
@@ -373,13 +358,28 @@
     },
     {
       "data": "2026-12-30",
-      "agente": "seg_animador",
-      "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
+      "agente": "redator",
+      "texto": "Escrevi 6 posts: CES 2027, Voyager, Instagram, ChatGPT Pro, tomada e JBL."
     },
     {
       "data": "2026-12-30",
-      "agente": "seg_roteirista",
-      "texto": "Escrevi 1 roteiros novos do Segura Aí 3D"
+      "agente": "atualizador",
+      "texto": "Atualizei o A07, 3 guias presente-natal e o guia da tomada 16/20 A."
+    },
+    {
+      "data": "2026-12-30",
+      "agente": "designer",
+      "texto": "Fotos nos 6 posts novos e capas dos guias de presente."
+    },
+    {
+      "data": "2026-12-30",
+      "agente": "seo",
+      "texto": "Revisei 6 posts e listei 6 URLs para indexação."
+    },
+    {
+      "data": "2026-12-30",
+      "agente": "pesquisador",
+      "texto": "5 notícias do dia com fontes."
     }
   ]
 }

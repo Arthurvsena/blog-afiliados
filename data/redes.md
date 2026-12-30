@@ -2,6 +2,66 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-30 · CES 2027 começa em 6 de janeiro: o que esperar da feira
+Link: https://nexustechai.com.br/posts/ces-2027-o-que-esperar-samsung-first-look-notebooks-ia/
+- WhatsApp: A CES 2027 começa em 6 de janeiro, e a Samsung abre antes: 0h de 5/1 no horário de Brasília. O que é oficial e o que é só previsão: https://nexustechai.com.br/posts/ces-2027-o-que-esperar-samsung-first-look-notebooks-ia/
+- X: CES 2027 vai de 6 a 9 de janeiro em Las Vegas. A Samsung faz o The First Look às 0h de 5/1 em Brasília. Notebooks, TVs e IA: o que é confirmado e o que é previsão. https://nexustechai.com.br/posts/ces-2027-o-que-esperar-samsung-first-look-notebooks-ia/
+- Instagram (legenda): A maior feira de tecnologia do mundo começa em 6 de janeiro.
+  A Samsung abre antes, às 0h de 5/1 no Brasil.
+  Separamos o que é oficial do que é só previsão.
+  #ces2027 #tecnologia #samsung
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "A CES 2027 já tem data e a Samsung abre primeiro." Fato 1: a feira é de 6 a 9/1 em Las Vegas. Fato 2: a Samsung transmite às 0h de 5/1 em Brasília. Fato 3: memória cara pode encarecer notebooks, mas é previsão. Fecho: guia completo no link na bio.
+
+## 2026-12-30 · OpenAI Voyager: o que é o GPT-Ada e por que você não usa
+Link: https://nexustechai.com.br/posts/openai-voyager-gpt-ada-programa-acesso-restrito-o-que-e/
+- WhatsApp: A OpenAI criou o Voyager: modelos como o GPT-Ada só para empresas convidadas. No ChatGPT comum, nada muda por enquanto. https://nexustechai.com.br/posts/openai-voyager-gpt-ada-programa-acesso-restrito-o-que-e/
+- X: OpenAI lançou o Voyager, programa que dá a empresas selecionadas acesso a modelos ainda fechados ao público. O primeiro é o GPT-Ada, via Codex e API. Sem data nem preço públicos. https://nexustechai.com.br/posts/openai-voyager-gpt-ada-programa-acesso-restrito-o-que-e/
+- Instagram (legenda): Existe um modelo de IA da OpenAI que você não pode usar.
+  É o GPT-Ada, do programa Voyager, só por convite.
+  Chega via Codex e API, sem data nem preço públicos.
+  #openai #inteligenciaartificial #chatgpt
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "A OpenAI tem uma IA que o público não pode usar." Fato 1: o programa se chama Voyager. Fato 2: o primeiro modelo é o GPT-Ada. Fato 3: o ChatGPT comum não muda por enquanto. Fecho: detalhes no link na bio.
+
+## 2026-12-30 · Como fazer outro Instagram no mesmo celular (passo a passo)
+Link: https://nexustechai.com.br/posts/como-fazer-outro-instagram-no-mesmo-celular/
+- WhatsApp: Dá para ter duas contas de Instagram no mesmo celular sem app extra. Passo a passo para Android e iPhone: https://nexustechai.com.br/posts/como-fazer-outro-instagram-no-mesmo-celular/
+- X: Segunda conta de Instagram no mesmo celular? O próprio app deixa criar ou adicionar outra e alternar em dois toques, no Android e no iPhone. https://nexustechai.com.br/posts/como-fazer-outro-instagram-no-mesmo-celular/
+- Instagram (legenda): Duas contas, um celular, zero app extra.
+  O Instagram já deixa adicionar outro perfil e alternar entre eles.
+  Funciona no Android e no iPhone.
+  #instagram #dicas #tecnologia
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Você não precisa de outro celular para ter outro Instagram." Fato 1: o app permite adicionar contas. Fato 2: dá para criar uma nova ou entrar numa existente. Fato 3: troca de perfil em dois toques. Fecho: passo a passo no link na bio.
+
+## 2026-12-30 · ChatGPT Pro vale a pena? Para quem a assinatura compensa
+Link: https://nexustechai.com.br/posts/chatgpt-pro-vale-a-pena-assinar/
+- WhatsApp: ChatGPT Pro começa em US$ 100 por mês, cobrança só mensal. Para uso comum, o Plus (US$ 20) resolve. Veja quem precisa do Pro: https://nexustechai.com.br/posts/chatgpt-pro-vale-a-pena-assinar/
+- X: ChatGPT Pro parte de US$ 100/mês, só com cobrança mensal. Só compensa para quem bate no limite do Plus toda semana. Análise com a diferença entre os planos. https://nexustechai.com.br/posts/chatgpt-pro-vale-a-pena-assinar/
+- Instagram (legenda): ChatGPT Pro a partir de US$ 100 por mês: vale a pena?
+  Para quem programa e pesquisa pesado, talvez.
+  Para conversar e resumir, o Plus resolve.
+  #chatgpt #openai #inteligenciaartificial
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "US$ 100 por mês no ChatGPT: vale?" Fato 1: o Pro começa em US$ 100, só mensal. Fato 2: o ilimitado tem regras e cota semanal. Fato 3: uso leve fica bem com o Plus. Fecho: análise no link na bio.
+
+## 2026-12-30 · Tomada inteligente para ar-condicionado: qual aguenta?
+Link: https://nexustechai.com.br/posts/tomada-inteligente-ar-condicionado-qual-escolher/
+- WhatsApp: Um split de 12.000 BTU em 127 V puxa 10,6 A, segundo a Samsung. Tomada inteligente de 10 A nem entra na conversa: https://nexustechai.com.br/posts/tomada-inteligente-ar-condicionado-qual-escolher/
+- X: Tomada inteligente de 10 A não serve para ar-condicionado: um split de 12.000 BTU puxa 10,6 A em 127 V (ficha da Samsung). Veja o que 16 A e 20 A aguentam. https://nexustechai.com.br/posts/tomada-inteligente-ar-condicionado-qual-escolher/
+- Instagram (legenda): Vai ligar o ar-condicionado numa tomada inteligente?
+  Um split de 12.000 BTU puxa 10,6 A em 127 V.
+  Confira amperes e se o fabricante aceita carga de motor.
+  #casainteligente #arcondicionado #alexa
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Sua tomada inteligente pode não aguentar o ar-condicionado." Fato 1: um split de 12.000 BTU puxa 10,6 A em 127 V. Fato 2: tomada de 10 A está fora. Fato 3: a partida do compressor pede mais. Fecho: guia no link na bio.
+
+## 2026-12-30 · Headset gamer JBL Quantum 100M2 vale a pena? Review
+Link: https://nexustechai.com.br/posts/headset-gamer-jbl-quantum-100m2-vale-a-pena/
+- WhatsApp: JBL Quantum 100M2: com fio, microfone removível e nota 4,8. O ponto fraco é o cabo de 1,2 m. Veja para quem serve: https://nexustechai.com.br/posts/headset-gamer-jbl-quantum-100m2-vale-a-pena/
+- X: Headset gamer JBL Quantum 100M2 vale a pena? Drivers de 40 mm, microfone removível e nota 4,8. O ponto fraco é o cabo curto, de 1,2 m. https://nexustechai.com.br/posts/headset-gamer-jbl-quantum-100m2-vale-a-pena/
+- Instagram (legenda): Marca grande, cabo curto.
+  O JBL Quantum 100M2 tem microfone removível e plugue de 3,5 mm para PC e console.
+  Análise da ficha, sem teste pessoal.
+  #headsetgamer #jbl #games
+- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Esse headset JBL vale a pena?" Fato 1: com fio e drivers de 40 mm. Fato 2: microfone removível. Fato 3: cabo de só 1,2 m. Fecho: review no link na bio.
+
 ## 2026-12-29 · Relógio inteligente como carregar: 3 regras e 5 erros
 Link: https://nexustechai.com.br/posts/relogio-inteligente-como-carregar/
 - WhatsApp: Ganhou smartwatch no Natal? 3 regras para carregar sem estragar a bateria: carregador da caixa, verso alinhado e relógio seco. https://nexustechai.com.br/posts/relogio-inteligente-como-carregar/

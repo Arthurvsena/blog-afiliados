@@ -137,3 +137,5 @@ Ar com Wi-Fi: vincule. Sem Wi-Fi: controle infravermelho. Trocar o ar só por ca
 **O ar precisa estar no Wi-Fi de 2,4 GHz?** No SmartThings, a Samsung pede 2,4 GHz com ao menos 3 barras de sinal. O Tapo H110 também precisa estar na mesma rede dos aparelhos.
 
 **Posso usar tomada inteligente no ar-condicionado?** Na minha leitura, não é o caminho. Prefira o app da marca ou o controle infravermelho.
+
+Se pensa em usar tomada, veja antes [qual tomada inteligente aguenta ar-condicionado](/posts/tomada-inteligente-ar-condicionado-qual-escolher/).
