@@ -1,6 +1,165 @@
 {
- "atualizado": "2026-12-29",
+ "atualizado": "2026-12-30",
  "tendencias": [
+  {
+   "origem": "br",
+   "data": "2026-12-30",
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "alerta",
+   "nota": 4.2,
+   "assunto": "ECA Digital: em janeiro de 2027 a fiscalização contra apps e jogos que não checam a idade fica mais dura. O que muda para quem tem filho com celular",
+   "por_que_em_alta": "Virada de ano puxa 'o que muda em 2027'; ABES e Tozzini Freire apontam janeiro de 2027 como início da fiscalização efetiva (ANPD) da Lei 15.211/2025. Efeito no dia a dia (jogos, redes, controle parental). Sem dado vidIQ (nota menor); confirmar data na ANPD antes de gravar.",
+   "evidencias": [
+    "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
+    "https://abes.org.br/?p=104350"
+   ],
+   "palavra_chave": "eca digital o que muda",
+   "angulo": "Gancho (até 14 palavras): 'Em janeiro, jogo e rede social vão ter que provar a idade do seu filho.' O que a lei exige (texto do Planalto), quem fiscaliza (ANPD) e o que o pai pode configurar hoje. Só o que o texto e a ANPD confirmam; sem prometer multa específica.",
+   "fontes": [
+    {
+     "nome": "Planalto, Lei 15.211/2025",
+     "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm"
+    },
+    {
+     "nome": "ABES",
+     "url": "https://abes.org.br/?p=104350"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm (tela com trecho grifado; crédito Presidência da República)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Conferir na ANPD a data exata em que a fiscalização efetiva começa; a ABES e a Tozzini divergem no detalhe (gradual em 2026, mais dura em 2027).",
+   "status": "nova"
+  },
+  {
+   "origem": "br",
+   "data": "2026-12-30",
+   "quadro": "tutorial",
+   "tipo": "longo",
+   "formato": "tutorial",
+   "nota": 4.5,
+   "assunto": "Como fazer live no YouTube pelo PC com o OBS (configuração completa, passo a passo 2026)",
+   "por_que_em_alta": "vidIQ: 'como configurar obs para live' 170.651 buscas/mês, concorrência 23, nota 78; 'como fazer live no obs' 638.836, conc. 29, nota 80. Janela de sábado (19:00). O tutorial 'celular como webcam no OBS' (24/11) já traz público de OBS.",
+   "evidencias": [
+    "data/vidiq.json: como configurar obs para live, 170.651 buscas/mês, concorrência 23, nota 78"
+   ],
+   "palavra_chave": "como configurar obs para live",
+   "angulo": "Resultado primeiro: 'Sua live no ar em 10 minutos.' Gravação de tela do OBS Studio (site oficial) e da página de ajuda do YouTube Live: cena, fonte, chave de transmissão, bitrate, teste. Erros comuns: áudio mudo, travando, chave inválida.",
+   "fontes": [
+    {
+     "nome": "OBS Project, guia oficial",
+     "url": "https://obsproject.com/kb/quick-start-guide"
+    },
+    {
+     "nome": "Ajuda do YouTube, transmitir ao vivo",
+     "url": "https://support.google.com/youtube/answer/2474026"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://obsproject.com/ (crédito OBS Project)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Possível microfone/webcam do catálogo, só se couber no bloco 'o que você precisa'."
+   },
+   "verificar_antes": "Conferir passos e versão do OBS no guia oficial no dia da gravação.",
+   "status": "nova"
+  },
+  {
+   "origem": "br",
+   "data": "2026-12-30",
+   "quadro": "tutorial",
+   "tipo": "longo",
+   "formato": "tutorial",
+   "nota": 4.4,
+   "assunto": "Como gravar com o iPhone: configurar vídeo (4K, 60 fps, travar exposição) e gravar a tela, passo a passo 2026",
+   "por_que_em_alta": "vidIQ: 'como gravar com iphone' 63.673 buscas/mês, concorrência 12, nota 78 (a mais baixa concorrência da lista); pico de iPhone novo de presente no Natal.",
+   "evidencias": [
+    "data/vidiq.json: como gravar com iphone, 63.673 buscas/mês, concorrência 12, nota 78"
+   ],
+   "palavra_chave": "como gravar com iphone",
+   "angulo": "Resultado primeiro: 'Vídeo nítido no iPhone em 3 ajustes.' Passos na página oficial de suporte da Apple (Ajustes > Câmera > Gravar vídeo, formatos, Central de Controle > Gravação de tela). Erros: sem espaço, sem som.",
+   "fontes": [
+    {
+     "nome": "Suporte Apple, ajustar configurações de vídeo",
+     "url": "https://support.apple.com/pt-br/guide/iphone/welcome/ios"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.apple.com/br/iphone/ (crédito Apple)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Tripé/estabilizador do catálogo, se houver."
+   },
+   "verificar_antes": "Conferir os caminhos de menu na versão atual do iOS no suporte Apple.",
+   "status": "nova"
+  },
+  {
+   "origem": "br",
+   "data": "2026-12-30",
+   "quadro": "historias",
+   "tipo": "short",
+   "formato": "curiosidade",
+   "nota": 4.5,
+   "assunto": "Histórias Tech: o MSN Messenger, a sala de aula inteira online até 2013, e por que a Microsoft o aposentou para o Skype",
+   "por_que_em_alta": "Nostalgia é linha que já deu view (Histórias Tech); fim de ano puxa retrospectivas. Não coberto no canal (Orkut foi o #1). Fonte e datas a conferir em 2 fontes (Microsoft e imprensa).",
+   "evidencias": [
+    "data/videos.json: nenhum vídeo sobre MSN"
+   ],
+   "palavra_chave": "msn messenger história",
+   "angulo": "Momento dramático: a tela 'MSN Messenger vai ser encerrado'. Auge (1999 lançamento, apelidos, nudge), virada (Skype comprado em 2011, migração em 2013), lição sobre apostar num produto novo e deixar o querido morrer. Fecha com pergunta: qual era seu apelido?",
+   "fontes": [
+    {
+     "nome": "Microsoft, anúncio de encerramento do Messenger (2013)",
+     "url": "https://news.microsoft.com/"
+    }
+   ],
+   "imagens_oficiais": [
+    "Wikimedia Commons com licença livre (logo e capturas CC), conferir licença"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Todas as datas (1999, compra do Skype em 2011, encerramento em 2013) em 2 fontes antes do roteiro; número do episódio = maior numero em videos.json + 1.",
+   "status": "nova"
+  },
+  {
+   "origem": "gringo",
+   "data": "2026-12-30",
+   "quadro": "lafora",
+   "tipo": "longo",
+   "formato": "explicador",
+   "nota": 3.4,
+   "assunto": "SteamOS no Android: o celular que roda jogos da Steam. Funciona no Brasil? Com qual aparelho?",
+   "por_que_em_alta": "vidIQ videos_referencia: 'SteamOS no Android' (Oficina da Net) com 331 mil views, breakout 5,1 (27/12). Só 1 fonte de tendência até agora: não cumpre 3 de 4 critérios sem 2+ fontes de fora; pesquisar antes de aprovar.",
+   "evidencias": [
+    "https://www.youtube.com/watch?v=SlJrMNZnL7s"
+   ],
+   "palavra_chave": "jogar jogos de pc no celular",
+   "angulo": "Pergunta do brasileiro: 'dá para jogar os jogos da Steam no seu Android hoje, e quanto custa?' Só com fonte oficial (Valve/Steam) e 2 veículos; nunca copiar o vídeo de referência.",
+   "fontes": [],
+   "imagens_oficiais": [
+    "https://store.steampowered.com/ (crédito Valve)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Controle para celular do catálogo, se houver."
+   },
+   "verificar_antes": "Achar fonte oficial e 2+ veículos de fora; se não houver, descartar.",
+   "status": "nova"
+  },
   {
    "origem": "br",
    "data": "2026-12-29",
@@ -145,9 +304,9 @@
    "quadro": "60s",
    "tipo": "short",
    "formato": "alerta",
-   "nota": 4.0,
+   "nota": 4.6,
    "assunto": "Alexa: o que muda no Brasil com a Alexa+ e como apagar suas gravações de voz",
-   "por_que_em_alta": "Short de referência vidIQ sobre Alexa em casa: 280 mil views, breakout 164 (dia 27/12). Alexa+ no Brasil em acesso antecipado desde 18/06/2026 (CNN Brasil, Correio Braziliense cobriram a mudança de privacidade).",
+   "por_que_em_alta": "Short de referência vidIQ sobre Alexa em casa: 280 mil views, breakout 164 (dia 27/12). Alexa+ no Brasil em acesso antecipado desde 18/06/2026 (CNN Brasil, Correio Braziliense cobriram a mudança de privacidade). Atualizado 30/12: vidIQ videos_referencia traz o Short \"VOCÊ TEM ALEXA NA SUA CASA?\" (Dr. Cripto) com 280 mil views e breakout 164 (27/12): pergunta direta a quem tem o aparelho. Prioridade para o 60s de quinta/sexta.",
    "evidencias": [
     "https://www.cnnbrasil.com.br/tecnologia/amazon-altera-configuracoes-de-privacidade-da-alexa-o-que-muda-no-brasil/",
     "https://www.correiobraziliense.com.br/cbradar/o-que-muda-no-brasil-com-as-novas-regras-de-privacidade-da-alexa/"
@@ -164,13 +323,13 @@
     }
    ],
    "imagens_oficiais": [],
-   "post_relacionado": "",
+   "post_relacionado": "analise-alexa-plus-brasil-vale-a-pena-assinar",
    "produto": {
     "id": "",
     "como_encaixa": "Editorial puro."
    },
-   "verificar_antes": "As matérias têm data incerta; confirmar o que vale hoje na página oficial de privacidade da Amazon Brasil antes de roteirizar. Não é notícia do dia: tratar como serviço.",
-   "status": "nova"
+   "verificar_antes": "As matérias têm data incerta; confirmar o que vale hoje na página oficial de privacidade da Amazon Brasil antes de roteirizar. Não é notícia do dia: tratar como serviço. [Produtor 30/12: página oficial da Amazon BR não abriu (503). Caminho no app (Mais > Privacidade da Alexa > Gerenciar seus dados da Alexa > Gravações de voz; retenção 3 ou 18 meses; exclusão por voz) confirmado em Canaltech e NSC Total, não em fonte oficial: o roteirista deve abrir a ajuda da Amazon e gravar a tela. A opção \"não salvar gravações\" NÃO existe no Brasil (CNN Brasil). Alexa+ no Brasil desde 18/06/2026 só em 1 fonte (NSC): não afirmar. Apagar não remove dados de serviços externos (Mozilla).]",
+   "status": "em_video"
   },
   {
    "origem": "br",
@@ -1251,195 +1410,6 @@
     }
    ],
    "verificar_antes": "Não achei nota oficial da Receita/BC datada de dezembro/2026: abrir a nota no gov.br e a matéria da Gazeta citada no Trends. Sem nota oficial, tratar como 'desmentido recorrente' com data da nota. Não afirmar mudanças do Pix em 2027 sem ler o BC. Pauta diferente da do vazamento de chaves (17/12, descartada)."
-  },
-  {
-   "data": "2026-12-18",
-   "origem": "brasil",
-   "tipo": "short",
-   "quadro": "60s",
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "status": "nova",
-   "imagens_oficiais": [
-    "https://www.apple.com/br/ios/ (crédito Divulgação/Apple)"
-   ],
-   "formato": "alerta",
-   "nota": 3.8,
-   "palavra_chave": "atualizar iphone ios 27.3",
-   "assunto": "Atualize o iPhone: o iOS 27.3 corrige falha que deixava outro app ver o que você digita em campo de senha",
-   "por_que_em_alta": "Oficina da Net (17/12) cobre a correção da Apple (CVE-2026-145401, componente BackBoardServices, mais de 100 falhas no pacote); vale para iPhone 11 em diante. Alerta de segurança com ação clara, tipo serviço ao consumidor.",
-   "evidencias": [
-    "https://www.oficinadanet.com.br/apple/74958-apple-corrige-falha-poderia-expor-senhas",
-    "https://support.apple.com/en-ca/150141"
-   ],
-   "angulo": "Gancho: 'Seu iPhone podia entregar a senha que você digita. A Apple já corrigiu.' O que era (app sem permissão especial gravando toques em campo de senha), como atualizar (Ajustes > Geral > Atualização de Software) e por que trocar senhas salvas. Sem dizer que alguém foi atacado (a Apple não disse).",
-   "fontes": [
-    {
-     "nome": "Apple (notas de segurança do iOS 27.3)",
-     "url": "https://support.apple.com/en-ca/150141"
-    },
-    {
-     "nome": "Oficina da Net",
-     "url": "https://www.oficinadanet.com.br/apple/74958-apple-corrige-falha-poderia-expor-senhas"
-    }
-   ],
-   "verificar_antes": "Só uma matéria lida (Oficina da Net): abrir a página de segurança da Apple e conferir CVE, versão (iOS 27.3), aparelhos compatíveis e se há exploração conhecida. Sem 2ª fonte ou nota Apple, descartar."
-  },
-  {
-   "data": "2026-12-17",
-   "tipo": "short",
-   "quadro": "60s",
-   "post_relacionado": "",
-   "status": "descartada",
-   "origem": "brasil",
-   "formato": "noticia",
-   "nota": 4.0,
-   "assunto": "Muse, a IA da Meta, ganha modo de voz em português no Brasil, com 19 vozes, a partir de hoje no app",
-   "palavra_chave": "muse meta voz português",
-   "por_que_em_alta": "Canaltech publicou ontem (16/12, 18h03) e a matéria é destaque da home hoje (17/12). O Muse chegou ao Brasil em 03/12 só em texto (Meta Brasil); a voz estava só nos EUA desde 05/11. Efeito direto: milhões de usuários de WhatsApp/Instagram. Termo sem dado no vidIQ: nota menor.",
-   "evidencias": [
-    "https://canaltech.com.br/inteligencia-artificial/muse-da-meta-vai-conversar-por-voz-em-portugues-e-reagir-em-tempo-real/",
-    "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/"
-   ],
-   "angulo": "Gancho: 'A IA da Meta agora fala português com você, de graça.' (conferir se é grátis na página da Meta). O que mudou (voz, 19 vozes, mascote que reage), como ativar (ícone de telefone no canto superior direito do app) e onde aparece (WhatsApp, Instagram, Facebook). Comentário seco sobre o microfone aberto. Tratar tudo como 'segundo a Meta'.",
-   "fontes": [
-    {
-     "nome": "Canaltech",
-     "url": "https://canaltech.com.br/inteligencia-artificial/muse-da-meta-vai-conversar-por-voz-em-portugues-e-reagir-em-tempo-real/"
-    },
-    {
-     "nome": "Meta Brasil (Muse chega ao Brasil, 03/12)",
-     "url": "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/"
-    }
-   ],
-   "imagens_oficiais": [
-    "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/ (crédito Divulgação/Meta)"
-   ],
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "verificar_antes": "Só o Canaltech (sem fonte externa) afirma voz em português e 19 vozes; o roteirista deve achar o comunicado da Meta ou 2ª fonte antes de gravar. Minha busca não achou aviso oficial de voz em português. Não afirmar gratuidade nem disponibilidade em WhatsApp para voz sem conferir. [Produtor 17/12: sem 2ª fonte/nota oficial; descartada.]"
-  },
-  {
-   "data": "2026-12-17",
-   "tipo": "short",
-   "quadro": "60s",
-   "post_relacionado": "",
-   "status": "descartada",
-   "origem": "brasil",
-   "formato": "alerta",
-   "nota": 3.9,
-   "assunto": "Banco Central avisa de incidente com dados de chaves Pix expostos em sistema do MP do Paraná; senhas e saldos não foram afetados",
-   "palavra_chave": "vazamento chave pix",
-   "por_que_em_alta": "'banco central' está entre as buscas em alta do Google Trends BR hoje (17/12, 100+) com manchetes de G1, CNN Brasil e nota do MPPR. Pix e golpe é serviço ao consumidor, tema que já deu view no canal.",
-   "evidencias": [
-    "https://trends.google.com/trending/rss?geo=BR"
-   ],
-   "angulo": "Gancho: 'Dados de chaves Pix vazaram de novo: o que o Banco Central diz que NÃO foi exposto.' O que foi (cadastro, não senha nem saldo), a regra do BC (nem BC nem MP vão contatar por SMS, ligação ou e-mail) e o que fazer contra golpe de falso aviso. Tratar números só depois de ler a nota oficial.",
-   "fontes": [
-    {
-     "nome": "G1 (via Google Trends BR, 17/12)",
-     "url": "https://trends.google.com/trending/rss?geo=BR"
-    },
-    {
-     "nome": "Banco Central, comunicados de incidentes Pix",
-     "url": "https://www.bcb.gov.br/estabilidadefinanceira/pix"
-    }
-   ],
-   "imagens_oficiais": [
-    "https://www.bcb.gov.br/ (crédito Divulgação/Banco Central)"
-   ],
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "verificar_antes": "Só vi as MANCHETES do Trends (G1, CNN Brasil, MPPR); minhas buscas não acharam a matéria nem o comunicado do BC sobre o Paraná. Abrir a nota do BC (lista 'BC comunica ocorrência Pix') e a do MPPR para número de chaves, data e dados expostos. Se não houver nota oficial, descartar. Orientação 'BC não entra em contato' vem de comunicados de casos anteriores: conferir se vale neste. [Produtor 17/12: sem 2ª fonte/nota oficial; descartada.]"
-  },
-  {
-   "data": "2026-12-17",
-   "tipo": "longo",
-   "quadro": "lafora",
-   "post_relacionado": "",
-   "status": "em_video",
-   "origem": "gringo",
-   "formato": "explicador",
-   "nota": 3.5,
-   "assunto": "A bateria chinesa que 'carrega em 36 segundos' (Eve Energy, 100C): o que é verdade, e chega ao carro do brasileiro?",
-   "palavra_chave": "bateria carrega em 36 segundos",
-   "por_que_em_alta": "Eve Energy (fornecedora da BMW, segundo CarNewsChina) apresentou a célula 100C em 09/12; Electrek (09/12), electrive (10/12), Digital Trends, Notebookcheck, Interesting Engineering e CarNewsChina cobrem, e o Canaltech (16/12) é destaque na home. Carro elétrico chinês é tema que vem dando view nos Shorts de referência do vidIQ (BYD, 184 mil views).",
-   "evidencias": [
-    "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/",
-    "https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/",
-    "https://carnewschina.com/2026/12/09/bmw-supplier-eve-energy-reveals-the-impossible-100c-battery-that-can-be-fully-charged-in-36-seconds/",
-    "https://canaltech.com.br/carros/fabricante-chinesa-cria-bateria-que-recarrega-carro-eletrico-em-menos-de-1-minuto/"
-   ],
-   "angulo": "Gancho: 'Uma fabricante chinesa diz que carrega um carro elétrico em 36 segundos. A conta fecha, mas tem pegadinha.' 100C = 1 hora dividida por 100 = 36 s (conta teórica, não teste); célula de corrida (motorsport), sem teste independente; comparação com CATL Shenxing 3 (10% a 80% em 3 min 44 s, 15C de pico) e com a recarga real no Brasil. Resposta ao brasileiro: não, é célula de corrida, sem previsão de carro de rua. Alternativas do catálogo só se houver (power bank/carregador rápido).",
-   "fontes": [
-    {
-     "nome": "Electrek",
-     "url": "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/"
-    },
-    {
-     "nome": "electrive",
-     "url": "https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/"
-    },
-    {
-     "nome": "CarNewsChina",
-     "url": "https://carnewschina.com/2026/12/09/bmw-supplier-eve-energy-reveals-the-impossible-100c-battery-that-can-be-fully-charged-in-36-seconds/"
-    },
-    {
-     "nome": "Canaltech",
-     "url": "https://canaltech.com.br/carros/fabricante-chinesa-cria-bateria-que-recarrega-carro-eletrico-em-menos-de-1-minuto/"
-    }
-   ],
-   "imagens_oficiais": [
-    "Gráficos nossos (conta 100C e barras de tempo de recarga); fotos só com licença livre ou página oficial da Eve Energy"
-   ],
-   "produto": {
-    "id": "",
-    "como_encaixa": "Carregador/power bank de carga rápida do catálogo, se houver; senão sem produto."
-   },
-   "criterios_gringo": "1 sim (4+ fontes de fora em 8 dias); 2 parcial (afeta o futuro do carro elétrico, não dá para comprar); 3 parcial (Canaltech cobriu em texto; vídeo BR a verificar); 4 não. 2 a 3 de 4: pauta de reserva, aceitável pelo Lá Fora desta quinta se nenhuma melhor aparecer.",
-   "verificar_antes": "Li só resumos de busca e o Canaltech. Os 36 s são conta teórica da taxa 100C anunciada pela empresa (WeChat), sem teste independente; a ligação com a BMW e a Mercedes F1 é de 'fontes do setor' sem confirmação: NÃO afirmar. Abrir o Electrek e o electrive para os dados da célula (espessura do eletrodo, uso em motorsport). Atenção: a imagem do Canaltech vem com crédito Nyobolt, empresa diferente; não misturar. Alternativa mais forte para o Brasil: 'Xiaomi 18 padrão' (nova de 14/12, nota 3.0, com post no blog)."
-  },
-  {
-   "data": "2026-12-16",
-   "tipo": "short",
-   "quadro": "60s",
-   "post_relacionado": "",
-   "status": "em_video",
-   "origem": "brasil",
-   "formato": "alerta",
-   "nota": 4.1,
-   "assunto": "HBO Max fica mais cara no Brasil: Básico vai a R$ 36,90, Standard a R$ 51,90 e Platinum a R$ 66,90, às vésperas da série de Harry Potter",
-   "palavra_chave": "hbo max aumento de preço",
-   "por_que_em_alta": "Canaltech publicou ontem (15/12, 16h35) o reajuste; novos valores já valem para novas assinaturas e, para quem já assina, a partir de janeiro de 2027. Serviço ao consumidor/preço é pauta que já deu view no canal; streaming mais caro afeta milhões. Sem dado vidIQ: nota menor.",
-   "evidencias": [
-    "https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/"
-   ],
-   "angulo": "Gancho: 'A HBO Max subiu o preço e quem já assina paga mais a partir de janeiro.' Tabela antes x depois dos 3 planos (barras), quando começa a valer para cada público, e o que fazer (conferir o plano, anual x mensal). Comentário seco: o bruxo cobra por mês. Preço sempre com data e fonte.",
-   "fontes": [
-    {
-     "nome": "Canaltech",
-     "url": "https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/"
-    },
-    {
-     "nome": "Central de ajuda HBO Max Brasil (planos e preços, oficial, lida em 16/12/2026)",
-     "url": "https://help.hbomax.com/br-pt/Answer/Detail/000002547"
-    }
-   ],
-   "imagens_oficiais": [
-    "https://www.hbomax.com/br (crédito Divulgação/HBO Max)"
-   ],
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "verificar_antes": "CONFIRMADO em 16/12 na Central de ajuda oficial (help.hbomax.com/br-pt/Answer/Detail/000002547): Básico R$ 36,90 (anual R$ 334,80), Standard R$ 51,90 (R$ 466,80), Platinum R$ 66,90 (R$ 598,80); aumento para novas assinaturas em 15/12/2026; quem já assina paga o novo valor na primeira cobrança a partir de 14/01/2027; quem tem promoção só sobe quando ela acabar. Anteriores: 29,90/44,90/55,90 (Olhar Digital, ago/2025). A página diz 'países selecionados' sem listar o Brasil, mas os valores são em R$ no site br-pt. NÃO afirmar data de estreia de Harry Potter."
   }
  ]
 }

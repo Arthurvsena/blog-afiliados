@@ -1,0 +1,73 @@
+{
+ "tipo": "short",
+ "quadro": "60s",
+ "slug": "2026-12-30-alexa-gravacoes-de-voz-como-apagar",
+ "post": "analise-alexa-plus-brasil-vale-a-pena-assinar",
+ "titulo": "Como apagar gravações da Alexa em 3 passos #shorts",
+ "palavra_chave": "como apagar gravações da alexa",
+ "resumo": "Como apagar as gravações de voz da Alexa: abra o app da Alexa, vá em Privacidade da Alexa e apague o histórico de voz. Isso não remove dados guardados por skills de terceiros.",
+ "hashtags": ["Alexa", "Amazon", "Privacidade", "Echo"],
+ "selo": "Nexus em 60s",
+ "fontes": [
+  {"nome": "CNN Brasil", "url": "https://www.cnnbrasil.com.br/tecnologia/amazon-altera-configuracoes-de-privacidade-da-alexa-o-que-muda-no-brasil/"},
+  {"nome": "Correio Braziliense", "url": "https://www.correiobraziliense.com.br/cbradar/o-que-muda-no-brasil-com-as-novas-regras-de-privacidade-da-alexa/"},
+  {"nome": "Canaltech: como apagar o histórico de voz da Alexa", "url": "https://canaltech.com.br/apps/como-apagar-historico-voz-alexa/"},
+  {"nome": "Mozilla Foundation, Privacy Not Included: Amazon Echo Dot", "url": "https://www.mozillafoundation.org/en/privacynotincluded/amazon-echo-dot"}
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Você tem Alexa em casa? Então leia isto.",
+   "tela": "Sua Alexa guarda sua voz",
+   "imagens": ["content/imagens/analise-alexa-plus-brasil-vale-a-pena-assinar.jpg"]
+  },
+  {
+   "tipo": "fato",
+   "fala": "Quando você fala com a Alexa, a Amazon pode guardar a gravação da sua voz num histórico ligado à sua conta.",
+   "imagens": ["content/imagens/como-configurar-alexa-echo-dot-primeira-vez.jpg", "content/imagens/alexa-plus-brasil-acesso-gratis-prorrogado-fevereiro-2027.jpg"]
+  },
+  {
+   "tipo": "manchete",
+   "fala": "Nos Estados Unidos, a Amazon tirou a opção de impedir esse envio. No Brasil, segundo a CNN, nada deve mudar.",
+   "manchete": {
+    "url": "https://www.cnnbrasil.com.br/tecnologia/amazon-altera-configuracoes-de-privacidade-da-alexa-o-que-muda-no-brasil/",
+    "trecho": "todas as interações de voz gravadas pela Alexa serão enviadas para a Amazon"
+   }
+  },
+  {
+   "tipo": "info",
+   "fala": "Mas você controla o histórico. No app da Alexa, vá em Mais, Configurações, Privacidade da Alexa e abra o histórico de voz.",
+   "icone": "cadeado",
+   "imagens": ["content/imagens/alexa-compativel-com-iphone-como-usar.jpg"]
+  },
+  {
+   "tipo": "fato",
+   "fala": "De lá, você filtra por período e apaga os registros.",
+   "fonte": "Canaltech",
+   "imagens": ["tela:https://canaltech.com.br/apps/como-apagar-historico-voz-alexa/"]
+  },
+  {
+   "tipo": "lista",
+   "fala": "Resumindo, são três passos. Um: abra o app. Dois: vá em Privacidade da Alexa. Três: apague as gravações.",
+   "titulo_lista": "COMO APAGAR",
+   "itens": ["Abra o app", "Privacidade da Alexa", "Apague as gravações"],
+   "imagens": ["content/imagens/como-configurar-alexa-echo-dot-primeira-vez.jpg"]
+  },
+  {
+   "tipo": "fato",
+   "fala": "Atenção: segundo a Mozilla, apagar suas gravações não apaga o que os desenvolvedores de skills de terceiros coletam. Isso você resolve com cada um deles.",
+   "imagens": ["content/imagens/alexa-spotify-netflix-youtube-music-como-usar.jpg"]
+  },
+  {
+   "tipo": "fato",
+   "fala": "Não é novidade de hoje, mas quase ninguém olha esse histórico. A Alexa lembra de tudo. Você não precisa.",
+   "imagens": ["content/imagens/analise-alexa-plus-brasil-vale-a-pena-assinar.jpg"]
+  },
+  {
+   "tipo": "cta",
+   "fala": "Guia da Alexa no link da bio. E aí: você já apagou? Você tem Alexa em casa?",
+   "tela": "Você já apagou?",
+   "imagens": ["content/imagens/alexa-plus-brasil-acesso-gratis-prorrogado-fevereiro-2027.jpg"]
+  }
+ ]
+}

@@ -1391,6 +1391,25 @@
     "refazer o pacote com o .json junto e reenviar para nova conferencia."
    ],
    "conferido_em": "2026-12-29 10:50"
+  },
+  "2026-12-30-alexa-gravacoes-de-voz-como-apagar": {
+   "canal": "youtube",
+   "data": "2026-12-30",
+   "video": "2026-12-30-alexa-gravacoes-de-voz-como-apagar.mp4",
+   "caminho": "_videos/2026-12-30-alexa-gravacoes-de-voz-como-apagar.mp4",
+   "hash_capa": "400440801a0320730d381b4218b0df29eb02",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-30-alexa-gravacoes-de-voz-como-apagar-folha.jpg",
+   "motivos": [
+    "2a volta: cena 5 grava o guia do Canaltech (titulo legivel, legenda cobre a foto mas nao o titulo)",
+    "cena 6 mostra os 3 itens (3o aparece em ~28s). Avisos menores: cenas 1, 6 e 8 reusam o mesmo fundo/foto do Echo",
+    "legenda da cena 8 escura no inicio da cena."
+   ],
+   "conferido_em": "2026-12-30 10:38"
   }
  }
 }
