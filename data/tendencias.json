@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30",
+ "atualizado": "2026-12-31",
  "tendencias": [
   {
    "origem": "br",
@@ -35,7 +35,7 @@
     "como_encaixa": "Editorial puro."
    },
    "verificar_antes": "Conferir na ANPD a data exata em que a fiscalização efetiva começa; a ABES e a Tozzini divergem no detalhe (gradual em 2026, mais dura em 2027).",
-   "status": "nova"
+   "status": "em_video"
   },
   {
    "origem": "br",
@@ -1497,6 +1497,29 @@
    },
    "verificar_antes": "Conferir os passos nas páginas oficiais antes do roteiro.",
    "status": "nova"
+  },
+  {
+   "origem": "gringo",
+   "data": "2026-12-31",
+   "quadro": "lafora",
+   "tipo": "longo",
+   "formato": "lafora",
+   "nota": 4.3,
+   "assunto": "Steam Machine: o PC-console da Valve já se compra nos EUA (US$ 1.049 o de 512 GB), sem venda oficial no Brasil. Quanto custaria aqui e alternativas",
+   "por_que_em_alta": "Valve abriu a compra direta do modelo de 512 GB nos EUA (Digital Trends, GamingOnLinux, Tom's Guide, nov/2026); Canaltech estima R$ 10 mil a R$ 15 mil no Brasil; Valve promete novidades de preço em janeiro de 2027.",
+   "palavra_chave": "steam machine brasil preço",
+   "fontes": [
+    {
+     "nome": "Digital Trends",
+     "url": "https://digitaltrends.com/computing/valve-ends-waitlist-for-steam-machine-and-signals-imminent-price-hike-in-2027"
+    },
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/games/steam-machine-no-brasil-preco-da-versao-basica-pode-passar-dos-r-10-mil/"
+    }
+   ],
+   "verificar_antes": "Não afirmar aumento de preço (fontes divergem). Preço no Brasil sempre como estimativa.",
+   "status": "em_video"
   }
  ]
 }

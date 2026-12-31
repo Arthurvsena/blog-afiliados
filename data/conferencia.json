@@ -1403,6 +1403,34 @@
     "legenda da cena 8 escura no inicio da cena."
    ],
    "conferido_em": "2026-12-30 10:38"
+  },
+  "2026-12-31-eca-digital-o-que-muda-checagem-de-idade": {
+   "canal": "youtube",
+   "data": "2026-12-31",
+   "video": "2026-12-31-eca-digital-o-que-muda-checagem-de-idade.mp4",
+   "caminho": "_videos/2026-12-31-eca-digital-o-que-muda-checagem-de-idade.mp4",
+   "hash_capa": "4424c22230c32e92d30012876e65164d16d0",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2026-12-31-eca-digital-o-que-muda-checagem-de-idade-folha.jpg",
+   "motivos": [
+    "avisos menores: capa usa recorte do print em que 'ECA Digital' aparece cortado (E e l), mas o titulo da capa esta inteiro e legivel",
+    "cena 1 (gancho) mostra a capa do ECA Digital e nao um jogo",
+    "o ano 2027 (cena 3) so esta na fala, a tela mostra 18 MAR e o print da cena 4 diz so 'ate 17/03', conferido com a descricao e o titulo (18/03)"
+   ],
+   "conferido_em": "2026-12-31 10:55"
+  },
+  "2026-12-31-steam-machine-brasil-preco": {
+   "status": "reprovado",
+   "motivos": [
+    "pacote incompleto: falta _videos/2026-12-31-steam-machine-brasil-preco.json (metadados com cenas/duracoes), sem ele a conferencia cena por cena nao roda e o upload nao tem titulo/capa registrados",
+    "refazer o video para gerar o .json ao lado do .mp4. Capa: so fundo escuro com aneis e texto 'R$ 10 MIL?', sem imagem da Steam Machine (generica, nao mostra o assunto)",
+    "usar capa com a foto do aparelho e texto curto, ex. 'SEM VENDA AQUI' (capa_texto_b) sobre a imagem do produto."
+   ],
+   "conferido_em": "2026-12-31 11:07"
   }
  }
 }

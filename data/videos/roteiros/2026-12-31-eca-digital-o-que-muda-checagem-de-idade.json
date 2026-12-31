@@ -1,0 +1,112 @@
+{
+  "tipo": "short",
+  "quadro": "60s",
+  "slug": "2026-12-31-eca-digital-o-que-muda-checagem-de-idade",
+  "post": "",
+  "titulo": "ECA Digital o que muda: checagem de idade em 18/03 #shorts",
+  "palavra_chave": "eca digital o que muda",
+  "resumo": "ECA Digital, o que muda: a lei já vale desde 17/03/2026, e a ANPD começa a fiscalizar a checagem de idade das plataformas a partir de 18/03/2027, depois do prazo de adaptação. O guia da ANPD lista três mecanismos de aferição e diz que a autodeclaração sozinha não basta para o que é proibido a menores.",
+  "hashtags": [
+    "ECADigital",
+    "ANPD",
+    "ControleParental",
+    "Games"
+  ],
+  "selo": "Nexus em 60s",
+  "fontes": [
+    {
+      "nome": "ANPD, guia de aferição de idade e novo prazo (09/12/2026)",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes"
+    },
+    {
+      "nome": "ANPD, página do ECA Digital",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/eca-digital"
+    },
+    {
+      "nome": "Mobile Time (09/12/2026)",
+      "url": "https://mobiletime.com.br/noticias/09/12/2026/anpd-guia-afericao-idade-2"
+    },
+    {
+      "nome": "Planalto, Lei 15.211/2025",
+      "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm"
+    }
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Seu filho pode ter que provar a idade para entrar no jogo.",
+      "tela": "Provar a idade para jogar",
+      "imagens": [
+        "estoque:child playing video game phone",
+        "url:https://www.gov.br/anpd/pt-br/assuntos/eca-digital/perguntas_eca_digital_3d-1.png/@@images/image-1150-38199a4c80f881cb0822fe3a1bad0e5d.png|Divulgação/ANPD"
+      ]
+    },
+    {
+      "tipo": "fato",
+      "fala": "É o {ECA Digital|ê-cá-á Digital}, a Lei {15.211|quinze mil, duzentos e onze}. Ela já vale desde {17 de março de 2026|dezessete de março de dois mil e vinte e seis}.",
+      "imagens": [
+        "url:https://www.gov.br/anpd/pt-br/assuntos/eca-digital/topo_eca_digital-1.jpg/@@images/image-1500-2997de98b89e116439403b22fd069968.jpeg|Divulgação/ANPD"
+      ],
+      "fonte": "ANPD (vigência desde 17/03/2026)"
+    },
+    {
+      "tipo": "data",
+      "fala": "O que muda agora: as plataformas têm até {17 de março de 2027|dezessete de março de dois mil e vinte e sete} para se adaptar. A fiscalização da {ANPD|A-ene-pê-dê} começa a partir de {18 de março de 2027|dezoito de março de dois mil e vinte e sete}.",
+      "destaque": "18 MAR 2027",
+      "rotulo": "ANPD começa a fiscalizar a checagem de idade",
+      "imagens": [
+        "url:https://www.gov.br/anpd/pt-br/assuntos/eca-digital/guia-afericao-de-idade.png/@@images/image-759-fc7183f69c9ca61be4673f8c8d661b14.png|Divulgação/ANPD"
+      ],
+      "fonte": "ANPD e Mobile Time, 09/12"
+    },
+    {
+      "tipo": "manchete",
+      "fala": "O print da ANPD confirma: o período de adaptação vai até {17 de março|dezessete de março}.",
+      "manchete": {
+        "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes",
+        "trecho": "vai até 17/03"
+      }
+    },
+    {
+      "tipo": "lista",
+      "fala": "O guia lista três mecanismos: verificação, estimativa e inferência de idade.",
+      "titulo_lista": "COMO CHECAR A IDADE",
+      "itens": [
+        "Verificação de idade",
+        "Estimativa de idade",
+        "Inferência de idade"
+      ],
+      "imagens": [
+        "url:https://www.gov.br/anpd/pt-br/assuntos/eca-digital/guia-fornecedores-3d.png/@@images/image-569-422342fdfde94404d96bea35e2c0d22c.png|Divulgação/ANPD"
+      ],
+      "fonte": "ANPD e Mobile Time, 09/12"
+    },
+    {
+      "tipo": "info",
+      "fala": "E para o que é proibido para menores de {18|dezoito}, o guia da ANPD diz que só o \"tenho {18|dezoito} anos\" não basta.",
+      "icone": "cadeado",
+      "imagens": [
+        "url:https://www.gov.br/anpd/pt-br/assuntos/eca-digital/prancheta-1.png/@@images/image-569-194734c018e7be8dcdd9e2b57c0898eb.png|Divulgação/ANPD",
+        "url:https://www.gov.br/anpd/pt-br/assuntos/eca-digital/guia-fornecedores-3d.png/@@images/image-569-422342fdfde94404d96bea35e2c0d22c.png|Divulgação/ANPD"
+      ],
+      "fonte": "ANPD e Mobile Time, 09/12"
+    },
+    {
+      "tipo": "fato",
+      "fala": "O guia manda começar pelo método que menos invade a privacidade. O clássico \"tenho {18|dezoito} anos\" já não convence ninguém.",
+      "imagens": [
+        "url:https://www.gov.br/anpd/pt-br/assuntos/eca-digital/publicacao-eca.png/@@images/image-569-b4596e122105d0e65cd7eda34088edf3.png|Divulgação/ANPD",
+        "url:https://www.gov.br/anpd/pt-br/assuntos/eca-digital/guia-afericao-de-idade.png/@@images/image-759-fc7183f69c9ca61be4673f8c8d661b14.png|Divulgação/ANPD"
+      ],
+      "fonte": "ANPD, guia de aferição"
+    },
+    {
+      "tipo": "cta",
+      "fala": "Seu filho já precisou provar a idade para jogar?",
+      "tela": "Seu filho já provou a idade?",
+      "imagens": [
+        "url:https://www.gov.br/anpd/pt-br/assuntos/eca-digital/guia-fornecedores-3d.png/@@images/image-569-422342fdfde94404d96bea35e2c0d22c.png|Divulgação/ANPD"
+      ]
+    }
+  ]
+}

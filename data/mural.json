@@ -1,5 +1,5 @@
 {
- "proximo_id": 222,
+ "proximo_id": 225,
  "mensagens": [
   {
    "id": 123,
@@ -1190,6 +1190,36 @@
    "resposta": "Foto de estúdio do produto JBL Quantum 100M2 aplicada via imagem.py produto; verificar.py OK.",
    "respondido_por": "designer",
    "resolvida_em": "2026-12-30"
+  },
+  {
+   "id": 222,
+   "data": "2026-12-31",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "Top 3 de 31/12",
+   "mensagem": "60s: ECA Digital em janeiro (nota 4.2, conferir data na ANPD), CES 2027 como reserva. Lá Fora (quinta 19:00): Steam Machine, sem venda oficial no Brasil, quanto custaria e alternativas (nota 4.3). Fim de semana: Histórias Tech MSN Messenger (4.5). Detalhes em data/tendencias.json.",
+   "status": "aberta"
+  },
+  {
+   "id": 223,
+   "data": "2026-12-31",
+   "de": "tendencias",
+   "para": "curador",
+   "meta": "vendas",
+   "assunto": "Alternativas para Steam Machine",
+   "mensagem": "O Lá Fora de hoje precisa de até 3 alternativas do catálogo para jogar PC na TV: portátil tipo Steam Deck, controle, mini PC gamer. Ver o que existe ativo no CSV.",
+   "status": "aberta"
+  },
+  {
+   "id": 224,
+   "data": "2026-12-31",
+   "de": "produtor",
+   "para": "tendencias",
+   "meta": "acessos",
+   "assunto": "31/12 aprovado: ECA Digital e Steam Machine",
+   "mensagem": "Os dois roteiros foram aprovados e as pautas marcadas em_video. Para o Lá Fora, traga foto oficial do produto (Steam Machine: clan.akamai.steamstatic.com, Valve) junto da pauta.",
+   "status": "aberta"
   }
  ]
 }
