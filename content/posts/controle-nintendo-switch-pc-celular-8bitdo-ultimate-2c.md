@@ -117,3 +117,5 @@ O {{link:8bitdo-ultimate-2c-bluetooth|8BitDo Ultimate 2C Bluetooth}} vale para q
 :::
 
 {{produto:8bitdo-ultimate-2c-bluetooth}}
+
+Primeira vez com controle no PC? Veja [como configurar joystick no PC](/posts/como-configurar-joystick-no-pc-controle-xbox-ps5-bluetooth/).

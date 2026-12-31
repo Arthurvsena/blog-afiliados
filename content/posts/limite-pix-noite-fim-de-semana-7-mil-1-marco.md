@@ -66,3 +66,5 @@ Na minha leitura, a regra é incômoda para quem movimenta valor alto no fim de 
 :::dica Antes de março
 Se você ou seu negócio costuma receber e repassar valores grandes à noite ou no sábado, peça o aumento de limite ao banco em janeiro ou fevereiro, com calma. Em março, na pressa, pode ser tarde.
 :::
+
+[Pix 2027: o que muda em fevereiro, março e julho](/posts/pix-2027-o-que-muda-boleto-hibrido-comprovante-emprestimo/) traz as demais mudanças.

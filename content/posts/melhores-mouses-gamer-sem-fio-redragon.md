@@ -144,3 +144,5 @@ Está de olho em promoção? Veja primeiro como [não cair em preço falso na Bl
 O King Pro é a melhor escolha se você quer Bluetooth ou um mouse leve. Se o que importa são os botões, o Cobra Pro é o caminho. O Storm Pro fica para quem prefere mais peso. Veja o preço atual de cada um antes de decidir.
 
 Se prefere cabo, veja o guia de [mouse gamer com fio](/posts/melhores-mouses-gamer-com-fio/).
+
+Procurando outra marca? Veja o [Attack Shark X11: vale a pena?](/posts/mouse-gamer-attack-shark-x11-vale-a-pena/).

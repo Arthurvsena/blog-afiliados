@@ -147,3 +147,5 @@ Game Pass Ultimate é o melhor custo-benefício para quem joga muito e quer lan�
 {{produto:havit-h2002d}}
 
 **Dilema do plano anual?** Veja a conta em [Xbox Game Pass Ultimate 12 meses: vale pagar o ano todo?](/posts/xbox-game-pass-ultimate-12-meses-vale-pagar-anual-cartao/).
+
+Quer saber o que o PS Plus traz agora? Veja os [jogos do PS Plus de janeiro de 2027](/posts/ps-plus-essential-janeiro-2027-ghost-of-yotei-legends-kena-party-animals-tails-of-iron-2/).

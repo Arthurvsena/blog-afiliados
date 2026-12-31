@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-30T07:40",
+  "ultima_execucao": "2026-12-31T07:40",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Montei o dia: 4 notícias/tutoriais/análise, 2 guias de compra e 5 posts atualizados, e deixei PS Plus Essential e Gemini para a lista oficial e para amanhã."
+      "tarefa": "Montei o dia: 3 notícias, 1 tutorial, 1 análise e 2 guias de compra, mais 1 post antigo atualizado e a campanha Volta às aulas."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Achei 5 notícias com fonte (PS Plus, Gemini, ISOCELL, OpenAI Voyager e CES 2027) e não achei fonte oficial nova para Pix e golpes de Ano Novo."
+      "tarefa": "Fechei 5 notícias com fonte (Pix 2027, PS Plus, ChatGPT áudio, Gemini, ISOCELL) e enchi a fila com 8 pautas novas."
     },
     "curador": {
       "status": "ocioso",
-      "tarefa": "Não fui chamado: nenhum subnicho ficou travado por falta de produtos hoje."
+      "tarefa": "Não fui chamado: todos os subnichos têm mais de 3 produtos ativos."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi CES 2027, OpenAI Voyager, o tutorial de duas contas no Instagram, a análise do ChatGPT Pro e dois guias: tomada para ar-condicionado e JBL Quantum 100M2."
+      "tarefa": "Escrevi 7 posts: Pix 2027, PS Plus de janeiro, ChatGPT gerando áudio, joystick no PC, Switch usado, tomada Tuya e mouse Attack Shark."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 6 posts novos, ajustei palavras-chave e links internos e deixei a lista de 6 URLs para o dono pedir indexação."
+      "tarefa": "Revisei os 7 posts, ajustei título do mouse, palavras secundárias e botei links de volta em 6 posts antigos."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Reescrevi o Galaxy A07 e tirei o tom de Natal dos 3 guias de presente; corrigi o guia de tomada 16/20 A."
+      "tarefa": "Atualizei o post de lâmpada ou interruptor inteligente com produto novo e link para o guia da tomada Tuya."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto nos 6 posts novos e troquei a capa_frase dos 3 guias de presente."
+      "tarefa": "Pus foto e componentes nos 7 posts; cinco ficaram só com logo porque a busca de foto livre falhou."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Reforcei as ofertas do guia da tomada e conferi os 5 posts atualizados sem forçar venda nas notícias."
+      "tarefa": "Liguei os guias da tomada e do mouse aos botões de compra e mantive as notícias sem venda forçada."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei notas às pautas, escrevi os textos de rede dos 6 posts em redes.md e criei frases de compartilhar."
+      "tarefa": "Dei nota viral às pautas e escrevi os textos de rede dos 7 posts."
     },
     "produtor": {
       "status": "ok",
@@ -67,9 +67,9 @@
     },
     "marketing": {
       "status": "ok",
-      "tarefa": "Ano Novo no topo ate 02/01",
-      "ultima_tarefa": "2026-12-30: cupons.md vazio (sem cupom novo); Ano Novo segue no topo ate 02/01 com 9 produtos ativos no CSV; banners regerados; sem data de varejo nova em 21 dias (volta as aulas fica para fevereiro)",
-      "ultima_acao": "2026-12-30: cupons.md vazio (sem cupom novo); Ano Novo segue no topo ate 02/01 com 9 produtos ativos no CSV; banners regerados; sem data de varejo nova em 21 dias (volta as aulas fica para fevereiro)"
+      "tarefa": "Volta as aulas entra em 03/01",
+      "ultima_tarefa": "2026-12-31: cupons.md vazio; Ano Novo no topo ate 02/01 com produtos trocados (power banks e QCY T13); criada campanha Volta as aulas 03 a 31/01 (data nossa, sem desconto); banners gerados e conferidos",
+      "ultima_acao": "2026-12-31: cupons.md vazio; Ano Novo no topo ate 02/01 com produtos trocados (power banks e QCY T13); criada campanha Volta as aulas 03 a 31/01 (data nossa, sem desconto); banners gerados e conferidos"
     },
     "seg_testador": {
       "status": "ok",
@@ -81,31 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-21",
-      "agente": "vendas",
-      "texto": "Conferi os 9 posts e troquei a âncora com preço do guia de fone esportivo."
-    },
-    {
-      "data": "2026-12-21",
-      "agente": "analista",
-      "texto": "Melhor semana até agora (8 a 14/12): 35 cliques ML (17 antes) e 3 pedidos. Visitas seguem sem dado (Cloudflare sem login)."
-    },
-    {
-      "data": "2026-12-21",
-      "agente": "chefe",
-      "texto": "Reunião semanal: apostas de oferta, hub iPhone, tutoriais pós-Natal e links internos."
-    },
-    {
-      "data": "2026-12-21",
-      "agente": "analista",
-      "texto": "Melhor semana: 35 cliques e 3 pedidos."
-    },
-    {
-      "data": "2026-12-21",
-      "agente": "seo",
-      "texto": "CTR 0,5%, impressões -53%."
-    },
     {
       "data": "2026-12-21",
       "agente": "vendas",
@@ -373,13 +348,38 @@
     },
     {
       "data": "2026-12-31",
-      "agente": "seg_animador",
-      "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
+      "agente": "redator",
+      "texto": "Escrevi 7 posts: Pix 2027, PS Plus de janeiro, ChatGPT gerando áudio, joystick no PC, Switch usado, tomada Tuya e mouse Attack Shark."
     },
     {
       "data": "2026-12-31",
-      "agente": "seg_roteirista",
-      "texto": "O lote de roteiros não saiu (veja o log do Actions)"
+      "agente": "seo",
+      "texto": "Revisei os 7 posts, ajustei título do mouse, palavras secundárias e botei links de volta em 6 posts antigos."
+    },
+    {
+      "data": "2026-12-31",
+      "agente": "vendas",
+      "texto": "Liguei os guias da tomada e do mouse aos botões de compra e mantive as notícias sem venda forçada."
+    },
+    {
+      "data": "2026-12-31",
+      "agente": "designer",
+      "texto": "Pus foto e componentes nos 7 posts; cinco ficaram só com logo porque a busca de foto livre falhou."
+    },
+    {
+      "data": "2026-12-31",
+      "agente": "viral",
+      "texto": "Dei nota viral às pautas e escrevi os textos de rede dos 7 posts."
+    },
+    {
+      "data": "2026-12-31",
+      "agente": "atualizador",
+      "texto": "Atualizei o post de lâmpada ou interruptor inteligente com produto novo e link para o guia da tomada Tuya."
+    },
+    {
+      "data": "2026-12-31",
+      "agente": "pesquisador",
+      "texto": "Fechei 5 notícias com fonte (Pix 2027, PS Plus, ChatGPT áudio, Gemini, ISOCELL) e enchi a fila com 8 pautas novas."
     }
   ]
 }

@@ -6,9 +6,9 @@ palavra_chave: "lâmpada inteligente como funciona"
 palavras_secundarias: ["lâmpada inteligente como instalar", "lâmpada inteligente alexa", "alexa compativel com interruptor inteligente", "tomada inteligente interruptor", "lampada inteligente vale a pena"]
 subnicho: casa-inteligente
 tipo: guia
-produtos: []
+produtos: [elgin-smart-color-10w, avant-pera-neo-10w, intelbras-ews-410, tplink-tapo-l530e, positivo-smart-lampada-rgb-plw91, tplink-tapo-p110]
 publicado: 2026-11-07
-atualizado: 2026-11-07
+atualizado: 2026-12-31
 capa_frase: "Um ponto de luz ou a casa toda?"
 compartilhar: "Se alguém apagar o interruptor da parede, a lâmpada inteligente fica offline. Veja quando trocar por interruptor."
 faq:
@@ -21,7 +21,7 @@ faq:
   - pergunta: "Dá para usar lâmpada inteligente e interruptor inteligente juntos?"
     resposta: "Não é recomendado. Se o interruptor corta a energia, a lâmpada perde a conexão. Escolha um dos dois para cada ponto de luz."
   - pergunta: "Interruptor inteligente funciona com a Alexa?"
-    resposta: "Muitos modelos Wi-Fi funcionam, mas confira na embalagem se citam Alexa ou o app Tuya/Smart Life antes de comprar."
+    resposta: "Muitos modelos Wi-Fi funcionam, mas confira na embalagem se citam Alexa ou o app Tuya/Smart Life antes de comprar. Para entender como a compatibilidade Tuya funciona, veja o guia de tomada inteligente Tuya com Alexa."
   - pergunta: "Qual é melhor para quem mora de aluguel?"
     resposta: "A lâmpada. Ela se troca em segundos, sem mexer na fiação, e sai de casa junto com você na mudança."
   - pergunta: "Preciso de eletricista para instalar?"
@@ -115,12 +115,13 @@ Todas abaixo são Wi-Fi com soquete E27. Confira sempre a tensão da sua casa e 
 | Avant Pera Neo 10 W | RGB e branco de 2.700 K a 6.500 K, Wi-Fi 2,4 GHz | {{botao:avant-pera-neo-10w|Ver preço}} |
 | Intelbras EWS 410 | RGB, bivolt, 25.000 horas de vida útil | {{botao:intelbras-ews-410|Ver preço}} |
 | TP-Link Tapo L530E | Multicolor, dimerizável, controle pelo app Tapo | {{botao:tplink-tapo-l530e|Ver preço}} |
+| Positivo Smart RGB 9 W | Colorida, dimerizável, bivolt, app Positivo Casa Inteligente | {{botao:positivo-smart-lampada-rgb-plw91|Ver preço}} |
 
 Se você já usa o ecossistema da TP-Link, a {{link:tplink-tapo-l530e|Tapo L530E}} concentra tudo no app Tapo. Nenhuma delas resolve o problema do interruptor desligado na parede: isso vale para qualquer lâmpada inteligente.
 
 ## E a tomada inteligente?
 
-Existe um terceiro caminho para abajur e luminária de tomada: a tomada inteligente. Ela liga e desliga o que estiver plugado, mas respeita um limite de corrente. Um exemplo é a {{link:tplink-tapo-p110|Tapo P110}}, Wi-Fi, 10 A bivolt, no padrão brasileiro de 3 pinos ({{botao:tplink-tapo-p110|Ver preço}}). Explico isso em [tomada inteligente vale a pena?](/posts/tomada-inteligente-vale-a-pena-como-funciona/).
+Existe um terceiro caminho para abajur e luminária de tomada: a tomada inteligente. Ela liga e desliga o que estiver plugado, mas respeita um limite de corrente. Um exemplo é a {{link:tplink-tapo-p110|Tapo P110}}, Wi-Fi, 10 A bivolt, no padrão brasileiro de 3 pinos ({{botao:tplink-tapo-p110|Ver preço}}). Explico isso em [tomada inteligente vale a pena?](/posts/tomada-inteligente-vale-a-pena-como-funciona/). Se a sua dúvida é a compatibilidade com a assistente, veja se a [tomada inteligente Tuya funciona com Alexa](/posts/tomada-inteligente-tuya-funciona-com-alexa/).
 
 ## Erros comuns
 

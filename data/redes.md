@@ -2,6 +2,76 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2026-12-31 · Pix 2027: o que muda em fevereiro, março e julho
+Link: https://nexustechai.com.br/posts/pix-2027-o-que-muda-boleto-hibrido-comprovante-emprestimo/
+- WhatsApp: O Pix muda em 2027: boleto híbrido em 1/2, comprovante sem anúncio em 1/3, empréstimo com trava de 24h em 1/7. Sem taxa nenhuma: https://nexustechai.com.br/posts/pix-2027-o-que-muda-boleto-hibrido-comprovante-emprestimo/
+- X: Pix 2027 tem 3 datas: 1/2 boleto híbrido, 1/3 comprovante sem propaganda, 1/7 empréstimo com trava de 24h. Parte é opcional para os bancos e não há taxa. https://nexustechai.com.br/posts/pix-2027-o-que-muda-boleto-hibrido-comprovante-emprestimo/
+- Instagram (legenda): O Pix vai mudar em 3 datas de 2027.
+  Boleto híbrido em 1/2, comprovante sem anúncio em 1/3.
+  Em 1/7, empréstimo com trava de 24h. Taxa? Nenhuma.
+  #pix #bancocentral #financas
+- TikTok/Reels (roteiro de 20 s): "O Pix muda em 3 datas de 2027." Fato 1: 1º de fevereiro, boleto e Pix na mesma cobrança. Fato 2: 1º de março, comprovante sem propaganda. Fato 3: 1º de julho, empréstimo com trava de 24h. Fecho: não tem taxa, detalhes no link na bio.
+
+## 2026-12-31 · PS Plus janeiro 2027: Ghost of Yōtei Legends e mais 3
+Link: https://nexustechai.com.br/posts/ps-plus-essential-janeiro-2027-ghost-of-yotei-legends-kena-party-animals-tails-of-iron-2/
+- WhatsApp: PS Plus de janeiro: Ghost of Yōtei Legends, Kena, Party Animals e Tails of Iron 2. Resgate de 5/1 a 1/2. Os de dezembro saem dia 4: https://nexustechai.com.br/posts/ps-plus-essential-janeiro-2027-ghost-of-yotei-legends-kena-party-animals-tails-of-iron-2/
+- X: 4 jogos no PS Plus de janeiro: Ghost of Yōtei Legends, Kena, Party Animals e Tails of Iron 2. Resgate de 5/1 a 1/2. Legends não inclui a campanha. https://nexustechai.com.br/posts/ps-plus-essential-janeiro-2027-ghost-of-yotei-legends-kena-party-animals-tails-of-iron-2/
+- Instagram (legenda): 4 jogos chegam ao PS Plus em 5 de janeiro.
+  Ghost of Yōtei Legends, Kena, Party Animals e Tails of Iron 2.
+  Atenção: Legends não traz o jogo base. Os de dezembro saem dia 4.
+  #psplus #ps5 #games
+- TikTok/Reels (roteiro de 20 s): "O PS Plus de janeiro já tem 4 jogos." Fato 1: Ghost of Yōtei Legends, Kena, Party Animals e Tails of Iron 2. Fato 2: resgate de 5/1 a 1/2. Fato 3: Legends não dá a campanha do jogo principal. Fecho: lista completa no link na bio.
+
+## 2026-12-31 · ChatGPT gerar áudio texto: efeitos e música em planos pagos
+Link: https://nexustechai.com.br/posts/chatgpt-gera-audio-texto-efeitos-sonoros-musica-instrumental-codex/
+- WhatsApp: O ChatGPT agora gera efeitos sonoros e música instrumental a partir de texto, mas só em plano pago. Sem canto e sem API: https://nexustechai.com.br/posts/chatgpt-gera-audio-texto-efeitos-sonoros-musica-instrumental-codex/
+- X: ChatGPT e Codex geram efeitos sonoros, ambiências e música instrumental por texto. Só planos pagos, sem API, sem canto nem clonagem de voz. https://nexustechai.com.br/posts/chatgpt-gera-audio-texto-efeitos-sonoros-musica-instrumental-codex/
+- Instagram (legenda): O ChatGPT agora cria som a partir de texto.
+  Efeitos, ambiências e música instrumental.
+  Só em plano pago, na web e no desktop. Sem canto.
+  #chatgpt #openai #ia
+- TikTok/Reels (roteiro de 20 s): "O ChatGPT agora cria áudio." Fato 1: gera efeitos, ambiências e música instrumental. Fato 2: só em planos pagos, web e desktop. Fato 3: sem API, sem canto e sem clonagem de voz. Fecho: o que dá para fazer no link na bio.
+
+## 2026-12-31 · Como configurar joystick no PC: Xbox, PS5 ou genérico
+Link: https://nexustechai.com.br/posts/como-configurar-joystick-no-pc-controle-xbox-ps5-bluetooth/
+- WhatsApp: Controle de Xbox ou PS5 no PC em uns 5 minutos, por Bluetooth ou cabo. Passo a passo e o que fazer se não conectar: https://nexustechai.com.br/posts/como-configurar-joystick-no-pc-controle-xbox-ps5-bluetooth/
+- X: Controle de Xbox ou PS5 no PC leva uns 5 minutos. Bluetooth ou cabo, ajuste no Steam e o que fazer se não conectar. https://nexustechai.com.br/posts/como-configurar-joystick-no-pc-controle-xbox-ps5-bluetooth/
+- Instagram (legenda): Controle de PS5 e Xbox no PC em 5 minutos.
+  Por Bluetooth ou cabo, sem programa extra para conectar.
+  Steam entra só para ajustar os botões.
+  #pcgamer #ps5 #xbox
+- TikTok/Reels (roteiro de 20 s): "Seu controle funciona no PC em 5 minutos." Fato 1: Xbox e PS5 conectam por Bluetooth ou cabo. Fato 2: o Windows reconhece sozinho. Fato 3: o Steam serve para ajustar botões. Fecho: passo a passo no link na bio.
+
+## 2026-12-31 · Nintendo Switch usado: vale a pena? O que conferir
+Link: https://nexustechai.com.br/posts/nintendo-switch-usado-vale-a-pena-o-que-conferir/
+- WhatsApp: Antes de comprar um Switch usado, confira 5 coisas: banimento, conta do dono, tela, analógicos e bateria. Leva 10 minutos: https://nexustechai.com.br/posts/nintendo-switch-usado-vale-a-pena-o-que-conferir/
+- X: Switch usado vale a pena se passar em 5 checagens: banimento, conta vinculada, tela, analógicos e bateria. Peça para conectar à eShop na sua frente. https://nexustechai.com.br/posts/nintendo-switch-usado-vale-a-pena-o-que-conferir/
+- Instagram (legenda): Vai comprar Switch usado? Faça 5 checagens antes de pagar.
+  Banimento online, conta do dono, tela, analógicos e bateria.
+  Leva 10 minutos e evita console que não conecta.
+  #nintendoswitch #games #usados
+- TikTok/Reels (roteiro de 20 s): "Não compre Switch usado sem isso." Fato 1: peça para abrir a eShop na sua frente, para ver se há banimento. Fato 2: confira se a conta do dono foi desvinculada. Fato 3: teste tela, analógicos e bateria. Fecho: checklist no link na bio.
+
+## 2026-12-31 · Tomada inteligente Tuya funciona com Alexa? Guia de compra
+Link: https://nexustechai.com.br/posts/tomada-inteligente-tuya-funciona-com-alexa/
+- WhatsApp: Tomada Tuya funciona com Alexa e Google Home, mas não com a Siri. Como conferir antes de comprar: https://nexustechai.com.br/posts/tomada-inteligente-tuya-funciona-com-alexa/
+- X: Tomada inteligente Tuya funciona com Alexa e Google Home. Com HomeKit, não conte com isso. Dá para conferir na embalagem antes de comprar. https://nexustechai.com.br/posts/tomada-inteligente-tuya-funciona-com-alexa/
+- Instagram (legenda): Tomada Tuya funciona com Alexa? Funciona.
+  Google Home também. Siri e Apple Home, em geral não.
+  Veja como conferir na embalagem e 4 modelos.
+  #casainteligente #alexa #tuya
+- TikTok/Reels (roteiro de 20 s): "Tomada Tuya fala com a Alexa, mas não com a Siri." Fato 1: funciona com Alexa pelo app Tuya ou Smart Life. Fato 2: Google Home também. Fato 3: HomeKit não é garantido, confira a embalagem. Fecho: 4 modelos no link na bio.
+
+## 2026-12-31 · Mouse gamer Attack Shark X11: vale a pena?
+Link: https://nexustechai.com.br/posts/mouse-gamer-attack-shark-x11-vale-a-pena/
+- WhatsApp: Mouse gamer Attack Shark X11: 63 g, sem fio, 3 modos de conexão. Vale a pena? Ficha e 3 alternativas: https://nexustechai.com.br/posts/mouse-gamer-attack-shark-x11-vale-a-pena/
+- X: Attack Shark X11: cerca de 63 g, sensor PAW3311 e 3 modos de conexão, segundo a fabricante. O guia mostra a ficha, as ressalvas e 3 alternativas. https://nexustechai.com.br/posts/mouse-gamer-attack-shark-x11-vale-a-pena/
+- Instagram (legenda): Attack Shark X11: mouse sem fio de 63 g, vale a pena?
+  Sensor PAW3311, 2.4 GHz, Bluetooth e cabo, pela ficha oficial.
+  Mostramos as ressalvas e 3 alternativas.
+  #mousegamer #attackshark #pcgamer
+- TikTok/Reels (roteiro de 20 s): "Esse mouse leve promete muito." Fato 1: cerca de 63 g e sensor PAW3311. Fato 2: 2.4 GHz, Bluetooth e cabo. Fato 3: os dados são da fabricante, sem teste. Fecho: ressalvas e alternativas no link na bio.
+
 ## 2026-12-30 · CES 2027 começa em 6 de janeiro: o que esperar da feira
 Link: https://nexustechai.com.br/posts/ces-2027-o-que-esperar-samsung-first-look-notebooks-ia/
 - WhatsApp: A CES 2027 começa em 6 de janeiro, e a Samsung abre antes: 0h de 5/1 no horário de Brasília. O que é oficial e o que é só previsão: https://nexustechai.com.br/posts/ces-2027-o-que-esperar-samsung-first-look-notebooks-ia/
@@ -334,156 +404,3 @@ Estreia no fim de abril de 2027. Elenco e detalhes no link na bio.
 #zelda #nintendo #filme
 - TikTok/Reels (roteiro de 20 s): Gancho (2 s): "O filme de Zelda tem trailer, e ninguém fala nada." Fato 1: 2 minutos sem diálogos, com Ganondorf, Impa e a Master Sword. Fato 2: elenco inclui Sam Neill e Simon Helberg. Fato 3: estreia no fim de abril de 2027, data brasileira ainda sem confirmação oficial. Fecho: elenco completo no link na bio.
 
-## 2026-12-25 · Novo iPhone: como configurar e passar os dados do antigo
-Link: https://nexustechai.com.br/posts/como-configurar-iphone-novo-primeira-vez/
-- WhatsApp: Ganhou iPhone no Natal? Passo a passo para configurar e levar tudo do aparelho antigo, seja iPhone ou Android: https://nexustechai.com.br/posts/como-configurar-iphone-novo-primeira-vez/
-- X: Ganhou um iPhone novo? Antes de ligar, faça o backup. Início Rápido para quem vem de iPhone, Migrar para iOS para quem vem de Android, iCloud sem aparelho antigo. https://nexustechai.com.br/posts/como-configurar-iphone-novo-primeira-vez/
-- Instagram (legenda): Ganhou iPhone no Natal?
-Antes de ligar, faça o backup do antigo.
-Início Rápido, iCloud ou Migrar para iOS: veja qual serve para você.
-Link na bio.
-#iphone #tutorial #natal
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Ganhou iPhone? Não ligue ainda." Fato 1: faça backup do aparelho antigo. Fato 2: de iPhone para iPhone, aproxime os dois (Início Rápido). Fato 3: vindo do Android, use o app Migrar para iOS. Fecho: passo a passo no link na bio.
-
-## 2026-12-25 · Hollow Knight Silksong Steelslayer: expansão grátis em 2027
-Link: https://nexustechai.com.br/posts/hollow-knight-silksong-steelslayer-segunda-expansao-gratis-2027/
-- WhatsApp: Silksong vai ganhar a segunda expansão grátis, a Steelslayer, em 2027. Ainda sem data: https://nexustechai.com.br/posts/hollow-knight-silksong-steelslayer-segunda-expansao-gratis-2027/
-- X: A Team Cherry anunciou a Steelslayer, segunda expansão grátis de Hollow Knight Silksong, para 2027. Novos chefes e ferramentas. Sem data nem plataformas. https://nexustechai.com.br/posts/hollow-knight-silksong-steelslayer-segunda-expansao-gratis-2027/
-- Instagram (legenda): Mais Silksong, e de graça.
-A Steelslayer é a segunda expansão gratuita, prevista para 2027.
-Novos chefes, novas ferramentas e trilha inédita. Data ainda não saiu.
-Link na bio.
-#silksong #hollowknight #games
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Silksong ganhou expansão grátis." Fato 1: chama Steelslayer, vem em 2027. Fato 2: novos chefes e ferramentas para a Hornet. Fato 3: sem data nem plataformas confirmadas. Fecho: detalhes no link na bio.
-
-## 2026-12-25 · Novo iPhone do Paraguai vale a pena? Garantia e imposto
-Link: https://nexustechai.com.br/posts/novo-iphone-paraguai-vale-a-pena-garantia-imposto/
-- WhatsApp: Vai comprar iPhone no Paraguai? Cota de US$ 500 por terra, 50% de imposto no excedente e garantia da Apple que pode não valer aqui: https://nexustechai.com.br/posts/novo-iphone-paraguai-vale-a-pena-garantia-imposto/
-- X: iPhone do Paraguai: cota de US$ 500 por terra, 50% sobre o excedente, e a garantia da Apple pode ficar restrita ao país de compra. Faça a conta antes. https://nexustechai.com.br/posts/novo-iphone-paraguai-vale-a-pena-garantia-imposto/
-- Instagram (legenda): iPhone barato no Paraguai?
-A cota por terra é US$ 500. O que passar paga 50%.
-E a garantia da Apple pode não valer no Brasil.
-Faça a conta antes de ir. Link na bio.
-#iphone #paraguai #receitafederal
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "iPhone do Paraguai pode sair caro." Fato 1: cota de US$ 500 por terra. Fato 2: excedente paga 50%. Fato 3: garantia da Apple pode ficar restrita ao país de compra. Fecho: análise no link na bio.
-
-## 2026-12-25 · Nuuvem Arlequim Gamer: aluguel de PC gamer na nuvem
-Link: https://nexustechai.com.br/posts/nuuvem-arlequim-gamer-aluguel-pc-gamer-nuvem-por-hora-como-funciona/
-- WhatsApp: A Nuuvem passou a alugar PC gamer na nuvem de 2 horas a 3 dias, sem mensalidade: https://nexustechai.com.br/posts/nuuvem-arlequim-gamer-aluguel-pc-gamer-nuvem-por-hora-como-funciona/
-- X: Nuuvem agora aluga PC gamer na nuvem em pacotes de 2 horas a 3 dias, com até 16 GB de GPU e servidores no Brasil. Sem mensalidade. https://nexustechai.com.br/posts/nuuvem-arlequim-gamer-aluguel-pc-gamer-nuvem-por-hora-como-funciona/
-- Instagram (legenda): PC gamer alugado por hora?
-A Nuuvem vende pacotes de 2 horas a 3 dias, sem assinatura.
-Você usa seus próprios jogos, em servidores no Brasil.
-Link na bio.
-#nuuvem #pcgamer #games
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Dá para alugar um PC gamer por 2 horas." Fato 1: pacotes de 2 horas a 3 dias. Fato 2: até 16 GB de GPU no modelo topo. Fato 3: não é catálogo de jogos, você usa os seus. Fecho: detalhes no link na bio.
-
-## 2026-12-25 · Gemini clonar voz: como funciona, limites e risco de golpe
-Link: https://nexustechai.com.br/posts/gemini-clonar-voz-30-segundos-gemini-3-8-flash-tts-como-funciona-api/
-- WhatsApp: O Google clona voz com 30 segundos de áudio. Áudio urgente pedindo Pix? Ligue de volta antes de pagar: https://nexustechai.com.br/posts/gemini-clonar-voz-30-segundos-gemini-3-8-flash-tts-como-funciona-api/
-- X: O Gemini clona uma voz com até 30 s de áudio, exige consentimento falado e marca d'água. Vale desconfiar de áudio pedindo dinheiro. https://nexustechai.com.br/posts/gemini-clonar-voz-30-segundos-gemini-3-8-flash-tts-como-funciona-api/
-- Instagram (legenda): 30 segundos de áudio bastam para clonar uma voz.
-O Google exige consentimento e põe marca d'água.
-Mesmo assim: áudio pedindo Pix, ligue de volta.
-Link na bio.
-#gemini #ia #golpe
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Sua voz pode ser copiada em 30 segundos." Fato 1: o Gemini clona voz via API. Fato 2: exige consentimento falado e marca d'água. Fato 3: não confirmamos liberação no Brasil. Fecho: como se proteger no link na bio.
-
-## 2026-12-25 · Realme 17 Ultra passa na Anatel: o que se sabe do Brasil
-Link: https://nexustechai.com.br/posts/realme-17-ultra-anatel-brasil-tela-185-hz-celular-gamer-o-que-se-sabe/
-- WhatsApp: Realme 17 Ultra, o celular gamer de tela de 185 Hz, passou na Anatel. Preço e data ainda não saíram: https://nexustechai.com.br/posts/realme-17-ultra-anatel-brasil-tela-185-hz-celular-gamer-o-que-se-sabe/
-- X: O Realme 17 Ultra (RMX5343) passou na Anatel e, em tese, já pode ser vendido aqui. Sem preço nem data oficiais. https://nexustechai.com.br/posts/realme-17-ultra-anatel-brasil-tela-185-hz-celular-gamer-o-que-se-sabe/
-- Instagram (legenda): Celular gamer da Realme a caminho do Brasil.
-O 17 Ultra passou na Anatel (RMX5343).
-Preço e data: ainda sem anúncio.
-Link na bio.
-#realme #celulargamer #anatel
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Celular gamer da Realme passou na Anatel." Fato 1: código RMX5343 homologado. Fato 2: tela de 185 Hz confirmada pela Moonton em Mobile Legends. Fato 3: sem preço nem data no Brasil. Fecho: o que se sabe no link na bio.
-
-## 2026-12-25 · Ataque hacker em hospital da Unicamp adia radioterapia
-Link: https://nexustechai.com.br/posts/ataque-hacker-hospital-caism-unicamp-radioterapia-sessoes-adiadas/
-- WhatsApp: Ataque hacker no hospital Caism, da Unicamp, adiou sessões de radioterapia. A universidade diz que restaurou por backup, sem vazamento: https://nexustechai.com.br/posts/ataque-hacker-hospital-caism-unicamp-radioterapia-sessoes-adiadas/
-- X: Ataque hacker atingiu o computador de um acelerador de radioterapia no Caism (Unicamp) e adiou sessões. A universidade diz que restaurou por backup, sem vazamento. https://nexustechai.com.br/posts/ataque-hacker-hospital-caism-unicamp-radioterapia-sessoes-adiadas/
-- Instagram (legenda): Ataque hacker adiou radioterapia em Campinas.
-A Unicamp diz que o backup restaurou o sistema, sem vazamento.
-Backup fora do alcance do invasor faz a diferença.
-Link na bio.
-#ciberseguranca #unicamp #backup
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Hacker parou a radioterapia de um hospital." Fato 1: alvo foi o computador de um acelerador linear no Caism. Fato 2: sessões entre 21 e 23/12 foram remarcadas. Fato 3: backup restaurou o sistema, diz a Unicamp. Fecho: detalhes no link na bio.
-
-## 2026-12-25 · Headset gamer Redragon: Zeus Lite e 3 alternativas
-Link: https://nexustechai.com.br/posts/headset-gamer-redragon-qual-escolher/
-- WhatsApp: Headset gamer Redragon: o Zeus Lite tem drivers de 53 mm e cabo desmontável. Serve para você? https://nexustechai.com.br/posts/headset-gamer-redragon-qual-escolher/
-- X: Headset gamer Redragon Zeus Lite: drivers de 53 mm, microfone removível, sem Bluetooth nem 7.1. Comparamos com 3 alternativas. https://nexustechai.com.br/posts/headset-gamer-redragon-qual-escolher/
-- Instagram (legenda): Redragon Zeus Lite vale a pena?
-Drivers de 53 mm, microfone removível, cabo desmontável.
-Veja para quem serve e as 3 alternativas.
-Link na bio.
-#headsetgamer #redragon #setup
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Headset gamer Redragon: vale?" Fato 1: drivers de 53 mm. Fato 2: microfone e cabo removíveis. Fato 3: sem Bluetooth nem 7.1. Fecho: comparação no link na bio.
-
-## 2026-12-25 · Fone Bluetooth Philips: qual escolher e quando olhar outro
-Link: https://nexustechai.com.br/posts/fone-bluetooth-philips-qual-escolher/
-- WhatsApp: Fone Bluetooth Philips: o TAT1209 tem IPX4 e Anatel, mas outros TWS entregam mais bateria e ANC: https://nexustechai.com.br/posts/fone-bluetooth-philips-qual-escolher/
-- X: Philips TAT1209 tem IPX4 e Anatel, mas não informa cancelamento de ruído. Comparamos com QCY, Xiaomi e JBL. https://nexustechai.com.br/posts/fone-bluetooth-philips-qual-escolher/
-- Instagram (legenda): Fone Philips ou outro TWS?
-O TAT1209 tem IPX4 e Anatel, mas a ficha não traz ANC.
-Comparamos com QCY, Xiaomi e JBL.
-Link na bio.
-#fonebluetooth #philips #tws
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Fone Philips vale a pena?" Fato 1: TAT1209 tem IPX4 e Anatel. Fato 2: a ficha não informa ANC. Fato 3: JBL, QCY e Xiaomi entregam mais em bateria ou avaliações. Fecho: comparação no link na bio.
-
-## 2026-12-24 · Carregador USB-C: quantos watts seu celular aceita (18 a 45 W)
-Link: https://nexustechai.com.br/posts/carregador-usb-c-qual-potencia-escolher/
-- WhatsApp: Celular novo sem carregador? Compre os watts que ele aceita (18 a 45 W). Pagar por mais não carrega mais rápido: https://nexustechai.com.br/posts/carregador-usb-c-qual-potencia-escolher/
-- X: Carregador de 45 W num celular que aceita 25 W entrega 25 W. Veja como descobrir os watts do seu e não pagar à toa, com 4 modelos de 18 a 45 W. https://nexustechai.com.br/posts/carregador-usb-c-qual-potencia-escolher/
-- Instagram (legenda): Ganhou celular e a caixa veio sem carregador?
-Mais watts não carregam mais rápido: o celular puxa só o que aceita.
-Veja como achar o número certo do seu em 1 minuto.
-Link na bio.
-#carregadorusbc #carregadorturbo #celular
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Carregador de 45 W não carrega mais rápido." Fato 1: o celular puxa só os watts que aceita. Fato 2: a ficha técnica mostra o limite. Fato 3: cabo ruim e falta de Anatel são os maiores riscos. Fecho: guia completo no link na bio.
-
-## 2026-12-24 · Celular com inteligência artificial vale a pena? 5 usos
-Link: https://nexustechai.com.br/posts/celular-com-inteligencia-artificial-vale-a-pena/
-- WhatsApp: Celular com IA vale a troca? Só se você usa tradução, resumo e foto todo dia. Galaxy AI exige S24; Apple, iPhone 15 Pro: https://nexustechai.com.br/posts/celular-com-inteligencia-artificial-vale-a-pena/
-- X: Celular com IA vale a pena? O Galaxy AI exige S24 ou mais novo, a Apple Intelligence pede iPhone 15 Pro. Separei os 5 usos que valem e o que é enfeite. https://nexustechai.com.br/posts/celular-com-inteligencia-artificial-vale-a-pena/
-- Instagram (legenda): Vale trocar de celular só por causa da IA?
-Galaxy AI começa no S24; Apple Intelligence, no iPhone 15 Pro.
-Tradução, resumo e foto são o que mais serve no dia a dia.
-Link na bio.
-#inteligenciaartificial #galaxyai #celular
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Não troque de celular por IA antes de ver isto." Fato 1: Galaxy AI exige S24 ou mais novo. Fato 2: Apple Intelligence exige iPhone 15 Pro ou mais novo. Fato 3: tradução, resumo e foto são os usos que servem; o resto é vitrine. Fecho: análise completa no link na bio.
-
-## 2026-12-24 · Carregador USB-C rápido: 7 jeitos de carregar mais rápido
-Link: https://nexustechai.com.br/posts/como-fazer-o-celular-carregar-mais-rapido-o-que-funciona/
-- WhatsApp: Celular lento para carregar? Veja se seu carregador é de 5 W: é o gargalo mais comum. 7 passos para resolver: https://nexustechai.com.br/posts/como-fazer-o-celular-carregar-mais-rapido-o-que-funciona/
-- X: Celular demora para carregar? Quase sempre o problema é carregador de 5 W, cabo ruim ou calor, não o aparelho. 7 passos, do que mais resolve ao que menos resolve. https://nexustechai.com.br/posts/como-fazer-o-celular-carregar-mais-rapido-o-que-funciona/
-- Instagram (legenda): Seu celular carrega devagar?
-Quase sempre a culpa é do carregador de 5 W ou do cabo.
-7 passos para carregar mais rápido, em Android e iPhone.
-Link na bio.
-#carregadorturbo #celular #tecnologia
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Seu celular carrega devagar? Não é culpa dele." Fato 1: Carregador de 5 W é o gargalo clássico. Fato 2: Cabo velho derruba a velocidade. Fato 3: Celular quente também reduz a carga. Fecho: passo a passo no link na bio.
-
-## 2026-12-24 · Carregador turbo celular: 4 itens para comprar após o Natal
-Link: https://nexustechai.com.br/posts/ganhou-presente-novo-o-que-comprar-depois-do-natal/
-- WhatsApp: Ganhou celular, console ou PC e a caixa veio sem o essencial? Estes 4 acessórios resolvem, e o guia diz quem pode pular cada um. https://nexustechai.com.br/posts/ganhou-presente-novo-o-que-comprar-depois-do-natal/
-- X: Celular novo muitas vezes vem sem carregador. O guia mostra 4 itens para comprar depois do Natal (carregador turbo, power bank, headset e teclado) e para quem vale cada um. https://nexustechai.com.br/posts/ganhou-presente-novo-o-que-comprar-depois-do-natal/
-- Instagram (legenda): Ganhou celular novo e veio sem carregador?
-4 acessórios que fazem diferença depois do Natal.
-Carregador turbo, power bank, headset e teclado.
-O guia diz para quem vale e quando pular. Link na bio.
-#presentedenatal #tecnologia #acessorios
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Ganhou celular e a caixa veio vazia?" Fato 1: Carregador turbo de 30 W atende a maioria dos celulares. Fato 2: Power bank de 10.000 mAh dá cerca de uma recarga. Fato 3: Headset e teclado só se for jogar. Fecho: guia completo no link na bio.
-
-## 2026-12-24 · SpaceX Starship captura booster e nave pela 1ª vez
-Link: https://nexustechai.com.br/posts/spacex-starship-captura-booster-nave-primeira-vez/
-- WhatsApp: A SpaceX pegou no ar o booster (21/12) e a nave (22/12) da Starship com a torre. Segundo a imprensa, é o primeiro foguete orbital recuperado inteiro. https://nexustechai.com.br/posts/spacex-starship-captura-booster-nave-primeira-vez/
-- X: A torre da SpaceX capturou o booster Super Heavy em 21/12 e a nave Starship em 22/12, no voo 16. Primeira vez que um foguete orbital volta inteiro, segundo Olhar Digital e Fox Weather. https://nexustechai.com.br/posts/spacex-starship-captura-booster-nave-primeira-vez/
-- Instagram (legenda): A SpaceX pegou o foguete inteiro no ar.
-Booster em 21/12, nave em 22/12, com os braços da torre.
-Primeira vez que um foguete orbital é recuperado por completo.
-Ainda falta reutilizar as duas peças. Link na bio.
-#spacex #starship #tecnologia
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "A SpaceX pegou o foguete inteiro no ar." Fato 1: Booster capturado pela torre em 21 de dezembro. Fato 2: A nave voltou da órbita e foi capturada em 22 de dezembro. Fato 3: Falta provar a reutilização das duas peças. Fecho: detalhes no link na bio.

@@ -147,3 +147,5 @@ Tem TV Samsung? Veja [como conectar a Alexa à TV Samsung](/posts/alexa-compativ
 Sem tomada ainda? Compare [3 modelos de tomada inteligente compatível com Alexa](/posts/melhores-tomadas-inteligentes-alexa/).
 
 Quer uma tomada de embutir? Veja a [tomada inteligente Intelbras: vale a pena e tem Alexa](/posts/tomada-inteligente-intelbras-vale-a-pena/).
+
+Quer saber se a sua marca é compatível? Leia [tomada inteligente Tuya funciona com Alexa](/posts/tomada-inteligente-tuya-funciona-com-alexa/).

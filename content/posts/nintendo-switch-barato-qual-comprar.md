@@ -131,3 +131,5 @@ Hoje o Nexus Tech não tem console da Nintendo cadastrado com link de oferta, en
 :::veredito
 Na minha leitura, o Switch Lite é o único que merece o rótulo de barato de verdade, e só para quem joga portátil. Para a maioria, o OLED perto do preço do comum é o melhor custo-benefício. O Switch 2 só entra na conta se você quer os jogos novos.
 :::
+
+[Checklist do Nintendo Switch usado](/posts/nintendo-switch-usado-vale-a-pena-o-que-conferir/): leia antes de pensar em um de segunda mão.

@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-30",
+  "atualizado": "2026-12-31",
   "nota": "Arquivo do agente marketing. Uma campanha só aparece no site entre inicio e fim (horário de Brasília) e com os banners gerados por scripts/banner.py. Banners e botões levam à página /ofertas/; os links de compra são os de afiliado do data/produtos.csv. link_afiliado da campanha (página de ofertas do Mercado Livre) só entra gerado no Gerador de Links pela skill cadastrar-produtos ou pelo dono.",
   "campanhas": [
     {
@@ -21,14 +21,14 @@
         "cta": "Ver as ofertas"
       },
       "produtos": [
-        "anker-nano-a1259-10000",
         "baseus-bipow2-pro-20000",
-        "baseus-gan5-30w",
-        "anker-322-usbc-lightning-1m",
-        "ugreen-nexode-30w-cd226",
+        "anker-nano-a1259-10000",
+        "ugreen-pb312-20000",
         "samsung-ep-ta800-25w",
+        "baseus-gan5-30w",
+        "ugreen-nexode-30w-cd226",
         "anker-zolo-a110m-20000-45w",
-        "xiaomi-smart-band-9-active",
+        "qcy-t13",
         "samsung-galaxy-fit3"
       ],
       "cupons": [],
@@ -46,6 +46,52 @@
         "faixa-m": "banners/ano-novo-2026-faixa-m.jpg",
         "card": "banners/ano-novo-2026-card.jpg",
         "quadrado": "banners/ano-novo-2026-quadrado.jpg"
+      }
+    },
+    {
+      "id": "volta-aulas-2027",
+      "evento": "volta-aulas",
+      "tema": "oferta",
+      "nome": "Volta às aulas",
+      "titulo": "Tecnologia para a volta às aulas",
+      "chamada": "Fone, power bank e acessórios com nota alta para estudar e trabalhar em 2027.",
+      "inicio": "2027-01-03",
+      "fim": "2027-01-31",
+      "prioridade": 6,
+      "ativo": true,
+      "fonte": "",
+      "banner": {
+        "selo": "VOLTA ÀS AULAS · 2027",
+        "titulo": "Tecnologia para o ano começar",
+        "chamada": "Fones e power banks bem avaliados.",
+        "cta": "Ver as ofertas"
+      },
+      "produtos": [
+        "qcy-t13",
+        "redmi-buds-6-play",
+        "ugreen-pb311-10000-20w",
+        "baseus-bipow2-pro-20000",
+        "samsung-ep-ta800-25w",
+        "logitech-g203-lightsync",
+        "xiaomi-smart-band-9-active",
+        "lenovo-gm2-pro",
+        "huawei-band-10"
+      ],
+      "cupons": [],
+      "link_afiliado": "",
+      "lugares": [
+        "topo",
+        "artigo",
+        "lateral",
+        "lista",
+        "fim_post",
+        "ofertas"
+      ],
+      "banners": {
+        "faixa": "banners/volta-aulas-2027-faixa.jpg",
+        "faixa-m": "banners/volta-aulas-2027-faixa-m.jpg",
+        "card": "banners/volta-aulas-2027-card.jpg",
+        "quadrado": "banners/volta-aulas-2027-quadrado.jpg"
       }
     }
   ],
