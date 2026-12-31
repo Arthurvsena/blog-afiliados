@@ -661,26 +661,74 @@
   },
   {
    "slug": "ezequias-e-os-quinze-anos",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2026-12-31",
+   "release": "biblia-2026-12-31",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "o-rico-insensato",
+   "status": "produzido",
+   "produzido": "2026-12-31",
+   "release": "biblia-2026-12-31",
+   "voz": "gemini:Orus"
+  },
+  {
+   "slug": "marta-e-maria",
    "status": "pronto"
   },
-  {"slug": "marta-e-maria", "status": "pronto"},
-  {"slug": "filipe-e-o-eunuco", "status": "pronto"},
-  {"slug": "josafa-e-a-batalha-de-louvor", "status": "pronto"},
-  {"slug": "o-servo-do-centuriao", "status": "pronto"},
-  {"slug": "a-viuva-de-naim", "status": "pronto"},
-  {"slug": "o-jovem-rico", "status": "pronto"},
-  {"slug": "a-serpente-de-bronze", "status": "pronto"},
-  {"slug": "eliseu-e-os-exercitos-de-fogo", "status": "pronto"},
-  {"slug": "daniel-recusa-a-comida-do-rei", "status": "pronto"},
-  {"slug": "dorcas-volta-a-vida", "status": "pronto"},
-  {"slug": "o-servo-sem-compaixao", "status": "pronto"},
-  {"slug": "jesus-no-getsemani", "status": "pronto"},
-  {"slug": "o-endemoninhado-geraseno", "status": "pronto"},
-  {"slug": "jose-e-o-sonho-do-fara", "status": "pronto"}
+  {
+   "slug": "filipe-e-o-eunuco",
+   "status": "pronto"
+  },
+  {
+   "slug": "josafa-e-a-batalha-de-louvor",
+   "status": "pronto"
+  },
+  {
+   "slug": "o-servo-do-centuriao",
+   "status": "pronto"
+  },
+  {
+   "slug": "a-viuva-de-naim",
+   "status": "pronto"
+  },
+  {
+   "slug": "o-jovem-rico",
+   "status": "pronto"
+  },
+  {
+   "slug": "a-serpente-de-bronze",
+   "status": "pronto"
+  },
+  {
+   "slug": "eliseu-e-os-exercitos-de-fogo",
+   "status": "pronto"
+  },
+  {
+   "slug": "daniel-recusa-a-comida-do-rei",
+   "status": "pronto"
+  },
+  {
+   "slug": "dorcas-volta-a-vida",
+   "status": "pronto"
+  },
+  {
+   "slug": "o-servo-sem-compaixao",
+   "status": "pronto"
+  },
+  {
+   "slug": "jesus-no-getsemani",
+   "status": "pronto"
+  },
+  {
+   "slug": "o-endemoninhado-geraseno",
+   "status": "pronto"
+  },
+  {
+   "slug": "jose-e-o-sonho-do-fara",
+   "status": "pronto"
+  }
  ],
  "ideias": []
 }
