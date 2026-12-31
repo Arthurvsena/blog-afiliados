@@ -720,33 +720,26 @@
   },
   "incendio-eletrico-agua": {
    "canal": "segura",
-   "data": "2026-12-13",
+   "data": "2026-12-31",
    "video": "incendio-eletrico-agua.mp4",
-   "caminho": "_partes/incendio-eletrico-agua/incendio-eletrico-agua.mp4",
-   "hash_capa": "00f00100f0c164c62c01d15950f53e05e095",
+   "caminho": "_segura/incendio-eletrico-agua.mp4",
+   "hash_capa": "00f00400f29992503e29f4ecc66d3705f09d",
    "status": "reprovado",
    "automatico": {
-    "problemas": [
-     "cena 6: fala cita 'tomada', mas a cena não tem o objeto 'tomada'"
-    ],
+    "problemas": [],
     "avisos": [
-     "55 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
+     "56 s: abaixo de 1 minuto o TikTok não paga o Programa de Recompensas"
     ]
    },
    "folha": "_conferencia/incendio-eletrico-agua-folha.jpg",
    "motivos": [
-    "cenas 1, 2 e 4: tomada e benjamim escondidos atrás do personagem",
-    "sem aparelho, fogo, balde ou poça",
-    "etiquetas apontam para o boneco",
-    "personagem em pos [1.6, 0.8] ou tomada em x -0.3 e câmera perto:benjamim com faísca",
-    "cena 3: choque não aparece (personagem de costas)",
-    "câmera de frente",
-    "cena 5: fala diz \"sai correndo\" e o personagem está deitado",
-    "cena 9: \"Fogo controlado!\" sem fogo no vídeo",
-    "capa: boneco parado na sala, quase igual à de tomada-quente-plug-derretido",
-    "capa com close do benjamim soltando faísca"
+    "cena 3: fala diz 'cabelo em pé e estrelinhas' mas a camera perto:benjamim so mostra faisca em fundo marrom e o personagem nao aparece",
+    "usar camera que enquadre o personagem com a acao choque. Cenas 1, 2, 4, 5 e 8: o tema e aparelho pegando fogo/esquentando, mas nao ha chama, brilho vermelho nem fumaca em lugar nenhum",
+    "o benjamim aparece como bloco preto minusculo (cena 1 'aparelho esquentando' sem calor visivel). Pôr efeito de calor/fogo/fumaca no benjamim (esquenta) e chama na cena 8 ('se a chama se espalhar'). Cena 2: 'pegar agua e jogar em cima' sem balde/agua visivel, so um ponto minusculo no tapete amarelo",
+    "pôr objeto balde/copo ou agua no gesto. Cena 8: etiqueta 'Bombeiros: 193' e celular nao aparecem no quadro",
+    "pôr celular ou garantir a etiqueta visivel. Aviso: 56 s, abaixo de 1 minuto (sem Programa de Recompensas)."
    ],
-   "conferido_em": "2026-12-13 02:27"
+   "conferido_em": "2026-12-31 10:43"
   },
   "mangueira-gas-validade": {
    "canal": "segura",

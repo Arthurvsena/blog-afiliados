@@ -83,11 +83,6 @@
   "historico": [
     {
       "data": "2026-12-21",
-      "agente": "designer",
-      "texto": "Coloquei foto e capa nos 9 posts; 7 ficaram só com logo."
-    },
-    {
-      "data": "2026-12-21",
       "agente": "pesquisador",
       "texto": "Trouxe 5 notícias do dia (Razr Flex, 007 First Light, GeForce NOW, ChatGPT Skydive, SynthID no iPhone) e descartei a do UFS 5.0."
     },
@@ -380,6 +375,11 @@
       "data": "2026-12-30",
       "agente": "pesquisador",
       "texto": "5 notícias do dia com fontes."
+    },
+    {
+      "data": "2026-12-31",
+      "agente": "seg_animador",
+      "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
     }
   ]
 }

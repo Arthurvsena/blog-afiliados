@@ -204,14 +204,21 @@
   },
   {
    "slug": "incendio-eletrico-agua",
-   "status": "pronto",
-   "voz": "gemini:Fenrir",
+   "status": "revisar",
+   "voz": "gemini:Orus",
    "teste": {
     "gancho": "desafio",
     "duracao": "curto",
-    "legenda": "completa",
-    "hashtags": "casa"
-   }
+    "legenda": "curta",
+    "hashtags": "amplas"
+   },
+   "motivo": [
+    "cena 3: fala diz 'cabelo em pé e estrelinhas' mas a camera perto:benjamim so mostra faisca em fundo marrom e o personagem nao aparece",
+    "usar camera que enquadre o personagem com a acao choque. Cenas 1, 2, 4, 5 e 8: o tema e aparelho pegando fogo/esquentando, mas nao ha chama, brilho vermelho nem fumaca em lugar nenhum",
+    "o benjamim aparece como bloco preto minusculo (cena 1 'aparelho esquentando' sem calor visivel). Pôr efeito de calor/fogo/fumaca no benjamim (esquenta) e chama na cena 8 ('se a chama se espalhar'). Cena 2: 'pegar agua e jogar em cima' sem balde/agua visivel, so um ponto minusculo no tapete amarelo",
+    "pôr objeto balde/copo ou agua no gesto. Cena 8: etiqueta 'Bombeiros: 193' e celular nao aparecem no quadro",
+    "pôr celular ou garantir a etiqueta visivel. Aviso: 56 s, abaixo de 1 minuto (sem Programa de Recompensas)."
+   ]
   },
   {
    "slug": "fumaca-incendio-agachar",
