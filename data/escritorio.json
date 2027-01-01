@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2026-12-31T07:40",
+  "ultima_execucao": "2027-01-01T08:00",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Montei o dia: 3 notícias, 1 tutorial, 1 análise e 2 guias de compra, mais 1 post antigo atualizado e a campanha Volta às aulas."
+      "tarefa": "Montei o dia: 5 posts de editoria, 2 guias de cabo USB-C, 1 post antigo atualizado e a campanha de Ano Novo."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Fechei 5 notícias com fonte (Pix 2027, PS Plus, ChatGPT áudio, Gemini, ISOCELL) e enchi a fila com 8 pautas novas."
+      "tarefa": "Fechei 5 pautas (ECA Digital, jogos de janeiro, Anatel, melhor IA e controle parental) e descartei Gemini e ISOCELL velhas."
     },
     "curador": {
       "status": "ocioso",
-      "tarefa": "Não fui chamado: todos os subnichos têm mais de 3 produtos ativos."
+      "tarefa": "Não fui chamado: nenhum subnicho está com menos de 3 produtos ativos."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi 7 posts: Pix 2027, PS Plus de janeiro, ChatGPT gerando áudio, joystick no PC, Switch usado, tomada Tuya e mouse Attack Shark."
+      "tarefa": "Escrevi 7 posts: ECA Digital, jogos de janeiro, Anatel, melhor IA, controle parental e 2 guias de cabo USB-C."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 7 posts, ajustei título do mouse, palavras secundárias e botei links de volta em 6 posts antigos."
+      "tarefa": "Revisei os 7 posts e pus palavra secundária no guia de cabo USB-C para HDMI."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Atualizei o post de lâmpada ou interruptor inteligente com produto novo e link para o guia da tomada Tuya."
+      "tarefa": "Atualizei o post de iPhone novo ou recondicionado, tirando o tom de Black Friday."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto e componentes nos 7 posts; cinco ficaram só com logo porque a busca de foto livre falhou."
+      "tarefa": "Pus foto ou logo e blocos visuais nos 7 posts; conferi a capa do iPhone recondicionado."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Liguei os guias da tomada e do mouse aos botões de compra e mantive as notícias sem venda forçada."
+      "tarefa": "Liguei o guia de cabo comprido a um carregador ativo e pus o cabo Anker no post do iPhone recondicionado."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei nota viral às pautas e escrevi os textos de rede dos 7 posts."
+      "tarefa": "Dei nota às pautas, afiei o título do ECA Digital e escrevi 7 blocos de redes."
     },
     "produtor": {
       "status": "ok",
@@ -68,8 +68,8 @@
     "marketing": {
       "status": "ok",
       "tarefa": "Volta as aulas entra em 03/01",
-      "ultima_tarefa": "2026-12-31: cupons.md vazio; Ano Novo no topo ate 02/01 com produtos trocados (power banks e QCY T13); criada campanha Volta as aulas 03 a 31/01 (data nossa, sem desconto); banners gerados e conferidos",
-      "ultima_acao": "2026-12-31: cupons.md vazio; Ano Novo no topo ate 02/01 com produtos trocados (power banks e QCY T13); criada campanha Volta as aulas 03 a 31/01 (data nossa, sem desconto); banners gerados e conferidos"
+      "ultima_tarefa": "2027-01-01: cupons.md vazio; Ano Novo no topo (fim 02/01); Volta as aulas entra 03/01; produtos ativos no CSV; banners regerados",
+      "ultima_acao": "2027-01-01: cupons.md vazio; Ano Novo no topo (fim 02/01); Volta as aulas entra 03/01; produtos ativos no CSV; banners regerados"
     },
     "seg_testador": {
       "status": "ok",
@@ -81,36 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-22",
-      "agente": "chefe",
-      "texto": "Coordenei a rotina: 8 posts novos, 1 atualizado e o hub do iPhone usado entregue antes de 23/12."
-    },
-    {
-      "data": "2026-12-22",
-      "agente": "pesquisador",
-      "texto": "Trouxe 5 notícias do dia, com o golpe do QR Code do Pix dentro do prazo."
-    },
-    {
-      "data": "2026-12-22",
-      "agente": "redator",
-      "texto": "Escrevi 5 notícias, o tutorial de eSIM no iPhone, o hub do iPhone usado e o guia de power bank com indução."
-    },
-    {
-      "data": "2026-12-22",
-      "agente": "seo",
-      "texto": "Revisei os 8 posts, liguei o Game Pass ao guia anual e o A07 a celulares de entrada, e listei 5 URLs para indexar."
-    },
-    {
-      "data": "2026-12-22",
-      "agente": "vendas",
-      "texto": "Pus ofertas no hub e no guia de power bank e os cards de oferta no iPhone 11, no A07 e nos 2 posts de Game Pass."
-    },
-    {
-      "data": "2026-12-22",
-      "agente": "designer",
-      "texto": "Coloquei foto, capa e blocos nos 8 posts novos; 6 ficaram só com logo."
-    },
     {
       "data": "2026-12-22",
       "agente": "viral",
@@ -373,13 +343,43 @@
     },
     {
       "data": "2027-01-01",
-      "agente": "seg_animador",
-      "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
+      "agente": "chefe",
+      "texto": "Montei o dia: 5 posts de editoria, 2 guias de cabo USB-C, 1 post antigo atualizado e a campanha de Ano Novo."
     },
     {
       "data": "2027-01-01",
-      "agente": "seg_roteirista",
-      "texto": "O lote de roteiros não saiu (veja o log do Actions)"
+      "agente": "pesquisador",
+      "texto": "Fechei 5 pautas (ECA Digital, jogos de janeiro, Anatel, melhor IA e controle parental) e descartei Gemini e ISOCELL velhas."
+    },
+    {
+      "data": "2027-01-01",
+      "agente": "redator",
+      "texto": "Escrevi 7 posts: ECA Digital, jogos de janeiro, Anatel, melhor IA, controle parental e 2 guias de cabo USB-C."
+    },
+    {
+      "data": "2027-01-01",
+      "agente": "seo",
+      "texto": "Revisei os 7 posts e pus palavra secundária no guia de cabo USB-C para HDMI."
+    },
+    {
+      "data": "2027-01-01",
+      "agente": "vendas",
+      "texto": "Liguei o guia de cabo comprido a um carregador ativo e pus o cabo Anker no post do iPhone recondicionado."
+    },
+    {
+      "data": "2027-01-01",
+      "agente": "designer",
+      "texto": "Pus foto ou logo e blocos visuais nos 7 posts; conferi a capa do iPhone recondicionado."
+    },
+    {
+      "data": "2027-01-01",
+      "agente": "viral",
+      "texto": "Dei nota às pautas, afiei o título do ECA Digital e escrevi 7 blocos de redes."
+    },
+    {
+      "data": "2027-01-01",
+      "agente": "atualizador",
+      "texto": "Atualizei o post de iPhone novo ou recondicionado, tirando o tom de Black Friday."
     }
   ]
 }

@@ -2,6 +2,76 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2027-01-01 · ECA Digital: o que muda no celular só em 18 de março
+Link: https://nexustechai.com.br/posts/eca-digital-o-que-muda-celular-lojas-de-apps-idade/
+- WhatsApp: ECA Digital: a fiscalização da verificação de idade ficou para 18/3/2027. Apple e Google terão de mandar aos apps só um sinal de idade, sem data de nascimento. https://nexustechai.com.br/posts/eca-digital-o-que-muda-celular-lojas-de-apps-idade/
+- X: ECA Digital: o prazo para as plataformas se adaptarem vai até 17/3/2027 e a fiscalização da idade começa em 18/3. Apple e Google enviarão um sinal de idade aos apps, sem expor a data de nascimento. https://nexustechai.com.br/posts/eca-digital-o-que-muda-celular-lojas-de-apps-idade/
+- Instagram (legenda): A fiscalização da idade no ECA Digital ficou para 18 de março.
+  Apple e Google terão de enviar aos apps só um sinal, como "tem 18 anos ou mais". Data de nascimento exata fica proibida.
+  Mas o controle parental do celular funciona hoje.
+  #ecadigital #controleparental #anpd
+- TikTok/Reels (roteiro de 20 s): "A verificação de idade no celular do seu filho não começa em janeiro." Fato 1: a ANPD empurrou a fiscalização para 18 de março de 2027. Fato 2: Apple e Google enviam aos apps um sinal de idade, sem data de nascimento. Fato 3: o controle parental já funciona hoje. Fecho: passo a passo no link na bio.
+
+## 2027-01-01 · Controle parental no celular: como configurar em Android e iPhone
+Link: https://nexustechai.com.br/posts/como-configurar-controle-parental-celular-filho-android-iphone/
+- WhatsApp: Ganhou celular novo? O controle parental leva uns 15 minutos: Family Link no Android e Tempo de Uso no iPhone. Passo a passo: https://nexustechai.com.br/posts/como-configurar-controle-parental-celular-filho-android-iphone/
+- X: Controle parental no celular do seu filho: Family Link no Android, Tempo de Uso no iPhone. Limite de tela, apps e compras, passo a passo. O Family Link não supervisiona iPhone. https://nexustechai.com.br/posts/como-configurar-controle-parental-celular-filho-android-iphone/
+- Instagram (legenda): Celular novo do seu filho? Configure antes de entregar.
+  Android usa o Family Link, iPhone usa o Tempo de Uso. São gratuitos.
+  Dá para limitar tela, apps e compras. Passo a passo no link.
+  #controleparental #familylink #iphone
+- TikTok/Reels (roteiro de 20 s): "Antes de dar o celular ao seu filho, faça isto." Fato 1: no Android, use o Family Link. Fato 2: no iPhone, use o Tempo de Uso com Compartilhamento Familiar. Fato 3: o Family Link não supervisiona iPhone, cada sistema tem a sua ferramenta. Fecho: passo a passo no link na bio.
+
+## 2027-01-01 · Lançamentos de jogos em janeiro 2027: o que sai e quando
+Link: https://nexustechai.com.br/posts/lancamentos-jogos-janeiro-2027-stranger-than-heaven-forza-horizon-6-ps5-until-dawn-2/
+- WhatsApp: Jogos de janeiro 2027: Stranger Than Heaven dia 15, Forza Horizon 6 no PS5 dia 26 (Premium, dia 21) e Until Dawn 2 dia 28. https://nexustechai.com.br/posts/lancamentos-jogos-janeiro-2027-stranger-than-heaven-forza-horizon-6-ps5-until-dawn-2/
+- X: Janeiro 2027 nos games: Stranger Than Heaven (15/1), Forza Horizon 6 no PS5 (26/1) e Until Dawn 2 (28/1). Lista completa passa de 80 títulos, segundo o Canaltech. https://nexustechai.com.br/posts/lancamentos-jogos-janeiro-2027-stranger-than-heaven-forza-horizon-6-ps5-until-dawn-2/
+- Instagram (legenda): Três datas para marcar em janeiro.
+  Dia 15: Stranger Than Heaven. Dia 26: Forza Horizon 6 no PS5. Dia 28: Until Dawn 2.
+  Preço no Brasil ainda não apareceu.
+  #games #ps5 #lancamentos
+- TikTok/Reels (roteiro de 20 s): "Três datas para marcar em janeiro." Fato 1: Stranger Than Heaven sai dia 15. Fato 2: Forza Horizon 6 chega ao PS5 dia 26. Fato 3: Until Dawn 2 sai dia 28. Fecho: lista completa no link na bio.
+
+## 2027-01-01 · Melhor inteligência artificial para celular em 2027: qual?
+Link: https://nexustechai.com.br/posts/melhor-inteligencia-artificial-celular-2027-chatgpt-gemini-claude-muse/
+- WhatsApp: Qual a melhor IA para o celular? Gemini para quem vive no Google, ChatGPT para uso geral, Claude para texto, Muse para WhatsApp. Todas têm plano grátis: https://nexustechai.com.br/posts/melhor-inteligencia-artificial-celular-2027-chatgpt-gemini-claude-muse/
+- X: Melhor IA para celular em 2027? ChatGPT, Gemini, Claude e Muse têm plano grátis. Gemini para o ecossistema Google, Claude para texto, Muse dentro do WhatsApp. https://nexustechai.com.br/posts/melhor-inteligencia-artificial-celular-2027-chatgpt-gemini-claude-muse/
+- Instagram (legenda): Qual IA instalar no celular?
+  ChatGPT, Gemini, Claude e Muse têm plano grátis, com limites.
+  O Muse funciona no WhatsApp. Comparação no link.
+  #inteligenciaartificial #chatgpt #gemini
+- TikTok/Reels (roteiro de 20 s): "Qual IA instalar no celular?" Fato 1: as quatro têm plano grátis com limites. Fato 2: o Muse funciona no WhatsApp. Fato 3: instale duas e veja qual combina com você. Fecho: comparação no link na bio.
+
+## 2027-01-01 · Celular homologado Anatel: como consultar antes de usar
+Link: https://nexustechai.com.br/posts/celular-homologado-anatel-como-consultar/
+- WhatsApp: Celular novo é homologado pela Anatel? Dá para conferir em 5 minutos: selo, IMEI (*#06#) e modelo. https://nexustechai.com.br/posts/celular-homologado-anatel-como-consultar/
+- X: Como saber se o celular é homologado pela Anatel: confira o selo, o IMEI (digite *#06#) e o modelo na lista de produtos certificados. Leva uns 5 minutos. https://nexustechai.com.br/posts/celular-homologado-anatel-como-consultar/
+- Instagram (legenda): Comprou celular novo? Confira antes de usar.
+  Digite *#06#, veja o IMEI e compare com a caixa e a nota.
+  Depois consulte o modelo no site da Anatel.
+  #anatel #celular #imei
+- TikTok/Reels (roteiro de 20 s): "Seu celular novo é homologado?" Fato 1: procure o selo na caixa e no manual. Fato 2: digite *#06# e compare o IMEI com a caixa. Fato 3: consulte o modelo no site da Anatel. Fecho: passo a passo no link na bio.
+
+## 2027-01-01 · Cabo USB-C HDMI: como funciona e qual comprar
+Link: https://nexustechai.com.br/posts/cabo-usb-c-hdmi-como-usar-qual-comprar/
+- WhatsApp: Cabo USB-C para HDMI só funciona se a porta do celular ou notebook enviar vídeo. Veja como conferir antes de comprar: https://nexustechai.com.br/posts/cabo-usb-c-hdmi-como-usar-qual-comprar/
+- X: Cabo USB-C para HDMI só funciona se a porta do aparelho suportar saída de vídeo. No iPhone, vale do 15 em diante, segundo a Apple. https://nexustechai.com.br/posts/cabo-usb-c-hdmi-como-usar-qual-comprar/
+- Instagram (legenda): Nem todo USB-C joga imagem na TV.
+  A porta precisa aceitar saída de vídeo. Confira no manual.
+  iPhone 15 em diante funciona, segundo a Apple.
+  #usbc #hdmi #tecnologia
+- TikTok/Reels (roteiro de 20 s): "Nem todo USB-C joga imagem na TV." Fato 1: a porta precisa suportar saída de vídeo. Fato 2: o cabo não cria essa função. Fato 3: no iPhone, só do 15 em diante. Fecho: guia no link na bio.
+
+## 2027-01-01 · Cabo USB-C comprido: até quantos metros vale a pena
+Link: https://nexustechai.com.br/posts/cabo-usb-c-comprido-qual-escolher/
+- WhatsApp: Cabo USB-C de 2 m serve para carregar o celular, mas perde velocidade de dados a partir de 1 m: https://nexustechai.com.br/posts/cabo-usb-c-comprido-qual-escolher/
+- X: Cabo USB-C comprido: 2 m resolve para carregar celular, mas a velocidade de dados cai a partir de 1 m. Para notebook, 1 m com potência informada. https://nexustechai.com.br/posts/cabo-usb-c-comprido-qual-escolher/
+- Instagram (legenda): Cabo USB-C grande nem sempre compensa.
+  Para carregar celular, 2 m resolve. Para dados e vídeo, fique em 1 m.
+  Notebook: 1 m com a potência informada.
+  #usbc #cabo #carregador
+- TikTok/Reels (roteiro de 20 s): "Cabo USB-C maior nem sempre é melhor." Fato 1: 2 m resolve para carregar celular. Fato 2: dados rápidos e vídeo, até 1 m. Fato 3: notebook pede cabo com a potência informada. Fecho: guia no link na bio.
+
 ## 2026-12-31 · Pix 2027: o que muda em fevereiro, março e julho
 Link: https://nexustechai.com.br/posts/pix-2027-o-que-muda-boleto-hibrido-comprovante-emprestimo/
 - WhatsApp: O Pix muda em 2027: boleto híbrido em 1/2, comprovante sem anúncio em 1/3, empréstimo com trava de 24h em 1/7. Sem taxa nenhuma: https://nexustechai.com.br/posts/pix-2027-o-que-muda-boleto-hibrido-comprovante-emprestimo/
@@ -333,74 +403,4 @@ Link: https://nexustechai.com.br/posts/nintendo-switch-pro-controller-vale-a-pen
   Se você não usa amiibo, um controle 8BitDo pode resolver. Comparação no link.
   #nintendo #switch #controle
 - TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Controle oficial do Switch ou alternativa?" Fato 1: o oficial lê amiibo. Fato 2: bateria de cerca de 40 h. Fato 3: o 8BitDo Bluetooth funciona no Switch e no Switch 2. Fecho: detalhes no link na bio.
-
-## 2026-12-26 · Óculos Meta Ray-Ban e privacidade: Holanda proíbe a venda
-Link: https://nexustechai.com.br/posts/holanda-proibe-venda-oculos-meta-ray-ban-oakley-privacidade-brasil/
-- WhatsApp: A Justiça da Holanda mandou suspender a venda dos óculos inteligentes da Meta por risco à privacidade. No Brasil, nada muda por ora: https://nexustechai.com.br/posts/holanda-proibe-venda-oculos-meta-ray-ban-oakley-privacidade-brasil/
-- X: Tribunal de Amsterdã suspende a venda dos óculos inteligentes da Meta por risco à privacidade. Multa de 100 mil euros por dia a partir de 18/1. A Meta vai recorrer. No Brasil, nada muda por ora. https://nexustechai.com.br/posts/holanda-proibe-venda-oculos-meta-ray-ban-oakley-privacidade-brasil/
-- Instagram (legenda): Um tribunal da Holanda mandou a Meta parar de vender os óculos Ray-Ban Meta.
-O motivo é a privacidade de quem aparece nas gravações.
-A decisão vale só na Holanda, e a Meta vai recorrer. No Brasil, nada muda por ora.
-#meta #rayban #privacidade
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "A Holanda proibiu a venda dos óculos da Meta." Fato 1: liminar de Amsterdã por risco à privacidade. Fato 2: multa de 100 mil euros por dia a partir de 18 de janeiro. Fato 3: vale só na Holanda e a Meta vai recorrer. Fecho: detalhes no link na bio.
-
-## 2026-12-26 · WhatsApp beta: como entrar no Android e no iPhone, e os riscos
-Link: https://nexustechai.com.br/posts/whatsapp-beta-como-entrar-testar-recursos-android-iphone-riscos/
-- WhatsApp: Quer testar o WhatsApp antes de todo mundo? Android: Play Store. iPhone: TestFlight. As vagas são limitadas: https://nexustechai.com.br/posts/whatsapp-beta-como-entrar-testar-recursos-android-iphone-riscos/
-- X: Como entrar no WhatsApp beta: Play Store no Android, TestFlight no iPhone. Vagas limitadas e app em teste pode dar bug. Passo a passo e riscos: https://nexustechai.com.br/posts/whatsapp-beta-como-entrar-testar-recursos-android-iphone-riscos/
-- Instagram (legenda): Dá para testar os recursos do WhatsApp antes de todo mundo.
-No Android é pela Play Store; no iPhone, pelo TestFlight.
-O problema: vagas limitadas e bugs. Passo a passo no link na bio.
-#whatsapp #tutorial #android
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Dá para usar o WhatsApp do futuro hoje." Fato 1: no Android, pelo programa de testes da Play Store. Fato 2: no iPhone, pelo TestFlight. Fato 3: as vagas são limitadas e o app pode dar problema. Fecho: passo a passo no link na bio.
-
-## 2026-12-26 · O que é friendslop: o gênero de co-op barato que explodiu
-Link: https://nexustechai.com.br/posts/friendslop-o-que-e-genero-jogos-cooperativos-2026/
-- WhatsApp: Você já ouviu falar em friendslop? É o rótulo dos jogos co-op baratos e caóticos que dominaram a Steam: https://nexustechai.com.br/posts/friendslop-o-que-e-genero-jogos-cooperativos-2026/
-- X: Friendslop: o rótulo para jogos co-op baratos e caóticos que dominaram a Steam. A palavra nasceu de uma piada no X em março de 2025. Explico o termo e os jogos: https://nexustechai.com.br/posts/friendslop-o-que-e-genero-jogos-cooperativos-2026/
-- Instagram (legenda): Friendslop é o nome dos jogos cooperativos baratos, caóticos e feitos para jogar com amigos.
-O termo nasceu de uma piada no X em 2025 e hoje descreve uma das maiores tendências da Steam.
-Origem e jogos no link na bio.
-#friendslop #steam #games
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Friendslop: a palavra que define o jogo que você joga com os amigos." Fato 1: rótulo informal para co-op barato e caótico. Fato 2: surgiu de uma piada no X em março de 2025. Fato 3: PEAK e R.E.P.O. estão entre os exemplos. Fecho: lista no link na bio.
-
-## 2026-12-26 · Como configurar TV Samsung nova pela primeira vez
-Link: https://nexustechai.com.br/posts/como-configurar-tv-samsung-primeira-vez/
-- WhatsApp: Ganhou uma TV Samsung? Ordem certa para configurar: controle, Wi-Fi, conta, canais e atualização: https://nexustechai.com.br/posts/como-configurar-tv-samsung-primeira-vez/
-- X: Ganhou TV Samsung? Ordem certa: controle, Wi-Fi, conta, canais da antena e atualização. Controle não pareou? Segure Voltar + Play/Pause por 3 s: https://nexustechai.com.br/posts/como-configurar-tv-samsung-primeira-vez/
-- Instagram (legenda): TV Samsung nova na sala?
-A ordem certa: controle, Wi-Fi, conta, canais da antena e atualização de software.
-A etapa da conta dá para pular e fazer depois. Passo a passo no link na bio.
-#samsung #smarttv #tutorial
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Ganhou uma TV Samsung? Faça nesta ordem." Fato 1: controle e Wi-Fi primeiro. Fato 2: conta Samsung pode ser pulada e feita depois. Fato 3: busca de canais da antena e atualização no final. Fecho: passo a passo no link na bio.
-
-## 2026-12-26 · Fone Bluetooth Lenovo: qual comprar entre GM2 Pro e K3 Pro
-Link: https://nexustechai.com.br/posts/fone-bluetooth-lenovo-qual-comprar-gm2-pro-thinkplus/
-- WhatsApp: Cuidado: a Lenovo ThinkPlus K3 Pro aparece na busca de fone, mas é caixa de som. O fone é o GM2 Pro: https://nexustechai.com.br/posts/fone-bluetooth-lenovo-qual-comprar-gm2-pro-thinkplus/
-- X: Fone Bluetooth Lenovo: o GM2 Pro é fone (até 5 h de bateria, nota 4,7 no Mercado Livre). A ThinkPlus K3 Pro é caixa de som. Não testei, vai pela ficha: https://nexustechai.com.br/posts/fone-bluetooth-lenovo-qual-comprar-gm2-pro-thinkplus/
-- Instagram (legenda): Procurando fone Bluetooth Lenovo?
-O GM2 Pro é fone de ouvido, com até 5 h de bateria. A ThinkPlus K3 Pro é uma caixa de som.
-O nome confunde. Comparativo no link na bio.
-#lenovo #fonebluetooth #tecnologia
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Esse fone Lenovo não é fone." Fato 1: a ThinkPlus K3 Pro é caixa de som, com até 6 h de bateria. Fato 2: o fone de verdade é o GM2 Pro, até 5 h de bateria. Fato 3: nota 4,7 no Mercado Livre, segundo a ficha. Fecho: comparativo no link na bio.
-
-## 2026-12-26 · Power bank Anker: qual comprar entre 10.000 e 20.000 mAh
-Link: https://nexustechai.com.br/posts/power-bank-anker-qual-comprar/
-- WhatsApp: Power bank Anker: Nano para o dia a dia, MagGo para iPhone, A110E para viagem, Zolo de 45 W para vários aparelhos: https://nexustechai.com.br/posts/power-bank-anker-qual-comprar/
-- X: Power bank Anker: 4 modelos, 10.000 a 20.000 mAh. Nano para o dia a dia, MagGo para iPhone (Qi2 15 W), Zolo 45 W para mais de um aparelho: https://nexustechai.com.br/posts/power-bank-anker-qual-comprar/
-- Instagram (legenda): Qual power bank Anker comprar?
-Nano de 10.000 mAh para o dia a dia, MagGo com carga magnética para iPhone, A110E de 20.000 mAh para viagem e Zolo de 45 W.
-Comparativo no link na bio.
-#anker #powerbank #tecnologia
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Qual power bank Anker comprar?" Fato 1: Nano de 10.000 mAh, compacto, para o dia a dia. Fato 2: MagGo tem carga magnética Qi2 de 15 W para iPhone. Fato 3: Zolo de 45 W carrega mais de um aparelho. Fecho: comparativo no link na bio.
-
-## 2026-12-26 · Filme Zelda trailer: elenco completo e estreia em abril
-Link: https://nexustechai.com.br/posts/filme-zelda-primeiro-trailer-elenco-estreia-brasil-abril-2027/
-- WhatsApp: Saiu o trailer do filme de Zelda: 2 minutos sem diálogos, elenco completo e estreia no fim de abril de 2027: https://nexustechai.com.br/posts/filme-zelda-primeiro-trailer-elenco-estreia-brasil-abril-2027/
-- X: Primeiro trailer do filme de Zelda: 2 minutos sem uma fala, Link, Zelda e Ganondorf em cena, Sam Neill e Simon Helberg no elenco. Estreia no fim de abril de 2027 (data no Brasil ainda não confirmada). https://nexustechai.com.br/posts/filme-zelda-primeiro-trailer-elenco-estreia-brasil-abril-2027/
-- Instagram (legenda): O primeiro trailer do filme de Zelda saiu.
-Dois minutos, sem nenhuma fala, com referências a Breath of the Wild e Tears of the Kingdom.
-Estreia no fim de abril de 2027. Elenco e detalhes no link na bio.
-#zelda #nintendo #filme
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "O filme de Zelda tem trailer, e ninguém fala nada." Fato 1: 2 minutos sem diálogos, com Ganondorf, Impa e a Master Sword. Fato 2: elenco inclui Sam Neill e Simon Helberg. Fato 3: estreia no fim de abril de 2027, data brasileira ainda sem confirmação oficial. Fecho: elenco completo no link na bio.
 

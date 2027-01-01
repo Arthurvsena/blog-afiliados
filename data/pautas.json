@@ -12862,7 +12862,7 @@
     "produtos_necessarios": 0,
     "motivo": "Anunciado em 27/12 nos modelos Gemini 4 Carbon e Neon; afeta poucos pedidos, estudo e defesa seguem liberados; mudança de política de uso ainda não concluída. Explicar ao leitor que WhatsApp e banco não ficam menos seguros por isso, sem exagero.",
     "prioridade": "hoje",
-    "status": "pendente",
+    "status": "descartada",
     "criada": "2026-12-29",
     "viral": 2
   },
@@ -12885,7 +12885,7 @@
     "produtos_necessarios": 0,
     "motivo": "Sensor 1/1,1 pol, pixels 0,7 µm, +36% de luz vs HPC (dado da Samsung), em produção em massa. Qual celular usa: Samsung não disse; S27 Ultra com HP6 é vazamento. Conferir a página oficial antes de escrever.",
     "prioridade": "hoje",
-    "status": "pendente",
+    "status": "descartada",
     "criada": "2026-12-29",
     "viral": 2
   },
@@ -13044,9 +13044,11 @@
     "tipo": "guia",
     "produtos_necessarios": 0,
     "motivo": "Força 3,12 em Google e ML, sem post; liga ao hub de cabos USB-C (cabo-usb-c-qual-comprar-celular-carregador-notebook). Explicar que só funciona se a porta aceitar vídeo.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-31",
-    "subnicho": "power-banks-carregadores"
+    "subnicho": "power-banks-carregadores",
+    "viral": 3,
+    "post": "cabo-usb-c-hdmi-como-usar-qual-comprar"
   },
   {
     "id": "cabo-usb-c-comprido-qual-escolher",
@@ -13061,9 +13063,11 @@
     "tipo": "guia",
     "produtos_necessarios": 0,
     "motivo": "Força 2,97 em Google e ML; cauda longa que o hub de cabos não cobre.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-31",
-    "subnicho": "power-banks-carregadores"
+    "subnicho": "power-banks-carregadores",
+    "viral": 2,
+    "post": "cabo-usb-c-comprido-qual-escolher"
   },
   {
     "id": "tomada-inteligente-tuya-funciona-com-alexa",
@@ -13142,7 +13146,8 @@
     "motivo": "Termo em Google e ML sem cobertura; ligar ao comparativo Game Pass x PS Plus e aos posts mensais do PS Plus.",
     "status": "pendente",
     "criada": "2026-12-31",
-    "editoria": "analises"
+    "editoria": "analises",
+    "viral": 3
   },
   {
     "id": "como-configurar-celular-receber-chamadas-so-de-contatos",
@@ -13175,5 +13180,153 @@
     "status": "pendente",
     "criada": "2026-12-31",
     "editoria": "tecnologia"
+  },
+  {
+    "id": "jogos-janeiro-2027-stranger-than-heaven-forza-horizon-6-ps5-until-dawn-2",
+    "titulo": "Jogos de janeiro de 2027: Stranger Than Heaven, Forza Horizon 6 no PS5 e Until Dawn 2",
+    "palavra_chave": "lançamentos jogos janeiro 2027",
+    "secundarias": [
+      "jogos que saem em janeiro 2027"
+    ],
+    "tipo": "noticia",
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Canaltech (30/12/2026)",
+        "url": "https://canaltech.com.br/games/lancamentos-jogos-novos-janeiro-2027/"
+      },
+      {
+        "nome": "PlayStation Blog: Until Dawn 2 launches January 28",
+        "url": "https://blog.playstation.com/?p=422640"
+      },
+      {
+        "nome": "Gematsu: Forza Horizon 6 for PS5 launches January 26, 2027",
+        "url": "https://www.gematsu.com/2026/10/forza-horizon-6-for-ps5-launches-january-26-2027"
+      }
+    ],
+    "produtos_necessarios": 0,
+    "motivo": "Mês novo, calendário completo ainda sem post (só temos semanal e Game Pass/PS Plus). Datas: Stranger Than Heaven, Ananta e TankRat 15/1; Forza Horizon 6 PS5 26/1 (Premium 21/1); Until Dawn 2 28/1 (R$ 284,90 na PS Store BR, segundo Critical Hits); Metroid Ravenous 28/1 no Switch 2. Conferir a lista completa no Canaltech; datas divergem por fuso.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2027-01-01",
+    "viral": 4,
+    "post": "lancamentos-jogos-janeiro-2027-stranger-than-heaven-forza-horizon-6-ps5-until-dawn-2"
+  },
+  {
+    "id": "eca-digital-fiscalizacao-janeiro-2027-celular-lojas-de-apps-idade",
+    "titulo": "ECA Digital: fiscalização começa em janeiro e o que muda no celular do seu filho",
+    "palavra_chave": "eca digital o que muda celular",
+    "secundarias": [
+      "eca digital verificação de idade celular"
+    ],
+    "tipo": "noticia",
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "ANPD: monitoramento de lojas de aplicativos e sistemas operacionais",
+        "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/copy_of_anpd-monitoramento-lojas-de-aplicativos-sistemas-operacionais"
+      },
+      {
+        "nome": "TecMundo: ECA Digital inicia monitoramento de lojas de apps e sistemas",
+        "url": "https://www.tecmundo.com.br/mercado/413812-eca-digital-inicia-monitoramento-de-lojas-de-apps-e-sistemas-operacionais.htm"
+      },
+      {
+        "nome": "ICL Notícias: fiscalização efetiva de aferição de idade começa em 2027",
+        "url": "https://iclnoticias.com.br/fiscalizacao-efetiva-de-afericao-de-idade-eca/"
+      }
+    ],
+    "produtos_necessarios": 0,
+    "motivo": "Terceira fase do cronograma da ANPD começa em janeiro/2027 (foco Apple/Google e Android/iOS); prazo de adequação ao guia de aferição de idade até 17/03/2027. Explicar sem alarmismo; o dia exato do início da fiscalização não está cravado nas fontes, escrever 'a partir de janeiro'.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2027-01-01",
+    "viral": 5,
+    "post": "eca-digital-o-que-muda-celular-lojas-de-apps-idade"
+  },
+  {
+    "id": "celular-novo-presente-como-conferir-homologado-anatel",
+    "titulo": "Ganhou ou comprou celular novo? Como conferir se está homologado pela Anatel",
+    "palavra_chave": "celular homologado anatel como consultar",
+    "secundarias": [
+      "como saber se celular é homologado pela anatel"
+    ],
+    "tipo": "tutorial",
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Anatel: Celulares 5G homologados",
+        "url": "https://www.gov.br/anatel/pt-br/regulado/certificacao/celulares-5g-homologados"
+      },
+      {
+        "nome": "Tecnoblog: O que significa homologado pela Anatel?",
+        "url": "https://tecnoblog.net/responde/o-que-significa-homologado-pela-anatel/"
+      }
+    ],
+    "produtos_necessarios": 0,
+    "motivo": "Pico pós-Natal e de compra de importados/usados; conferir na página da Anatel o passo a passo atual (consulta pelo modelo ou IMEI) antes de escrever.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2027-01-01",
+    "viral": 4,
+    "post": "celular-homologado-anatel-como-consultar"
+  },
+  {
+    "id": "melhor-inteligencia-artificial-celular-2027-chatgpt-gemini-claude-muse",
+    "titulo": "Qual a melhor inteligência artificial para o celular em 2027: ChatGPT, Gemini, Claude ou Muse",
+    "palavra_chave": "melhor inteligência artificial para celular",
+    "secundarias": [
+      "inteligência artificial para celular grátis",
+      "inteligência artificial para celular"
+    ],
+    "fontes_termo": [
+      "google"
+    ],
+    "forca": 3.25,
+    "tipo": "analise",
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "Meta: Muse, o agente pessoal de IA, chega ao Brasil",
+        "url": "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/"
+      }
+    ],
+    "produtos_necessarios": 0,
+    "motivo": "Termos com força 2,9 a 3,3 sem cobertura dedicada. Comparar só o que as páginas oficiais dizem (planos e limites grátis no Brasil); o redator deve abrir as páginas de planos de OpenAI, Google e Anthropic nesta execução e incluí-las em fontes. Linkar os posts existentes de cada IA.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2027-01-01",
+    "viral": 4,
+    "post": "melhor-inteligencia-artificial-celular-2027-chatgpt-gemini-claude-muse"
+  },
+  {
+    "id": "como-configurar-controle-parental-celular-filho-android-iphone",
+    "titulo": "Controle parental no celular do seu filho: como configurar no Android e no iPhone",
+    "palavra_chave": "controle parental celular como configurar",
+    "secundarias": [
+      "como ativar controle parental no celular"
+    ],
+    "tipo": "tutorial",
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Google Family Link",
+        "url": "https://families.google/familylink/"
+      },
+      {
+        "nome": "Apple: Tempo de Uso e Compartilhamento Familiar",
+        "url": "https://www.apple.com/br/families/"
+      },
+      {
+        "nome": "ANPD: ECA Digital",
+        "url": "https://www.gov.br/anpd/pt-br/assuntos/eca-digital"
+      }
+    ],
+    "produtos_necessarios": 0,
+    "motivo": "Pós-Natal (criança ganhou celular) e gancho do ECA Digital em janeiro. Passo a passo pelas páginas oficiais; linkar a notícia do ECA Digital de hoje.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2027-01-01",
+    "viral": 4,
+    "post": "como-configurar-controle-parental-celular-filho-android-iphone"
   }
 ]
