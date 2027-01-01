@@ -675,11 +675,17 @@
   },
   {
    "slug": "marta-e-maria",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2027-01-01",
+   "release": "biblia-2027-01-01",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "filipe-e-o-eunuco",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2027-01-01",
+   "release": "biblia-2027-01-01",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "josafa-e-a-batalha-de-louvor",
