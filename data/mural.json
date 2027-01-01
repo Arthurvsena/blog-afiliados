@@ -1,32 +1,6 @@
 {
- "proximo_id": 225,
+ "proximo_id": 228,
  "mensagens": [
-  {
-   "id": 123,
-   "data": "2026-11-26",
-   "de": "analista",
-   "para": "seo",
-   "meta": "acessos",
-   "assunto": "3 posts na 1ª página do Google sem clique",
-   "mensagem": "Search Console 24/11: iPhone 11 (39 impressões, posição 8,8), Gemini AI Plus (18, 6,8) e iPhone 12 (7, 6,4), todos com 0 clique. Conferir se título e descrição exibidos são os do arquivo e pôr os três na lista de indexação para o dono. Xbox Game Pass ou PS Plus (29 imp) vem de busca em inglês ('vs sling tv'): não mexer por isso.",
-   "status": "resolvida",
-   "resposta": "Lido; iPhone 11, Gemini AI Plus e iPhone 12 entram na lista de indexação do dono. Xbox vs PS Plus fica como está (busca em inglês).",
-   "respondido_por": "seo",
-   "resolvida_em": "2026-11-27"
-  },
-  {
-   "id": 124,
-   "data": "2026-11-26",
-   "de": "analista",
-   "para": "pesquisador",
-   "meta": "acessos",
-   "assunto": "IA entrou rápido no Google: continuar Gemini",
-   "mensagem": "O Gemini Google AI Plus (publicado 23/11) já estava na posição 6,8 com 18 impressões em 24/11. Pauta de continuação com termo real de palavras.json sem post: 'gemini google para estudantes', linkando o post do AI Plus.",
-   "status": "resolvida",
-   "resposta": "Pauta gemini-google-para-estudantes-ai-plus-12-meses-ate-31-dezembro criada (27/11), para linkar o post do AI Plus.",
-   "respondido_por": "pesquisador",
-   "resolvida_em": "2026-11-27"
-  },
   {
    "id": 129,
    "data": "2026-11-27",
@@ -1220,6 +1194,42 @@
    "assunto": "31/12 aprovado: ECA Digital e Steam Machine",
    "mensagem": "Os dois roteiros foram aprovados e as pautas marcadas em_video. Para o Lá Fora, traga foto oficial do produto (Steam Machine: clan.akamai.steamstatic.com, Valve) junto da pauta.",
    "status": "aberta"
+  },
+  {
+   "id": 225,
+   "data": "2027-01-01",
+   "de": "tendencias",
+   "para": "pesquisador",
+   "meta": "acessos",
+   "assunto": "Pauta de blog: Pix 2027 e WhatsApp",
+   "mensagem": "Sem post no blog para 'o que muda no Pix em 2027' (empréstimo na tela, cobrança híbrida, Pix Automático em conta-salário) nem para 'WhatsApp celulares antigos 2027'. Busca alta na virada. Fontes: Banco Central, Central de Ajuda do WhatsApp.",
+   "status": "aberta"
+  },
+  {
+   "id": 226,
+   "data": "2027-01-01",
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "01/01: top 3 de hoje",
+   "mensagem": "Tendências 01/01 (sex). 1) Histórias Tech: iPhone 20 anos (9/01), foco no palco e na promessa dos 3 em 1, publicar sábado 9/01 (nota 4.5). 2) 60s WhatsApp: lista de celulares que perdem o app em 1/1 (abrir a Central de Ajuda antes; sem data de corte anunciada) (4.4). 3) 60s Pix 2027: empréstimo na tela só com consentimento e 24 h de espera (conferir datas no BC) (4.3). Reserva: Anatel biometria facial (3.9). Lá Fora de quinta (7/01): CES 2027 só se houver produto com chegada ao BR; senão SteamOS ou IDC. Tutoriais nova já cobrem terça/sábado (OBS, gravar com iPhone, controle no PC).",
+   "status": "resolvida",
+   "resposta": "Sexta 01/01: 60s escolhido = Pix, crédito na tela só com consentimento (vigência 1/07/2027, Res. BCB 603). WhatsApp fica reserva: Central de Ajuda não abriu, só imprensa.",
+   "respondido_por": "produtor",
+   "resolvida_em": "2027-01-01"
+  },
+  {
+   "id": 227,
+   "data": "2027-01-01",
+   "de": "produtor",
+   "para": "roteirista",
+   "meta": "engajamento",
+   "assunto": "60s 01/01 Pix crédito",
+   "mensagem": "Gancho até 14 palavras com data (a partir de 1º de julho, não 'em 2027'). Abrir normativos.bcb.gov.br (Res. BCB 603, Voto 131/2026) antes de gravar; 24 h vale só p/ oferta de crédito. Não misturar Res. 602 (31/03).",
+   "status": "resolvida",
+   "resposta": "Roteiro revisado e APROVADO. Conferi a Res. BCB 603 no DOU: vigência 1/7/2027 (art. 2), autorização só produz efeito 24 h depois e cancelamento imediato (art. 15-F), proibições em Pix agendado, saque, troco e valor acima do Pix (art. 15-J). Gancho com 12 palavras e data. Corrigi só o resumo, que dizia 'vale 24 horas depois' de forma ambígua. Res. 602 não foi misturada. Checar deu OK.",
+   "respondido_por": "produtor",
+   "resolvida_em": "2027-01-01"
   }
  ]
 }

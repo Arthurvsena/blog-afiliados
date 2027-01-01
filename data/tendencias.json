@@ -1,6 +1,215 @@
 {
- "atualizado": "2026-12-31",
+ "atualizado": "2027-01-01",
  "tendencias": [
+  {
+   "origem": "br",
+   "data": "2027-01-01",
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "alerta",
+   "nota": 4.4,
+   "assunto": "WhatsApp: a lista de celulares que 'perdem o app em 1º de janeiro' circula de novo. O que a Central de Ajuda realmente exige",
+   "palavra_chave": "whatsapp celulares antigos 2027",
+   "por_que_em_alta": "Virada de ano puxa 'o que muda em 2027' (Google Trends BR de hoje: 'salário mínimo' 2000+, 'dia 1 de janeiro é feriado' 500+, mas nenhum termo de tecnologia direto). Listas de aparelhos sem WhatsApp circulam em Diário do Comércio, Visu Network e Jornal Opção; a Correio do Estado (23/12) diz que a Central de Ajuda pede Android 6.0 e iOS 15.5 e que não há data de corte anunciada para 2027. Serviço ao consumidor e boato, linha que já deu view. Sem dado vidIQ (nota menor).",
+   "evidencias": [
+    "https://correiodoestado.com.br/extra/2026/12/23/whatsapp-prepara-mudancas-de-compatibilidade-para-2027-e-celulares-antigos-podem-perder-acesso.html",
+    "https://visu.network/br/noticias/whatsapp-vai-parar-de-funcionar-celulares-antigos/"
+   ],
+   "angulo": "Gancho (até 14 palavras): 'Seu celular perde o WhatsApp hoje? A lista que circula não tem data.' Mostra o requisito atual (Android 6.0, iOS 15.5), o que a Meta costuma fazer (aviso dentro do app antes) e como ver a versão do seu aparelho. Comentário seco: toda virada de ano tem a mesma lista. Só o que a Central de Ajuda confirmar.",
+   "fontes": [
+    {
+     "nome": "Central de Ajuda do WhatsApp (requisitos do sistema)",
+     "url": "https://faq.whatsapp.com/"
+    },
+    {
+     "nome": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/extra/2026/12/23/whatsapp-prepara-mudancas-de-compatibilidade-para-2027-e-celulares-antigos-podem-perder-acesso.html"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://faq.whatsapp.com/ (tela com o requisito grifado; crédito WhatsApp)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "A página oficial do WhatsApp com os requisitos NÃO abriu nesta execução (a URL testada era de outro assunto): abrir a Central de Ajuda/página de download e confirmar Android 6.0 e iOS 15.5 antes de falar. Os números vêm só da Correio do Estado (que cita a Central de Ajuda). Não dizer 'é boato' sem a fonte oficial; dizer 'não há data anunciada'.",
+   "status": "nova"
+  },
+  {
+   "origem": "br",
+   "data": "2027-01-01",
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "alerta",
+   "nota": 4.3,
+   "assunto": "Pix em 2027: o banco só poderá te oferecer empréstimo na tela do Pix se você autorizar, e o primeiro anúncio espera 24 horas",
+   "palavra_chave": "pix 2027 o que muda empréstimo",
+   "por_que_em_alta": "Seu Dinheiro, Olhar Digital (28/12), Istoé Dinheiro (29/12), Exame e Diário do Pará cobrem o calendário do Pix em 2027 (fev, mar e 1º/07). Pix e golpe são linhas que já deram view (Pix R$ 7 mil, 21/12, nota 4.8). Ângulo novo: o que o app pode e não pode fazer na tela, diferente do 60s de limite noturno. Sem dado vidIQ.",
+   "evidencias": [
+    "https://www.seudinheiro.com/2026/financas-pessoais/o-pix-vai-mudar-no-seu-celular-em-2027-trava-de-24h-no-emprestimo-fim-da-duplicidade-e-mais-veja-o-que-muda/",
+    "https://olhardigital.com.br/2026/12/28/pro/pix-tera-novas-regras-para-emprestimos-boletos-e-contas-salario-em-2027-veja-mudancas/",
+    "https://exame.com/invest/minhas-financas/pix-2027-o-calendario-com-tudo-o-que-muda-em-fevereiro-marco-e-julho/"
+   ],
+   "angulo": "Gancho (até 14 palavras): 'Em 2027, o app do banco não pode empurrar empréstimo na tela do Pix.' Consentimento expresso, 24 h até o primeiro anúncio, custo total e CET antes de confirmar, aba própria. Fecha com o que fazer: não ativar se não quiser. Comentário seco: a tela do Pix deixa de ser vitrine.",
+   "fontes": [
+    {
+     "nome": "Seu Dinheiro",
+     "url": "https://www.seudinheiro.com/2026/financas-pessoais/o-pix-vai-mudar-no-seu-celular-em-2027-trava-de-24h-no-emprestimo-fim-da-duplicidade-e-mais-veja-o-que-muda/"
+    },
+    {
+     "nome": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/28/pro/pix-tera-novas-regras-para-emprestimos-boletos-e-contas-salario-em-2027-veja-mudancas/"
+    },
+    {
+     "nome": "Banco Central, Pix",
+     "url": "https://www.bcb.gov.br/estabilidadefinanceira/pix"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.bcb.gov.br/estabilidadefinanceira/pix (tela com trecho grifado; crédito Banco Central)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Só li o resumo do Seu Dinheiro; Olhar Digital e Exame só em resumo de busca. Datas divergem entre veículos (fev/mar/1º de julho de 2027 para itens diferentes): abrir a norma/comunicado do Banco Central e usar só a data que ele traz para o empréstimo. Não afirmar quem foi multado nem prometer fim de golpes. [Produtor 01/01: Seu Dinheiro lido: manual 'Requisitos Mínimos para a Experiência do Usuário do Pix' divulgado pelo BC em 28/12/2026, vigência 1º/07/2027. Busca: Resolução BCB 603/2026 (crédito no Pix só com autorização prévia, 24 h), 602 vale 31/03/2027 (outro tema, não misturar), Voto do BC 131/2026 em normativos.bcb.gov.br. Regra de 24 h é só para oferta de crédito, não para todo Pix. Proibido ofertar crédito maior que a transação, em Pix agendado e com saque/troco (fontes de imprensa). Gancho não pode dizer 'em 2027' sem data: dizer 'a partir de 1º de julho'. Texto original do BC ainda não aberto: roteirista abre normativos.bcb.gov.br antes de gravar.]",
+   "status": "em_video"
+  },
+  {
+   "origem": "br",
+   "data": "2027-01-01",
+   "quadro": "historias",
+   "tipo": "short",
+   "formato": "curiosidade",
+   "nota": 4.5,
+   "assunto": "Histórias Tech: 9 de janeiro de 2007, o dia em que Steve Jobs apresentou o iPhone (faz 20 anos no sábado dia 9) e a demo que tinha um caminho certo para não travar",
+   "palavra_chave": "primeiro iphone 2007 história",
+   "por_que_em_alta": "O iPhone faz 20 anos em 9/01/2027 (fonte: Apple Newsroom, 9/1/2007; Canaltech, TecMundo, Olhar Digital e Forbes Brasil já falam dos 20 anos e do modelo comemorativo). Nostalgia e celular são linhas de view; o sábado 9/01 é a data redonda. Diferente do episódio da BlackBerry (mesmo dia, outro protagonista): aqui o foco é o palco, o produto e a promessa de 'três produtos em um'.",
+   "evidencias": [
+    "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html",
+    "https://canaltech.com.br/smartphone/primeiro-iphone-foi-apresentado-ha-18-anos-relembre-anuncio/"
+   ],
+   "angulo": "Momento dramático: a plateia vibrando na Macworld. Auge: a promessa (iPod, celular e internet em um, tela 3,5 pol., 2 MP, até 8 GB). Virada: só chegou às lojas em 29/06/2007, o preço alto, a fila e o que a Apple teve de ajustar depois. Lição: produto vende por ter uma ideia clara, não por ter a lista de recursos. Fecha: qual foi o seu primeiro celular? Publicar no sábado 9/01 para casar com a data.",
+   "fontes": [
+    {
+     "nome": "Apple Newsroom (9/1/2007)",
+     "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html"
+    },
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/smartphone/primeiro-iphone-foi-apresentado-ha-18-anos-relembre-anuncio/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html (foto de imprensa, crédito Apple)",
+    "Wikimedia Commons: iPhone (1ª geração), licença a conferir"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Ficha técnica, preço de lançamento e data de venda (29/06/2007) em 2 fontes (Apple e imprensa); não afirmar detalhes da demo dos bastidores sem fonte; não inventar falas de Jobs, citar só a transcrição da keynote. Número do episódio = maior numero em videos.json + 1. Se a BlackBerry for no mesmo fim de semana, variar gancho e abertura.",
+   "status": "nova"
+  },
+  {
+   "origem": "br",
+   "data": "2027-01-01",
+   "quadro": "60s",
+   "tipo": "short",
+   "formato": "explicador",
+   "nota": 3.9,
+   "assunto": "Reconhecimento facial para linha de celular: o que a Anatel aprovou, a 1ª data (30/09/2027) e o que NÃO acontece em 2027",
+   "palavra_chave": "anatel reconhecimento facial linha celular",
+   "por_que_em_alta": "Virada de ano: 'o que muda em 2027'. Istoé, Jovem Pan e Agência Brasil cobrem a regra aprovada em 28/10; as fontes divergem sobre o prazo das linhas antigas (dez/2028 x jan/2029). Afeta todo dono de chip. Segue a linha 'Anatel protege' (15/12). Sem dado vidIQ.",
+   "evidencias": [
+    "https://istoe.com.br/reconhecimento-facial-obrigatorio-linhas-celular-anatel",
+    "https://jovempan.com.br/?p=2026107139"
+   ],
+   "angulo": "Gancho (até 14 palavras): 'Seu chip vai pedir o seu rosto, mas não em 2027.' Quem é afetado (linha nova pré-paga a partir de 30/09/2027), linha antiga só depois, e o que a agência diz sobre bloqueio. Só datas da Anatel.",
+   "fontes": [
+    {
+     "nome": "Anatel (página da regra a conferir)",
+     "url": "https://www.gov.br/anatel/pt-br"
+    },
+    {
+     "nome": "Istoé",
+     "url": "https://istoe.com.br/reconhecimento-facial-obrigatorio-linhas-celular-anatel"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.gov.br/anatel/pt-br (tela com trecho grifado; crédito Anatel)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Só resumos de busca: abrir a resolução/notícia da Anatel e a Agência Brasil e usar as datas de lá, sem misturar jan/2029 e dez/2028. Não dizer que a linha será bloqueada em 2027.",
+   "status": "nova"
+  },
+  {
+   "origem": "gringo",
+   "data": "2027-01-01",
+   "quadro": "lafora",
+   "tipo": "longo",
+   "formato": "explicador",
+   "nota": 3.6,
+   "assunto": "CES 2027 (6 a 9/01): o que a Samsung, a LG e a Intel mostram e o que de verdade chega ao Brasil",
+   "palavra_chave": "ces 2027 o que chega ao brasil",
+   "por_que_em_alta": "Notebookcheck e Visu Network listam as datas (6 a 9/01, Las Vegas), o evento 'The First Look' da Samsung (4/01), o da Intel (5/01, CPUs Nova Lake) e a LG com Gram Pro OLED e TVs. Critério gringo: 2+ fontes de fora (sim), importa ao BR (a ver), pouco coberto em PT (a conferir no YouTube BR), puxa post (guia de TV/notebook, a conferir): 3 de 4 provável. Sem dado vidIQ e nada anunciado ainda: nota baixa até o evento.",
+   "evidencias": [
+    "https://www.notebookcheck.net/CES-2027-in-Las-Vegas-Dates-News-and-Product-Launches.1194081.0.html",
+    "https://visu.network/br/noticias/ces-2027-datas-palestras-novidades/"
+   ],
+   "angulo": "Gancho: 'A CES começa na quarta. Desses lançamentos, quais dá para comprar aqui e por quanto?' Só avançar na quinta (7/01) com o que já foi anunciado em 2+ fontes e com preço/chegada ao Brasil quando houver; o resto é 'sem data'. Alternativas do catálogo para o que não chega.",
+   "fontes": [
+    {
+     "nome": "Notebookcheck (CES 2027)",
+     "url": "https://www.notebookcheck.net/CES-2027-in-Las-Vegas-Dates-News-and-Product-Launches.1194081.0.html"
+    },
+    {
+     "nome": "Visu Network",
+     "url": "https://visu.network/br/noticias/ces-2027-datas-palestras-novidades/"
+    }
+   ],
+   "imagens_oficiais": [
+    "Salas de imprensa da Samsung, LG e Intel (a buscar após os anúncios)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "TV/notebook do catálogo como alternativa, se houver."
+   },
+   "verificar_antes": "Nada foi anunciado ainda: não escrever roteiro antes de 6/01. Confirmar datas na página oficial da CES; descartar o que for só vazamento. Se não houver ao menos 1 produto com chegada ao Brasil, trocar por outro lafora (SteamOS ou IDC).",
+   "status": "nova"
+  },
+  {
+   "origem": "gringo",
+   "data": "2026-12-31",
+   "quadro": "lafora",
+   "tipo": "longo",
+   "formato": "lafora",
+   "nota": 4.3,
+   "assunto": "Steam Machine: o PC-console da Valve já se compra nos EUA (US$ 1.049 o de 512 GB), sem venda oficial no Brasil. Quanto custaria aqui e alternativas",
+   "por_que_em_alta": "Valve abriu a compra direta do modelo de 512 GB nos EUA (Digital Trends, GamingOnLinux, Tom's Guide, nov/2026); Canaltech estima R$ 10 mil a R$ 15 mil no Brasil; Valve promete novidades de preço em janeiro de 2027.",
+   "palavra_chave": "steam machine brasil preço",
+   "fontes": [
+    {
+     "nome": "Digital Trends",
+     "url": "https://digitaltrends.com/computing/valve-ends-waitlist-for-steam-machine-and-signals-imminent-price-hike-in-2027"
+    },
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/games/steam-machine-no-brasil-preco-da-versao-basica-pode-passar-dos-r-10-mil/"
+    }
+   ],
+   "verificar_antes": "Não afirmar aumento de preço (fontes divergem). Preço no Brasil sempre como estimativa.",
+   "status": "em_video"
+  },
   {
    "origem": "br",
    "data": "2026-12-30",
@@ -158,6 +367,93 @@
     "como_encaixa": "Controle para celular do catálogo, se houver."
    },
    "verificar_antes": "Achar fonte oficial e 2+ veículos de fora; se não houver, descartar.",
+   "status": "nova"
+  },
+  {
+   "origem": "br",
+   "data": "2026-12-30",
+   "quadro": "tutorial",
+   "tipo": "longo",
+   "formato": "tutorial",
+   "nota": 4.3,
+   "assunto": "Como usar o CapCut no PC: do zero ao primeiro vídeo editado (passo a passo 2026)",
+   "por_que_em_alta": "vidIQ: 'como usar capcut pc' 239 mil buscas/mês, concorrência 30, nota 76 (e 'como editar capcut pc' 274 mil, nota 76). Tutorial 100% mostrável com gravação de tela.",
+   "evidencias": [
+    "data/vidiq.json: como usar capcut pc, 239.241 buscas/mês, concorrência 30, nota 76"
+   ],
+   "palavra_chave": "como usar capcut pc",
+   "angulo": "Resultado primeiro: o vídeo pronto em 10 s, depois instalar, importar, cortar, legenda automática e exportar. Erros comuns: marca d'água, exportar em baixa resolução.",
+   "fontes": [
+    {
+     "nome": "CapCut (site oficial)",
+     "url": "https://www.capcut.com/"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial; se houver notebook ou mouse no catálogo, só no fim."
+   },
+   "verificar_antes": "Conferir os passos nas páginas oficiais antes do roteiro.",
+   "status": "nova"
+  },
+  {
+   "origem": "br",
+   "data": "2026-12-30",
+   "quadro": "tutorial",
+   "tipo": "longo",
+   "formato": "tutorial",
+   "nota": 4.3,
+   "assunto": "Como gravar a tela do PC no Windows 11 sem programa (com som), passo a passo",
+   "por_que_em_alta": "vidIQ: 'como gravar tela do pc' 248 mil buscas/mês, concorrência 41, nota 72 (e 'como gravar a tela do pc' 210 mil). Liga com os tutoriais de PC que já deram clique.",
+   "evidencias": [
+    "data/vidiq.json: como gravar tela do pc, 247.803 buscas/mês, concorrência 41, nota 72"
+   ],
+   "palavra_chave": "como gravar tela do pc",
+   "angulo": "Resultado primeiro: um atalho e a tela gravando. Ferramenta de Captura e Xbox Game Bar do próprio Windows; erros comuns: sem som do microfone, onde o arquivo fica salvo.",
+   "fontes": [
+    {
+     "nome": "Suporte Microsoft (Windows)",
+     "url": "https://support.microsoft.com/pt-br/windows"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial; microfone ou headset do catálogo, se houver."
+   },
+   "verificar_antes": "Conferir os passos nas páginas oficiais antes do roteiro.",
+   "status": "nova"
+  },
+  {
+   "origem": "br",
+   "data": "2026-12-30",
+   "quadro": "tutorial",
+   "tipo": "longo",
+   "formato": "tutorial",
+   "nota": 4.3,
+   "assunto": "Como formatar o PC no Windows 11 sem perder arquivos (restaurar o PC), passo a passo",
+   "por_que_em_alta": "vidIQ: 'como formatar o pc' 271 mil buscas/mês, concorrência 39, nota 73 (grupo 'formatar' forte: 'formatar pc' 357 mil, 'formatar notebook' 90 mil). Diferente do 'limpar PC' já feito.",
+   "evidencias": [
+    "data/vidiq.json: como formatar o pc, 270.849 buscas/mês, concorrência 39, nota 73"
+   ],
+   "palavra_chave": "como formatar o pc",
+   "angulo": "Resultado primeiro: o PC zerado. Backup antes, 'Restaurar o PC' em Configurações, manter ou remover arquivos; erros comuns: chave do Windows, drivers depois.",
+   "fontes": [
+    {
+     "nome": "Suporte Microsoft (Windows)",
+     "url": "https://support.microsoft.com/pt-br/windows"
+    }
+   ],
+   "imagens_oficiais": [],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial; SSD ou pendrive do catálogo, se houver."
+   },
+   "verificar_antes": "Conferir os passos nas páginas oficiais antes do roteiro.",
    "status": "nova"
   },
   {
@@ -595,48 +891,6 @@
   {
    "origem": "br",
    "post_relacionado": "",
-   "status": "em_video",
-   "data": "2026-12-23",
-   "quadro": "60s",
-   "tipo": "short",
-   "formato": "alerta",
-   "nota": 4.7,
-   "assunto": "iOS 27.3.1: Apple corrige falha que pode ter sido explorada em ataque sofisticado; iPhone XS e XR só recebem correção parcial",
-   "palavra_chave": "ios 27.3.1 atualizar iphone",
-   "por_que_em_alta": "Lançado em 21/12; coberto por Oficina da Net, MacRumors, 9to5Mac e Engadget. Segurança/serviço ao consumidor e iPhone são pautas que dão view; sem termo de Google Trends hoje (nenhum item de tecnologia no top BR), nota de demanda sem dado vidIQ.",
-   "evidencias": [
-    "https://support.apple.com/en-ae/150281",
-    "https://macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
-    "https://engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited",
-    "https://www.oficinadanet.com.br/iphone/75110-ios-27-3-1-fecha-brecha-usada-em-ataque-contra-iphones"
-   ],
-   "angulo": "Gancho: 'Seu iPhone tem uma falha que a Apple diz que pode ter sido usada em ataque.' O que mudou no 27.3.1 (3 correções), quem recebe (iPhone 11 em diante), XS/XR ficam com iOS 18.7.x e correção parcial, como atualizar (Ajustes > Geral > Atualização de Software) e ativar atualização automática. Comentário seco: a atualização que você adiava desde o 27.3.",
-   "fontes": [
-    {
-     "nome": "Apple, conteúdo de segurança do iOS 27.3.1",
-     "url": "https://support.apple.com/en-ae/150281"
-    },
-    {
-     "nome": "MacRumors",
-     "url": "https://macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/"
-    },
-    {
-     "nome": "Oficina da Net",
-     "url": "https://www.oficinadanet.com.br/iphone/75110-ios-27-3-1-fecha-brecha-usada-em-ataque-contra-iphones"
-    }
-   ],
-   "imagens_oficiais": [
-    "https://support.apple.com/en-ae/150281 (print do aviso de segurança, crédito Apple)"
-   ],
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "verificar_antes": "Apple diz 'may have been exploited in an extremely sophisticated attack' contra pessoas específicas: não dizer que o usuário comum está sob ataque nem quem atacou. A página da Apple do iOS 18.7.13 (XS/XR) não foi aberta: conferir antes de afirmar 'correção parcial'; senão dizer só que XS/XR ficam na linha iOS 18. Não afirmar que o backup do usuário foi invadido. [Produtor 23/12: página Apple en-ae/150281 aberta. Confirmado: lançado 21/12/2026; iPhone 11 em diante; 3 correções (boringssl CVE-2026-114015 interceptar tráfego; MobileBackup CVE-2026-145459 execução de código via SQLite, com a frase 'may have been exploited in an extremely sophisticated attack against specific targeted individuals' em versões ANTERIORES ao iOS 27.3; WebKit CVE-2026-145443 IP exposto com Private Relay). A página NÃO cita iOS 18.7.x nem XS/XR: NÃO dizer 'correção parcial'; dizer só 'iPhone 11 em diante' ou omitir XS/XR.]"
-  },
-  {
-   "origem": "br",
-   "post_relacionado": "",
    "status": "nova",
    "data": "2026-12-23",
    "quadro": "60s",
@@ -697,46 +951,6 @@
   {
    "origem": "br",
    "post_relacionado": "",
-   "status": "em_video",
-   "data": "2026-12-22",
-   "quadro": "60s",
-   "tipo": "short",
-   "formato": "alerta",
-   "nota": 4.6,
-   "assunto": "Golpe da 'taxa de embarque' da Gol no WhatsApp: golpistas usam dados vazados reais da sua reserva e cobram Pix",
-   "palavra_chave": "golpe taxa de embarque gol whatsapp",
-   "por_que_em_alta": "Canaltech, Brasilturis, Diário do Pará, Seu Dinheiro e Kaspersky cobrem; a Gol confirmou acesso indevido em 10/12 e a Anac alertou. Semana de viagens de Natal. Golpe/serviço ao consumidor é a pauta que mais deu view no canal.",
-   "evidencias": [
-    "https://canaltech.com.br/apps/dados-vazados-da-gol-sao-usados-por-golpistas-em-cobranca-falsa-pelo-whatsapp/",
-    "https://www.voegol.com.br/pt-PT/w/sobre-a-gol/imprensa/golpe-whatsapp-aviso-aos-clientes"
-   ],
-   "angulo": "Gancho: 'Chegou uma taxa de embarque da Gol no seu WhatsApp, com o número certo da sua reserva? É golpe.' Por que parece real (dados vazados), a regra da Gol (não cobra por WhatsApp), e o que fazer (conferir só no app/site, não pagar Pix, trocar senhas se informou). Comentário seco: golpista também sabe seu assento.",
-   "fontes": [
-    {
-     "nome": "Gol (aviso oficial)",
-     "url": "https://www.voegol.com.br/pt-PT/w/sobre-a-gol/imprensa/golpe-whatsapp-aviso-aos-clientes"
-    },
-    {
-     "nome": "Canaltech",
-     "url": "https://canaltech.com.br/apps/dados-vazados-da-gol-sao-usados-por-golpistas-em-cobranca-falsa-pelo-whatsapp/"
-    },
-    {
-     "nome": "Passageiro de Primeira (Gol e Anac alertam)",
-     "url": "https://passageirodeprimeira.com/gol-e-anac-alertam-sobre-golpes-no-whatsapp-envolvendo-falsa-cobranca-de-taxa-de-embarque/"
-    }
-   ],
-   "imagens_oficiais": [
-    "https://www.voegol.com.br/pt-PT/w/sobre-a-gol/imprensa/golpe-whatsapp-aviso-aos-clientes (print do aviso, crédito Gol)"
-   ],
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "verificar_antes": "Abrir o aviso da Gol para ler o texto exato. Número de afetados não foi divulgado; dados de passaporte só pela Kaspersky: não afirmar. Não dizer quem atacou."
-  },
-  {
-   "origem": "br",
-   "post_relacionado": "",
    "status": "nova",
    "data": "2026-12-22",
    "quadro": "60s",
@@ -765,37 +979,6 @@
     "como_encaixa": "Editorial puro."
    },
    "verificar_antes": "Não consegui confirmar o jogo de hoje nas buscas (resultados de outros dias). Abrir a página oficial antes; sem confirmação, descartar. Pauta de reserva do 60s."
-  },
-  {
-   "origem": "br",
-   "post_relacionado": "",
-   "status": "em_video",
-   "data": "2026-12-22",
-   "quadro": "tutorial",
-   "tipo": "longo",
-   "formato": "tutorial",
-   "nota": 4.4,
-   "assunto": "Como formatar o iPhone antes de vender, dar de presente ou trocar (passo a passo 2026)",
-   "palavra_chave": "como formatar iphone",
-   "por_que_em_alta": "vidIQ: 'como formatar iphone' 83 mil buscas/mês, concorrência 26, nota 74; 'como resetar iphone' 55 mil, conc. 26, nota 72. Época de Natal e troca de aparelho; DougTech tem tutorial de iPhone com 104x a média (vidIQ 20/12).",
-   "evidencias": [
-    "data/vidiq.json (vidIQ): como formatar iphone 83000, concorrência 26, nota 74"
-   ],
-   "angulo": "Resultado primeiro: 'iPhone zerado e seguro para vender em 5 minutos'. Passos: backup, sair do Apple ID e desligar Buscar, Ajustes > Geral > Transferir ou Redefinir > Apagar Conteúdo e Ajustes; erros: pede senha do Apple ID, Bloqueio de Ativação. Para quem não serve: iPhone sem acesso ao Apple ID (caminho de recuperação). Gravação de tela da página de suporte da Apple.",
-   "fontes": [
-    {
-     "nome": "Suporte Apple (Apagar o iPhone)",
-     "url": "https://support.apple.com/pt-br/108931"
-    }
-   ],
-   "imagens_oficiais": [
-    "https://support.apple.com/pt-br (gravação de tela, crédito Apple)"
-   ],
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "verificar_antes": "Conferir na página oficial os caminhos do iOS atual antes de escrever os passos (o URL do artigo pode ter mudado; ache pela busca no suporte da Apple)."
   },
   {
    "origem": "gringo",
@@ -878,52 +1061,6 @@
     "id": "",
     "como_encaixa": ""
    },
-   "status": "em_video",
-   "data": "2026-12-21",
-   "quadro": "60s",
-   "tipo": "short",
-   "formato": "alerta",
-   "nota": 4.8,
-   "assunto": "Banco Central limita a R$ 7 mil o uso de dinheiro recebido por Pix à noite, fins de semana e feriados (vale a partir de 1/03/2027)",
-   "por_que_em_alta": "3º termo em alta no Google Trends BR hoje ('dinheiro', 500+) com G1 e CNN Brasil cobrindo; anunciada em 18/12. Serviço ao consumidor + golpe, tema que já deu view no canal.",
-   "evidencias": [
-    "https://agenciagbc.com/2026/12/20/banco-central-define-novos-limites-para-transacoes-via-pix-a-noite-finais-de-semana-e-feriados/",
-    "https://diariodopara.com.br/seu-bolso/recebeu-dinheiro-a-noite-bc-cria-limite-para-transferencias-veja-o-que-muda/"
-   ],
-   "angulo": "Gancho: 'Recebeu R$ 10 mil num sábado? Só dá pra usar R$ 7 mil.' Pessoa física R$ 7 mil e empresa não autorizada R$ 30 mil; o excedente libera às 6h do próximo dia útil; pode pedir limite maior com análise de risco. Para frear golpistas que esvaziam a conta rápido. Não confundir com o limite de envio noturno de R$ 1 mil.",
-   "fontes": [
-    {
-     "nome": "Seu Dinheiro",
-     "url": "https://www.seudinheiro.com/2026/empresas/pix-transferencias-e-pagamentos-terao-novas-travas-a-noite-e-nos-fins-de-semana-em-2027-veja-o-que-muda-miql/"
-    },
-    {
-     "nome": "NSC Total",
-     "url": "https://www.nsctotal.com.br/economia/pix-tera-limite-de-r-7-mil-para-movimentacoes-noturnas-com-nova-regra-do-banco-central-veja-quando-comeca"
-    },
-    {
-     "nome": "Rankia",
-     "url": "https://rankia.com.br/pix-limite-7-mil-noite-fim-de-semana-feriado-marco-2027/"
-    },
-    {
-     "nome": "Agência GBC",
-     "url": "https://agenciagbc.com/2026/12/20/banco-central-define-novos-limites-para-transacoes-via-pix-a-noite-finais-de-semana-e-feriados/"
-    },
-    {
-     "nome": "Diário do Pará",
-     "url": "https://diariodopara.com.br/seu-bolso/recebeu-dinheiro-a-noite-bc-cria-limite-para-transferencias-veja-o-que-muda/"
-    }
-   ],
-   "verificar_antes": "Não achei o texto da resolução no site do BC (relatos citam Res. BCB 639 e início em 1/03/2027). Roteirista: conferir no gov.br/bcb e se alcança só Pix ou TED/boleto também (fontes divergem). Se não confirmar, não publicar. [Produtor 25/12: confirmado por busca em Seu Dinheiro, NSC Total, Rankia, Omie, BP Money: Res. BCB 639 de 18/12/2026, vale de 1/03/2027, janela 20h-6h, fins de semana e feriados, R$ 7 mil pessoa fisica/MEI e R$ 30 mil empresa nao autorizada, excedente liberado as 6h do proximo dia util, so vale para dinheiro recebido na janela (saldo anterior fica livre); fontes divergem sobre quem pode elevar o limite (cliente pede x banco libera apos analise): nao afirmar. Texto do BC nao aberto: o roteirista tenta gov.br/bcb; senao citar 'segundo a imprensa'.]",
-   "palavra_chave": "limite pix 7 mil noite"
-  },
-  {
-   "origem": "br",
-   "imagens_oficiais": [],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": ""
-   },
    "status": "nova",
    "data": "2026-12-21",
    "quadro": "tutorial",
@@ -971,82 +1108,6 @@
      "url": "https://faq.whatsapp.com"
     }
    ]
-  },
-  {
-   "data": "2026-12-20",
-   "origem": "br",
-   "tipo": "short",
-   "formato": "curiosidade",
-   "imagens_oficiais": [],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": ""
-   },
-   "status": "em_video",
-   "quadro": "historias",
-   "nota": 4.7,
-   "assunto": "Histórias Tech: o bug do milênio (Y2K): o dia 31/12/1999 em que o mundo gastou centenas de bilhões para nada acontecer",
-   "por_que_em_alta": "Virada do ano em 11 dias: o tema volta à conversa todo fim de ano. Evergreen com tensão e final inesperado. Estimativas divergem (US$ 100 bi Senado EUA; US$ 134 bi IDC EUA; ~US$ 300 bi global): usar faixa e citar a fonte de cada número. Atualizado 26/12: virada em 5 dias; Google Trends BR de hoje sem tema de tecnologia no topo, então o gancho sazonal pesa. Parente do que já deu view (nostalgia). Episódio pede numero = maior em videos.json + 1.",
-   "evidencias": [
-    "https://canaltech.com.br/produtos/o-que-foi-o-bug-do-milenio-que-aterrorizou-os-anos-2000/",
-    "https://www.eset.com/br/blog/cultura/bug-do-milenio-o-dia-em-que-o-mundo-temeu-um-colapso-tecnologico/",
-    "https://www.computerworld.com/article/1377517/senate-y2k-fixes-worth-the-billions-spent.html"
-   ],
-   "angulo": "Gancho (até 14 palavras): 'Em 31/12/1999 o mundo esperou os computadores quebrarem. Não quebraram.' Auge (data/linha): medo do ano de 2 dígitos. Virada (barras): custo em faixa com fonte de cada número. Lição: desastre evitado parece exagero; fecha com pergunta ('e o bug de 2038?'). Fotos Wikimedia/CC e gráficos nossos.",
-   "fontes": [
-    {
-     "nome": "Canaltech",
-     "url": "https://canaltech.com.br/produtos/o-que-foi-o-bug-do-milenio-que-aterrorizou-os-anos-2000/"
-    },
-    {
-     "nome": "ESET Brasil",
-     "url": "https://www.eset.com/br/blog/cultura/bug-do-milenio-o-dia-em-que-o-mundo-temeu-um-colapso-tecnologico/"
-    },
-    {
-     "nome": "Computerworld",
-     "url": "https://www.computerworld.com/article/1377517/senate-y2k-fixes-worth-the-billions-spent.html"
-    }
-   ],
-   "verificar_antes": "Produtor 20/12: reservada para 26 ou 27/12 (fim de semana antes da virada). Usar faixas de custo com a fonte de cada número."
-  },
-  {
-   "data": "2026-12-20",
-   "origem": "br",
-   "tipo": "short",
-   "formato": "curiosidade",
-   "imagens_oficiais": [],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": ""
-   },
-   "status": "em_video",
-   "quadro": "historias",
-   "nota": 4.2,
-   "assunto": "Histórias Tech: a Kodak inventou a câmera digital em 1975 e engavetou (Steve Sasson, dezembro de 1975)",
-   "por_que_em_alta": "Tema clássico de queda (Kodak está na lista do manual) e aniversário de 51 anos em dezembro. Dia exato diverge (9 ou 12/12/1975): dizer só 'dezembro de 1975'. Sensor 100x100 px (0,01 MP) e cerca de 3,6 kg: conferir em IEEE Spectrum e PetaPixel antes de roteirizar.",
-   "evidencias": [
-    "https://spectrum.ieee.org/first-digital-camera-history",
-    "https://petapixel.com/how-steve-sasson-invented-the-digital-camera/",
-    "https://historyofinformation.com/detail.php?entryid=2408"
-   ],
-   "angulo": "Gancho: 'O engenheiro da Kodak que criou a câmera digital ouviu: guarde isso.' Auge: Kodak dona do filme; virada: protótipo de 1975 sem apoio; lição: inovar contra o próprio negócio. Fecha com pergunta ligada a celular. Imagens: Wikimedia/CC e Smithsonian/Kodak oficial com crédito.",
-   "fontes": [
-    {
-     "nome": "IEEE Spectrum",
-     "url": "https://spectrum.ieee.org/first-digital-camera-history"
-    },
-    {
-     "nome": "PetaPixel",
-     "url": "https://petapixel.com/how-steve-sasson-invented-the-digital-camera/"
-    },
-    {
-     "nome": "History of Information",
-     "url": "https://historyofinformation.com/detail.php?entryid=2408"
-    }
-   ],
-   "verificar_antes": "Produtor 20/12: IEEE Spectrum lido (100x100 px, P&B, ~3,6 kg, fita cassete com 30 imagens, 23 s para gravar, ~30 s para ver na TV, executivos não viram mercado, patente 1978). Dizer só dezembro de 1975. Falta 2ª fonte aberta (PetaPixel deu 403; usar History of Information ou Smithsonian) para cada número. Ano da falência da Kodak só com 2 fontes."
   },
   {
    "data": "2026-12-20",
@@ -1113,42 +1174,6 @@
      "url": "https://store.epicgames.com/pt-BR/free-games"
     }
    ]
-  },
-  {
-   "data": "2026-12-19",
-   "assunto": "Histórias Tech: o primeiro SMS da história (3/12/1992): 'Merry Christmas', enviado a um celular que não conseguia responder",
-   "quadro": "historias",
-   "por_que_em_alta": "Evergreen de Natal (tema sazonal, aniversário de 34 anos em 3/12); nostalgia é pauta que já deu view no canal (Tamagotchi, Orkut); 3 fontes confirmam data e texto da mensagem; vídeo ainda não coberto no canal.",
-   "evidencias": [
-    "https://www.vodafone.com/news/technology/25-anniversary-text-message",
-    "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years",
-    "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
-   ],
-   "angulo": "Gancho: a primeira mensagem de texto do mundo foi um recado de Natal que ninguém pôde responder, porque os celulares da época só recebiam. Auge: Neil Papworth (Sema Group) digita no PC e Richard Jarvis (Vodafone) lê no Orbitel 901; virada: levou anos para virar febre e hoje morreu para o WhatsApp; lição: o recurso 'de bônus' vira o produto. Conferir: cargo de Jarvis e se a 1ª foi 'test' variam entre fontes; usar só o que as 2 fontes primárias confirmam.",
-   "formato": "curiosidade",
-   "tipo": "short",
-   "fontes": [
-    {
-     "nome": "Vodafone (25 anos do SMS)",
-     "url": "https://www.vodafone.com/news/technology/25-anniversary-text-message"
-    },
-    {
-     "nome": "NPR",
-     "url": "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years"
-    },
-    {
-     "nome": "History.com",
-     "url": "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
-    }
-   ],
-   "imagens_oficiais": [],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": ""
-   },
-   "nota": 4,
-   "status": "em_video"
   },
   {
    "data": "2026-12-19",
@@ -1232,34 +1257,6 @@
   },
   {
    "data": "2026-12-19",
-   "assunto": "Como usar o notebook como monitor (segunda tela) no Windows 11 sem cabo e sem comprar nada, passo a passo 2026",
-   "quadro": "tutorial",
-   "palavra_chave": "como usar notebook como monitor",
-   "por_que_em_alta": "Demanda medida (nota 67, concorrência 36), 100% mostrável com gravação de tela; sem repetir os tutoriais de PC já feitos (limpar, controle); liga com o grupo 'notebook' do vidIQ (formatar, limpar, monitor).",
-   "evidencias": [
-    "vidIQ 16/12/2026: termo 'como usar notebook como monitor' 37,8 mil buscas/mês, concorrência 36, nota 67",
-    "vidIQ: 'como usar notebook como segundo monitor' 13,4 mil, concorrência 26, nota 67"
-   ],
-   "angulo": "Resultado primeiro: 'transforme o notebook parado numa segunda tela em 2 minutos'. Passos com gravação de tela das Configurações do Windows 11 (Sistema > Projetar neste PC) e a página oficial de ajuda da Microsoft; erros: mesma rede Wi-Fi, recurso opcional não instalado, placa Wi-Fi sem Miracast; para quem NÃO serve (Windows 10 antigo, Mac).",
-   "formato": "tutorial",
-   "tipo": "longo",
-   "fontes": [
-    {
-     "nome": "Microsoft Suporte (Projetar neste PC) a conferir antes de roteirizar",
-     "url": "https://support.microsoft.com/pt-br"
-    }
-   ],
-   "imagens_oficiais": [],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": ""
-   },
-   "nota": 5,
-   "status": "em_video"
-  },
-  {
-   "data": "2026-12-19",
    "assunto": "Como espelhar a tela do celular no PC (Android e iPhone) de graça, passo a passo 2026",
    "quadro": "tutorial",
    "palavra_chave": "como espelhar a tela do celular no pc",
@@ -1340,46 +1337,6 @@
     "id": "",
     "como_encaixa": "Editorial puro."
    },
-   "status": "em_video",
-   "imagens_oficiais": [
-    "https://www.rockstargames.com/VI (crédito Divulgação/Rockstar Games)"
-   ],
-   "formato": "curiosidade",
-   "nota": 4.1,
-   "palavra_chave": "gta 6 speedrun recorde",
-   "assunto": "GTA 6 zerado em 21h38 no PS5: o recorde de speedrun contra as 80 horas que a Rockstar levou",
-   "por_que_em_alta": "Oficina da Net (17/12), Critical Hits, EGW e VGTimes noticiam o recorde Any% de EBen, registrado em 16/12. GTA 6 é o assunto que mais deu view no canal e nas buscas do Brasil; o jogo saiu em 19/11.",
-   "evidencias": [
-    "https://www.oficinadanet.com.br/games/74982-gta6-zerado-21horas",
-    "https://criticalhits.com.br/games/speedrun-de-gta-6-termina-em-21-horas-e-38-minutos/"
-   ],
-   "angulo": "Gancho: 'Zeraram o GTA 6 em menos de 22 horas, e a Rockstar levou 80.' Barras 21h38 x 24h41 (recorde anterior) x 80 h (chefe da Rockstar North ao NYT), em PS5 base. Um fato, sem ensinar glitch. Comentário seco: o sono é opcional.",
-   "fontes": [
-    {
-     "nome": "Oficina da Net",
-     "url": "https://www.oficinadanet.com.br/games/74982-gta6-zerado-21horas"
-    },
-    {
-     "nome": "Critical Hits",
-     "url": "https://criticalhits.com.br/games/speedrun-de-gta-6-termina-em-21-horas-e-38-minutos/"
-    },
-    {
-     "nome": "Speedrun.com (placar oficial)",
-     "url": "https://www.speedrun.com/"
-    }
-   ],
-   "verificar_antes": "Fontes divergem nos segundos (21:38:06 Oficina/VGTimes x 21:38:14 EGW): dizer '21 horas e 38 minutos'. Abrir o placar no Speedrun.com para confirmar tempo e data. Um relato diz que o site ainda definia regras de submissão: checar. A frase das 80 h vem do NYT via Oficina: confirmar ou atribuir ('segundo o NYT'). Ignorar a corrida de 39 h não reconhecida."
-  },
-  {
-   "data": "2026-12-18",
-   "origem": "brasil",
-   "tipo": "short",
-   "quadro": "60s",
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
    "status": "nova",
    "imagens_oficiais": [
     "https://www.gov.br/receitafederal (crédito Divulgação/Receita Federal)"
@@ -1410,116 +1367,6 @@
     }
    ],
    "verificar_antes": "Não achei nota oficial da Receita/BC datada de dezembro/2026: abrir a nota no gov.br e a matéria da Gazeta citada no Trends. Sem nota oficial, tratar como 'desmentido recorrente' com data da nota. Não afirmar mudanças do Pix em 2027 sem ler o BC. Pauta diferente da do vazamento de chaves (17/12, descartada)."
-  },
-  {
-   "origem": "br",
-   "data": "2026-12-30",
-   "quadro": "tutorial",
-   "tipo": "longo",
-   "formato": "tutorial",
-   "nota": 4.3,
-   "assunto": "Como usar o CapCut no PC: do zero ao primeiro vídeo editado (passo a passo 2026)",
-   "por_que_em_alta": "vidIQ: 'como usar capcut pc' 239 mil buscas/mês, concorrência 30, nota 76 (e 'como editar capcut pc' 274 mil, nota 76). Tutorial 100% mostrável com gravação de tela.",
-   "evidencias": [
-    "data/vidiq.json: como usar capcut pc, 239.241 buscas/mês, concorrência 30, nota 76"
-   ],
-   "palavra_chave": "como usar capcut pc",
-   "angulo": "Resultado primeiro: o vídeo pronto em 10 s, depois instalar, importar, cortar, legenda automática e exportar. Erros comuns: marca d'água, exportar em baixa resolução.",
-   "fontes": [
-    {
-     "nome": "CapCut (site oficial)",
-     "url": "https://www.capcut.com/"
-    }
-   ],
-   "imagens_oficiais": [],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial; se houver notebook ou mouse no catálogo, só no fim."
-   },
-   "verificar_antes": "Conferir os passos nas páginas oficiais antes do roteiro.",
-   "status": "nova"
-  },
-  {
-   "origem": "br",
-   "data": "2026-12-30",
-   "quadro": "tutorial",
-   "tipo": "longo",
-   "formato": "tutorial",
-   "nota": 4.3,
-   "assunto": "Como gravar a tela do PC no Windows 11 sem programa (com som), passo a passo",
-   "por_que_em_alta": "vidIQ: 'como gravar tela do pc' 248 mil buscas/mês, concorrência 41, nota 72 (e 'como gravar a tela do pc' 210 mil). Liga com os tutoriais de PC que já deram clique.",
-   "evidencias": [
-    "data/vidiq.json: como gravar tela do pc, 247.803 buscas/mês, concorrência 41, nota 72"
-   ],
-   "palavra_chave": "como gravar tela do pc",
-   "angulo": "Resultado primeiro: um atalho e a tela gravando. Ferramenta de Captura e Xbox Game Bar do próprio Windows; erros comuns: sem som do microfone, onde o arquivo fica salvo.",
-   "fontes": [
-    {
-     "nome": "Suporte Microsoft (Windows)",
-     "url": "https://support.microsoft.com/pt-br/windows"
-    }
-   ],
-   "imagens_oficiais": [],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial; microfone ou headset do catálogo, se houver."
-   },
-   "verificar_antes": "Conferir os passos nas páginas oficiais antes do roteiro.",
-   "status": "nova"
-  },
-  {
-   "origem": "br",
-   "data": "2026-12-30",
-   "quadro": "tutorial",
-   "tipo": "longo",
-   "formato": "tutorial",
-   "nota": 4.3,
-   "assunto": "Como formatar o PC no Windows 11 sem perder arquivos (restaurar o PC), passo a passo",
-   "por_que_em_alta": "vidIQ: 'como formatar o pc' 271 mil buscas/mês, concorrência 39, nota 73 (grupo 'formatar' forte: 'formatar pc' 357 mil, 'formatar notebook' 90 mil). Diferente do 'limpar PC' já feito.",
-   "evidencias": [
-    "data/vidiq.json: como formatar o pc, 270.849 buscas/mês, concorrência 39, nota 73"
-   ],
-   "palavra_chave": "como formatar o pc",
-   "angulo": "Resultado primeiro: o PC zerado. Backup antes, 'Restaurar o PC' em Configurações, manter ou remover arquivos; erros comuns: chave do Windows, drivers depois.",
-   "fontes": [
-    {
-     "nome": "Suporte Microsoft (Windows)",
-     "url": "https://support.microsoft.com/pt-br/windows"
-    }
-   ],
-   "imagens_oficiais": [],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial; SSD ou pendrive do catálogo, se houver."
-   },
-   "verificar_antes": "Conferir os passos nas páginas oficiais antes do roteiro.",
-   "status": "nova"
-  },
-  {
-   "origem": "gringo",
-   "data": "2026-12-31",
-   "quadro": "lafora",
-   "tipo": "longo",
-   "formato": "lafora",
-   "nota": 4.3,
-   "assunto": "Steam Machine: o PC-console da Valve já se compra nos EUA (US$ 1.049 o de 512 GB), sem venda oficial no Brasil. Quanto custaria aqui e alternativas",
-   "por_que_em_alta": "Valve abriu a compra direta do modelo de 512 GB nos EUA (Digital Trends, GamingOnLinux, Tom's Guide, nov/2026); Canaltech estima R$ 10 mil a R$ 15 mil no Brasil; Valve promete novidades de preço em janeiro de 2027.",
-   "palavra_chave": "steam machine brasil preço",
-   "fontes": [
-    {
-     "nome": "Digital Trends",
-     "url": "https://digitaltrends.com/computing/valve-ends-waitlist-for-steam-machine-and-signals-imminent-price-hike-in-2027"
-    },
-    {
-     "nome": "Canaltech",
-     "url": "https://canaltech.com.br/games/steam-machine-no-brasil-preco-da-versao-basica-pode-passar-dos-r-10-mil/"
-    }
-   ],
-   "verificar_antes": "Não afirmar aumento de preço (fontes divergem). Preço no Brasil sempre como estimativa.",
-   "status": "em_video"
   }
  ]
 }

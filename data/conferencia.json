@@ -1431,6 +1431,24 @@
     "usar capa com a foto do aparelho e texto curto, ex. 'SEM VENDA AQUI' (capa_texto_b) sobre a imagem do produto."
    ],
    "conferido_em": "2026-12-31 11:07"
+  },
+  "2027-01-01-pix-credito-consentimento-julho": {
+   "canal": "youtube",
+   "data": "2027-01-01",
+   "video": "2027-01-01-pix-credito-consentimento-julho.mp4",
+   "caminho": "_videos/2027-01-01-pix-credito-consentimento-julho.mp4",
+   "hash_capa": "440cc030b01366561b0033235981ed61c69c",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2027-01-01-pix-credito-consentimento-julho-folha.jpg",
+   "motivos": [
+    "aviso menor: descricao diz que a autorizacao so passa a valer 24h depois",
+    "o video diz que a 1a oferta so aparece 24h depois (mesma ideia, redacao diferente). Cena 8 usa print do DOU com legenda sobre o texto, legivel."
+   ],
+   "conferido_em": "2027-01-01 10:42"
   }
  }
 }

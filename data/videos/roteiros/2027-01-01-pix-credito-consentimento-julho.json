@@ -1,0 +1,112 @@
+{
+ "tipo": "short",
+ "quadro": "60s",
+ "slug": "2027-01-01-pix-credito-consentimento-julho",
+ "post": "pix-2027-o-que-muda-boleto-hibrido-comprovante-emprestimo",
+ "titulo": "Pix crédito autorização: só a partir de 1º de julho #shorts",
+ "resumo": "No Pix, crédito só com autorização: a partir de 1º de julho de 2027, o app do banco só pode oferecer empréstimo na hora do Pix se você autorizar antes (Resolução BCB 603/2026). A autorização só passa a valer 24 horas depois de dada e dá para cancelar a qualquer momento, com efeito imediato.",
+ "hashtags": [
+  "Pix",
+  "BancoCentral",
+  "Crédito",
+  "Finanças"
+ ],
+ "selo": "Pix",
+ "palavra_chave": "pix crédito autorização",
+ "fontes": [
+  {
+   "nome": "Resolução BCB 603/2026 (Diário Oficial da União)",
+   "url": "https://www.in.gov.br/web/dou/-/resolucao-bcb-n-603-de-23-de-outubro-de-2026-740281381"
+  },
+  {
+   "nome": "O Povo",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/28/amp/bc-estabelece-requisitos-minimos-para-oferta-de-credito-em-transacoes-pix.html"
+  },
+  {
+   "nome": "Banco Central, Pix",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/pix"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "A partir de 1º de julho, o app não empurra crédito no seu Pix.",
+   "tela": "Crédito no Pix só com OK",
+   "imagens": [
+    "tela:https://www.opovo.com.br/noticias/economia/2026/12/28/amp/bc-estabelece-requisitos-minimos-para-oferta-de-credito-em-transacoes-pix.html",
+    "content/imagens/pix-2027-o-que-muda-boleto-hibrido-comprovante-emprestimo.jpg"
+   ]
+  },
+  {
+   "tipo": "manchete",
+   "fala": "Sabe a oferta de empréstimo que aparece na hora de pagar? O Banco Central passou a exigir a sua autorização antes.",
+   "manchete": {
+    "url": "https://www.opovo.com.br/noticias/economia/2026/12/28/amp/bc-estabelece-requisitos-minimos-para-oferta-de-credito-em-transacoes-pix.html",
+    "trecho": "O usuário deve habilitar expressamente o recebimento de ofertas de crédito durante a iniciação de transações Pix"
+   },
+   "fonte": "O Povo, 28/12/2026"
+  },
+  {
+   "tipo": "data",
+   "fala": "A regra vale a partir de {1º de julho de 2027|primeiro de julho de dois mil e vinte e sete}.",
+   "destaque": "1º JUL 2027",
+   "rotulo": "a regra entra em vigor",
+   "fonte": "O Povo e Resolução BCB 603/2026",
+   "imagens": [
+    "tela:https://www.bcb.gov.br/estabilidadefinanceira/pix"
+   ]
+  },
+  {
+   "tipo": "manchete",
+   "fala": "Mesmo depois de você autorizar, a primeira oferta só pode aparecer depois de vinte e quatro horas.",
+   "manchete": {
+    "url": "https://www.opovo.com.br/noticias/economia/2026/12/28/amp/bc-estabelece-requisitos-minimos-para-oferta-de-credito-em-transacoes-pix.html",
+    "trecho": "a primeira oferta só poderá ser apresentada após um intervalo mínimo de 24 horas da habilitação"
+   }
+  },
+  {
+   "tipo": "numero",
+   "fala": "Esse prazo de {24 h|vinte e quatro horas} vale só para a oferta de crédito. O Pix em si continua na hora.",
+   "destaque": "24 h",
+   "rotulo": "só para oferta de crédito",
+   "fonte": "Resolução BCB 603/2026, art. 15-F"
+  },
+  {
+   "tipo": "lista",
+   "fala": "E tem mais. A oferta é proibida em Pix agendado, em saque, em troco, e acima do valor do Pix.",
+   "titulo_lista": "CRÉDITO PROIBIDO EM",
+   "itens": [
+    "Pix agendado",
+    "Saque",
+    "Troco",
+    "Acima do valor do Pix"
+   ],
+   "imagens": [
+    "tela:https://www.in.gov.br/web/dou/-/resolucao-bcb-n-603-de-23-de-outubro-de-2026-740281381"
+   ],
+   "fonte": "Resolução BCB 603/2026, art. 15-J"
+  },
+  {
+   "tipo": "info",
+   "fala": "E você pode cancelar a autorização a qualquer momento, com efeito imediato.",
+   "icone": "check",
+   "fonte": "Resolução BCB 603/2026, art. 15-F"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Ou seja, a tela do Pix deixa de ser vitrine. Agora o banco precisa pedir licença.",
+   "imagens": [
+    "tela:https://www.in.gov.br/web/dou/-/resolucao-bcb-n-603-de-23-de-outubro-de-2026-740281381"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "O resumo das mudanças do Pix em 2027 está no link da bio. Você autorizaria o crédito no Pix?",
+   "tela": "Você autorizaria?",
+   "imagens": [
+    "content/imagens/pix-2027-o-que-muda-boleto-hibrido-comprovante-emprestimo.jpg"
+   ]
+  }
+ ],
+ "capa_texto": "PIX CRÉDITO SÓ COM OK"
+}
