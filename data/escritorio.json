@@ -83,11 +83,6 @@
   "historico": [
     {
       "data": "2026-12-21",
-      "agente": "vendas",
-      "texto": "Pediu ofertas no iPhone 11, A07 e Game Pass."
-    },
-    {
-      "data": "2026-12-21",
       "agente": "curador",
       "texto": "Catálogo cobre as pautas."
     },
@@ -380,6 +375,11 @@
       "data": "2026-12-31",
       "agente": "pesquisador",
       "texto": "Fechei 5 notícias com fonte (Pix 2027, PS Plus, ChatGPT áudio, Gemini, ISOCELL) e enchi a fila com 8 pautas novas."
+    },
+    {
+      "data": "2027-01-01",
+      "agente": "seg_animador",
+      "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
     }
   ]
 }
