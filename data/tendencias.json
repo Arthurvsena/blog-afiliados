@@ -1,6 +1,117 @@
 {
- "atualizado": "2027-01-01",
+ "atualizado": "2027-01-02",
  "tendencias": [
+  {
+   "origem": "br",
+   "data": "2027-01-02",
+   "quadro": "historias",
+   "tipo": "short",
+   "formato": "curiosidade",
+   "nota": 4.5,
+   "assunto": "Histórias Tech: 9 de janeiro de 2007, o dia em que Steve Jobs apresentou o iPhone (faz 20 anos no sábado dia 9) e a demo que tinha um caminho certo para não travar",
+   "palavra_chave": "primeiro iphone 2007 história",
+   "por_que_em_alta": "O iPhone faz 20 anos em 9/01/2027 (fonte: Apple Newsroom, 9/1/2007; Canaltech, TecMundo, Olhar Digital e Forbes Brasil já falam dos 20 anos e do modelo comemorativo). Nostalgia e celular são linhas de view; o sábado 9/01 é a data redonda. Diferente do episódio da BlackBerry (mesmo dia, outro protagonista): aqui o foco é o palco, o produto e a promessa de 'três produtos em um'.",
+   "evidencias": [
+    "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html",
+    "https://canaltech.com.br/smartphone/primeiro-iphone-foi-apresentado-ha-18-anos-relembre-anuncio/"
+   ],
+   "angulo": "Momento dramático: a plateia vibrando na Macworld. Auge: a promessa (iPod, celular e internet em um, tela 3,5 pol., 2 MP, até 8 GB). Virada: só chegou às lojas em 29/06/2007, o preço alto, a fila e o que a Apple teve de ajustar depois. Lição: produto vende por ter uma ideia clara, não por ter a lista de recursos. Fecha: qual foi o seu primeiro celular? Publicar no sábado 9/01 para casar com a data.",
+   "fontes": [
+    {
+     "nome": "Apple Newsroom (9/1/2007)",
+     "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html"
+    },
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/smartphone/primeiro-iphone-foi-apresentado-ha-18-anos-relembre-anuncio/"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html (foto de imprensa, crédito Apple)",
+    "Wikimedia Commons: iPhone (1ª geração), licença a conferir"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Ficha técnica, preço de lançamento e data de venda (29/06/2007) em 2 fontes (Apple e imprensa); não afirmar detalhes da demo dos bastidores sem fonte; não inventar falas de Jobs, citar só a transcrição da keynote. Número do episódio = maior numero em videos.json + 1. Se a BlackBerry for no mesmo fim de semana, variar gancho e abertura. Reservada para sábado 9/01 (data redonda); hoje (2/01) vai o MSN.",
+   "status": "nova"
+  },
+  {
+   "origem": "br",
+   "data": "2027-01-02",
+   "quadro": "tutorial",
+   "tipo": "longo",
+   "formato": "tutorial",
+   "nota": 4.5,
+   "assunto": "Como fazer live no YouTube pelo PC com o OBS (configuração completa, passo a passo 2026)",
+   "por_que_em_alta": "vidIQ: 'como configurar obs para live' 170.651 buscas/mês, concorrência 23, nota 78; 'como fazer live no obs' 638.836, conc. 29, nota 80. Janela de sábado (19:00). O tutorial 'celular como webcam no OBS' (24/11) já traz público de OBS.",
+   "evidencias": [
+    "data/vidiq.json: como configurar obs para live, 170.651 buscas/mês, concorrência 23, nota 78",
+    "data/vidiq.json: como fazer live pelo pc, 305.085 buscas/mês, concorrência 25, nota 79; como fazer live no obs, 638.836, conc. 29, nota 80",
+    "https://tecnoblog.net/responde/como-usar-o-obs-studio-para-fazer-live-transmissao-ao-vivo/"
+   ],
+   "palavra_chave": "como configurar obs para live",
+   "angulo": "Resultado primeiro: 'Sua live no ar em 10 minutos.' Gravação de tela do OBS Studio (site oficial) e da página de ajuda do YouTube Live: cena, fonte, chave de transmissão, bitrate, teste. Erros comuns: áudio mudo, travando, chave inválida.",
+   "fontes": [
+    {
+     "nome": "OBS Project, guia oficial",
+     "url": "https://obsproject.com/kb/quick-start-guide"
+    },
+    {
+     "nome": "Ajuda do YouTube, transmitir ao vivo",
+     "url": "https://support.google.com/youtube/answer/2474026"
+    }
+   ],
+   "imagens_oficiais": [
+    "https://obsproject.com/ (crédito OBS Project)"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Possível microfone/webcam do catálogo, só se couber no bloco 'o que você precisa'."
+   },
+   "verificar_antes": "Conferir passos e versão do OBS no guia oficial no dia da gravação. Conferir passos na Central de Ajuda do YouTube e no site do OBS (obsproject.com) antes do roteiro; gravar a tela das páginas oficiais. Não repetir o vídeo do OBS com webcam do celular (24/11): foco em live, chave de transmissão e erros comuns.",
+   "status": "em_video"
+  },
+  {
+   "origem": "br",
+   "data": "2027-01-02",
+   "quadro": "historias",
+   "tipo": "short",
+   "formato": "curiosidade",
+   "nota": 4.6,
+   "assunto": "Histórias Tech: o MSN Messenger, a sala de aula inteira online até 2013, e por que a Microsoft o aposentou para o Skype",
+   "por_que_em_alta": "Nostalgia (Histórias Tech) é linha que já deu view; início de ano puxa retrospectiva e 'o que mudou desde 2007'. Canaltech e TecMundo têm matérias recentes sobre o fim do MSN; não coberto no canal. Sem dado vidIQ de short (nota menor).",
+   "evidencias": [
+    "https://canaltech.com.br/apps/o-que-aconteceu-com-o-msn-entenda-o-fim-do-fenomeno-dos-anos-2000/",
+    "https://www.tecmundo.com.br/software/290098-fim-levou-msn-messenger-o-app-conversa-favorito-anos-2000.htm",
+    "https://www.tecmundo.com.br/mercado/133163-historia-msn-messenger-favorito-brasileiros-video.htm"
+   ],
+   "palavra_chave": "msn messenger história",
+   "angulo": "Momento dramático: a tela 'MSN Messenger vai ser encerrado'. Auge (1999 lançamento, apelidos, nudge), virada (Skype comprado em 2011, migração em 2013), lição sobre apostar num produto novo e deixar o querido morrer. Fecha com pergunta: qual era seu apelido?",
+   "fontes": [
+    {
+     "nome": "Canaltech",
+     "url": "https://canaltech.com.br/apps/o-que-aconteceu-com-o-msn-entenda-o-fim-do-fenomeno-dos-anos-2000/"
+    },
+    {
+     "nome": "TecMundo",
+     "url": "https://www.tecmundo.com.br/software/290098-fim-levou-msn-messenger-o-app-conversa-favorito-anos-2000.htm"
+    }
+   ],
+   "imagens_oficiais": [
+    "Wikimedia Commons com licença livre (logo e capturas CC), conferir licença"
+   ],
+   "post_relacionado": "",
+   "produto": {
+    "id": "",
+    "como_encaixa": "Editorial puro."
+   },
+   "verificar_antes": "Fontes divergem: lançamento em julho de 1999 (21 ou 22/07; um site BR cita 21/06), anúncio da aposentadoria em 11/01/2013 (outra fonte BR cita nov/2012), compra do Skype em maio de 2011 (US$ 8,5 bi), desligamento no Brasil em 30/04/2013. Usar só o que 2 fontes confirmarem (ano se a data divergir). Número do episódio = 13 (maior numero em roteiros é 12, bug do milênio). Imagens: Wikimedia com licença livre conferida.",
+   "status": "em_video"
+  },
   {
    "origem": "br",
    "data": "2027-01-01",
@@ -77,43 +188,6 @@
    },
    "verificar_antes": "Só li o resumo do Seu Dinheiro; Olhar Digital e Exame só em resumo de busca. Datas divergem entre veículos (fev/mar/1º de julho de 2027 para itens diferentes): abrir a norma/comunicado do Banco Central e usar só a data que ele traz para o empréstimo. Não afirmar quem foi multado nem prometer fim de golpes. [Produtor 01/01: Seu Dinheiro lido: manual 'Requisitos Mínimos para a Experiência do Usuário do Pix' divulgado pelo BC em 28/12/2026, vigência 1º/07/2027. Busca: Resolução BCB 603/2026 (crédito no Pix só com autorização prévia, 24 h), 602 vale 31/03/2027 (outro tema, não misturar), Voto do BC 131/2026 em normativos.bcb.gov.br. Regra de 24 h é só para oferta de crédito, não para todo Pix. Proibido ofertar crédito maior que a transação, em Pix agendado e com saque/troco (fontes de imprensa). Gancho não pode dizer 'em 2027' sem data: dizer 'a partir de 1º de julho'. Texto original do BC ainda não aberto: roteirista abre normativos.bcb.gov.br antes de gravar.]",
    "status": "em_video"
-  },
-  {
-   "origem": "br",
-   "data": "2027-01-01",
-   "quadro": "historias",
-   "tipo": "short",
-   "formato": "curiosidade",
-   "nota": 4.5,
-   "assunto": "Histórias Tech: 9 de janeiro de 2007, o dia em que Steve Jobs apresentou o iPhone (faz 20 anos no sábado dia 9) e a demo que tinha um caminho certo para não travar",
-   "palavra_chave": "primeiro iphone 2007 história",
-   "por_que_em_alta": "O iPhone faz 20 anos em 9/01/2027 (fonte: Apple Newsroom, 9/1/2007; Canaltech, TecMundo, Olhar Digital e Forbes Brasil já falam dos 20 anos e do modelo comemorativo). Nostalgia e celular são linhas de view; o sábado 9/01 é a data redonda. Diferente do episódio da BlackBerry (mesmo dia, outro protagonista): aqui o foco é o palco, o produto e a promessa de 'três produtos em um'.",
-   "evidencias": [
-    "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html",
-    "https://canaltech.com.br/smartphone/primeiro-iphone-foi-apresentado-ha-18-anos-relembre-anuncio/"
-   ],
-   "angulo": "Momento dramático: a plateia vibrando na Macworld. Auge: a promessa (iPod, celular e internet em um, tela 3,5 pol., 2 MP, até 8 GB). Virada: só chegou às lojas em 29/06/2007, o preço alto, a fila e o que a Apple teve de ajustar depois. Lição: produto vende por ter uma ideia clara, não por ter a lista de recursos. Fecha: qual foi o seu primeiro celular? Publicar no sábado 9/01 para casar com a data.",
-   "fontes": [
-    {
-     "nome": "Apple Newsroom (9/1/2007)",
-     "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html"
-    },
-    {
-     "nome": "Canaltech",
-     "url": "https://canaltech.com.br/smartphone/primeiro-iphone-foi-apresentado-ha-18-anos-relembre-anuncio/"
-    }
-   ],
-   "imagens_oficiais": [
-    "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html (foto de imprensa, crédito Apple)",
-    "Wikimedia Commons: iPhone (1ª geração), licença a conferir"
-   ],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "verificar_antes": "Ficha técnica, preço de lançamento e data de venda (29/06/2007) em 2 fontes (Apple e imprensa); não afirmar detalhes da demo dos bastidores sem fonte; não inventar falas de Jobs, citar só a transcrição da keynote. Número do episódio = maior numero em videos.json + 1. Se a BlackBerry for no mesmo fim de semana, variar gancho e abertura.",
-   "status": "nova"
   },
   {
    "origem": "br",
@@ -252,41 +326,6 @@
    "quadro": "tutorial",
    "tipo": "longo",
    "formato": "tutorial",
-   "nota": 4.5,
-   "assunto": "Como fazer live no YouTube pelo PC com o OBS (configuração completa, passo a passo 2026)",
-   "por_que_em_alta": "vidIQ: 'como configurar obs para live' 170.651 buscas/mês, concorrência 23, nota 78; 'como fazer live no obs' 638.836, conc. 29, nota 80. Janela de sábado (19:00). O tutorial 'celular como webcam no OBS' (24/11) já traz público de OBS.",
-   "evidencias": [
-    "data/vidiq.json: como configurar obs para live, 170.651 buscas/mês, concorrência 23, nota 78"
-   ],
-   "palavra_chave": "como configurar obs para live",
-   "angulo": "Resultado primeiro: 'Sua live no ar em 10 minutos.' Gravação de tela do OBS Studio (site oficial) e da página de ajuda do YouTube Live: cena, fonte, chave de transmissão, bitrate, teste. Erros comuns: áudio mudo, travando, chave inválida.",
-   "fontes": [
-    {
-     "nome": "OBS Project, guia oficial",
-     "url": "https://obsproject.com/kb/quick-start-guide"
-    },
-    {
-     "nome": "Ajuda do YouTube, transmitir ao vivo",
-     "url": "https://support.google.com/youtube/answer/2474026"
-    }
-   ],
-   "imagens_oficiais": [
-    "https://obsproject.com/ (crédito OBS Project)"
-   ],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": "Possível microfone/webcam do catálogo, só se couber no bloco 'o que você precisa'."
-   },
-   "verificar_antes": "Conferir passos e versão do OBS no guia oficial no dia da gravação.",
-   "status": "nova"
-  },
-  {
-   "origem": "br",
-   "data": "2026-12-30",
-   "quadro": "tutorial",
-   "tipo": "longo",
-   "formato": "tutorial",
    "nota": 4.4,
    "assunto": "Como gravar com o iPhone: configurar vídeo (4K, 60 fps, travar exposição) e gravar a tela, passo a passo 2026",
    "por_que_em_alta": "vidIQ: 'como gravar com iphone' 63.673 buscas/mês, concorrência 12, nota 78 (a mais baixa concorrência da lista); pico de iPhone novo de presente no Natal.",
@@ -310,37 +349,6 @@
     "como_encaixa": "Tripé/estabilizador do catálogo, se houver."
    },
    "verificar_antes": "Conferir os caminhos de menu na versão atual do iOS no suporte Apple.",
-   "status": "nova"
-  },
-  {
-   "origem": "br",
-   "data": "2026-12-30",
-   "quadro": "historias",
-   "tipo": "short",
-   "formato": "curiosidade",
-   "nota": 4.5,
-   "assunto": "Histórias Tech: o MSN Messenger, a sala de aula inteira online até 2013, e por que a Microsoft o aposentou para o Skype",
-   "por_que_em_alta": "Nostalgia é linha que já deu view (Histórias Tech); fim de ano puxa retrospectivas. Não coberto no canal (Orkut foi o #1). Fonte e datas a conferir em 2 fontes (Microsoft e imprensa).",
-   "evidencias": [
-    "data/videos.json: nenhum vídeo sobre MSN"
-   ],
-   "palavra_chave": "msn messenger história",
-   "angulo": "Momento dramático: a tela 'MSN Messenger vai ser encerrado'. Auge (1999 lançamento, apelidos, nudge), virada (Skype comprado em 2011, migração em 2013), lição sobre apostar num produto novo e deixar o querido morrer. Fecha com pergunta: qual era seu apelido?",
-   "fontes": [
-    {
-     "nome": "Microsoft, anúncio de encerramento do Messenger (2013)",
-     "url": "https://news.microsoft.com/"
-    }
-   ],
-   "imagens_oficiais": [
-    "Wikimedia Commons com licença livre (logo e capturas CC), conferir licença"
-   ],
-   "post_relacionado": "",
-   "produto": {
-    "id": "",
-    "como_encaixa": "Editorial puro."
-   },
-   "verificar_antes": "Todas as datas (1999, compra do Skype em 2011, encerramento em 2013) em 2 fontes antes do roteiro; número do episódio = maior numero em videos.json + 1.",
    "status": "nova"
   },
   {

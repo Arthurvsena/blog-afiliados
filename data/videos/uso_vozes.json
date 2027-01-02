@@ -271,6 +271,10 @@
   {
    "slug": "2027-01-01-pix-credito-consentimento-julho",
    "voz": "gemini:Orus"
+  },
+  {
+   "slug": "2027-01-02-msn-messenger",
+   "voz": "gemini:Fenrir"
   }
  ]
 }

@@ -1,0 +1,96 @@
+{
+ "tipo": "short",
+ "quadro": "historias",
+ "numero": 13,
+ "slug": "2027-01-02-msn-messenger",
+ "post": "",
+ "titulo": "MSN Messenger história: por que acabou | Tech #13 #shorts",
+ "titulos_opcoes": [
+  "MSN Messenger história: por que acabou | Tech #13 #shorts",
+  "Por que o MSN acabou? A troca pelo Skype em 2013 #shorts",
+  "MSN Messenger: US$ 8,5 bi pelo Skype e o fim do app #shorts"
+ ],
+ "palavra_chave": "msn messenger história",
+ "resumo": "A história do MSN Messenger: lançado em 1999, virou o app de conversa dos anos 2000 e foi trocado pelo Skype, comprado em 2011 por US$ 8,5 bilhões. Em 2013, a maior parte do mundo perdeu o acesso. Histórias Tech #13.",
+ "hashtags": ["MSN", "MSNMessenger", "HistóriasTech", "Skype", "Nostalgia"],
+ "selo": "Histórias Tech #13",
+ "fontes": [
+  {"nome": "Canaltech: O que aconteceu com o MSN", "url": "https://canaltech.com.br/apps/o-que-aconteceu-com-o-msn-entenda-o-fim-do-fenomeno-dos-anos-2000/"},
+  {"nome": "TecMundo: O fim levou o MSN Messenger, o app de conversa favorito dos anos 2000", "url": "https://www.tecmundo.com.br/software/290098-fim-levou-msn-messenger-o-app-conversa-favorito-anos-2000.htm"},
+  {"nome": "CBS News: Microsoft is shutting down Skype after buying it 14 years ago for $8.5 billion", "url": "https://www.cbsnews.com/news/microsoft-shutting-down-skype/"},
+  {"nome": "Tecnoblog: Microsoft anuncia fim do Windows Live Messenger", "url": "https://tecnoblog.net/118025/morre-menino-msn/"}
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Em {2013|dois mil e treze}, a Microsoft tirou o MSN do ar.",
+   "tela": "O MSN acabou. Você viu?",
+   "imagens": ["url:https://upload.wikimedia.org/wikipedia/commons/7/77/Escargot_Windows_Live_Messenger.png|Projeto Escargot, CC BY-SA 4.0, via Wikimedia Commons"]
+  },
+  {
+   "tipo": "data",
+   "fala": "Tudo começou em {1999|mil novecentos e noventa e nove}. A Microsoft lançou o {MSN Messenger Service|ême-esse-ene Messenger Service}.",
+   "destaque": "1999",
+   "rotulo": "nasce o MSN Messenger",
+   "imagens": ["url:https://upload.wikimedia.org/wikipedia/commons/4/43/MSN_messenger_icon.png|Ícone do MSN Messenger, domínio público, via Wikimedia Commons"],
+   "fonte": "Canaltech e Tecnoblog"
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "O MSN NOS ANOS 2000",
+   "itens": ["Um chat simples", "O app favorito de uma geração"],
+   "fala": "Era um chat simples. Mas nos anos dois mil virou o app de conversa favorito de uma geração inteira.",
+   "fonte": "Canaltech"
+  },
+  {
+   "tipo": "fato",
+   "fala": "O apelido dizia quem você era naquele dia. E a lista de contatos mostrava quem estava online.",
+   "imagens": ["tela:https://pt.wikipedia.org/wiki/Windows_Live_Messenger", "url:https://upload.wikimedia.org/wikipedia/commons/7/77/Escargot_Windows_Live_Messenger.png|Projeto Escargot, CC BY-SA 4.0, via Wikimedia Commons"]
+  },
+  {
+   "tipo": "numero",
+   "fala": "Então veio a virada. Em {2011|dois mil e onze}, a Microsoft comprou o Skype por {8,5 bilhões de dólares|oito vírgula cinco bilhões de dólares}.",
+   "destaque": "US$ 8,5 bi",
+   "rotulo": "a compra do Skype, em 2011",
+   "imagens": ["url:https://upload.wikimedia.org/wikipedia/commons/4/4b/Skype_Logo.png|Logo do Skype, domínio público, via Wikimedia Commons"],
+   "fonte": "Canaltech e CBS News"
+  },
+  {
+   "tipo": "info",
+   "icone": "carrinho",
+   "tela": "Uma aposta enorme: US$ 8,5 bi",
+   "fala": "Era uma aposta enorme. E ela tinha um preço para o MSN.",
+   "fonte": "CBS News"
+  },
+  {
+   "tipo": "linha",
+   "fala": "A Microsoft migrou os usuários para o Skype. Em {2013|dois mil e treze}, o MSN saiu do ar para a maior parte do mundo.",
+   "itens": [
+    {"data": "1999", "texto": "nasce o MSN"},
+    {"data": "2011", "texto": "Microsoft compra o Skype"},
+    {"data": "2013", "texto": "MSN sai do ar"}
+   ],
+   "imagens": ["url:https://upload.wikimedia.org/wikipedia/commons/8/8c/Skype-icon.png|Ícone do Skype, domínio público, via Wikimedia Commons"],
+   "fonte": "Canaltech e Tecnoblog"
+  },
+  {
+   "tipo": "fato",
+   "fala": "A lição é dura. Milhões de usuários não protegem um app quando a empresa muda de rota.",
+   "imagens": ["url:https://upload.wikimedia.org/wikipedia/commons/4/43/MSN_messenger_icon.png|Ícone do MSN Messenger, domínio público, via Wikimedia Commons"]
+  },
+  {
+   "tipo": "fato",
+   "fala": "E o Skype? Foi encerrado também, em {2025|dois mil e vinte e cinco}.",
+   "imagens": ["url:https://upload.wikimedia.org/wikipedia/commons/4/4b/Skype_Logo.png|Logo do Skype, domínio público, via Wikimedia Commons"],
+   "fonte": "CBS News"
+  },
+  {
+   "tipo": "cta",
+   "fala": "Qual era o seu apelido no MSN? Conta nos comentários. Em {2013|dois mil e treze}, a Microsoft tirou o MSN do ar.",
+   "tela": "Qual era seu apelido?",
+   "imagens": ["url:https://upload.wikimedia.org/wikipedia/commons/7/77/Escargot_Windows_Live_Messenger.png|Projeto Escargot, CC BY-SA 4.0, via Wikimedia Commons"]
+  }
+ ],
+ "capa_texto": "O MSN ACABOU",
+ "capa_cena": 0
+}

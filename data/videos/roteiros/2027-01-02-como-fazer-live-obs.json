@@ -1,0 +1,337 @@
+{
+ "tipo": "longo",
+ "quadro": "tutorial",
+ "slug": "2027-01-02-como-fazer-live-obs",
+ "post": "",
+ "titulo": "Como configurar OBS para live no PC (passo a passo 2026)",
+ "palavra_chave": "como configurar obs para live",
+ "resumo": "Como configurar o OBS para live no YouTube pelo PC: instalar, rodar o assistente, escolher o que mostrar, testar o áudio, colar a chave de transmissão e clicar em iniciar. Veja o passo a passo e como resolver áudio mudo, travamentos e chave inválida.",
+ "hashtags": [
+  "OBS",
+  "Live",
+  "YouTube",
+  "Tutorial"
+ ],
+ "selo": "Nexus Ensina",
+ "capa_texto": "LIVE EM 10 MIN",
+ "capa_texto_b": "CONFIGURAÇÃO COMPLETA",
+ "capa_cena": 1,
+ "fontes": [
+  {
+   "nome": "OBS Project: Quick Start Guide",
+   "url": "https://obsproject.com/kb/quick-start-guide"
+  },
+  {
+   "nome": "OBS Project: Download (OBS Studio 33.1)",
+   "url": "https://obsproject.com/download"
+  },
+  {
+   "nome": "OBS Project: Audio Mixer Guide",
+   "url": "https://obsproject.com/kb/audio-mixer-guide"
+  },
+  {
+   "nome": "OBS Project: Stream Connection Troubleshooting",
+   "url": "https://obsproject.com/kb/stream-connection-troubleshooting"
+  },
+  {
+   "nome": "OBS Project: Encoding Performance Troubleshooting",
+   "url": "https://obsproject.com/kb/encoding-performance-troubleshooting"
+  },
+  {
+   "nome": "Ajuda do YouTube: Transmitir ao vivo com um codificador",
+   "url": "https://support.google.com/youtube/answer/2907883"
+  },
+  {
+   "nome": "Ajuda do YouTube: Codificador, bitrates e resoluções",
+   "url": "https://support.google.com/youtube/answer/2853702"
+  },
+  {
+   "nome": "Ajuda do YouTube: Requisitos para transmitir com codificador",
+   "url": "https://support.google.com/youtube/answer/2474026"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": "Sua live no ar em dez minutos, pelo PC, de graça. Com o {OBS|ô-bê-ésse}.",
+   "tela": "Live no ar em 10 minutos",
+   "imagens": [
+    "tela:https://obsproject.com/download"
+   ]
+  },
+  {
+   "tipo": "fato",
+   "capitulo": "O resultado",
+   "fala": "No fim deste vídeo, você vai ter o {OBS|ô-bê-ésse} instalado, a tela e o microfone funcionando, e a transmissão rodando no seu canal do {YouTube|iú-tube}. Tudo em ordem, um passo de cada vez.",
+   "imagens": [
+    "tela:https://obsproject.com/kb/quick-start-guide",
+    "tela:https://obsproject.com/download"
+   ],
+   "fonte": "OBS Project"
+  },
+  {
+   "tipo": "numero",
+   "destaque": "33.1",
+   "rotulo": "versão atual do OBS Studio",
+   "fala": "A versão atual, na página oficial de download, é a {33.1|trinta e três ponto um}, lançada em trinta de dezembro. Se a sua estiver diferente, os passos são os mesmos.",
+   "fonte": "OBS Project, 30/12"
+  },
+  {
+   "tipo": "lista",
+   "capitulo": "O que você precisa",
+   "titulo_lista": "ANTES DE COMEÇAR",
+   "fala": "O que você precisa. Um canal do {YouTube|iú-tube} verificado, sem restrição de transmissão ao vivo nos últimos noventa dias, e com pelo menos dezesseis anos. Um computador com Windows dez ou onze, {macOS|mac ô-ésse} treze ou mais novo, ou Linux.",
+   "itens": [
+    "Canal verificado",
+    "Sem restrição de live (90 dias)",
+    "Ter 16 anos ou mais",
+    "Windows 10/11, macOS 13+ ou Linux"
+   ],
+   "imagens": [
+    "tela:https://support.google.com/youtube/answer/2474026"
+   ],
+   "fonte": "Ajuda do YouTube; OBS Project"
+  },
+  {
+   "tipo": "info",
+   "icone": "relogio",
+   "fala": "Um aviso importante. Se for a primeira vez que você transmite ao vivo, o {YouTube|iú-tube} diz que ativar o recurso pode levar até vinte e quatro horas. Depois disso, você transmite na hora.",
+   "tela": "1ª vez: ativação leva até 24 h",
+   "fonte": "Ajuda do YouTube"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Então este vídeo não serve para quem quer live pelo celular, sem computador, nem para quem não quer esperar a ativação do canal. Para os outros, vamos lá.",
+   "imagens": [
+    "tela:https://support.google.com/youtube/answer/2907883"
+   ],
+   "fonte": "Ajuda do YouTube"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Instalar e configurar",
+   "fala": "Passo um. Baixe o {OBS|ô-bê-ésse} só no site oficial, o obsproject ponto com, e instale. Na primeira vez que abrir, ele mostra o assistente de configuração automática.",
+   "tela": "Baixe em obsproject.com",
+   "imagens": [
+    "tela:https://obsproject.com/download"
+   ],
+   "fonte": "OBS Project"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Passo dois. No assistente, escolha otimizar para transmissão. Ele ajusta a gravação e a transmissão conforme o seu computador e a sua internet. Se fechar sem querer, abra de novo pelo menu Ferramentas, no item do assistente de configuração automática. O nome exato muda um pouco conforme a versão e o idioma.",
+   "tela": "Ferramentas > Assistente de configuração",
+   "imagens": [
+    "tela:https://obsproject.com/kb/quick-start-guide"
+   ],
+   "fonte": "OBS Project"
+  },
+  {
+   "tipo": "manchete",
+   "fala": "Quem diz isso é o guia oficial do {OBS|ô-bê-ésse}: o assistente ajusta tudo conforme o seu hardware e a sua rede.",
+   "manchete": {
+    "url": "https://obsproject.com/kb/quick-start-guide",
+    "trecho": "Auto-Configuration Wizard"
+   },
+   "fonte": "OBS Project"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Mostrar sua tela",
+   "fala": "Passo três. A cena começa em branco. Na caixa Fontes, clique no sinal de mais e escolha a captura de tela, para mostrar o monitor inteiro, ou a captura de jogo, que só existe no Windows, para mostrar só o jogo. Os nomes em português podem variar um pouco.",
+   "tela": "Fontes > + > Captura de Tela ou de Jogo",
+   "imagens": [
+    "tela:https://obsproject.com/kb/quick-start-guide"
+   ],
+   "fonte": "OBS Project"
+  },
+  {
+   "tipo": "info",
+   "icone": "tela",
+   "fala": "Se quiser a sua câmera na live, é o mesmo caminho. Fontes, mais, e a opção de dispositivo de captura de vídeo. Escolha a webcam. A prévia do {OBS|ô-bê-ésse} já mostra o que vai para o ar.",
+   "tela": "Webcam: Dispositivo de Captura de Vídeo",
+   "fonte": "OBS Project"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Áudio",
+   "fala": "Passo quatro. O áudio. Por padrão, o {OBS|ô-bê-ésse} captura o som do computador e o microfone. Olhe o Mixer de Áudio e fale: as barras têm que se mexer. Se precisar trocar o aparelho, vá em Configurações, Áudio.",
+   "tela": "Configurações > Áudio; barras mexendo",
+   "imagens": [
+    "tela:https://obsproject.com/kb/audio-mixer-guide"
+   ],
+   "fonte": "OBS Project"
+  },
+  {
+   "tipo": "fato",
+   "fala": "O guia do {OBS|ô-bê-ésse} dá uma pista sobre o nível. Na barra do Mixer, a zona amarela é a da fala. A vermelha é perto de distorcer. Então, ao falar, fique na amarela.",
+   "imagens": [
+    "tela:https://obsproject.com/kb/audio-mixer-guide"
+   ],
+   "fonte": "OBS Project"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Qualidade da live",
+   "fala": "Passo cinco. Em Configurações, Saída, ajuste o bitrate de vídeo. O {YouTube|iú-tube} recomenda, com o codificador H ponto dois seis quatro, oito megabits por segundo em setecentos e vinte p, e quatorze em mil e oitenta p a trinta quadros.",
+   "tela": "Configurações > Saída > Bitrate",
+   "imagens": [
+    "tela:https://support.google.com/youtube/answer/2853702"
+   ],
+   "fonte": "Ajuda do YouTube"
+  },
+  {
+   "tipo": "barras",
+   "fala": "Veja em comparação. Esses são os bitrates recomendados pelo {YouTube|iú-tube} para H ponto dois seis quatro.",
+   "itens": [
+    {
+     "rotulo": "720p (30 ou 60 fps)",
+     "valor": 8,
+     "unidade": "Mbps"
+    },
+    {
+     "rotulo": "1080p a 30 fps",
+     "valor": 14,
+     "unidade": "Mbps"
+    },
+    {
+     "rotulo": "1080p a 60 fps",
+     "valor": 17,
+     "unidade": "Mbps"
+    }
+   ],
+   "fonte": "Ajuda do YouTube"
+  },
+  {
+   "tipo": "info",
+   "icone": "wifi",
+   "fala": "Mas atenção: o {OBS|ô-bê-ésse} recomenda começar com cerca de setenta e cinco por cento da sua velocidade de envio estável. Se a internet é fraca, escolha um valor menor.",
+   "tela": "Use ~75% do seu upload estável",
+   "fonte": "OBS Project"
+  },
+  {
+   "tipo": "passo",
+   "capitulo": "Ligar ao YouTube",
+   "fala": "Passo seis. Abra o {YouTube|iú-tube} Studio, clique em Criar, depois em Transmitir ao vivo. Na Sala de Controle, vá na aba Transmissão e, na primeira vez, clique em Criar transmissão.",
+   "tela": "Studio > Criar > Transmitir ao vivo > Transmissão",
+   "imagens": [
+    "tela:https://support.google.com/youtube/answer/2907883"
+   ],
+   "fonte": "Ajuda do YouTube"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Passo sete. Copie a chave de transmissão que aparece ali. Essa chave é a senha da sua live, então nunca mostre ela na tela nem mande para ninguém.",
+   "tela": "Copie a chave de transmissão",
+   "imagens": [
+    "tela:https://support.google.com/youtube/answer/2907883"
+   ],
+   "fonte": "Ajuda do YouTube"
+  },
+  {
+   "tipo": "fato",
+   "fala": "Passo oito. No {OBS|ô-bê-ésse}, abra Configurações, aba Transmissão. Escolha o {YouTube|iú-tube} e cole a chave. Se não tiver essa opção, escolha a opção personalizada e cole o endereço do servidor e a chave que o {YouTube|iú-tube} mostrou.",
+   "tela": "Configurações > Transmissão > chave",
+   "imagens": [
+    "tela:https://obsproject.com/kb/quick-start-guide"
+   ],
+   "fonte": "Ajuda do YouTube"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Passo nove. Faça um teste antes, de alguns minutos. O guia do {OBS|ô-bê-ésse} recomenda isso fortemente. Depois, clique em Iniciar Transmissão, no canto, e espere a prévia aparecer na Sala de Controle do {YouTube|iú-tube}.",
+   "tela": "OBS: Iniciar Transmissão",
+   "imagens": [
+    "tela:https://obsproject.com/kb/quick-start-guide"
+   ],
+   "fonte": "OBS Project"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Passo dez. Com a prévia aparecendo no {YouTube|iú-tube} Studio, clique em Transmitir ao vivo. Pronto, você está no ar. Para encerrar, pare a transmissão no {OBS|ô-bê-ésse}.",
+   "tela": "Studio: Transmitir ao vivo",
+   "imagens": [
+    "tela:https://support.google.com/youtube/answer/2907883"
+   ],
+   "fonte": "Ajuda do YouTube"
+  },
+  {
+   "tipo": "info",
+   "icone": "check",
+   "fala": "E o {YouTube|iú-tube} guarda a live sozinho. Transmissões com menos de doze horas ficam arquivadas automaticamente no seu canal.",
+   "tela": "Menos de 12 h: fica salva no canal",
+   "fonte": "Ajuda do YouTube"
+  },
+  {
+   "tipo": "lista",
+   "capitulo": "Se não funcionou",
+   "titulo_lista": "3 ERROS COMUNS",
+   "fala": "Se não funcionou, são três problemas comuns. O áudio mudo, a live travando, e a chave inválida. Vamos resolver um por um.",
+   "itens": [
+    "Áudio mudo",
+    "Live travando",
+    "Chave inválida"
+   ],
+   "imagens": [
+    "tela:https://obsproject.com/kb/stream-connection-troubleshooting"
+   ]
+  },
+  {
+   "tipo": "passo",
+   "fala": "Erro um, áudio mudo. Veja se o botão de alto-falante do canal, no Mixer, não está riscado. Depois, veja se a barra se mexe quando você fala. Se não mexe, o problema está no aparelho escolhido ou no volume dele no sistema.",
+   "tela": "Mixer: tire o mudo e veja a barra",
+   "imagens": [
+    "tela:https://obsproject.com/kb/audio-mixer-guide"
+   ],
+   "fonte": "OBS Project"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Erro dois, travando. O guia do {OBS|ô-bê-ésse} diz para reduzir o bitrate, testar outro servidor e, se der, usar cabo de rede em vez de Wi-Fi, porque o Wi-Fi pode ser instável para transmitir.",
+   "tela": "Menos bitrate, outro servidor, cabo de rede",
+   "imagens": [
+    "tela:https://obsproject.com/kb/stream-connection-troubleshooting"
+   ],
+   "fonte": "OBS Project"
+  },
+  {
+   "tipo": "info",
+   "icone": "alerta",
+   "fala": "Se o {OBS|ô-bê-ésse} avisar que a codificação está sobrecarregada, baixe a resolução de saída ou os quadros por segundo. Por exemplo, de sessenta para trinta.",
+   "tela": "Sobrecarregado: 60 fps > 30 fps",
+   "fonte": "OBS Project"
+  },
+  {
+   "tipo": "passo",
+   "fala": "Erro três, chave inválida. Volte ao {YouTube|iú-tube} Studio, na Sala de Controle, copie a chave de novo e cole no {OBS|ô-bê-ésse}. Uma dica nossa, não é regra oficial: confira que não sobrou espaço no começo ou no fim. Se a live nunca foi ativada, lembre das vinte e quatro horas.",
+   "tela": "Copie a chave de novo (dica: sem espaços)",
+   "imagens": [
+    "tela:https://support.google.com/youtube/answer/2907883"
+   ],
+   "fonte": "Ajuda do YouTube"
+  },
+  {
+   "tipo": "lista",
+   "titulo_lista": "RESUMO",
+   "fala": "Resumindo. Instale o {OBS|ô-bê-ésse} e rode o assistente. Adicione a tela. Confira o áudio. Ajuste o bitrate. Cole a chave do {YouTube|iú-tube} e clique em iniciar.",
+   "itens": [
+    "Instalar e rodar o assistente",
+    "Fontes: tela, jogo e webcam",
+    "Áudio: barras mexendo",
+    "Chave do YouTube em Transmissão",
+    "Testar e iniciar"
+   ],
+   "imagens": [
+    "tela:https://obsproject.com/kb/quick-start-guide"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "fala": "Os links das páginas oficiais estão na descrição. E me conta: que tutorial você quer no próximo? Se inscreve no canal pra não perder os próximos passo a passo.",
+   "tela": "Que tutorial você quer no próximo?",
+   "imagens": [
+    "tela:https://obsproject.com/"
+   ]
+  }
+ ]
+}

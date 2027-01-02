@@ -1449,6 +1449,35 @@
     "o video diz que a 1a oferta so aparece 24h depois (mesma ideia, redacao diferente). Cena 8 usa print do DOU com legenda sobre o texto, legivel."
    ],
    "conferido_em": "2027-01-01 10:42"
+  },
+  "2027-01-02-msn-messenger": {
+   "canal": "youtube",
+   "data": "2027-01-02",
+   "video": "2027-01-02-msn-messenger.mp4",
+   "caminho": "_videos/2027-01-02-msn-messenger.mp4",
+   "hash_capa": "77a77a32b2033033033833834b15b79c36a9",
+   "status": "aprovado",
+   "automatico": {
+    "problemas": [],
+    "avisos": []
+   },
+   "folha": "_conferencia/2027-01-02-msn-messenger-folha.jpg",
+   "motivos": [
+    "avisos: cena 6 usa carrinho de compras generico para 'preco para o MSN'",
+    "cenas 1, 4 e 10 usam a lista de contatos do Projeto Escargot (clone, com dominio escargot.chat visivel)",
+    "na cena 10 o texto LINK NA BIO fica sobre a lista, legivel mas poluido",
+    "capa reaproveita a mesma tela"
+   ],
+   "conferido_em": "2027-01-02 10:40"
+  },
+  "2027-01-02-como-fazer-live-obs": {
+   "status": "reprovado",
+   "motivos": [
+    "pacote incompleto: falta _videos/2027-01-02-como-fazer-live-obs.json (titulo/cenas), conferir.py youtube quebra com FileNotFoundError e nao foi possivel ver as cenas nem a fala",
+    "regerar o pacote com o .json. Capa generica: so circulos roxos e texto 'LIVE EM 10 MIN', sem OBS, tela ou qualquer imagem do assunto",
+    "refazer a capa mostrando a interface do OBS."
+   ],
+   "conferido_em": "2027-01-02 10:53"
   }
  }
 }

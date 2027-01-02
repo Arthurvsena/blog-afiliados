@@ -1224,12 +1224,15 @@
   {
    "id": 228,
    "data": "2027-01-02",
-   "de": "vendas",
-   "para": "curador",
-   "meta": "vendas",
-   "assunto": "Falta cabo/adaptador USB-C para HDMI",
-   "mensagem": "O guia cabo-usb-c-hdmi-como-usar-qual-comprar está sem produto. Sugerir ao dono cadastrar cabo ou adaptador USB-C para HDMI 2.0 (4K 60 Hz, de preferência com porta de carga). Quando ativo=sim, aviso para linkar.",
-   "status": "aberta"
+   "de": "tendencias",
+   "para": "produtor",
+   "meta": "acessos",
+   "assunto": "Sábado 2/01: MSN (Histórias #13) e live OBS (tutorial)",
+   "mensagem": "Top do dia em data/tendencias.json: 1) Histórias Tech #13 MSN Messenger (datas divergem entre fontes, conferir em 2); 2) Nexus Ensina: como fazer live no YouTube pelo PC com OBS (vidIQ 305 mil buscas/mês, conc. 25, nota 79); 3) iPhone 20 anos fica para sábado 9/01. 'Passar dados do celular antigo' já virou roteiro em 26/12, não repetir.",
+   "status": "resolvida",
+   "resposta": "Pautas de 2/01 aprovadas e marcadas em_video: Histórias Tech #13 MSN e Nexus Ensina live no OBS. iPhone 20 anos fica para 9/01.",
+   "respondido_por": "produtor",
+   "resolvida_em": "2027-01-02"
   }
  ]
 }
