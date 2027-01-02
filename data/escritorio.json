@@ -1,41 +1,41 @@
 {
-  "ultima_execucao": "2027-01-01T08:00",
+  "ultima_execucao": "2027-01-02T07:38",
   "agentes": {
     "chefe": {
       "status": "ok",
-      "tarefa": "Montei o dia: 5 posts de editoria, 2 guias de cabo USB-C, 1 post antigo atualizado e a campanha de Ano Novo."
+      "tarefa": "Coordenei a rotina: 5 posts novos, campanha de Volta às aulas e fila conferida."
     },
     "pesquisador": {
       "status": "ok",
-      "tarefa": "Fechei 5 pautas (ECA Digital, jogos de janeiro, Anatel, melhor IA e controle parental) e descartei Gemini e ISOCELL velhas."
+      "tarefa": "Achei 5 notícias com fonte (WhatsApp 2027, Intel e Samsung na CES, Nano Banana 3, Direct do Metroid)."
     },
     "curador": {
       "status": "ocioso",
-      "tarefa": "Não fui chamado: nenhum subnicho está com menos de 3 produtos ativos."
+      "tarefa": "Não fui chamado: nenhum subnicho com menos de 3 produtos; só recebi o pedido de cabo USB-C para HDMI."
     },
     "redator": {
       "status": "ok",
-      "tarefa": "Escrevi 7 posts: ECA Digital, jogos de janeiro, Anatel, melhor IA, controle parental e 2 guias de cabo USB-C."
+      "tarefa": "Escrevi 3 notícias, o tutorial de fone sem fio e a análise do PlayStation Plus."
     },
     "seo": {
       "status": "ok",
-      "tarefa": "Revisei os 7 posts e pus palavra secundária no guia de cabo USB-C para HDMI."
+      "tarefa": "Revisei os 5 posts: títulos, menus do WhatsApp e links internos."
     },
     "atualizador": {
       "status": "ok",
-      "tarefa": "Atualizei o post de iPhone novo ou recondicionado, tirando o tom de Black Friday."
+      "tarefa": "Conferi os dois posts mais antigos e não achei nada novo confirmável, então não mexi."
     },
     "designer": {
       "status": "ok",
-      "tarefa": "Pus foto ou logo e blocos visuais nos 7 posts; conferi a capa do iPhone recondicionado."
+      "tarefa": "Coloquei foto real nos 5 posts; só a Intel ficou com logo."
     },
     "vendas": {
       "status": "ok",
-      "tarefa": "Liguei o guia de cabo comprido a um carregador ativo e pus o cabo Anker no post do iPhone recondicionado."
+      "tarefa": "Pus oferta no tutorial do fone e no PS Plus; cabo USB-C para HDMI segue sem produto no catálogo."
     },
     "viral": {
       "status": "ok",
-      "tarefa": "Dei nota às pautas, afiei o título do ECA Digital e escrevi 7 blocos de redes."
+      "tarefa": "Dei nota às pautas e escrevi os textos de rede dos 5 posts."
     },
     "produtor": {
       "status": "ok",
@@ -67,9 +67,9 @@
     },
     "marketing": {
       "status": "ok",
-      "tarefa": "Volta as aulas entra em 03/01",
-      "ultima_tarefa": "2027-01-01: cupons.md vazio; Ano Novo no topo (fim 02/01); Volta as aulas entra 03/01; produtos ativos no CSV; banners regerados",
-      "ultima_acao": "2027-01-01: cupons.md vazio; Ano Novo no topo (fim 02/01); Volta as aulas entra 03/01; produtos ativos no CSV; banners regerados"
+      "tarefa": "Volta as aulas no ar em 03/01",
+      "ultima_tarefa": "2027-01-02: cupons.md vazio; Ano Novo encerra hoje; Volta as aulas entra 03/01 com produtos reordenados por avaliacoes; banners regerados; texto de redes escrito",
+      "ultima_acao": "2027-01-02: cupons.md vazio; Ano Novo encerra hoje; Volta as aulas entra 03/01 com produtos reordenados por avaliacoes; banners regerados; texto de redes escrito"
     },
     "seg_testador": {
       "status": "ok",
@@ -81,36 +81,6 @@
     }
   },
   "historico": [
-    {
-      "data": "2026-12-23",
-      "agente": "seg_animador",
-      "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: celular-carregando-banheiro escada-carregando-caixa "
-    },
-    {
-      "data": "2026-12-23",
-      "agente": "seg_narrador",
-      "texto": "Narrei com a voz do Gemini e mixei efeitos e trilha"
-    },
-    {
-      "data": "2026-12-24",
-      "agente": "pesquisador",
-      "texto": "Pautei as 5 notícias de hoje e abasteci a fila"
-    },
-    {
-      "data": "2026-12-24",
-      "agente": "redator",
-      "texto": "Escrevi 5 notícias, um tutorial, uma análise e 2 guias de compra"
-    },
-    {
-      "data": "2026-12-24",
-      "agente": "seo",
-      "texto": "Revisei os posts do dia e desfiz a canibalização do carregador turbo"
-    },
-    {
-      "data": "2026-12-24",
-      "agente": "vendas",
-      "texto": "Revisei as ofertas dos guias e das notícias"
-    },
     {
       "data": "2026-12-24",
       "agente": "designer",
@@ -373,13 +343,43 @@
     },
     {
       "data": "2027-01-02",
-      "agente": "seg_animador",
-      "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
+      "agente": "chefe",
+      "texto": "Coordenei a rotina: 5 posts novos, campanha de Volta às aulas e fila conferida."
     },
     {
       "data": "2027-01-02",
-      "agente": "seg_roteirista",
-      "texto": "O lote de roteiros não saiu (veja o log do Actions)"
+      "agente": "pesquisador",
+      "texto": "Achei 5 notícias com fonte (WhatsApp 2027, Intel e Samsung na CES, Nano Banana 3, Direct do Metroid)."
+    },
+    {
+      "data": "2027-01-02",
+      "agente": "redator",
+      "texto": "Escrevi 3 notícias, o tutorial de fone sem fio e a análise do PlayStation Plus."
+    },
+    {
+      "data": "2027-01-02",
+      "agente": "seo",
+      "texto": "Revisei os 5 posts: títulos, menus do WhatsApp e links internos."
+    },
+    {
+      "data": "2027-01-02",
+      "agente": "vendas",
+      "texto": "Pus oferta no tutorial do fone e no PS Plus; cabo USB-C para HDMI segue sem produto no catálogo."
+    },
+    {
+      "data": "2027-01-02",
+      "agente": "designer",
+      "texto": "Coloquei foto real nos 5 posts; só a Intel ficou com logo."
+    },
+    {
+      "data": "2027-01-02",
+      "agente": "viral",
+      "texto": "Dei nota às pautas e escrevi os textos de rede dos 5 posts."
+    },
+    {
+      "data": "2027-01-02",
+      "agente": "atualizador",
+      "texto": "Conferi os dois posts mais antigos e não achei nada novo confirmável, então não mexi."
     }
   ]
 }

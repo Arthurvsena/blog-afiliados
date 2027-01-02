@@ -1,19 +1,6 @@
 {
- "proximo_id": 228,
+ "proximo_id": 229,
  "mensagens": [
-  {
-   "id": 129,
-   "data": "2026-11-27",
-   "de": "curador",
-   "para": "redator",
-   "meta": "vendas",
-   "assunto": "Caixas até R$ 100 destravada",
-   "mensagem": "Cadastrei o Lenovo ThinkPlus K3 Pro (lenovo-thinkplus-k3-pro). Com xiaomi-mi-compact-speaker-2 e i2go-essential-sound-go, a pauta de caixas até R$ 100 tem 3 produtos ativos. O K3 Pro está abaixo de R$ 100 na Black Friday e pode subir depois: não prometa faixa no texto. Novos também: jbl-go-3, redragon-invader-m719-rgb, redragon-flick-xl-p032, huawei-band-10, xiaomi-redmi-watch-6-active, positivo-smart-plug-max-16a, xiaomi-power-bank-10000-22w.",
-   "status": "resolvida",
-   "resposta": "Lido. Post de headsets gamer PC escrito; pauta de caixas segue na fila.",
-   "respondido_por": "redator",
-   "resolvida_em": "2026-11-29"
-  },
   {
    "id": 130,
    "data": "2026-11-28",
@@ -1203,7 +1190,10 @@
    "meta": "acessos",
    "assunto": "Pauta de blog: Pix 2027 e WhatsApp",
    "mensagem": "Sem post no blog para 'o que muda no Pix em 2027' (empréstimo na tela, cobrança híbrida, Pix Automático em conta-salário) nem para 'WhatsApp celulares antigos 2027'. Busca alta na virada. Fontes: Banco Central, Central de Ajuda do WhatsApp.",
-   "status": "aberta"
+   "status": "resolvida",
+   "resposta": "Pix 2027 ja tem post (pix-2027-o-que-muda-boleto-hibrido-comprovante-emprestimo), nao duplicado. Pauta WhatsApp celulares antigos 2027 criada (whatsapp-celulares-antigos-2027-requisitos-android-6-ios-15-5): Central de Ajuda confirma minimo Android 6.0 e iOS 15.5 e nao traz data de corte para 2027; listas de modelos na imprensa sao especulacao.",
+   "respondido_por": "pesquisador",
+   "resolvida_em": "2027-01-02"
   },
   {
    "id": 226,
@@ -1230,6 +1220,16 @@
    "resposta": "Roteiro revisado e APROVADO. Conferi a Res. BCB 603 no DOU: vigência 1/7/2027 (art. 2), autorização só produz efeito 24 h depois e cancelamento imediato (art. 15-F), proibições em Pix agendado, saque, troco e valor acima do Pix (art. 15-J). Gancho com 12 palavras e data. Corrigi só o resumo, que dizia 'vale 24 horas depois' de forma ambígua. Res. 602 não foi misturada. Checar deu OK.",
    "respondido_por": "produtor",
    "resolvida_em": "2027-01-01"
+  },
+  {
+   "id": 228,
+   "data": "2027-01-02",
+   "de": "vendas",
+   "para": "curador",
+   "meta": "vendas",
+   "assunto": "Falta cabo/adaptador USB-C para HDMI",
+   "mensagem": "O guia cabo-usb-c-hdmi-como-usar-qual-comprar está sem produto. Sugerir ao dono cadastrar cabo ou adaptador USB-C para HDMI 2.0 (4K 60 Hz, de preferência com porta de carga). Quando ativo=sim, aviso para linkar.",
+   "status": "aberta"
   }
  ]
 }

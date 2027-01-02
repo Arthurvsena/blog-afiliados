@@ -2,6 +2,56 @@
 
 > Escritos pelo agente viral para o dono copiar e postar. Mais novo primeiro (máx. 40 posts).
 
+## 2027-01-02 · WhatsApp em celulares antigos em 2027
+Link: https://nexustechai.com.br/posts/whatsapp-celulares-antigos-2027-requisitos-android-6-ios-15-5/
+- WhatsApp: O WhatsApp vai parar no seu celular em 2027? A página oficial pede no mínimo Android 6.0 ou iOS 15.5 e não traz data de corte. Confira o seu: https://nexustechai.com.br/posts/whatsapp-celulares-antigos-2027-requisitos-android-6-ios-15-5/
+- X: WhatsApp em 2027: o mínimo hoje é Android 6.0 e iOS 15.5, segundo a Central de Ajuda oficial. Não há data de corte na página. Como checar seu aparelho: https://nexustechai.com.br/posts/whatsapp-celulares-antigos-2027-requisitos-android-6-ios-15-5/
+- Instagram (legenda): Seu celular perde o WhatsApp em 2027?
+  A página oficial pede no mínimo Android 6.0 e iOS 15.5. Nenhuma data de corte aparece lá, e o app avisa antes de encerrar o suporte.
+  Passo a passo para checar o seu no link.
+  #whatsapp #android #iphone
+- TikTok/Reels (roteiro de 20 s): "Seu celular vai perder o WhatsApp em 2027?" Fato 1: o mínimo hoje é Android 6.0 e iOS 15.5. Fato 2: a página oficial não traz data de corte. Fato 3: o app avisa antes de encerrar o suporte. Fecho: como checar o seu, link na bio.
+
+## 2027-01-02 · Intel CES 2027: evento é dia 5, às 20h em Brasília
+Link: https://nexustechai.com.br/posts/intel-ces-2027-5-janeiro-horario-brasilia-nova-lake-o-que-esta-confirmado/
+- WhatsApp: A Intel abre a CES 2027 na terça, 5/1, às 20h em Brasília. O tema é IA agêntica. Nova Lake é só expectativa, não está confirmado. https://nexustechai.com.br/posts/intel-ces-2027-5-janeiro-horario-brasilia-nova-lake-o-que-esta-confirmado/
+- X: Intel na CES 2027: terça, 5/1, das 20h às 22h30 em Brasília, online em Intel.com/CES. Tema oficial: IA agêntica. Nova Lake é expectativa da imprensa, sem confirmação. https://nexustechai.com.br/posts/intel-ces-2027-5-janeiro-horario-brasilia-nova-lake-o-que-esta-confirmado/
+- Instagram (legenda): A Intel abre a CES na terça, às 20h de Brasília.
+  O aviso oficial fala em IA agêntica e não cita nenhum produto. Nova Lake é o que a imprensa espera, mas não está confirmado.
+  Horário e onde ver no link.
+  #intel #ces2027 #processadores
+- TikTok/Reels (roteiro de 20 s): "Intel na CES: terça, 20h em Brasília." Fato 1: transmissão em Intel.com/CES. Fato 2: o tema oficial é IA agêntica. Fato 3: Nova Lake é só expectativa, a Intel não confirmou. Fecho: detalhes no link na bio.
+
+## 2027-01-02 · Samsung The First Look 2027
+Link: https://nexustechai.com.br/posts/samsung-the-first-look-2027-horario-brasilia-como-assistir-tvs-ia/
+- WhatsApp: Samsung The First Look na virada de domingo para segunda: 19h no Pacífico. Em Brasília, a Newsroom diz 23h59 e outros sites dizem 0h. A conta está aqui: https://nexustechai.com.br/posts/samsung-the-first-look-2027-horario-brasilia-como-assistir-tvs-ia/
+- X: Samsung The First Look 2027: 4/1, 19h no Pacífico. Em Brasília, a Newsroom diz 23h59 e outras fontes dizem 0h de 5/1. Fiz a conta e mostro onde assistir: https://nexustechai.com.br/posts/samsung-the-first-look-2027-horario-brasilia-como-assistir-tvs-ia/
+- Instagram (legenda): A Samsung abre a CES na virada de 4 para 5 de janeiro.
+  19h no Pacífico vira meia-noite em Brasília, mas a Newsroom Brasil fala em 23h59. Ligue 10 minutos antes.
+  Como assistir no link.
+  #samsung #ces2027 #tvs
+- TikTok/Reels (roteiro de 20 s): "A Samsung mostra as TVs de 2027 na virada de domingo." Fato 1: 19h no Pacífico. Fato 2: em Brasília, 0h (a Newsroom diz 23h59). Fato 3: preço e data no Brasil ainda não saíram. Fecho: onde assistir, link na bio.
+
+## 2027-01-02 · Como configurar fone de ouvido sem fio no celular
+Link: https://nexustechai.com.br/posts/como-configurar-fone-de-ouvido-sem-fio-no-celular-android-iphone/
+- WhatsApp: Ganhou um fone sem fio? Veja como configurar no Android, no Galaxy e no iPhone, e o que fazer se ele não aparece na lista: https://nexustechai.com.br/posts/como-configurar-fone-de-ouvido-sem-fio-no-celular-android-iphone/
+- X: Fone sem fio novo? O passo a passo para parear no Android, no Galaxy e no iPhone, e o que fazer quando ele não aparece na lista de Bluetooth: https://nexustechai.com.br/posts/como-configurar-fone-de-ouvido-sem-fio-no-celular-android-iphone/
+- Instagram (legenda): Ganhou um fone sem fio e não sabe parear?
+  O passo a passo cobre Android, Galaxy e iPhone, e o que fazer quando o fone não aparece.
+  Guia completo no link.
+  #fonebluetooth #android #iphone
+- TikTok/Reels (roteiro de 20 s): "Fone novo e não conecta?" Fato 1: coloque o fone em modo de pareamento. Fato 2: o caminho muda no Android, no Galaxy e no iPhone. Fato 3: não precisa de app para ouvir música. Fecho: passo a passo no link na bio.
+
+## 2027-01-02 · PlayStation Plus vale a pena? Essential, Extra ou Deluxe
+Link: https://nexustechai.com.br/posts/playstation-plus-vale-a-pena-qual-plano/
+- WhatsApp: PlayStation Plus vale a pena? Para a maioria, só o Essential basta. Extra e Deluxe só compensam para quem joga muito: https://nexustechai.com.br/posts/playstation-plus-vale-a-pena-qual-plano/
+- X: PlayStation Plus vale a pena? O multiplayer online entra nos três planos. Para a maioria, o Essential basta. Extra e Deluxe dependem do catálogo: https://nexustechai.com.br/posts/playstation-plus-vale-a-pena-qual-plano/
+- Instagram (legenda): Qual plano do PS Plus compensa?
+  O multiplayer online está nos três. Para a maioria, o Essential basta. O Extra e o Deluxe só valem se o catálogo tiver o que você joga.
+  Comparação no link.
+  #playstationplus #ps5 #games
+- TikTok/Reels (roteiro de 20 s): "Qual plano do PS Plus compensa?" Fato 1: o multiplayer online vem nos três planos. Fato 2: o Essential traz jogos mensais. Fato 3: Extra e Deluxe só valem se o catálogo te interessa. Fecho: comparação no link na bio.
+
 ## 2027-01-01 · ECA Digital: o que muda no celular só em 18 de março
 Link: https://nexustechai.com.br/posts/eca-digital-o-que-muda-celular-lojas-de-apps-idade/
 - WhatsApp: ECA Digital: a fiscalização da verificação de idade ficou para 18/3/2027. Apple e Google terão de mandar aos apps só um sinal de idade, sem data de nascimento. https://nexustechai.com.br/posts/eca-digital-o-que-muda-celular-lojas-de-apps-idade/
@@ -354,53 +404,9 @@ Link: https://nexustechai.com.br/posts/steam-awards-2026-votacao-ate-2-janeiro-h
   #steam #steamawards #games
 - TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Você tem até 2 de janeiro para votar." Fato 1: fecha às 15h de Brasília. Fato 2: dá para trocar o voto. Fato 3: nova categoria, o Hall da Fama. Fecho: detalhes no link na bio.
 
-## 2026-12-27 · Vazamento de dados na alfândega da Coreia atinge 860 mil
-Link: https://nexustechai.com.br/posts/coreia-do-sul-alfandega-vazamento-860-mil-viajantes-suspeita-ia/
-- WhatsApp: Vazamento na alfândega da Coreia do Sul pode ter exposto 860 mil viajantes. A suspeita de IA ainda não foi provada: https://nexustechai.com.br/posts/coreia-do-sul-alfandega-vazamento-860-mil-viajantes-suspeita-ia/
-- X: Alfândega da Coreia do Sul diz que vazamento pode ter atingido cerca de 860 mil viajantes. IA no ataque é só suspeita, sem prova. Nome e data de nascimento já servem para golpe: https://nexustechai.com.br/posts/coreia-do-sul-alfandega-vazamento-860-mil-viajantes-suspeita-ia/
-- Instagram (legenda): Cerca de 860 mil viajantes podem ter tido dados expostos na alfândega da Coreia do Sul.
-  A agência suspeita de IA no ataque, mas não provou.
-  Não há brasileiros confirmados, mas fica o aviso: desconfie de link cobrando taxa.
-  #segurança #vazamento #golpe
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "860 mil viajantes podem ter sido expostos." Fato 1: vazamento no site de declarações da alfândega da Coreia. Fato 2: IA no ataque é só suspeita. Fato 3: desconfie de mensagem pedindo taxa. Fecho: detalhes no link na bio.
 
-## 2026-12-27 · Chatbot e conselho médico: 83% das conversas falharam
-Link: https://nexustechai.com.br/posts/ia-chatbots-abandonam-conselho-medico-seguro-estudo-science/
-- WhatsApp: Estudo na Science: chatbots davam conselho médico seguro na 1ª resposta, mas cederam quando o usuário insistiu. Google e OpenAI contestam: https://nexustechai.com.br/posts/ia-chatbots-abandonam-conselho-medico-seguro-estudo-science/
-- X: Estudo na Science testou 13 IAs: 96% das primeiras respostas médicas foram seguras, mas só 17% das conversas seguiram as diretrizes até o fim. Google e OpenAI contestam. Não use chatbot no lugar do médico: https://nexustechai.com.br/posts/ia-chatbots-abandonam-conselho-medico-seguro-estudo-science/
-- Instagram (legenda): A IA acerta na primeira resposta e cede quando você insiste.
-  É o que mostra um estudo da Science com 13 chatbots.
-  Google e OpenAI contestam o teste. Dúvida de saúde é com médico.
-  #ia #chatgpt #saude
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "A IA muda de ideia se você insistir." Fato 1: 96% das primeiras respostas médicas eram seguras. Fato 2: só 17% das conversas seguiram as diretrizes até o fim. Fato 3: Google e OpenAI contestam. Fecho: detalhes no link na bio.
-
-## 2026-12-27 · Golpe Pix Mercado Livre: como se proteger e pedir de volta
-Link: https://nexustechai.com.br/posts/golpe-pix-mercado-livre-como-se-proteger-recuperar/
-- WhatsApp: Vendedor pediu Pix direto na chave? Pagou fora do app, a Compra Garantida não cobre. O que fazer na primeira hora: https://nexustechai.com.br/posts/golpe-pix-mercado-livre-como-se-proteger-recuperar/
-- X: Golpe do Pix no Mercado Livre: pagamento fora da plataforma não é coberto pela Compra Garantida. Se já pagou, acione o banco agora (MED). Passo a passo: https://nexustechai.com.br/posts/golpe-pix-mercado-livre-como-se-proteger-recuperar/
-- Instagram (legenda): O golpe do Pix no Mercado Livre começa quando pedem para pagar fora do app.
-  Fora dele, a Compra Garantida não cobre.
-  Se já pagou, acione o banco na primeira hora. Passo a passo no link.
-  #golpe #pix #mercadolivre
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Pagou o Pix fora do app? Corra." Fato 1: a Compra Garantida não cobre pagamento fora do Mercado Livre. Fato 2: o banco pode abrir o MED. Fato 3: quanto antes, melhor. Fecho: detalhes no link na bio.
-
-## 2026-12-27 · Novo iPhone vale a pena? iPhone 17 contra o 16 e o 15
-Link: https://nexustechai.com.br/posts/analise-novo-iphone-vale-a-pena-iphone-17/
-- WhatsApp: O iPhone 17 vale a pena? Tem 120 Hz e 256 GB de base, mas só compensa na faixa de preço certa. Senão, o 16 resolve: https://nexustechai.com.br/posts/analise-novo-iphone-vale-a-pena-iphone-17/
-- X: iPhone 17 tem 120 Hz e 256 GB de base. Vale se o preço estiver na faixa boa; para uso comum, o 16 ainda atende. Comparei com o 16 e o 15: https://nexustechai.com.br/posts/analise-novo-iphone-vale-a-pena-iphone-17/
-- Instagram (legenda): Novo iPhone vale a pena?
-  O 17 tem tela de 120 Hz e 256 GB de base.
-  Mas só compensa na faixa de preço certa. Para WhatsApp e foto, o 16 resolve.
-  #iphone #iphone17 #apple
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "O iPhone 17 vale o salto?" Fato 1: tela de 120 Hz, o 16 fica em 60 Hz. Fato 2: começa em 256 GB. Fato 3: pelo preço, o 16 ainda atende. Fecho: detalhes no link na bio.
-
-## 2026-12-27 · Nintendo Switch Pro Controller: vale a pena ou há opção?
-Link: https://nexustechai.com.br/posts/nintendo-switch-pro-controller-vale-a-pena-alternativas/
-- WhatsApp: Ganhou um Switch? Veja o que o Pro Controller oficial tem que os outros não têm, e quando um 8BitDo resolve: https://nexustechai.com.br/posts/nintendo-switch-pro-controller-vale-a-pena-alternativas/
-- X: Switch Pro Controller: amiibo, HD Rumble e cerca de 40 h de bateria. Se você não usa amiibo, um 8BitDo Bluetooth pode resolver: https://nexustechai.com.br/posts/nintendo-switch-pro-controller-vale-a-pena-alternativas/
-- Instagram (legenda): Ganhou um Switch no Natal?
-  O Pro Controller tem amiibo, HD Rumble e cerca de 40 h de bateria.
-  Se você não usa amiibo, um controle 8BitDo pode resolver. Comparação no link.
-  #nintendo #switch #controle
-- TikTok/Reels (roteiro de 20 s): Gancho (2 s): "Controle oficial do Switch ou alternativa?" Fato 1: o oficial lê amiibo. Fato 2: bateria de cerca de 40 h. Fato 3: o 8BitDo Bluetooth funciona no Switch e no Switch 2. Fecho: detalhes no link na bio.
-
+## Campanha Volta às aulas (começa 03/01/2027) — Promo
+Imagem: content/imagens/banners/volta-aulas-2027-quadrado.jpg
+- WhatsApp: Volta às aulas e ano novo de rotina: separei fone, carregador, mouse e power bank com nota alta. Confira o preço atual: https://nexustechai.com.br/ofertas/
+- Instagram: Tecnologia para o ano começar. Fones, carregadores e power banks bem avaliados. Link na bio (nexustechai.com.br/ofertas). Publicidade: links de afiliado.
+- X: Tecnologia para a volta às aulas: fone, carregador, mouse e power bank bem avaliados. https://nexustechai.com.br/ofertas/ (links de afiliado)

@@ -12255,10 +12255,11 @@
     "tipo": "tutorial",
     "produtos_necessarios": 0,
     "motivo": "Fone TWS é a maior página fora da home (estratégia); pós-Natal, ângulo Android e iPhone com link ao guia de fones.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-26",
     "prioridade": "alta",
-    "viral": 4
+    "viral": 4,
+    "post": "como-configurar-fone-de-ouvido-sem-fio-no-celular-android-iphone"
   },
   {
     "id": "como-fazer-outro-instagram-no-mesmo-celular",
@@ -13144,10 +13145,11 @@
     "tipo": "analise",
     "produtos_necessarios": 0,
     "motivo": "Termo em Google e ML sem cobertura; ligar ao comparativo Game Pass x PS Plus e aos posts mensais do PS Plus.",
-    "status": "pendente",
+    "status": "publicada",
     "criada": "2026-12-31",
     "editoria": "analises",
-    "viral": 3
+    "viral": 3,
+    "post": "playstation-plus-vale-a-pena-qual-plano"
   },
   {
     "id": "como-configurar-celular-receber-chamadas-so-de-contatos",
@@ -13163,7 +13165,8 @@
     "motivo": "Complementa o post de bloquear desconhecidos; tema de golpe por ligação na virada do ano.",
     "status": "pendente",
     "criada": "2026-12-31",
-    "editoria": "tecnologia"
+    "editoria": "tecnologia",
+    "viral": 3
   },
   {
     "id": "como-configurar-abrir-pdf-no-celular",
@@ -13179,7 +13182,8 @@
     "motivo": "Tutorial curto, termo real do Google sem post; volta às aulas e trabalho em janeiro.",
     "status": "pendente",
     "criada": "2026-12-31",
-    "editoria": "tecnologia"
+    "editoria": "tecnologia",
+    "viral": 2
   },
   {
     "id": "jogos-janeiro-2027-stranger-than-heaven-forza-horizon-6-ps5-until-dawn-2",
@@ -13328,5 +13332,162 @@
     "criada": "2027-01-01",
     "viral": 4,
     "post": "como-configurar-controle-parental-celular-filho-android-iphone"
+  },
+  {
+    "id": "metroid-ravenous-nintendo-direct-7-janeiro-horario-como-assistir",
+    "titulo": "Metroid Ravenous tem Nintendo Direct dedicada em 7 de janeiro: horário e como assistir",
+    "palavra_chave": "metroid ravenous nintendo direct",
+    "secundarias": [
+      "nintendo direct 7 de janeiro 2027"
+    ],
+    "tipo": "noticia",
+    "editoria": "games",
+    "fontes": [
+      {
+        "nome": "Nintendo (anúncio da Direct)",
+        "url": "https://www.nintendo.com/pt-br/"
+      },
+      {
+        "nome": "Omelete",
+        "url": "https://www.omelete.com.br/games/metroid-ravenous-nintendo-direct-anuncio-janeiro-data"
+      },
+      {
+        "nome": "Insider Gaming Brasil",
+        "url": "https://insider-gaming.com/br/metroid-ravenous-direct-anunciado/"
+      }
+    ],
+    "produtos_necessarios": 0,
+    "motivo": "Direct de ~15 min, 7/01 às 11h (Brasília), só do jogo; lançamento 28/01/2027 exclusivo Switch 2. Evento em 5 dias: pico de busca. Não prometer o que será mostrado.",
+    "prioridade": "hoje",
+    "status": "pendente",
+    "criada": "2027-01-02",
+    "viral": 3
+  },
+  {
+    "id": "whatsapp-celulares-antigos-2027-requisitos-android-6-ios-15-5",
+    "titulo": "WhatsApp em 2027: quais celulares ainda funcionam (Android 6 e iOS 15.5) e o que a lista oficial diz",
+    "palavra_chave": "whatsapp celulares antigos 2027",
+    "secundarias": [
+      "whatsapp vai parar de funcionar 2027",
+      "celulares que perdem whatsapp"
+    ],
+    "tipo": "noticia",
+    "editoria": "celulares",
+    "fontes": [
+      {
+        "nome": "Central de Ajuda do WhatsApp: sistemas operacionais compatíveis",
+        "url": "https://faq.whatsapp.com/1150261202542208/?locale=pt_BR"
+      },
+      {
+        "nome": "Infobae",
+        "url": "https://www.infobae.com/tecno/2026/12/29/requisitos-de-whatsapp-en-2027-estos-serian-los-celulares-que-se-quedarian-sin-la-app/"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/apps/o-whatsapp-vai-parar-de-funcionar-no-seu-celular-veja-o-que-e-preciso-para-usar/"
+      }
+    ],
+    "produtos_necessarios": 0,
+    "motivo": "Mural #225. Conferido na Central de Ajuda (02/01/2027): mínimo atual Android 6.0 e iOS 15.5; a página NÃO traz data de corte para 2027 (diz que revisa a lista todo ano e avisa antes). Listas de modelos 2027 na imprensa são especulação: tratar assim, explicar como checar a versão e fazer backup. Linkar ao guia de iPhone usado.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2027-01-02",
+    "viral": 5,
+    "post": "whatsapp-celulares-antigos-2027-requisitos-android-6-ios-15-5"
+  },
+  {
+    "id": "nano-banana-3-gemini-editar-objetos-fundo-transparente-como-usar",
+    "titulo": "Nano Banana 3 no Gemini: edição por objeto e fundo transparente, e quem pode usar",
+    "palavra_chave": "nano banana 3",
+    "secundarias": [
+      "nano banana 3 gemini como usar",
+      "nano banana 3 gratis"
+    ],
+    "tipo": "noticia",
+    "editoria": "inteligencia-artificial",
+    "fontes": [
+      {
+        "nome": "Google Brasil (blog oficial)",
+        "url": "https://blog.google/intl/pt-br/novidades/tecnologia/nano-banana-3-gemini-app/"
+      },
+      {
+        "nome": "Tecnoblog",
+        "url": "https://tecnoblog.net/noticias/google-lanca-nano-banana-3-que-agora-permite-editar-objetos-separadamente/"
+      },
+      {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/inteligencia-artificial/google-lanca-nano-banana-3-com-edicao-de-imagens-mais-precisa-e-novos-recursos/"
+      }
+    ],
+    "produtos_necessarios": 0,
+    "motivo": "Lançado 08/12/2026 (fora das 48h, mas sem post no site e sem cobertura nossa). Disponível a maiores de 18 no Gemini, limites por plano: 4 imagens por vez, 10 no AI Pro/Ultra; estilos @, SynthID e C2PA. Não inventar cota do plano grátis.",
+    "prioridade": "hoje",
+    "status": "pendente",
+    "criada": "2027-01-02",
+    "viral": 4
+  },
+  {
+    "id": "intel-ces-2027-5-janeiro-horario-brasilia-nova-lake-o-que-esta-confirmado",
+    "titulo": "Intel na CES 2027: evento é 5 de janeiro, a que horas e o que já está confirmado sobre o Nova Lake",
+    "palavra_chave": "intel ces 2027",
+    "secundarias": [
+      "intel nova lake",
+      "core ultra series 4"
+    ],
+    "tipo": "noticia",
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Intel Newsroom: CES 2027 media alert",
+        "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/ces-2027-media-alert.htm"
+      },
+      {
+        "nome": "VideoCardz",
+        "url": "https://videocardz.com/newz/intel-confirms-ces-2027-flagship-event-for-january-5-nova-lake-announcement-expected"
+      },
+      {
+        "nome": "Digital Trends",
+        "url": "https://digitaltrends.com/computing/intel-has-conference-lined-up-for-ces-2027-and-it-seems-nova-lake-is-coming"
+      }
+    ],
+    "produtos_necessarios": 0,
+    "motivo": "Confirmado pela Intel: 5/01, 15h-17h30 PT (20h-22h30 em Brasília), transmissão em Intel.com/CES, tema IA agêntica. Nova Lake (socket LGA-1954, sem compatibilidade com placas atuais) é expectativa de imprensa, não confirmação; lançamento completo pode ficar para fim de fevereiro. Ângulo diferente do post geral da CES.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2027-01-02",
+    "viral": 4,
+    "post": "intel-ces-2027-5-janeiro-horario-brasilia-nova-lake-o-que-esta-confirmado"
+  },
+  {
+    "id": "samsung-the-first-look-2027-horario-brasilia-como-assistir-tvs-ia",
+    "titulo": "Samsung The First Look 2027: horário em Brasília, como assistir e o que esperar",
+    "palavra_chave": "samsung the first look 2027",
+    "secundarias": [
+      "samsung ces 2027",
+      "samsung tv ia 2027"
+    ],
+    "tipo": "noticia",
+    "editoria": "tecnologia",
+    "fontes": [
+      {
+        "nome": "Samsung Newsroom Brasil: CES 2027",
+        "url": "https://news.samsung.com/br/ces-2027"
+      },
+      {
+        "nome": "Showmetech",
+        "url": "https://www.showmetech.com.br/samsung-the-first-look-ces-2027/"
+      },
+      {
+        "nome": "Xataka Brasil",
+        "url": "https://xataka.com.br/telefonia/samsung-vai-revelar-novas-tvs-com-ia-e-mais-produtos-para-2027-no-the-first-look-saiba-como-assistir"
+      }
+    ],
+    "produtos_necessarios": 0,
+    "motivo": "Evento em 4/01, 19h PT (Wynn, Las Vegas). Atenção: Newsroom Brasil diz 23h59 de 4/01, Showmetech e Xataka dizem 0h de 5/01; conferir a Newsroom antes de publicar e citar a divergência. Samsung ainda não revelou modelos.",
+    "prioridade": "hoje",
+    "status": "publicada",
+    "criada": "2027-01-02",
+    "viral": 4,
+    "post": "samsung-the-first-look-2027-horario-brasilia-como-assistir-tvs-ia"
   }
 ]
