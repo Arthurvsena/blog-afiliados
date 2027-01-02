@@ -689,11 +689,17 @@
   },
   {
    "slug": "josafa-e-a-batalha-de-louvor",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2027-01-02",
+   "release": "biblia-2027-01-02",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "o-servo-do-centuriao",
-   "status": "pronto"
+   "status": "produzido",
+   "produzido": "2027-01-02",
+   "release": "biblia-2027-01-02",
+   "voz": "gemini:Orus"
   },
   {
    "slug": "a-viuva-de-naim",
