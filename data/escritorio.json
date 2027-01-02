@@ -83,11 +83,6 @@
   "historico": [
     {
       "data": "2026-12-22",
-      "agente": "viral",
-      "texto": "Dei a nota viral às pautas e escrevi os textos de rede dos 8 posts."
-    },
-    {
-      "data": "2026-12-22",
       "agente": "atualizador",
       "texto": "Atualizei o tutorial de WhatsApp clonado com a Central de Ajuda oficial."
     },
@@ -380,6 +375,11 @@
       "data": "2027-01-01",
       "agente": "atualizador",
       "texto": "Atualizei o post de iPhone novo ou recondicionado, tirando o tom de Black Friday."
+    },
+    {
+      "data": "2027-01-02",
+      "agente": "seg_animador",
+      "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
     }
   ]
 }
