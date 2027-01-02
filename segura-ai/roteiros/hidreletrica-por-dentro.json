@@ -21,7 +21,7 @@
  ],
  "teste": {
   "gancho": "pergunta",
-  "duracao": "media"
+  "duracao": "medio"
  },
  "cenas": [
   {
@@ -40,9 +40,9 @@
    }
   },
   {
-   "fala": "Vem comigo pra dentro de uma usina hidrelétrica. Primeiro, a barragem segura o rio e forma um lago enorme.",
+   "fala": "Vem comigo pra dentro de uma usina hidrelétrica. Primeiro, a barragem segura o rio e forma um lago enorme, o reservatório.",
    "ambiente": "hidreletrica",
-   "camera": "perto:amb.barragem",
+   "camera": "geral",
    "etiquetas": [
     {
      "texto": "1. Reservatório",
@@ -64,7 +64,7 @@
   {
    "fala": "Quanto mais alta a água fica, mais força ela tem pra descer. Essa diferença de altura é o segredo de tudo.",
    "ambiente": "hidreletrica",
-   "camera": "geral",
+   "camera": "perto:amb.crista",
    "etiquetas": [
     {
      "texto": "Desnível = força",
@@ -105,7 +105,7 @@
   {
    "fala": "Agora olha por dentro da casa de força. A água bate nas pás da turbina e faz ela girar sem parar.",
    "ambiente": "hidreletrica",
-   "camera": "perto:amb.turbina",
+   "camera": "perto:amb.casa_de_forca",
    "efeitos": [
     "raio_x"
    ],
@@ -122,7 +122,7 @@
    }
   },
   {
-   "fala": "A turbina tá presa num eixo, e lá em cima do eixo fica o gerador. Girou a turbina, girou o gerador.",
+   "fala": "A turbina tá presa num eixo ligado ao gerador. Girou a turbina, girou o gerador. É aqui que a mágica acontece.",
    "ambiente": "hidreletrica",
    "camera": "perto:amb.gerador",
    "efeitos": [

@@ -82,11 +82,6 @@
   },
   "historico": [
     {
-      "data": "2026-12-22",
-      "agente": "atualizador",
-      "texto": "Atualizei o tutorial de WhatsApp clonado com a Central de Ajuda oficial."
-    },
-    {
       "data": "2026-12-23",
       "agente": "seg_animador",
       "texto": "Animei 2 vídeo(s) em 3D do Segura Aí: celular-carregando-banheiro escada-carregando-caixa "
@@ -380,6 +375,11 @@
       "data": "2027-01-02",
       "agente": "seg_animador",
       "texto": "Não consegui montar o vídeo hoje (veja o log do Actions)"
+    },
+    {
+      "data": "2027-01-02",
+      "agente": "seg_roteirista",
+      "texto": "O lote de roteiros não saiu (veja o log do Actions)"
     }
   ]
 }
